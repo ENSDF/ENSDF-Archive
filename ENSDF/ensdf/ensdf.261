@@ -1,0 +1,304 @@
+261      COMMENTS                                                99NDS    199911
+261   C  TITL$NUCLEAR DATA SHEETS FOR A=261                                     
+261   C  AUTH$AGDA ARTNA-COHEN                                                  
+261   C  INST$Under subcontract to                                              
+261  #C       Nuclear Data Project                                              
+261  #C       Oak Ridge National Laboratory                                     
+261   C  ABST$All experimental data pertaining to nuclei with A=261 have been   
+261  2C  compiled and evaluated. In some cases information from various         
+261  3C  calculations and systematics has been added.                           
+261   C  CUT$All data received by July 1999 have been included.                 
+261   c  ACKN$The advice and assistance of the members of the Nuclear Data      
+261  2c  Project (Oak Ridge National Laboratory) and National Nuclear Data      
+261  3c  Center (Brookhaven National Laboratory) are gratefully acknowledged.   
+261   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+261  +c  by Lockheed Martin Energy Research Corporation for the U.S.            
+261  +c  Department of Energy, under contract DE-AC05-96OR22464, subcontract    
+261  +c  54X-SW654V.                                                            
+261   C  COMM$r{-0} used in the calculation of hindrance factors (HF) in ALPHA  
+261  2C  decay have been obtained by extrapolation from the r{-0} listed in     
+261  3C  1998Ak04.                                                              
+261   C  CIT$NDS 88, 155 (1999)                                                 
+                                                                                
+261      REFERENCES                                              99NDS    199911
+261    R 1970GH01 JOUR PYLBB 32B 95                                             
+261    R 1971FL02 JOUR NUPAB A160 181                                           
+261    R 1971GH01 JOUR PRVCA C4 1850                                            
+261    R 1976OG02 JOUR NUPAB A273 505                                           
+261    R 1984MU17 JOUR ZPAAD 317 235                                            
+261    R 1984OG03 JOUR RAACA 37 113                                             
+261    R 1985MU11 JOUR ZPAAD 322 227                                            
+261    R 1986MUZX REPT GSI-86-1,P31,Munzenberg                                  
+261    R 1987MU15 JOUR ZPAAD 328 49                                             
+261    R 1988LO03 JOUR ZPAAD 329 161                                            
+261    R 1988MUZX REPT GSI-88-1,P13,Munzenberg                                  
+261    R 1989HUZU PREPRINT UCRL-100763,Hulet                                    
+261    R 1989MO03 JOUR NUPAB 492 349                                            
+261    R 1989MU09 JOUR ZPAAD 333 163                                            
+261    R 1990SZ10 JOUR RAACA 51 71                                              
+261    R 1991HEZT REPT LBL-30798,P65,Henderson                                  
+261    R 1991IO03 JOUR RRPQA 36 163                                             
+261    R 1993BU09 JOUR ADNDA 54 53                                              
+261    R 1994CW02 JOUR NUPAB 573 356                                            
+261    R 1994LA22 JOUR PRLTA 73 624                                             
+261    R 1995AU04 JOUR NUPAB 595 409                                            
+261    R 1995HO03 JOUR ZPAAD 350 277                                            
+261    R 1995KOZL CONF St Petersburg,P445,Kolesnikov                            
+261    R 1995MO29 JOUR ADNDA 59 185                                             
+261    R 1996HO13 JOUR ZPAAD 354 229                                            
+261    R 1997HO03 JOUR NUPAB 616 370c                                           
+261    R 1997HO13 JOUR ZPAAD 358 125                                            
+261    R 1997MO25 JOUR ADNDA 66 131                                             
+261    R 1997PA22 JOUR JPGPE 23 939                                             
+261    R 1998AK04 JOUR NDSBA 84 1                                               
+261    R 1998LA30 JOUR PRVCA 58 3413                                            
+261    R 1998TU01 JOUR PRVCA 57 1648                                            
+261    R 1999HE11 JOUR JPGPE 25 877                                             
+                                                                                
+261LR    ADOPTED LEVELS                                          99NDS    199911
+261LR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+261LR  Q -1690     SY 6800   SY 3300   SY 8200   SY    1995AU04                 
+261LR CQ           Estimated DQ-=230, DSN=230, DSP=300, DQA=200 (1995Au04)      
+261LR C                                                                         
+261LR C  Calculations, compilations:                                            
+261LR C  GS properties: 1997Mo25, 1995Mo29                                      
+261LR C  Single-particle NILSSON levels: 1994Cw02                               
+261LR C                                                                         
+261LR C  1994Cw02 calculate the following single-particle level sequence:       
+261LR2C  GS 1/2[521], 0.07 MEV 7/2[514], 0.15 MEV 9/2[624], 0.62 MEV 7/2[633],  
+261LR3C  0.62 MEV 5/2[512]                                                      
+261LR C                                                                         
+261LR C  Assignment: 254ES+22NE, MS, ion chem; observed SF (1989HuZU).          
+261LR2C  248CM(18O,5n)261RF(EC); LR ion chem. Observed SF (1991HeZT).           
+261LR  L 0.0                           39 M      12                             
+261LR2 L %SF=?                                                                  
+261LR CL T         from 1989HuZU; other: 44 M +17-11 (1991HeZT)                 
+261LR CL %SF       SF observed. However, not clear whether SF is from           
+261LR2CL 261LR, or from EC daughter 261NO (1989HuZU,1991HeZT)                   
+261LR CL           Calculated T(A) AP 3E+3 M (1997Mo25)                         
+261LR CL           Calculated T(SF) AP 5 H (1989Mo03)                           
+                                                                                
+261RF    ADOPTED LEVELS                                          99NDS    199911
+261RF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+261RF  Q -3130     SY 5910   SY 4330   SY 8660   SY    1995AU04                 
+261RF CQ           Estimated DQ-=260, DSN=230, DSP=160, DQA=100 (1995Au04)      
+261RF C                                                                         
+261RF C  Calculations, compilations:                                            
+261RF C  GS properties: 1997Mo25, 1997Pa22, 1995Mo29                            
+261RF C  Favored ALPHA decay: 1993Bu09                                          
+261RF C  Single-particle NILSSON levels: 1994Cw02                               
+261RF C                                                                         
+261RF C  1994Cw02 calculate the following single-particle level sequence:       
+261RF2C  GS 11/2[725], 0.00 7/2[613], 0.02 MEV 3/2[622], 0.05 MEV 1/2[620],     
+261RF3C  0.11 MEV 9/2[615]                                                      
+261RF C                                                                         
+261RF C  Assignment: 248CM(18O,5n), parent of 26 S 257NO (1970Gh01).            
+261RF2C  Grandparent of 253ES (1990Sz10).                                       
+261RF C                                                                         
+261RF C  1997Ho13 report 8.52 MEV ALPHA with T=4.7 S                            
+261RF2C  in the decay chain of {+277}112                                        
+261RF2C  and assign it to 261RF. This activity was not confirmed by 1998Tu01.   
+261RF3C  1998Tu01 report that all ALPHAS correlated with the 265SG ALPHAS       
+261RF4C  (ALPHA's from daughter, granddaughter) were observed within the        
+261RF5C  energy window 8.05 MEV to 8.45 MEV. They suggest that it is not clear  
+261RF6C  whether the 8.52 ALPHA is from an isomeric state in 261RF or           
+261RF7C  is, perhaps, due to conversion electron summing.                       
+261RF C                                                                         
+261RF  XA265SG A DECAY                                                          
+261RF CL           The 100, 180, 250 levels may possibly form a 9/2[615]        
+261RF2CL rotational band. See 265SG A DECAY for comment.                        
+261RF CL BAND(A)   9/2[615]                                                     
+261RF  L 0.0                           65 S      10                             
+261RF2 L %A>80$ %SF<10$ %EC+%B+<15                                              
+261RFX L XREF=A                                                                 
+261RF CL T,%SF     from 1970Gh01                                                
+261RF CL %EC+%B+   from upper limit for %EC+%B+=14.0 14 (1991HeZT)              
+261RF  L   100     40  (9/2+)                                               A   
+261RFX L XREF=A                                                                 
+261RF CL J         favored ALPHA decay from 265SG; NILSSON model                
+261RF  L   180     40                                                           
+261RFX L XREF=A                                                                 
+261RF  L   250     40                                                           
+261RFX L XREF=A                                                                 
+                                                                                
+261RF    265SG A DECAY                 1998TU01                  99NDS    199911
+261RF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+265SG  P   0.0         (9/2+)             8 S    3              9080      30    
+261RF  N                         0.82  18                                       
+261RF C  1998Tu01: 248CM(22NE,5n) E(22NE)=121, 123 MEV, ion chem; measured      
+261RF2C  ALPHA, SF, T. A total of 13 decay events assigned to this ALPHA        
+261RF3C  decay from ALPHA-ALPHA-ALPHA correlation.                              
+261RF C  Others: 1996Ho13 (also 1997Ho03,1997Ho13), 1994La22                    
+261RF C  QA(265SG)=9080 30 (1998Tu01) based on the assumption that the highest  
+261RF2C  energy ALPHA group goes to the g.s.                                    
+261RF CL           The favored ALPHA decay seems to be going to the 100 KEV     
+261RF2CL level with the levels at 100, 180, 250 forming a rotational band.      
+261RF3CL The spacing of the levels may suggest the 9/2[615] band. From the      
+261RF4CL calculations of 1994Cw02 the 9/2[615] level is expected at 0.11 MEV    
+261RF5CL and the 265SG GS is expected to be the 9/2[615] NILSSON state.         
+261RF6CL However, the uncertainties in EA and IA are large and therefore        
+261RF7CL the data do not rule out other POSSIBILITIES.                          
+261RF CL E         Calculated from EA difference                                
+261RF CA E         From 1998Tu01                                                
+261RF CA IA        Intensity per 100 ALPHA decays (thirteen events) (1998Tu01). 
+261RF CA HF        R0(261RF)=1.47                                               
+261RF  L   0.0                                                                  
+261RF  A   8940    30   23   13  18    13                                       
+261RF  L   100     40  (9/2+)                                                   
+261RF  A  8840     30   46   18   5    3                                        
+261RF  L   180     40                                                           
+261RF  A  8760     30   23   13   5    4                                        
+261RF  L   250     40                                                           
+261RF  A  8690     30    8   8                                                  
+                                                                                
+261DB    ADOPTED LEVELS                                          99NDS    199911
+261DB  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+261DB  Q -3800     SY 7400   SY 2000   SY 9220   SY    1995AU04                 
+261DB CQ           Estimated DQ-=400, DSN=400, DSP=300, DQA=100 (1995Au04)      
+261DB C                                                                         
+261DB C  Calculations, compilations:                                            
+261DB C  Favored ALPHA decay: 1993Bu09                                          
+261DB C  GS properties: 1997Mo25, 1995Mo29                                      
+261DB C  Single-particle NILSSON levels: 1994Cw02                               
+261DB C                                                                         
+261DB C  1994Cw02 calculate the following single-particle level sequence:       
+261DB2C  GS 9/2[624], 0.22 MEV 5/2[512], 0.30 MEV 1/2[521], 0.31 MEV 7/2[514]   
+261DB C                                                                         
+261DB C  Assignment: 250CF(15N,4N), 249BK(16O,4N), parent of 257LR (1971Gh01);  
+261DB2C  243AM(22NE,4n) excit, angular distribution of recoil atoms, excit      
+261DB3C  (1971Fl02); 250CF(15N,4N), 243AM(22NE,4N), parent of 257LR (1998La30)  
+261DB  L  0.0                          1.8 S     4                              
+261DB2 L %A GE 82$ %SF LE 18                                                    
+261DB CL T         from 1.8 S 6 (1971Fl02) and 1.8 S 6 (1971Gh01)               
+261DB CL %SF       from 1998La30; other: LT 50 (1971Gh01)                       
+261DB CL           Calculated: T(EC+B+) GT 100 S, T(A)=1.8 S (1997Mo25);        
+261DB2CL T(SF) AP 1E+2 S (1988Lo03)                                             
+                                                                                
+261SG    ADOPTED LEVELS                                          99NDS    199911
+261SG  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+261SG  Q -5200     SY 6400   SY 2800   SY 9800   SY    1995AU04                 
+261SG CQ           Estimated DQ-=400, DSN=300, DSP=400, DQA=70 (1995Au04)       
+261SG C                                                                         
+261SG C  Calculations, compilations:                                            
+261SG C  Favored ALPHA decay: 1993Bu09                                          
+261SG C  GS properties: 1997Mo25, 1995Mo29                                      
+261SG C  Pion decay: 1991Io03                                                   
+261SG C  Single-particle NILSSON levels: 1994Cw02                               
+261SG C                                                                         
+261SG C  1994Cw02 calculate the following single-particle level sequence:       
+261SG2C  GS 1/2[620], 0.02 MEV 3/2[622], 0.03 MEV 11/2[725], 0.07 MEV 7/2[613], 
+261SG3C  0.29 MEV 9/2[615], 0.87 MEV 9/2[734]                                   
+261SG C                                                                         
+261SG C  Assignment: 208PB(54CR,n) 4.8 to 5.0 MEV/^A, ALPHA correlation         
+261SG2C  with daughter 257RF and granddaughter 253NO (1985Mu11,1984Mu17).       
+261SG3C  208PB(58FE,n)265HS E=5.04 2 MEV/^A, daughter of 265HS, parent of       
+261SG4C  257RF (1987Mu15). 208PB(54CR,n) E=5.5 MEV/^A, ALPHAS observed          
+261SGxC  (1984Og03).                                                            
+261SG C  1997Ho13, 1997Ho03 report a 34 MS 9.468 MEV ALPHA in the decay chain   
+261SG2C  from 26910 and assign it to 261SG.                                     
+261SG  XA265HS A DECAY (2.0 MS)                                                 
+261SG  XB265HS A DECAY (0.75 MS)                                                
+261SG CL E         From 265HS decays. Based on the assumption that the          
+261SG2CL highest energy ALPHA group from 265HS goes to the GS of 261SG.         
+261SG  L  0.0                          0.23 S    6                              
+261SG2 L %A AP 100$ %SF<1                                                       
+261SGX L XREF=AB                                                                
+261SG CL T         from 0.26 S +11-6 (1985Mu11,1984Mu17) and 0.11 S +14-4       
+261SGxCL (1987Mu15)                                                             
+261SG CL %A        only A DECAY observed (1985Mu11)                             
+261SG CL %SF       from 1999He11; no UNAMBIGUOUS indication for SF found        
+261SG2CL (1999He11). Other: <10 (1985Mu11), <50 (1984Og03)                      
+261SG CL           Calculated: T(A)=0.5 S, T(EC+B+)=32 S (1997Mo25); T(A)=0.2 S,
+261SG2CL T(EC+B+)=30 S, T(SF)=50 S (1995KoZL); T(SF) AP 1 S (1988Lo03)          
+261SG CL           Both 265HS isomers seem to feed the GS of 261SG.             
+261SG2CL No significant difference is observed between the EA and T of the      
+261SG3CL daughter, 261SG, from the decay of either 265HS isomer (1999He11).     
+261SG  L     56    21                                                           
+261SGX L XREF=A                                                                 
+261SG  L    127    21                                                           
+261SGX L XREF=A                                                                 
+261SG  L    156    21                                                           
+261SGX L XREF=B                                                                 
+261SG  L    185    21                                                           
+261SGX L XREF=A                                                                 
+261SG  L    212    21                                                           
+261SGX L XREF=B                                                                 
+261SG  L    396    21                                                           
+261SGX L XREF=B                                                                 
+                                                                                
+261SG    265HS A DECAY (2.0 MS)        1999HE11                  99NDS    199911
+261SG  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+265HS  P 0.0                             2.0 MS  +3-2           10586     15    
+261SG  N                        1      AP                                       
+261SG C  208PB(58FE,n), excit. Delayed ALPHA - ALPHA coincidences observed      
+261SG2C  showing four generations of ALPHA decays: 265HS - 261SG - 257RF -      
+261SG3C  253NO. Other: 1997Ho13, 1995Ho03                                       
+261SG C  208PB(58FE,n) 5.04 MEV/nucleon; three ALPHA-event chains were          
+261SG2C  observed decaying to 253NO (1987Mu15,1984Mu17).                        
+261SG CL E         From EA (1999He11), based on the assumption that the highest 
+261SG2CL energy ALPHA group from 2.0 MS 265HS goes to the GS of 261SG.          
+261SG CA IA        From 1999He11                                                
+261SG CA HF        R0(261SG)=1.46                                               
+261SG  L   0.0                                                                  
+261SG  A  10426    15                                                           
+261SG  L     56    21                                                           
+261SG  A  10371    15                                                           
+261SG  L    127    21                                                           
+261SG  A  10301    15   90   AP   4    AP                                       
+261SG  L    185    21                                                           
+261SG  A  10244    15                                                           
+                                                                                
+261SG    265HS A DECAY (0.75 MS)       1999HE11                  99NDS    199911
+261SG  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+265HS  P  300      GE                    0.75 MS +17-12         10586     15    
+261SG  N                        1      AP                                       
+261SG C  208PB(58FE,n), excit. Delayed ALPHA - ALPHA coincidences observed      
+261SG2C  showing four generations of ALPHA decays: 265HS - 261SG - 257RF -      
+261SG3C  253NO. Other: 1997Ho13, 1995Ho03                                       
+261SG C  208PB(58FE,n) 5.04 MEV/nucleon; three ALPHA-event chains were          
+261SG2C  observed decaying to 253NO (1987Mu15,1984Mu17).                        
+261SG CL E         From EA (1999He11), based on the assumption that the highest 
+261SG2CL energy ALPHA group from 0.75 MS 265HS goes to the GS of 261SG.         
+261SG CA IA        From 1999He11                                                
+261SG CA HF        R0(261SG)=1.46                                               
+261SG  L   0.0                                                                  
+261SG  A  10726    15                                                           
+261SG  L    156    21                                                           
+261SG  A  10572    15   63   AP  9     AP                                       
+261SG  L    212    21                                                           
+261SG  A  10517    15                                                           
+261SG  L    396    21                                                           
+261SG  A  10336    15                                                           
+                                                                                
+261BH    ADOPTED LEVELS                                          99NDS    199911
+261BH  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+261BH  Q              8100   SY  430   SY 10560  50    1995AU04                 
+261BH CQ           Estimated DSN=700, DSP=240 (1995Au04)                        
+261BH CQ QA        Based on the assumption that the highest energy              
+261BH2CQ ALPHA group goes to the 257DB g.s.                                     
+261BH C                                                                         
+261BH C  Calculations, compilations:                                            
+261BH C  Favored ALPHA decay: 1993Bu09                                          
+261BH C  GS properties: 1997Mo25, 1995Mo29                                      
+261BH C  Single-particle NILSSON levels: 1994Cw02                               
+261BH C                                                                         
+261BH C  1994Cw02 calculate the following single-particle level sequence:       
+261BH2C  GS 5/2[512], 0.42 MEV 9/2[624], 0.86 MEV 9/2[505], 0.88 MEV 1/2[521]   
+261BH C                                                                         
+261BH C  Assignment: 209BI(54CR,2n) 4.87 to 5.07 MEV/nucleon,                   
+261BH2C  parent of 257DB, grandparent of 253LR from                             
+261BH3C  ALPHA-ALPHA-ALPHA correlation (1989Mu09,1986MuZX,1988MuZX).            
+261BH C                                                                         
+261BH C  1976Og02 (209BI(54CR,2n)) observed an AP 1.2 MS SF activity            
+261BH2C  followed by an AP 5 MS SF activity and assigned these to 261BH         
+261BH3C  and daughter 257DB. 1989Mu09 have not confirmed the SF activity        
+261BH4C  of 261BH and suggest that the 5 S SF activity is from 258RF            
+261BH5C  (from 258DB EC).                                                       
+261BH  L     0.0                         12 MS   +5-3                           
+261BH2 L %A=95 5$ %SF<10                                                        
+261BH CL T         from 11.8 MS +53-28 (1989Mu09). Others:                      
+261BH2CL 6.1 MS +43-18 (1986MuZX), 9.0 MS +44-23 (1988MuZX)                     
+261BH CL %SF       SF not observed. %SF<10 (1989Mu09). Calculated               
+261BH2CL T(SF) AP 1E+2 S (1988Lo03)                                             
+261BH CL           Calculated: T(EC+B+)=13 S, T(A)=8 MS (1997Mo25)              
+                                                                                
