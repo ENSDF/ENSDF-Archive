@@ -1,0 +1,2044 @@
+ 39      COMMENTS                                                98NP     200103
+ 39   C  TITL$Evaluation for A=39                                               
+ 39   c  AUTH$P. M. ENDT, R.B. FIRESTONE                                        
+ 39   c  INST$Nuclear Science Division                                          
+ 39  #c       Lawrence Berkeley National Laboratory                             
+ 39  #c       1 Cyclotron Road                                                  
+ 39  #c       Berkeley, California 94720                                        
+ 39   c  CUT$January 1, 1999                                                    
+ 39   c  ABST$This evaluation of A=39 has been mostly excerpted from 1998En04   
+ 39  2c  ("Energy Levels of A=21-44 Nuclei (vii), P.M. Endt, Nucl. Phys.        
+ 39  3c  A633, 1 (1998) and 1990En08"), ("Energy Levels of A=21-44 Nuclei (vii),
+ 39  2c  P.M. Endt,Nuclear Phys. A521, 1 (1990) and 1978En02"), ("Energy Levels 
+ 39  4c  of A=21-44 Nuclei (vi), P.M. Endt and C. Van der Leun, Nucl. Phys.     
+ 39  5c  A210,1 (1978)") by R.B. Firestone, LBNL Berkeley. Coverage             
+ 39  6c  includes properties of adopted levels and |g rays, decay-scheme        
+ 39  7c  data (energies, intensities and placement of radiations), and cross    
+ 39  8c  reference entries. These latter associate levels seen in various       
+ 39  9c  reactions ( or decay modes) with specific adopted levels. For more     
+ 39  ac  details it would be necessary to consult 1998En04, 1990En08 following  
+ 39  dc  changes are made. Mean-lives are converted to half-lives, and the sign 
+ 39  ec  convention for the g-ray mixing ratios,|d, is reversed.  |g-rays are   
+ 39  fc  calculated from the adopted excitation energies, corrected for recoil. 
+ 39   c  COMM$The compiler (RBF) thanks J. Zipkin for volunteering her services 
+ 39  2c  to this project.                                                       
+ 39   C  CIT$NP A633, 1 (1998)                                                  
+                                                                                
+ 39      REFERENCES                                                             
+ 39    R 1950HA77 JOUR PHRVA 80 318                                             
+ 39    R 1958SP88 JOUR PHRVA 109 462                                            
+ 39    R 1965BO15 JOUR PHLTA 18 61                                              
+ 39    R 1965ST09 JOUR SCIEA 148 1325                                           
+ 39    R 1966HI06 JOUR NUPHA 84 651                                             
+ 39    R 1967GR01 JOUR PYLBB 24 171                                             
+ 39    R 1967GR28 JOUR PHNOA 2 137                                              
+ 39    R 1967HI06 JOUR PHRVA 154 898                                            
+ 39    R 1968GA13 JOUR NUPAB A119 161                                           
+ 39    R 1968KO11 JOUR PHRVA 172 1078                                           
+ 39    R 1969BA22 JOUR NUPAB A131 673                                           
+ 39    R 1969RO15 JOUR NUPAB A132 481                                           
+ 39    R 1969WA03 JOUR NUPAB A129 469                                           
+ 39    R 1970AN19 JOUR PHSTB 1 169                                              
+ 39    R 1970HA37 JOUR NUPAB A152 404                                           
+ 39    R 1970MA31 JOUR NUPAB A151 465                                           
+ 39    R 1970PE03 JOUR NUPAB A143 337                                           
+ 39    R 1971RA35 JOUR NUPAB A177 307                                           
+ 39    R 1971TA10 JOUR PRVCA C3 2232                                            
+ 39    R 1972EL06 JOUR NUPAB A187 355                                           
+ 39    R 1972EN01 JOUR PRVCA C5 128                                             
+ 39    R 1972MA23 JOUR NUPAB A185 465                                           
+ 39    R 1972RO10 JOUR NUPAB A187 96                                            
+ 39    R 1972SE04 JOUR PRVCA C5 1278                                            
+ 39    R 1972WI07 JOUR NUPAB A183 439                                           
+ 39    R 1973AL11 JOUR PRVCA C8 657                                             
+ 39    R 1973BOXR CONF Munich(Nucl Phys),Vol1,P284,Bozek                        
+ 39    R 1973KE05 JOUR NUPAB A206 193                                           
+ 39    R 1973WA02 JOUR PRVCA C7 170                                             
+ 39    R 1974CL08 JOUR NUPAB A233 91                                            
+ 39    R 1974DU01 JOUR NUPAB A219 1                                             
+ 39    R 1974KE09 JOUR NUPAB A223 253                                           
+ 39    R 1974KN07 JOUR NUPAB A233 317                                           
+ 39    R 1974KO04 JOUR PRVCA C9 953                                             
+ 39    R 1975AP01 JOUR NUPAB A246 477                                           
+ 39    R 1975NO07 JOUR JPHGB G1 L33                                             
+ 39    R 1975SE13 JOUR NUPAB A250 45                                            
+ 39    R 1975UH01 JOUR ZEPYA A272 403                                           
+ 39    R 1976DO05 JOUR NUPAB A263 210                                           
+ 39    R 1976VE01 JOUR PRVCA C13 461                                            
+ 39    R 1976WA03 JOUR PRVCA C13 1762                                           
+ 39    R 1977AZ01 JOUR PRVCA C15 1847                                           
+ 39    R 1977BO12 JOUR NUPAB A281 405                                           
+ 39    R 1977NA10 JOUR PRVCA C15 1959                                           
+ 39    R 1977SEZR CONF Tokyo(Nucl Struct),Proc,Vol1,P225,Seth                   
+ 39    R 1977TO17 JOUR PRVCA C16 1357                                           
+ 39    R 1977TO18 JOUR PRVCA C16 2065                                           
+ 39    R 1978EG02 JOUR NUPAB A305 245                                           
+ 39    R 1978ST16 JOUR NUPAB A306 157                                           
+ 39    R 1979WE10 JOUR PRLTA 43 1859                                            
+ 39    R 1980HI01 JOUR PRVCA C21 384                                            
+ 39    R 1981DE19 JOUR PRVCA 24 59                                              
+ 39    R 1981NO05 JOUR JPHGB 7 189                                              
+ 39    R 1982HO09 JOUR NUPAB 380 410                                            
+ 39    R 1982VAZH THESIS C J van der Poel, Utrecht Univ                         
+ 39    R 1983MA47 JOUR JPHGB 9 1211                                             
+ 39    R 1984EL12 JOUR NUIMA 228 62                                             
+ 39    R 1984HA27 JOUR NUPAB 420 351                                            
+ 39    R 1986ST02 JOUR ZPAAD 323 47                                             
+ 39    R 1986ZI02 JOUR NUPAB 451 61                                             
+ 39    R 1987WA12 JOUR PRVCA 35 2272                                            
+ 39    R 1988AL05 JOUR NUPAB 477 453                                            
+ 39    R 1988MO13 JOUR PRVCA 37 2428                                            
+ 39    R 1988MU08 JOUR ZPAAD 330 63                                             
+ 39    R 1989GU03 JOUR ZPAAD 332 189                                            
+ 39    R 1989LE16 JOUR NUPAB 496 477                                            
+ 39    R 1989RA17 JOUR ADNDA 42 189                                             
+ 39    R 1990AUZZ PC G Audi                                                     
+ 39    R 1990DE43 JOUR NUPAB 519 529                                            
+ 39    R 1990EN08 JOUR NUPAB 521 1                                              
+ 39    R 1991AL06 JOUR NUPAB 526 407                                            
+ 39    R 1992MO15 JOUR ZPAAD 342 273                                            
+ 39    R 1993MA22 JOUR PRVCA 48 95                                              
+ 39    R 1993MA50 JOUR NUPAB 565 543                                            
+ 39    R 1995AU04 JOUR NUPAB 595 409                                            
+ 39    R 1995FO04 JOUR PRVCA 51 1859                                            
+ 39    R 1997AU04 JOUR NUPAB 624 1                                              
+ 39    R 1997STZR PREPRINT Stone,8/5/97                                         
+ 39    R 1998EN04 JOUR NUPAB 633 1                                              
+                                                                                
+ 39AL    ADOPTED LEVELS                                          98NP     200103
+ 39AL  H TYP=MOD$AUT=J. Tuli$DAT=31-AUG-2001$COM=added T (gs)$                  
+ 39AL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AL2 H CUT=1-JAN-1999$                                                        
+ 39AL c  Interactions of 55 MeV/u 48Ca + Ta, Ganil. (1989Gu03,1997Au04).        
+ 39AL c  Stable to neutron emission.                                            
+ 39AL  Q 18300     SY3400    SY          -23200  SY    1995AU04                 
+ 39AL  L  0.0             (3/2+)       200 NS    GT                             
+ 39AL2 L %B-=?                                                                  
+ 39AL cL T$>200 ns from 1989Gu03                                                
+ 39AL cL J$from syst.                                                           
+                                                                                
+ 39SI    ADOPTED LEVELS                                          98NP     200103
+ 39SI  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39SI2 H CUT=1-Jan-1999$                                                        
+ 39SI C  Analysis with ^SPEG spectrometer of residuals in ^GANIL                
+ 39SIxC  (1990AuZZ,1997Au04). Stable to neutron emission.                       
+ 39SI C  Particle stability established in beryllium + 48CA reactions           
+ 39SI2C  (1979We10).                                                            
+ 39SI  Q 14800     SY2200    SY20900   SY-16600  SY    1995AU04                 
+ 39SI  L  0.0             (7/2-)                                                
+ 39SI2 L %B-=?                                                                  
+ 39SI CL T$>1 us from 1990AuZZ                                                  
+ 39SI CL J$from syst.                                                           
+                                                                                
+ 39P     ADOPTED LEVELS                                          98NP     200103
+ 39P   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39P 2 H CUT=1-Jan-1999$                                                        
+ 39P   Q 1.051E4   16 6.25E3 20 1.62E4 3 -1.502E421    1995AU04                 
+ 39P   L 0                             190 MS    50                             
+ 39P 2 L %B-=100$ %B-N=26 8                                                     
+ 39P  CL           %B-N, T: from 1997AU04.                                      
+                                                                                
+ 39S     ADOPTED LEVELS                                          98NP     200103
+ 39S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39S 2 H CUT=1-Jan-1999$                                                        
+ 39S   XA40AR(13C,14O)                                                          
+ 39S   XB39P B- DECAY                                                           
+ 39S   XC40P B-N DECAY                                                          
+ 39S   Q 6640      50   4370 50 1.598E415  -1123060    1995AU04                 
+ 39S   L 0            (3/2,5/2,7/2)-   11.5 S    5                              
+ 39S X L XREF=A                                                                 
+ 39S 2 L %B-=100                                                                
+ 39S  CL T$from 1980Hi01.                                                       
+ 39S   L 1469      25                                                           
+ 39S X L XREF=A                                                                 
+                                                                                
+ 39S     39P B- DECAY                  1988MU08                  98NP     200103
+ 39S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39S 2 H CUT=1-Jan-1999$                                                        
+ 39S  C  No decay details known. 39P also decays to 38S by B-N                  
+ 39S 2C  (26% 8).                                                               
+ 39P   P 0                             190 MS    50             1.051E4   16    
+ 39S   N                       1.0                                              
+                                                                                
+ 39S     40P B-N DECAY                 1989LE16                  98NP     200103
+ 39S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39S 2 H CUT=1-Jan-1999$                                                        
+ 39S  C  %B-N=30 10.                                                            
+ 40P   P 0                             260 MS    80             7310      SY    
+ 39S   N                       0.30    10              0.30   10                
+                                                                                
+ 39S     40P B-N DECAY (153 MS):A40    2001WI21,1989LE16                  200209
+ 39S   H TYP=FUL$AUT=JOHN A. CAMERON, BALRAJ SINGH$CUT=26-SEP-2002$CIT=ENSDF$   
+ 40P   P 0                             153 MS    8              6.75E3    20    
+ 39S   N                       0.30    10              0.30   10                
+ 39S  cN BR$ %|b{+-}n({+40}P)=15.8 21 (2001Wi21), 30 {I10} (1989Le16).          
+                                                                                
+ 39CL    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 39CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CL2 H CUT=1-Jan-1999$                                                        
+ 39CL  XA39S B- DECAY                                                           
+ 39CL  XB37CL(T,PG) E=3.4 MEV                                                   
+ 39CL  XC40AR(D,3HE),(POL D,3HE)                                                
+ 39CL  XD160GD(37CL,39CL) E=167 MEV                                             
+ 39CL PN                                                                     6  
+ 39CL  Q 3441      5  8074.0 17 10229  7 -7368   3     1995AU04                 
+ 39CL  L 0            3/2+             55.6 M    2                              
+ 39CLX L XREF=ABCD                                                              
+ 39CL2 L %B-=100                                                                
+ 39CL CL T$weighted average of 55.5 MIN 2 (1950Ha77) and 56.2 MIN 6             
+ 39CL2CL (1972En01).                                                            
+ 39CL  L 396.42     7 1/2+             1.4 PS    GT                             
+ 39CLX L XREF=ABC                                                               
+ 39CL  G     396.42   100                                                       
+ 39CL  L 1301.7     4                  2 PS      GT                             
+ 39CLX L XREF=ABC                                                               
+ 39CL  G      905.3   6.4    21                                                 
+ 39CL  G     1301.7   100.0  21                                                 
+ 39CL  L 1696.5     6 5/2-             0.8 PS    +10-3                          
+ 39CLX L XREF=ABC                                                               
+ 39CL  G      394.8   82      6                                                 
+ 39CL  G     1696.5   100     6 [E1]                                            
+ 39CL  L 1722.5     7 5/2+             300 FS    65                             
+ 39CLX L XREF=B                                                                 
+ 39CL  G      420.8   14     10                                                 
+ 39CL  G     1326.1   100    10                                                 
+ 39CL  G     1722.5   90     10                                                 
+ 39CL  L 1745.14   15                  0.9 PS    3                              
+ 39CLX L XREF=B                                                                 
+ 39CL  G     443.44   59      6                                                 
+ 39CL  G    1348.69   6      LT                                                 
+ 39CL  G    1745.10   100     6                                                 
+ 39CL  L 1785.9     3                  1.4 PS    GT                             
+ 39CLX L XREF=AB                                                                
+ 39CL  G      484.2   100                                                       
+ 39CL  G     1785.9   9      LT                                                 
+ 39CL  L 2060.5    10 1/2+             35 FS     LT                             
+ 39CLX L XREF=BC                                                                
+ 39CL  G     2060.4   100                                                       
+ 39CL  L 2237.9     8 1/2+             55 FS     28                             
+ 39CLX L XREF=BC                                                                
+ 39CL  G      936.2   6      LT                                                 
+ 39CL  G     1841.4   100     8                                                 
+ 39CL  G     2237.8   30      8                                                 
+ 39CL  L 2424.0     4                  1.4 PS    GT                             
+ 39CLX L XREF=B                                                                 
+ 39CL  G      638.1   100     5                                                 
+ 39CL  G      678.9   13      5                                                 
+ 39CL  G     1122.3   36      5                                                 
+ 39CL  G     2027.5   9      LT                                                 
+ 39CL  L 2489.6     4  5/2+            70 FS     35                             
+ 39CLX L XREF=B                                                                 
+ 39CL  G      703.7   4      LT                                                 
+ 39CL  G      744.5   4      LT                                                 
+ 39CL  G     1187.9   100                                                       
+ 39CL  G     2093.1   7      LT                                                 
+ 39CL  G     2489.5   8      LT                                                 
+ 39CL  L 2571.1     3 -                                                         
+ 39CLX L XREF=A                                                                 
+ 39CL  G      874.6   100                                                       
+ 39CL  L 2586       2                  210 FS    LT                            ?
+ 39CLX L XREF=B                                                                 
+ 39CL  G       1284   100                                                      ?
+ 39CL  L 2834.5     4                  1.4 PS    GT                             
+ 39CLX L XREF=B                                                                 
+ 39CL  G      410.5   100     3                                                 
+ 39CL  G     1048.6   6      LT                                                 
+ 39CL  G     1089.3   15      3                                                 
+ 39CL  G     1532.8   6      LT                                                 
+ 39CL  G     2438.0   6      LT                                                 
+ 39CL  G     2834.4   6      LT                                                 
+ 39CL  L 3115.7     6                  150 FS    40                             
+ 39CLX L XREF=BC                                                                
+ 39CL  G     1370.5   100                                                       
+ 39CL  L 3450      25 5/2+                                                      
+ 39CLX L XREF=C                                                                 
+ 39CL  L 3519.5     7                                                           
+ 39CLX L XREF=D                                                                 
+ 39CL  G 685.0      8 100                                                       
+ 39CL  L 3533.9     6                  110 FS    LT                             
+ 39CLX L XREF=B                                                                 
+ 39CL  G     1109.9   100    17                                                 
+ 39CL  G     1788.7   55     17                                                 
+ 39CL  G     2232.1   17     14                                                 
+ 39CL  L 4018       8 5/2+                                                      
+ 39CLX L XREF=C                                                                 
+ 39CL  L 4410      50 (3/2,5/2)+                                                
+ 39CL  L 4.89E+3   10                                                           
+ 39CL  L 5320      30 (3/2,5/2)+                                                
+ 39CL  L 5750      30 (3/2,5/2)+                                                
+ 39CL  L 6020      50 (3/2,5/2)+                                                
+ 39CL  L 6.90E+3   10                                                           
+                                                                                
+ 39CL    39S B- DECAY                  1980HI01                  98NP     200103
+ 39CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CL2 H CUT=1-Jan-1999$                                                        
+ 39CL CG RI$from 1980Hi01.                                                      
+ 39S   P 0            (3/2,5/2,7/2)-   11.5 S    5              6640      50    
+ 39CL  N  0.442    27          1.0       1.0                                    
+ 39CL PN                                                                     4  
+ 39CL  L 0            3/2+             55.6 M    2                              
+ 39CL  L 396.42     7 1/2+                                                      
+ 39CL  G     396.42   8.0    25                                                 
+ 39CL  L 1301.7     4                                                           
+ 39CL  B              8       6               6.2 4                             
+ 39CLS B EAV= 2500                                                              
+ 39CL  G      905.3   8.0    25                                                 
+ 39CL  G     1301.7   118    11                                                 
+ 39CL  L 1696.5     6 5/2-                                                      
+ 39CL  B              68      5              5.07 4                             
+ 39CLS B EAV= 2300                                                              
+ 39CL  G      394.8   83      7                                                 
+ 39CL  G     1696.5   100     8 [E1]                                            
+ 39CL  L 1785.9     3                                                           
+ 39CL  B              10.8   13              5.83 6                             
+ 39CLS B EAV= 2300                                                              
+ 39CL  G      484.2   24      3                                                 
+ 39CL  L 2571.1     3 -                                                         
+ 39CL  B              12.8   15              5.41 5                             
+ 39CLS B EAV= 1900                                                              
+ 39CL  G      874.6   29      3                                                 
+                                                                                
+ 39CL    37CL(T,PG) E=3.4 MEV          1973WA02                  98NP     200103
+ 39CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CL2 H CUT=1-Jan-1999$                                                        
+ 39CL  L 0                             55.6 M    2                              
+ 39CL  L 396.42    7                   1 PS      GT                             
+ 39CL  L 1301.48   10                  2 PS      GT                             
+ 39CL  L 1695.4    6                   0.8 PS    +10-4                          
+ 39CL  L 1722.5    7                   300 FS    60                             
+ 39CL  L 1745.14   15                  0.9 PS    3                              
+ 39CL  L 1786.09   15                  1 PS      GT                             
+ 39CL  L 2060.5    10                  35 FS     LT                             
+ 39CL  L 2237.9    8                   55 FS     28                             
+ 39CL  L 2424.0    4                   1 PS      GT                             
+ 39CL  L 2489.6    4                   70 FS     35                             
+ 39CL  L 2586      2                   210 FS    LT                            ?
+ 39CL  L 2834.5    4                   1 PS      GT                             
+ 39CL  L 3115.7    6                   145 FS    40                             
+ 39CL  L 3533.9    6                   110 FS    LT                             
+                                                                                
+ 39CL    40AR(D,3HE),(POL D,3HE)                                 98NP     200103
+ 39CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CL2 H CUT=1-Jan-1999$                                                        
+ 39CL C  1969WA03: 40AR(D,3HE) E=52 MEV                                         
+ 39CL C  1993MA50: 40AR(POL D,3HE) E=52 MEV                                     
+ 39CL  L 0                                             2                        
+ 39CL  L 380       10                                  0                        
+ 39CL  L 1250      AP                                                           
+ 39CL  L 1700      20                                  3                        
+ 39CL  L 2053      20                                  2                        
+ 39CL  L 2100      60                                  0                        
+ 39CL  L 3170      40                                                           
+ 39CL  L 3450      25                                                           
+ 39CL  L 4013      14                                                           
+                                                                                
+ 39CL    160GD(37CL,39CL) E=167 MEV    1995FO04                  98NP     200103
+ 39CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CL2 H CUT=1-Jan-1999$                                                        
+ 39CL  L 0                                                                      
+ 39CL  L 3519.5     7                                                           
+                                                                                
+ 39AR    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  XA39CL B- DECAY                                                          
+ 39AR  XB36S(A,NG) E=6.0,6.6,7.8 MEV                                            
+ 39AR  XC39K(N,PG) E=5.4,7.0 MEV                                                
+ 39AR  XD(HI,XNG)                                                               
+ 39AR  XE39AR(3HE,A)                                                            
+ 39AR  XF37CL(A,D)                                                              
+ 39AR  XG41K(D,A) E=7.5 MEV                                                     
+ 39AR  XH40AR(P,D) E=35 MEV                                                     
+ 39AR  XI38AR(D,P) E=10.064 MEV                                                 
+ 39AR  XJ40AR(POL D,T) E=14.83 MEV                                              
+ 39AR CL E(A)$Possible doublet.                                                 
+ 39AR PN                                                                     6  
+ 39AR  Q 565        5 6598    5 10733   5 -6820  5     1995AU04                 
+ 39AR  L 0            7/2-             269 Y     3                              
+ 39ARX L XREF=ABCDEFGHIJ                                                        
+ 39AR2 L %B-=100$ MOMM1=-1.588 15                                               
+ 39AR  CL MOMM1$from 1997StZR                                                   
+ 39AR CL T$from 1965St09.                                                       
+ 39AR  L 1267.207   8 3/2-             0.5 NS    LT                             
+ 39ARX L XREF=ACHIJ                                                             
+ 39AR  G   1267.185   100       E2+M3    +0.06   4                              
+ 39AR  L 1517.540   8 3/2+             0.95 NS   5                              
+ 39ARX L XREF=ACHIJ                                                             
+ 39AR  G    250.332   100.0  15 E1(+M2)  -0.01   9                              
+ 39ARB G BE1W=2.14E-5 12                                                        
+ 39AR  G   1517.508   84.8   15 M2+E3    +0.20   4                              
+ 39ARB G BM2W=0.156 9$BE3W=13 6                                                 
+ 39AR  L 2092.749  20 5/2-             35 FS     LT                             
+ 39ARX L XREF=ABCHI                                                             
+ 39AR  G    575.204   0.7    LT                                                 
+ 39AR  G    825.533   4.1     8 [M1]                                            
+ 39AR  G   2092.688   100.0   8 M1+E2    -0.21   6                              
+ 39AR  L 2342.2     2 (5/2- TO 9/2-)   120 FS    20                             
+ 39ARX L XREF=BC                                                                
+ 39AR  G     1075.0   3      LT                                                 
+ 39AR  G     2342.1   100                                                       
+ 39AR  L 2358.282  11 1/2+             420 FS    GT                             
+ 39ARX L XREF=ABCHIJ                                                            
+ 39AR  G    265.532   6      LT                                                 
+ 39AR  G    840.732   5.5     2                                                 
+ 39AR  G   1091.058   100.0   2 [E1]                                            
+ 39AR  G   2358.205   0.2    LT                                                 
+ 39AR  L 2433.48    3 3/2-             0.69 PS   +31-14                         
+ 39ARX L XREF=ABCI                                                              
+ 39AR  G     915.93   7.5    21 [E1]                                            
+ 39ARB G BE1W=6E-5 2                                                            
+ 39AR  G    1166.25   100.0  13                                                 
+ 39AR  G    2433.40   33.7   13 E2(+M3)  -0.01   17                             
+ 39ARB G BE2W=0.29 14                                                           
+ 39AR  L 2481.49   13 7/2-             350 FS    130                            
+ 39ARX L XREF=BCI                                                               
+ 39AR  G     388.74   21.2    7 M1(+E2)  +0.03   12                             
+ 39ARB G BM1W=0.19 7                                                            
+ 39AR  G     963.94   3.6    LT                                                 
+ 39AR  G    1214.26   3.6    LT                                                 
+ 39AR  G    2481.40   100.0   7 M1+E2    -7      +3-18                          
+ 39ARB G BE2W=1.8 7                                                             
+ 39AR  L 2503.417  11 (3/2,5/2)+       1.00 PS   31                             
+ 39ARX L XREF=ABC                                                               
+ 39AR  G    410.666   4.6     2 [E1]                                            
+ 39ARB G BE1W=0.00036 12                                                        
+ 39AR  G    985.864   100.0   2                                                 
+ 39AR  G   1236.189   2.9     2 [E1]                                            
+ 39ARB G BE1W=8E-6 3                                                            
+ 39AR  G   2503.330   0.26    3                                                 
+ 39AR  L 2523.74   17 (5/2- TO 9/2-)   230 FS    70                             
+ 39ARX L XREF=BC                                                                
+ 39AR  G    1006.19   5      LT                                                 
+ 39AR  G    2523.65   100                                                       
+ 39AR  L 2631.56   15 3/2-             0.7 PS    +10-3                          
+ 39ARX L XREF=BCHIJ                                                             
+ 39AR  G     538.81   100.0  25 M1(+E2)  +0.07   14                             
+ 39AR  G    1114.00   16.5   12 [E1]                                            
+ 39AR  G    1364.33   7.0    10                                                 
+ 39AR  G    2631.46   0.9    LT                                                 
+ 39AR  L 2651.1     3 (3/2- TO 11/2-)  0.7 PS    2                              
+ 39ARX L XREF=CD                                                                
+ 39AR  G      558.3   8      LT                                                 
+ 39AR  G     1383.9   0.7    LT                                                 
+ 39AR  G     2651.0   100                                                       
+ 39AR  L 2755.5     3 5/2-             120 FS    40                             
+ 39ARX L XREF=B                                                                 
+ 39AR  G     1488.3   77.6   25 M1(+E2)   -0.01  5                              
+ 39ARB G BM1W=0.024 9                                                           
+ 39AR  G     2755.4   100.0  25 M1+E2    +0.37   10                             
+ 39ARB G BM1W=0.0043 15                                                         
+ 39AR  L 2829.935  20 1/2+             0.7 PS    GT                             
+ 39ARX L XREF=ABH                                                               
+ 39AR  G    326.517   2      LT                                                 
+ 39AR  G    396.453   15.3    6                                                 
+ 39AR  G    737.179   8      LT                                                 
+ 39AR  G   1312.371   87.8   16                                                 
+ 39AR  G   1562.694   100.0  16                                                 
+ 39AR  G   2829.824   0.6    LT                                                 
+ 39AR  L 2949.95   10 (3/2+,5/2)       0.30 PS   +28-12                         
+ 39ARX L XREF=ABG                                                               
+ 39AR  G     446.53   100.0  19                                                 
+ 39AR  G     857.19   8      LT                                                 
+ 39AR  G    1432.38   94.6   19                                                 
+ 39AR  G    1682.70   10     LT                                                 
+ 39AR  G    2949.83   3.8    LT                                                 
+ 39AR  L 3061.9     2 (5/2,7/2)-       100 FS    30                             
+ 39ARX L XREF=BEGHI                                                             
+ 39AR  G      558.5   8      LT                                                 
+ 39AR  G      580.4   8      LT                                                 
+ 39AR  G      969.1   30.7   17                                                 
+ 39AR  G     1794.6   8      LT                                                 
+ 39AR  G     3061.8   100.0  17                                                 
+ 39AR  L 3159.9     3 (5/2,7/2)-       1.4 PS    +14-5                          
+ 39ARX L XREF=BEGI                                                              
+ 39AR  G      636.2   40      2                                                 
+ 39AR  G      656.5   10     LT                                                 
+ 39AR  G      678.4   28.9   17                                                 
+ 39AR  G     1067.1   14     LT                                                 
+ 39AR  G     1642.3   10     LT                                                 
+ 39AR  G     1892.6   10     LT                                                 
+ 39AR  G     3159.8   100.0  24                                                 
+ 39AR  L 3265.6     3 3/2-             50 FS     LT                             
+ 39ARX L XREF=BGJI                                                              
+ 39AR  G      634.0   1.5     2                                                 
+ 39AR  G      832.1   0.7     2                                                 
+ 39AR  G     1748.0   1.8    LT                                                 
+ 39AR  G     1998.3   100.0   4 M1+E2    -16     6                              
+ 39AR  G     3265.5   0.4    LT                                                 
+ 39AR  L 3287.0     4 1/2+             0.25 PS   +28-10                         
+ 39ARX L XREF=BEH                                                               
+ 39AR  G     2019.7   100       [E1]                                            
+ 39AR  L 3360.6     3 (3/2,5/2)+       85 FS     55                             
+ 39ARX L XREF=BEGH                                                              
+ 39AR  G     1843.0   100                                                       
+ 39AR  L 3381       4 (3/2,5/2)+                                                
+ 39ARX L XREF=GEH                                                               
+ 39AR  L 3448       4 (7/2 TO 17/2)+                                            
+ 39ARX L XREF=EFG                                                               
+ 39AR  L 3524       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 3562.6     4 3/2-             45 FS     LT                             
+ 39ARX L XREF=BEGIJ                                                             
+ 39AR  G     3562.4   100       [E2]                                            
+ 39AR  L 3625       5                                                           
+ 39ARX L XREF=EGH                                                               
+ 39AR  L 3682       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 3740       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 3836       9                                                           
+ 39ARX L XREF=EGH                                                               
+ 39AR  L 3890       5 (3/2,5/2)+                                            A   
+ 39ARX L XREF=EGHIJ                                                             
+ 39AR  L 3956       7                                                       A   
+ 39ARX L XREF=EG                                                                
+ 39AR  L 3992.1     3                  0.9 PS    2                              
+ 39ARX L XREF=D                                                                 
+ 39AR  G     1341.0   100                                                       
+ 39AR  L 4178       4 (1/2,3/2)-                                                
+ 39ARX L XREF=EFGHI                                                             
+ 39AR  L 4255       4 7/2-                                                      
+ 39ARX L XREF=EFGHIJ                                                            
+ 39AR  L 4332       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 4375       9 (1/2,3/2)-                                                
+ 39AR  L 4398       8                                                       A   
+ 39ARX L XREF=G                                                                 
+ 39AR  L 4473       5                                                       A   
+ 39ARX L XREF=EFGHIJ                                                            
+ 39AR  L 4495      15                                                           
+ 39ARX L XREF=EH                                                                
+ 39AR  L 4543.1     3                  1.1 PS    2                              
+ 39ARX L XREF=DEF                                                               
+ 39AR  G      551.0   100                                                       
+ 39AR  L 4572       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 4638       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 4710       8                                                           
+ 39ARX L XREF=G                                                                 
+ 39AR  L 4816       4                                                           
+ 39ARX L XREF=EFGH                                                              
+ 39AR  L 4914       5 (1/2,3/2)-                                                
+ 39ARX L XREF=GHI                                                               
+ 39AR  L 4930      10 (7/2 TO 13/2)+                                            
+ 39ARX L XREF=EF                                                                
+ 39AR  L 4990      10 (7/2 TO 17/2)+                                            
+ 39ARX L XREF=GI                                                                
+ 39AR  L 5000       4 (1/2,3/2)-                                                
+ 39ARX L XREF=EFHI                                                              
+ 39AR  L 5168       9 (5/2,7/2)-                                                
+ 39ARX L XREF=EHI                                                               
+ 39AR  L 5212      13 (7/2 TO 13/2)+                                            
+ 39ARX L XREF=FH                                                                
+ 39AR  L 5262       8                                                           
+ 39ARX L XREF=EF                                                                
+ 39AR  L 5322       8 (1/2,3/2)-                                                
+ 39ARX L XREF=EHI                                                               
+ 39AR  L 5380      12                                                           
+ 39ARX L XREF=H                                                                 
+ 39AR  L 5423       6 1/2+                                                      
+ 39ARX L XREF=EH                                                                
+ 39AR  L 5525       6 (5/2,7/2)-                                                
+ 39ARX L XREF=EHI                                                               
+ 39AR  L 5535.5     5 (7/2 TO 17/2)+   0.7 PS    LT                             
+ 39ARX L XREF=DFI                                                               
+ 39AR  G      992.4   100                                                       
+ 39AR  L 5601       6                                                           
+ 39ARX L XREF=EH                                                                
+ 39AR  L 5675      10 (1/2,3/2)-                                                
+ 39ARX L XREF=EI                                                                
+ 39AR  L 5742      10                                                           
+ 39ARX L XREF=E                                                                 
+ 39AR  L 5811       7 (7/2 TO 17/2)+                                            
+ 39ARX L XREF=FI                                                                
+ 39AR  L 5826      10 (1/2,3/2)-                                                
+ 39ARX L XREF=E                                                                 
+ 39AR  L 5926      10                                                           
+ 39ARX L XREF=EI                                                                
+ 39AR  L 5946      10 (1/2,3/2)-                                                
+ 39ARX L XREF=E                                                                 
+ 39AR  L 6080      20 (5/2,7/2)-                                                
+ 39ARX L XREF=I                                                                 
+ 39AR  L 6117      10                                                           
+ 39ARX L XREF=E                                                                 
+ 39AR  L 6156      20 (1/2,3/2)-                                                
+ 39ARX L XREF=I                                                                 
+ 39AR  L 6230      10 (7/2 TO 13/2)+                                            
+ 39ARX L XREF=F                                                                 
+ 39AR  L 6317      10 (5/2,7/2)-                                                
+ 39ARX L XREF=EI                                                                
+ 39AR  L 6405      20 (5/2,7/2)-                                                
+ 39ARX L XREF=I                                                                 
+ 39AR  L 6490      10 (5/2,7/2)-                                                
+ 39ARX L XREF=EI                                                                
+ 39AR CL           Also, AP 40 additional levels ((D,P) and (3HE,A))            
+ 39AR2CL between 6.5 and 11.4 MEV, including the following levels.              
+ 39AR  L 9078       9 (3/2,5/2)+                                                
+ 39ARX L XREF=E                                                                 
+ 39AR2 L ISPIN=5/2                                                              
+ 39AR  L 9463       9 1/2+                                                      
+ 39ARX L XREF=E                                                                 
+ 39AR2 L ISPIN=5/2                                                              
+ 39AR  L 11312     10 1/2+                                                      
+ 39ARX L XREF=E                                                                 
+ 39AR2 L ISPIN=5/2                                                              
+                                                                                
+ 39AR    39CL B- DECAY                                           98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR CG RI$from 1987Wa12.                                                      
+ 39CL  P 0            3/2+             55.6 M    2              3441       5    
+ 39AR  N  0.536    13          1.0       1.0                                    
+ 39AR PN                                                                     4  
+ 39AR  L 0            7/2-             269 Y     3                              
+ 39AR  B              7       2              9.33 16                         1U 
+ 39ARS B EAV=    1528 9                                                         
+ 39AR  L 1267.207   8 3/2-                                                      
+ 39AR  B              4.5    16              7.14 16                            
+ 39ARS B EAV=     907 9                                                         
+ 39AR  G   1267.185   100       E2+M3    +0.06   4                              
+ 39AR  L 1517.540   8 3/2+                                                      
+ 39AR  B              83      2              5.65 2                             
+ 39ARS B EAV=     790 8                                                         
+ 39AR  G    250.332   86.3   30 E1(+M2)  -0.01   9                              
+ 39AR  G   1517.508   73.2   16 M2+E3    +0.20   4                              
+ 39AR  L 2092.749  20 5/2-                                                      
+ 39AR  G    825.533   0.017   8 [M1]                                            
+ 39AR  G   2092.688   0.173   4 M1+E2    -0.21   6                              
+ 39AR  L 2358.282  11 1/2+                                                      
+ 39AR  B              2.56    5              6.15 3                             
+ 39ARS B EAV=     408 8                                                         
+ 39AR  G    840.732   0.248   6                                                 
+ 39AR  G   1091.058   4.51    9 [E1]                                            
+ 39AR  G   2358.205   0.01   LT                                                 
+ 39AR  L 2433.48    3 3/2-                                                      
+ 39AR  G     915.93   0.010   7 [E1]                                            
+ 39AR  G    1166.25   0.057   5                                                 
+ 39AR  G    2433.40   0.0208 13 E2(+M3)  -0.01   17                             
+ 39AR  L 2503.417  11 (3/2,5/2)+                                                
+ 39AR  B              2.24    4              5.97 4                             
+ 39ARS B EAV=     346 8                                                         
+ 39AR  G    410.666   0.179   4 [E1]                                            
+ 39AR  G    985.864   3.90    7                                                 
+ 39AR  G   1236.189   0.112   5 [E1]                                            
+ 39AR  G   2503.330   0.010   1                                                 
+ 39AR  L 2829.935  20 1/2+                                                      
+ 39AR  B              0.59    1              5.84 5                             
+ 39ARS B EAV=     210 7                                                         
+ 39AR  G    326.517   0.030  LT                                                 
+ 39AR  G    396.453   0.082   3                                                 
+ 39AR  G   1312.371   0.469  11                                                 
+ 39AR  G   1562.694   0.535  12                                                 
+ 39AR  G   2829.824   0.003  LT                                                 
+ 39AR  L 2949.95   10 (3/2+,5/2)                                                
+ 39AR  B              0.027   3              6.84 8                             
+ 39ARS B EAV=     163 7                                                         
+ 39AR  G     446.53   0.026   5                                                 
+ 39AR  G    1432.38   0.024   3                                                 
+                                                                                
+ 39AR    36S(A,NG) E=6.0,6.6,7.8 MEV   1978ST16                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                                      
+ 39AR  L 2092.42   12                                                           
+ 39AR  L 2342.2    2                                                            
+ 39AR  L 2359.0    5                                                            
+ 39AR  L 2433.3    2                                                            
+ 39AR  L 2481.49   13                                                           
+ 39AR  L 2503.24   15                                                           
+ 39AR  L 2523.74   17                                                           
+ 39AR  L 2631.56   15                                                           
+ 39AR  L 2755.5    3                                                            
+ 39AR  L 2829.9    2                                                            
+ 39AR  L 2950.0    2                                                            
+ 39AR  L 3061.9    2                                                            
+ 39AR  L 3159.9    3                                                            
+ 39AR  L 3265.6    3                                                            
+ 39AR  L 3287.0    4                                                            
+ 39AR  L 3360.6    3                                                            
+ 39AR  L 3562.6    4                                                            
+                                                                                
+ 39AR    37CL(A,D)                                               98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR C  1977NA10: 37CL(A,D) E=40 MEV                                           
+ 39AR C  1977TO18: 37CL(A,D) E=27 MEV                                           
+ 39AR  L 0                                                                      
+ 39AR  L 3448      4                                   6                        
+ 39AR  L 4184      10                                                           
+ 39AR  L 4250      10                                                           
+ 39AR  L 4475      20                                                           
+ 39AR  L 4523      10                                                           
+ 39AR  L 4816      10                                                           
+ 39AR  L 4925      10                                  4+6                      
+ 39AR  L 5005      10                                  6                        
+ 39AR  L 5147      10                                                           
+ 39AR  L 5212      13                                  4+6                      
+ 39AR  L 5261      10                                                           
+ 39AR  L 5544      7                                   6                        
+ 39AR  L 5812      10                                  6                        
+ 39AR  L 6230      10                                  4+6                      
+                                                                                
+ 39AR    38AR(D,P) E=10.064 MEV        1972SE04                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                      5.3             
+ 39AR  L 1267.207  8                                            2.1             
+ 39AR  L 1517.540  8                                            0.30            
+ 39AR  L 2092.749  20                                           0.13            
+ 39AR  L 2358.282  11                                           0.06            
+ 39AR  L 2433.48   3                                            0.09            
+ 39AR  L 2481.49   13                                           0.52            
+ 39AR  L 2631.56   15                                           0.78            
+ 39AR  L 3053      20                                           0.18            
+ 39AR  L 3150      20                                           0.18            
+ 39AR  L 3257      20                                           0.93            
+ 39AR  L 3555      20                                                           
+ 39AR  L 3887      20                                           0.22           ?
+ 39AR  L 4180      20                                           0.04            
+ 39AR  L 4250      20                                           0.09            
+ 39AR  L 4368      20                                           0.73            
+ 39AR  L 4916      20                                           0.09            
+ 39AR  L 4990      20                                                           
+ 39AR  L 5000      4                                            0.04            
+ 39AR  L 5149      20                                           0.18            
+ 39AR  L 5314      20                                           0.04           ?
+ 39AR  L 5351      20                                                           
+ 39AR  L 5508      20                                                           
+ 39AR  L 5535.5    5                                            0.37            
+ 39AR  L 5652      20                                           0.09            
+ 39AR  L 5801      20                                           0.13            
+ 39AR  L 5925      20                                           0.04           ?
+ 39AR  L 6057      20                                           0.41            
+ 39AR  L 6133      20                                           0.09            
+ 39AR  L 6278      20                                                           
+ 39AR  L 6317      10                                           0.51            
+ 39AR  L 6385      20                                           0.11            
+ 39AR  L 6488      20                                           0.26            
+                                                                                
+ 39AR    39AR(3HE,A)                                             98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR C  1967GR01: 39AR(3HE,A)                                                  
+ 39AR C  1972WI07: 39AR(3HE,A) E=16.5 MEV                                       
+ 39AR  L 0                                                                      
+ 39AR  L 3061      10                                                           
+ 39AR  L 3160      10                                                           
+ 39AR  L 3284      10                                                           
+ 39AR  L 3367      10                                                           
+ 39AR  L 3385      10                                                           
+ 39AR  L 3440      10                                                           
+ 39AR  L 3570      20                                                          ?
+ 39AR  L 3633      10                                                           
+ 39AR  L 3851      10                                                           
+ 39AR  L 3895      10                                                           
+ 39AR  L 3947      20                                                          ?
+ 39AR  L 4178      10                                                           
+ 39AR  L 4260      10                                                           
+ 39AR  L 4481      10                                                           
+ 39AR  L 4495      15                                                           
+ 39AR  L 4537      10                                                           
+ 39AR  L 4822      10                                                           
+ 39AR  L 4925      15                                                           
+ 39AR  L 5008      10                                                           
+ 39AR  L 5189      10                                                           
+ 39AR  L 5263      15                                                           
+ 39AR  L 5328      15                                                           
+ 39AR  L 5431      10                                                           
+ 39AR  L 5526      10                                                           
+ 39AR  L 5596      10                                                           
+ 39AR  L 5675      10                                                           
+ 39AR  L 5742      10                                                           
+ 39AR  L 5826      10                                                           
+ 39AR  L 5926      10                                                           
+ 39AR  L 5946      10                                                           
+ 39AR  L 6117      10                                                           
+ 39AR  L 6317      10                                                           
+ 39AR  L 6490      10                                                           
+ 39AR  L 9075      10                                                           
+ 39AR  L 9463      10                                                           
+ 39AR  L 11312     10                                                           
+                                                                                
+ 39AR    39K(N,PG) E=5.4,7.0 MEV       1969BA22                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                                      
+ 39AR  L 1266.5    10                                                           
+ 39AR  L 1516.5    10                                                           
+ 39AR  L 2091      2                                                            
+ 39AR  L 2341      2                                                            
+ 39AR  L 2357.5    20                                                           
+ 39AR  L 2432      2                                                            
+ 39AR  L 2480      2                                                            
+ 39AR  L 2502      2                                                            
+ 39AR  L 2523      2                                                            
+ 39AR  L 2631      2                                                            
+ 39AR  L 2650      2                                                            
+                                                                                
+ 39AR    40AR(P,D) E=35 MEV            1977TO17                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                      2.4             
+ 39AR  L 1267.20   5                                            0.20            
+ 39AR  L 1517.43   6                                            3.2             
+ 39AR  L 2092.42   12                                           0.03            
+ 39AR  L 2358.2    2                                            1.1             
+ 39AR  L 2631.56   13                                           0.02            
+ 39AR  L 2829.9    2                                            0.02            
+ 39AR  L 3061      8                                            0.11            
+ 39AR  L 3277      8                                            0.19            
+ 39AR  L 3350      8                                            0.26            
+ 39AR  L 3379      8                                            0.15            
+ 39AR  L 3627      8                                                            
+ 39AR  L 3842      8                                                            
+ 39AR  L 3892      8                                            0.30            
+ 39AR  L 4177      8                                                            
+ 39AR  L 4257      8                                                            
+ 39AR  L 4476      8                                                            
+ 39AR  L 4506      8                                                            
+ 39AR  L 4815      8                                                            
+ 39AR  L 4914      8                                                            
+ 39AR  L 5006      8                                                            
+ 39AR  L 5169      8                                                            
+ 39AR  L 5203      8                                                            
+ 39AR  L 5321      8                                                            
+ 39AR  L 5385      8                                                            
+ 39AR  L 5417      8                                            0.05            
+ 39AR  L 5527      8                                                            
+ 39AR  L 5605      8                                                            
+                                                                                
+ 39AR    40AR(POL D,T) E=14.83 MEV     1975SE13                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                      1.3             
+ 39AR  L 1267.207  8                                            0.14            
+ 39AR  L 1517.540  6                                            2.0             
+ 39AR  L 2358.282  11                                           0.85            
+ 39AR  L 2631.56   15                                           0.04            
+ 39AR  L 3265.6    3                                            0.46            
+ 39AR  L 3562.6    4                                            0.02            
+ 39AR  L 3890      5                                            0.28           ?
+ 39AR  L 4255      4                                            0.39           ?
+ 39AR  L 4473      5                                            0.25           ?
+                                                                                
+ 39AR    41K(D,A) E=7.5 MEV            1967GR28                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR  L 0                                                                      
+ 39AR  L 2952      8                                                            
+ 39AR  L 3049      8                                                            
+ 39AR  L 3155      8                                                            
+ 39AR  L 3276      8                                                            
+ 39AR  L 3358      8                                                            
+ 39AR  L 3382      8                                                            
+ 39AR  L 3450      8                                                            
+ 39AR  L 3524      8                                                            
+ 39AR  L 3557      8                                                            
+ 39AR  L 3619      8                                                            
+ 39AR  L 3682      8                                                            
+ 39AR  L 3740      8                                                            
+ 39AR  L 3820      8                                                            
+ 39AR  L 3885      8                                                            
+ 39AR  L 3958      8                                                            
+ 39AR  L 4175      8                                                            
+ 39AR  L 4252      8                                                            
+ 39AR  L 4332      8                                                            
+ 39AR  L 4398      8                                                            
+ 39AR  L 4466      8                                                            
+ 39AR  L 4572      8                                                            
+ 39AR  L 4638      8                                                            
+ 39AR  L 4710      8                                                            
+ 39AR  L 4813      8                                                            
+ 39AR  L 4904      8                                                            
+ 39AR  L 4987      8                                                            
+                                                                                
+ 39AR    (HI,XNG)                      1976WA03                  98NP     200103
+ 39AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39AR2 H CUT=1-Jan-1999$                                                        
+ 39AR C  24MG(18O,N2PG)(N,AG),27AL(18O,NPAG) E=20-60 MEV                        
+ 39AR  L 0                                                                      
+ 39AR  L 2651.1    3                   0.7 PS    2                              
+ 39AR  L 3992.1    3                   0.8 PS    2                              
+ 39AR  L 4543.1    3                   1.1 PS    2                              
+ 39AR  L 5535.5    5                   0.7 PS    LT                             
+                                                                                
+ 39K     ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   XA39AR B- DECAY                                                          
+ 39K   XB39CA EC DECAY                                                          
+ 39K   XC40SC ECP DECAY                                                         
+ 39K   XD(HI,XNG)                                                               
+ 39K   XE36AR(A,PG)                                                             
+ 39K   XF38AR(P,G)                                                              
+ 39K   XG39K(G,G')                                                              
+ 39K   XH39K(P,P'G)                                                             
+ 39K   XI39K(N,N'G): E=FAST                                                     
+ 39K   XJ41K(P,T) E=40 MEV                                                      
+ 39K   XK38AR(D,N) E=5.6 MEV                                                    
+ 39K   XL38AR(3HE,D) E=24 MEV                                                   
+ 39K   XM40CA(D,3HE)                                                            
+ 39K   XN39K(E,E') E=60 MEV                                                     
+ 39K   XO39K(D,D') E=12.8 MEV                                                   
+ 39K   XP39K(A,A') E=31 MEV                                                     
+ 39K  PN                                                                     6  
+ 39K   Q -6530.6   18 13076.5 7 6381.0 4 -7218.2 3     1995AU04                 
+ 39K   L 0            3/2+             STABLE                                   
+ 39K X L XREF=ABCDEFGHIJKLMNOP                                                  
+ 39K 2 L MOMM1=+0.39146616 33$ MOME2=+0.049 4                                   
+ 39K  CL MOMM1$From 1997StZR                                                    
+ 39K  CL MOME2$From 1989Ra17                                                    
+ 39K   L 2522.5     2 1/2+             57 FS     6                              
+ 39K X L XREF=BDEFGHIJKLMNOP                                                    
+ 39K   G     2522.4   100       M1+E2    0.84    2                              
+ 39K B G BM1W=0.0141 16$BE2W=5.1 6                                              
+ 39K   L 2814.3     2 7/2-             47 PS     2                              
+ 39K X L XREF=DEFGJKLMNOP                                                       
+ 39K 2 L MOMM1=4.03 42                                                          
+ 39K   G      291.8   6      LT                                                 
+ 39K   G     2814.2   100       M2+E3    +0.15   2                              
+ 39K B G BM2W=0.318 14$BE3W=4.5 12                                              
+ 39K   L 3019.2     2 3/2-             14 FS     2                              
+ 39K X L XREF=DEFGHJKLMNOP                                                      
+ 39K   G      496.7   6      LT                                                 
+ 39K   G     3019.1   100       E1(+M2)  +0.02   4                              
+ 39K B G BE1W=0.00153 22                                                        
+ 39K   L 3597.5     2 9/2-             38 PS     2                              
+ 39K X L XREF=DEJNOP                                                            
+ 39K 2 L MOMM1=2.43 23                                                          
+ 39K   G      783.2   85      4 M1+E2    +0.59   2                              
+ 39K B G BM1W=0.00040 4$BE2W=0.75 7                                             
+ 39K   G     1075.0   8      LT                                                 
+ 39K   G     3597.3   100     4 E3(+M4)  +0.11   13                             
+ 39K B G BE3W=24.5 14                                                           
+ 39K   L 3883.1     4 5/2-             7.1 FS    10                             
+ 39K X L XREF=DEFGHIJMOP                                                        
+ 39K   G      285.6   2      LT                                                 
+ 39K   G      863.9   2      LT                                                 
+ 39K   G     1068.8   2      LT                                                 
+ 39K   G     1360.6   2      LT                                                 
+ 39K   G     3882.9   100       E1(+M2)  -0.06   7                              
+ 39K B G BE1W=0.00142 20                                                        
+ 39K   L 3938.8     3 3/2+             50 FS     20                             
+ 39K X L XREF=EFGHJO                                                            
+ 39K   G     1416.3   8.9    13 M1+E2    +0.61   12                             
+ 39K B G BM1W=0.009 4$BE2W=6 3                                                  
+ 39K   G     3938.6   100.0  13 M1+E2    -1.2    +6-15                          
+ 39K   L 3944.3     2 11/2-            9.0 PS    10                             
+ 39K X L XREF=DEHJOP                                                            
+ 39K   G      346.8   58.7   16 M1(+E2)  -0.003  8                              
+ 39K B G BM1W=0.0217 25                                                         
+ 39K   G     1130.0   100.0  16 E2(+M3)  -0.02   2                              
+ 39K B G BE2W=2.7 3                                                             
+ 39K   L 4082.3     4 3/2-             24 FS     4                              
+ 39K X L XREF=EFGHILNO                                                          
+ 39K   G     1063.1   18      3 M1+E2    +0.16   13                             
+ 39K B G BM1W=0.090 22                                                          
+ 39K   G     1559.8   31      5 E1(+M2)  -0.02   6                              
+ 39K B G BE1W=0.0013 4                                                          
+ 39K   G     4082.1   100     5 E1(+M2)  -0.01   2                              
+ 39K B G BE1W=0.00024 5                                                         
+ 39K   L 4095.3     3 1/2+             63 FS     9                              
+ 39K X L XREF=EHIMNO                                                            
+ 39K   G     1076.1   18.2   13 [E1]                                            
+ 39K B G BE1W=0.00115 19                                                        
+ 39K   G     1572.8   100.0  13 M1                                              
+ 39K B G BM1W=0.076 11                                                          
+ 39K   L 4126.0     3 7/2-             45 FS     9                              
+ 39K X L XREF=EHIJNOP                                                           
+ 39K   G     1311.7   100       M1+E2    -0.11   1                              
+ 39K B G BM1W=0.21 5$BE2W=4.9 14                                                
+ 39K   L 4475.1     5 (1/2,3/2)-       210 FS    45                             
+ 39K X L XREF=EHIL                                                              
+ 39K   G     1455.9   34     11                                                 
+ 39K   G     1952.5   100    11 [E1]                                            
+ 39K B G BE1W=0.00018 4                                                         
+ 39K   G     4474.8   79     11                                                 
+ 39K   L 4514.3     7 5/2+             22 FS     4                              
+ 39K X L XREF=EFGHMP                                                            
+ 39K   G     4514.0   100       M1+E2    -1.0    2                              
+ 39K B G BM1W=0.0054 15$BE2W=0.87 24                                            
+ 39K   L 4520.2     3 9/2-             105 FS    35                             
+ 39K X L XREF=EHIJP                                                             
+ 39K   G      394.2   2.3     6 M1(+E2)  +0.04   4                              
+ 39K B G BM1W=0.07 3                                                            
+ 39K   G      575.9   10.4    8 M1(+E2)  +0.05   5                              
+ 39K B G BM1W=0.10 4                                                            
+ 39K   G      922.7   100     1 M1(+E2)  +0.01   3                              
+ 39K B G BM1W=0.24 8                                                            
+ 39K   L 4678.6     3 7/2-             95 FS     20                             
+ 39K X L XREF=EHJM                                                              
+ 39K   G      552.6   8.1    10 M1(+E2)  -0.1    2                              
+ 39K B G BM1W=0.10 3                                                            
+ 39K   G     1864.3   100.0  10 M1+E2    -0.42   4                              
+ 39K B G BM1W=0.028 6$BE2W=4.7 13                                               
+ 39K   L 4737.5     5 (5/2,7/2,9/2)-   80 FS     35                             
+ 39K X L XREF=E(*)G(*)J(*)P(*)                                                  
+ 39K   G     1923.1   100                                                       
+ 39K   L 4737.9    19 5/2+             22 FS     4                              
+ 39K X L XREF=E(*)G(*)HJ(*)P(*)                                                 
+ 39K   G     4737.6   100       (M1+)E2  -50     LT                             
+ 39K B G BE2W=1.37 25                                                           
+ 39K   L 4930.1     4 3/2+             40 FS     20                             
+ 39K X L XREF=EHJ                                                               
+ 39K   G     2407.5   32      3 M1+E2    +0.6    GT                             
+ 39K   G     4929.8   100     3 M1+E2    -1.3    6                              
+ 39K   L 5009.1     3 7/2-             255 FS    40                             
+ 39K X L XREF=EH                                                                
+ 39K   G      883.1   100     7 M1(+E2)  -0.04   4                              
+ 39K B G BM1W=0.096 16                                                          
+ 39K   G     1411.6   30      7                                                 
+ 39K   L 5010.6     8 (3/2,5/2-,7/2-)  35 FS     9                              
+ 39K X L XREF=EL                                                                
+ 39K   G     1127.5   100     8                                                 
+ 39K   G     1991.3   56      8                                                 
+ 39K   L 5163.9     3 9/2-             55 FS     9                              
+ 39K X L XREF=EHP                                                               
+ 39K   G      643.7   38.7   18 M1(+E2)  -0.02   5                              
+ 39K B G BM1W=0.32 6                                                            
+ 39K   G     1037.9   42.1   22 M1+E2    -0.03   2                              
+ 39K B G BM1W=0.083 15                                                          
+ 39K   G     1219.6   100     3 M1(+E2)  -0.01   1                              
+ 39K B G BM1W=0.122 20                                                          
+ 39K   L 5165.5     5 (5/2,7/2,9/2)-   190 FS    10                             
+ 39K X L XREF=EJP                                                               
+ 39K   G     2351.1   100                                                       
+ 39K   L 5173.4     8                  15 FS     6                              
+ 39K X L XREF=EH                                                                
+ 39K   G     5173.0   100                                                       
+ 39K   L 5262.7     7 5/2+             1.3 FS    2                              
+ 39K X L XREF=EFGHJMP                                                           
+ 39K   G     5262.3   100       M1+E2    -0.7    3                              
+ 39K B G BM1W=0.08 3                                                            
+ 39K   L 5318.2     9 3/2+             1.4 FS    2                              
+ 39K X L XREF=EFGHJP                                                            
+ 39K   G     5317.8   100                                                       
+ 39K   L 5354.0     2 11/2-            95 FS     30                             
+ 39K X L XREF=DEHJ                                                              
+ 39K   G     1409.7   100       M1(+E2)  +0.03   7                              
+ 39K B G BM1W=0.08 3                                                            
+ 39K   L 5501.9     3 7/2-             100 FS    70                             
+ 39K X L XREF=EHJMP                                                             
+ 39K   G      823.3   100     4 M1(+E2)  -0.02   6                              
+ 39K   G      981.7   14      4                                                 
+ 39K   G     1904.3   65      4 M1+E2    -0.26   6                              
+ 39K   G     2687.5   24      6                                                 
+ 39K   L 5597.9    13 5/2+             2.0 FS    2                              
+ 39K X L XREF=EGHJM                                                             
+ 39K   G     1471.9   3      LT                                                 
+ 39K   G     2783.5   5      LT                                                 
+ 39K   G     5597.5   100       M1+E2    -0.2    LT                             
+ 39K  CG MR$other limit: GT -1.9.                                               
+ 39K   L 5643.4     4 7/2-             75 FS     40                             
+ 39K X L XREF=EHL                                                               
+ 39K   G      905.9   33     13                                                 
+ 39K F G FL=4737.5                                                              
+ 39K   G      964.8   100    13 M1(+E2)  +0.12   13                             
+ 39K   L 5711.5    19 3/2+             14 FS     LT                             
+ 39K X L XREF=EHP                                                               
+ 39K   G     5711.0   100                                                       
+ 39K   L 5718.3     2 13/2-            185 FS    25                             
+ 39K X L XREF=DEJP                                                              
+ 39K   G      364.3   1.6     2 [M1]                                            
+ 39K B G BM1W=0.039 8                                                           
+ 39K   G     1774.0   100.0   2                                                 
+ 39K   L 5788.3     8 (5/2,7/2)+                                                
+ 39K X L XREF=EGHJ                                                              
+ 39K  CL           T=(2J+1)(0.9 2) fs                                           
+ 39K   G     5787.8   100                                                       
+ 39K   L 5801.6     6 7/2-             14 FS     7                              
+ 39K X L XREF=EHJ                                                               
+ 39K   G      637.7   83      7 [M1]                                            
+ 39K F G FL=5163.9                                                              
+ 39K   G     1281.4   90      7 [M1]                                            
+ 39K   G     1675.6   60     13                                                 
+ 39K   G     2987.2   100     7                                                 
+ 39K   L 5826.3     7 (1/2,3/2)-       14 FS     LT                             
+ 39K X L XREF=FHLM                                                              
+ 39K   G     5825.8   100       [E1]                                            
+ 39K   L 5891       2 7/2-                                                      
+ 39K X L XREF=HJLMP                                                             
+ 39K   G        727   4       3                                                 
+ 39K F G FL=5163.9                                                              
+ 39K 3 G FL=5163.9                                                              
+ 39K   G       1371   20      7                                                 
+ 39K F G FL=4520.2                                                              
+ 39K   G       1765   17      7                                                 
+ 39K   G       3077   100    10                                                 
+ 39K   L 5937.9    11 5/2+             2.6 FS    3                              
+ 39K X L XREF=EGHJM                                                             
+ 39K   G     5937.4   100       M1+E2    -0.6    2                              
+ 39K B G BM1W=0.030 7                                                           
+ 39K   L 6005.6     4 11/2-                                                     
+ 39K X L XREF=E                                                                 
+ 39K   G     2061.2   100       M1(+E2)  +0.02   4                              
+ 39K   L 6042       3 (1/2 TO 7/2+)    35 FS     15                             
+ 39K X L XREF=EH                                                                
+ 39K   G       6041   100                                                       
+ 39K   L 6093.0     7 (5/2,7/2)-       14 FS     LT                             
+ 39K X L XREF=EHJ                                                               
+ 39K   G     3278.6   100                                                       
+ 39K   L 6110.5    10 (1/2,3/2)-       75 FS     30                             
+ 39K X L XREF=HL                                                                
+ 39K   G     3587.8   100     6 [E1]                                            
+ 39K B G BE1W=0.00013 6                                                         
+ 39K   G     6110.0   28      6                                                 
+ 39K   L 6186       2 (1/2+ TO 7/2+)                                            
+ 39K X L XREF=H                                                                 
+ 39K   G        923   100     8                                                 
+ 39K   G       6185   64      8                                                 
+ 39K   L 6192       2 (7/2- TO 13/2-)                                           
+ 39K X L XREF=H                                                                 
+ 39K   G       1672   100     6                                                 
+ 39K F G FL=4520.2                                                              
+ 39K   G       2248   27      6                                                 
+ 39K F G FL=3944.3                                                              
+ 39K   L 6246       2 1/2+                                                      
+ 39K X L XREF=FHM                                                               
+ 39K   G       6245   100                                                       
+ 39K   L 6246.8    16 (5/2,7/2,9/2)    20 FS     15                             
+ 39K X L XREF=E                                                                 
+ 39K   G     1568.2   54      8                                                 
+ 39K   G     3432.3   100     8                                                 
+ 39K   L 6331.0     8 3/2+             0.27 FS   2                              
+ 39K X L XREF=EGHLM                                                             
+ 39K   G     6330.4   100                                                       
+ 39K   L 6356       2 5/2+                                                      
+ 39K X L XREF=H                                                                 
+ 39K   G       2473                                                             
+ 39K   G       6355                                                             
+ 39K   L 6396       2                                                           
+ 39K X L XREF=H                                                                 
+ 39K   G       2270                                                             
+ 39K   G       3582                                                             
+ 39K   L 6410       2 (3/2 TO 7/2+)                                             
+ 39K X L XREF=EFG                                                               
+ 39K  CL           T=(2J+1)(0.35 8) fs                                          
+ 39K   G       1896   8       4                                                 
+ 39K   G       6409   100     4                                                 
+ 39K   L 6434.2     3 13/2+            130 FS    25                             
+ 39K X L XREF=DE                                                                
+ 39K   G     2489.8   100       [E1]                                            
+ 39K B G BE1W=0.00029 6                                                         
+ 39K   L 6460       3 (1/2,3/2,5/2)+                                            
+ 39K X L XREF=EGH                                                               
+ 39K  CL           T=(2J+1)(0.9 2) fs                                           
+ 39K   G        748                                                             
+ 39K F G FL=5711.5                                                              
+ 39K   G       6459                                                             
+ 39K   L 6475.1     2 15/2+            8.2 PS    3                              
+ 39K X L XREF=DE                                                                
+ 39K   G      756.8   100       E1(+M2)  +0.002  15                             
+ 39K B G BE1W=0.000165 6                                                        
+ 39K   L 6501       2 (3/2,5/2)+                                                
+ 39K X L XREF=EGH                                                               
+ 39K  CL           T=(2J+1)(1.0 3) fs                                           
+ 39K   G       2618                                                             
+ 39K   G       6500                                                             
+ 39K   L 6528       2 (1/2 TO 7/2+)                                             
+ 39K X L XREF=EGH                                                               
+ 39K  CL           T=(2J+1)(0.42 8) fs                                          
+ 39K   G       6527   100                                                       
+ 39K   L 6546       2 7/2-             14 FS     LT                             
+ 39K X L XREF=EHL                                                               
+ 39K 2 L ISPIN=3/2                                                              
+ 39K   G       3732   100                                                       
+ 39K   L 6550       3                                                          ?
+ 39K X L XREF=G                                                                 
+ 39K   L 6653       2 (3/2,5/2)+       25 FS     15                             
+ 39K X L XREF=EHM                                                               
+ 39K   G       2178                                                             
+ 39K   G       6652                                                             
+ 39K   L 6686       2                  35 FS     LT                             
+ 39K X L XREF=E                                                                 
+ 39K   G       6685                                                             
+ 39K   L 6740       2 (3/2,5/2)+                                                
+ 39K X L XREF=EGHM                                                              
+ 39K  CL           T=(2J+1)(0.60 12) fs                                         
+ 39K   G       1567                                                             
+ 39K   G       2002                                                             
+ 39K F G FL=4737.5                                                              
+ 39K 3 G FL=4737.9                                                              
+ 39K   G       2857                                                             
+ 39K   G       6739                                                             
+ 39K   L 6818       3 (3/2,5/2)+                                                
+ 39K X L XREF=GM                                                                
+ 39K  CL           T=(2J+1)(0.9 2) fs                                           
+ 39K   G       6817                                                             
+ 39K   L 6828       2                  50 FS     LT                             
+ 39K X L XREF=EH                                                                
+ 39K   G       1898                                                             
+ 39K   G       6827                                                             
+ 39K   L 6916       2                                                           
+ 39K X L XREF=GH                                                                
+ 39K  CL           T=(2J+1)(0.35 10) fs                                         
+ 39K   G       6915   100                                                       
+ 39K   L 6943       2 (3/2,5/2)+                                                
+ 39K X L XREF=HM                                                                
+ 39K   G       6942   100                                                       
+ 39K   L 7021       2 (3/2,5/2)+                                                
+ 39K X L XREF=HM                                                                
+ 39K   G       7020   100                                                       
+ 39K   L 7051       2 (3/2,5/2)-                                                
+ 39K X L XREF=H                                                                 
+ 39K   G       4236                                                             
+ 39K   G       7050                                                             
+ 39K   L 7092.1     5 (9/2,13/2+)      60 FS     20                             
+ 39K X L XREF=E                                                                 
+ 39K   G     3147.7   100                                                       
+ 39K   L 7141.7     2 15/2-            290 FS    60                             
+ 39K X L XREF=DEJ                                                               
+ 39K   G     1423.4   10.0   25                                                 
+ 39K   G     1787.7   57      3 [E2]                                            
+ 39K B G BE2W=4.6 10                                                            
+ 39K   G     3197.3   100     3 [E2]                                            
+ 39K B G BE2W=0.45 10                                                           
+ 39K   L 7170       2                                                           
+ 39K X L XREF=H                                                                 
+ 39K   G       7169   100                                                       
+ 39K   L 7200       2                                                           
+ 39K X L XREF=H                                                                 
+ 39K   G       4385                                                             
+ 39K   G       7199                                                             
+ 39K   L 7260       2                                                           
+ 39K X L XREF=H                                                                 
+ 39K   G       4445                                                             
+ 39K   G       7259                                                             
+ 39K   L 7568.6     2                  245 FS    50                             
+ 39K X L XREF=E                                                                 
+ 39K   G     1093.5                                                             
+ 39K   G     1850.3                                                             
+ 39K   L 7588       2                  210 FS    LT                             
+ 39K X L XREF=E                                                                 
+ 39K   G       1113   100                                                       
+ 39K   L 7631       3                                                          ?
+ 39K X L XREF=G                                                                 
+ 39K   L 7739.1     5 3/2-             1.1 KEV   2                              
+ 39K X L XREF=F                                                                 
+ 39K 2 L ISPIN=3/2                                                              
+ 39K   L 7776.4     2 17/2+            1.3 PS    5                              
+ 39K X L XREF=DE                                                                
+ 39K   G     1301.3   52     12 M1+E2    -0.9    3                              
+ 39K   G     1342.2   100    12 [E2]                                            
+ 39K B G BE2W=8 4                                                               
+ 39K   L 7867       2                                                           
+ 39K X L XREF=E                                                                 
+ 39K   G       1392   100                                                       
+ 39K   L 7978       3                                                          ?
+ 39K X L XREF=G                                                                 
+ 39K   L 8028.4     2 19/2-            13.9 PS   10                             
+ 39K X L XREF=DE                                                                
+ 39K M L MOMM1=+3.33 29                                                         
+ 39K   G      252.0   12.4   11 [E1]                                            
+ 39K B G BE1W=0.00029 4                                                         
+ 39K   G      886.7   100.0  11 [E2]                                            
+ 39K B G BE2W=8.4 7                                                             
+ 39K   L 8253       2                                                           
+ 39K X L XREF=G                                                                 
+ 39K  CL           T=(2J+1)(0.12 3) fs                                          
+ 39K   G       8252                                                             
+ 39K   L 8369.9     7                  35 FS     18                             
+ 39K X L XREF=E                                                                 
+ 39K   G     1894.8   100                                                       
+ 39K   L 8390       2                                                           
+ 39K X L XREF=G                                                                 
+ 39K  CL           T=(2J+1)(0.41 10) fs                                         
+ 39K   G       8389                                                             
+ 39K   L 9909.6     9 (21/2+)          1.4 PS    LT                             
+ 39K X L XREF=DF                                                                
+ 39K   G     1881.2   100    17                                                 
+ 39K   G     2133.1   67     17                                                 
+                                                                                
+ 39K     39AR B- DECAY                 1990EN08                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   H TYP=FUL$AUT=P. M. ENDT$CIT=NP A521,1 (1990)$CUT=1-Jun-1990$            
+ 39AR  P 0            7/2-             269 Y     3              565        5    
+ 39K   N                       1.0       1.0                                    
+ 39K   L 0            3/2+             STABLE                                   
+ 39K   B              100                   10.10 2                          1U 
+ 39K S B EAV=  218.8 20                                                         
+                                                                                
+ 39K     39CA EC DECAY                                           98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39CA  P 0            3/2+             859.6 MS  14             6530.6    18    
+ 39K   N  1.0                  1.0       1.0                                    
+ 39K  PN                                                                     4  
+ 39K   L 0            3/2+             STABLE                                   
+ 39K   E                 100 AP    0.08AP    3.60 2              100      AP    
+ 39K S E EAV=  2561.4 9$CK= 0.0006900 4                                         
+ 39K   L 2522.5     2 1/2+                                                      
+ 39K   E               0.0023 6 1.1E-5  3    7.06 11             0.0023    6    
+ 39K S E EAV=  1337.8 9$CK=  0.004256 4$CL=  0.0004179 4                        
+ 39K   G     2522.4   0.0023  6 M1+E2    0.84    2                              
+ 39K  CG RI$from decay scheme.                                                  
+                                                                                
+ 39K     40SC ECP DECAY                1982HO09                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   N                       0.0044  7               0.0044  7                
+ 39K  CN           There is a 6% to 7% discrepancy between the proton           
+ 39K 2CN branching ratio reported in 1982Ho09 and the integrated                
+ 39K 3CN absolute proton intensity deduced from the sum of I(proton),           
+ 39K 4CN as measured relative to RI(1876.8G) in 40CA.                           
+ 40SC  P 0           4-                182.3 MS  7              5990      4     
+ 39K   L 0           3/2+              STABLE                                   
+ 39K   DP1006      3 17.4    27 9362.54                                         
+ 39K   DP1060      8 10.6    18 9418.8                                          
+ 39K   DP1071      6 13.3    23 9429.11                                         
+ 39K   DP1095      3 26.5    41 9453.95                                         
+ 39K   DP1241      3 7.7     12 9603.0                                          
+ 39K   DP1445      4 2.1      4 9811.1                                          
+ 39K   DP1463      8 0.63    17 9829.54                                         
+ 39K  CDP          Intensity pertains to 9835.1 intermediate state,             
+ 39K 2CDPin addition to 9829.5 intermediate state.                              
+ 39K   DP1552      3 1.2      2 9921.4                                          
+ 39K   DP1609      5 0.22    12 9977.20                                         
+ 39K   DP1678      4 1.0      2 10049.4                                         
+ 39K   DP1752      4 0.31    10 10130.7                                         
+ 39K   DP1835      4 3.4      5 10210.6                                         
+ 39K   DP1953      4 0.11     5 10332.6                                         
+ 39K   DP1986      8 0.072    5 10361.5                                         
+ 39K   DP2065      4 0.67    12 10443.9                                         
+ 39K   DP2089      4 2.27    34 10470.0                                         
+ 39K   DP2121      4 3.0      5 10503.1                                         
+ 39K   DP2197      5 0.41    10 10583                                           
+ 39K   DP2211      10 0.084   5 10597                                           
+ 39K   DP2305      5 0.18     1 10699.5                                         
+ 39K   DP2365      8 0.22     1 10753.8                                         
+ 39K   DP2386      5 3.1      5 10776.3                                         
+ 39K   DP2423      9 0.20     1 10813.7                                         
+ 39K   DP2457      5 0.92     5 10848.5                                         
+ 39K   DP2516      5 0.084    5 10910.0                                         
+ 39K   DP2562      8 0.48    10 10956.0                                         
+ 39K   DP2578      7 0.48    10 10976.3                                         
+ 39K   DP2641      7 0.17     1 11038                                           
+ 39K   DP2716      6 0.27     7 11117.1                                         
+ 39K   DP2743      6 0.55    10 11143                                           
+ 39K   DP2816      5 1.64    27 11217                                           
+ 39K   DP2912      5 0.12     1 11311                                           
+ 39K   DP3012      7 0.067    5 11417                                           
+ 39K   DP3045      9 0.20     1 11448                                           
+ 39K  CDP          Intensity pertains to 11456 intermediate state,              
+ 39K 2CDPin addition to 11448 intermediate state.                               
+ 39K   DP3205      10 0.058   3 11617                                           
+ 39K   DP3308      10 0.18    1 11726                                           
+ 39K   DP3376      10 0.063   5 11792                                           
+ 39K   DP3584      10 0.024   3 12000                                           
+ 39K   DP3613      10 0.058   3 12035                                           
+ 39K   DP3649      10 0.029   3 12066                                           
+                                                                                
+ 39K     40SC ECP DECAY (182.3 MS):A40 1982HO09                           200209
+ 39K   H TYP=FUL$AUT=JOHN A. CAMERON, BALRAJ SINGH$CUT=26-SEP-2002$CIT=ENSDF$   
+ 39K  C  1982HO09: MEASURED EP, IP, EA, IA, T1/2                                
+ 39K  C  OTHERS:                                                                
+ 39K  C  1974SE11 (ALSO 1973SEYM): MEASURED EP, IP, T1/2                        
+ 39K  C  1969VE04: MEASURED EP, IP, T1/2                                        
+ 40SC  P 0           4-                182.3 MS  7              5991.5    41    
+ 39K   N                       0.0044  7               0.0044  7                
+ 39K  cN BR$ There is a 6% to 7% discrepancy between the proton                 
+ 39K 2cN branching ratio reported in 1982Ho09 and the integrated                
+ 39K 3cN absolute proton intensity deduced from the sum of I(proton),           
+ 39K 4cN as measured relative to I|g(1876.8|g) in {+40}Ca.                      
+ 39K   L 0           3/2+                                                       
+ 39K   DP1006      3 17      3  9363                                            
+ 39K   DP1060      8 10.6    18 9419                                            
+ 39K   DP1071      6 13.3    23 9429                                            
+ 39K   DP1095      3 27      4  9454                                            
+ 39K   DP1241      3 7.7     12 9603                                            
+ 39K   DP1445      4 2.1      4 9811                                            
+ 39K   DP1463      8 0.63    17 9830                                            
+ 39K  cDP          Intensity pertains to 9835.1 intermediate state,             
+ 39K 2cDPin addition to 9829.5 intermediate state.                              
+ 39K   DP1552      3 1.2      2 9921                                            
+ 39K   DP1609      5 0.22    12 9977                                            
+ 39K   DP1678      4 1.0      2 10049                                           
+ 39K   DP1752      4 0.31    10 10131                                           
+ 39K   DP1835      4 3.4      5 10211                                           
+ 39K   DP1953      4 0.11     5 10333                                           
+ 39K   DP1986      8 0.072    5 10362                                           
+ 39K   DP2065      4 0.67    12 10444                                           
+ 39K   DP2089      4 2.3     3  10470                                           
+ 39K   DP2121      4 3.0      5 10503                                           
+ 39K   DP2197      5 0.41    10 10583                                           
+ 39K   DP2211      10 0.084   5 10597                                           
+ 39K   DP2305      5 0.18     1 10699                                           
+ 39K   DP2365      8 0.22     1 10754                                           
+ 39K   DP2386      5 3.1      5 10776                                           
+ 39K   DP2423      9 0.20     1 10814                                           
+ 39K   DP2457      5 0.92     5 10848                                           
+ 39K   DP2516      5 0.084    5 10910                                           
+ 39K   DP2562      8 0.48    10 10956                                           
+ 39K   DP2578      7 0.48    10 10976                                           
+ 39K   DP2641      7 0.17     1 11038                                           
+ 39K   DP2716      6 0.27     7 11117                                           
+ 39K   DP2743      6 0.55    10 11143                                           
+ 39K   DP2816      5 1.6     3  11217                                           
+ 39K   DP2912      5 0.12     1 11311                                           
+ 39K   DP3012      7 0.067    5 11417                                           
+ 39K   DP3045      9 0.20     1 11448                                           
+ 39K  cDPIP$ FOR 11456+11448                                                    
+ 39K   DP3205      10 0.058   3 11617                                           
+ 39K   DP3308      10 0.18    1 11726                                           
+ 39K   DP3376      10 0.063   5 11792                                           
+ 39K   DP3584      10 0.024   3 12000                                           
+ 39K   DP3613      10 0.058   3 12035                                           
+ 39K   DP3649      10 0.029   3 12066                                           
+                                                                                
+ 39K     36AR(A,PG)                                              98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1975NO07: 36AR(A,PG) E=8.3-10.6 MEV                                    
+ 39K  C  1981NO05: 36AR(A,PG) E=7.5-16 MEV                                      
+ 39K   L 0                                                                      
+ 39K   L 2522.6    3                   62 FS     17                             
+ 39K   L 2814.0    4                                                            
+ 39K   L 3018.8    4                   14 FS     LT                             
+ 39K   L 3597.2    3                                                            
+ 39K   L 3883.0    10                  14 FS     4                              
+ 39K   L 3938.7    4                   87 FS     17                             
+ 39K   L 3944.0    3                                                            
+ 39K   L 4081.8    3                   14 FS     17                             
+ 39K   L 4095.4    3                   80 FS     16                             
+ 39K   L 4126.2    4                   59 FS     10                             
+ 39K   L 4474.0    14                                                           
+ 39K   L 4514.0    14                  17 FS     6                              
+ 39K   L 4520.2    3                   200 FS    30                             
+ 39K   L 4678.4    3                   110 FS    20                             
+ 39K   L 4737.5    5                   80 FS     35                             
+ 39K   L 4737.9    19                  21 FS     5                              
+ 39K   L 4930.2    4                   21 FS     8                              
+ 39K   L 5009.3    4                   240 FS    40                             
+ 39K   L 5011.0    5                   35 FS     8                              
+ 39K   L 5164.0    3                   55 FS     9                              
+ 39K   L 5165.5    5                   190 FS    50                             
+ 39K   L 5173.7    13                  14 FS     LT                             
+ 39K   L 5263.8    13                  14 FS     LT                             
+ 39K   L 5319.2    13                  14 FS     LT                             
+ 39K   L 5353.6    7                   60 FS     40                             
+ 39K   L 5502.0    3                   35 FS     20                             
+ 39K   L 5599.8    13                  14 FS     7                              
+ 39K   L 5643.6    5                   75 FS     40                             
+ 39K   L 5715.3    20                  14 FS     LT                             
+ 39K   L 5718.2    4                   190 FS    30                             
+ 39K   L 5788.4    20                  35 FS     15                             
+ 39K   L 5801.3    3                   14 FS     7                              
+ 39K   L 5938.8    24                  25 FS     LT                             
+ 39K   L 6005.6    4                                                            
+ 39K   L 6053.2    34                  24 FS     14                             
+ 39K   L 6093.0    7                   14 FS     LT                             
+ 39K   L 6248.2    7                   35 FS     LT                             
+ 39K   L 6331      2                   24 FS     10                             
+ 39K   L 6411      2                   14 FS     LT                             
+ 39K   L 6433.4    5                   110 FS    25                             
+ 39K   L 6457      2                   14 FS     LT                             
+ 39K   L 6474.8    6                                                            
+ 39K   L 6502      2                   60 FS     20                             
+ 39K   L 6531      2                   90 FS     60                             
+ 39K   L 6546      2                   14 FS     LT                             
+ 39K   L 6653      2                   24 FS     14                             
+ 39K   L 6686      2                   35 FS     LT                             
+ 39K   L 6740      2                   14 FS     LT                             
+ 39K   L 6828      2                   50 FS     LT                             
+ 39K   L 7092.1    5                   60 FS     20                             
+ 39K   L 7140.9    6                   290 FS    60                             
+ 39K   L 7568.6    6                   240 FS    50                             
+ 39K   L 7588      2                   210 FS    LT                             
+ 39K   L 7776.4    2                   0.93 PS   28                             
+ 39K   L 7867      2                                                            
+ 39K   L 8027.1    5                                                            
+ 39K   L 8369.9    7                   35 FS     17                             
+                                                                                
+ 39K     38AR(P,G)                                               98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1970AN19: 38AR(P,G) E=0.918,1.393 MEV                                  
+ 39K  C  1970MA31: 38AR(P,G) E=1.25-2.35 MEV                                    
+ 39K  C  1984HA27: 38AR(P,G) E=0.7-2.4 MEV                                      
+ 39K  C  1986ZI02: 38AR(P,G) E=1.39-1.98 MEV                                    
+ 39K   L 0                                                                      
+ 39K   L 2522.7    3                   59 FS     14                             
+ 39K   L 2813.6    4                                                            
+ 39K   L 3019.3    2                   15 FS     4                              
+ 39K   L 3883      2                   6 FS      2                              
+ 39K   L 3938      2                                                            
+ 39K   L 4083.0    4                                                            
+ 39K   L 4516      3                                                            
+ 39K   L 5266      3                   4 FS      LT                             
+ 39K   L 5319      3                                                            
+ 39K   L 5827.0    10                                                           
+ 39K   L 6246      2                                                            
+ 39K   L 6410      2                                                            
+ 39K   L 7739.1    5                                                            
+ 39K   L 9909.6    9                   2 PS      LT                             
+                                                                                
+ 39K     38AR(D,N) E=5.6 MEV           1970HA37                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                      2.6             
+ 39K   L 2522.5    2                                            0.12            
+ 39K   L 2814.3    2                                            2.9             
+ 39K   L 3019.2    2                                            0.07            
+                                                                                
+ 39K     38AR(3HE,D) E=24 MEV          1974KN07                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                      3.1             
+ 39K   L 2522.5    2                                            0.20            
+ 39K   L 2814.3    2                                            4.8             
+ 39K   L 3019.2    2                                            0.09            
+ 39K   L 4082.3    4                                            1.2             
+ 39K   L 4471.5    5                                            0.18            
+ 39K   L 5010.6    8                                            0.62            
+ 39K   L 5643.4    4                                            0.67            
+ 39K   L 5826.3    7                                            1.0             
+ 39K   L 5891      2                                            0.44            
+ 39K   L 6110.5    10                                           0.40            
+ 39K   L 6331.0    8                                            0.50            
+ 39K   L 6546      2                                            5.9             
+                                                                                
+ 39K     39K(G,G')                                               98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1969RO15: 39K(G,G') E=8.175 MEV                                        
+ 39K  C  1988MO13: 39K(G,G') E=6.6,8.5,9.4 MEV                                  
+ 39K   L 0                                                                      
+ 39K   L 2522.3    6                                                            
+ 39K   L 2813.9    4                                                            
+ 39K   L 3019.5    5                   14 FS     3                              
+ 39K   L 3884      1                   7.1 FS    10                             
+ 39K   L 3940      2                   23 FS     6                              
+ 39K   L 4084      2                   23 FS     8                              
+ 39K   L 4515      2                   28 FS     7                              
+ 39K   L 4738      3                   27 FS     14                             
+ 39K   L 5263      2                   1.3 FS    2                              
+ 39K   L 5321      2                   1.4 FS    2                              
+ 39K   L 5600      2                   2.0 FS    2                              
+ 39K   L 5791      2                   0.8 FS    2                              
+ 39K   L 5941      2                   2.6 FS    3                              
+ 39K   L 6332      2                   0.27 FS   2                              
+ 39K   L 6409      2                   0.35 FS   8                              
+ 39K   L 6458      2                   0.8 FS    2                              
+ 39K   L 6499      2                   1.0 FS    3                              
+ 39K   L 6525      2                   0.4 FS    8                              
+ 39K   L 6550      3                                                           ?
+ 39K   L 6740      3                   0.60 FS   12                             
+ 39K   L 6818      3                   0.8 FS    2                              
+ 39K   L 6915      2                   0.35 FS   10                             
+ 39K   L 7631      3                                                           ?
+ 39K   L 7978      3                                                           ?
+ 39K   L 8253      2                   0.12 FS   3                              
+ 39K   L 8390      2                   0.41 FS   10                             
+                                                                                
+ 39K     39K(E,E') E=60 MEV            1970PE03                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                                      
+ 39K   L 2522.5    2                                   E2                       
+ 39K   L 2814.3    2                                   E3                       
+ 39K   L 3019.2    2                                   E3                       
+ 39K   L 3597.5    2                                   E3                       
+ 39K   L 4082.3    4                                   (E3)                     
+ 39K   L 4095.3    3                                   (E3)                     
+ 39K   L 4126.0    3                                   (E3)                     
+                                                                                
+ 39K     39K(N,N'G): E=FAST            1984EL12                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                                      
+ 39K   L 2522.5    2                   64 FS     10                             
+ 39K   L 3883.1    4                   18 FS     7                              
+ 39K   L 4082.3    4                   53 FS     29                             
+ 39K   L 4095.3    3                   60 FS     50                             
+ 39K   L 4126.0    3                   60 FS     35                             
+ 39K   L 4475.1    5                   240 FS    40                             
+ 39K   L 4520.2    3                   76 FS     17                             
+                                                                                
+ 39K     39K(P,P'G)                                              98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1958SP88: 39K(P,P'G)                                                   
+ 39K  C  1969RO15: 39K(P,P'G) E=8.175 MEV                                       
+ 39K  C  1971TA10: 39K(P,P'G) E=6.47-6.67 MEV                                   
+ 39K  C  1974DU01: 39K(P,P'G) E=6.0,6.8,8.2 MEV                                 
+ 39K  C  1986ST02: 39K(P,P'G) E=5.675-5.925 MEV                                 
+ 39K   L 0                                                                      
+ 39K   L 2521.9    5                   52 FS     12                             
+ 39K   L 3018.6    5                   35 FS     14                             
+ 39K   L 3883.1    5                   13 FS     8                              
+ 39K   L 3938.9    5                   66 FS     19                             
+ 39K   L 3942.7    5                                                            
+ 39K   L 4082.5    5                   37 FS     14                             
+ 39K   L 4095.0    5                   350 FS    140                            
+ 39K   L 4125.8    5                   40 FS     21                             
+ 39K   L 4475.2    5                                                            
+ 39K   L 4514.1    10                                                           
+ 39K   L 4520.5    7                                                            
+ 39K   L 4679.1    5                                                            
+ 39K   L 4738.9    7                                                            
+ 39K   L 4929.4    10                                                           
+ 39K   L 5008.7    5                                                            
+ 39K   L 5009.0    10                                                           
+ 39K   L 5163.0    10                                                           
+ 39K   L 5173.2    10                                                           
+ 39K   L 5261.7    10                                                           
+ 39K   L 5316.8    10                                                           
+ 39K   L 5354.4    5                                                            
+ 39K   L 5501.3    10                                                           
+ 39K   L 5596.3    10                                                           
+ 39K   L 5644.1    5                                                            
+ 39K   L 5710.6    10                                                           
+ 39K   L 5787.6    10                                                           
+ 39K   L 5803.4    7                                                            
+ 39K   L 5825.6    10                                                           
+ 39K   L 5891      2                                                            
+ 39K   L 5936.9    10                                                           
+ 39K   L 6041.0    10                                                           
+ 39K   L 6093      2                                                            
+ 39K   L 6110.5    10                                                           
+ 39K   L 6186      2                                                            
+ 39K   L 6192      2                                                            
+ 39K   L 6244.0    10                                                           
+ 39K   L 6330.7    10                                                           
+ 39K   L 6356      2                                                            
+ 39K   L 6396      2                                                            
+ 39K   L 6465      2                                                            
+ 39K   L 6502      2                                                            
+ 39K   L 6527      2                                                            
+ 39K   L 6546      2                                                            
+ 39K   L 6653      2                                                            
+ 39K   L 6740      2                                                            
+ 39K   L 6828      2                                                            
+ 39K   L 6916      2                                                            
+ 39K   L 6943      2                                                            
+ 39K   L 7021      2                                                            
+ 39K   L 7051      2                                                            
+ 39K   L 7170      2                                                            
+ 39K   L 7200      2                                                            
+ 39K   L 7260      2                                                            
+                                                                                
+ 39K     39K(D,D') E=12.8 MEV          1972EL06                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                                      
+ 39K   L 2522.5    2                                   2                        
+ 39K   L 2814.3    2                                   3                        
+ 39K   L 3019.2    3                                   3                        
+ 39K   L 3597.5    2                                   3                        
+ 39K   L 3883.1    4                                   3                        
+ 39K   L 3938.8    3                                   5                        
+ 39K   L 3944.3    2                                   5                        
+ 39K   L 4082.3    4                                   (3)                      
+ 39K   L 4095.3    3                                   (3)                      
+ 39K   L 4126.0    3                                   3                        
+                                                                                
+ 39K     39K(A,A') E=31 MEV            1977BO12                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                                                      
+ 39K   L 2522.5    2                                   2                        
+ 39K   L 2814.3    2                                   3                        
+ 39K   L 3019.2    2                                   3                        
+ 39K   L 3597.5    2                                   3                        
+ 39K   L 3883.1    4                                   3                        
+ 39K   L 3944.3    2                                   5                        
+ 39K   L 4126.0    3                                                            
+ 39K   L 4514.3    7                                   3+5                      
+ 39K   L 4520.2    3                                   3+5                      
+ 39K   L 4737.5    5                                   2                        
+ 39K   L 4737.9    19                                  2                        
+ 39K   L 5163.9    3                                   3                        
+ 39K   L 5165.5    5                                   3                        
+ 39K   L 5262.7    7                                   2                        
+ 39K   L 5318.2    9                                   (3)                      
+ 39K   L 5501.9    3                                   3                        
+ 39K   L 5711.5    19                                  5                        
+ 39K   L 5718.3    2                                   5                        
+ 39K   L 5891      2                                                            
+                                                                                
+ 39K     40CA(D,3HE)                                             98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1967HI06: 40CA(D,3HE)                                                  
+ 39K  C  1976DO05: 40CA(D,3HE) E=52 MEV                                         
+ 39K  C  1981DE19: 40CA(D,3HE) E=76 MEV                                         
+ 39K   L 0                                                      4.4             
+ 39K   L 2522.5    2                                            3.3             
+ 39K   L 2814.3    2                                            0.64            
+ 39K   L 3019.2    2                                            0.10            
+ 39K   L 3883.4    1                                            0.04            
+ 39K   L 4095.3    3                                            0.4             
+ 39K   L 4514.3    7                                            0.02            
+ 39K   L 4678.6    3                                            0.02            
+ 39K   L 5262.7    7                                            2.8             
+ 39K   L 5501.9    3                                            0.02            
+ 39K   L 5597.9    13                                           2.0             
+ 39K   L 5826.3    7                                            0.10            
+ 39K   L 5891      2                                            0.60            
+ 39K   L 5937.9    11                                           0.02            
+ 39K   L 6246      2                                            0.02            
+ 39K   L 6331.0    8                                            3.1             
+ 39K   L 6653      2                                            0.14            
+ 39K   L 6740      2                                            0.06            
+ 39K   L 6818      3                                            0.06            
+ 39K   L 6943      2                                            0.16            
+ 39K   L 7021      2                                            0.20            
+                                                                                
+ 39K     41K(P,T) E=40 MEV             1977SEZR                  98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K   L 0                                             0                        
+ 39K   L 2522.5    2                                   2                        
+ 39K   L 2814.3    2                                   3                        
+ 39K   L 3019.2    2                                   3                        
+ 39K   L 3597.5    2                                   3                        
+ 39K   L 3883.1    4                                   3                        
+ 39K   L 3938.8    3                                   0(+2)                    
+ 39K   L 3944.3    2                                   0(+2)                    
+ 39K   L 4126.0    3                                   3                        
+ 39K   L 4520.2    3                                   5                        
+ 39K   L 4678.6    3                                   0(+2)                    
+ 39K   L 4737.9    19                                  3                        
+ 39K   L 4930.1    4                                   0                        
+ 39K   L 5165.5    5                                   5                        
+ 39K   L 5262.7    7                                   2                        
+ 39K   L 5318.2    9                                   0                        
+ 39K   L 5354.0    2                                   5                        
+ 39K   L 5501.9    3                                   0(+2)                    
+ 39K   L 5597.9    13                                  2                        
+ 39K   L 5718.3    2                                   0                        
+ 39K   L 5788.3    8                                   3+5                      
+ 39K   L 5801.6    6                                   3+5                      
+ 39K   L 5891      2                                   3                        
+ 39K   L 5937.9    11                                  3                        
+ 39K   L 6093.0    7                                   (0+2)                    
+ 39K   L 7141.7    2                                   3                        
+                                                                                
+ 39K     (HI,XNG)                                                98NP     200103
+ 39K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39K 2 H CUT=1-Jan-1999$                                                        
+ 39K  C  1974KO04: 24MG(18O,XG) E=20-61.5 MEV                                   
+ 39K  C  1975UH01: 28SI(16O,PAG), 25MG(16O,PNG) E=30-50 MEV                     
+ 39K  C  1978EG02: 28SI(16O,PAG), (16O,2PG),E=45 MEV                            
+ 39K  C  1982VAZH: 25MG(16O,NP), 28SI(16O,PA)                                   
+ 39K  C  1991AL06: 4HE(39K,39K') E=100 MEV                                      
+ 39K   L 0                                                                      
+ 39K   L 2523                          64 FS     9                              
+ 39K   L 2814.3    2                   43 PS     4                              
+ 39K   L 3019                          14 FS     3                              
+ 39K   L 3597.5    2                   35 PS     3                              
+ 39K   L 3883                          8 FS      4                              
+ 39K   L 3944.2    2                   7.9 PS    11                             
+ 39K   L 5354.0    2                                                            
+ 39K   L 5718.3    2                   2100 FS   LT                             
+ 39K   L 6434.3    2                                                            
+ 39K   L 6475.1    2                   8.2 PS    4                              
+ 39K   L 7141.7    2                                                            
+ 39K   L 7776.4    2                                                            
+ 39K   L 8028.4    2                   21 PS     14                             
+ 39K   L 9909.6    9                                                            
+                                                                                
+ 39CA    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 39CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CA2 H CUT=1-Jan-1999$                                                        
+ 39CA  XA36AR(A,NG) E=15.0,17.8 MEV                                             
+ 39CA  XB40CA(3HE,A)                                                            
+ 39CA  XC40CA(P,D),(POL P,D)                                                    
+ 39CA  XD40CA(D,T)                                                              
+ 39CA PN                                                                     6  
+ 39CA  Q -13108    24 13289   5 5763.5 19 -6653.019    1995AU04                 
+ 39CA  L 0            3/2+             859.6 MS  14                             
+ 39CAX L XREF=ABCD                                                              
+ 39CA2 L %EC+%B+=100$ MOMM1=1.02168 12                                          
+ 39CA CL T$weighted average of 860.4 MS 30 (1973Al11) and 859.4 MS 16           
+ 39CA2CL (1977Az01).                                                            
+ 39CA  L 2468.7     7 1/2+             161 FS    17                             
+ 39CAX L XREF=ABCD                                                              
+ 39CA  G     2468.6   100                                                       
+ 39CA  L 2796.9     5 7/2-             63 PS     17                             
+ 39CAX L XREF=ABCD                                                              
+ 39CA  G     2796.8   100       M2+E3    -0.13   7                              
+ 39CAB G BM2W=0.25 7                                                            
+ 39CA  L 3026       3 3/2-             21 FS     11                             
+ 39CAX L XREF=ABCD                                                              
+ 39CA  G       3026   100       E1+M2    -0.07   2                              
+ 39CA  L 3639.8     6 9/2-,(3/2-,5/2-) 17 PS     10                             
+ 39CAX L XREF=AB                                                                
+ 39CA  G      842.9   100    13                                                 
+ 39CA  G     3639.6   33     13                                                 
+ 39CA  L 3825       3                  145 FS    55                             
+ 39CAX L XREF=AB                                                                
+ 39CA  G        799                                                            ?
+ 39CA  G       3825                                                             
+ 39CA  L 3869.8     9                  2.6 PS    9                              
+ 39CAX L XREF=AB                                                                
+ 39CA  G     3869.6                                                             
+ 39CA  L 3890.4    12                  26 PS     LT                             
+ 39CAX L XREF=A                                                                 
+ 39CA  G     1093.5                                                             
+ 39CA  L 3935.5     7                  65 FS     LT                             
+ 39CAX L XREF=ABCD                                                              
+ 39CA  G     3935.3                                                             
+ 39CA  L 3952.8    14                  0.8 PS    3                              
+ 39CAX L XREF=AB                                                                
+ 39CA  G     1155.9                                                             
+ 39CA  L 4021.6     9 1/2+             0.42 PS   12                             
+ 39CAX L XREF=BCD                                                               
+ 39CA  G      995.6   25     13 [E1]                                            
+ 39CA  G     1552.9   100    13 M1                                              
+ 39CAB G BM1W=0.011 4                                                           
+ 39CA  L 4320      20                                                           
+ 39CA  L 4430      20                                                          ?
+ 39CA  L 4490      20                                                           
+ 39CA  L 4610      20                                                           
+ 39CA  L 4710      20                                                           
+ 39CA  L 4920      20                                                           
+ 39CA CL E$possible doublet.                                                    
+ 39CA  L 5070      20                                                           
+ 39CA  L 5128      20 5/2+                                                      
+ 39CAX L XREF=BCD                                                               
+ 39CA  L 5222      20 5/2+                                                      
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5316      20 7/2-                                                      
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5364      20                                                           
+ 39CA  L 5400      20                                                           
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5464      20 5/2+                                                      
+ 39CAX L XREF=CD                                                                
+ 39CA  L 5588      20 (3/2,5/2)+                                                
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5673      20 (3/2,5/2)+                                                
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5720      20                                                           
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5760      20                                                           
+ 39CA  L 5790      20 3/2-                                                      
+ 39CAX L XREF=C                                                                 
+ 39CA  L 5851      20 3/2-                                                      
+ 39CAX L XREF=C                                                                 
+ 39CA  L 6009      20                                                           
+ 39CAX L XREF=C                                                                 
+ 39CA  L 6094      20                                                           
+ 39CAX L XREF=C                                                                 
+ 39CA  L 6158      20 5/2+                                                      
+ 39CAX L XREF=CD                                                                
+ 39CA CL           See 1972Ma23 ((P,D)) and 1976Do05 ((D,T)) for 23             
+ 39CA2CL additional levels between 6.2 and 9.5 MEV.                             
+                                                                                
+ 39CA    40TI ECP DECAY (53.3 MS):A40  1998BH12,1998LI46,1990DE43         200209
+ 39CA  H TYP=FUL$AUT=JOHN A. CAMERON, BALRAJ SINGH$CUT=26-SEP-2002$CIT=ENSDF$   
+ 39CA c  {+40}Ti decays to {+39}Ca by |ep (|?100%).                             
+ 39CA C  1998BH12 (ALSO 1998LE45,1997TR11), 1998LI46 (ALSO 2001LI56,1997LI25):  
+ 39CA2C  MEASURED EP, IP, PG COIN, T1/2. 1998BH12 MEASURE PB COIN ALSO          
+ 39CA C  1990DE43: 40TI ISOTOPE IDENTIFIED AND FOUR PROTON GROUPS               
+ 39CA C  2001GI01 (ALSO 2001GI02): FOUR MOST INTENSE PROTON GROUPS REPORTED.    
+ 39CA2C  ALSO MEASURED T1/2                                                     
+ 39CA CL E,J$ FROM 1990EN08                                                     
+ 39CA CDPE,IP$ E(P)(LAB) ARE FROM 1998BH12 EXCEPT WHERE NOTED OTHERWISE. VALUES 
+ 39CA2CDP FROM 1998LI46 ARE IN GENERAL AGREEMENT BUT LESS PRECISE DUE TO POORER 
+ 39CA3CDP RESOLUTION THAN IN 1998BH12, ALTHOUGH THE SOURCE PURITY IS CLAIMED    
+ 39CA4CDP AS BETTER BY 1998LI46                                                 
+ 39CA CDPEI$ FROM 40TI EC DECAY (53.3 MS)                                       
+ 39CA CDPE(A),IP(A)$ WEIGHTED AVERAGE FROM 1998BH12, 1998LI46 AND 2001GI01      
+ 39CA CDPE(B),IP(B)$ FROM 1998LI46 ONLY                                         
+ 39CA CDPE(D)$ FROM 1998BH12 ONLY                                               
+ 39CA CDPE(E)$ THIS PROTON GROUP IS CONSIDERED AS SUSPECT BY THE EVALUATORS.    
+ 39CA2CDPWITH IP=1.4 IN 1998BH12, THIS GROUP SHOULD HAVE BEEN SEEN BY 1998LI46. 
+ 39CA3CDPIN ADDITION 1998BH12 DO NOT LIST, IN THEIR TABLE ^III, A LEVEL AT 4904 
+ 39CA4CDPIN 40SC CORRESPONDING TO THIS PROTON GROUP                             
+ 40TI  P  0          0+                   53.3 MS 15            11.14E3   16    
+ 39CA  N 1.0                   0.98    2               0.98   2                 
+ 39CA  L  0           3/2+                                                      
+ 39CA  DP1702      6  23.6   6  2285                                        A   
+ 39CA DDPE$ 1701 6 (1998BH12), 1705 10 (1998LI46), 1703 10 (2001GI01),          
+ 39CA2DDP1840 120 (1990DE43)                                                    
+ 39CA DDPIP$ 23.8 6 (1998BH12), 22.5 21 (1998LI46), 21.7 30 (2001GI01), 4 2     
+ 39CA2DDP(1990DE43)                                                             
+ 39CA  DP2160      6  29.6   7  2754                                        A   
+ 39CA DDPE$ 2160 6 (1998BH12), 2167 10 (1998LI46), 2154 9 (2001GI01),           
+ 39CA2DDP2240 120 (1990DE43)                                                    
+ 39CA DDPIP$ 29.8 7 (1998BH12), 28.5 19 (1998LI46), 27.4 36 (2001GI01), 20 4    
+ 39CA2DDP(1990DE43)                                                             
+ 39CA  DP2341      10 1.9    4  2940                                            
+ 39CA CDP$ EP=2366 40, IP=0.60 18 (1998LI46)                                    
+ 39CA  DP2542      16 0.91   21 3144                                            
+ 39CA CDPE$ 2518 46 (1998LI46), 2560 120 (1990DE43)                             
+ 39CA CDPIP$ 1.0 6 (1998LI46), 3 1 (1990DE43)                                   
+ 39CA  DP2609      60 1.1    4  3215                                        B   
+ 39CA  DP2728      16 0.58   17 3337                                            
+ 39CA CDP$ EP=2733 40, IP=1.6 11 (1998LI46)                                     
+ 39CA  DP2928      40 0.7    3  3542                                           ?
+ 39CA CDPE$AVERAGE OF 2957 47 (1998BH12) AND 2907 40 (1998LI46)                 
+ 39CA CDPIP$ FROM 1998LI46. OTHER: 0.11 11 (1998BH12) FOR AN UNCERTAIN GROUP    
+ 39CA  DP3039      8  1.73   20 3656                                            
+ 39CA CDP$ EP=3045 40, IP=1.4 8 (1998LI46)                                      
+ 39CA  DP3170      8  2.09   23 3790                                            
+ 39CA CDP$ EP=3158 27, IP=3.4 16 (1998LI46)                                     
+ 39CA  DP3242      41 0.11   11 3864                                        D  ?
+ 39CA  DP3443      21 0.43   14 4070                                            
+ 39CA  DP3487      25 0.33   14 4115                                            
+ 39CA CDP$ EP=3407 88, IP=0.6% 3 (1998LI46) PROBABLY CORRESPONDS TO             
+ 39CA2CDP3443+3487 IN 1998BH12                                                  
+ 39CA  DP3639      8  2.05   22 4271                                            
+ 39CA CDP$ EP=3632 46, IP=1.1 3 (1998LI46)                                      
+ 39CA  DP3733      7  21.8   5  4368                                        A   
+ 39CA DDPE$ 3734 7 (1998BH12), 3731 10 (1998LI46), 3736 14 (2001GI01),          
+ 39CA2DDP3840 120 (1990DE43)                                                    
+ 39CA DDPIP$ 21.7 5 (1998BH12), 22.8 19 (1998LI46), 23.8 36 (2001GI01), 16 4    
+ 39CA2DDP(1990DE43)                                                             
+ 39CA  DP3887      11 1.8    3  4526                                            
+ 39CA  DP4017      10 1.59   23 4659                                            
+ 39CA CDP$ EP=3972 100, IP=1.4% 4 (1998LI46) PROBABLY CORRESPONDS TO            
+ 39CA2CDP3887 OR 4017 IN 1998BH12                                               
+ 39CA  DP4184      18 0.72   17 4830                                            
+ 39CA CDP$ EP=4137 60, IP=1.3 5 (1998LI46)                                      
+ 39CA  DP4371      23 0.53   23 5022                                            
+ 39CA CDP$ EP=4347 74, IP=0.97 40 (1998LI46)                                    
+ 39CA  DP4433      31 0.42   20 5086                                            
+ 39CA CDP$ EP=4481 88, IP=0.73 22 (1998LI46)                                    
+ 39CA  DP4572      28 0.11   11 5228                                        D  ?
+ 39CA  DP4702      60 0.55   21 5362                                        B   
+ 39CA  DP4909      40 0.16   10 5574                                        B   
+ 39CA  DP5034      22 0.24   9  5702                                            
+ 39CA CDP$ EP=5107 60, IP=0.4 3 (1998LI46)                                      
+ 39CA  DP5336      19 0.21   7  6012                                            
+ 39CA CDP$ EP=5213 80, IP=0.30 12 (1998LI46)                                    
+ 39CA  DP5448      60 0.18   10 6127                                        B   
+ 39CA  DP5740      60 0.11   6  6426                                        B   
+ 39CA  L 2468.7     7 1/2+                                                      
+ 39CA  DP 242      80 1.3    4  3256                                        B   
+ 39CA  DP 400      60 0.7    3  3418                                        B   
+ 39CA  DP 747      36 0.49   17 3774                                            
+ 39CA CDP$ EP=759 60, IP=0.77 43 (1998LI46)                                     
+ 39CA  DP 1111     20 0.53   13 4148                                            
+ 39CA CDP$ EP=1157 60, IP=0.77 42 (1998LI46)                                    
+ 39CA  DP 1325     7  4.0    6  4367                                        A   
+ 39CA DDPE$ 1325 7 (1998BH12), 1322 25 (1998LI46), 1332 25 (2001GI01)           
+ 39CA DDPIP$ 3.6 6 (1998BH12), 4.4 8 (1998LI46), 5.8 20 (2001GI01)              
+ 39CA  DP 1608     17 0.38   18 4657                                            
+ 39CA CDP$ EP=1580 40, IP=0.40 20 (1998LI46)                                    
+ 39CA  DP 1849     14  1.4   3  4904                                        E  ?
+ 39CAF DPFLAG=D                                                                 
+ 39CA  DP 1957     21  0.86  26 5015                                            
+ 39CA  DP 2027     28   0.44 11 5087                                            
+ 39CA CDP$ EP=1992 40, IP=1.0% 4 (1998LI46) PROBABLY CORRESPONDS TO             
+ 39CA2CDP1957+2027 IN 1998BH12                                                  
+ 39CA  L 3026       3 3/2-                                                      
+ 39CA  DP 951      86 0.8    3  4540                                        B   
+                                                                                
+ 39CA    36AR(A,NG) E=15.0,17.8 MEV    1974KE09                  98NP     200103
+ 39CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CA2 H CUT=1-Jan-1999$                                                        
+ 39CA  L 0                                                                      
+ 39CA  L 2467.0    10                                                           
+ 39CA  L 2795.9    7                   62 PS     17                             
+ 39CA  L 3023.6    10                                                           
+ 39CA  L 3639.6    8                   17 PS     10                             
+ 39CA  L 3822.5    12                                                           
+ 39CA  L 3869.8    9                   4 PS      LT                             
+ 39CA  L 3890.4    12                  26 PS     LT                             
+ 39CA  L 3935.5    7                                                            
+ 39CA  L 3951.2    12                  21 PS     17                             
+                                                                                
+ 39CA    40CA(P,D),(POL P,D)                                     98NP     200103
+ 39CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CA2 H CUT=1-Jan-1999$                                                        
+ 39CA C  1968KO11: 40CA(P,D) E=33.6 MEV                                         
+ 39CA C  1972MA23: 40CA(P,D) E=40 MEV                                           
+ 39CA C  1993MA22: 40CA(POL P,D) E=65 MEV                                       
+ 39CA  L 0                                                      8.4             
+ 39CA  L 2468.7    7                                            3.8             
+ 39CA  L 2796.9    5                                            0.42            
+ 39CA  L 3026      3                                            0.01            
+ 39CA  L 3935.5    7                                            0.01            
+ 39CA  L 4021.6    9                                            0.18            
+ 39CA  L 5128      20                                           2.0             
+ 39CA  L 5222      20                                                           
+ 39CA  L 5316      20                                                           
+ 39CA  L 5400      20                                                           
+ 39CA  L 5484      20                                           0.90            
+ 39CA  L 5588      20                                                           
+ 39CA  L 5673      20                                                           
+ 39CA  L 5720      20                                                           
+ 39CA  L 5790      20                                                           
+ 39CA  L 5851      20                                                           
+ 39CA  L 6009      20                                                           
+ 39CA  L 6094      20                                                           
+ 39CA  L 6158      20                                           2.2             
+                                                                                
+ 39CA    40CA(D,T)                                               98NP     200103
+ 39CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CA2 H CUT=1-Jan-1999$                                                        
+ 39CA C  1968GA13: 40CA(D,T) E=28 MEV                                           
+ 39CA C  1976DO05: 40CA(D,T) E=52 MEV                                           
+ 39CA  L 0                                                      8.6             
+ 39CA  L 2468.7    7                                            2.9             
+ 39CA  L 2796.9    5                                            0.72            
+ 39CA  L 3026      3                                            0.04            
+ 39CA  L 3935.5    7                                            0.02            
+ 39CA  L 4021.6    9                                            0.14            
+ 39CA  L 5130      20                                           1.9             
+ 39CA  L 5490      20                                           0.92            
+ 39CA  L 6150      20                                           2.0             
+                                                                                
+ 39CA    40CA(3HE,A)                                             98NP     200103
+ 39CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39CA2 H CUT=1-Jan-1999$                                                        
+ 39CA C  1965BO15: 40CA(3HE,A)                                                  
+ 39CA C  1966HI06: 40CA(3HE,A) E=10.1 MEV                                       
+ 39CA C  1971RA35: 40CA(3HE,A) E=13.0 MEV                                       
+ 39CA C  1972RO10: 40CA(3HE,A) E=11 MEV                                         
+ 39CA C  1973BOXR: 40CA(3HE.A)                                                  
+ 39CA C  1973KE05: 40CA(3HE,A) E=8-10 MEV                                       
+ 39CA C  1974CL08: 40CA(3HE,A) E=20 MEV                                         
+ 39CA C  1975AP01: 40CA(3HE,A) E=16-27 MEV                                      
+ 39CA C  1976VE01: 40CA(3HE,A) E=18 MEV                                         
+ 39CA C  1983MA47: 40CA(3HE,A) E=13.4 MEV                                       
+ 39CA C  1988AL05: 3HE(40CA,A) E=110 MEV                                        
+ 39CA  L 0                                                      7.8             
+ 39CA  L 2467.9    10                  161 FS    17             2.5             
+ 39CA  L 2797.6    13                  12 PS     GT             1.1             
+ 39CA  L 3032      10                  21 FS     11                             
+ 39CA  L 3660      20                                                           
+ 39CA  L 3840      20                  145 FS    60                             
+ 39CA  L 3880      20                  1.7 PS    GT                             
+ 39CA  L 3935.5    7                   60 FS     LT                             
+ 39CA  L 3950      20                  0.8 PS    3              0.14            
+ 39CA  L 4020.7    17                  420 FS    125            0.18            
+ 39CA  L 5130      20                                           2.7             
+                                                                                
+ 39SC    ADOPTED LEVELS                                          98NP     200103
+ 39SC  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39SC2 H CUT=1-Jan-1999$                                                        
+ 39SC  XA40CA(14N,15C)                                                          
+ 39SC  XB39TI EC DECAY                                                          
+ 39SC  Q  15400    SY 17300  SY -602   24 -5430  30    1995AU04                 
+ 39SC  L 0            (7/2-)                                                    
+ 39SC2 L %P=100                                                                 
+ 39SCX L XREF=A                                                                 
+ 39SC  L 950       40                                                           
+ 39SCX L XREF=A                                                                 
+ 39SC  L 8820      40 (3/2+)                                                    
+                                                                                
+ 39SC    39TI EC DECAY                 1992MO15                  98NP     200103
+ 39SC  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39SC2 H CUT=1-Jan-1999$                                                        
+ 39SC  N                          1        1                                    
+ 39TI  P 0            (3/2+)               26 MS 8                 15400  SY    
+ 39SC  L 0                                                                      
+ 39SC  L 8820      40 (3/2+)                                                    
+ 39SC  E                                    3.0                    14           
+                                                                                
+ 39TI    ADOPTED LEVELS                                          98NP     200103
+ 39TI  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1998)$          
+ 39TI2 H CUT=1-Jan-1999$                                                        
+ 39TI C  39TI has not been observed; T GT 200 NS is reported in                 
+ 39TI2C  unpublished data quoted by 1990En08.                                   
+ 39TI  Q             15900   SY  530   65 -5630  SY    1995AU04,1992MO15        
+ 39TI  L 0            (3/2+)               26 MS 8                              
+ 39TI2 L %EC+%B+=100$%ECP+%EC2P=14                                              
+ 39TI CL T$from 1990DE43.                                                       
+                                                                                
