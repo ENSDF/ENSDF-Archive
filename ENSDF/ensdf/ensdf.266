@@ -1,0 +1,217 @@
+266      COMMENTS                                                01NDS    200112
+266   c  AUTH$Y. A. AKOVALI                                                     
+266   c  INST$Physics Division, Oak Ridge National Laboratory                   
+266  #c       Oak Ridge, Tennessee 37831-6371, USA                              
+266   c  ABST$Nuclear structure information for all nuclei with mass            
+266  2c  number A=266 is presented. Various decay and reaction data are         
+266  3c  evaluated and compared. Adopted data, levels, spin,parity and          
+266  4c  configuration assignments are given.                                   
+266   c  CUT$All data received prior to September 2001 have been considered in  
+266  2c  adopting the properties given in this evaluation.                      
+266   c  Acknowledgments: The evaluator thanks Eddie Browne for his thorough    
+266  2c  review of this evaluation and for his valuable comments.               
+266   C  CIT$NDS 94, 131 (2001)                                                 
+266   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+266  2c  by UT-Battelle,LLC, for the U.S. Department of Energy under            
+266  3c  contract number DE-AC05-00OR22725.                                     
+                                                                                
+266      REFERENCES                                              01NDS    200112
+266    R 1978PO09 JOUR NUKLA 23 125                                             
+266    R 1982MU15 JOUR ZPAAD 309 89                                             
+266    R 1984MU07 JOUR ZPAAD 315 145                                            
+266    R 1984OG03 JOUR RAACA 37 113                                             
+266    R 1985CW01 JOUR NUPAB 444 1                                              
+266    R 1985LO17 JOUR ZPAAD 322 695                                            
+266    R 1987MO16 JOUR NUPAB 469 1                                              
+266    R 1987SCZR REPT GSI-87-1,P15,Schadel                                     
+266    R 1988MU15 JOUR ZPAAD 330 435                                            
+266    R 1989ST20 JOUR NUPAB 504 589                                            
+266    R 1992SI13 JOUR JPGPE 18 1243                                            
+266    R 1994LA22 JOUR PRLTA 73 624                                             
+266    R 1995AU04 JOUR NUPAB 595 409                                            
+266    R 1997HO13 JOUR ZPAAD 358 125                                            
+266    R 1997HO14 JOUR ZPAAD 358 377                                            
+266    R 1997MO25 JOUR ADNDA 66 131                                             
+266    R 1998TU01 JOUR PRVCA 57 1648                                            
+266    R 1999HE11 JOUR JPGPE 25 877                                             
+266    R 2000AD15 JOUR NUPAB 678 24                                             
+266    R 2000DE09 JOUR PRVCA 61 034606                                          
+266    R 2000HO27 JOUR PACHA 72 1525                                            
+266    R 2000PA12 JOUR JPGPE 26 L65                                             
+266    R 2000WI15 JOUR PRLTA 85 2697                                            
+266    R 2001HO06 JOUR ZAANE 10 5                                               
+266    R 2001MU06 JOUR PYLBB 500 241                                            
+266    R 2001WI15 JOUR NUPAB 690 731                                            
+                                                                                
+266SG    ADOPTED LEVELS                                          01NDS    200112
+266SG  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+266SG  Q -4733     SY  7270  SY 4240   SY 8762   50    1995AU04                 
+266SG C                                                                         
+266SG T  THE NUCLEUS WAS PRODUCED BY AND ASSIGNMENTS WERE MADE FROM:            
+266SG2T       248CM(116- AND 121 MEV 22NE,4N),MASS SEPARATED,        (1994LA22) 
+266SG3T       248CM(121- AND 123-MEV 22NE,4N),CHEM SEPARATION        (1998TU01) 
+266SG4T                                                                         
+266SG C  THEORETICAL STUDIES:                                                   
+266SG C  FOR CALCULATED T1/2(SF), SEE 1985LO17, 1987MO16 and 1989ST20.          
+266SG C  FOR CALCULATED T1/2(A) AND T1/2(BETA), SEE 1997MO25.                   
+266SG C  FOR CALCULATED QA, NEUTRON- AND PROTON-BINDING ENERGIES, SEE 1997MO25. 
+266SG C  FOR CALCULATED QA, E(2+ LEVEL), AND IA(TO 2+)/IA(0+), SEE 2001MU06.    
+266SG  L 0.0         0+                21 S      +20-12                         
+266SG CL T         MEASURED BY 1998TU01. FROM EA VS T1/2(A) SYSTEMATICS,        
+266SG2CL THE AUTHORS OF 1994LA22 ESTIMATED T1/2=10-30 S.                        
+266SG2 L %A GT 18 LE 50 $ %SF GT 50 LE 82 $                                     
+266SG CL           THE ALPHA AND SF BRANCHINGS WERE DETERMINED AS               
+266SG2CL 15 LE %A LE 50 BY 1994LA22 AND 18 LE %A BY 1998TU01.                   
+266SG3CL THE AUTHORS OF 1994LA22 SET THE LOWER LIMIT BY ASSUMING THAT ALL OF    
+266SG4CL THE DETECTED FISSION ACTIVITIES WERE FROM SF DECAY OF 266SG OR FROM    
+266SG5CL ITS ALPHA DAUGHTER, 262RF, AND THE UPPER LIMIT WAS BASED ON THE        
+266SG6CL COMPARISON OF EXPERIMENTAL AND EXPECTED CROSS SECTIONS.                
+                                                                                
+266BH    ADOPTED LEVELS                                          01NDS    200112
+266BH  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+266BH  Q -2825     SY 6385   SY 1750   SY 9550   SY    1995AU04                 
+266BH C                                                                         
+266BH T  ASSIGNMENT:                                                            
+266BH2T         249BK(122-124 MEV 22NE,5N);                                     
+266BH3T         (A)(A)(A) CORRELATION: PARENT OF 262DB (8.54 MEV A) AND         
+266BH4T                                GRAND PARENT OF 258LR (2000WI15)         
+266BH4T                                                                         
+266BH C  ACTIVITIES FROM 266BH WERE SEARCHED EARLIER BY 1987SCZR FOLLOWING      
+266BH2C  254ES(16O,4N) REACTION. NO DEFINITE IDENTIFICATION COULD BE MADE FOR   
+266BH3C  SOME ALPHA ACTIVITIES DETECTED.                                        
+266BH C                                                                         
+266BH C  FOR CALCULATIONS OF FISSION BARRIER, SEE 1985CW01.                     
+266BH  L 0.0                           10 S      LT                             
+266BH2 L %A LE 100$T GT 1 S LT 10 S$                                            
+266BH CL           ONLY A DECAY WAS OBSERVED.                                   
+266BH CL T         ONE EVENT OF 9.29-MEV ALPHA WAS OBSERVED BY 2001WI15         
+266BH2CL 0.87 S AFTER A 10-SECOND COLLECTION PERIOD OF RECOILED NUCLEI FOLLOWING
+266BH3CL 249BK(22NE,XN) REACTION. BASED ON THE TRIPLE ALPHA CORRELATION         
+266BH4CL (8.54A OF 262DB WAS DETECTED 27.83 SECOND AFTER DETECTING THE 9.29A,   
+266BH5CL AND 8.74A OF 258LR WAS DETECTED 0.04 SECOND AFTER DETECTING THE 8.54A) 
+266BH6CL 2001WI15 ESTIMATED 266BH HALF-LIFE AS 1 - 10 SECONDS.                  
+266BH CL           BY ASSUMING HINDRANCE FACTORS OF 2 AND 20, THE AUTHORS OF    
+266BH2CL 2001WI15 ESTIMATED T1/2 TO BE BETWEEN 1 AND 20 SECONDS, RESPECTIVELY.  
+                                                                                
+266HS    ADOPTED LEVELS                                          01NDS    200112
+266HS  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+266HS  Q -7357     SY 8034   SY 2780   SY 10335  20    1995AU04                 
+266HS CQ            QA=10335 20 IS CALCULATED BY ASSUMING THAT THE 10180A,      
+266HS2CQ OBSERVED BY 2001HO06, IS A TRANSITION FROM 266SG GROUND STATE TO THE   
+266HS3CQ 262SG GS (SEE A COMMENT ON T1/2(GS) BELOW). QA=10210 300 WAS OBTAINED  
+266HS4CQ BY 1995AU04 FROM QA SYSTEMATICS.                                       
+266HS C                                                                         
+266HS C  ASSIGNMENT: 207PB(317-MEV 64NI,X) (2001HO06)                           
+266HS2C                                                                         
+266HS C    266HS WAS IDENTIFIED BY 2001HO06 AS THE A DECAY DAUGHTER OF          
+266HS4C    27010. 2001HO06 ASSIGNED THE 100 US (11.03-MEV ALPHA) AND 6.0 MS     
+266HS5C    (10.95-, 11.15-, 12.15-MEV ALPHA) ACTIVITIES TO 27010 GS AND         
+266HS6C    ISOMERIC STATE, RESPECTIVELY. OTHER POSSIBLE REACTION PRODUCTS       
+266HS7C    NEAR THE COMPOUND NUCLEUS WERE RULED OUT FROM THEIR KNOWN DECAY      
+266HS8C    ACTIVITIES.                                                          
+266HS9C                                                                         
+266HS C  THEORETICAL CALCULATIONS:                                              
+266HS C  T1/2(SF) WAS CALCULATED BY 1985LO17 AND 1978PO09                       
+266HS C  PARTIAL HALF-LIFE FOR CLUSTER DECAY WAS CALCULATED BY 1992SI13.        
+266HS C  QA, E(2+ STATE) AND IA(TO 2+)/IA(TO 0+) WERE CALCULATED BY 2001MU06.   
+266HS C                                                                         
+266HS  XA27010 A DECAY (0.10 MS)                                                
+266HS  XB27010 A DECAY (6.0 MS)                                                 
+266HS  L 0.0         0+                2.3 MS    +13-6                          
+266HSX L XREF=A                                                                 
+266HS CL T         MEASUREMENT OF 2001HO06. THE AUTHORS ALSO POINTED OUT THAT   
+266HS2CL THIS HALF-LIFE COULD POSSIBLY HAVE TWO COMPONENTS: 0.35 MS +28-11 AND  
+266HS3CL 6.3 MS +86-23; ONE OF THEM, THEN, COULD BE THE T1/2 OF AN ISOMERIC     
+266HS4CL STATE.                                                                 
+266HS CL           IF, INDEED THERE ARE TWO STATES WITH T1/2 OF 0.35 MS AND     
+266HS2CL 6.3 MS, THE 6.3-MS STATE IS MORE LIKELY TO BE THE GROUND STATE, BASED  
+266HS3CL ON THE R0(262SG) PARAMETERS CALCULATED BY USING HF(10180A)=1.0:        
+266HS4CL T1/2=0.35 MS YIELDS R0=1.56 3 WHICH IS MUCH HIGHER THAN EXPECTED       
+266HS5CL FROM R0 SYSTEMATICS.                                                   
+266HS CL           ONLY ONE ISOMERIC STATE (GS) IS GIVEN HERE WITH A QUESTION   
+266HS2CL MARK ON ITS HALF-LIFE TO REFLECT THE UNCERTAINTY FOR THIS ASSIGNMENT.  
+266HS2 L %A LE 100                                                              
+266HS CL           ONLY ALPHA DECAY WAS OBSERVED.                               
+266HS CL           NO FISSION ACTIVITY FROM 266HS WAS IDENTIFIED. BY USING A    
+266HS2CL CALCULATED T1/2(SF), 2001HO06 ESTIMATES SF BRANCHING AS %SF=1.4.       
+266HS3CL THE RATIO OF T1/2(A DECAY)/T1/2(B+ DECAY)=0.15 S/16.3 S, CALCULATED    
+266HS4CL BY 1997MO25 PREDICTS BETA BRANCH TO BE LESS THAN 1%.                   
+266HS  L 0+X                                                                    
+266HSX L XREF=B                                                                 
+266HS  L 1015+X                                                                 
+266HSX L XREF=B                                                                 
+266HS  L 1220+X                                                                 
+266HSX L XREF=B                                                                 
+                                                                                
+266HS    27010 A DECAY (0.10 MS)       2001HO06                  01NDS    200112
+266HS  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+27010  P 0.0         0+                0.10 MS   +14-4          11200     50    
+266HS  N                       1.0     LE                                       
+266HS C                                                                         
+266HS C  T1/2(PARENT)=100 US +140-40 WAS MEASURED BY 2001HO06.                  
+266HS C  QA(PARENT)=11200 50 IS CALCULATED FROM EA=11030 50. QA=11160 WAS       
+266HS2C  ESTIMATED BY 1995AU04.                                                 
+266HS  L 0.0         0+                                                         
+266HS  A 11030     50                                                           
+266HS CA E         MEASURED BY 2001HO06.                                        
+266HS CA           THE HINDRANCE FACTOR CALCULATIONS GIVES, IF ALPHA BRANCHING  
+266HS2CA IS 100%, R0(266HS)=1.49 FOR IA=100, AND R0=1.51 FOR IA=80 20 PER       
+266HS3CA 100 A DECAYS.                                                          
+                                                                                
+266HS    27010 A DECAY (6.0 MS)        2001HO06                  01NDS    200112
+266HS  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+27010  P 0+Y                           6.0 MS    +82-22         11200     50    
+266HS  N                       1.0     LE                                       
+266HS C                                                                         
+266HS C  T1/2(PARENT)=6.0 MS +82-22 WAS MEASURED BY 2001HO06.                   
+266HS C  AS THE AUTHORS OF 2001HO06 POINTED, IF THE 12150A DECAYS DIRECTLY      
+266HS2C  TO THE 266HS GS, E(6.0 MS PARENT LEVEL)=1.13 8 MEV, CALCULATED FROM    
+266HS3C  EA'S FROM 100-US AND 6.0-MS 27010 PARENTS.                             
+266HS CA E         MEASURED BY 2001HO06. INTENSITIES WERE NOT GIVEN.            
+266HS  L 0+X                                                                    
+266HS  A 12150     50                                                           
+266HS  L 1015+X                                                                 
+266HS  A 11150     20                                                           
+266HS  L 1220+X                                                                 
+266HS  A 10950     20                                                           
+                                                                                
+266MT    ADOPTED LEVELS                                          01NDS    200112
+266MT  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 94, 131 (2001)$CUT=1-Aug-2001$       
+266MT  Q              6790   SY -100   SY 11480  SY    1995AU04                 
+266MT C                                                                         
+266MT T  ASSIGNMENT:                                                            
+266MT2T            209BI(287.6, 289.8, 292.0 MEV 58FE,N), EXCIT      (1997HO14) 
+266MT3T            PARENT OF 262BH, 258DB (SUCCESSIVE A DECAYS)      (1997HO14) 
+266MT4T              SEE ALSO 1982MU15,1984MU07,1988MU15,1997HO13,              
+266MT5T                   AND 1999HE11.                                         
+266MT6T            PARENT OF 258RF (OBSERVED SF DECAY OF 258RF,                 
+266MT7T                   FOLLOWING 258DB EC DECAY TO 258RF)          (1984OG03)
+266MT8T                                                                         
+266MT C  THEORETICAL STUDIES:                                                   
+266MT C  EXCITATION FUNCTIONS FOR 208BI(58FE,N) AND 208PB(59CO,N) REACTIONS     
+266MT2C  WERE CALCULATED BY 2000DE09.                                           
+266MT C  FISSION BARRIER WAS CALCULATED BY 1985CW01.                            
+266MT C  FISSION THRESHOLD WAS CALCULATED BY 2000AD15.                          
+266MT C  FOR CALCULATIONS OF BINDING ENERGY, SEE 2000PA12.                      
+266MT  L 0.0       GE                  1.7 MS    +18-16                         
+266MT CL T         A MEAN VALUE OF 1.7 MS +6-4 WAS OBTAINED BY 1997HO14 FROM    
+266MT2CL DECAY OF FOURTEEN ALPHA GROUPS WITH LIFETIMES BETWEEN 0.2 MS AND       
+266MT3CL 7.8 MS. THE AUTHORS POINTED OUT THAT IN VIEW OF THE OBSERVED ISOMERIC  
+266MT4CL STATES IN NEIGHBORING ODD-MASS NUCLEI, POSSIBILITY OF EXISTENCE OF     
+266MT5CL ISOMERIC STATES WITH VERY SIMILAR HALF-LIVES COULD NOT BE EXCLUDED.    
+266MT6CL OTHER POSSIBILITIES, SUCH AS A SHORT-LIVED ISOMER DECAYING IN-FLIGHT,  
+266MT7CL WAS ALSO NOT RULED OUT. BECAUSE OF THESE POSSIBILITIES, AND            
+266MT8CL BECAUSE OF THE DISPERSION OF THE MEASURED VALUES, FOR THE ADOPTED      
+266MT9CL VALUE, UNCERTAINTY OF MEASURED T1/2 HAS BEEN INCREASED HERE.           
+266MT CL           OTHER MEASUREMENTS: T1/2=3.5 MS +16-13 FROM ONE ALPHA        
+266MT2CL EVENT AT 11.10 MEV (1988MU15).                                         
+266MT2 L %A LE 100                                                              
+266MT CL           ONLY ITS DECAY BY ALPHA WAS OBSERVED. THE SF EVENTS DETECTED 
+266MT2CL WERE INTERPRETED BY 1984OG03 AS BEING FROM 258RF, THE EC DECAY DAUGHTER
+266MT3CL OF 258SG WHICH IS THE GRAND DAUGHTER OF 266MT BY ALPHA DECAYS, AND     
+266MT4CL FROM THE SYSTEMATICS OF SF HALF-LIVES, 1984OG03 DEDUCED THAT THE       
+266MT5CL NUCLEUS DECAYS MOSTLY BY ALPHA. THE AUTHORS OF 2000HO27 RECOMMENDED    
+266MT6CL T1/2(SF)>5.3 MS BASED ON THE DATA OF 1988MU15 AND 1997HO14.            
+266MT CL           CALCULATIONS BY 1997MO25 FOR T(A)/T(BETA) PREDICT BETA       
+266MT2CL BRANCHING FOR 266MT TO BE 0.48%.                                       
+                                                                                
