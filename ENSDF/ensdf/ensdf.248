@@ -1,0 +1,1127 @@
+248      COMMENTS                                                99NDS    199908
+248   c  AUTH$Y. A. AKOVALI                                                     
+248   c  INST$Oak Ridge National Laboratory                                     
+248  #c       Oak Ridge, Tennessee 37831-6371, USA                              
+248   c  ABST$Available nuclear structure information for all nuclei with mass  
+248  2c  numbers A=248,252,256,260 and 264 are presented. Various decay and     
+248  4c  reaction data are evaluated and compared. Adopted data, levels, spin,  
+248  5c  parity and configuration assignments are given.                        
+248   c  CUT$All data received prior to July 1998 have been considered in       
+248  2c  adopting the properties given in this evaluation.                      
+248   C  CIT$NDS 87, 249 (1999)                                                 
+248   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+248  xc  by Lockheed Martin Energy Research Corporation for the U.S. Department 
+248  xc  of Energy under contract number DE-AC05-96OR22464.                     
+                                                                                
+248      REFERENCES                                              99NDS    199908
+248    R 1954MA90 JOUR PHRVA 96 157                                             
+248    R 1955AS42 JOUR PHRVA 100 137                                            
+248    R 1956CH67 JOUR PHRVA 104 1314                                           
+248    R 1956CH77 REPT UCRL-3322                                                
+248    R 1956FR07 JOUR PHRVA 102 585                                            
+248    R 1956HO54 JOUR PHRVA 103 1590                                           
+248    R 1956HU27 JOUR PHRVA 102 182                                            
+248    R 1958AS64 REPT UCRL-8369,P27,Asaro                                      
+248    R 1963BJ03 JOUR PHRVA 130 2000                                           
+248    R 1963LE17 REPT UCRL-11028                                               
+248    R 1964AS10 PC F Asaro,quoted by 67LE24 1967                              
+248    R 1964HA14 JOUR PHRVA 134 A24                                            
+248    R 1965MC11 THESIS W C McHarris,Univ California,UCRL-1178                 
+248    R 1965ME02 JOUR JINCA 27 33                                              
+248    R 1965MI08 JOUR NUPHA 71 299                                             
+248    R 1966AK01 JOUR AENGA 21 243                                             
+248    R 1967CH17 JOUR PYLBB 25B 331                                            
+248    R 1967GH01 JOUR PRLTA 18 401                                             
+248    R 1967LE24 BOOK Table of Isotopes, 6th Ed., John Wiley and Sons          
+248    R 1967MI03 JOUR AENGA 22 90                                              
+248    R 1967NU01 JOUR PYLBB 26B 78                                             
+248    R 1968SK01 JOUR AENGA 24 65                                              
+248    R 1969DE23 JOUR INUCA 5 699                                              
+248    R 1969ME01 JOUR JINCA 31 1245                                            
+248    R 1970AH01 JOUR NUPAB A140 141                                           
+248    R 1970AL23 JOUR AENGA 28 462                                             
+248    R 1970BA18 JOUR YAFIA 11 701                                             
+248    R 1970DR05 JOUR YAFIA 12 44                                              
+248    R 1970OG05 JOUR AENGA 28 393                                             
+248    R 1970TO08 JOUR NUPAB A155 235                                           
+248    R 1971FO17 JOUR PRLTA 27 1232                                            
+248    R 1971MA32 JOUR JINCA 33 1241                                            
+248    R 1971MC19 JOUR JINCA 33 3251                                            
+248    R 1971WA28 JOUR NUPAB A178 201                                           
+248    R 1972EL21 JOUR NDSBA B8 345                                             
+248    R 1973BE44 JOUR PRVCA C8 1466                                            
+248    R 1973ES01 JOUR PRVCA C7 280                                             
+248    R 1973FI06 JOUR NUPAB A208 269                                           
+248    R 1973HU01 JOUR RRALA 13 217                                             
+248    R 1973MI05 JOUR IJARA 24 185                                             
+248    R 1973TA30 JOUR ADNDA 12 101                                             
+248    R 1974MC15 JOUR PRVCA C10 1146                                           
+248    R 1974SH15 JOUR AENGA 36 399                                             
+248    R 1974SP02 JOUR NSENA 53 326                                             
+248    R 1975ALYO CONF Leningrad,P192,Aldushchenkov                             
+248    R 1975TH11 JOUR PRVCA C12 1227                                           
+248    R 1975YA11 JOUR PRVCA C12 442                                            
+248    R 1975YA13 JOUR PRVCA C12 795                                            
+248    R 1976BAZZ REPT IAEA-186,P249                                            
+248    R 1976FL13 JOUR NUPAB A267 359                                           
+248    R 1976MO30 JOUR AENGA 40 174                                             
+248    R 1977AH03 JOUR JINCA 39 1509                                            
+248    R 1977BE09 JOUR PRVCA C15 705                                            
+248    R 1977BE36 JOUR PRVCA C16 1146                                           
+248    R 1977FL06 JOUR PYLBB 67B 159                                            
+248    R 1978GR10 JOUR NUPAB A303 265                                           
+248    R 1980GA07 JOUR YAFIA 31 306                                             
+248    R 1982LA25 JOUR IJARA 33 711                                             
+248    R 1984AH02 JOUR NUPAB 413 423                                            
+248    R 1984GL03 JOUR IJARA 35 239                                             
+248    R 1984SMZV REPT EPRI NP-3436,Smith                                       
+248    R 1985WI14 JOUR NUIMA 236 514                                            
+248    R 1986CZ02 JOUR NUPAB 458 123                                            
+248    R 1986LOZT REPT IAEA Tech Ser No 261,Lorenz                              
+248    R 1986RY04 JOUR NIMAE 253 47                                             
+248    R 1989HA27 JOUR NUPAB 500 90                                             
+248    R 1989HO24 JOUR PACHA 61 1483                                            
+248    R 1989LA07 JOUR PHSTB 39 422                                             
+248    R 1990PO14 JOUR RADKA 32 2                                               
+248    R 1991RY01 JOUR ADNDA 47 205                                             
+248    R 1992RA08 JOUR NIMAE 312 289                                            
+248    R 1993AN10 JOUR ZPAAD 345 389                                            
+248    R 1993PI07 JOUR JPGPE 19 849                                             
+248    R 1994KA08 JOUR NIMAE 339 151                                            
+248    R 1994KHZW REPT INDC(CCP)-362,Kharitonov                                 
+248    R 1995AU04 JOUR NUPAB 595 409                                            
+248    R 1995HO27 JOUR RAACA 70/71 135                                          
+248    R 1997MO25 JOUR ADNDA 66 131                                             
+248    R 1998HA08 JOUR PRVCA 57 R1056                                           
+                                                                                
+248AM    ADOPTED LEVELS                                          99NDS    199908
+248AM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248AM  Q 3170      SY 4660   SY 5730   SY 4930   SY    1995AU04                 
+248AM cQ $Estimated uncertainties: |DQ(|b{+-})=200. |DS(n)=400, |DS(p)=400      
+248AM2cQ |DQ(|a)=400 (1995Au04).                                                
+248AM  L 0.0                                                                   S
+248AM cL ${+248}Am has not been observed.                                       
+248AM cL $The systematics of orbitals for this region (see, for                 
+248AM2cL example, 1972El21) suggests that the 153{+rd} neutron is probably in   
+248AM3cL the 1/2[620] Nilsson orbital, and the 95{+th} proton is in either the  
+248AM4cL 5/2[523] or the 5/2[642] orbital.                                      
+248AM cL T         T{-1/2}(|b{+-}), partial half-life for |b decay was          
+248AM2cL calculated by 1973Ta30, by using the |b decay gross theory, as >700    
+248AM3cL s. Calculations of 1997Mo25 yield >{ 100 s}.                           
+248AM cL $A partial |a half-life,T{-1/2}(4600|a)=1|*10{+11} d - 4|*10{+11} d    
+248AM2cL is calculated by the evaluator for an unhindered (unobserved)|?4600-keV
+248AM3cL |a to a level with the same configuration as that of the {+248}Am g.s.;
+248AM4cL energy of this level is expected at about 250-{ 350 keV} above         
+248AM5cL the {+244}Np g.s. (with configuration |p 5/2[642], |n 9/2[734]). The   
+248AM6cL excitation energy of this level is estimated from 1/2[620] state       
+248AM7cL energies in {+245}Pu (305 keV) and in {+247}Cm (403.6 keV). The energy 
+248AM8cL differences between the 1/2[620] and the 9/2[734] neutron orbitals are 
+248AM9cL 223 keV in {+243}Pu, 403.6 keV in {+247}Cm and 434.4 keV in {+249}Cf.  
+248AM2cL The |a energy of |?4600 keV is calculated from Q(|a)({+248}Am)=4930    
+248AMxcL syst, obtained by 1995Au04.                                            
+                                                                                
+248CM    ADOPTED LEVELS, GAMMAS                                  99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CM  Q -687      71 6213   5  7050   SY 5161.7325    1995AU04                 
+248CM  XA252CF A DECAY                                                          
+248CM  XB248BK EC DECAY                                                         
+248CM  XCCOULOMB EXCITATION                                                     
+248CM  XD248CM(D,D')                                                            
+248CM  XT246CM(T,P)                                                             
+248CM cG E         Energies of 43.40 and 100.2 |g's are from {+252}Cf |a decay; 
+248CM2cG all others are from Coulomb excitation.                                
+248CM cG M         From Coulomb excitation                                      
+248CM CL BAND(A)   KPI=0+ GS BAND                                               
+248CM CL BAND(B)   KPI=2+ GAMMA-VIBRATIONAL BAND                                
+248CM CL BAND(C)   KPI=(0-) OCTUPOLE-VIBRATIONAL BAND                           
+248CM CL BAND(D)   KPI=0+ BAND                                                  
+248CM cL J         From |g multipolarities deduced in Coulomb excitation,       
+248CM2cL from B(EL) values obtained in Coulomb excitation and in (d,d'), and    
+248CM3cL from hindrance factors for |a's in {+252}Cf decay.                     
+248CM cL T         All excited-state half-lives are calculated from B(E2)'s     
+248CM2cL deduced in Coulomb excitation.                                         
+248CM  L 0.0          0+               3.48E+5 Y 6                          A   
+248CM2 L %A=91.61 16 $ %SF=8.39 16                                              
+248CMX L XREF=ABCDT                                                             
+248CM cL T         3.48|*10{+5} y {I6} is recommended by 1989Ho24 as the        
+248CM2cL weighted average of T{-1/2}=3.52|*10{+5} y {I4} (1969Me01),            
+248CM3cL 3.60|*10{+5} y {I4} (1971Ma32) and 3.40|*10{+5} y {I3} (1971Mc19).     
+248CM4cL These half-lives were obtained by 1989Ho24 from authors' reported      
+248CM5cL T{-1/2}(|a) and T{-1/2}(SF) partial half-lives:                        
+248CM6cL T{-1/2}(|a)=3.84|*10{+5} y {I4}, T{-1/2}(SF)=4.22|*10{+6} y {I12}      
+248CM7cL (1969Me01); T{-1/2}(|a)=3.94|*10{+5} y {I4}, T{-1/2}(SF)=4.20|*10{+6}  
+248CMxcL y {I5} (1971Ma32); T{-1/2}(|a)=3.70|*10{+5} y {I3},                    
+248CM8cL T{-1/2}(SF)=4.11|*10{+6} y {I3} (1971Mc19). See also 1995Ho27 for a    
+248CM9cL review of the SF-decay properties of {+248}Cm, as well as of other     
+248CMxcL nuclei in the region.                                                  
+248CM cL $The |a and SF branchings are calculated from the partial              
+248CM2cL SF half-life of T{-1/2}(SF)=4.15|*10{+5} y {I6}, recommended by        
+248CM3cL 1989Ho24. The nucleus is |b stable.                                    
+248CM  L 43.40     3  2+               124 PS    5                          A   
+248CMX L XREF=ACTD                                                              
+248CM cL T         from B(E2)=14.99 {I19} and |a=1014 {I31} (uncertainty of 3%  
+248CM2cL is assumed for the theoretical conversion coefficient), T{-1/2}=124 ps 
+248CM3cL {I5} is calculated. T{-1/2}=126 ps {I10} was measured by 1970To08 in   
+248CMxcL |a|g coin.                                                             
+248CM  G 43.40     3            E2                        1014                  
+248CMB G BE2W=324 4                                                             
+248CM  L 143.6     4 4+                  78 PS   22                         A   
+248CMX L XREF=ACD                                                               
+248CM  G 100.2     4            E2                       18.99                  
+248CMB G BE2W=3.9E+2 9                                                          
+248CM  L 298.1     5  6+                 33 PS   8                          A   
+248CMX L XREF=ACD                                                               
+248CM  G 154.5     2            E2                        2.83                  
+248CMB G BE2W=5.5E+2 19                                                         
+248CM  L 505.0     5  8+                 13.2 PS 16                         A   
+248CMX L XREF=ACD                                                               
+248CM  G 206.9     1            E2                       0.888                  
+248CMB G BE2W=6.4E+2 8                                                          
+248CM  L 760.7     5  10+                9.4 PS  15                         A   
+248CMX L XREF=C                                                                 
+248CM  G 255.7     1            E2                       0.415                  
+248CMB G BE2W=4.2E+2 7                                                          
+248CM  L 1049      2  (2+)              1.24 PS  GE                         B   
+248CMX L XREF=CD                                                                
+248CMB L BE2 LE 0.180 23                                                        
+248CM  L 1049        (1-)                                                   C   
+248CMX L XREF=CD                                                                
+248CM  L 1061.3    5  12+                3.9 PS  4                          A   
+248CMX L XREF=C                                                                 
+248CM  G 300.6     1            E2                      0.244                   
+248CMB G BE2W=5.2E+2 6                                                          
+248CM  L 1084         0+                                                    D   
+248CMX L XREF=T                                                                 
+248CM cL J         L=0 in {+248}Cm(t,p) reaction. From the strong population of 
+248CM2cL the 0+ level in (t,p) reaction, 1977Fl06 proposed that the level is a  
+248CM3cL two-particle two-hole-pair vibrational state.                          
+248CM  L 1094      2  3-                                                    C   
+248CMX L XREF=CD                                                                
+248CM2 L BE3=0.41 10                                                            
+248CM  L 1126      3 (2+)                                                   D   
+248CMX L XREF=D                                                                 
+248CM cL J         possible spin and band assignments by the evaluator for the  
+248CM2cL 1126- and 1222-keV levels are based only on their energy spacings from 
+248CM3cL the 0+ level at { 1084 keV}. These assignments should be considered    
+248CM4cL tentative.                                                             
+248CM  L 1143      2  (4+)                                                  B   
+248CMX L XREF=D                                                                 
+248CM  L 1172      3  (5-)                                                  C   
+248CMX L XREF=D                                                                 
+248CM  L 1222      3  (4+)                                                  D   
+248CMX L XREF=D                                                                 
+248CM  L 1235      2  (3-)                                                      
+248CMX L XREF=D                                                                 
+248CM2 L BE3 AP 0.15                                                            
+248CM  L 1302      3  (3-)                                                      
+248CMX L XREF=D                                                                 
+248CM  L 1314      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1353      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1394      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1402.5    6  14+                1.69 PS +6-17                      A   
+248CMX L XREF=C                                                                 
+248CM  G 341.2     2            E2                      0.166                   
+248CMB G BE2W=672 25                                                            
+248CM  L 1435      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1464      4                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1482      2  (3-)                                                      
+248CMX L XREF=D                                                                 
+248CM2 L BE3 AP 0.10                                                            
+248CM  L 1509      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1547      4                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1649      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1680         (11-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 619                                                                    
+248CM  L 1779.6    6  16+                1.47 PS 13                         A   
+248CMX L XREF=C                                                                 
+248CM  G 377.1     2            E2                      0.125                   
+248CMB G BE2W=4.9E+2 4                                                          
+248CM  L 1883      3                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1938      4                                                            
+248CMX L XREF=D                                                                 
+248CM  L 1938        (13-)                                                  C   
+248CMX L XREF=C                                                                 
+248CM  G 259                                                                    
+248CM  G 536                                                                    
+248CM  L 1969      4                                                            
+248CMX L XREF=D                                                                 
+248CM  L 2000      4                                                            
+248CMX L XREF=D                                                                 
+248CM  L 2187.7    6  18+                0.98 PS +17-11                     A   
+248CMX L XREF=C                                                                 
+248CM  G 408.0     2            E2                      0.1005                  
+248CMB G BE2W=5.0E+2 11                                                         
+248CM  L 2238         (15-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 300                                                                    
+248CMF G FL=1938                                                                
+248CM  G 458                                                                    
+248CM  L 2574         (17-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 337                                                                    
+248CM  G 386                                                                    
+248CM  L 2621.5    7  20+                0.71 PS 12                         A   
+248CMX L XREF=C                                                                 
+248CM  G 433.8     2            E2                      0.0856                  
+248CMB G BE2W=5.2E+2 9                                                          
+248CM  L 2944         (19-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 370                                                                    
+248CM  L 3077.2    7  22+                0.42 PS 9                          A   
+248CMX L XREF=C                                                                 
+248CM  G 455.7     3            E2                      0.0755                  
+248CMB G BE2W=6.7E+2 8                                                          
+248CM  L 3344         (21-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 400                                                                    
+248CM  L 3552.4    8  24+                0.4 PS  +15-2                      A   
+248CMX L XREF=C                                                                 
+248CM  G 475.2     2            E2                      0.0681                  
+248CMB G BE2W AP 6.E+2                                                          
+248CM  L 3772         (23-)                                                 C   
+248CMX L XREF=C                                                                 
+248CM  G 428                                                                    
+248CM  L 4048.2    9  26+                                                   A   
+248CMX L XREF=C                                                                 
+248CM  G 495.8     5            E2                      0.0614                  
+248CM  L 4564.5    12 28+                                                   A   
+248CMX L XREF=C                                                                 
+248CM  G 516.3     7            E2                      0.0551                  
+                                                                                
+248CM    248BK EC DECAY                                          99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248BK  P 0.0          1(-)             23.7 H    2              687       71    
+248CM  N 1.0          1.0       0.30   5 1.0                                    
+248CM PN                                                                    C2  
+248CM2PN TI per 100 |e decays                                                   
+248CM c  No |g's were observed in {+248}Bk |e decay. Since Q(|e)=687 for        
+248CM2c  {+248}Bk decay, no known low-spin states other than the g.s. and       
+248CM3c  43.40-keV level are expected to be populated in the |e decay of        
+248CM4c  low-spin {+248}Bk; nonobservation of any photons is consistent with    
+248CM5c  23.7-h {+248}Bk being a low spin parent.                               
+248CM cE IE        1978Gr10 deduced intensity of the |e branch to the 43.4-keV  
+248CM2cE level to be (18|+2) and (35|+10) per 100 |e decays from their          
+248CM3cE measured (L| x ray)(L| x ray) and (K|a{-1}| x ray)(L| x ray)           
+248CM4cE coincidence intensities, respectively. The weighted average of 22|+5   
+248CM5cE per 100 |e decays was suggested by 1978Gr10 for the |e decay intensity 
+248CMxcE to the 2+ state.                                                       
+248CM  L 0.0          0+                                                        
+248CM  E                        78     5 7.12    14             78        5     
+248CMS E CK=0.713 10 $ CL=0.209 7 $ CM+=0.077 3                                 
+248CM  L 43.40     3  2+                                                        
+248CM  E                        22     5 7.60    18             22        5     
+248CMS E CK=0.708 12 $ CL=0.213 8 $ CM+=0.079 4                                 
+248CM  G 43.40     3            E2                      1014    22        5    S
+248CMS G LC=739 $ MC=207.1                                                      
+248CM cG E         this transition was not observed in {+248}Bk |e decay; its   
+248CM2cG properties are from {+252}Cf |a decay.                                 
+248CM cG RI        intensity balance at g.s. yields I|g(43.40|g)=0.0217 {I14}   
+248CM2cG per 100 |e decay.                                                      
+                                                                                
+248CM    252CF A DECAY                                           99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+252CF  P 0.0         0+                2.645 Y   8              6216.87   4     
+248CM  N 1.0                   0.96908 8                                        
+248CM PN                                                                    C2  
+248CM2PN TI per 100 |a decays                                                   
+248CM c  T{-1/2}({+252}Cf)=2.645 y {I8} is recommended by 1986LoZT by           
+248CM2c  considering the following measured half-lives: 2.646 y {I4}            
+248CM3c  (1965Me02), 2.621 y {I6} (1969De23), 2.659 y {I10} (1973Mi05), 2.638 y 
+248CM4c  {I7} (1974Sp02), 2.637 y {I5} (1976Mo30), 2.648 y {I2} (W.G. Alberts,  
+248CM5c  Priv. Comm. to 1986LoZT (1980)), 2.653 y {I1} (V. Spiegel, Priv. Comm. 
+248CM6c  to 1986LoZT (1980)), 2.651 y {I3} (1984SmZV), 2.639 y {I7} (1982La25)  
+248CM7c  and 2.651 y {I3} (E.J. Axton and A.G. Bardell, Priv. Comm. to 1986LoZT 
+248CM8c  (1984)). Other measurement: { 2.628 y {I10}} (1974Sh15).               
+248CM c  By using the same measured half-lives evaluated in 1986LoZT, but by    
+248CM2c  using different methods, T{-1/2}=2.650 y {I2}, 2.6473 y {I28} and      
+248CM3c  2.648 y {I2} are recommended by 1994Ka08, 1994KhZW and 1992Ra08,       
+248CMxc  respectively.                                                          
+248CM c  T{-1/2}({+252}Cf)=2.645 y {I8}, the recommended half-life of 1986LoZT  
+248CM2c  is adopted here.                                                       
+248CM c                                                                         
+248CM cA $%|a({+252}Cf)={ 96.908 {I8}} is from the ratio of |a/SF={ 31.34 {I8}},
+248CM2cA measured by 1970Al23. {+252}Cf is |b stable.                           
+248CM c                                                                         
+248CM cA $Q(|a)({+252}Cf)={ 6216.87 {I4}} is recommended by 1995Au04.           
+248CM cA $                                                                      
+248CM cA $(|a)(ce)(t): T{-1/2}(43.40 level)={ 126 ps {I10}} (1970To08).         
+248CM cA $(|a)(H,|q): see 1975AlYO.                                             
+248CM cA E         The energies of 6118- and 6076-keV |a's are the              
+248CM2cA measurements of 1986Ry04. The original energies are decreased by 0.14  
+248CM3cA and { 0.13 keV}, respectively, as recommended by 1991Ry01. All other   
+248CM4cA energies are the measurements of 1970Ba18; the original energies are   
+248CM5cA increased here by { 1.6 keV} by recalibrating the energies at 6118.10  
+248CM6cA keV for the highest energy |a (transition to the g.s. of {+248}Cm).    
+248CM cA IA        |a intensity per 100 |a decays, adopted                      
+248CM2cA from the intensities measured by 1955As42 and 1970Ba18.                
+248CM3cA Other measurements: 1985Wi14, 1984Gl03, 1954Ma90.                      
+248CM cA HF        r{-0}({+248}Cm)=1.5012 {I6} is calculated from               
+248CMxcA HF(6118.1|a)=1.0.                                                      
+248CM cG $L| x ray={ 7.8 {I4}} per 100 |a decays (1971Wa28). See 1971Wa28 for   
+248CM2cG measured energies and intensities of L X-ray components and for        
+248CM3cG deduced L subshell-fluorescence yields. See also 1964Ha14 for          
+248CM4cG L fluorescence yield, obtained from L| x ray intensity in singles,     
+248CM5cG |g|g and |a|g spectra.                                                 
+248CM cG $L| x ray and M x ray radiations were observed by 1990Po14.            
+248CM cG $K| x ray=0.007 per 100 |a decays (1955As42).                          
+248CM cG $No photons with E|g>400 were observed: I(E|g>400)<0.002, and          
+248CM2cG no electrons with E(ce)>400 were observed: I(E(ce)>400)<0.00006        
+248CM3cG per 100 |a decays (1963Bj03).                                          
+248CM cG $No photons with E|g>225 were observed: I|g(E|g>225)<0.002 per         
+248CM2cG |a decays (1963Le17).                                                  
+248CM cG RI        Photon intensity per 100 |a decays.                          
+248CM cG M         From Coulomb excitation.                                     
+248CM CL BAND(A)   K=0+ GS BAND.                                                
+248CM  L 0.0          0+                                                    A   
+248CM  A 6118.10   4  84.2   3  1.0                                             
+248CM cA $Measured intensities: I|a={ 84.1 {I4}} (1976BaZZ),                    
+248CM2cA 84.0 (1970Ba18), 84.5 (1955As42).                                      
+248CM  L 43.40     3  2+               126 PS    10                         A   
+248CM cL T         measured by 1970To08 by (|a)(ce)(t).                         
+248CM  A 6075.64   11 15.7   3  3.24   7                                        
+248CM cA $Measured intensities: I|a=15.5 (1955As42), 15.8 (1970Ba18).           
+248CM  G 43.399    25 0.0153 9  E2                        1014                  
+248CMS G LC=739 $ MC=207.1                                                      
+248CM cG E         measurement by 1971Wa28. Earlier measurements:               
+248CM2cG E|g=42 (1955As42), E|g={ 43.4 {I1}} (1956Ho54).                        
+248CM cG RI        measured by 1971Wa28. Intensity balance at the 43.4-keV      
+248CM2cG level yields I|g=0.0155 {I3}. Earlier measurement: I|g=0.014           
+248CMxcG (1955As42).                                                            
+248CM  L 143.6     4  4+                                                    A   
+248CM  A 5976.6       0.24   4  65     11                                       
+248CM cA $Measured intensities: I|a=0.28 (1958As64), 0.2 (1970Ba18).            
+248CM  G 100.2     4  0.013  6  E2                     19.0                     
+248CMS G LC=13.63 $ MC=3.85 $ NC+=1.516 $                                       
+248CM cG E         measurement of 1964As10.                                     
+248CM cG RI        measured by 1955As42. The intensity balance at the 143.6-    
+248CM2cG keV level yields I|g={ 0.012 {I2}}.                                    
+248CM  L 298.1     5  6+                                                    A   
+248CM  A 5826.3       0.0020    1200                                            
+248CM cA IA        measured by 1970Ba18.                                        
+248CM  G 154.5     2  0.00052   E2                     2.827                    
+248CMS G KC=0.1780 $ LC=1.903 $ MC=0.537 $ NC+=0.2093                           
+248CM cG E         measured by 1993Pi07 in {+248}Cm Coulomb excitation.         
+248CM2cG E|g={ 160 {I15}} was measured in {+252}Cf |a decay by 1963Le17.        
+248CM cG RI        deduced from intensity balance at the 298.1-keV level.       
+248CM2cG I|g={ 0.0020 {I6}} was obtained by 1963Le17 from |a|g coincidence data.
+248CM  L 505.0     5  8+                                                    A   
+248CM  A 5616        6E-5    AP 2800   AP                                       
+248CM cA $Measured by 1970Ba18.                                                 
+248CM  G 206.9     1           E2                      0.888                   S
+248CM cG $This transition was not observed in {+252}Cf |a decay. E|g is         
+248CM2cG from Coulomb excitation. Intensity balance at 505.0-keV level yields   
+248CM2cG I|g|?3|*10{+-5}.                                                       
+                                                                                
+248CM    246CM(T,P)                    1977FL06                  99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CM c  E(t)={ 17 MeV} (1977Fl06).                                             
+248CM c  Observation of strong transition strengths to the g.s. and to the      
+248CM2c  first excited 0+ state in this two-neutron stripping reaction was      
+248CM3c  interpreted by 1977Fl06 as an indication of a gap at N=152 in the      
+248CM4c  single-particle orbitals that is larger than the pairing gap.          
+248CM cL L         From angular distribution. |s(|q)'s were measured            
+248CM2cL between |q=10|' and 60|' in 5|' intervals (1977Fl06).                  
+248CM  L 0.0          0+                               0                        
+248CM cL $Population of {+248}Cm g.s. was observed to be 1.6 times              
+248CM2cL stronger than the {+246}Cm g.s. population in (t,p) reaction.          
+248CM  L 43           2+                               2                        
+248CM  L 1084         0+                               0                        
+248CM cL $Large cross section for the 1084-keV level was observed.              
+248CM2cL The strength was 36% of that for the g.s. (1977Fl06). This level was   
+248CM3cL interpreted by 1977Fl06 as a two-particle two-hole-pair vibrational    
+248CM4cL state.                                                                 
+                                                                                
+248CM    248CM(D,D')                   1975TH11,1975YA13         99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CM c  E(d)={ 15 MeV}; measured |s(|q) at 90|', 125|' (1975Ya13).             
+248CM2c  1975Ya13 measured also |s({ 29 MeV} a,|a') at |q=125|'.                
+248CM c  E(d)={ 16 MeV}; measured |s(|q) at 90|', 125|' (1975Th11).             
+248CM c  B(EL) values given here were deduced by 1975Th11; they were            
+248CM2c  normalized to B(E3)(1094 level)=0.41, obtained in Coulomb excitation.  
+248CM cL E         Unweighted average of energies measured by 1975Th11 and      
+248CM2cL 1975Ya13.                                                              
+248CM cL J         From ratio of cross sections at 90|' and 125|',              
+248CM2cL and fit to rotational band (1975Th11,1975Ya13).                        
+248CM cL J(A,G)    K=0 g.s. band                                                
+248CM cL J(B)      K=2 |g-vibrational band                                      
+248CM cL J(O)      K=0 octupole-vibrational band                                
+248CM cL E(T,G)    Reported by 1975Th11 only                                    
+248CM cL E(Y)      Reported by 1975Ya13 only                                    
+248CM  L 0            0+                                                    A   
+248CM  L 43        1  2+                                                    A   
+248CM  L 143       1  4+                                                    A   
+248CM  L 298       2  6+                                                    A   
+248CM  L 504       4 (8+)                                                   G   
+248CM  L 1049      2 (2+)                                                   B   
+248CM cL $B(E2)={ 0.17 {I4}}                                                    
+248CM  L 1049        (1-)                                                   O   
+248CM  L 1094      2  3-                                                    O   
+248CM cL $B(E3)=0.41 (normalization value)                                      
+248CM  L 1126      3                                                        T   
+248CM  L 1143      2 (4+)                                                   B   
+248CM  L 1172      3 (5-)                                                   O   
+248CM  L 1222      3                                                            
+248CM  L 1235      2 (3-)                                                       
+248CM cL $B(E3)=0.15                                                            
+248CM  L 1302      3 (3-)                                                       
+248CM  L 1314      3                                                        T   
+248CM  L 1353      3                                                        T   
+248CM  L 1394      3                                                        T   
+248CM  L 1435      3                                                        T   
+248CM  L 1464      4                                                        T   
+248CM  L 1482      2 (3-)                                                       
+248CM cL $B(E3)=0.10                                                            
+248CM  L 1509      3                                                        T   
+248CM  L 1547      4                                                        T   
+248CM  L 1649      3                                                            
+248CM  L 1883      3                                                        Y   
+248CM  L 1938      4                                                        Y   
+248CM  L 1969      4                                                        Y   
+248CM  L 2000      4                                                        Y   
+                                                                                
+248CM    COULOMB EXCITATION                                      99NDS    199908
+248CM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CM t  {+248}Cm(|a,|a'),         E(|a)=17 MeV       (1971Fo17,1973Be44,1974Mc1
+248CM+t  5)                                                                     
+248CM t  {+248}Cm({+136}Xe,{+136}Xe'|g), E({+136}Xe)={ 641 MeV}   (1986Cz02)    
+248CM t  {+248}Cm({+58}Ni,{+58}Ni'|g),   E({+58}Ni)={ 260 MeV}   (1986Cz02)     
+248CM t  {+248}Cm({+208}Pb,{+208}Pb'|g), E({+208}Pb)=5.3 MeV/u (1993Pi07)       
+248CM t  {+248}Cm({+208}Pb,{+208}Pb'|g), E({+208}Pb)={ 1300 MeV}  (1998Ha08)    
+248CM c  Low spin (|<4) states were studied by 1973Be44 and 1974Mc15; B(E2)'s,  
+248CM2c  B(E3)'s and limit on B(E4) were deduced.                               
+248CM c  The |g and |g(|q) data following Coulomb excitation were               
+248CM2c  taken by 1986Cz02. Levels with J|p|<16+ were populated strongly with   
+248CM3c  {+58}Ni bombardments, and levels with J|p|<22+ with {+136}Xe. B(E2)'s  
+248CM4c  for |g's deexciting levels with J|>4 were extracted from the |g yields 
+248CM5c  and normalized to B(E2)(2+ to 0+)=2.998.                               
+248CM c  The energies of |g's deexciting levels up to a tentative 30+ state     
+248CM2c  were measured by 1993Pi07.                                             
+248CM c  |g, |g|g and |g|g(|q) data were taken; the octupole-vibrational        
+248CM2c  band's population was studied by 1998Ha08.                             
+248CM c                                                                         
+248CM c  The B(E2) values given for E2 transitions are from 1986Cz02.           
+248CM c                                                                         
+248CM cG E(C)      Measured by 1986Cz02.                                        
+248CM cG E(P)      Measurement of 1993Pi07.                                     
+248CM cG E(H)      Measured by 1998Ha08.                                        
+248CM cG M         Deduced by 1986Cz02 from their |g(|q) data.                  
+248CM cL J         From |g(|q) and level syst (1986Cz02).                       
+248CM CL BAND(A)   K=0+ GS BAND                                                 
+248CM CL BAND(B)   K=2+ GAMMA-VIBRATIONAL BAND                                  
+248CM CL BAND(O)   K=0- OCTUPOLE-VIBRATIONAL BAND                               
+248CM  L 0.0          0+                                                    A   
+248CM  L 43.40     3  2+                                                    A   
+248CM cL $B(E2)={ 14.99 {I19}} (1973Be44), { 13.7 {I9}} (1986Cz02),             
+248CM2cL { 15.0 {I6}} (1971Fo17).                                               
+248CM  G 43.40     3            E2                                              
+248CM cG E         this transition was obscured in Coulomb excitation;          
+248CM2cG E|g={ 43.399 {I25}} was measured by 1971Wa28 in {+252}Cf |a decay.     
+248CM3 G BE2=2.74 +16-18                                                        
+248CM  L 143.6     4   4+                                                   A   
+248CM cL $B(E4)=0.0 +0.36-0.0 (1973Be44).                                       
+248CM  G 100.8     6            E2                                          C   
+248CM3 G BE2=3.6 +10-5                                                          
+248CM cG $E|g={ 100.2 {I4}}, measured in {+252}Cf |a decay, is used             
+248CM2cG in adopting the level energy.                                          
+248CM  L 298.1     5  6+                                                    A   
+248CM  G 154.5     2            E2                                          P   
+248CM3 G BE2=5.1 +3-12                                                          
+248CM  L 505.0     5  8+                                                    A   
+248CM  G 206.9     1            E2                                          P   
+248CM3 G BE2=6.0 7                                                              
+248CM  L 760.7     5  10+                                                   A   
+248CM  G 255.7     1            E2                                          P   
+248CM3 G BE2=3.9 7                                                              
+248CM  L 1050      7  (2+)                                                  B   
+248CM cL $B(E2)={ 0.180 {I23}} (if 2+ excit predominates (1974Mc15))            
+248CM  L 1050          1-                                                   O   
+248CM  L 1061.3    5  12+                                                   A   
+248CM  G 300.6     1            E2                                          P   
+248CM3 G BE2=4.8 5                                                              
+248CM  L 1100      7   3-                                                   O   
+248CM cL $B(E3)={ 0.41 {I10}}                                                   
+248CM  L 1402.5    6  14+                                                   A   
+248CM  G 341.2     2            E2                                          P   
+248CM3 G BE2=6.2 +7-3                                                           
+248CM  L 1680         (11-)                                                 O   
+248CM  G 619                                                                H   
+248CM  L 1779.6    6  16+                                                   A   
+248CM  G 377.1     2            E2                                          P   
+248CM3 G BE2=4.5 4                                                              
+248CM  L 1938         (13-)                                                 O   
+248CM  G 259                                                                H   
+248CM  G 536                                                                H   
+248CM  L 2187.7    6  18+                                                   A   
+248CM  G 408.0     2            E2                                          P   
+248CM3 G BE2=4.6 +5-8                                                           
+248CM  L 2238         (15-)                                                 O   
+248CM  G 300                                                                H   
+248CM  G 458                                                                H   
+248CM  L 2574         (17-)                                                 O   
+248CM  G 337                                                                H   
+248CM  G 386                                                                H   
+248CM  L 2621.5    7  20+                                                   A   
+248CM  G 433.8     2            E2                                          P   
+248CM3 G BE2=4.8 9                                                              
+248CM  L 2944         (19-)                                                 O   
+248CM  G 370                                                                H   
+248CM  L 3077.2    7  22+                                                   A   
+248CM  G 455.7     3            E2                                          P   
+248CM3 G BE2=6.3 +13-7                                                          
+248CM  L 3344         (21-)                                                 O   
+248CM  G 400                                                                H   
+248CM  L 3552.4    8  24+                                                   A   
+248CM  G 475.2     2            E2                                          P   
+248CM3 G BE2=6.0 +51-48                                                         
+248CM  L 3772         (23-)                                                 O   
+248CM  G 428                                                                H   
+248CM  L 4048.2    9  26+                                                   A   
+248CM  G 495.8     5            E2                                          P   
+248CM  L 4564.5    12 28+                                                   A   
+248CM  G 516.3     7            E2                                          P   
+248CM  L 5104         (30+)                                                    ?
+248CM  G 539       1                                                        P  ?
+248CM cG $Tentative assignment (1993Pi07). This transition was not              
+248CM2cG seen by others.                                                        
+                                                                                
+248BK    ADOPTED LEVELS, GAMMAS                                  99NDS    199908
+248BK  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248BK  Q 840       71 5480   71 4743   71 5773   71    1995AU04                 
+248BK cQ $The Q(|b{+-}), S(n), S(p) and Q(|a) values were obtained by 1995Au04  
+248BK2cQ from systematics.                                                      
+248BK  XA252ES A DECAY                                                          
+248BK CL BAND(A)   K=6, |p 3/2[521], |n 9/2[734] BAND.                          
+248BK CL BAND(B)   K=5, |p 3/2[521], |n 7/2[613] BAND.                          
+248BK  L 0.0                            9 Y      GT                             
+248BK cL $Assignment: {+246}Cm(|a,pn) chem, ms (1965Mi08).                      
+248BK cL J         the odd proton may be in the 7/2[633] Nilsson                
+248BK3cL state in analogy to {+249}Bk, and the odd neutron in the 9/2[734]      
+248BK5cL state in analogy to {+245}Pu, {+247}Cm and {+249}Cf. The               
+248BK6cL Gallagher-Moszkowski rule expects the parallel coupled 8- state be     
+248BK7cL lower in energy than the 1- member of the doublet. The long-lived      
+248BK8cL isomeric state might be the 8- member of this doublet. However,        
+248BK9cL it is also possible that the Gallagher-Moszkowski does not hold here   
+248BK2cL and that this long-lived isomer is the (6+) level, listed at 0.0+y     
+248BK3cL and populated in {+252}Es |a decay, rather than the 8- state, as       
+248BK4cL assumed by 1973Fi06.                                                   
+248BK cL T         deduced by 1965Mi08 from observation of no change in         
+248BK2cL {+248}Bk/{+247}Bk mass ratio of their sample for a period of ten months
+248BK3cL within the limits of analysis.                                         
+248BK cL $Decay of this long-lived state has not been observed.                 
+248BK2cL T{-1/2}(|b{+-})>1|*10{+4} y was deduced by 1965Mi08 from               
+248BK3cL nonobservation of {+248}Cf |a activities. Assignment of J|p=8- or 6+   
+248BK4cL is consistent with nonobservation of its |b decay to {+248}Cf.         
+248BK  L 0.0+X        1(-)             23.7 H    2                           M1 
+248BK2 L %B-=70 5$ %EC=30 5                                                     
+248BK cL $The ratio of |e decay/|b{+-} decay was determined by 1978Gr10         
+248BK2cL from measured I(Curium K| x ray from |e decay)/I(550.7|g from |b{+-}   
+248BK3cL decay)= { 4.25 {I28}} and I(550.7|g)={ 7.1 {I5}} per 100 |b{+-} decays.
+248BK cL T         measured by 1978Gr10. Other measurements: 16 h {I3}          
+248BK2cL (1956Ch77), { 23 h {I5}} (1956Hu27).                                   
+248BK cL J         J=1 from log| {Ift}'s for |b transitions to the 0+, 2+ and   
+248BK2cL 2- states in {+248}Cm and {+248}Cf. Probable assignment is             
+248BK3cL 1-, |p 7/2[633], |n 9/2[734].                                          
+248BK cL E         level energy has not been determined. The Q(|b{+-}) value    
+248BK2cL for |b{+-} decay from this state was determined by 1978Gr10 as 860     
+248BK3cL {I20}. Q(|b{+-})({+248}Bk)=840 {I71} is recommended by 1995Au04 which  
+248BK4cL allows E(level)|?{ 20 {I+80-20}}.                                      
+248BK  L 0.0+Y        (6+)                                                  A   
+248BKX L XREF=A                                                                 
+248BK cL E         the energy of the level populated by the 6632-keV |a         
+248BK2cL has not been determined. The Q(|a) value recommended by                
+248BK3cL 1995Au04 allows the possibility that the 6632|a feeds an excited       
+248BK4cL state in {+248}Bk at |?{ 50 keV}.                                      
+248BK cL J         from the ratio of energy spacings, K=6 was assigned by       
+248BK2cL 1973Fi06 for the rotational band based on this level, and              
+248BK3cL |p 3/2[521], |n 9/2[734] configuration was proposed. The |a            
+248BK4cL hindrance factor for the |a transition from {+252}Es is                
+248BK5cL consistent with this configuration.                                    
+248BK  L 70.65+Y   5 (7+)                                                   A   
+248BKX L XREF=A                                                                 
+248BK cL J         (E2) |g transition to and energy spacing from (6+) state.    
+248BK2cL Hindrance factor of |a to this level is consistent with the            
+248BK3cL assignment.                                                            
+248BK  G 70.65     5            (E2)                    107.1                   
+248BK  L 136+Y     7 (8-)                                                       
+248BKX L XREF=A                                                                 
+248BK cL J         64.42|g to (7+) is (E1); no |g transition to the (6+)        
+248BK2cL state of the band.                                                     
+248BK cL $8-, |p 7/2[633], |n 9/2[734] configuration suggested by               
+248BK2cL 1973Fi06 is not consistent with the observed |a transition from        
+248BK3cL the 5-, |p 3/2[521], |n 7/2[613] parent which would require changes    
+248BK4cL in both proton and neutron orbitals, and hindrance factor for such a   
+248BK5cL transition is expected to be much larger than the observed HF of 2725. 
+248BK  G 64.42     5            (E1)                    0.458                   
+248BK  L 145+Y     3                                                            
+248BKX L XREF=A                                                                 
+248BK  L 151.3+Y   1 (8+)                                                   A   
+248BKX L XREF=A                                                                 
+248BK cL J         151.3- and 80.7-keV |g's to the (6+) and (7+) states         
+248BK2cL suggest that the 151.3 level is the 8+ member of K=6 rotational band.  
+248BK3cL The hindrance factor for the |a from {+252}Es is consistent            
+248BK4cL with the assignment.                                                   
+248BK  G 80.7      1  44     8                                                  
+248BK  G 151.3     1  100    10                                                 
+248BK  L 171.5+Y   8  (4-,5-,6-)                                                
+248BKX L XREF=A                                                                 
+248BK cL J         418.5|g from (5-) state is M1. The authors of 1973Fi06       
+248BK2cL proposed J|p=4-.                                                       
+248BK cL $Although a probable configuration of                                  
+248BK2cL K=4, |p 3/2[521], |n 5/2[622] is consistent with the M1 transition     
+248BK3cL from the 5-, |p 3/2[521], |n 7/2[613] state, the hindrance factor for  
+248BK4cL the |a from {+252}Es is not. One would expect the HF be about          
+248BK5cL a factor of hundred less than the experimental value of 2315.          
+248BK  L 179+Y     3                                                            
+248BKX L XREF=A                                                                 
+248BK  L 212.6+Y   8  (4-,5-,6-)                                                
+248BKX L XREF=A                                                                 
+248BK cL J         377.4|g from (5-) state is M1. The authors of 1973Fi06       
+248BK2cL proposed that it may be J|p=5- member of a band based on the           
+248BK3cL 171.5-keV level.                                                       
+248BK  L 262+Y     6                                                            
+248BKX L XREF=A                                                                 
+248BK  L 339+Y     6                                                            
+248BKX L XREF=A                                                                 
+248BK  L 373+Y     5                                                            
+248BKX L XREF=A                                                                 
+248BK  G 193.5     1 100     12 M1                      5.75                    
+248BK3 G FL=179+Y                                                               
+248BK  G 228.0     4  53     9  M1                      3.63                    
+248BK3 G FL=145+Y                                                               
+248BK  L 399.7+Y   3 (5+)                                                       
+248BKX L XREF=A                                                                 
+248BK cL J         399.7|g to (6+) g.s. is M1. The authors of 1973Fi06 assigned 
+248BK2cL J|p=(5+) which is consistent with nonobservation of any |g             
+248BK3cL transition to the 7+ member of the K=6 band.                           
+248BK  G 399.7     3            M1                      0.766                   
+248BK  L 424+Y     6                                                            
+248BKX L XREF=A                                                                 
+248BK  L 458+Y     6                                                            
+248BKX L XREF=A                                                                 
+248BK  L 483+Y     6                                                            
+248BKX L XREF=A                                                                 
+248BK  L 529.1+Y   7                                                            
+248BKX L XREF=A                                                                 
+248BK  G 529.1     7                                                            
+248BK  L 590.0+Y   7 (5-)                                                   B   
+248BKX L XREF=A                                                                 
+248BK cL J         the hindrance factor of { 5.1 {I8}} for |a transition from   
+248BK2cL (5-) {+252}Es suggests that the state has a large amplitude of         
+248BK3cL |p 3/2[521], |n 7/2[613], the same configuration as that of {+252}Es   
+248BKxcL g.s.                                                                   
+248BK  G 377.4     3  55     7  M1                      0.896                   
+248BK  G 418.5     3  100    10 M1                      0.676                   
+248BK  G 590.0     7  38     4 [E1]                     0.0117                  
+248BK  L 624+Y     5 (7+)                                                       
+248BKX L XREF=A                                                                 
+248BK cL J         K=7, |p 7/2[633], |n 7/2[613] configuration is suggested     
+248BK2cL by 1973Fi06. The hindrance factor for the |a from {+252}Es is          
+248BK3cL consistent with this configuration.                                    
+248BK  L 657+Y     5 (6-)                                                   B   
+248BKX L XREF=A                                                                 
+248BK cL J         level energy spacing from 590-keV level and the HF for       
+248BK2cL the |a transition from {+252}Es suggest that the level is              
+248BK3cL the 6- member of K=5 band based at { 590.0 keV}.                       
+248BK  L 700+Y     5 (8+)                                                       
+248BKX L XREF=A                                                                 
+248BK cL J         energy spacing from the 625-keV level and the hindrance      
+248BK2cL factor are consistent with this level being the 8+ member of a         
+248BK3cL rotational band based at { 625 keV}.                                   
+                                                                                
+248BK    252ES A DECAY                                           99NDS    199908
+248BK  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+252ES  P 0.0          (5-)             471.7 D   19              6739     3     
+248BK  N 1.0                   0.78    2                                        
+248BK PN                                                                    C2  
+248BK2PN TI per 100 |a decays                                                   
+248BK cL $Q(|a)({+252}Es)={ 6789 {I50}} is recommended by 1995Au04 from their   
+248BK2cL Q(|a) systematics. The 6632-keV |a, if decays to {+248}Bk g.s.,        
+248BK3cL yields Q(|a)=6739 {I3}. It is likely that the 6632|a feeds an          
+248BK4cL excited state in {+248}Bk. The difference in Q(|a) values suggests     
+248BK5cL E(level populated by 6632|a)|?{ 50 keV}.                               
+248BK cA $T{-1/2}({+252}Es)={ 471.7 d {I19}}, measured by 1977Ah03, is used     
+248BK2cA in calculations of the hindrance factors.                              
+248BK cA $The |a and electron-capture branches of {+252}Es were                 
+248BK2cA determined by 1973Fi06 to be 78% {I2} and 22% {I2}, respectively, from 
+248BK3cA the ratio of measured |a and 785.1|g (in |e decay) intensities.        
+248BK4cA These branchings are used for hindrance factor calculations.           
+248BK tG $          x-rays measured by 1973Fi06:                                
+248BK2tG                                                                        
+248BK3tG           E(x ray)    I(per 100 |a decays)                             
+248BK4tG          ---------    ------------------                               
+248BK5tG           107.20 {I5}         0.37 {I3}          Bk K|a{-2}| x ray     
+248BK6tG           115.02 {I5}         0.58 {I5}          Bk K|a{-1}| x ray     
+248BK7tG           { 125.4 {I1}}                          Bk K|b{-3} x ray      
+248BK8tG                            { 0.23 {I2}}                                
+248BK9tG           { 126.5 {I1}}                          Bk K|b{-1} x ray      
+248BK2tG           130.7 {I2}          0.082 {I8}         Bk K|b{-2}'| x ray    
+248BK3tG                                                                        
+248BK cG $|a|g, |g|g and |gce coincidences were taken by 1973Fi06. See          
+248BK2cG 1973Fi06 for data.                                                     
+248BK3cG                                                                        
+248BK cA E         Measurements of 1973Fi06. The original energies are          
+248BK2cA increased by { 1 keV}, as recommended by 1991Ry01, due to changes in   
+248BK3cA calibration energies. No higher energy (E|a>6632) |a's were            
+248BK4cA observed, and the 6632|a was assumed by 1973Fi06 to decay to the       
+248BK5cA {+248}Bk g.s. Other measurement: 1965Mc11.                             
+248BK cA IA        Measured by 1973Fi06.                                        
+248BK cA HF        r{-0}({+248}Bk)=1.4852 {I14} is used in calculations of      
+248BK2cA hindrance factors.                                                     
+248BK cG E         Measurements of 1973Fi06.                                    
+248BK cG RI        Photon intensity per 100 |a decays, measured by 1973Fi06.    
+248BK cG M         Except where noted, multipolarities of predominantly M1      
+248BK2cG transitions were obtained by 1973Fi06 from I(K| x ray)/I|g in          
+248BK3cG coincidence with |a's (E2 admixtures to M1's are not ruled out).       
+248BK4cG The multipolarities within square brackets have been                   
+248BK5cG assumed from the decay scheme.                                         
+248BK  G 52.33     5  0.72   6                                                  
+248BK cG $The 52.33|g was observed in coincidence with the 6461|a.              
+248BK2cG Therefore, it deexcites a level with energy of |<179+y keV.            
+248BK  G 149.1     2  0.026  4                                                  
+248BK  G 230.9     4  0.032  6                                                  
+248BK  G 326.0     4  0.031  6                                                  
+248BK  G 428.3     5  0.012  AP                                                 
+248BK  G 452.4     5  0.04   1                                                  
+248BK  G 523       1  0.016  AP                                                 
+248BK  G 548       AP 0.01   AP                                                 
+248BK  L 0.0+Y       (6+)                                                       
+248BK  A 6632      3  80.2   9 43.6    20                                       
+248BK cA $The 6632- and 6562-keV |a's are not seen in coincidence               
+248BK2cA with 80- to 400-keV |g's within the coincidence resolving time of      
+248BK3cA { 100 ns} (1973Fi06).                                                  
+248BK  L 70.65+Y   5 (7+)                                                       
+248BK  A 6562      3  13.6   3 124     6                                        
+248BK  G 70.65     5  0.16   2  (E2)                   107.1                    
+248BKS G LC=76.8 $ MC=21.79 $ NC+=8.53                                          
+248BK cG M         from intensity balance at the 70.65+y level.                 
+248BK  L 136+Y     7 (8-)                                                       
+248BK  A 6498      5  0.31   4 2725    50                                       
+248BK  G 64.42     5  0.36   3 (E1)                      0.458                  
+248BKS G LC=0.342 $ MC=0.0857 $ NC+=0.0305                                      
+248BK cG M         from intensity balance at the 136+y level.                   
+248BK  L 145+Y     3                                                            
+248BK  L 151.3+Y   1 (8+)                                                       
+248BK  A 6482      3  2.19   9 328     20                                       
+248BK  G 80.7      1  0.042  7 [M1+E2]                 40      7                
+248BKS G LC=29 6 $ MC=8.0 17$ NC+=3.1 7                                         
+248BK cG CC        if there are no other additional non-negligible              
+248BK2cG |g's feeding or deexciting the level, intensity balance at             
+248BK3cG 151.3+y level gives |a={ 40 {I7}}, which corresponds to M1+E2          
+248BK4cG multipolarity with |d={ 1.2 {I+6-4}}.                                  
+248BK  G 151.3     1  0.096  9   [E2]                     3.35                  
+248BKS G KC= 0.165 $ LC=2.28 $ MC=0.646 $ NC+=0.253                             
+248BK  L 171.5+Y   8 (4-,5-,6-)                                                 
+248BK  A 6461      3  0.25   4 2315    50                                       
+248BK  L 179+Y     3                                                            
+248BK  L 212.6+Y   8 (4-,5-,6-)                                                 
+248BK  A 6424      5  0.45   5 8.3E2   10                                       
+248BK  L 262+Y     6                                                            
+248BK  A 6374      5  0.07   3 3.1E3   14                                       
+248BK  L 339+Y     6                                                            
+248BK  A 6298      5  0.04   AP 2300   AP                                       
+248BK  L 373+Y     5                                                            
+248BK  A 6265      3  0.75   7  85     10                                       
+248BK  G 193.5     1  0.068  8  M1                     5.75                     
+248BK3 G FL=179+Y                                                               
+248BKS G KC=4.49 $ LC=0.941 $ MC=0.230 $ NC+= 0.088                             
+248BK  G 228.0     4  0.036  6  M1                     3.63                     
+248BKS G KC=2.83 $ LC=0.592 $ MC=0.145 $ NC+=0.0551                             
+248BK3 G FL=145+Y                                                               
+248BK  L 399.7+Y   3 (5+)                                                       
+248BK  A 6239      3  0.57   5 82      10                                       
+248BK  G 399.7     3  0.30   3  M1                       0.766                  
+248BKS G KC=0.600 $ LC=0.124 $ MC=0.0304 $ NC+=0.0115                           
+248BK  L 424+Y     6                                                            
+248BK  A 6215      5  0.10   3 3.6E2   12                                       
+248BK  L 458+Y     6                                                            
+248BK  A 6181      5  0.08   3 3.0E2   12                                       
+248BK  L 483+Y     6                                                            
+248BK  A 6156      5  0.04   AP 8.0E2  21                                       
+248BK  L 529.1+Y   7                                                            
+248BK  A 6109      5  0.12   3  88     25                                       
+248BK  G 529.1     7  0.07   1                                                  
+248BK  L 590.0+Y   7 (5-)                                                       
+248BK  A 6051      3  1.02   9  5.1     8                                       
+248BK  G 377.4     3  0.16   2  M1                     0.896                    
+248BKS G KC=0.702 $ LC=0.145 $ MC=0.0356 $ NC+=0.0135                           
+248BK  G 418.5     3  0.29   3  M1                     0.676                    
+248BKS G KC=0.530 $ LC=0.109 $ MC=0.0268 $ NC+=0.0102                           
+248BK  G 590.0     7  0.11   1                                                  
+248BK  L 624+Y     5 (7+)                                                       
+248BK  A 6017      4  0.12   3 29      10                                       
+248BK  L 657+Y     5 (6-)                                                       
+248BK  A 5985      4  0.050  15 47     15                                       
+248BK  L 700+Y     5 (8+)                                                       
+248BK  A 5943      4  0.040  15 35     15                                       
+                                                                                
+248CF    ADOPTED LEVELS, GAMMAS                                  99NDS    199908
+248CF  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CF  Q -3055     53 6967   10 5538   8  6361   5     1995AU04                 
+248CF c  Q- is from systematics of Q(|b{+-}) energies (1995Au04).               
+248CF  XA252FM A DECAY                                                          
+248CF  XB248BK B- DECAY (23.7 H)                                                
+248CF  XD249CF(D,T)                                                             
+248CF cL J         J|p for g.s. band are from hindrance factors of |a's         
+248CF2cL from {+250}Cf decay and energy fit to the band. J|p(592.2 level) is    
+248CF3cL from E1 transition to the 2+ state. J|p for levels E|>630 are          
+248CF4cL from (d,t) cross sections measured by 1975Ya11.                        
+248CF CL BAND(G)   KPI=0+ GS BAND                                               
+248CF CL BAND(A)   KPI=2- BAND; { |n 9/2[734], |n 5/2[622]} (PREDOMINANT CONF)  
+248CF2cL the structure assignment was made by 1975Ya11.                         
+248CF CL BAND(B)   KPI=2- BAND; ({ |n 9/2[734], |n 5/2[622]} + PHONON).         
+248CF2cL The structure assignment was made by 1975Ya11.                         
+248CF CL BAND(C)   KPI=7- BAND                                                  
+248CF cG E,M       From {+248}Bk |b{+-} decay and {+252}Fm |a decay             
+248CF  L 0.0          0+               333.5 D   28                         G   
+248CFX L XREF=AB                                                                
+248CF cL T         the half-life and the ratio of |a/SF={ 3.5|*10{+4} {I3}} were
+248CF2cL measured by 1973Hu01. The partial half-life for spontaneous fission    
+248CF3cL calculated from T{-1/2} and |a/SF is T{-1/2}(SF)=3.2|*10{+4} y {I3}.   
+248CF4cL Other measurement: T{-1/2}(SF)={ 4.1|*10{+4} y {I4}} (1968Sk01).       
+248CF2 L %A=99.9971 3$ %SF=0.0029 3                                             
+248CF cL $|a and SF branchings are calculated from                              
+248CF2cL |a/SF={ 3.5|*10{+4} {I3}} (1973Hu01). The nucleus is |b stable.        
+248CF  L 41.53     6  2+                                                    G   
+248CFX L XREF=AB                                                                
+248CF  G 41.53     6           [E2]                     1482                    
+248CF  L 137.81    9  4+                                                    G   
+248CFX L XREF=A                                                                 
+248CF  G 96.28     6           [E2]                     27.3                    
+248CF  L 285       4  6+                                                    G   
+248CFX L XREF=A                                                                 
+248CF  L 592.2     2 (2)-                                                   A   
+248CFX L XREF=BD                                                                
+248CF  G 550.7     1            E1                      0.0137                  
+248CF  L 630       1 (3-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 677       1 (4-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 735       1 (5-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 806       1 (6-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 885       2 (7-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 979       4 (8-)                                                   A   
+248CFX L XREF=D                                                                 
+248CF  L 1477      4 (2-)                                                   B   
+248CFX L XREF=D                                                                 
+248CF  L 1509      3 (3-)                                                   B   
+248CFX L XREF=D                                                                 
+248CF  L 1557      3 (4-)                                                   B   
+248CFX L XREF=D                                                                 
+248CF  L 1577      1 (7-)                                                   C   
+248CFX L XREF=D                                                                 
+248CF  L 1621      3 (5-)                                                   B   
+248CFX L XREF=D                                                                 
+248CF  L 1663      2 (8-)                                                   C   
+248CFX L XREF=D                                                                 
+248CF  L 1686      4 (6-)                                                   B   
+248CFX L XREF=D                                                                 
+248CF  L 1781      5 (9-)                                                   C   
+248CFX L XREF=D                                                                 
+                                                                                
+248CF    248BK B- DECAY (23.7 H)                                 99NDS    199908
+248CF  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248BK  P 0.0+Y        1(-)             23.7 H    2               860      20    
+248CF  N 0.071     5  0.071  5  0.70   5  1.43                                  
+248CF cN NR        I|g(550.7|g)/I(|b{+-})=0.071 {I5} was obtained by 1978Gr10   
+248CF2cN from I|g/total |b counts and also from I|g/|a counts from              
+248CF3cN (|b daughter of {+248}Bk).                                             
+248CF cG $K|a{-1}| x ray(Cf)/I(550|g)={ 0.0055 {I8}} (1978Gr10).                
+248CF2cG                                                                        
+248CF cB IB        |b intensity per 100 {I23}.7-h {+248}Bk decays, measured     
+248CF2cB by 1978Gr10.                                                           
+248CF  L 0.0          0+                                                        
+248CF  B 860       20 45     10          7.55    11                             
+248CFS B EAV=267 7                                                              
+248CF cB E         measured by 1978Gr10 (the Fermi-Kurie endpoint energy of     
+248CF2cB singles |b spectrum).                                                  
+248CF  L 41.53     6  2+                                                        
+248CF  B 818       20 20     10          7.83    23                             
+248CFS B EAV=252 7                                                              
+248CF cB E         not measured; energy is from E|b(to g.s.)=860 and            
+248CF2cB E(2+ level)=41.53.                                                     
+248CF  G 41.53                                                                 S
+248CF cG $Transition was not observed, E|g is from {+252}Fm |a decay.           
+248CF  L 592.2     2  (2)-                                                      
+248CF  B 268       20 5.0    4           6.85    12                             
+248CFS B EAV=73 6                                                               
+248CF cB E         obtained by 1978Gr10 from the Fermi-Kurie end point energy   
+248CF2cB of the |b- spectrum taken in coincidence with the 550.7|g.             
+248CF  G 550.7     1 100       E1                      0.0137                   
+248CFS G KC=0.0109 $ LC=0.00211                                                 
+248CF cG M         |a(K)exp=0.009 {I2} deduced by 1978Gr10 from Cf K| x         
+248CFxcG ray/I|g(550.7|g).                                                      
+                                                                                
+248CF    248ES EC DECAY                                          99NDS    199908
+248CF  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248ES  P 0.0         (2-,0+)           27 M      5              3055      SY    
+248CF  N                       0.997   3                                        
+248CF c  The |e+|b{++} decay of {+248}Es was observed through {+248}Es |a decay.
+248CF2c  The scheme has not been studied. The branching for |e+|b{++} decay     
+248CF3c  was estimated by 1956Ch67 from observed |a counts from {+248}Es        
+248CF4c  and {+248}Cf.                                                          
+                                                                                
+248CF    252FM A DECAY                                           99NDS    199908
+248CF  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+252FM  P 0.0          0+               25.39 H   5              7152.7    20    
+248CF  N 0.011     1           0.999977 2                                       
+248CF PN                                                                    C2  
+248CF2PN TI per 100 |a decays                                                   
+248CF c  T{-1/2}({+252}Fm)=25.39 h {I4} was measured by 1984Ah02. Other         
+248CF2c  measured half-lives: 22.7 h {I7} (1956Fr07), 23.0 h {I13}              
+248CFxc  (1967Ch17).                                                            
+248CF c  %|a({+252}Fm)=99.9977 {I2} is determined by 1984Ah02 by counting |a    
+248CF2c  and fission events simultaneously. {+252}Fm is |b stable.              
+248CF c                                                                         
+248CF c  Q(|a)({+252}Fm)=7152.7 {I20} is recommended by 1995Au04 from E|a of    
+248CFxc  1984Ah02.                                                              
+248CF cA E         Measurements of 1984Ah02. The energies of the main |a        
+248CF2cA groups at 7039|+2 and 6998|+{ 2 keV} are also recommended by 1991Ry01. 
+248CF3cA Other measurements: 1956Fr07, 1967Ch17, 1977Be36.                      
+248CF cA IA        Intensity per 100 |a decays, measured by 1984Ah02.           
+248CF cA HF        r{-0}({+248}Cf)=1.4670 {I8} is calculated from               
+248CFxcA HF(7039|a)=1.0.                                                        
+248CF cG E         Measured by 1984Ah02.                                        
+248CF cG RI        Relative photon intensity measured by 1984Ah02. Conversion   
+248CF2cG factor of { 0.011 {I1}} was obtained by 1984Ah02 for intensities per   
+248CF3cG 100 |a decays by requiring intensity balances at the { 41.5-keV}       
+248CF3cG level and at the ground state.                                         
+248CF cG M         From level scheme; these have not been experimentally        
+248CF2cG determined.                                                            
+248CF CL BAND(A)   KPI=0+ GS BAND.                                              
+248CF  L 0.0          0+                                                    A   
+248CF  A 7039      2 84.0    5  1.0                                             
+248CF  L 41.53     6  2+                                                    A   
+248CF  A 6998      2 15.0    2  3.77   6                                        
+248CF  G 41.53     6  1.0      [E2]                     1482                    
+248CF2 G LC=1076 $ MC=305.6                                                     
+248CF  L 137.81    9  4+                                                    A   
+248CF  A 6904      2 0.97    4  23.0   10                                       
+248CF  G 96.28     6  3.3    3 [E2]                    27.3                     
+248CF2 G LC=19.5 $ MC=5.549 $ NC+=2.217                                         
+248CF  L 285       4  6+                                                    A   
+248CF  A 6759      3 0.023   5   2.2E2 5                                        
+                                                                                
+248CF    249CF(D,T)                    1975YA11                  99NDS    199908
+248CF  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248CF c  E(d)={ 12 MeV}. The cross sections were measured at 90|', 125|' and    
+248CF2c  135|' with respect to the beam direction (1975Ya11).                   
+248CF cL E         Measurements of 1975Ya11.                                    
+248CF cL J         Assigned by 1975Ya11 from comparison of measured cross       
+248CF2cL sections at 90|', 120|', and 135|' with calculated ones.               
+248CF3cL The two 2- bands were identified. From similar patterns for            
+248CF4cL population of band members and from agreement with                     
+248CF5cL theory, 1975Ya11 concluded that both bands contain two quasi-neutron   
+248CF6cL state, |n 9/2[734], |n 5/2[622], and that the 2- band at 1477 is       
+248CF7cL predominantly of phonon character.                                     
+248CF CL BAND(Q)   KPI=2-, |n 9/2[734], |n 5/2[622]                             
+248CF CL BAND(C)   KPI=2-, (|n 9/2[734], |n 5/2[622])+PHONON                    
+248CF CL BAND(V)   KPI=7- BAND                                                  
+248CF  L 593       1  2-                                                    Q   
+248CF  L 630       1  3-                                                    Q   
+248CF  L 677       1  4-                                                    Q   
+248CF  L 735       1  5-                                                    Q   
+248CF  L 806       1  6-                                                    Q   
+248CF  L 885       2  7-                                                    Q   
+248CF  L 979       4  8-                                                    Q   
+248CF  L 1477      4  2-                                                    C   
+248CF  L 1509      3  3-                                                    C   
+248CF  L 1557      3  4-                                                    C   
+248CF  L 1577      1  7-                                                    V   
+248CF  L 1621      3  5-                                                    C   
+248CF  L 1663      2  8-                                                    V   
+248CF  L 1686      4  6-                                                    C   
+248CF  L 1781      5  9-                                                    V   
+                                                                                
+248ES    ADOPTED LEVELS                                          99NDS    199908
+248ES  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248ES  Q -1608     54 6387   60 3129   53 7160   50    1995AU04                 
+248ES cQ $The Q(|a), Q(|b{+-}), S(n) and S(p) were estimated by 1995Au04 from   
+248ES2cQ systematics.                                                           
+248ES  L 0.0          (2-,0+)          27 M      5                              
+248ES cL J         analogy to {+249}Es, {+251}Es, {+253}Es isotopes suggests    
+248ES2cL either |p 3/2[521] or |p 7/2[633] Nilsson state for the 99{+th} proton 
+248ES3cL and analogy to {+243}Pu, {+245}Cm, {+247}Cf suggests                   
+248ES4cL |n 7/2[624] orbital for                                                
+248ES4cL the 149{+th} neutron state. Therefore, the configuration is either     
+248ES5cL K|p=2-: |p 3/2[521], |n 7/2[624] or K|p=0+: |p 7/2[633], |n 7/2[624].  
+248ES cL T         the measured half-lives are { 25 min {I5}} (1956Ch67),       
+248ES2cL { 28 min {I5}} (1970Ah01), { 19 min {I13}} (1989Ha27).                 
+248ES2 L %EC=99.7 3 $ %A AP 0.25                                                
+248ES cL $|e/|a|?400 was estimated by 1956Ch67 from observed                    
+248ES2cL |a counts of {+248}Es and {+248}Cf decays.                             
+248ES cL $|e delayed fission probability was measured by 1980Ga07:|s(production 
+248ES2cL of {+248}Es)/|s(delayed fission)=6|*10{+-30}/2|*10{+-36}=3|*10{+6},    
+248ES3cL yielding |e delayed fission probability=3|*10{+-5}%.                   
+248ES4cL (%SF({+252}Cf g.s.)=2.9|*10{+-3}. See {+252}Cf adopted levels).        
+                                                                                
+248FM    ADOPTED LEVELS                                          99NDS    199908
+248FM  H TYP=ERR$AUT=Y. A. AKOVALI$DAT=17-DEC-2001$COM=Corrected decay modes$   
+248FM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248FM  Q -5332     SY 7731   SY 3996   33 8002   12    1995AU04                 
+248FM cQ $Q(|b{+-}), S(n) and S(p) were obtained by 1995Au04 from systematics.  
+248FM CL BAND(A)   K=0+ GS BAND.                                                
+248FM  L 0.0         0+                  36 S    3                          A   
+248FM cL T         the measured half-lives are { 36 s {I4}} (1966Ak01),         
+248FM2cL 38 s {I4} (1967Nu01), 32 s {I6} (1970Dr05), 24 s {I7} (1973Es01).      
+248FM3cL T{-1/2}=36 s {I3} is the weighted average of 36 s {I4}, 38 s {I4} and  
+248FMxcL 32 s {I6}.                                                             
+248FM cL $T{-1/2}(SF)={ 10 h {I5}} (1967Nu01), |?{ 60 h} (1970Dr05).            
+248FM2 L %A=93 7 $ %SF=0.10 5 $ %EC=7 7                                         
+248FM cL $|a branching was determined by 1993An10 as { 93% {I17}}.              
+248FM2cL The SF branching is calculated from T{-1/2}(SF)={ 10 h {I5}}.          
+248FM  L 44        10 2+                                                    A   
+248FM cL $Level is populated in {+252}No |a decay.                              
+                                                                                
+248FM    252NO A DECAY                                           99NDS    199908
+248FM  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+252NO  P 0.0          0+               2.27 S    14             8549      5     
+248FM  N                       0.58    10                                       
+248FM c  T{-1/2}({+252}No)=2.27 s {I14} is the weighted average of 2.25 s       
+248FM2c  {I+18-16}, measured by 1989La07, and 2.30 s {I22} by 1977Be09. Other   
+248FM3c  measured values: 2.3 s {I3} (1967Gh01), 4.5 s {I15} (1967Mi03), 2.4 s  
+248FM4c  {I2} (1970Og05) { 2.3 s} (1976Fl13).                                   
+248FM c                                                                         
+248FM c  The branching of %|a={ 58 {I10}} is suggested by the evaluator from    
+248FM2c  measured |a/SF, calculated T{-1/2}(|a)/T{-1/2}(|b{++}) and %|a         
+248FM3c  calculated from r{-0}({+248}Fm) parameter. See {+252}No adopted level  
+248FMxc  for details.                                                           
+248FM c                                                                         
+248FM c  Q(|a)({+252}No)={ 8549 {I5}} is recommended by 1995Au04.               
+248FM cA E         Measurements by 1977Be09. Other measurement:                 
+248FMxcA 1967Gh01, 1967Mi03.                                                    
+248FM cA IA        Intensity per 100 |a decays, measured by 1977Be09.           
+248FM2cA The HF(2+) systematics suggests HF(8372|a)={ 3.5 {I5}}; from           
+248FM4cA this hindrance factor, I|a(to g.s.)=83 {I3}, I|a(to 2+)=17 {I3}        
+248FM5cA are obtained.                                                          
+248FM cA HF        r{-0}({+248}Fm)=1.474 {I16} is predicted from the r{-0}      
+248FMxcA systematics.                                                           
+248FM CL BAND(A)   K=0+ GS BAND.                                                
+248FM  L 0.0          0+                                                    A   
+248FM  A 8415      6  75     AP 1.0                                             
+248FM  L 44        10 2+                                                    A   
+248FM  A 8372      8  25     AP 2.2    AP                                       
+                                                                                
+248MD    ADOPTED LEVELS                                          99NDS    199908
+248MD  H TYP=FUL$AUT=Y. A. AKOVALI$CIT=NDS 87, 249 (1999)$CUT=1-Jul-1998$       
+248MD  Q              7042   SY 1616   SY 8697   SY    1995AU04                 
+248MD  L 0.0                           7 S       3                              
+248MD cL T         measured by 1973Es01.                                        
+248MD cL $Assignment: {+241}Am({+12}C,5n), parent of {+248}Fm (1973Es01).       
+248MD2 L %EC=80 10 $ %A=20 10 (1973ES01)                                        
+248MD cL $Probability of |e delayed fission was found by 1980Ga07               
+248MD2cL to be <0.05%. The adopted SF branching of {+248}Fm g.s. is 0.10%       
+248MDxcL {I5}.                                                                  
+                                                                                
