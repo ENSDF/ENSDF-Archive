@@ -1,0 +1,104 @@
+268      COMMENTS                                                00NDS    200006
+268   C  TITL$Evaluation for A=268                                              
+268   c  AUTH$R.B. Firestone, and J. Gilat                                      
+268   c  INST$Nuclear Science Division                                          
+268  #c       Lawrence Berkeley National Laboratory                             
+268  #c       1 Cyclotron Road                                                  
+268  #c       Berkeley, California 94720                                        
+268   c  ABST$These data are mainly from cold fusion experiments performed at   
+268  2c  GSI/Ship, Dubna, and Berkeley. The experiments generally involve mass  
+268  3c  separation of heavy elements followed by implantation into a           
+268  4c  position-sensitive alpha-particle detector. The position, energy, and  
+268  5c  time with respect to implantation are recorded. Successive decays at a 
+268  6c  given position are correlated into a decay chain linking the heaviest  
+268  7c  cold fusion product to lighter nuclei which also may be previously     
+268  8c  unknown. In some cases the decay chain ends in spontaneous fission,    
+268  9c  and some alpha particles escape the detector leaving only partial      
+268  ac  energy signals. When multiple alpha decay chains are observed for a    
+268  bc  given parent, the evaluators have made subjective assignments to       
+268  cc  isomer and ground states based on comparable alpha particle energies   
+268  dc  and decay times.                                                       
+268   c  CUT$April 1, 2000                                                      
+268   C  CIT$NDS 90, 391 (2000)                                                 
+268   c  COMM$Significant use is made of alpha energy and half-life calcuations 
+268  2c  in making isotope assignments. The decay chains starting at A=289 and  
+268  3c  A=293 are not connected to known nuclei and are assigned, in part, on  
+268  4c  the basis of reaction systematics. The evaluators have made extensive  
+268  5c  use of calculated masses and lifetimes from 1997Mo25. These authors    
+268  6c  calculate alpha-decay lifetimes using the Viola-Seaborg relation       
+268  8c  log(T{-1/2}(|a))=(aZ + b)|*Q(|a){+1/2} +(cZ + d) where T{-1/2}(|a) is  
+268  ac  in seconds, Q(|a) in MeV, and a=1.66175, b=-8.5166, c=-0.20228, and    
+268  bc  d=-33.9069.                                                            
+268   c  Various spin and parity assignments have been proposed for the these   
+268  2c  superheavy elements. Some of the suggested values are provided by the  
+268  3c  evaluators without comment. The reader is referred to the original     
+268  4c  publications for details. From Nilsson model calculations (1996FiZY),  
+268  5c  at zero deformation there is a shell gap at Z=114 but no strong        
+268  6c  neutron shell gap for N>126. The available single-particle shell model 
+268  7c  states at Z<114 are 2f7/2, 1i13/2, and 1h9/2, and for Z>114 2f5/2 and  
+268  8c  3p3/2.  The expected order of shell model neutron states for N>126 is  
+268  9c  2g9/2, 1i11/2, 1j15/2, 3d5/2, 2g7/2, 4s1/2, 3d3/2, and 2h11/2. In the  
+268  ac  case of a finite deformation, the theoretical level structure picture  
+268  bc  becomes much more complex. The data are too limited to distinguish the 
+268  cc  various configurations. However, there are numerous instances of       
+268  dc  isomerism consistent with the wide range of available spin states.     
+268  ec  There is also strong evidence of alpha decay to excited states         
+268  fc  indicating that ground state structure may change substantially from   
+268  gc  parent to daughter. The evaluators emphasize that there is too little  
+268  hc  data available to infer Q(|b{+-})values and assign isotope and isomer  
+268  ic  levels with great confidence.                                          
+268   c  These evaluations are dedicated to the memory of Glenn Seaborg.        
+                                                                                
+268      REFERENCES                                                       200006
+268    R 1995AU04 JOUR NUPAB 595 409                                            
+268    R 1995HO04 JOUR ZPAAD 350 281                                            
+268    R 1995HO27 JOUR RAACA 70/71 135                                          
+268    R 1996FIZY BOOK Table of Isotopes, 8th Ed., John Wiley and Sons          
+268    R 1997MO25 JOUR ADNDA 66 131                                             
+268    R 1997SM03 JOUR PRVCA 56 812                                             
+                                                                                
+268MT    ADOPTED LEVELS                                          00NDS    200006
+268MT  H TYP=FUL$AUT=R.B. Firestone, and J. Gilat$CIT=NDS 90, 391 (2000)$       
+268MT2 H CUT=1-APR-2000$                                                        
+268MT c  1995Ho04: GSI/ship cold fusion experiment. {+209}Bi({+64}Ni,n) E=5.0   
+268MT2c  MeV/a. Total of 2.2|*10{+18} projectile particles.                     
+268MT3c  Observed three position and time correlated chains of |a particle      
+268MT4c  events. Determined |a energies and time intervals between              
+268MT5c  successive particles. Assigned to decay of {+272}111 by consistency of 
+268MT6c  lower chain member energies and lifetimes with known Db and Lr data.   
+268MT7c  Second member of each chain corresponds to |a decay of {+268}Mt. The   
+268MT8c  measured |a energies and emission times for the three events were      
+268MT9c  E1=10260 {I20} keV, t1=71 ms; E2=10100 {I20} keV, t2=170 ms;           
+268MTAc  E3=10220 {I20} keV, t3=72 ms                                           
+268MTBc  consistent with one parent state and two daughter states.              
+268MT  Q  -4400    SY 6900   SY   700  SY 10700   SY   1995AU04                 
+268MT  L 0+X                           0.07 S    +10-3                          
+268MT2 L %A=100                                                                 
+268MT cL J$1997Mo25 calculate 11/2+ for odd proton, 1/2+ for odd neutron.       
+268MT cL T$from 1995Ho04: maximum likelihood average of 50, 120 and 50 ms.      
+268MT cL %A$predicted |b (1997Mo25) and SF (1995Ho27,1997Sm03) half-lives       
+268MT2cL much longer than those predicted and observed for |a emission.         
+268MT3cL No spontaneous fission events observed in 1995Ho04.                    
+268MT4cL Identification of other levels in {+268}Mt prevented by the missing    
+268MT5cL |a energies in two of the three events of parent {+272}111 decay       
+268MT6cL (escape of |a from detector)                                           
+                                                                                
+268MT    27211 A DECAY                 1995HO04                  00NDS    200006
+268MT  H TYP=FUL$AUT=R.B. Firestone, and J. Gilat$CIT=NDS 90, 391 (2000)$       
+268MT2 H CUT=1-APR-2000$                                                        
+268MT c  Produced by {+209}Bi({+64}Ni,n) E=5.0 MeV/a. Observed three            
+268MT2c  position and time correlated chains of |a particle events.             
+268MT3c  Determined |a energies and time intervals between successive |a        
+268MT4c  particles. Assigned to decay of {+272}111 by consistency of lower chain
+268MT5c  member energies and lifetimes with known Db and Lr data.               
+268MT6c  For two of the three events no first step |a energy was determined     
+268MT7c  due to escape. 0+x to 0+x or g.s.                                      
+268MT8c  transition assumed for the measured 10820 {I20} keV |a.                
+27211  P  0+X                             1.5 MS +20-5           10980    20    
+268MT  N                          1.0                                           
+268MT  L 0+X                             0.07 S  +10-3                          
+268MT cL T$maximum likelihood average of 50, 120 and 50 ms (1995Ho04).          
+268MT  A 10820     20  100   AP                                                 
+268MT cA E$from 1995Ho04: only one event observed                               
+268MT cA IA$based on one event.                                                 
+                                                                                
