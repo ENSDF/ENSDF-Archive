@@ -1,0 +1,706 @@
+253      COMMENTS                                                99NDS    199911
+253   C  TITL$NUCLEAR DATA SHEETS FOR A=253                                     
+253   C  AUTH$AGDA ARTNA-COHEN                                                  
+253   C  INST$Under subcontract to                                              
+253  #C       Nuclear Data Project                                              
+253  #C       Oak Ridge National Laboratory                                     
+253   C  ABST$Experimental data pertaining to nuclei with A=253 have been       
+253  2C  compiled and evaluated. Inconsistencies and discrepancies are noted.   
+253  3C  Where possible, level and decay schemes have been presented. If no     
+253  4C  experimental information is available, values from calculations or     
+253  5C  systematics may be suggested.                                          
+253   C  CUT$All data received by JULY 1999 have been included.                 
+253   c  ACKN$The advice and assistance of the members of the Nuclear Data      
+253  2c  Project (Oak Ridge National Laboratory) and National Nuclear Data      
+253  3c  Center (Brookhaven National Laboratory) are gratefully acknowledged.   
+253   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+253  +c  by Lockheed Martin Energy Research Corporation for the U.S.            
+253  +c  Department of Energy, under contract DE-AC05-96OR22464, subcontract    
+253  +c  54X-SW654V.                                                            
+253   C  COMM$The following expressions were used for calculating the           
+253  2C  rotational parameters ^A, ^B, and a:                                   
+253  #C  For J=1/2 bands:                                                       
+253  #C  E(J)=E{-0} + a[J(J+1) + (-1){+(J+1/2)} a(J+1/2)]                       
+253  #C  For J NE 1/2 bands:                                                    
+253  #C  E(J)=E{-0} + AJ(J+1) + B[J(J+1)]{+2}                                   
+253   C  The nuclei radii, r{-0}, used in the calculations of ALPHA decay       
+253  2C  hindrance factors, HF, were obtained by extrapolation from the data    
+253  3C  presented in 1998Ak04                                                  
+253   C  CIT$NDS 88, 155 (1999)                                                 
+                                                                                
+253      REFERENCES                                              99NDS    199911
+253    R 1956JO09 JOUR PHRVA 102 203                                            
+253    R 1958ST50 JOUR RMPHA 30 585                                             
+253    R 1959SI88 JOUR JINCA 11 261                                             
+253    R 1965ME02 JOUR JINCA 27 33                                              
+253    R 1966RG01 JOUR PHRVA 148 1192                                           
+253    R 1967AH02 JOUR PHRVA 164 1537                                           
+253    R 1967AS02 JOUR PHRVA 158 1073                                           
+253    R 1967GH01 JOUR PRLTA 18 401                                             
+253    R 1967MI03 JOUR AENGA 22 90                                              
+253    R 1969DRZZ REPT ORNL 4437 P 28                                           
+253    R 1969GH01 JOUR PRLTA 22 1317                                            
+253    R 1970ES02 JOUR PRVCA C2 1058                                            
+253    R 1970FI12 JOUR NUPAB A154 407                                           
+253    R 1970WO14 JOUR JOSAA 60 1297                                            
+253    R 1971ES01 JOUR PRVCA C4 632                                             
+253    R 1971GHZV REPT UCRL-20426,P47, A Ghiorso,9/14/71                        
+253    R 1971HO16 JOUR NUPAB A169 641                                           
+253    R 1972EL21 JOUR NDSBA B8 345                                             
+253    R 1973BE33 JOUR PRLTA 31 647                                             
+253    R 1974BEWM REPT ORNL-4976,P37,Bemis                                      
+253    R 1975GO05 JOUR PLRAA A11 499                                            
+253    R 1976BEYM REPT ORNL-5137,P73,Bemis, Jr.                                 
+253    R 1976BEZY REPT ORNL-5111,P58,Bemis                                      
+253    R 1976FLZN REPT CERN-76-13,P542,Flerov                                   
+253    R 1976OG02 JOUR NUPAB A273 505                                           
+253    R 1977FLZY REPT JINR-E7-10128,Flerov                                     
+253    R 1981AH01 JOUR NUPAB 352 425                                            
+253    R 1982AH01 JOUR NUPAB 373 434                                            
+253    R 1982PO13 JOUR RADKA 24 494                                             
+253    R 1985HE06 JOUR ZPAAD 321 317                                            
+253    R 1985HE22 JOUR ZPAAD 322 557                                            
+253    R 1985PO11 JOUR PRVCA 32 572                                             
+253    R 1986HE28 JOUR JCOMA 122 445                                            
+253    R 1987PO22 JOUR RADKA 29 447                                             
+253    R 1988IO05 JOUR RRPQA 33 1075                                            
+253    R 1989MU09 JOUR ZPAAD 333 163                                            
+253    R 1989RA17 JOUR ADNDA 42 189                                             
+253    R 1991RY01 JOUR ADNDA 47 205                                             
+253    R 1992BU03 JOUR JPGPE 18 143                                             
+253    R 1992KA08 JOUR RAACA 56 1                                               
+253    R 1993BU09 JOUR ADNDA 54 53                                              
+253    R 1993MO18 JOUR NUPAB 563 21                                             
+253    R 1994CW02 JOUR NUPAB 573 356                                            
+253    R 1995AU04 JOUR NUPAB 595 409                                            
+253    R 1995MO29 JOUR ADNDA 59 185                                             
+253    R 1996ST28 JOUR NUPAB 611 332                                            
+253    R 1997HE29 JOUR ZPAAD 359 415                                            
+253    R 1997MO25 JOUR ADNDA 66 131                                             
+253    R 1997PA22 JOUR JPGPE 23 939                                             
+253    R 1998AK04 JOUR NDSBA 84 1                                               
+253    R 1999HE11 JOUR JPGPE 25 877                                             
+                                                                                
+253CF    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+253CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253CF  Q 288       6  4804   4  6520   SY 6126   4     1995AU04                 
+253CF CQ           Estimated DSP=200 (1995Au04)                                 
+253CF PN                                                                     6  
+253CF C                                                                         
+253CF C  Calculations, compilations:                                            
+253CF C  Favored ALPHA decay: 1993Bu09, 1992Bu03                                
+253CF C  GS properties: 1997Mo25, 1995Mo29                                      
+253CF C  Single-particle NILSSON levels: 1994Cw02                               
+253CF C                                                                         
+253CF C  1994Cw02 have calculated the following single-particle level sequence: 
+253CF2C  GS 1/2[620], 0.02 MEV 3/2[622], 0.05 MEV 7/2[613], 0.17 MEV 11/2[725], 
+253CF3C  0.43 MEV 9/2[615]                                                      
+253CF  XA257FM A DECAY                                                          
+253CF CL E         From 257FM A DECAY. The band assignments are those proposed  
+253CF2CL by 1967As02 and 1982Ah01.                                              
+253CF CL BAND(A)   7/2[613]                                                     
+253CF2CL ^A=6.90 KEV 5, ^B=-1.3 EV 8, E{-0}=-108.4 KEV 4                        
+253CF CL BAND(B)   9/2[615]                                                     
+253CF2CL ^A=7.29 KEV 2 (if B=0.0), E{-0}=60.6 KEV 5                             
+253CF CG           All G data are from 257FM A DECAY                            
+253CF  L 0.0         (7/2+)            17.81 D   8                          A   
+253CF2 L %A=0.31 4$ %B-=99.69 4 (1966RG01)                                      
+253CFX L XREF=A                                                                 
+253CF CL J         allowed or first forbidden non-unique B- decays to 7/2+ GS   
+253CF2CL and (9/2+) excited state in 253ES limits J to 7/2 or 9/2.              
+253CF2CL NILSSON model suggests CONF=(N,7/2(613)) for ^N=155.                   
+253CF CL T         from 1969DrZZ; other: 17.6 D 2 (1965Me02). Both results were 
+253CF2CL deduced from the growth of 253ES (1965Me02)                            
+253CF  L 61.61     8  (9/2+)                                                A   
+253CFX L XREF=A                                                                 
+253CF CL J         M1+E2 G to (7/2+); band assignment                           
+253CF  G 61.6      1  100       M1+E2     0.27   2      50.7  18                
+253CF  L 136.62    9  (11/2+)                                               A   
+253CFX L XREF=A                                                                 
+253CF CL J         (M1) to (9/2+); band assignment                              
+253CF  G 75.0      1  100    9  (M1)                    21.3                    
+253CF  G 136.7     2  30     10                                                 
+253CF  L 241.01    8  (9/2+)                                                B   
+253CFX L XREF=A                                                                 
+253CF CL J         M1+E2 G to (7/2+) GS, (M1) G to (11/2+) level                
+253CF  G 104.4     1  5.6    5  (M1)                    8.18                    
+253CF  G 179.4     1  79     6  M1+E2     0.58   13     6.3   5                 
+253CF  G 241.0     1  100    6  M1+E2     1.06   13     1.9   2                 
+253CF  L 321.21    22 (11/2+)                                               B   
+253CFX L XREF=A                                                                 
+253CF CL J         (M1+E2) G to (9/2+) level; band assignment                   
+253CF  G 80.2      2            (M1+E2)                 41    17                
+253CF  L   417     5  (13/2+)                                               B   
+253CFX L XREF=A                                                                 
+253CF CL J         ALPHA decay from (9/2+) 257FM; band assignment               
+                                                                                
+253CF    257FM A DECAY                 1967AS02,1982AH01         99NDS    199911
+253CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257FM  P  0.0         (9/2+)           100.5 D   2               6863.8   14    
+253CF  N 1.0         1         0.99790 4                                        
+253CF PN             1                                                      C   
+253CF2PN IA PER 100 A DECAYS OF PARENT                                          
+253CF CL E         From least-squares fit to EG, unless otherwise noted         
+253CF CL J         From adopted levels                                          
+253CF CA E,IA      From 1982Ah01, unless otherwise noted                        
+253CF CA HF        R0(253CF)=1.5055                                             
+253CF CA E(A),IA(A)$Recommended value from 1991Ry01 based on adjusted           
+253CF2CA measurements of 1967As02 and 1982Ah01                                  
+253CF CG           XK(CF)=58% 4 (from G spectrum, 1982Ah01); XK(CF)=53% 3       
+253CF2CG (from measured I(CEK), 1982Ah01)                                       
+253CF CG E,RI      From 1982Ah01; other: 1967As02                               
+253CF CG M,MR      From I(CE) and RI of 1981Ah01; both intensities are given    
+253CF2CG in % A-DECAY                                                           
+253CF  L 0.0          (7/2+)                                                    
+253CF  A  6752     3  0.58   6  2.3E+3 3                                    A   
+253CF  L 61.61     8  (9/2+)                                                    
+253CF  A 6695      3  3.4    2   214   14                                       
+253CF CA IA        weighted average of 3.2 3 (1967As02) and 3.5 3 (1982Ah01)    
+253CF CA HF        see 1982Ah01 for calculation of HF(6695A) including ^Coriolis
+253CF2CA interaction between 7/2[613] and 9/2[615] bands.                       
+253CF  G 61.6      1  1.45   8  M1+E2    0.27    2      50.7  18                
+253CFS G               LC=   37.4 13$MC=    9.6  4$NC+=   3.75 15               
+253CF CG M,MR      EL12C=31 3, L12/L3=6.7 9, L:M:N+=51 7: 15.0 15: 6.7 7        
+253CF2CG (1982Ah01). Theory L12C=32.8 9, L12/L3=7.2 10, L:M:N+=51: 13.1 5: 5.1 2
+253CF  L 136.62    9 (11/2+)                                                    
+253CF  A 6622         1.2    LT  280   GT                                      S
+253CF  G 75.0      1  0.200  17 (M1)                    21.3                    
+253CFS G               LC=  15.9$ MC=   3.94$ NC+=  1.52                        
+253CF CG M         EL12C=16.5 29 (1982Ah01). Theory: L12C=15.8                  
+253CF  G 136.7     2  0.06   2    [E2]                  5.59                    
+253CFS G KC= 0.124$ LC=3.91$ MC=1.11$ NC+=  0.445                               
+253CF  L 241.01    8  (9/2+)                                                    
+253CF  A  6519.5   14 93.8   7    1.19 3                                    A   
+253CF  G 104.4     1  0.62   5  (M1)                    8.18                    
+253CFS G               LC=   6.10   $MC=  1.50$ NC+=  0.584                     
+253CF CG M         EL12C=5.3 8 (1982Ah01). Theory: L12C=6.08                    
+253CF  G 179.4     1  8.7    7  M1+E2     0.58   13     6.3   5                 
+253CFS G KC=    4.6  5$LC=  1.26 1$ MC= 0.322 1$ NC+= 0.125 1                   
+253CF CG RI        absolute measurement in % of ALPHA decay.                    
+253CF CG M,MR      EKC=4.6 5, K:L12:M:no=40 3: 9.3 9: 2.6 3: 1.0 3 (1982Ah01).  
+253CF2CG Theory: KC=4.6 5, K:L12:M:no=40: 11.0: 2.81: 1.09                      
+253CF  G 241.0     1  11.0   6  M1+E2     1.06   13     1.91  18                
+253CFS G KC=   1.31 17$LC=  0.444 15$MC=  0.116  3$NC+= 0.0449 10               
+253CF CG M,MR      EKC=1.31 13, K:L12:L3:M=14.4 12: 4.2 4: 0.53 18: 1.2 2.      
+253CF2CG Theory: KC=1.31 17, K:L12:L3:M=14.4: 4.4 3: 0.49 5: 1.27 3             
+253CF  L 321.21    22 (11/2+)                                                   
+253CF  A 6441      3  2.0    2    24   3                                        
+253CF  G 80.2      2  0.085  9  (M1+E2)                 41    17                
+253CFS G               LC=29 16$ MC=8 5$ NC+=3.2 20                             
+253CF CG M         intensity balance at the 321.2 level suggests M1+E2          
+253CF2CG multipolarity                                                          
+253CF  L 417       5  (13/2+)                                                   
+253CF CL E         calculated from EA                                           
+253CF  A 6346      5  0.3    1    55   20                                       
+253CF  G 96        5            [M1,E2]                 19    6  0.3      LE   S
+253CFS G LC=14 6$ MC=3.8 19$ NC+=1.5 8                                          
+253CF CG TI        from intensity balance                                       
+                                                                                
+253ES    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+253ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253ES  Q -334      4  6350   50 4310   5  6739.165     1995AU04                 
+253ES PN                                                                     6  
+253ES C                                                                         
+253ES C  Calculations, compilations:                                            
+253ES C  ALPHA decay: 1996St28, 1993Bu09, 1992Bu03                              
+253ES C  GS properties: 1997Mo25, 1995Mo29                                      
+253ES C  Pion decay: 1988Io05                                                   
+253ES C  Single-particle NILSSON levels: 1994Cw02                               
+253ES C                                                                         
+253ES C  1994Cw02 calculate the following single-particle level sequence:       
+253ES2C  GS 7/2[633], 0.29 MEV 3/2[521], 0.32 MEV 1/2[521], 0.58 MEV 7/2[514],  
+253ES3C  0.62 MEV 1/2[660], 0.71 MEV 5/2[642]                                   
+253ES  XA253CF B- DECAY                                                         
+253ES  XB253FM EC DECAY                                                         
+253ES  XC257MD A DECAY                                                          
+253ES CL E         From 257MD ALPHA decay, unless otherwise noted               
+253ES CL BAND(A)   7/2[633]                                                     
+253ES2CL ^A=5.16 KEV 2 (if B=0), ^E{-0}=-81.3 KEV 3                             
+253ES CL BAND(B)   3/2[521]                                                     
+253ES2CL ^A=6.6 KEV 10 (if B=0), ^E{-0}=81 KEV 6                                
+253ES CL BAND(C)   7/2[514]                                                     
+253ES2CL ^A=7.11 KEV 22 (if B=0), ^E{-0}=259 KEV 3                              
+253ES CG           All G data are from 257MD ALPHA decay, unless otherwise      
+253ES2CG noted                                                                  
+253ES  L 0            7/2+             20.47 D   3                          A   
+253ES2 L MOMM1=4.10 7$ MOME2=6.7 8 (1989RA17,1975GO05)                          
+253ES2 L %A=100$ %SF=8.7E-6 3                                                   
+253ESX L XREF=ABC                                                               
+253ES CL J         J=7/2 from optical spectroscopy (1970Wo14), PI=+ from CONF.  
+253ES2CL CONF=(P,7/2(633)) from MOMM1 (1972El21)                                
+253ES CL T         from 20.467 D 24 (1969DrZZ); others: 20.50 D 17 (1987Po22),  
+253ES2CL 20.31 D 16 (1982Po13), 20.7 D 3 (1966Rg01), 20.03 D 1 (1956Jo09)       
+253ES CL %SF       from a/SF=1.15E+7 3 (1965Me02), resulting in T(SF)=6.4E+5 Y 2
+253ES  L 46.4      2  (9/2+)                                                A   
+253ESX L XREF=AC                                                                
+253ES CL J         band assignment.                                             
+253ES  G 46.4      1  100                                                       
+253ES CG E         from 253CF B- decay                                          
+253ES  L   80      8  (11/2+)                                               A   
+253ESX L XREF=C                                                                 
+253ES CL J         band assignment                                              
+253ES  L  106      4  (3/2-)                                                B   
+253ESX L XREF=BC                                                                
+253ES CL J         the 106, 139 and 181 levels seem to form a rotational        
+253ES2CL band; HF(ALPHA) to rotational band members indicate a band with low    
+253ES3CL ^K value (HF from ^K=7/2 parent decreases with increasing J value).    
+253ES4CL Lowest low ^K single-particle level expected: CONF=(P,3/2(521))        
+253ES CL T         T GT 1 US from ^RUL                                          
+253ES  G  106      4   100      [M2]                    67    8                S
+253ES  L  139      3  (5/2-)                                                B   
+253ESX L XREF=C                                                                 
+253ES CL J         band assignment                                              
+253ES  L  181.3    5   (7/2-)                                               B   
+253ESX L XREF=C                                                                 
+253ES CL J         band assignment                                              
+253ES  G  181.3    5   100                                                      
+253ES  L  371.4    1   (7/2-)                                               C   
+253ESX L XREF=C                                                                 
+253ES CL J         G's to 7/2+ GS and (9/2+) level indicate JPI 5/2+,7/2,9/2+.  
+253ES2CL From NILSSON model the most likely single-particle CONF=(P,7/2(514)).  
+253ES  G  325.1    2    21   3                                                  
+253ES  G  371.4    1   100   5                                                  
+253ES  L  435      1   (9/2-)                                               C   
+253ESX L XREF=C                                                                 
+253ES CL J         band assignment; favored ALPHA decay from 257MD.             
+253ES  G  388.5    15   100                                                     
+                                                                                
+253ES    253CF B- DECAY                                          99NDS    199911
+253ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253CF  P 0           (7/2+)            17.81 D   8               288      6     
+253ES  N             1.0       0.9969  4 1.0031                                 
+253ES C  1982Ah01: daughter of 257FM; measured EG                               
+253ES CL J         From adopted levels                                          
+253ES CG $No G observed, RI<1% for EG 100 to 700 KEV (quoted in 1958St50 and    
+253ES2CG subsequent ^Table of Isotopes)                                         
+253ES  L   0.0         7/2+                                                     
+253ES  B               50    AP             7.2  AP                             
+253ESS B EAV=79.1 18                                                            
+253ES CB E         0.27 MEV, (mag spect, quoted in 1958St50 and subsequent      
+253ES2CB Table of Isotopes)                                                     
+253ES CB IB        from LOGFT AP 7.2 (from CONF=(P,7/2(633)) to                 
+253ES2CB CONF=(N,7/2(613)) transition in 249ES EC decay)                        
+253ES  L  46.4     2  (9/2+)                                                    
+253ES  B               50    AP             7.0  AP                             
+253ESS B EAV=65.5 18                                                            
+253ES CB E         0.17 MEV? (mag spect, quoted in 1958St50 AND subsequent      
+253ES2CB Table of Isotopes)                                                     
+253ES  G  46.4     1            [M1,E2]                                         
+253ES CG E         G observed in 257FM ALPHA decay (1982Ah01). G exhibits growth
+253ES2CG during decay which suggests that it belongs in the decay of 257FM      
+253ES3CG daughter, 253CF. 253CF decays mainly by B- (%B-=99.69 4); 253CF ALPHA  
+253ES4CG decay does not show a G of this energy.                                
+                                                                                
+253ES    253FM EC DECAY                1967AH02                  99NDS    199911
+253ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253FM  P  0.0         (1/2)+           3.00 D    12               334     4     
+253ES  N             1.0       0.88    1 1.1364                                 
+253ES C  1967Ah02: 252CF(A,3N)253FM ALPHA: E=40 MEV, ion chem.                  
+253ES2C  Measured A, G, CE, XK(ES), AG                                          
+253ES CL           T and Q(B-) require that EC decay go to a level with J=1/2   
+253ES2CL or 3/2. From NILSSON model, one expects 3/2[521] and 1/2[521].         
+253ES3CL No direct decay to 7/2+ GS is expected                                 
+253ES4CL (third forbidden LOGFT>12.8).                                          
+253ES CL           From 257MD ALPHA decay (1993Mo18)                            
+253ES2CL the 3/2[521] ^Nilssen level is located at 106 KEV 4. If 100% of        
+253ES3CL EC decay goes through this level, then LOGFT=5.74 4. (LOGFT=5.90 1     
+253ES4CL for the 1/2[620] to 3/2[521] transition in the B- decay of 249CM.)     
+253ES CL E,J       From adopted levels                                          
+253ES CE           Q(EC)=334 4 (1995Au04)                                       
+253ES CE           J(253FM)=(1/2)+, T(253FM)=3.00 D 12                          
+253ES CG           Looked for (CE)(XK) prompt coincidences; only prompt         
+253ES2CG CE line (with E>50) observed was the CEK of 272G of 249CF              
+253ES3CG (ALPHA decay daughter) (1967Ah02). An M2 transition of this energy     
+253ES4CG would be EXPECTED to have T GT 1 US.                                   
+253ES CG           XK(ES)/272G(249CF)=17.3 10 (1967Ah02), which gives           
+253ES2CG XK(ES)=0.51 9 per 253FM EC decay (if I(272G)=0.22 per 253FM ALPHA      
+253ES3CG decay (^A=249 NDS)). From the proposed decay scheme I(XK)=0.374 18     
+253ES4CG from ^K-shell electron capture.                                        
+253ES  L 0.0          7/2+                                                      
+253ES  L   106     4  (3/2-)                                                    
+253ES  E                          100  LE   5.7  GE              100      LE    
+253ESS E  CK=0.382 18 $CL=0.432 12 $CM+=0.186 6                                 
+253ES  G   106     4            [M2]                    67    8                S
+253ESS G LC=65 7$ MC=1.60 19$ NC+=0.63 7                                        
+253ES CG CC        the uncertainties in the conversion coefficients are due to  
+253ES2CG the uncertainty in EG.                                                 
+                                                                                
+253ES    257MD A DECAY                 1993MO18                  99NDS    199911
+253ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257MD  P 0.0         (7/2-)            5.52 H    5              7557.6    10    
+253ES  N   0.95    5            0.15   3                                        
+253ES CN BR        from %EC of 257MD determined by the ingrowth of 257FM        
+253ES2CN ALPHA group (1993Mo18)                                                 
+253ES PN                                                                     3  
+253ES C  1993Mo18: 254ES+180 E(180)=105 MEV, 254ES+22NE E(22NE)=125 MEV, MS     
+253ES2C  ion chem. Measured ALPHA, G, SF, AG                                    
+253ES C  Others: 1970Fi12, 1971Ho16                                             
+253ES CL           The level scheme is that proposed by 1993Mo18                
+253ES CL E,J       From 1993Mo18                                                
+253ES CL BAND(A)   7/2[633]                                                     
+253ES CL BAND(B)   3/2[521]                                                     
+253ES CL BAND(C)   7/2[514]                                                     
+253ES CA           All data are from 1993Mo18                                   
+253ES CA IA        Intensity per 100 ALPHA decays                               
+253ES CA HF        R0(253ES)=1.493                                              
+253ES CG           All data are from 1993Mo18                                   
+253ES CG           I(XK)(ES)/I(7074A): I(XKA2)=0.034 5, I(XKA1)=0.055 7,        
+253ES2CG I(XKB13)=0.026 6 (1993Mo18). From level scheme I(XK)=0.028, not in     
+253ES3CG agreement with measured I(XK) (evaluator).                             
+253ES CG RI        Relative to I(7074A)=100 5                                   
+253ES  L     0.0     7/2+                                                   A   
+253ES  A  7440     2    0.36 6  1.23E+4                                         
+253ES  L    46.3   3  9/2+                                                  A   
+253ES  A  7403     6    0.25 19 1.2E+4 10                                       
+253ES  L    80     8  11/2+                                                 A   
+253ES  A  7361     7    0.10 10 2.2E+4 23                                       
+253ES  L   106     4   3/2-                                                 B   
+253ES  A  7336     3    0.13 9  1.3E+4 10                                       
+253ES  L   139     3   5/2-                                                 B   
+253ES  A  7303     2    0.25 5  5.1E+3 15                                       
+253ES  L   181.3   5   7/2-                                                 B   
+253ES  A  7260     2    0.20 5  4.4E+3 14                                       
+253ES  G   181.3   5   2.9   8  [E1]                    0.142                   
+253ESS G KC=0.108$ LC=0.0260$ MC=0.00641$ NC+=0.00239                           
+253ES  L   371.4   1   7/2-                                                 C   
+253ES  A  7074     1   95.4      1.6   4                                        
+253ES  G   325.1   2  17.5   21 [E1]                    0.0400                  
+253ESS G KC=0.0312$ LC=0.00662$ MC=0.00163$ NC+=0.00061                         
+253ES  G   371.4   1  82     4  [E1]                    0.0305                  
+253ESS G KC=0.0238$ LC=0.00495$ MC=0.00121$ NC+=0.00045                         
+253ES  L   435     2   9/2-                                                 C   
+253ES  A  7014     6    3.3  AP   25   5                                        
+253ES  G   388.5   15   0.5  AP [E1]                    0.0278                  
+253ESS G KC=0.0218$ LC=0.00450$ MC=0.00110$ NC+=0.00041                         
+                                                                                
+253FM    ADOPTED LEVELS                                          99NDS    199911
+253FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253FM  Q -1960     SY 5541   7  5240   50 7197   4     1995AU04                 
+253FM CQ           Estimated DQ-=210 (1995Au04)                                 
+253FM C                                                                         
+253FM C  Calculations, compilations:                                            
+253FM C  ALPHA decay: 1993Bu09, 1992Bu03                                        
+253FM C  Binding energy, deformation parameters: 1997Pa22                       
+253FM C  GS properties: 1997Mo25, 1995Mo29                                      
+253FM C  Heavy ion emission: 1985Po11                                           
+253FM C  Single-particle NILSSON levels: 1994Cw02                               
+253FM C                                                                         
+253FM C  1994Cw02 have calculated the following single-particle level sequence: 
+253FM2C  GS 1/2[620], 0.11 MEV 3/2[622], 0.24 MEV 7/2[613], 0.33 MEV 11/2[725], 
+253FM3C  0.38 MEV 9/2[734], 0.75 MEV 9/2[615]                                   
+253FM  XA257NO A DECAY                                                          
+253FM CL E         Based on the assumption that the 8320 ALPHA from 257NO       
+253FM2CL feeds the 253FM GS                                                     
+253FM CL BAND(A)   1/2[620]                                                     
+253FM  L 0.0          (1/2)+           3.00 D    12                         A   
+253FM2 L %A=12 1$ %EC=88 1  (1967AH02)                                          
+253FMX L XREF=A                                                                 
+253FM CL J         analogy with ^N=153 neutron nuclei (249CM, 251CF);           
+253FM2CL NILSSON model suggests CONF=(N,1/2(620)); PI=+ from favored            
+253FM3CL ALPHA decay to (1/2)+ level in 249CF.                                  
+253FM CL T         from 1967Ah02. Other: 3.0 D 2 (1959Si88)                     
+253FM  L 50        20                                                           
+253FMX L XREF=A                                                                 
+253FM  L 100       20                                                           
+253FMX L XREF=A                                                                 
+253FM CL J         favored ALPHA decay from 257NO indicates same configuration  
+253FM2CL as 257NO. Suggested single-particle levels: 3/2[622], 7/2[613].        
+                                                                                
+253FM    257NO A DECAY                 1970ES02                  99NDS    199911
+253FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257NO  P 0            (7/2+)           25 S      2               8450     30    
+253FM  N                       1.0     LE                                       
+253FM C  1970Es02: produced by 248CM(13C,4N), E=66 to 74 MEV. Measured          
+253FM2C  EA, IA. Other: 1967Gh01                                                
+253FM CL E         From EA differences.                                         
+253FM CA HF        HF(253FM)=1.482 15                                           
+253FM CA IA(A),HF(A)$The IA could be overestimated due to possible (8220A)(CE)  
+253FM2CA coincidences which, in turn, would lead to too low HF                  
+253FM  L 0             (1/2)+                                                   
+253FM  A 8320      20 19     2 18      GE                                   A   
+253FM  L 50        20                                                           
+253FM  A 8270      20 26     2  9      GE                                   A   
+253FM  L 100       30                                                           
+253FM  A 8220      20 55     3  2.9    LE                                       
+253FM CA IA        if some 8220 ALPHAS sum                                      
+253FM2CA with CE (as suggested by 1970Es02), then IA>55%.                       
+                                                                                
+253MD    ADOPTED LEVELS                                          99NDS    199911
+253MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253MD  Q -3100     SY 7500   SY 2800   SY 7710   SY    1995AU04                 
+253MD CQ           Estimated DQ-=300, DSN=300, DSP=210, DQA=210 (1995Au04)      
+253MD C                                                                         
+253MD C  Calculations:                                                          
+253MD C  Ground state properties: 1997Mo25, 1995Mo29                            
+253MD C  Single-particle NILSSON levels: 1994Cw02                               
+253MD C                                                                         
+253MD C  1994Cw02 have calculated the following single-particle level sequence: 
+253MD2C  GS 1/2[521], 0.29 MEV 7/2[514], 0.44 MEV 7/2[633], 0.51 MEV 9/2[624],  
+253MD3C  0.83 MEV 3/2[521]                                                      
+253MD  XA257LR A DECAY                                                          
+253MD CL E(A)      From 257LR ALPHA decay                                       
+253MD  L 0             (1/2-)            6 M     +12-3                          
+253MD2 L %EC+%B+ LE 100$ %A=?                                                   
+253MD CL J         calculations of 1994Cw02 suggest CONF=(P,1/2(521))           
+253MD CL T         T=6.4 +11.6-3.6, the disintegration constant determined from 
+253MD2CL the growth of daughter, 253FM (1992Ka08)                               
+253MD CL %EC       Q+=1960 (systematics, 1995Au04) and %EC AP 100 gives         
+253MD2CL LOGFT AP 5.3                                                           
+253MD CL %A        ALPHA decay of 253MD not observed following: ES(A,XN)        
+253MD2CL (1971Ho16); 243AM(13C,3N) ion chem (1992Ka08).                         
+253MD3CL Calculated T(A)=1.1E+3 M (1997Mo25) would give %A AP 0.6               
+253MD  L   60      30                                                       A   
+253MDX L XREF=A                                                                 
+253MD CL J         favored ALPHA decay from 257LR. See 257LR adopted levels     
+253MD2CL for possible assignments.                                              
+253MD  L  125      30                                                       A   
+253MDX L XREF=A                                                                 
+                                                                                
+253MD    257LR A DECAY                 1971ES01,1976BEYM         99NDS    199911
+253MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257LR  P 0                             0.646 S   25              9060     SY    
+253MD  N                        1.0                                             
+253MD C  1971Es01: 257LR produced by heavy ion (11B,12C,13C,14N,15N,16O)        
+253MD2C  bombardment on 246CM, 249BK, 249CF and 250CF. Measured EA, IA.         
+253MD C  1976BeYM, 1976BeZY: produced by 249CF(15N,A3N). Measured EA, IA.       
+253MD CL E         Calculated from QA=9060 30 (from systematics, 1995Au04)      
+253MD2CL and EA.                                                                
+253MD CA           QA(257LR)=9060 SY with estimated DQA=30 (1995Au04)           
+253MD CA E         From 1976BeYM                                                
+253MD CA IA        Weighted average of measurements by 1976BeYM and 1971Es01    
+253MD CA HF        R0(253MD)=1.471 15                                           
+253MD  L    60     30                                                           
+253MD  A 8861      12 82     2  1.74   11                                       
+253MD  L   125     30                                                           
+253MD  A 8796      13 18     2  5.1    7                                        
+                                                                                
+253NO    ADOPTED LEVELS                                          99NDS    199911
+253NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253NO  Q -4300     SY 6500   SY 3550   SY 8400   SY    1995AU04                 
+253NO CQ           Estimated DQ-=300, DSN=250, DSP=300, DQA=200 (1995Au04)      
+253NO C                                                                         
+253NO C  Calculations, compilations:                                            
+253NO C  GS properties: 1997Mo25, 1995Mo29                                      
+253NO C  Favored ALPHA decays: 1992Bu03                                         
+253NO C  Single-particle NILSSON levels: 1994Cw02                               
+253NO C                                                                         
+253NO C  1994Cw02 have calculated the following single-particle level sequence: 
+253NO2C  GS 9/2[734], 0.24 MEV 7/2[624], 0.41 MEV 5/2[622], 0.67 MEV 1/2[620],  
+253NO3C  0.80 MEV 3/2[622], 0.95 MEV 7/2[613], 1.00 MEV 11/2[725],              
+253NO4C  1.50 MEV 9/2[615]                                                      
+253NO  XA257RF A DECAY (4.7 S)                                                  
+253NO  XB257RF A DECAY (3.9 S)                                                  
+253NO CL E         From 257RF A DECAY (1997He29). Uncertainty in DE does not    
+253NO2CL include the uncertainty in x.                                          
+253NO CL J         For additional possible JPI and band assignments by 1997He29 
+253NO2CL see the 257RF A DECAY (4.7 S)                                          
+253NO3CL data set. These assignments have not been adopted here, because        
+253NO4CL the ALPHA decay HF are not in agreement with the proposed orbitals.    
+253NO CL BAND(A)   9/2[734]                                                     
+253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP -95 KEV                                
+253NO  L   0.0        (9/2-)           1.62 M    15                         A   
+253NO2 L %A LE 100$ %EC+%B+=?                                                   
+253NOX L XREF=B                                                                 
+253NO CL J         from analogy with ^N=151 nuclei (245PU,247CM,249CF,251FM).   
+253NO CL T         weighted average of 95 S 10 (1967Mi03) and 105 S 20          
+253NO2CL (1967Gh01,1971GhZV).                                                   
+253NO CL %A        only ALPHA decay observed.                                   
+253NO CL %EC       From Q+=3100 SY (1995Au04) and LOGFT AP 6, T(EC) AP 10 M     
+253NO  L  54       14 (11/2-)                                               A   
+253NOX L XREF=B                                                                 
+253NO CL J         probably member of rotational band                           
+253NO  L  0.0+X                                                                 
+253NOX L XREF=A                                                                 
+253NO CL E         x=120 14. If the highest energy ALPHA groups of both 4.7 s   
+253NO2CL and 3.9 s isomers in 257RF go to the GS                                
+253NO  L  39+X     13                                                           
+253NOX L XREF=A                                                                 
+253NO  L  126+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  168+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  209+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  319+X    14                                                          ?
+253NOX L XREF=A                                                                 
+253NO  L  385+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  439+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  485+X    14                                                           
+253NOX L XREF=A                                                                 
+253NO  L  630+X    14   (1/2+)                                                  
+253NOX L XREF=A                                                                 
+253NO CL J         favored ALPHA decay from (1/2+) 257RF                        
+                                                                                
+253NO    257RF A DECAY (4.7 S)         1997HE29                  99NDS    199911
+253NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257RF  P 0.0          (1/2+)           4.7 S     3              9044      10    
+257RF CP QP        from EA (1997He29)                                           
+253NO  N                        0.88   2                                        
+253NO CN BR        from 1997He29                                                
+253NO C  1997He29: 208PB(50TI,n), E=4.52 - 4.81 MEV per ^A. Measured ALPHA,     
+253NO2C  (ALPHA)(ALPHA). Earlier work reported in 1985He06.                     
+253NO C  1973Be33, 1974BeWM: 249CF(12C,4N), E=73 MEV. Measured ALPHA, G, X-RAYS,
+253NO2C  (ALPHA)G, (ALPHA)XK, (ALPHA)G(t)                                       
+253NO C  Other: 1969Gh01                                                        
+253NO C  Observed ^No XK, thus identifying this as ALPHA decaying parent of ^No 
+253NO2C  (1973Be33)                                                             
+253NO C  The proposed decay scheme is from 1997He29.                            
+253NO CL           AG coin studied; T=31 US 4 level at AP 300 KEV (1973Be33).   
+253NO2CL However, since the assignment of the ALPHA leading to the 319 level    
+253NO3CL to this decay is only tentative (1997He29), this T will not be         
+253NO4CL adopted.                                                               
+253NO CL J         Single particle level assignments are those proposed by      
+253NO2CL 1997He29                                                               
+253NO CL BAND(A)   9/2[734]                                                     
+253NO2CL ^A AP 4.3 KEV (if B=0), ^E{-0} AP -68 KEV                              
+253NO CL BAND(B)   5/2[622]                                                     
+253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP 72 KEV                                 
+253NO CL BAND(C)   7/2[624]                                                     
+253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP 290 KEV                                
+253NO CL BAND(D)   1/2[620]                                                     
+253NO CA           117G in coin with 8615A (1973Be33). However, 1997He29 assigns
+253NO2CA the corresponding, 8589A, only tentatively to this decay.              
+253NO CA           I(K X-RAYS)=0.16 4 per ALPHA decay (1973Be33)                
+253NO CA E         From 1997He29. DE AP 10 from DE(^FWHM)=14 to 18 KEV,         
+253NO2CA unless DE is stated by authors.                                        
+253NO CA IA        Per 100 ALPHA decays (1997He29)                              
+253NO CA HF        R0(253NO)=1.463 15                                           
+253NO CA E(E)      Seen in delayed coincidence with 253NO ALPHAS                
+253NO  L 0.0          (9/2-)                                                A   
+253NO  A  8903     10   6    1   94    18                                   E   
+253NO  L    39     14 (11/2-)                                               A   
+253NO  A  8864     8    3    1  140    50                                       
+253NO  L   125     14 (5/2+)                                                B   
+253NO  A  8779     10  44    3    5.4  6                                    E   
+253NO  L   168     14 (7/2+)                                                B   
+253NO  A  8738     10  15    2   12    2                                    E   
+253NO  L   209     14 (9/2+)                                                B   
+253NO  A  8697     10   8    1   17    3                                    E   
+253NO  L   319     14                                                          ?
+253NO  A  8589     10   2    1   30    16                                      ?
+253NO CA           Assignment of this ALPHA to the decay of 257RF is tentative. 
+253NO  L   385     14 (7/2+)                                                C   
+253NO  A  8524     10   9    2    4.1  10                                       
+253NO CA E         broad peak, probably a doublet                               
+253NO  L   439     14 (9/2+)                                                C   
+253NO  A  8471     10   4    1    6    2                                    E   
+253NO  L   485     14 (11/2+)                                               C   
+253NO  A  8426     10   5    1    3.6  8                                    E   
+253NO  L   630     14 (1/2+)                                                D   
+253NO  A  8283     10   4    1    1.5  4                                    E   
+                                                                                
+253NO    257RF A DECAY (3.9 S)         1997HE29                  99NDS    199911
+253NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257RF  P  0.0+Y    14                  3.9 S     4              9044      10    
+257RF CP           E(level), ^T{=1/2}, QA are from 1997He29                     
+253NO  N                        0.88   2                                        
+253NO CL BAND(A)   9/2[734]                                                     
+253NO2CL ^A AP 6 KEV (if B=0), ^E{-0} AP -95 KEV                                
+253NO CA           Both ALPHAS are seen in delayed coincidence with daughter    
+253NO2CA (253NO) ALPHAS                                                         
+253NO CA IA        Per 100 ALPHA decays                                         
+253NO CA HF        R0(253NO)=1.463 15                                           
+253NO  L   0.0        (9/2-)                                                A   
+253NO  A  9021     10   56   3   19    3                                        
+253NO  L    54     14 (11/2-)                                               A   
+253NO  A  8968     10   44   3   17    3                                        
+                                                                                
+253LR    ADOPTED LEVELS                                          99NDS    199911
+253LR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253LR  Q -5000     SY 8100   SY 1430   SY 8990   SY    1995AU04                 
+253LR CQ           Estimated DQ-=500, DSN=400, DSP=230, DQA=40 (1995Au04)       
+253LR C                                                                         
+253LR C  Calculations, compilations:                                            
+253LR C  GS properties: 1997Mo25, 1995Mo29                                      
+253LR C  Single-particle NILSSON levels: 1994Cw02                               
+253LR C                                                                         
+253LR C  1994Cw02 have calculated the following single-particle level sequence: 
+253LR2C  GS 7/2[514], 0.04 MEV 1/2[521], 0.15 MEV 9/2[624], 0.69 MEV 5/2[512],  
+253LR3C  0.88 MEV 7/2[633]                                                      
+253LR C                                                                         
+253LR C  Assignment:                                                            
+253LR C  205TL(50TI,2N)257DB(ALPHA), parent of 249MD (1985He22,1986He28)        
+253LR2C  granddaughter of 261BH (1989Mu09)                                      
+253LR  XA257DB A DECAY (0.76 S)                                                 
+253LR  XB257DB A DECAY (1.50 S)                                                 
+253LR  L  0.0+X                        1.5 S     +3-2                        M  
+253LR2 L %A=90 10$ %EC+%B+=?$ %SF LT 2                                          
+253LRX L XREF=A                                                                 
+253LR CL T         from 1999He11. Others: 1.3 S +6-3 (1985He22,1986He28),       
+253LR2CL 1.7 S +20-6 (1989Mu09).                                                
+253LR CL %A        GT 80% from ^N ALPHA(253LR)/^N ALPHA(257DB)                  
+253LR2CL (1985He22,1986He28). The measurement in based on the number of ALPHAS  
+253LR3CL from both isomers in 253LR and 253DB.                                  
+253LR CL %SF       LT 2% estimated from expected cross sections (1976Og02)      
+253LR CL           Calculated: T(ALPHA) AP 24 S, T(EC+B+) AP 9 S (1997Mo25)     
+253LR  L  0.0+Y                          0.57 S  +7-6                        M  
+253LR2 L %A=90 10$ %EC+%B+=?$ %SF LT 2                                          
+253LRX L XREF=B                                                                 
+253LR CL T         from 1999He11                                                
+253LR CL %A        GT 80% from ^N ALPHA(253LR)/^N ALPHA(257DB)                  
+253LR2CL (1985He22,1986He28). The measurement in based on the number of ALPHAS  
+253LR3CL from both isomers in 253LR and 253DB.                                  
+253LR CL %SF       LT 2% estimated from expected cross sections (1976Og02)      
+253LR CL           Calculated: T(ALPHA) AP 24 S, T(EC+B+) AP 9 S (1997Mo25)     
+253LR  L  109+Y                                                                 
+253LRX L XREF=B                                                                 
+                                                                                
+253LR    257DB A DECAY (0.76 S)        1999HE11                  99NDS    199911
+253LR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257DB  P  0.0                            0.76 S  +15-11         9310      SY    
+253LR  N                        0.72   GE                                       
+253LR C  1986He28, 1985He22: 209BI(50TI,2N), E=4.65-4.95 MEV/^A. Measured       
+253LR2C  ALPHA, SF, (ALPHA)G, (ALPHA)x, time-of-flight, excit; surface          
+253LR3C  barrier detectors. Reinvestigation with E=4.59-5.08 MEV/^A             
+253LR4C  has shown that two isomers of 257DB are involved (1999He11)            
+253LR CL           QA=9310 60 (systematics, 1995Au04)                           
+253LR CA HF        R0(253LR)=1.456 20                                           
+253LR  L  0.0+X                                                                 
+253LR CL E         x=0 60 from QA=9310 60 (systematics, 1995Au04) and EA        
+253LR2CL if the 0.76 s isomer is the GS of 257DB                                
+253LR  A 9163      10  100   LE   2    AP                                       
+                                                                                
+253LR    257DB A DECAY (1.50 S)        1999HE11                  99NDS    199911
+253LR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+257DB  P  0.0+X                          1.50 S  +19-15         9310      SY    
+253LR  N                        0.72   GE                                       
+253LR C  1986He28, 1985He22: 209BI(50TI,2N), E=4.65-4.95 MEV/^A. Measured       
+253LR2C  ALPHA, SF, (ALPHA)G, (ALPHA)x, time-of-flight, excit; surface          
+253LR3C  barrier detectors. Reinvestigation with E=4.59-5.08 MEV/^A             
+253LR4C  has shown that two ISOMERS of 257DB are involved (1999He11)            
+253LR CL           QA=9310 60 (systematics, 1995Au04)                           
+253LR CL E         Calculated from EA.                                          
+253LR CA E         From 1999He11                                                
+253LR CA IA        Relative IA from 1985He22                                    
+253LR CA HF        R0(253LR)=1.456 20                                           
+253LR  L  0.0+Y                                                                 
+253LR  A 9074      10  40    AP   8    AP                                       
+253LR  L  109+Y                                                                 
+253LR  A 8967      10  60    AP   2    AP                                       
+                                                                                
+253RF    ADOPTED LEVELS                                          99NDS    199911
+253RF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253RF  Q                        2300   SY 9550   SY    1995AU04                 
+253RF CQ           Estimated DSP=500, DQA=300 (1995Au04)                        
+253RF C                                                                         
+253RF C  Calculations, compilations:                                            
+253RF C  GS properties: 1997Mo25, 1995Mo29                                      
+253RF C  Single-particle NILSSON levels: 1994Cw02                               
+253RF C                                                                         
+253RF C  1994Cw02 have calculated the following single-particle level sequence: 
+253RF2C  GS 7/2[624], 0.02 MEV 9/2[734], 0.21 MEV 5/2[622]                      
+253RF C                                                                         
+253RF  L  0+X                          1.8 S     AP                             
+253RF2 L %SF AP 50$ %A AP 50                                                    
+253RF CL T         1976FlZN, 1977FlZY                                           
+253RF CL %SF,%A    From 1976FlZN.                                               
+253RF CL           Assignment: 206PB(50TI,3N) excit (1976FlZN). This activity   
+253RF2CL was not observed by 1997He29.                                          
+253RF  L  0+Y                            48 US   +17-10                         
+253RF2 L %SF LE 100$  %A = ?                                                    
+253RF CL T         from 1997He29, 1999He11                                      
+253RF CL           SF activity: 14 events observed. Produced by                 
+253RF2CL 206PB(50TI,3N); no ALPHA activity seen (1997He29).                     
+                                                                                
