@@ -1,0 +1,1715 @@
+251      COMMENTS                                                99NDS    199911
+251   C  TITL$NUCLEAR DATA SHEETS FOR A=251                                     
+251   C  AUTH$AGDA ARTNA-COHEN                                                  
+251   C  INST$Under subcontract to                                              
+251  #C       Nuclear Data Project                                              
+251  #C       Oak Ridge National Laboratory                                     
+251   C  ABST$Experimental data pertaining to nuclei with A=251 have been       
+251  2C  compiled and evaluated. Inconsistencies and discrepancies are noted.   
+251  3C  Where possible, level and decay schemes have been presented. If no     
+251  4C  experimental information is available, occasionally values from        
+251  5C  calculations or systematics are suggested.                             
+251   C  CUT$All data received by JULY 1999 have been included.                 
+251   c  ACKN$The advice and assistance of the members of the Nuclear Data      
+251  2c  Project (Oak Ridge National Laboratory) and National Nuclear Data      
+251  3c  Center (Brookhaven National Laboratory) are gratefully acknowledged.   
+251   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+251  +c  by Lockheed Martin Energy Research Corporation for the U.S.            
+251  +c  Department of Energy, under contract DE-AC05-96OR22464, subcontract    
+251  +c  54X-SW654V.                                                            
+251   C  COMM$The following expressions were used for calculating the           
+251  2C  rotational parameters a, B, and a:                                     
+251  #C  For J=1/2 bands:                                                       
+251  #C  E(J)=E{-0} + a[J(J+1) + (-1){+(J+1/2)} a(J+1/2)]                       
+251  #C  For J NE 1/2 bands:                                                    
+251  #C  E(J)=E{-0} + AJ(J+1) + B[J(J+1)]{+2}                                   
+251   C  The nuclei radii, r{-0}, used in the calculations of ALPHA decay       
+251  2C  hindrance factors, HF, were obtained by interpolation and/or           
+251  3C  extrapolation from the data presented in 1998Ak04                      
+251   C  CIT$NDS 88, 155 (1999)                                                 
+                                                                                
+251      REFERENCES                                              99NDS    199911
+251    R 1956HA80 JOUR PHRVA 104 1315                                           
+251    R 1957AM47 JOUR PHRVA 106 553                                            
+251    R 1964AS01 JOUR PHRVA 133 B291                                           
+251    R 1966RG01 JOUR PHRVA 148 1192                                           
+251    R 1967DI02 JOUR JINCA 29 601                                             
+251    R 1967FI03 JOUR NUPAB A96 440                                            
+251    R 1967GH01 JOUR PRLTA 18 401                                             
+251    R 1968CH03 JOUR NUPAB A107 645                                           
+251    R 1969ME01 JOUR JINCA 31 1245                                            
+251    R 1970AH01 JOUR NUPAB A140 141                                           
+251    R 1970DR08 JOUR YAFIA 12 268                                             
+251    R 1970ES02 JOUR PRVCA C2 1058                                            
+251    R 1970FI12 JOUR NUPAB A154 407                                           
+251    R 1970HOZN JOUR ACSRA 159 NUCL4                                          
+251    R 1971AH01 JOUR PRVCA C3 390                                             
+251    R 1971BB10 JOUR YAFIA 14 1101                                            
+251    R 1971BEYR REPT ORNL-4706,P62,10/12/71                                   
+251    R 1971DI03 JOUR PRLTA 26 1037                                            
+251    R 1971ES01 JOUR PRVCA C4 632                                             
+251    R 1971HO16 JOUR NUPAB A169 641                                           
+251    R 1973AH02 JOUR PRVCA C8 737                                             
+251    R 1973ES01 JOUR PRVCA C7 280                                             
+251    R 1974SO10 JOUR PRVCA C10 1488                                           
+251    R 1975AH01 JOUR NUPAB A239 1                                             
+251    R 1976BEYM REPT ORNL-5137,P73,Bemis, Jr.                                 
+251    R 1977AH01 JOUR PRLTA 39 12                                              
+251    R 1978AH02 JOUR PRVCA C17 2163                                           
+251    R 1978LO13 JOUR JINCA 40 1865                                            
+251    R 1984LI05 JOUR NUPAB 417 365                                            
+251    R 1985HE06 JOUR ZPAAD 321 317                                            
+251    R 1985LO17 JOUR ZPAAD 322 695                                            
+251    R 1985PO11 JOUR PRVCA 32 572                                             
+251    R 1985PO15 JOUR PYLAA 110 165                                            
+251    R 1986HE28 JOUR JCOMA 122 445                                            
+251    R 1989BR25 JOUR NSENA 103 129                                            
+251    R 1989HE03 JOUR NIMAE 274 522                                            
+251    R 1990AH02 JOUR PYLBB 251 338                                            
+251    R 1990HA26 JOUR PRVCA 42 674                                             
+251    R 1990PO14 JOUR RADKA 32 2                                               
+251    R 1991BL07 JOUR ZPAAD 339 121                                            
+251    R 1991PO17 JOUR RADKA 33 3                                               
+251    R 1991RY01 JOUR ADNDA 47 205                                             
+251    R 1992BU03 JOUR JPGPE 18 143                                             
+251    R 1993BU09 JOUR ADNDA 54 53                                              
+251    R 1993LI52 JOUR BRSPE 57 1625                                            
+251    R 1994CW02 JOUR NUPAB 573 356                                            
+251    R 1995AU04 JOUR NUPAB 595 409                                            
+251    R 1995CI09 JOUR CZYPA 45 743                                             
+251    R 1995DU05 JOUR PRVCA 51 3264                                            
+251    R 1995MO29 JOUR ADNDA 59 185                                             
+251    R 1997HE29 JOUR ZPAAD 359 415                                            
+251    R 1997MO25 JOUR ADNDA 66 131                                             
+251    R 1998AK04 JOUR NDSBA 84 1                                               
+                                                                                
+251CM    ADOPTED LEVELS                                          99NDS    199911
+251CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251CM  Q 1420      20 4413   25           5.2E3  SY    1995AU04                 
+251CM CQ           Estimated DQA=300 (1995Au04)                                 
+251CM C                                                                         
+251CM C  Calculations:                                                          
+251CM C  GS properties: 1997Mo25, 1995Mo29                                      
+251CM C  Single-particle NILSSON levels: 1994Cw02                               
+251CM C                                                                         
+251CM C  1994Cw02 calculate the following single-particle level sequence:       
+251CM2C  GS 1/2[620], 0.03 MEV 3/2[622], 0.03 MEV 7/2[613], 0.21 MEV 11/2[725], 
+251CM3C  0.24 MEV 9/2[615]                                                      
+251CM C                                                                         
+251CM C  Assignment 250CM(N,G), p 251BK, chem (1978Lo13)                        
+251CM  L 0            (1/2+)           16.8 M    2                              
+251CM2 L %B-=100                                                                
+251CM CL J         from NILSSON model the expected configurations are           
+251CM2CL 7/2[613], 1/2[620] or 3/2[622]. Pattern of B- decay (levels fed by     
+251CM3CL B- decay deexcite to GS, but not to the members of the 7/2[633] band   
+251CM4CL in 251BK) suggests 1/2[620] assignment.                                
+251CM CL T         from 1978Lo13; gammas and BETAS followed.                    
+251CM CL %B-       no ALPHA decay expected; calculated T(A) AP 3E+10 M          
+251CM2CL (1997Mo25). Calculated T(SF) AP 5E+4 M (1985Lo17)                      
+                                                                                
+251BK    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+251BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251BK  Q 1093      10 5796   11 5051   15 5.65E3 SY    1995AU04                 
+251BK CQ           Estimated DQA=100 (1995Au04)                                 
+251BK PN                                                                     6  
+251BK C                                                                         
+251BK C  Calculations, compilations:                                            
+251BK C  GS properties: 1997Mo25, 1995Mo29                                      
+251BK C  Single-particle NILSSON levels: 1994Cw02                               
+251BK C                                                                         
+251BK C  1994Cw02 calculate the following single-particle level sequence:       
+251BK2C  GS 3/2[521], 0.13 MEV 7/2[633], 0.31 MEV 5/2[642], 0.47 MEV 1/2[660],  
+251BK3C  0.62 MEV 3/2[651]                                                      
+251BK C                                                                         
+251BK C  Assignment d 255ES, MS (1967Fi03)                                      
+251BK  XA251CM B- DECAY                                                         
+251BK  XB255ES A DECAY                                                          
+251BK C                                                                         
+251BK CL           For JPI and band assignments based on analogy to 249BK       
+251BK2CL level scheme, see 251CM B- decay (1978Lo13).                           
+251BK CL E         From least-squares fit to EG (uncertainty in EG assumed      
+251BK2CL +-1 KEV) for levels seen in 251CM B- decay. For levels seen in         
+251BK3CL 255ES A DECAY only, from QA and EA.                                    
+251BK CL BAND(A)   3/2[521]                                                     
+251BK2CL A=6.50 KEV 16 (if B=0.0), E{-0}=8.1 KEV 10                             
+251BK CL BAND(B)   7/2[633]                                                     
+251BK2CL A=3.8 KEV 4 (if B=0.0), E{-0}=24 KEV 6                                 
+251BK CL J(C)      LOGFT<7.2, LOGF1UT<7.6 from (1/2+) 251CM rules out J GE 5/2  
+251BK CG           G data are from 251CM B- decay, unless otherwise noted.      
+251BK CG RI        Relative photon intensity deexciting level                   
+251BK CG E(A)      From 255ES A DECAY                                           
+251BK  L 0            (3/2-)           55.6 M    11                         A   
+251BK2 L %B-=100$                                                               
+251BKX L XREF=AB                                                                
+251BK CL J         from NILSSON model the expected GS configuration is          
+251BK2CL either 3/2[521] or 7/2[633]. LOGFT=5.9 (LOGF1UT=6.3) to (3/2+) level   
+251BK3CL in 251CF and LOGFT=6.1 from (1/2+) 251CM rule out 7/2+ assignment.     
+251BK CL T         from 1984Li05. Other: 57.0 MIN 17 (1967Di02), 55.6 MIN       
+251BKxCL (1978Lo13)                                                             
+251BK CL %B-       no ALPHA decay, SF expected; calculated T(A) AP 7E+9 M       
+251BK2CL (1997Mo25), calculated T(SF) AP 5E+7 M (1985Lo17)                      
+251BK  L   32.5    8  (5/2-)                                                A   
+251BKX L XREF=A                                                                 
+251BK CL J$band structure                                                       
+251BK  G   32.5                                                                S
+251BK  L   35.5    13 (7/2+)             58 US   4                          B   
+251BKX L XREF=AB                                                                
+251BK CL J         favored ALPHA decay from 255ES                               
+251BK2CL indicates that this level is not part of the GS band. NILSSON          
+251BK3CL model suggests the 7/2+[633] state.                                    
+251BK CL T         from 255ES A DECAY                                           
+251BK  G   35.5       100       [M2]                    1.30E4                 S
+251BKB G BM2W=0.018 3                                                           
+251BK  L    70     3  (9/2+)                                                B   
+251BKX L XREF=B                                                                 
+251BK CL J$favored ALPHA decay from 255ES; rotational structure                 
+251BK  L   124        (11/2+)                                               B   
+251BKX L XREF=B                                                                 
+251BK CL J$favored ALPHA decay from 255ES; rotational structure                 
+251BK2CL (E=112 15 from rotational parameters)                                  
+251BK  L  269.1    10                                                           
+251BKX L XREF=AB                                                                
+251BK CL J         strong G to (7/2+) level and a weaker G to (3/2-) GS         
+251BK2CL indicates JPI=3/2+,5/2,7/2-. LOGFT=7.4, LOGF1UT=8.0 from (1/2+)        
+251BK3CL 251CM rules out all but JPI=3/2+. However, the LOGFT                   
+251BK4CL could be in question, see comment in 251CM B- decay.                   
+251BK  G 233.6         100                                                      
+251BK  G 269.1                                                              A   
+251BK  L 311.7     10 (1/2,3/2,5/2-)                                            
+251BKX L XREF=A                                                                 
+251BK CL J         G to (3/2-) GS; LOGFT=7.9, LOGF1UT=8.5 from (1/2+)           
+251BK2CL 251CM                                                                  
+251BK  G 311.7                                                                  
+251BK  L 422.2     8  (1/2-,3/2)                                            C   
+251BKX L XREF=A                                                                 
+251BK CL J         G's to (3/2-) GS and (5/2-) level                            
+251BK  G 389.7        100    7                                                  
+251BK  G 422.3        56     7                                                  
+251BK  L 438.2     10 (1/2,3/2)                                             C   
+251BKX L XREF=A                                                                 
+251BK CL J         G to (3/2-) GS                                               
+251BK  G 438.2                                                                  
+251BK  L 542.6     8  (1/2,3/2)                                             C   
+251BKX L XREF=A                                                                 
+251BK CL J         G to (3/2-) GS                                               
+251BK  G 542.7                                                                  
+251BK  L 562.5     8  (1/2-,3/2)                                            C   
+251BKX L XREF=A                                                                 
+251BK CL J         G to (3/2-) GS, G to (5/2-) level                            
+251BK  G 530.0        100    7                                                  
+251BK  G 562.5        63     20                                                 
+251BK  L 978.4     7  (1/2-,3/2)                                            C   
+251BKX L XREF=A                                                                 
+251BK CL J         G to (3/2-) GS, G to (5/2-) level                            
+251BK  G 415.9        16     6                                                  
+251BK  G 435.8        15     5                                                  
+251BK  G 945.9        15     7                                                  
+251BK  G 978.2        100    13                                                 
+                                                                                
+251BK    251CM B- DECAY                1978LO13                  99NDS    199911
+251BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251CM  P 0            (1/2+)           16.8 M    2               1420     20    
+251BK  N 0.109     22           1.0      1.0                                    
+251BK PN                                                                     3  
+251BK CN NR        absolute RI measurement from specific activity.              
+251BK2CN DNR=20% from uncertainty in cross section (1978Lo13)                   
+251BK CL           Decay scheme is from 1978Lo13 and is based partly on analogy 
+251BK2CL with 249CM B- decay.                                                   
+251BK CL E         From adopted levels                                          
+251BK CL J         From adopted levels. The JPI and configuration assignments   
+251BK2CL of 1978Lo13 are listed in comments                                     
+251BK CL BAND(A)   3/2-[521]                                                    
+251BK CL BAND(B)   7/3+[633]                                                    
+251BK CB           In their calculation of TI from the absolute G intensity,    
+251BK2CB 1978Lo13 have assumed that all G's are either E1 or M1. Since most M1  
+251BK3CB G's will be M1+E2, the true TI of the G's with mixed multipolarity     
+251BK4CB will be lower than estimated with the result that IB to GS will        
+251BK5CB probably be higher (LOGFT lower) and the IB's to excited states        
+251BK6CB will be lower (LOGFT higher) than given here. The change in LOGFT's    
+251BK7CB to excited states would not be significant.                            
+251BK CB           J(251CM)=(1/2+)                                              
+251BK CB IB        From intensity balance in the level scheme, unless           
+251BK2CB otherwise noted.                                                       
+251BK CB LOGFT(A)  This value is inconsistent with JPI=5/2+ suggested by        
+251BK2CB 1978Lo13 for the 269.3 level. It is possible that the                  
+251BK3CB 152.9-KEV GAMMA, which was observed but was assigned                   
+251BK4CB by 1978Lo13 to 251BK B- decay, also contains a 153.0G from the         
+251BK5CB 422.3 level to 269.3 level in 251BK. This could                        
+251BK6CB eliminate the intensity imbalance at the 269.3 level.                  
+251BK  L    0.0      (3/2-)                                                 A   
+251BK CL J         3/2-, 3/2[521] (1978Lo13)                                    
+251BK  B 1420      20 73     15            6.14  10                             
+251BKS B EAV=474 8                                                              
+251BK CB E         from 1978Lo13                                                
+251BK CB IB        from 100 - SUMOF TI(to GS + 32.6 + 35.7 levels)              
+251BK  L   32.5    8 (5/2-)                                                 A   
+251BK CL J         5/2-, 3/2[521] (1978Lo13)                                    
+251BK  L   35.7    13(7/2+)                                                 B   
+251BK CL J         7/2+, 7/2[633] (1978Lo13)                                    
+251BK  L  269.1    10                                                           
+251BK CL J         5/2+, 5/2[642] (1978Lo13)                                    
+251BK  B              2.0    5             7.38  12                         A  ?
+251BKS B EAV=373 8                                                              
+251BK  G 233.6        4.1    4  [M1]                    3.39                    
+251BKS G KC=   2.65   $LC=  0.553   $MC= 0.136$ NC+= 0.0514                     
+251BK  L 311.7     10(1/2,3/2,5/2-)                                             
+251BK CL J         1/2+, 1/2[400] (1978Lo13)                                    
+251BK  B              0.54   13            7.89  11                             
+251BKS B EAV=357 8                                                              
+251BK  G 311.7        4.8    5    [E1]                  0.0415                  
+251BKS G KC= 0.0325   $LC=0.00675   $MC=0.00164   $NC+=0.00061                  
+251BK  L 422.2     8 (1/2-,3/2)                                                 
+251BK CL J         3/2-, 1/2-[530] (1978Lo13)                                   
+251BK  B              3.5    8             6.92  11                             
+251BKS B EAV=317 8                                                              
+251BK  G 389.7        11.7   8  [M1]                    0.821                   
+251BKS G KC=  0.643   $LC= 0.133$ MC= 0.0326   $NC+=0.0124                      
+251BK  G 422.3        6.6    8  [M1]                    0.659                   
+251BKS G KC=  0.517   $LC= 0.1065   $MC= 0.0262   $NC+=0.00992                  
+251BK  L 438.2     10 (1/2,3/2)                                                 
+251BK CL J         1/2-, 1/2[530] (1978Lo13)                                    
+251BK  B              2.0    5             7.14  12                             
+251BKS B EAV=311 8                                                              
+251BK  G 438.2        11.4   7  [M1]                    0.596                   
+251BKS G KC=  0.467   $LC= 0.0963   $MC=0.0236$ NC+=0.00897                     
+251BK  L  542.6    8  (1/2,3/2)                                                 
+251BK CL J         1/2-, 1/2[521] (1978Lo13)                                    
+251BK  B              14     3             6.13  10                             
+251BKS B EAV=274 8                                                              
+251BK  G 542.7        100.0  26 [M1]                    0.334                   
+251BKS G KC=  0.262   $LC= 0.0540                                               
+251BK  L  562.5    8  (1/2,3/2)                                                 
+251BK CL J         3/2-, 1/2[521] (1978Lo13)                                    
+251BK  B              3.3    8             6.72  12                             
+251BKS B EAV=267 7                                                              
+251BK  G 530.0        14.9   11 [M1]                    0.356                   
+251BKS G KC=  0.279   $LC= 0.0576                                               
+251BK  G 562.5        9.4    30 [M1]                    0.303                   
+251BKS G KC= 0.238$ LC= 0.0490                                                  
+251BK  L  978.4    7 (1/2-,3/2)                                                 
+251BK CL J         (1/2-,3/2-) (1978Lo13)                                       
+251BK  B              1.7    4             6.05  13                             
+251BKS B EAV=127 7                                                              
+251BK  G 415.9        1.5    6  [M1]                    0.687                   
+251BKS G KC=0.539$ LC=0.111$ MC=0.0273$ NC+=0.0103                              
+251BK  G 435.8        1.4    5  [M1]                    0.605                   
+251BKS G KC=0.474$ LC=0.0978$ MC=0.0240$ NC+=0.0091                             
+251BK  G 945.9        1.4    7  [M1,E2]                 0.046 30                
+251BKS G KC=0.036 24$ LC=0.008 4                                                
+251BK  G 978.2        9.2    12 [M1]                    0.042 27                
+251BKS G KC=0.033 22$ LC=0.007 4                                                
+                                                                                
+251BK    255ES A DECAY                 1967FI03,1971BB10         99NDS    199911
+251BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255ES  P 0            (7/2+)            39.8 D   12              6436.3   14    
+251BK  N                       0.080   4                                        
+251BK CL E         Calculated from EA                                           
+251BK CL J         From adopted levels                                          
+251BK CA IA        From 1967Fi03 (recommended by 1991Ry01)                      
+251BK CA HF        R0(251BK)=1.509 5                                            
+251BK CG E         From AG (1978Lo13, cites earlier work)                       
+251BK  L 0           (3/2-)                                                     
+251BK  A 6339      AP                                                           
+251BK CA           From 1970HoZN                                                
+251BK  L   34.9    21 (7/2+)           58 US     4                              
+251BK CL T         from 1970HoZN                                                
+251BK  A  6301.0   17 87.7       1.8   2                                        
+251BK CA E         recommended by 1991Ry01, based on adjusted measurements      
+251BK2CA of 1971Bb10, 1967Fi03, 1966Rg01                                        
+251BK  G    32.6                [M2]                    1.27E4                  
+251BKS G LC= 9.08E+3   $MC= 2.71E+3                                             
+251BK  L   70      3  (9/2+)                                                    
+251BK  A  6266.5   30  9.8      11     2                                        
+251BK CA E         recommended by 1991Ry01, based on adjusted measurement       
+251BK2CA of 1967Fi03                                                            
+251BK  L  124         (11/2+)                                                   
+251BK  A  6213         2.5      24     2                                        
+251BK CA E,IA      from 1967Fi03                                                
+251BK  L  269.3                                                                 
+251BK CL E         from adopted levels                                          
+251BK  A  6070                                                                 S
+251BK  G   233.6                                                                
+251BK  G   269.1                                                                
+                                                                                
+251CF    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+251CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251CF  Q -376      7  5109   4  6106   5  6175.8 10    1995AU04                 
+251CF PN                                                                     6  
+251CF C                                                                         
+251CF C  Calculations, compilations:                                            
+251CF C  Delayed neutron emission: 1989Br25                                     
+251CF C  Favored ALPHA decay: 1992Bu03, 1993Bu09                                
+251CF C  Ground state properties: 1997Mo25, 1995Mo29                            
+251CF C  GS and excited state configurations: 1995Ci09, 1995Du05                
+251CF C  Heavy ion emission: 1991Bl07, 1985Po11                                 
+251CF C  Single-particle NILSSON levels: 1994Cw02                               
+251CF C                                                                         
+251CF C  1994Cw02 calculate the following single-particle level sequence:       
+251CF2C  GS 1/2[620], 0.12 MEV 3/2[622], 0.18 MEV 7/2[613], 0.37 MEV 11/2[725], 
+251CF3C  0.42 MEV 9/2[734], 0.77 MEV 9/2[615]                                   
+251CF C                                                                         
+251CF C  Measured relative M- and L- x-ray intensities (1990Po14)               
+251CF  XA251BK B- DECAY                                                         
+251CF  XB251ES EC DECAY                                                         
+251CF  XC255FM A DECAY                                                          
+251CF  XD250CF(D,P)                                                             
+251CF CL           The level scheme and band assignments are from               
+251CF2CL 255FM ALPHA-decay (1971Ah01,1975Ah01) and from 250CF(D,P) (1990Ah02).  
+251CF3CL For a discussion of single-particle NILSSON states above ^N=152,       
+251CF4CL see 1990Ah02.                                                          
+251CF CL E         From a least-squares fit to EG or EA (if no G's observed),   
+251CF2CL or 250CF(D,P) (levels not seen in 255FM ALPHA-decay).                  
+251CF CL T         From 255FM A DECAY, unless otherwise noted.                  
+251CF CL BAND(A)   1/2[620]                                                     
+251CF2CL A=6.438 KEV 1, a=0.2854 5, E{-0}=-2.9910 KEV 6                         
+251CF CL BAND(B)   7/2[613]                                                     
+251CF2CL A=6.724 KEV 16, B=-1.4 EV 3, E{-0}=0.75 KEV 26                         
+251CF CL BAND(C)   3/2[622]                                                     
+251CF2CL A=6.94 KEV 10, B=-11 EV 6, E{-0}=151.8 KEV 4                           
+251CF CL BAND(D)   11/2[725]                                                    
+251CF CL BAND(E)   9/2[734]                                                     
+251CF2CL A=7.2 KEV 3 (if B=0.0), E{-0}=255 KEV 7                                
+251CF CL BAND(F)   5/2[622]                                                     
+251CF2CL A=6.63 KEV 11, B=-1.9 EV 36, E{-0}=486.2 KEV 10                        
+251CF CL BAND(G)   1/2[750]                                                     
+251CF2CL A=5.3 KEV, a=-3.1, E{-0}=613 KEV                                       
+251CF CL BAND(H)   9/2[615]                                                     
+251CF2CL A=6.8 KEV (if B=0.0), E{-0}=515 KEV                                    
+251CF CL BAND(I)   1/2[761]                                                     
+251CF2CL A=6.9 KEV, a=3.1, E{-0}=1266 KEV. The assignment is tentative          
+251CF3CL (1990Ah02).                                                            
+251CF CL J(K)      Assignment and CONF supported by cross-section measurements  
+251CF2CL in (D,P) (1990Ah02)                                                    
+251CF CL J(J)      Assignment is from (D,P) (1990Ah02)                          
+251CF CL J(L)      1975Ah01 (255FM ALPHA decay) suggests that the 13/2 member   
+251CF2CL of this band is at 442 KEV; 1990Ah02 (D,P) suggests that the 15/2      
+251CF3CL member of the band is at 569 KEV with the 11/2 level at 370 KEV in     
+251CF4CL both cases.                                                            
+251CF5CL These three levels, however, do not give reasonable rotational         
+251CF6CL parameters (A=-3.4, B=0.106). With A=5.5 (from 11/2 and 13/2 levels)   
+251CF7CL E(15/2)=524 KEV, with A=7.1 (from 11/2 and 15/2 levels) E(13/2)=463.   
+251CF CG           All G data are from 255FM A DECAY, unless otherwise noted.   
+251CF  L 0            1/2+             898 Y     44                         A   
+251CF2 L %A=100$ %SF=?                                                          
+251CFX L XREF=ABCD                                                              
+251CF CL J         favored ALPHA decay to 1/2+ in 247CM                         
+251CF CL T         weighted average of 892 Y 88 (1968Ch03), 900 Y 50 (1969Me01) 
+251CF CL %SF       SF has not been observed, however, calculated                
+251CF2CL T(SF) AP 1000 Y (1985Lo17)                                             
+251CF  L 24.825    12  3/2+                                                 A   
+251CFX L XREF=ABCD                                                              
+251CF CL J         M1+E2 to 1/2+ GS                                             
+251CF  G 24.824    15           M1+E2     0.27   4      90E+1 22                
+251CF  L 47.828    12  5/2+                                                 A   
+251CFX L XREF=ABCD                                                              
+251CF CL J         E2 G to 1/2+ GS                                              
+251CF  G 23.001    17 100    20 (M1+E2)    0.04  LT     187   5                 
+251CF  G 47.830    15  18    3   E2                     749                     
+251CF  L 105.732   18  7/2+                                                 A   
+251CFX L XREF=CD(*)                                                             
+251CF CL J         E2 G to 3/2+ level, (M1+E2) G to 5/2+ level; band            
+251CF2CL structure (E=105.75 3 from band parameters)                            
+251CF  G 57.902    15   60   AP (M1+E2)   0.23   LT     52    5                 
+251CF  G 80.92     5   100   16  E2                     61.4                    
+251CF  L 106.304   16  7/2+            38 NS     2                          B   
+251CFX L XREF=CD(*)                                                             
+251CF CL J         E2 G to 3/2+ level, (M1+E2) G to 5/2+ level; band            
+251CF2CL structure and NILSSON model suggests 7/2[613] level                    
+251CF  G 0.57      3                                                           S
+251CF  G 58.477    15   63   14 (M1+E2)    0.12  LT     46.1  13                
+251CFB G BM1W AP 2E-5                                                           
+251CF  G 81.477    20  100   15  E2                     59.5                    
+251CFB G BE2W=0.49 11                                                           
+251CF  L 146.47    16 (9/2+)                                                A   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=CD                                                                
+251CF CL J         G to 5/2+ level; band structure (E=147.16 4 from band        
+251CF2CL parameters)                                                            
+251CF  G 98.7      2   100                                                  @   
+251CF  L 166.31    2  9/2+                                                  B   
+251CFX L XREF=CD                                                                
+251CF CL J         M1(+E2) G to 7/2+ level; favored ALPHA decay from 255FM      
+251CF2CL suggests band structure with 7/2+ 106.304 level.                       
+251CF  G 60.004    15            M1(+E2)   0.25  LT     47    5                 
+251CF  L 177.69    12 (3/2+)                                                C   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=ABCD                                                              
+251CF CL J         (M1) G's to 1/2+ GS, 3/2+ and 5/2+ levels.                   
+251CF  G 130.1     3    27   10 (M1)                    4.34                    
+251CF  G 152.8     2    40   3  (M1)                    12.3                @   
+251CF CG RI$from 251BK B-                                                       
+251CF  G 177.7     2  100    9  (M1)                    8.02                    
+251CF  L 211.72    14 (5/2+)                                                C   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=ABCD                                                              
+251CF CL J         G's to 3/2+ and 5/2+ levels; LOGFT=7.2 from 251BK B- decay,  
+251CF2CL LOGFT=6.9 from 251ES EC decay; band structure                          
+251CF  G 163.8     2  100    10                                                 
+251CF  G 186.8     3  50     10                                                 
+251CF  L 237.76    14 (11/2+)                                               A   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=CD                                                                
+251CF CL J         (E2) G to 7/2+ level; band structure (E=238.18 7 from band   
+251CF2CL parameters)                                                            
+251CF  G 132.03    13            (E2)                   6.40                    
+251CF  L 239.34    4  11/2+                                                 B   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=C                                                                 
+251CF CL J         M1(+E2) G to 9/2+ level, (E2) G to 7/2+ level; band          
+251CF2CL structure; HF in 255FM ALPHA decay suggests membership in the          
+251CF3CL 7/2[613] band                                                          
+251CF  G 73.05     3  100    7   M1(+E2)   0.2   LT     24.5  11                
+251CF  G 133.01    5  29     3   (E2)                   6.19                    
+251CF  L 258.44    13 (7/2+)                                                C   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=CD                                                                
+251CF CL J         G's to 3/2+, 5/2+, 7/2+ levels; band structure               
+251CF  G 152.8     2    67   AP                                             @   
+251CF  G 210.6     3   100   13                                                 
+251CF  G 233.6     3    87   17                                                 
+251CF  L 295.7     3  (13/2+)                                               A   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=CD                                                                
+251CF CL J         G to (9/2+) level; band structure (E=297.99 8 from band      
+251CF2CL parameters)                                                            
+251CF  G 149.2     2                                                            
+251CF  L 319.29    18 (9/2+)                                                C   
+251CF2 L FLAG=K                                                                 
+251CFX L XREF=CD                                                                
+251CF CL J         G's to (9/2+) and 7/2+ levels; band structure (E=317 5       
+251CF2CL from band parameters)                                                  
+251CF  G 172.9     2  100    10                                                 
+251CF  G 213.5     4  33     AP                                                 
+251CF3 G FL=105.732                                                             
+251CF  L 325.34    10 (13/2+)                                               B   
+251CFX L XREF=C                                                                 
+251CF CL J         (M1) G to 11/2+ level; rotational (E=325.2 11 from           
+251CF2CL rotational parameters); membership                                     
+251CF3CL in 7/2[613] band supported by ALPHA decay HF.                          
+251CF  G 86.0      1   100   10 (M1)                    14.3                    
+251CF  G 159.0     2    55   6                                                  
+251CF  L 370.39    12 (11/2)-          1.3 US    1                          D   
+251CFX L XREF=C                                                                 
+251CF CL J         E1 G's to 11/2+ and 9/2+ levels, NILSSON model.              
+251CF  G 131.0     2  100    11  E1                     0.0759                  
+251CFB G BE1W=2.5E-8 4                                                          
+251CF  G 204.1     2   86    7   E1                     0.107                   
+251CFB G BE1W=5.6E-9 8                                                          
+251CF  G 264.1     2    3.6  4  [M2]                    8.46                    
+251CFB G BM2W=0.0071 11                                                         
+251CF  L 392       2 (11/2+)                                                C   
+251CFX L XREF=C                                                                 
+251CF CL J$rotational structure (E=386 9 from rotational parameters)            
+251CF  L 424.07    18 (15/2+)                                               B   
+251CFX L XREF=C                                                                 
+251CF CL J         (M1) G to (13/2+) level, G to 11/2+ level; rotational        
+251CF2CL structure (E=423.7 16 from rotational parameters)                      
+251CF  G 98.7      2   125   AP (M1)                    9.6                 @   
+251CF  G 184.8     3   100   10                                                 
+251CF  L 434.3     3  (9/2-)                                                E   
+251CFX L XREF=C                                                                 
+251CF CL J         (M1) G to (11/2)- level, G's to 9/2+ and 7/2+ levels.        
+251CF2CL CONF from NILSSON model                                                
+251CF  G 63.8      5   100   38 (M1)                    34.4                    
+251CF  G 268.0     5    23   5                                                  
+251CF  G 328.0     5    29   5                                                  
+251CF3 G FL=106.304                                                             
+251CF  L 442       3                                                        L   
+251CFX L XREF=C                                                                 
+251CF  L 514       3 (11/2-)                                                E   
+251CFX L XREF=C                                                                 
+251CF CL J         rotational structure                                         
+251CF  L 544.05    12 (5/2+)                                                F   
+251CFX L XREF=CD                                                                
+251CF CL J         (M1) G to 3/2+ level, G's to 7/2+ level; band structure.     
+251CF  G 285.7     3    7.8  8                                                  
+251CF  G  332.0    4   66    8                                              &   
+251CF  G 366.4     2  100    10 (M1)                    1.07                    
+251CF  G 437.8     2   27    3                                                  
+251CF  G 496.2     4    3.4  8                                                  
+251CF  G 519.5     5    3.0  8                                                  
+251CF  G  543.5    5    4.8  12                                             &   
+251CF  L  569         (15/2)                                                L   
+251CFX L XREF=D                                                                 
+251CF CL J         from comparison of (D,P) cross section with 15/2 levels      
+251CF2CL in Cm nuclei.                                                          
+251CF  L 590.17    13 (7/2+)                                                F   
+251CFX L XREF=C                                                                 
+251CF CL J         (M1) G to (5/2+) level, G to 9/2+ level; band structure      
+251CF  G 271.0     3  13.9   18                                                 
+251CF  G  332.0    4  143    18                                             &   
+251CF  G 378.4     2  100    13 (M1)                    0.98                    
+251CF  G 423.8     2   26    3                                                  
+251CF  G  443.5    5    2.2  AP                                                 
+251CF  G 483.9     3   17.0  17                                                 
+251CF  L  600         (3/2-)                                                G   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L  626         (7/2-)                                                G   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF CL J         E=631 from rotational parameters                             
+251CF  L  633         (1/2-)                                                G   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L 649.2     3  (9/2+)                                                F   
+251CFX L XREF=CD                                                                
+251CF CL J         G's to 11/2+ and (7/2+) levels; band structure               
+251CF  G 330.0     5  100    18                                                 
+251CF  G 390.7     5   91    18                                                 
+251CF  G 410.0     5   27    9                                                  
+251CF  G 502.7     5    9    AP                                                 
+251CF  G  543.5    5   55    14                                             &   
+251CF3 G FL=105.732                                                             
+251CF  L  683         (9/2+)                                                H   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L  691         (11/2-)                                               G   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF CL J         E=705 from rotational parameters                             
+251CF  L  708         (5/2-)                                                G   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L  729                                                                   
+251CFX L XREF=D                                                                 
+251CF  L  758         (11/2+)                                               H   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L  775                                                                   
+251CFX L XREF=D                                                                 
+251CF  L  858                                                                   
+251CFX L XREF=D                                                                 
+251CF  L  972                                                                   
+251CFX L XREF=D                                                                 
+251CF CL J         strong peak in (D,P) suggests that this is due to a          
+251CF2CL single-particle state, possibly member of 3/2[752] band. However,      
+251CF3CL no other members of this band were observed (D,P) (1990Ah02).          
+251CF  L  984                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1015                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1050                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1061                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1088                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1146                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1183                                                                   
+251CFX L XREF=D                                                                 
+251CF CL           Possibly the 9/2+[604] particle state (1990Ah02)             
+251CF  L 1222                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1250         (1/2-)                                                I   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L 1262         (5/2-)                                                I   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L 1304                                                                   
+251CFX L XREF=D                                                                 
+251CF  L 1326         (9/2-)                                                I   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF CL J         E=1329 from rotational parameters                            
+251CF  L 1335         (3/2-)                                                I   
+251CF2 L FLAG=J                                                                 
+251CFX L XREF=D                                                                 
+251CF  L 1374                                                                   
+251CFX L XREF=D                                                                 
+                                                                                
+251CF    251BK B- DECAY                1984LI05                  99NDS    199911
+251CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251BK  P 0            (3/2-)           55.6 M    11              1093     10    
+251CF  N  0.052    6            1.0      1.0                                    
+251CF PN                                                                     3  
+251CF CN NR        from 1984Li05, based on the measured IG, level scheme,       
+251CF2CN and a 90% 5 B- branch to the 178 level.                                
+251CF C  1984Li05: BK source from 248CM(18O,X), chem; measured G                
+251CF2C  (Ge detector), B(pc, plastic scin)                                     
+251CF C  Others: 1970HoZN, 1967Di02                                             
+251CF C  Level scheme is from 1984Li05 and agrees with the level                
+251CF2C  scheme deduced from the 255FM ALPHA decay.                             
+251CF CL E         From 1984Li05                                                
+251CF CL J         From adopted levels                                          
+251CF CB           I(B-)/RI(177.7) AP 33 (IB- measured with pc, the presence    
+251CF2CB of CE intensity was ignored) (1984Li05).                               
+251CF CG           XK/RI(177.7)=6.67 33 (1984Li05).                             
+251CF CG E,RI      From 1984Li05                                                
+251CF CG M         From adopted gammas                                          
+251CF  L 0            1/2+                                                      
+251CF  B   1130    30   5    AP             7.5  AP                             
+251CFS B EAV=351 4                                                              
+251CF CB E         from F-K plot (1984Li05)                                     
+251CF  L    25       3/2+                                                       
+251CF  L    48       5/2+                                                       
+251CF  L   178        (3/2+)                                                    
+251CF  B    915    10  90    5             5.93   3                             
+251CFS B EAV=286 4                                                              
+251CF CB E         from F-K plot (1984Li05)                                     
+251CF CB IB        from 1984Li05                                                
+251CF  G  130           58   12 (M1)                    4.34                    
+251CFS G LC=3.23$ MC=0.795$ NC+=0.309                                           
+251CF CG E         from E(level), G is masked by XKB1 (E(XKB1)=130.85)          
+251CF CG RI        deduced by 1984Li05 from an excess of XKB1 (XKB1/XKA1=0.53 4 
+251CF2CG (measured),=0.343 (theory)) and XKA1/RI(178G)=3.19 14)                 
+251CF  G  153           38.5 25 (M1)                    12.3                    
+251CFS G KC=9.6$ LC=2.04$ MC=0.502$ NC+=0.194                                   
+251CF  G  178          100      (M1)                    8.02                    
+251CFS G KC=6.25$ LC=1.32$ MC=0.327$ NC+=0.126                                  
+251CF  L  212         (5/2+)                                                    
+251CF  B                5    AP             7.1  AP                             
+251CFS B EAV=274 4                                                              
+251CF CB IB        from intensity balance in level scheme                       
+251CF  G  164            6.0 12   [M1]                  10.1                    
+251CFS G KC=7.86$ LC=1.67$ MC=0.412$ NC+=0.159                                  
+251CF  G  186.8         3.0  6  [M1]                    6.97                   S
+251CFS G KC=5.43$ LC=1.15$ MC=0.284$ NC+=0.109                                  
+251CF CG E,RI      from adopted gammas                                          
+                                                                                
+251CF    251ES EC DECAY                1970AH01                  99NDS    199911
+251CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251ES  P 0            (3/2-)           33 H      1               376       7    
+251CF  N 0.0217    AP 0.0217 AP 0.995  2  1.005                                 
+251CF PN                                 1.0                                    
+251CF CN NR        based on AP 35% EC decay to the 177.6 and 211.5 levels.      
+251CF CL           Production: 249BK(A,XN) and 249BK(3HE,XN), ion chem.         
+251CF2CL Measured: EG, IG, GG, (GE(LI), NAI(TL)) (1970Ah01)                     
+251CF CL E         From 1970Ah01                                                
+251CF CL J         From adopted levels                                          
+251CF CE           1970Ah01 report that from IG, I(XK) and (G)(XK) coincidences,
+251CF2CE AP 65% of EC feeds the GS band. This I(EC), however, does not produce  
+251CF3CE agreement between the measured and calculated I(XK). From the          
+251CF4CE measured I(XK) the intensity of the EC to the GS band is AP 80%        
+251CF5CE (evaluator).                                                           
+251CF CE IE        Deduced from intensity balance in the level scheme.          
+251CF CG           XK/177.6G=49 5 from singles measurements (1970Ah01). From    
+251CF2CG level scheme: XK/177.6G=32 2.                                          
+251CF CG           XK/177.6G=18 2 from (XK)(XK,177.6G) (1970Ah01)               
+251CF CG M,E(A),RI(B)$From adopted gammas                                       
+251CF  L 0            1/2+                                                      
+251CF  E                                                                       S
+251CFS E  CK=0.610 5 $CL=0.280 4 $CM+=0.1106 15                                 
+251CF  L 24.9         3/2+                                                      
+251CF  E                                                                       S
+251CFS E  CK=0.592 6 $CL=0.292 4 $CM+=0.1163 19                                 
+251CF CE           IEC(to GS band)=65% of EC decay (1970Ah01)                   
+251CF  G    24.8                                                            A  S
+251CF  L 48.0         5/2+                                                      
+251CF  E                                                                       S
+251CFS E  CK=0.572 7 $CL=0.305 5 $CM+=0.1227 23                                 
+251CF  G    23.0                                                            A  S
+251CF  G    47.8                                                            A  S
+251CF  L 177.6       (3/2+)                                                     
+251CF  E                          34   AP   5.6  AP                             
+251CFS E  CK=0.30 4 $CL=0.489 21 $CM+=0.214 11                                  
+251CF  G  130.1        27    10 (M1)                    4.34                A   
+251CF2 G FLAG=B                                                                 
+251CFS G LC=3.23$ MC=0.795$ NC+=0.309                                           
+251CF  G 152.7     3  38     4  (M1)                   12.3                     
+251CFS G KC=9.6   $LC=2.04$  MC=0.502$ NC+=0.194                                
+251CF  G 177.6     3  100      (M1)                    8.02                     
+251CFS G KC=6.25$ LC=1.32$ MC=0.327$ NC+=0.126                                  
+251CF  L 211.5       (5/2+)                                                     
+251CF  E                           1   AP   6.9  AP                             
+251CFS E  CK=0.12 4 $CL=0.60 3 $CM+=0.278 16                                    
+251CF  G 163.5     5  4      AP   [M1]                 10.1                     
+251CFS G KC=7.86$ LC=1.67$ MC=0.412$ NC+=0.159                                  
+251CF  G  186.8         2    AP [M1]                    6.97                A  S
+251CF2 G FLAG=B                                                                 
+251CFS G KC=5.43$ LC=1.15$ MC=0.284$ NC+=0.109                                  
+                                                                                
+251CF    255FM A DECAY                 1971AH01,1975AH01         99NDS    199911
+251CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255FM  P 0.0         7/2+              20.07 H   7              7239.7    18    
+251CF  N  0.01       0.01      1.0                                              
+251CF CN NR,NT     from G/ALPHA and CE/ALPHA (1971Ah01)                         
+251CF PN                                                                    C   
+251CF2PN IA PER 100 A DECAYS OF PARENT                                          
+251CF C  1975Ah01: source from 255ES B-, MS. Measured: EA, IA                   
+251CF C  1971Ah01: source from 255ES B-, chem. Measured: ALPHA, G, CE, AG, GG,  
+251CF2C  AG(T); semi, GE(LI), mag spect, SI(LI)                                 
+251CF C  1974So10: ALPHA angular distribution from oriented nuclei              
+251CF C  1990Po14: Measured relative M- and L- x-ray intensities                
+251CF C  Other: 1964As01, 1991Po17                                              
+251CF CL           The level scheme and rotational bands are from 1975Ah01,     
+251CF2CL 1971Ah01 and agree with some earlier assignments by 1964As01. There are
+251CF3CL intensity imbalances at some levels. These might be due to             
+251CF4CL either missing low energy G's, or undetermined multipolarities being   
+251CF5CL M1+E2 rather than M1 as assumed.                                       
+251CF CL E         From least-squares fit to EG                                 
+251CF CL J         From adopted levels                                          
+251CF CL BAND(A)   1/2+[620]                                                    
+251CF CL BAND(B)   7/2+[613]                                                    
+251CF CL BAND(C)   3/2+[622]                                                    
+251CF CL BAND(D)   11/2-[725]                                                   
+251CF CL BAND(E)   9/2-[734]                                                    
+251CF CL BAND(F)   5/2+[622]                                                    
+251CF CA E,IA      From 1975Ah01                                                
+251CF CA HF        R0(251CF)=1.494 4                                            
+251CF CA E(A),IA(A)$Recommended value by 1991Ry01                               
+251CF CG           XKA=0.048 3, XKB=0.015 2 (1971Ah01)                          
+251CF CG           Measured relative CF M- and L- x-ray intensities             
+251CF2CG (1990Po14)                                                             
+251CF CG E         From 1971Ah01. From CE-lines for the low energy transitions, 
+251CF2CG EG for the higher energy transitions.                                  
+251CF CG RI,TI     Absolute INTENSITY per 10E+4 ALPHA decays                    
+251CF CG TI        From CE+G of 1971Ah01.                                       
+251CF2CG The uncertainty of the individual CE intensity is 20%                  
+251CF CG RI(B)     RI(57.9+58.4G)=78 6                                          
+251CF CG RI(C)     RI(80.9+81.4G)=108 7                                         
+251CF CG RI(D)     RI(152.8 doublet)=0.0021 2                                   
+251CF CG M(E)      XK/(153G+178G)=6 2 from AG experiment, suggesting that both  
+251CF2CG both 152.8G and 177.7G are mainly M1. Theory: KC(M1)=9.6 (152.8G),     
+251CF2CG 6.25 (177.7G); KC(E2)=0.154 (152.8G), 0.157 (177.7G)                   
+251CF  L 0.0          1/2+                                                  A   
+251CF  A  7127     2  0.070  7  4.8E3  5                                    A   
+251CF  L   24.825  12 3/2+                                                  A   
+251CF  A  7103     2  0.090  9  3.0E3  3                                        
+251CF  G   24.824  15           M1+E2     0.27   4      9.0E2 22  8.1E3   7     
+251CFS G L/T=0.475 23$ M/T=0.391 19                                             
+251CF CG M         M1:M2:M3:M4:M5=24:11: 16: 14: 0.4 2: 0.4 4, N12:N3:O123=     
+251CF2CG 8: 3.7: 3.5, L3:M1=24:11 (1971Ah01). Theory: M1:M2:M3:M4:M5=           
+251CF3CG 24: 38 10: 33 10: 0.57 15: 0.31 9, L3/M1=4.9                           
+251CF  L   47.828  12 5/2+                                                  A   
+251CF  A  7080     2  0.40   3  540    40                                       
+251CF  G   23.001  17           (M1+E2)   0.04   LT     187   5   2.4E3   4     
+251CFS G L/T=0.05 4$ M/T=0.71 3                                                 
+251CF CG M         M1:M2:N1=17: 2.2: 5 (1971Ah01). Theory: M1/M2=6.4 8          
+251CF  G   47.830  15  0.019 2  E2                      749       1.76E3  20    
+251CFS G L/T=0.725$ M/T=0.206                                                   
+251CF CG RI        from G spectrum; RI=0.025 from I(CEL)/LC                     
+251CF CG M         L1:L2:L3=0.51: 8.0: 5.1, M1:M2:M3=0.10 5: 1.6: 1.4,          
+251CF2CG N2:N3:o23. Theory: L1:L2:L3=0.32: 8.0: 6.29, M1:M2:M3=0.075: 1.6:      
+251CF3CG 1.32                                                                   
+251CF  L  105.732  18 7/2+                                                  A   
+251CF  A              1      LT 120    GT                                      ?
+251CF CA           no ALPHA group seen in AG(T) experiment, upper limit set     
+251CF2CA at <1% (1970Ah01)                                                      
+251CF  G   57.902  15           (M1+E2)   0.23   LT     52    5   5.1E2   8 B   
+251CFS G L/T=0.73 9$ M/T=0.18 3$ N+/T=0.071 10                                  
+251CF CG RI        RI=14 from I(CEL1)=400 and L1C=29.5                          
+251CF CG M         L1:L3:M1=4.0: 0.5: 0.6 2. Theory: L1:L3:M1=4.0: 0.32: 0.97   
+251CF  G 80.92     5   19    3  E2                      61.4                C   
+251CFS G               LC=   43.9   $MC=  12.5$  NC+=   4.99                    
+251CF CG RI        from I(CEL23)=8.1E2 11 and L23C=42.6                         
+251CF CG M         L2:L3:M3=4.5: 3.6: 1.1. Theory: L2:L3:M3=4.5: 2.96: 0.86     
+251CF  L  106.304  16 7/2+             38 NS     2                          B   
+251CF CL T         from AG(T) (1971Ah01); other 37 NS 2 AG(T) (1964As01)        
+251CF  A  7022     2  93.4   3  1.33   2                                    A   
+251CF CA IA$s and d wave amplitudes are in phase, from angular ALPHA            
+251CF2CA distribution (1974So10)                                                
+251CF  G    0.57                                                1.70E3    20   ?
+251CF CG TI        from intensity balance at the 105.7 level                    
+251CF  G   58.477  15           M1(+E2)   0.12   LT     46.1  13  3.4E3   5 B   
+251CFS G L/T=0.73 3$ M/T=0.181 8$  N+/T=0.070 3                                 
+251CF CG RI        RI=79 17 from I(CEL1)=2.3E3 5 and L1C=29.1                   
+251CF CG M         L1:L2:L3:M12=23: 3.5: 1.0: 6.0. Theory: L1:L2:L3=            
+251CF2CG 23:3.6:0.58, L/M12=0.252                                               
+251CF  G   81.477  20           E2                      59.5      4.9E3   5 C   
+251CFS G L/T=0.703$ M/T=0.200$ N+/T=0.080                                       
+251CF CG RI        RI=126 19 from I(CEL23)=3.3E3 5 and L23C=26.2. RI=89 9 from  
+251CF2CG RI(80.92G+81.477G)=108 7 and RI(80.92G)=19 3.                          
+251CF CG M         L2:L3=20:13, M2:M3:o23=5.8: 3.9: 0.8. Theory: L2/L3=1.52,    
+251CF2CG M2/M3=1.43                                                             
+251CF  L  146.47   16 (9/2+)                                                A   
+251CF  A  6983     2  0.13   1  650    50                                       
+251CF  G   98.7    2   0.19       [E2]                  24.3                @   
+251CFS G LC=17.4$ MC=4.95$ NC+=1.98                                             
+251CF  L  166.31   2  9/2+                                                  B   
+251CF  A  6963     2  5.04   6  13.9   3                                    A   
+251CF  G   60.004  15   12   2  M1(+E2)   0.25   LT     47    5                 
+251CFS G LC=35 5$ MC=8.8 13$ NC+=3.4 5                                          
+251CF CG M         EL1C=28 7, L1:L2:L3:M12=3.2: 1.0: 0.5: 1.5. Theory:          
+251CF2CG L1C=26.4 7, L1:L2:L3=3.20 8: 0.8 4: 0.09 9                             
+251CF  L  177.69   12 (3/2+)                                                C   
+251CF CL           Deexcitation intensity is larger than the known feeding.     
+251CF  A 6953      2  0.022  4  2.9E3  5                                        
+251CF  G 130.1     3   0.13  5   (M1)                   4.34                    
+251CFS G LC=3.23$ MC=0.795$ NC+=0.309                                           
+251CF CG RI        from I(CEL1)=0.36 12 and L1C(M1)=2.84                        
+251CF CG M         L1:L23=0.36 12: <0.12. Theory: M1:                           
+251CF2CG L1:L2:L3=0.360:0.134:0.00394; E2: L1:L2:L3=0.360:4.74:2.54             
+251CF  G 152.8     2   0.19     (M1)                    12.3                @   
+251CF2 G FLAG=DE                                                                
+251CFS G KC=9.6$ LC=2.04$ MC=0.502$ NC+=0.194                                   
+251CF  G 177.7     2   0.48  4  (M1)                    8.02                E   
+251CFS G KC=   6.25   $LC=  1.32$ MC=  0.327   $NC+= 0.126                      
+251CF  L  211.72   14 (5/2+)                                                C   
+251CF  A 6918      2  0.017  2  2.7E3  3                                        
+251CF  G 163.8     2   0.20  2    [M1]                  10.1                    
+251CFS G KC=   7.86   $LC=  1.67$ MC=  0.412   $NC+= 0.159                      
+251CF  G 186.8     3   0.010 2    [M1]                  6.97                    
+251CFS G KC=5.43$ LC=1.15$ MC=0.284$ NC+=0.109                                  
+251CF  L  237.76   14 (11/2+)                                               A   
+251CF  A                                                                       S
+251CF CA           ALPHA group could be masked by the stronger group to the     
+251CF2CA 239.34 level. Theoretical calculation yields IA=0.01% (1975Ah01)       
+251CF  G 132.03    13  0.21     (E2)                    6.40                    
+251CFS G LC=4.58$ MC=1.30$ NC+=0.521                                            
+251CF CG M         EL2C=2.2, L2:L3=0.47: 0.26 9. Theory: E2: L2C=2.84,          
+251CF2CG L2/L3=1.88; M1: L2C=0.365, L2/L3=34.0                                  
+251CF  L  239.34   4  11/2+                                                 B   
+251CF  A 6892      2  0.62   1   55.5  11                                       
+251CF  G 73.05     3   2.9   2  M1(+E2)   0.2    LT     24.5  11                
+251CFS G LC=18.2 10$ MC=4.6 3$ NC+=1.77 12                                      
+251CF CG M         L1:M1:M2:N1=30: 11: <2.5: 2.2. Theory: L1:M1:M2=             
+251CF2CG 30.0 5: 7.33 12: 1.5 4                                                 
+251CF  G 133.01    5   0.85  9  (E2)                    6.19                    
+251CFS G LC=4.43$ MC=1.26$ NC+=0.504                                            
+251CF CG M         L2:L3:M2=1.8: 0.91: 0.67 20. Theory: L2:L3:M2=               
+251CF2CG 1.80: 0.96: 0.495                                                      
+251CF  L  258.44   13 (7/2+)                                                C   
+251CF  A 6873      2  0.008  1  3.6E3  4                                        
+251CF  G 152.8     2   0.02  AP [M1]                    12.3                @   
+251CF2 G FLAG=D                                                                 
+251CFS G KC=9.6$ LC=2.04$ MC=0.502$ NC+=0.194                                   
+251CF  G 210.6     3   0.030 4    [M1]                  4.97                    
+251CFS G KC=3.87$ LC=0.819$ MC=0.202$ NC+=0.0776                                
+251CF  G 233.6     3   0.026 5  [E2]                    0.657                   
+251CFS G KC=0.120$ LC=0.386$ MC=0.109$ NC+=0.0430                               
+251CF  L  295.7    3 (13/2+)                                                A   
+251CF  A 6836      2  0.008  1  2.5E3  3                                        
+251CF  G 149.2     2   0.065 6  [E2]                    3.85                    
+251CFS G KC=0.150$ LC=2.64$ MC=0.753$ NC+=0.300                                 
+251CF  L  319.29   18 (9/2+)                                                C   
+251CF  A 6814      3  0.0020 5  7.8E3  20                                       
+251CF  G 172.9     2   0.030 3  [M1]                    8.7                     
+251CFS G KC=6.75$ LC=1.43$ MC=0.354$ NC+=0.136                                  
+251CF  G 213.5     4   0.01  AP   [M1]                  4.78                    
+251CFS G KC=3.72$ LC=0.788$ MC=0.195$ NC+=0.0747                                
+251CF3 G FL=105.732                                                             
+251CF  L  325.34   10 (13/2+)                                               B   
+251CF  A 6807      2  0.110  6  134    8                                        
+251CF  G 86.0      1   0.66  6    (M1)                  14.3                    
+251CFS G LC=10.7$ MC=2.64$ NC+=1.02                                             
+251CF CG M$CC AP 15 from intensity balance at the 325.3 level. Theory:          
+251CF2CG CC(M1)=14.3, CC(E1)=0.222, CC(E2)=46.2                                 
+251CF  G 159.0     2   0.36  4  [E2]                    2.95                    
+251CFS G KC= 0.158$ LC=2.00$ MC=  0.567   $NC+= 0.226                           
+251CF  L  370.39   12 (11/2-)          1.3 US    1                          D   
+251CF CL T         from AG(T) (1971Ah01)                                        
+251CF  A 6763      2  0.016  2  5.9E2  7                                        
+251CF  G 131.0     2   2.8   3   E1                     0.0759                  
+251CFS G               LC= 0.0564   $MC=0.0140$ NC+=0.00519                     
+251CF CG M         ELC LE 0.05. Theory: LC(E1)=0.0564, LC(E2)=4.74,             
+251CF2CG LC(M1)=3.17                                                            
+251CF  G 204.1     2   2.4   2   E1                     0.107                   
+251CFS G KC= 0.0821   $LC=0.0188$ MC=0.00463   $NC+=0.00172                     
+251CF CG M         EL12C<0.17. Theory: L12C(E1)=0.0158, L12C(E2)=0.496,         
+251CF2CG L12C(M1)=0.891                                                         
+251CF  G 264.1     2   0.10  1  [M2]                      8.46                  
+251CFS G KC=   5.58   $LC=  2.09$ MC=  0.560   $NC+= 0.221                      
+251CF CG M         EKC<6, (EL12C or EL3C)<6. Theory: KC=5.58,                   
+251CF2CG L12C=1.93, L3=3.01                                                     
+251CF  L  392      2  (11/2+)                                               C   
+251CF  A 6741      3  0.0012 4  6.3E3  21                                       
+251CF  L  424.07   18 (15/2+)                                               B   
+251CF  A 6710      2  0.013  1  4.2E2  3                                        
+251CF  G 98.7      2   0.1   AP   (M1)                  9.6                 @   
+251CFS G LC=7.18$ MC=1.77$ NC+=0.687                                            
+251CF CG M         CC AP 11 from intensity balance at the 424.1 level. Theory:  
+251CF2CG CC(M1)=9.6, CC(E1)=0.156, CC(E2)=24.3                                  
+251CF  G 184.8     2   0.080 8  [E2]                    1.60                    
+251CFS G KC=0.153$ LC=1.04$ MC=0.294$ NC+=0.117                                 
+251CF  L  434.3    3  (9/2-)                                                E   
+251CF  A 6699      2  0.036  2  136    8                                        
+251CF  G 63.8      5   0.08  3  (M1)                    34.4                    
+251CFS G LC=25.6$ MC=6.31$ NC+=2.44                                             
+251CF CG M         CC=44 17 from the intensity balance at the 434 level and     
+251CF2CG I(63.8G)=0.08 3 (1970Ah01). Theory: CC(M1)=34.4, CC(E2)=190            
+251CF  G 268.0     5   0.018 4  [E1]                    0.0588                  
+251CFS G KC=0.0456$ LC=0.0099$ MC=0.00242$ NC+=0.00090                          
+251CF  G 328.0     5   0.023 4  [E1]                    0.0383                  
+251CFS G KC=0.0299$ LC=0.00626$ MC=0.00153$ NC+=0.00057                         
+251CF3 G FL=106.304                                                             
+251CF  L  442      3   (13/2-)                                              D   
+251CF  A 6692      3  0.005  2  9E2    4                                        
+251CF  L  514      3  (11/2-)                                               E   
+251CF  A 6621      3  0.0022 5  10E2   3                                        
+251CF  L  544.05   12 (5/2+)                                                F   
+251CF  A 6592      2  0.017  2   92    11                                       
+251CF  G 285.7     3   0.039 4  [M1]                    2.12                    
+251CFS G KC=  1.65$ LC=  0.349   $MC= 0.0858   $NC+= 0.0328                     
+251CF  G 332.0     4   0.33  4  (M1)                    1.40                &   
+251CFS G KC=1.09$ LC=0.230$ MC=0.0565$ NC+=0.0216                               
+251CF CG M         EKC=1.1 3. Theory: KC=1.09                                   
+251CF  G 366.4     2   0.50  5  (M1)                    1.07                    
+251CFS G KC=  0.832   $LC= 0.175$ MC= 0.0430   $NC+=0.0164                      
+251CF CG M         EKC=0.9 3. Theory KC=0.832                                   
+251CF  G 437.8     2   0.135 14 [M1]                    0.656                   
+251CFS G KC=0.512$ LC=0.107$ MC=0.0263$ NC+=0.0101                              
+251CF  G 496.2     4   0.017 4  [M1]                    0.466                   
+251CFS G KC=0.364$ LC=90.0762$ MC=0.0187$ NC+=0.00719                           
+251CF  G 519.5     5   0.015 4  [M1]                    0.411                   
+251CFS G KC=0.322$ LC=0.0672                                                    
+251CF  G 543.5     5   0.024  6 [E2]                    0.0549              &   
+251CFS G KC=0.0315$ LC=0.0176                                                   
+251CF  L  590.17   13 (7/2+)                                                F   
+251CF  A 6546      2  0.014  2   69    10                                       
+251CF  G 271.0     3   0.032 4  [M1]                    2.45                    
+251CFS G KC=1.91$ LC=0.405$ MC=0.100$ NC+=0.0381                                
+251CF  G 332.0     4   0.33   4 [M1]                    1.40                &   
+251CFS G KC=1.09$ LC=0.230$ MC=0.0565$ NC+=0.0216                               
+251CF  G 378.4     2   0.23  3  (M1)                    0.98                    
+251CFS G KC=  0.762   $LC= 0.160$ MC= 0.0393   $NC+=0.0150                      
+251CF CG M         EKC=0.8 3. Theory: KC=0.762                                  
+251CF  G 423.8     2   0.060 6  [M1]                    0.719                   
+251CFS G KC=0.559$ LC=0.117$ MC=0.0288$ NC+=0.0110                              
+251CF  G  443.5    5   0.005 AP [M1]                    0.633                   
+251CFS G KC=0.494$ LC=0.104$ MC=0.0254$ NC+=0.0097                              
+251CF  G 483.9     3   0.039 4  [M1]                    0.499                   
+251CFS G KC=0.390$ LC=0.0816$ MC=0.0200$ NC+=0.00769                            
+251CF  L  649.2    3  (9/2+)                                                F   
+251CF  A 6488      3  0.0030 5  1.7E2  3                                        
+251CF  G 330.0     5   0.044 8  [M1]                    1.42                    
+251CFS G KC=1.11$ LC=0.234$ MC=0.0574$ NC+=0.0220                               
+251CF  G 390.7     5   0.040 8  [M1]                   0.89                     
+251CFS G KC=0.698$ LC=0.147$ MC=0.0360$ NC+=0.0138                              
+251CF  G 410.0     5   0.012 4  [M1]                   0.784                    
+251CFS G KC=0.612$ LC=0.129$ MC=0.0315$ NC+=0.0121                              
+251CF  G 502.7     5   0.004 AP [M1]                   0.450                    
+251CFS G KC=0.352$ LC=0.0735                                                    
+251CF  G 543.5     5   0.024  6 [M1]                   0.364                &   
+251CFS G KC=0.285$ LC=0.0595                                                    
+251CF3 G FL=105.732                                                             
+                                                                                
+251CF    250CF(D,P)                    1990AH02                  99NDS    199911
+251CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251CF C  E(D)=12.0 MEV                                                          
+251CF CL J         JPI and band assignments are from 1990Ah02 and are based on  
+251CF2CL previous assignments                                                   
+251CF3CL from 255FM ALPHA-decay (1975Ah01,1971Ah01) and on comparison of        
+251CF4CL measured and calculated cross-sections.                                
+251CF CL BAND(A)   1/2+[620]                                                    
+251CF CL BAND(B)   7/2+[613]                                                    
+251CF CL BAND(C)   3/2+[622]                                                    
+251CF CL BAND(D)   5/2+[622]                                                    
+251CF CL BAND(E)   11/2-[725]                                                   
+251CF CL BAND(F)   1/2-[750]                                                    
+251CF CL BAND(G)   9/2+[615]                                                    
+251CF CL BAND(J)   9/2+[604]                                                    
+251CF CL BAND(H)   1/2-[761].                                                   
+251CF2CL Tentative band assignment                                              
+251CF CL E(I)      Very low cross section; probably not associated with         
+251CF2CL single-particle state                                                  
+251CF  L    0.0        1/2+                                                 A   
+251CF  L   24          3/2+                                                 A   
+251CF  L   48          5/2+                                                 A   
+251CF  L  106          7/2+ & 7/2+                                          A   
+251CF2 L FLAG=B                                                                 
+251CF  L  147          9/2+                                                 A   
+251CF  L  166          9/2+                                                 B   
+251CF  L  177          3/2+                                                 C   
+251CF  L  212          5/2+                                                 C   
+251CF  L  236         11/2+                                                 A   
+251CF  L  258          7/2+                                                 C   
+251CF  L  293         13/2+                                                 A   
+251CF  L  319          9/2+                                                 C   
+251CF  L  544          5/2+                                                 D   
+251CF  L  569         15/2-                                                 E   
+251CF  L  600          3/2-                                                 F   
+251CF  L  626          7/2-                                                 F   
+251CF  L  633          1/2-                                                 F   
+251CF  L  648          9/2+                                                 D   
+251CF  L  683          9/2+                                                 G   
+251CF  L  691         11/2-                                                 F   
+251CF  L  708          5/2-                                                 F   
+251CF  L  729                                                               I   
+251CF  L  758         11/2+                                                 G   
+251CF  L  775                                                               I   
+251CF  L  858                                                               I   
+251CF  L  972                                                                   
+251CF CL           Strong peak, probably due to a single-particle state;        
+251CF2CL possibly member of the 3/2[752] band. However, no other members        
+251CF3CL of this band were observed.                                            
+251CF  L  984                                                                   
+251CF  L 1015                                                                   
+251CF  L 1050                                                                   
+251CF  L 1061                                                                   
+251CF  L 1088                                                                   
+251CF  L 1146                                                                   
+251CF  L 1183                                                               J   
+251CF CL           Strong peak, probably the 9/2+[604] particle state           
+251CF  L 1222                                                                   
+251CF  L 1250           1/2-                                                H   
+251CF  L 1262           5/2-                                                H   
+251CF  L 1304                                                                   
+251CF  L 1326           9/2-                                                H   
+251CF  L 1335           3/2-                                                H   
+251CF  L 1374                                                                   
+                                                                                
+251ES    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+251ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251ES  Q -1474     7  6830   SY 3951   6  6597   3     1995AU04                 
+251ES CQ           Estimated DSN=100 (1995Au04)                                 
+251ES PN                                                                     6  
+251ES C                                                                         
+251ES C  Calculations, compilations:                                            
+251ES C  Favored ALPHA decay: 1993Bu09, 1992Bu03                                
+251ES C  Ground-state properties: 1997Mo25, 1995Mo29                            
+251ES C  Heavy cluster spontaneous emission: 1985Po15                           
+251ES C  Single-particle NILSSON levels: 1994Cw02                               
+251ES C                                                                         
+251ES C  1994Cw02 calculate the following single-particle level sequence:       
+251ES2C  GS 7/2[633], 0.30 MEV 3/2[521], 0.35 MEV 1/2[521], 0.73 MEV 7/2[514],  
+251ES3C  0.79 MEV 5/2[642], 0.80 MEV 1/2[660]                                   
+251ES  XA251FM EC DECAY                                                         
+251ES  XB255MD A DECAY                                                          
+251ES  XC250CF(A,T)                                                             
+251ES CL E         The level energies from 251FM EC decay are based on          
+251ES2CL least-squares fit to EG (with the E(5/2- level)=31.7 2 calculated from 
+251ES3CL rotational parameter). The E(level) for levels not seen in             
+251ES4CL 251FM EC decay are from the (A,T) reaction.                            
+251ES CL J         The band assignments are those proposed by 1978Ah02 on the   
+251ES2CL basis of the results in 251FM EC decay and 250CF(A,T).                 
+251ES CL BAND(A)   3/2[521]                                                     
+251ES2CL A=6.34 KEV 2 (if B=0.0), E{-0}=-23.78 KEV 8. (deduced from             
+251ES3CL E(7/2) and E(3/2) level                                                
+251ES CL BAND(B)   7/2[633]                                                     
+251ES2CL A=5.24 KEV 10, B=0.8 EV 20, E{-0}=74.4 KEV 17                          
+251ES CL BAND(C)   1/2[521]                                                     
+251ES2CL A=6.8 KEV 2, a=1.0 1, E{-0}=413 KEV 2                                  
+251ES CL BAND(D)   7/2[514]                                                     
+251ES2CL A=6.8 KEV 2 (if B=0.0), E{-0}=354 KEV 3                                
+251ES CL BAND(E)   1/2[400]                                                     
+251ES CL BAND(F)   9/2[624]                                                     
+251ES2CL A=6.8 KEV 2 (if b0.0), E{-0}=609 KEV 4                                 
+251ES CL BAND(G)   7/2[633] + 2+ VIBRATION, KPI=11/2+                           
+251ES2CL A=5.26 KEV 2 (if B=0.0), E{-0}=701.0 KEV                               
+251ES CL J(H)      From comparison of (A,T) spectroscopic factors with NILSSON  
+251ES2CL model calculations, the 411, 452 and 548 levels belong to the 1/2[521] 
+251ES3CL rotational band                                                        
+251ES CG           All G data are from 251FM EC decay (1978Ah02)                
+251ES  L 0           (3/2-)            33 H      1                          A   
+251ES2 L %A=0.5 2$ %EC=99.5 2                                                   
+251ESX L XREF=C                                                                 
+251ES CL J         favored ALPHA decays to (3/2-) GS in 247BK; NILSSON model    
+251ES2CL suggests either 3/2-[521] or 7/2+[633] for 99{+th} proton, LOGFT AP 5.9
+251ES3CL to (3/2+) level in 251CF rules out the 7/2+ assignment; spectroscopic  
+251ES4CL factors in (A,T) support the 3/2[521] band assignment.                 
+251ES CL T         from 1970Ah01; other: 36 H (1956Ha80)                        
+251ES CL %A        from IA/I(XK)=0.008 2 (1970Ah01), Q+=376 7 and 251ES EC decay
+251ES2CL scheme. Other: 0.5% (1956Ha80)                                         
+251ES  L    8.30   13 (7/2+)                                                B   
+251ESX L XREF=AB(*)                                                             
+251ES CL J         LOGFT=6.75 from (9/2-) 251FM limits J to 7/2, 9/2, 11/2;     
+251ES2CL NILSSON model gives 7/2[633] as expected low-energy level.             
+251ES  G     8.3                                                               S
+251ES  L    31.7   2  (5/2-)                                                A   
+251ESX L XREF=AB(*)C                                                            
+251ES CL E$calculated from rotational parameter. E=35 3 from (A,T)              
+251ES2CL experiment.                                                            
+251ES CL J         M1+E2 G from (7/2-) level, rotational structure              
+251ES  L    55.80  13 (9/2+)                                                B   
+251ESX L XREF=AB(*)                                                             
+251ES CL J         (M1+E2) G to (7/2+) level, rotational structure              
+251ES  G 47.48     6            M1+E2     0.18   7      114   21                
+251ES  L    76.10  23 (7/2-)                                                A   
+251ESX L XREF=AC                                                                
+251ES CL J         rotational structure                                         
+251ES  L   114.04  15 (11/2+)                                               B   
+251ESX L XREF=A                                                                 
+251ES CL J         rotational structure                                         
+251ES  L   182.54  16 (13/2+)                                               B   
+251ESX L XREF=AC                                                                
+251ES CL J         rotational structure (E=183 7 from rotational parameters)    
+251ES  L   263.0   4  (15/2+)                                               B   
+251ESX L XREF=A                                                                 
+251ES CL J         rotational structure (E=263 11 from rotational parameters)   
+251ES  L   411     2  (1/2-)                                                C   
+251ES2 L FLAG=H                                                                 
+251ESX L XREF=C                                                                 
+251ES  L   452     2  (5/2-)                                                C   
+251ES2 L FLAG=H                                                                 
+251ESX L XREF=C                                                                 
+251ES  L   461.40  10 (7/2-)                                                D   
+251ESX L XREF=AB                                                                
+251ES CL J         (M1) G to (5/2-) level, (E1+M2) G's to (7/2+) and (9/2+)     
+251ES2CL levels limit JPI to (7/2-).                                            
+251ES  G 385.3     2  2.1    2  (M1)                    1.02                    
+251ES  G 405.6     1  68     4  (E1+M2)   0.160  13     0.082 9                 
+251ES  G 429.7     1  5.7    5   M1+E2    0.56   30     0.60  12                
+251ES  G 453.1     1  100    6  (E1+M2)   0.220  15     0.094 10                
+251ES  L 523       2 (9/2-)                                                 D   
+251ESX L XREF=C                                                                 
+251ES CL J         possibly the (9/2-) member of the 7/2[514] rotational band   
+251ES  L 548       AP (7/2-)                                                C   
+251ES2 L FLAG=H                                                                 
+251ESX L XREF=C                                                                 
+251ES  L 548       AP (9/2-)                                                C   
+251ES2 L FLAG=H                                                                 
+251ESX L XREF=C                                                                 
+251ES  L 661       3  (1/2+)                                                E   
+251ESX L XREF=C                                                                 
+251ES CL J         (A,T) spectroscopic factor                                   
+251ES  L  777.90   14 (9/2+)                                                F   
+251ESX L XREF=A                                                                 
+251ES CL J         (M1) G to (7/2+) level, (M1+E2) G to (9/2+) level;           
+251ES2CL NILSSON model                                                          
+251ES  G 664.0     3  4.3    8  (M1,E2)                 0.13  9                 
+251ES  G 722.1     2  21     2  (M1+E2)   0.6    3      0.14  3                 
+251ES  G 769.6     1  100    5  (M1)                    0.156                   
+251ES  L   889.06  14 (11/2+)                                               G   
+251ESX L XREF=A                                                                 
+251ES CL J         E2 G to (7/2+) level, (M1) G to (13/2+) level; strong E2     
+251ES2CL components to 7/2[633] band                                            
+251ES3CL suggest a vibrational 2+ state based on the 8.3-KEV 7/2+ level.        
+251ES  G 706.3     2  1.12   13 (M1)                    0.197                   
+251ES  G 775.0     1  3.9    AP                                             @   
+251ES  G 833.3     1  29     2  (E2+M1)   2.1    +5-3   0.043 10                
+251ES  G 880.8     1  100    5  E2                      0.0213                  
+251ES  L 942       4  (13/2+)                                               F   
+251ESX L XREF=C                                                                 
+251ES CL J         rotational structure                                         
+251ES  L   957.48  14 (13/2+)                                               G   
+251ESX L XREF=AC                                                                
+251ES CL J         (M1+E2) G to 11/2+ level, G's to (9/2+), (13/2+) and         
+251ES2CL (15/2+) members of the 7/2[633] band; rotational parameters of the     
+251ES3CL 7/2[633] band                                                          
+251ES  G 694.5     3  12     3                                                  
+251ES  G 775.0     1  32     AP                                             @   
+251ES  G 843.4     1  92     8  (M1+E2)   0.8    3      0.084 19                
+251ES  G 901.6     1  100    8                                                  
+251ES  L  1238.90  14 (11/2+)                                                   
+251ESX L XREF=A                                                                 
+251ES CL J         M1(+E2) G to (13/2+) level, M1 G to (11/2+) level, G to      
+251ES2CL (7/2+) level rules out JPI=(13/2+). Possible three-quasiparticle       
+251ES3cL configuration=((|n 9/2[734])(|n 1/2[620])(|p 3/2[521])).               
+251ES  G 281.4     1  8.6    6  M1(+E2)   0.4    2      2.1   5                 
+251ES  G 349.9     1  100    5   M1                     1.33                    
+251ES  G 461.0     1  11.0   7  (M1)                    0.625                   
+251ES  G 1056.2    4  0.7    1                                                  
+251ES  G 1124.9    2  3.3    4                                                  
+251ES  G 1183.0    2  8.8    6                                                  
+251ES  G 1230.6    2  16.7   12                                                 
+251ES  L  1264.90  14 (11/2+)                                                   
+251ESX L XREF=A                                                                 
+251ES CL J         M1 G to (11/2+) level, M1+E2 G to (13/2+) level, G to        
+251ES2CL (7/2+) level; possibly three-quasiparticle                             
+251ES2cL configuration=((|n 9/2[734])(|n 5/2[622])(|p 3/2[521]))                
+251ES  G 307.4     1  9.7    8   M1+E2    0.5    2      1.57  21                
+251ES  G 375.8     1  100    6   M1                     1.09                    
+251ES  G 487.1     2  3.0    6                                                  
+251ES  G 1151.0    2  4.1    6                                                  
+251ES  G 1209.1    2  9.5    8                                                  
+251ES  G 1256.6    2  17.6   14                                                 
+251ES  L  1301.3   3  (7/2+,9/2,11/2)                                           
+251ESX L XREF=A                                                                 
+251ES CL J         G's to (9/2+), (11/2+) levels; LOGFT=7.6, LOGF1UT=7.1        
+251ES2CL from (9/2-) 251FM                                                      
+251ES  G 1245.6    4  16     2                                                  
+251ES  G 1293.0    3  100    8                                                  
+251ES  L 1307.0    2  (7/2+,9/2,11/2+)                                          
+251ESX L XREF=A                                                                 
+251ES CL J         G's to (7/2+) and (11/2+) levels                             
+251ES  G 1193.0    2  21     2                                                  
+251ES  G 1251.2    2  45     4                                                  
+251ES  G 1298.8    3  100    7                                                  
+251ES  L 1356.9    2  (7/2+,9/2,11/2+)                                          
+251ESX L XREF=A                                                                 
+251ES CL J         G's to (7/2+) and (11/2+) levels                             
+251ES  G 1242.8    4  100    10                                                 
+251ES  G  1301.2   3  190    19                                                 
+251ES  G 1348.6    3  63     6                                                  
+                                                                                
+251ES    251FM EC DECAY                1978AH02                  99NDS    199911
+251ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251FM  P 0.0         (9/2-)            5.30 H    8               1474     7     
+251ES  N 1            1         0.9820 13  1.0183                               
+251ES PN                                                                     3  
+251ES CN NR        absolute RI normalization and EC branch to 8.3 level         
+251ES2CN deduced from experimental I(XK)/RI and decay scheme (1978Ah02).        
+251ES3CN EC decay to the 7/2- member of the 3/2[521] band is expected to be     
+251ES4CN negligible because of K-forbiddeness.                                  
+251ES C  1978Ah02: 251FM from 249CF(A,2N), MS; measured G (GE(LI)), CE (SI(LI)),
+251ES2C  GG                                                                     
+251ES C  The level scheme, JPI and rotational band assignments are              
+251ES2C  from 1978Ah02                                                          
+251ES CL E         Least-squares fit to EG, unless otherwise noted.             
+251ES CL J         From 1978Ah02                                                
+251ES CL BAND(A)   3/2[521]                                                     
+251ES2CL A=6.34 KEV 2 (if B=0.0) (deduced from E(7/2) and E(3/2) levels)        
+251ES CL BAND(B)   7/2[633]                                                     
+251ES CL BAND(C)   7/2[514]                                                     
+251ES CL BAND(D)   9/2[624]                                                     
+251ES CL BAND(E)   7/2[633] + 2+ VIBRATION                                      
+251ES CE           JPI(251FM)=(9/2-)                                            
+251ES CE TI        From intensity balance in the decay scheme, unless           
+251ES2CE otherwise noted.                                                       
+251ES CG           XK=73.3 22; XKA2=21.9 11, XKA1=34.3 18, XKB=16.5 6 (1978Ah02)
+251ES CG M,MR      From CEK/IG (normalized through 203HG and 137CS standards)   
+251ES2CG and CE-ratios.                                                         
+251ES CG RI(B)     RI(doublet)=0.13 1. Intensity divided on basis of GG data    
+251ES2CG (1978Ah02)                                                             
+251ES CG M(C)      EKC(doublet)=0.043 8. Theory: KC(M1)=0.120, KC(E2)=0.0183    
+251ES  G 786.3     5  0.008  2                                                  
+251ES  G 796.6     5  0.012  2                                                  
+251ES  G 826.8     5  0.005  AP                                                 
+251ES  G 858.5     5  0.005  AP                                                 
+251ES  G 1279.0    4  0.0036 4                                                  
+251ES  L 0.0         (3/2-)                                                 A   
+251ES  L   8.30    13 (7/2+)                                                B   
+251ES  E              0.0086 8    82   4   6.754 23              82       4     
+251ESS E EAV=229 4 $CK=0.7395 $CL=0.1905 $CM+=0.06988                           
+251ES CE TI        calculated from measured XK/I(349.9G) and the decay scheme   
+251ES2CE with the assumption that there is no direct decay to the 7/2- member   
+251ES3CE of the GS rotational band, nor to the 11/2+ member of the 7/2[633]     
+251ES4CE band.                                                                  
+251ES  G 8.3                                                     100           S
+251ES CG TI        from INTENSITY balance in the decay scheme                   
+251ES  L   31.7    2 (5/2-)                                                 A   
+251ES CL E         calculated from the rotational parameter.                    
+251ES  G 31.7                                                                  S
+251ES  L   55.80   13 (9/2+)                                                B   
+251ES  E                          12   3   7.56  11              12       3     
+251ESS E  CK=0.7384 $CL=0.1913 $CM+=0.07025                                     
+251ES  G 47.48     6  0.12   1  (M1+E2)   0.18   7      114   21                
+251ESS G               LC=     85 15$MC=     22  5                              
+251ES CG M         EMC=22 3. Theory: MC(M1)=16.8, MC(E2)=174                    
+251ES  L   76.10   23 (7/2-)                                                A   
+251ES  L  114.04   15 (11/2+)                                               B   
+251ES  L  182.54   16 (13/2+)                                               B   
+251ES  L  263.0    4  (15/2+)                                               B   
+251ES  L  461.40   10 (7/2-)                                                C   
+251ES  E                         2.91  11  7.850 19              2.91     11    
+251ESS E  CK=0.7233 $CL=0.2018 3 $CM+=0.07495 12                                
+251ES  G 385.3     2  0.031  3  (M1)                    1.02                    
+251ESS G KC=0.793$ LC=0.168$ MC=0.0417$ NC+=0.0161                              
+251ES CG M         EKC=0.68 23. Theory: KC(M1)=0.793, KC(E2)=0.0576             
+251ES  G 405.6     1  1.01   5  (E1+M2)   0.160  13     0.082 9                 
+251ESS G KC=0.059 6$ LC=0.0167 20$ MC=0.0043 5$ NC+=0.00166 21                  
+251ES CG M         EKC=0.059 6, L12:L3=0.020 3: <0.002. Theory:                 
+251ES2CG KC=0.059 6, L12C=0.0157 16, L3C=0.00095                                
+251ES  G 429.7     1  0.084  7   M1+E2    0.56   30     0.60  12                
+251ESS G KC=0.46 10$ LC=0.105 15$ MC=0.026 4$ NC+=0.0101 14                     
+251ES CG M         EKC=0.46 10, EL12C=0.13 2. Theory: KC=0.46 10,               
+251ES2CG L12C=0.104 18                                                          
+251ES  G 453.1     1  1.48   8  (E1+M2)   0.220  15     0.094 10                
+251ESS G KC=0.068 7$ LC=0.0193 21$ MC=0.0050 6$ NC+=0.00193 22                  
+251ES CG M         EKC=0.068 7, EL12C=0.019 2, EL3C<0.002, K/L12=3.6 5,         
+251ES2CG L12/M=3.1 6, M/N=2.3 7. Theory: KC=0.068 7, L12C=0.0145 17,            
+251ES3CG L3C=0.00089                                                            
+251ES4CG L12C=0.108, L3C=0.000303; M2: KC=1.14, L12C=0.337, L3C=0.0134.         
+251ES5CG From CE-data the                                                       
+251ES6CG multipolarity could be either E2+M1 or E1+M2                           
+251ES  L  777.90   14 (9/2+)                                                D   
+251ES  E                         0.41  3   8.33   4              0.41     3     
+251ESS E  CK=0.6963 10 $CL=0.2203 7 $CM+=0.0834 3                               
+251ES  G 664.0     3  0.017  3  (M1,E2)                  0.13 10                
+251ESS G KC=0.10 8$ LC=0.024 14                                                 
+251ES CG M         EKC AP 0.08. Theory: KC(M1)=0.181, KC(E2)=0.0236             
+251ES  G 722.1     2  0.082  7  (M1+E2)   0.6    3        0.14 3             C  
+251ESS G KC=  0.112 23$LC=  0.025  4                                            
+251ES CG M         EKC=0.11 2. Theory: KC(M1)=0.145, KC(E2)=0.0206              
+251ES  G 769.6     1  0.40   2  (M1)                    0.156                C  
+251ESS G KC=  0.122$ LC=0.0185                                                  
+251ES CG M         EKC=0.115 14. Theory: KC(M1)=0.122, KC(E2)=0.0185            
+251ES  L  889.06   14 (11/2+)                                               E   
+251ES  E                         0.34  17  8.23  22              0.34     17    
+251ESS E  CK=0.6779 15 $CL=0.2329 10 $CM+=0.0891 5                              
+251ES  G 706.3     2  0.025  3  (M1)                    0.197                   
+251ESS G KC=0.154$ LC=0.0324                                                    
+251ES CG M         EKC=0.12 4. Theory: KC(M1)=0.154, KC(E2)=0.0213              
+251ES  G 775.0     1  0.088  AP [M1,E2]                 0.09  6             @C  
+251ES2 G FLAG=BC                                                                
+251ESS G KC=0.07 5$ LC=0.016 9                                                  
+251ES  G 833.3     1  0.64   4  (E2+M1)   2.1    +5-3   0.043 10             C  
+251ESS G KC=0.031 5$ LC=0.0084 15                                               
+251ES CG M         EKC=0.031 4, K/L12=4.5 7. Theory: M1: KC=0.0988,             
+251ES2CG K/L12=4.78; E2:=0.0162, K/L12=3.06                                     
+251ES  G 880.8     1  2.23   11  E2                     0.0213               C  
+251ESS G KC=0.0148$ LC=0.00490                                                  
+251ES CG M         EKC=0.014 2, K:L12:M=0.031 4: 0.0096 10: 0.0033 6.           
+251ES2CG Theory: KC=0.0148, K/L12=3.20                                          
+251ES  L  957.48   14 (13/2+)                                               E   
+251ES  G 694.5     3  0.015  3  [M1,E2]                 0.12  8                 
+251ESS G KC=0.09 7$ LC=0.022 12                                                 
+251ES CG M         EKC AP 0.06. Theory: KC(M1)=0.161, KC(E2)=0.0219             
+251ES  G 775.0     1  0.042  AP [M1,E2]                 0.09  6             @C  
+251ES2 G FLAG=BC                                                                
+251ESS G KC=0.07 5$ LC=0.016 9                                                  
+251ES  G 843.4     1  0.12   1  (M1+E2)   0.8    3      0.084 19             C  
+251ESS G KC=0.065 16$ LC=0.014 3                                                
+251ES CG M         EKC=0.063 9. Theory: KC(M1)=0.0957, KC(E2)=0.0159            
+251ES  G 901.6     1  0.13   1  [E2]                   0.0204                C  
+251ESS G KC=0.0142$ LC=0.00462                                                  
+251ES CG M         EKC AP 0.01. Theory: KC(E2)=0.0142                           
+251ES  L 1238.90   14 (11/2+)                                                   
+251ES CL J         K=11/2 three particle state                                  
+251ES  E                         2.58  11  6.24   5              2.58     11    
+251ESS E  CK=0.403 21 $CL=0.418 14 $CM+=0.179 7                                 
+251ES  G 281.4     1  0.072  5  M1+E2     0.4    2      2.1   3              C  
+251ESS G KC=1.63 23$ LC=0.37 3$ MC=0.094 6$ NC+=0.0362 21                       
+251ES CG M         EKC=1.67 18, K:L12:M=0.12 1: 0.029 3: 0.0084 14. Theory:     
+251ES2CG KC=1.63 23, K/L12=4.4 9                                                
+251ES  G 349.9     1  0.84   4   M1                     1.33                 C  
+251ESS G KC=1.03$ LC=0.220$ MC= 0.0544$ NC+=0.0210                              
+251ES CG M         EKC=1.0 1, K:L12:L3=0.84 6: 0.210 15: <0.02,                 
+251ES2CG L:M:N=1.05 6:0.051 5: 0.023 3. Theory: KC=1.03, K:L12:L3=              
+251ES3CG 1.03: 0.220: 0.000639                                                  
+251ES  G 461.0     1  0.092  6  (M1)                    0.625                C  
+251ESS G KC=0.486$ LC=0.103$ MC=0.0254$ NC+=0.0098                              
+251ES CG M         EL12C=0.087 22. Theory: L12C(M1)=0.103, L12C(E2)=0.0283      
+251ES  G 1056.2    4  0.006  1  [M1,E2]                 0.041 26                
+251ESS G KC=0.032 21$ LC=0.007 4                                                
+251ES  G 1124.9    2  0.028  3  [M1,E2]                 0.035 22                
+251ESS G KC= 0.027 17$ LC=0.006 3                                               
+251ES  G 1183.0    2  0.074  5  [M1,E2]                 0.031 19                
+251ESS G KC=0.024 15$ LC=0.005 3                                                
+251ES  G 1230.6    2  0.14   1    [E2]                 0.0113                   
+251ESS G KC=0.00839   $LC=0.00220                                               
+251ES  L 1264.90   14(11/2+)                                                    
+251ES  E                         1.00  5   6.48   6              1.00     5     
+251ESS E  CK=0.32 3 $CL=0.475 19 $CM+=0.208 10                                  
+251ES  G 307.4     1  0.036  3  M1+E2     0.5    2      1.57  21             C  
+251ESS G KC=1.20 18$ LC=0.280 23$ MC=0.070 5$ NC+=0.0272 19                     
+251ES CG M         EKC=1.19 15, K:L12=0.043 4: 0.011 2. Theory: KC=1.20 18,     
+251ES2CG L12C=0.27 3                                                            
+251ES  G 375.8     1  0.37   2  M1                       1.09                   
+251ESS G KC=  0.850   $LC= 0.181$ MC= 0.0446   $NC+=0.0172                      
+251ES CG M         EKC=0.92 8, K:L12:M:N=0.340 24: 0.071 7: 0.020 2: 0.006 1.   
+251ES2CG Theory: KC=0.850, L12=0.180                                            
+251ES  G 487.1     2  0.011  2  [M1,E2]                 0.31  23             C  
+251ESS G KC=0.23 19$ LC=0.06 3$ MC=0.015 7$ NC+=0.006 3                         
+251ES  G 1151.0    2  0.015  2  [M1,E2]                 0.033 20                
+251ESS G KC=0.026 16$ LC=0.006 3                                                
+251ES  G 1209.1    2  0.035  3  [M1,E2]                 0.029 17                
+251ESS G KC=0.023 14$ LC=0.005 3                                                
+251ES  G 1256.6    2  0.065  5    [E2]                 0.0109                   
+251ESS G KC=0.00809   $LC=0.00209                                               
+251ES  L 1301.3    3  (9/2,11/2)                                                
+251ES  E                         0.044 3   7.55   7              0.044    3     
+251ESS E  CK=0.14 4 $CL=0.589 25 $CM+=0.271 15                                  
+251ES  G 1245.6    4  0.0062 6                                                  
+251ES  G 1293.0    3  0.038  3                                                  
+251ES  L 1307.04   18 (9/2,11/2)                                                
+251ES  E                         0.07  1   7.29   9              0.07     1     
+251ESS E  CK=0.11 4 $CL=0.610 25 $CM+=0.283 15                                  
+251ES  G 1193.0    2  0.009  1                                                  
+251ES  G 1251.2    2  0.0190 16                                                 
+251ES  G 1298.8    3  0.042  3                                                  
+251ES  L 1356.93   23 (9/2,11/2)                                                
+251ES  E                         0.019 2   7.45   8              0.019    2     
+251ESS E  CL=0.653 7 $CM+=0.347 7                                               
+251ES  G 1242.8    4  0.0052 5                                                  
+251ES  G 1301.2    3  0.010  1                                                  
+251ES  G 1348.6    3  0.0033 3                                                  
+                                                                                
+251ES    255MD A DECAY                 1971HO16,1970FI12         99NDS    199911
+251ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255MD  P 0            (7/2-)            27 M     2               7907     4     
+251ES  N 1                     0.08    2                                        
+251ES PN                                                                    C   
+251ES2PN IA PER 100 A DECAYS OF PARENT                                          
+251ES CL           ALPHA decay from 7/2[514] (255MD) to a member of 7/2[633]    
+251ES2CL or 3/2[521] band involves spin-flip and, from ALPHA decay systematics, 
+251ES3CL is expected to be highly hindered.                                     
+251ES CL E,J       From adopted levels                                          
+251ES CA HF        R0(251ES)=1.482 5                                            
+251ES  L     0        (3/2-)                                                    
+251ES  L     8.30     (7/2+)                                                    
+251ES  L    31.7      (5/2-)                                                    
+251ES  L    55.80     (9/2+)                                                    
+251ES  L 461.40       (7/2-)                                                    
+251ES  A  7328     4    95   5   1.8   5                                        
+251ES CA E,IA      recommended values from 1991Ry01. EA based on adjusted       
+251ES2CA values from 1971Ho16 and 1970Fi12                                      
+251ES  G 430       40 100    AP                                                 
+251ES3 G FL=31.7                                                                
+251ES CG E         from 1970Fi12. G in coincidence with the main ALPHA group.   
+251ES2CG G is probably an unresolved multiplet of 405.6G, 429.7G, and 453.1G    
+251ES3CG (see 251FM EC decay).                                                  
+                                                                                
+251ES    250CF(A,T)                    1978AH02                  99NDS    199911
+251ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251ES C  1978Ah02: E(A)=28 MEV, FWHM=18 KEV, THETA=80 DEG,110 DEG.              
+251ES2C  Spectroscopic factors are deduced and compared with theory.            
+251ES3C  Preliminary results in 1977Ah01                                        
+251ES CL J         From 1978Ah02 based on 251FM EC decay data, NILSSON model and
+251ES2CL spectroscopic factors.                                                 
+251ES CL S$LABEL=S(2J+1)                                                        
+251ES CL S         S(2J+1)=(DSIGMA/DOMEGA)exp/^N(DSIGMA/DOMEGA)(DWBA)           
+251ES2CL with N=150                                                             
+251ES CL BAND(A)   3/2[521]                                                     
+251ES CL BAND(B)   7/2[633]                                                     
+251ES CL BAND(C)   1/2[521]                                                     
+251ES CL BAND(D)   7/2[514]                                                     
+251ES CL BAND(E)   1/2[400]                                                     
+251ES CL BAND(F)   9/2[624]                                                     
+251ES CL BAND(G)   7/2[633] + 2+ GAMMA-VIBRATION                                
+251ES CL S(H)      The partition between the 7/2 and 9/2 intensities was made   
+251ES2CL on the basis of the theoretical spectroscopic factors.                 
+251ES  L 0            3/2-                                        0.09    9 A   
+251ES  L 35        3  5/2-                                        0.14    4 A   
+251ES  L 78        2  7/2-                                        0.74    8 A   
+251ES  L 186       2 13/2+                                        2.44    27B   
+251ES  L 411       2  1/2-                                        0.32    5 C   
+251ES  L 452       2  5/2-                                        0.72    9 C   
+251ES  L 523       2  9/2-                                        1.62    25D   
+251ES  L 548       2  7/2-                                        0.31    6 C   
+251ES2 L FLAG=H                                                                 
+251ES  L 548       2  9/2-                                        0.28    5 C   
+251ES2 L FLAG=H                                                                 
+251ES  L 661       3  1/2+                                        0.19    6 E   
+251ES  L 942       4  13/2+                                       1.13    24F   
+251ES  L 962       5  13/2+                                                 G   
+                                                                                
+251FM    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+251FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251FM  Q -3120     SY 6160   14 4580   SY 7425.1 20    1995AU04                 
+251FM CQ           Estimated DQ-=200, DSP=100 (1995Au04)                        
+251FM PN                                                                     6  
+251FM C                                                                         
+251FM C  Calculations, compilations:                                            
+251FM C  Favored ALPHA decays: 1992Bu03, 1993Bu09                               
+251FM C  Ground state properties: 1997Mo25, 1995Mo29                            
+251FM C  Single-particle NILSSON levels: 1994Cw02                               
+251FM C                                                                         
+251FM C  1994Cw02 calculate the following single-particle level sequence:       
+251FM2C  GS 9/2[734], 0.21 MEV 7/2[624], 0.44 MEV 5/2[622], 0.65 MEV 1/2[620],  
+251FM3C  0.79 MEV 3/2[622], 0.89 MEV [613], 1.03 MEV 11/2[725]                  
+251FM C                                                                         
+251FM C  Assignment: 249CF(A,2N) chem, excit (1957Am47,1973Ah02)                
+251FM  XA255NO A DECAY                                                          
+251FM CL E         From 255FM ALPHA decay                                       
+251FM CL J         Assignments of JPI and rotational bands are those proposed   
+251FM2CL by 1971BeYR and 1970Es02, unless otherwise noted. They are based on    
+251FM3CL analogy with ^N=151 nuclei (249CF and 247CM) and rotational structure. 
+251FM CL BAND(D)   9/2[734]                                                     
+251FM2CL A=4.3 KEV 11 (if B=0.0), E{-0}=-106 KEV 27                             
+251FM CL BAND(E)   5/2[622]                                                     
+251FM2CL ^A AP 5.3 KEV, ^B AP 64 EV, E{-0} AP 140 KEV. Large uncertainties in   
+251FM3CL level energies result in very large uncertainties in parameters.       
+251FM CL BAND(G)   7/2[613]                                                     
+251FM2CL A=6.9 KEV 16 (if B=0.0), E{-0}=269 KEV 29                              
+251FM CL BAND(F)   1/2[620] ?                                                   
+251FM  L 0.0         (9/2-)            5.30 H    8                          D   
+251FM2 L %EC+%B+=98.20 12$ %A=1.80 13                                           
+251FMX L XREF=A                                                                 
+251FM CL J         favored A DECAY to (9/2-) in 247CF; CONF=(N,9/2(734))        
+251FM CL T         from 1973Ah02; other: 7.0 H 7 (1957Am47)                     
+251FM CL %A        from I(XK)/IA=40 2 (1973Ah02) and I(XK)=0.73 3 per EC decay  
+251FM2CL (from I(XK)/IG (1978Ah02) and 251FM EC decay scheme). 1997Mo25         
+251FM3CL calculate T(ALPHA)=3200 H.                                             
+251FM  L    47     12 (11/2-)                                               D   
+251FMX L XREF=A                                                                 
+251FM  L   191     2  (5/2+)           15.2 US   23                         E   
+251FMX L XREF=A                                                                 
+251FM CL J         the level T1/2 suggests M2 transition to GS                  
+251FM CL T         from 255NO A DECAY                                           
+251FM  G   191        100       (M2)                    29.8                    
+251FMB G BM2W=0.0065 11                                                         
+251FM CG M         analogy to 249CF suggests that there may be an E3            
+251FM2CG component in this transition. For an analysis of anomalous M2          
+251FM3CG conversion coefficients, see 1993Li52                                  
+251FM  L   239     12 (7/2+)                                                E   
+251FMX L XREF=A                                                                 
+251FM  L   310     14 (9/2+)                                                E   
+251FMX L XREF=A                                                                 
+251FM  L   378     2  (7/2+)                                                G   
+251FMX L XREF=A                                                                 
+251FM CL J         (M1,E2) to (5/2+), NILSSON level syst (7/2[624] is also a    
+251FM3CL possible CONF assignment).                                             
+251FM  G 187.2     2            (M1,E2)                 5.1   33                
+251FM  L   440     14 (9/2+)                                                G   
+251FMX L XREF=A                                                                 
+251FM  L 550       11 (1/2+,3/2+)                                           F   
+251FMX L XREF=A                                                                 
+251FM CL J         favored ALPHA decay (HF=4.1) from 255NO suggests             
+251FM2CL 1/2[620] assignment                                                    
+251FM  L   604     14 (5/2+)                                                F   
+251FMX L XREF=A                                                                 
+251FM  L   703     13                                                          ?
+251FMX L XREF=A                                                                 
+                                                                                
+251FM    255NO A DECAY                 1970ES02,1971DI03,1971BEYR99NDS    199911
+251FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255NO  P 0.0         (1/2+)            3.1 M     2              8442      9     
+251FM  N  1.0                   0.61   3                                        
+251FM PN                                                                     3  
+251FM C  1971BeYR, 1971Di03: produced by 249CF(12C,A2N) E=77.4 MEV. Measured:   
+251FM2C  ALPHA, G, XK, AG, (ALPHA)(XK) (1971BeYR); XK, (ALPHA)(XK)(T) (1971Di03)
+251FM C  1970Es02: produced by 249CF(12C,A2N) E=70 MEV. Measured: ALPHA, excit  
+251FM CL           The decay scheme is that proposed by 1971BeYR and is deduced 
+251FM2CL from the observed ALPHA groups. The JPI and band assignments are from  
+251FM3CL 1971BeYR and are based on analogy with other ^N=151 nuclei (247CM,     
+251FM4CL 249CF).                                                                
+251FM CL E         Deduced from measured EA - EA(to GS), unless otherwise noted 
+251FM CL J         From 1971BeYR                                                
+251FM CL BAND(A)   9/2[734]                                                     
+251FM CL BAND(B)   5/2[622]                                                     
+251FM CL BAND(C)   7/2[613]                                                     
+251FM CL BAND(D)   1/2[620]                                                     
+251FM CA E         EA from 1971BeYR; other: 1970Es02                            
+251FM CA HF        R0(251FM)=1.471 8                                            
+251FM CG           XK(FE) measured in coin with ALPHAS (1971Di03,1971BeYR).     
+251FM2CG I(XKA2)=19.4 23, I(XKA1)=29.9 30, I(XKB)=6.7 17 (1971BeYR).            
+251FM CG E,RI      From 1971Di03, 1971BeYR; IG per 100 ALPHA decays             
+251FM  L    0        (9/2-)                                                 A   
+251FM  A 8312      9    1.9  1  1.4E3  2                                        
+251FM  L   47      12 (11/2-)                                               A   
+251FM  A 8266      8    4.2  4  4.6E2  6                                        
+251FM  L  191          (5/2+)          15.2 US   23                         B   
+251FM CL E         from EG. From EA - EA(to GS) E(level)=197 11                 
+251FM CL T         from (ALPHA)(FM XK)(T) (1971Di03)                            
+251FM  A 8121      6   45.5  13  14    2                                        
+251FM  G  191                   (M2)                   29.8                     
+251FMS G KC=17.8$ LC=8.61$ MC=2.37$ NC+=0.96                                    
+251FM CG M         deduced from T(level)                                        
+251FM  L 239       12  (7/2+)                                               B   
+251FM  A 8077      9   11.9  16  37    7                                        
+251FM  L 310       14  (9/2+)                                               B   
+251FM  A 8007      11   6.3  11  40    8                                        
+251FM  L  378      2   (7/2+)                                               C   
+251FM CL E         from EG. From EA - EA(to GS) E(level)=391 11                 
+251FM  A 7927      7   11.9  7   12    2                                        
+251FM  G 187.2     2    5.5  25 (M1,E2)                 5.1   33                
+251FMS G KC=3.3 32$ LC=1.30 12$ MC=0.343 8$ NC+=0.135 1                         
+251FM CG M         EKC=1.4 +21-6, ECC=1.9 +49-12 (1971BeYR). Theory:            
+251FM2CG KC(M1)=6.49, KC(E2)=0.143, CC(M1)=8.39, CC(E2)=1.79                    
+251FM  L  440      14  (9/2+)                                               C   
+251FM  A 7879      11   4.2  4   21    3                                        
+251FM  L  550      11  (1/2+,3/2+)                                          D   
+251FM  A 7771      7    8.9  7   4.1   5                                        
+251FM  L  604      14  (5/2+)                                               D   
+251FM  A 7717      11   2.4  4   9.7   20                                       
+251FM  L  703      13                                                          ?
+251FM  A 7620      10   2.8  4   3.6   7                                       ?
+                                                                                
+251MD    ADOPTED LEVELS                                          99NDS    199911
+251MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251MD  Q -3.8E+3   SY 7.7E+3 SY 2260   SY 8070   SY    1995AU04                 
+251MD CQ           Estimated: DQ-=300, DSN=400, DSP=200, DQA=200 (1995Au04)     
+251MD C                                                                         
+251MD C  Calculations, compilation:                                             
+251MD C  Favored ALPHA decay: 1993Bu09                                          
+251MD C  Ground state properties: 1997Mo25, 1995Mo29                            
+251MD C  Single-particle NILSSON levels: 1994Cw02                               
+251MD C                                                                         
+251MD C  1994Cw02 calculate the following single-particle level sequence:       
+251MD2C  GS 1/2[521], 0.30 MEV 7/2[514], 0.43 MEV 7/2[633], 0.63 MEV 9/2[624],  
+251MD3C  0.82 MEV 3/2[521]                                                      
+251MD C                                                                         
+251MD C  Assignment: 243AM(13C,5N),243AM(12C,4N) (1973Es01).                    
+251MD  XA255LR A DECAY                                                          
+251MD CL E         From 255LR ALPHA decay. Estimated DE(level) AP 40, unless    
+251MD2CL otherwise noted.                                                       
+251MD  L 0                             4.0 M     5                              
+251MD2 L %EC+%B+ GE 90$ %A LE 10                                                
+251MD CL T         from 1973Es01                                                
+251MD CL %A        from comparison of SIGMA(HI,5n) to SIGMA(HI,6n) it is        
+251MD2CL estimated that %A(251MD) LE %A(250MD) (1973Es01). From calculated      
+251MD3CL T(ALPHA)=41 M (1997Mo25) %A AP 10                                      
+251MD CL           Calculated T(SF) AP 10 Y (1985Lo17)                          
+251MD  L   110     SY                                                           
+251MDX L XREF=A                                                                 
+251MD CL           Favored ALPHA group suggests the same JPI and CONF as the    
+251MD2CL 255LR GS                                                               
+251MD  L   130     SY                                                          ?
+251MDX L XREF=A                                                                 
+                                                                                
+251MD    255LR A DECAY                 1971ES01                  99NDS    199911
+251MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255LR  P 0.0                           22 S      4              8.61E3    SY    
+251MD  N                        0.85   15                                       
+251MD C  1971Es01: 249CF(10B,4N) E=65 MEV, 249CF(11B,5N) E=59, 71 MEV;          
+251MD2C  243AM(16O,4N). Measured ^T{-1/2}, EA, IA, excit                        
+251MD C  1976BeYM: 249CF(10B,4N). Measured ^T{-1/2}, EA, IA                     
+251MD CL E         Calculated from measured EA and QA=8614 35 (systematics,     
+251MD2CL 1995Au04).                                                             
+251MD CA HF        R0(251MD)=1.463 13                                           
+251MD CA E,IA      From 1971Es01; others: 1970Dr08, 1976BeYM                    
+251MD  L 0                                                                      
+251MD  L   110     SY                                                           
+251MD  A 8370      20   50   AP  2.5   AP                                       
+251MD  L   130     SY                                                          ?
+251MD  A 8350      20   50   AP  2.1   AP                                      ?
+251MD CA           The broadened 8.37 MEV peak was resolved into two            
+251MD2CA components of approximately equal intensity. However, it is possible   
+251MD3CA that the broadening of the ALPHA peak was caused by summation of G     
+251MD4CA or CE coincident with the ALPHA particles (1971Es01).                  
+                                                                                
+251NO    ADOPTED LEVELS                                          99NDS    199911
+251NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+251NO  Q  -5.0E+3  SY 6.7E+3 SY 3.1E+3 SY 8890   SY    1995AU04                 
+251NO CQ           Estimated DQ-=400, DSN=300, DSP=400, DQA=100 (1995Au04)      
+251NO C                                                                         
+251NO C  Calculations, compilations:                                            
+251NO C  Favored ALPHA decay: 1993Bu09                                          
+251NO C  Ground state properties: 1997Mo25, 1995Mo29                            
+251NO C  Single-particle NILSSON levels: 1994Cw02                               
+251NO C                                                                         
+251NO C  1994Cw02 calculate the following single-particle level sequence:       
+251NO2C  GS 7/2[624], 0.05 MEV 9/2[734], 0.11 MEV 5/2[622]                      
+251NO C                                                                         
+251NO C  Assignment: 244CM(12C,5N) excit (1967Gh01)                             
+251NO  XA255RF A DECAY (1.5 S)                                                  
+251NO  XB255RF A DECAY (0.8 S)                                                  
+251NO  L  0.0          (7/2+)            0.8 S   3                              
+251NO2 L %A LE 100$ %EC+%B+=?$ %SF=?                                            
+251NO CL J         CONF=(N,7/2(624)) from analogy with ^N=149 nuclei (243PU,    
+251NO2CL 245CM, 247CF); NILSSON model calculations (1994Cw02).                  
+251NO CL T         from 1967Gh01                                                
+251NO CL $%EC+%B+,%A only ALPHA decay observed (1967Gh01). Calculated T:        
+251NO2CL T(EC+B+) AP 6 S, T(ALPHA) AP 19 S (1997Mo25); T(A) AP 0.6 S (1990Ha26);
+251NO3CL T(SF) AP 0.01 S (1985Lo17). From the calculations it appears that      
+251NO4CL all three methods of decay could be competitive.                       
+251NO  L   0.0+X                                                                
+251NOX L XREF=A                                                                 
+251NO CL E         x=200 100 from QA=9250 100 (systematics, 1995Au04) and       
+251NO2CL measured EA.                                                           
+251NO  L   102+X   14                                                           
+251NOX L XREF=A                                                                 
+251NO  L   139+X   14                                                           
+251NOX L XREF=A                                                                 
+251NO  L   169+X   14                                                           
+251NOX L XREF=A                                                                 
+251NO  L   195+X   14                                                           
+251NOX L XREF=A                                                                 
+251NO  L   0.0+Y                                                               ?
+251NO2 L %A LE 100                                                              
+251NOX L XREF=B                                                                 
+251NO CL           Two ALPHA events observed: one correlated with 255RF(0.8 S)  
+251NO2CL 8725 ALPHA and the other with 255RF(0.8 S) 8725 ALPHA and 247FM(3.7 S) 
+251NO3CL 8126 ALPHA.                                                            
+                                                                                
+251NO    255RF A DECAY (1.5 S)         1997HE29                  99NDS    199911
+251NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255RF  P  0.0           (9/2-)         1.5 S      2             9250      SY    
+251NO  N                       0.52    5                                        
+251NO C  1997He29: 208PB(50TI,3N), 206PB(50TI,n), E=4.9 to 5.1 MEV per ^A,      
+251NO2C  measured excit, delayed ALPHA-ALPHA correlations.                      
+251NO C  1985He06, 1986He28, 1989He03: 207PB(50TI,2N) E=192 MEV;                
+251NO2C  total of 19 ALPHA particles detected by ALPHA-ALPHA correlation        
+251NO3C  (1985He06)                                                             
+251NO CL E         DE does not include uncertainty in x                         
+251NO CA           All ALPHA data are from 1997He29                             
+251NO CA E         DE=10 estimated from DE(FWHM)=14 to 18 KEV (evaluator)       
+251NO CA IA        Total of 29 correlated ALPHAS OBSERVED                       
+251NO CA HF        R0(251NO)=1.462 20                                           
+251NO  L   0.0+X                                                                
+251NO CL E         x=200 100 from QA=9250 100 (systematics, 1995Au04) and EA    
+251NO  A  8905     10   10        30                                            
+251NO  L   102+X   14                                                           
+251NO  A  8805     10   14        10                                            
+251NO  L   139+X   14                                                           
+251NO  A  8768     10   31         3                                            
+251NO  L   169+X   14                                                           
+251NO  A  8739     10   28         3                                            
+251NO  L   195+X   14                                                           
+251NO  A  8713     10   17         4                                            
+                                                                                
+251NO    255RF A DECAY (0.8 S)         1997HE29                  99NDS    199911
+251NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+255RF  P  0.0+X                        0.8 S     +5-2           9250      SY    
+251NO  N                                                                        
+251NO C  1997He29: 208PB(50TI,3N), 206PB(50TI,n), E=4.9 to 5.1 MEV per ^A,      
+251NO2C  measured excit, delayed ALPHA-ALPHA correlations. Thirteen events      
+251NO3C  observed. Tentatively assigned to the decay of an isomeric state in    
+251NO4C  255RF.                                                                 
+251NO  L  0.0+Y                                                                ?
+251NO  A  8725     10                                                          ?
+                                                                                
