@@ -1,0 +1,1305 @@
+216      COMMENTS                                                97NDS    199703
+216   C  TITL$NUCLEAR DATA SHEETS FOR A=216                                     
+216   C  AUTH$AGDA ARTNA-COHEN                                                  
+216   C  INST$8801 Mansion Farm Place                                           
+216  #C       Alexandria, Virginia, 22309, USA                                  
+216  #C                                                                         
+216  #c       Under Subcontract to                                              
+216  #C       Nuclear Data Project                                              
+216  #C       Oak Ridge National Laboratory                                     
+216   C  ABST$Detailed level schemes, decay schemes, and the experimental data  
+216  2C  on which they are based are presented for all nuclei with mass numbers 
+216  3C  A=216 and 220. The experimental data are evaluated, inconsistencies    
+216  4C  and discrepancies are noted, and adopted values for level and          
+216  5C  GAMMA-ray energies, GAMMA intensities, as well as for other nuclear    
+216  6C  properties are given.                                                  
+216   C  CUT$All data received by SEPTEMBER 1996 have been included.            
+216   c  ACKN$The advice and assistance of the members of the Nuclear Data      
+216  2c  Project (Oak Ridge National Laboratory) and National Nuclear Data      
+216  3c  Center (Brookhaven National Laboratory) are gratefully acknowledged.   
+216  4c  The evaluator is also indebted to the editors and reviewers of the     
+216  5c  Nuclear Data Sheets for their critical review of this manuscript. The  
+216  6c  evaluator is grateful to R. K. Sheline, C. F. Liang, P. Paris and A.   
+216  7c  Gizon for providing the evaluator with a preprint of their article on  
+216  9C  220AC ALPHA decay.                                                     
+216   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+216  +c  by Lockheed Martin Energy Research Corporation for the U.S.            
+216  +c  Department of Energy under contract DE-AC05-96OR22464, subcontract     
+216  +c  80X-ST240V.                                                            
+216   C  CIT$NDS 80, 157 (1997)                                                 
+                                                                                
+216      REFERENCES                                                             
+216    R 1911MO01 JOUR PHMAA 22 629                                             
+216    R 1942WA04 JOUR PRLAA 181 183                                            
+216    R 1951ME10 JOUR PHRVA 81 782                                             
+216    R 1961GR43 REPT UCRL-10023,P50,Griffioen                                 
+216    R 1961RU06 THESIS C P Ruiz,Univ California; UCRL-9511                    
+216    R 1962WA28 JOUR COREA 255 1604                                           
+216    R 1963DI05 JOUR JINCA 25 143                                             
+216    R 1964BR16 JOUR PHLTA 10 90                                              
+216    R 1964MC21 JOUR CPHMA 30 4                                               
+216    R 1966RO12 JOUR YAFIA 4 246                                              
+216    R 1968BA73 JOUR JPQSA No1 181                                            
+216    R 1968VA18 JOUR PHRVA 176 1377                                           
+216    R 1970BO13 JOUR PRVCA C2 1841                                            
+216    R 1970BR29 JOUR CHDAA B271 162                                           
+216    R 1970TO18 JOUR PRVCA C2 2309                                            
+216    R 1970VA13 JOUR PRVCB C1 2115                                            
+216    R 1971BR13 JOUR JOPQA 32 101                                             
+216    R 1971EPZY REPT UCRL-20426,P27, R E Eppley,9/14/71                       
+216    R 1971GR17 JOUR MTRGA 7 65                                               
+216    R 1971SU14 JOUR YAFIA 14 1297                                            
+216    R 1973HA32 JOUR PRLTA 31 323                                             
+216    R 1973NO09 JOUR NUPAB A217 253                                           
+216    R 1973TA30 JOUR ADNDA 12 101                                             
+216    R 1974HO27 JOUR NUPAB A230 380                                           
+216    R 1975NO09 JOUR PYLBB 58B 273                                            
+216    R 1977KU15 JOUR NUPAB A289 1                                             
+216    R 1979SC09 JOUR NUPAB A318 253                                           
+216    R 1980SC26 JOUR NDSBA 31 283                                             
+216    R 1982CH25 JOUR ZPAAD 308 277                                            
+216    R 1982SOZR REPT LBL-13366,P45,Somerville                                 
+216    R 1983HI08 JOUR NUPAB 404 51                                             
+216    R 1983IT01 JOUR NUPAB 410 156                                            
+216    R 1983LO01 JOUR PRVCA 27 180                                             
+216    R 1983LO16 JOUR PHSTB 28 459                                             
+216    R 1984GE07 JOUR IJARA 35 581                                             
+216    R 1984SA37 JOUR ADNDA 31 399                                             
+216    R 1984SO09 JOUR NUPAB 420 221                                            
+216    R 1985AD09 JOUR NUPAB 442 361                                            
+216    R 1986IR01 JOUR NUPAB 454 252                                            
+216    R 1986LOZT REPT IAEA Tech Ser No 261,Lorenz                              
+216    R 1986PO06 JOUR ADNDA 34 423                                             
+216    R 1987CO11 JOUR PRVCA 35 1939                                            
+216    R 1987FAZS CONF Rosseau Lake(Nuclei Far from Stability) Contrib,K12,Faest
+216    R 1987MIZO REPT INS Tokyo 1986 Ann,P37,Miyataki                          
+216    R 1987RA19 JOUR HYIND 34 61                                              
+216    R 1988SO08 JOUR NUPAB 485 16                                             
+216    R 1989AN13 JOUR YAFIA 50 619                                             
+216    R 1989BU09 JOUR ZPAAD 333 131                                            
+216    R 1989EG02 JOUR NUPAB 494 85                                             
+216    R 1989PO03 JOUR JPGPE 15 449                                             
+216    R 1989RA17 JOUR ADNDA 42 189                                             
+216    R 1990DE12 JOUR PRVCA 41 R1895                                           
+216    R 1990MO11 JOUR NCIAA 103 105                                            
+216    R 1990RU02 JOUR JPGPE 16 255                                             
+216    R 1990SC29 JOUR HYIND 59 165                                             
+216    R 1991AN13 JOUR YAFIA 53 895                                             
+216    R 1991BU05 JOUR JPGPE 17 1223                                            
+216    R 1991DR08 JOUR JPGPE 17 1795                                            
+216    R 1991RY01 JOUR ADNDA 47 205                                             
+216    R 1992BYZY CONF Ottawa(Nucl Struct High Ang Mom) Contrib,P23,Byrne       
+216    R 1994LI10 JOUR PRVCA 49 1872                                            
+216    R 1995AU04 JOUR NUPAB 595 409                                            
+216    R 1995SM06 JOUR PRLTA 75 1050                                            
+216    R 1995WE02 JOUR ADNDA 59 1                                               
+216    R 1996SH05 JOUR PRVCA 53 2152                                            
+216    R 1996SHZZ PC R K Sheline                                                
+216    R 1997AR04 JOUR NDSBA 80 157                                             
+216    R 1997MO25 JOUR ADNDA 66 131                                             
+                                                                                
+216BI    ADOPTED LEVELS                                          97NDS    199703
+216BI  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216BI  Q  4000     SY  4000  SY                        1995AU04                 
+216BI CQ Q-        Estimated DQ-=100 (1995Au04)                                 
+216BI CQ SN        Estimated DSN=140 (1995Au04)                                 
+216BI CL                                                                        
+216BI CL           Assignment: daughter of 220AC (1989Bu09)                     
+216BI CL           Assignment: ^Th(200-MEV p) MS, parent of 216PO (observed     
+216BI2CL 216PO 549.8G) (1990Ru02)                                               
+216BI CL J(A)      JPI of GS is not known. From systematics one would expect    
+216BI2CL JPI=1-. The only connection of this nucleus to another is the ALPHA    
+216BI3CL decay of 220AT. JPI(220AT GS)=3 from B- decay of 220RN to 220AT.       
+216BI4CL The ALPHA group from 220AT has an HF AP 4; therefore, one expects it   
+216BI5CL to feed a level with like configuration, I.E. with J=3. Based on this  
+216BI6CL one can conclude that either JPI(216BI GS) NE 1- or the observed       
+216BI7CL ALPHA group does not feed the 216BI GS                                 
+216BI  L   0.0        (1-)               3.6 M   4                          A   
+216BI2 L %B- LE 100                                                             
+216BI CL J         from syst: 210BI, 212BI, 214BI                               
+216BI CL T         from 1990Ru02; other: 6.6 M 21 (1989Bu09)                    
+216BI CL %B-       B- decay observed, A DECAY has not been observed             
+216BI  L   X           (3)                                                  A  ?
+                                                                                
+216BI    220AT A DECAY                 1989BU09                  97NDS    199703
+216BI  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220AT  P   0.0          3                3.71 M  4              6050      50    
+216BI  N                        0.08   2                                        
+216BI CA HF        R0(216BI)=1.550 10                                           
+216BI  L   0.0         (1-)                                                     
+216BI  L   X           (3)                                                      
+216BI  A  5943     6    100      3.9   16                                       
+216BI CA           Note that the hindrance factor indicates a transition        
+216BI2CA between like configurations. This implies that if the parent           
+216BI3CA spin assignment (J(220AT)=3) is correct, then the ALPHA group          
+216BI4CA probably goes to a level with J=3.                                     
+                                                                                
+216PO    ADOPTED LEVELS, GAMMAS                                  97NDS    199703
+216PO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216PO  Q -469       4 5751.4 25 7.22E+310 6906.5  5    1995AU04                 
+216PO CL           Historical NOTE: this isotope was originally called          
+216PO2cL Thorium a with symbol Th a.                                            
+216PO CL                                                                        
+216PO CL           Calculations, compilations:                                  
+216PO CL           Cluster model for A DECAY, Geiger-Nuttall plot: 1991Bu05     
+216PO CL           Quasi-bands in even-even nuclei: 1984Sa37                    
+216PO CL           Spontaneous emission of heavy ions: 1986Po06                 
+216PO CL           Superdeformed and hyperdeformed configurations: 1995We02     
+216PO  XA216BI B- DECAY                                                         
+216PO  XB220RN A DECAY                                                          
+216PO CL E         From EG                                                      
+216PO  L    0.0        0+                0.145 S 2                              
+216PO2 L %A=100                                                                 
+216POX L XREF=AB                                                                
+216PO CL T         from 1963Di05. Others: 0.158 S 8 (1942Wa04), 0.145 S 15      
+216PO2CL (1911Mo01)                                                             
+216PO  L  549.76   4   2+                                                       
+216POX L XREF=AB                                                                
+216PO CL J         AG(THETA) from 0+ parent (1989Po03)                          
+216PO  G  549.76   4             (E2)                  0.0260                   
+216PO CG E         weighted average of EG from 216BI B- decay and 220RN ALPHA   
+216PO2CG decay                                                                  
+216PO CG M         from 220RN ALPHA decay                                       
+216PO  L  968.97   9                                                            
+216POX L XREF=A                                                                 
+216PO  G  419.21   8                                                            
+216PO CG E         from 216BI B- decay                                          
+                                                                                
+216PO    216BI B- DECAY                1990RU02                  97NDS    199703
+216PO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216BI  P  0.0         (1-)              3.6 M    4              40E+2     1     
+216PO  N                        1.00   LE  1.00                                 
+216PO PN                                                                     5  
+216PO CL           Measured BG, BGG                                             
+216PO CL           The two G's are observed to be in coin                       
+216PO CL E         From EG                                                      
+216PO CG RI        Relative RI                                                  
+216PO  L    0.0        0+                                                       
+216PO  B                                                                       ?
+216POS B EAV=1584 44                                                            
+216PO CB           IB to GS has not been measured                               
+216PO  L  549.80   6   2+                                                       
+216PO  B                                                                        
+216POS B EAV=1346 44                                                            
+216PO  G  549.80   6   100   9   (E2)                  0.0260                   
+216POS G KC=0.0184$  LC=0.00568                                                 
+216PO CG M         from adopted levels                                          
+216PO  L  969.01   10                                                           
+216PO  B                                                                        
+216POS B EAV=1166 43                                                            
+216PO  G  419.21   8    44   10                        0.11   10                
+216PO CG CC        for mult [E1,E2,M1]                                          
+                                                                                
+216PO    220RN A DECAY                                           97NDS    199703
+216PO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220RN  P 0             0+              55.6 S     1             6404.67   10    
+216PO  N 1.0                   1.0                                              
+216PO PN                                                                     3  
+216PO CA HF        HF(6288.08A)=1.00 yields R0(216PO)=1.5555 2                  
+216PO  L 0             0+              0.145 S   2                              
+216PO CL T         from 1963Di05. Others: 0.158 S 8 (1942Wa04), 0.145 S 15      
+216POxCL (1911Mo01)                                                             
+216PO  A 6288.08   10 99.886 17 1.0                                             
+216PO CA E         from 1991Ry01 based on measurement by 1971Gr17               
+216PO CA IA        from IA(5747A) and requirement that SUMOF IA=100             
+216PO  L 549.73     5  2+                                                       
+216PO CL E         from EG                                                      
+216PO CL J         AG(THETA) from 0+ parent (1989Po03)                          
+216PO  A 5747         0.114  17 3.2    5                                        
+216PO CA E         from 1962Wa28; other: 5.75 MEV (1989Po03)                    
+216PO CA IA        from IG. 1962Wa28 report IA=0.07 2                           
+216PO  G 549.73     5 0.114  17 (E2)                                            
+216PO CG E         from 1977Ku15                                                
+216PO CG RI        RI per 100 decays; recommended value from 1986LoZT based on  
+216PO2CG measurements by 1984Ge07, 1977Ku15                                     
+216PO CG M         from AG(THETA) (ALPHA decay of JPI=0+ parent) (1989Po03)     
+                                                                                
+216AT    ADOPTED LEVELS, GAMMAS                                  97NDS    199703
+216AT  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216AT  Q 2003      8  4562    8 4500   4  7949.4 31    1995AU04                 
+216AT PN                                                                     6  
+216AT C                                                                         
+216AT C  Calculations:                                                          
+216AT C  n-p interaction energy: 1990Mo11                                       
+216AT C  Spontaneous emission of heavy ions: 1986Po06                           
+216AT C                                                                         
+216AT CL           All information about excited levels in this nucleus         
+216AT2CL (except the 413-KEV level) comes from 220FR ALPHA decay                
+216AT CL E         From least squares fit to EG                                 
+216AT CL BAND(A)   CONF=((P,H9/2,+3)(N,G9/2,+5))                                
+216AT CL BAND(B)   CONF=((P,H9/2,+3)(N,G9/2,+4)(N,I11/2)) +                     
+216AT2cL ((|p h{-9/2}){++2}(|p f{-7/2})(|n g{-9/2}){++5}))                      
+216AT CG           All G data are from 220FR A DECAY                            
+216AT  L 0             1-              0.30 MS   3                          A   
+216AT2 L %A=100$ %EC<3E-7$%B-<6E-3                                              
+216AT CL J         HF=2.3 for ALPHA decay to GS of 212BI with J=1 indicates     
+216AT2CL same configuration. PI=- from shell model (in this case, the           
+216AT3CL evaluator considers shell model a strong argument)                     
+216AT CL T         from 1951Me10                                                
+216AT CL %EC,%B-   From LOGFT>5.9 for B- or EC: %EC(GS)<2.5E-7, %B- (GS)<7.9E-5 
+216AT2CL and %B- (465 level)<3.2E-5. From LOGFT>3.6 for B- to any level above   
+216AT3CL the 465 level, %B-<6.3E-3 to any single level in this range            
+216AT  L   44.59   4    (2)-                                                A   
+216AT CL J         M1 G to 1- GS; proposed configurations suggests 2-           
+216AT  G   44.60   5             M1                    25.9   1                 
+216AT  L   57.11   15   (4)-                                                A   
+216AT CL E         possibly a (4)- isomeric state which decays by a 7488-KEV    
+216AT2CL ALPHA to a 381-KEV (6-) level in 212BI (1994Li10,1996Sh05)             
+216AT CL J         M1 G from 199.2 (3)- levlel; no G to 1- GS suggests 4-       
+216AT  L  105.89   5    (0)-                                                A   
+216AT CL J         M1 G to 1- GS; E2 G to (2)- 44.59 level                      
+216AT  G   61.3    1    23   3   E2                    77.6   6                 
+216AT  G  105.88   5   100   7   M1                    10.8                     
+216AT  L  122.0    2    (5)-                                                A   
+216AT CL J         M1 G to 57.11 (4)- level; no ALPHA decay from 1+ 220FR       
+216AT2CL suggests high ^L change for ALPHA decay; proposed configuration        
+216AT3CL suggests 5-                                                            
+216AT  G   64.9    1             M1                     8.61  4                 
+216AT  L  153.4    1   (2)-                                                 B   
+216AT CL J         M1 G to 1- GS; proposed configuration                        
+216AT  G   96.4        15    LT  (E2)                   9.00                   ?
+216AT  G  108.8    1   17.3  23   M1                   10.0                     
+216AT  G  153.4    1  100    8    M1                    3.74                    
+216AT  L  160.73   5   (1)-                                                 B   
+216AT CL J         M1 G to 1- GS; M1 G to (2)- level; proposed configuration    
+216AT  G   54.8    1    3.9  13                                                 
+216AT  G  116.2    1    9.2  13   M1                    8.29  2                 
+216AT  G  160.7    1  100    5    M1                    3.28                    
+216AT  L  169.3    1   (3-)                                                 A   
+216AT CL J         G's to (2)- and (4)- levels; proposed configuration          
+216AT  G  112.1    2     7   3                                                  
+216AT  G  124.7    1   100   9                                                  
+216AT  L  199.2    2   (3)-                                                 B   
+216AT CL J         M1 G's to (2)- and (4)- levels                               
+216AT  G   45.8                                                                S
+216AT  G  142.1    1   100   13   M1                    4.66                    
+216AT  G  154.5    3    50   13   M1                    3.67                    
+216AT  L  208.0    1   (1,2)-                                                   
+216AT CL J         M1 G to (2)- level; G to 1- GS                               
+216AT  G   47.3                                                                S
+216AT  G  163.4    1   100   3    M1                    3.13                    
+216AT  G  208.0    4     3.9 17                                                 
+216AT  L  234.6    2   (1,2-)                                                   
+216AT CL J         G to (0)- level                                              
+216AT  G  128.7    2                                                            
+216AT  L  254.8    4                                                            
+216AT  G  132.8    3                                                            
+216AT  L  278.2    2   (4)-                                                 B   
+216AT CL J         M1 G to (5)- level; G to (2)- level                          
+216AT  G  156.1    1   100   18  M1                     3.56                    
+216AT  G  221.1    3    18   5                                                  
+216AT  G  233.6    2    32   6                                                  
+216AT  L  302.8    2   (1,2-)                                                   
+216AT CL J         G to (0)- level                                              
+216AT  G  196.9    2    42   11                                                 
+216AT  G  258.2    2   100   21                                                 
+216AT  G  302.7    4    63   11                                                 
+216AT  L  317      3                                                            
+216AT CL E         from EA                                                      
+216AT  L  381.1    2   (2-,3-)                                                  
+216AT CL J         G to 1- GS; G to (4)- level                                  
+216AT  G  173.0    3    19   10                                                 
+216AT  G  182.1    2    16   6                                                  
+216AT  G  323.9    7    32   10                                                 
+216AT  G  381.0    5   100   16                                                 
+216AT  L 413          (9-)             0.1 MS    SY                            ?
+216AT2 L %A=100                                                                 
+216AT CL           1971Br13 report a 7960A with T1/2 characteristic             
+216AT2CL of 220FR in a 224AC source (absence of this group in AA                
+216AT3CL with 212PO rules out assignment to 220FR itself).                      
+216AT4CL IA/IA(216AT GS ALPHA)=2.8E-4. This ALPHA group may feed the            
+216AT5CL 250-KEV, (9-) isomer in 212BI, in which case one predicts, on the      
+216AT6CL basis of systematics (HF=2.2), a 9- isomer in 216AT at 413 KEV         
+216AT7CL with T1/2 AP 0.1 MS (1980Sc26)                                         
+216AT CL %A        From systematics (1980Sc26)                                  
+216AT  L  421.5    4                                                            
+216AT  G  260.5    5   78    33                                                 
+216AT  G  268.3    4  100    33                                                 
+216AT  L  479.3                                                             ?   
+216AT  G  318.6    4                                                        ?   
+                                                                                
+216AT    220FR A DECAY                 1996SH05,1968BA73         97NDS    199703
+216AT  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220FR  P 0             1+              27.4 S     3             6800.7    19    
+216AT  N  0.100                 0.9965  5                                       
+216AT PN                                                                     5  
+216AT C  1996Sh05: measured G, AG, a(CE)                                        
+216AT C  1974Ho27, 1968Ba73: measured EA, IA                                    
+216AT C  1970Br29: measured G, GG                                               
+216AT C  Others: 1964Br16, 1964Mc21                                             
+216AT C                                                                         
+216AT CL           The level scheme is that proposed by 1996Sh05 and based on   
+216AT2CL their measurements of EG, IG and AG; on EA and IA of 1968Ba73; and on  
+216AT3CL GG of 1970Br29. The level configurations are from 1996Sh05.            
+216AT CL E         From least squares fit to EG                                 
+216AT CL J         From adopted levels                                          
+216AT CL BAND(A)   CONF=((P,H9/2,+3)(N,G9/2,+5))                                
+216AT CL BAND(B)   CONF=((P,H9/2,+3)(N,G9/2,+4)(N,I11/2)) +                     
+216AT2cL ((|p h{-9/2}){++2}(|p f{-7/2})(|n g{-9/2}){++5}))                      
+216AT CL E(D)      From EA                                                      
+216AT CA E         From 1968Ba73 except where noted otherwise. Authors' values  
+216AT2CA have been increased by 1.5 KEV to correct for more recent values       
+216AT3CA of calibration energies (1991Ry01). Others: 1964Br16, 1964Mc21,        
+216ATxCA 1974Ho27                                                               
+216AT CA IA        From 1996Sh05 (corrected values of 1968Ba73, priv. comm. from
+216AT2cA c.f. Liang)                                                            
+216AT CA E(A)      From 1991Ry01, based on measurements of 1968Ba73 and 1974Ho27
+216AT CA HF        R0(216AT)=1.552 7                                            
+216AT CA HF        Uncertainties on IA not given, so the uncertainties on       
+216AT2CA the hindrance factors are lower limits only                            
+216AT CG           All G data are from 1996Sh05                                 
+216AT CG           RI(XK at)=82 5 per 1000 ALPHA (1996Sh05). If all the         
+216AT2CG observed G's above the K-shell binding energy are M1, yielding the     
+216AT3CG largest possible number of XK, the calculated total                    
+216AT4CG I(XK)=70 3 per 1000 ALPHAS                                             
+216AT CG RI        RI/1000 ALPHA                                                
+216AT  G   34.6    2   0.07  2                                                  
+216AT  G   75.7    1   0.3   1                                                  
+216AT  G  138.3    2   0.23  5                                                  
+216AT  G  139.7    1   0.31  5                                                  
+216AT  G  218.6    4   0.10  3                                                  
+216AT  G  222.2    5   0.08  3                                                  
+216AT  G  242.0    3   0.09  3                                                  
+216AT  G  336.0    10  0.05  2                                                  
+216AT  G  410.0    10  0.05  2                                                  
+216AT  L 0             1-                                                   A   
+216AT  A 6677      4  66        9.4    15                                   A   
+216AT  L   44.59   4  (2)-                                                  A   
+216AT  A 6633      4  12.2      35     6                                    A   
+216AT  G   44.60   5   5.6   2   M1                    25.9   1                 
+216ATS G LC=19.7 1$ MC=4.65 2                                                   
+216AT CG M         ELC=20 4; theory: LC(M1)=19.7, LC(E1)=0.677,                 
+216AT2CG LC(E2)=268                                                             
+216AT  L   57.11   15  (4)-                                                 A   
+216AT CL           Possible isomeric level which undergoes direct ALPHA decay   
+216AT2CL to 212BI (1996Sh05)                                                    
+216AT  A 6620      3  1.6       240    40                                   A   
+216AT  L  105.89   5   (0)-                                                 A   
+216AT  A 6573      4  9.0       27     4                                    A   
+216AT  G   61.3    1    0.7  1   E2                    77.6   6                 
+216ATS G LC=57.2 5$  MC=15.2 2$  NC+=5.18 4                                     
+216AT CG M         L23C=54 15; theory: E2: LC=57.2, L23C(E2)=56.4; E1:          
+216AT2CG LC=0.288, L23C=0.167; M1: LC=7.72, L23C=0.793                          
+216AT  G  105.88   5    3.0  2   M1                    10.8                     
+216ATS G KC=8.74 2$  LC=1.57$  MC=0.372 1$  NC+=0.129                           
+216AT CG M         ELC=1.8 3; theory: LC(M1)=1.57, LC(E1)=0.0664, LC(E2)=4.27   
+216AT  L  122.0    2   (5)-                                                 A   
+216AT  A                0.6  LT 350    GT                                       
+216AT  G   64.9    1   0.5   1   M1                    8.61   4                 
+216ATS G LC=6.54 4$  MC=1.55 1$  NC+=0.530 2                                    
+216AT CG M         ELC=11 4; theory: LC(M1)=6.54, LC(E1)=0.247, LC(E2)=43.4     
+216AT  L  153.4    1   (2)-                                                 B   
+216AT  A 6524.2    25 2.5       63     10                                       
+216AT  G   96.4         0.4  LT (E2)                   9.00                    ?
+216ATS G LC=6.62$  MC=1.77$  NC+=0.608                                          
+216AT CG M         ELC GT 3.0; theory: LC(E2)=6.62, LC(E1)=0.0852, LC(M1)=2.06  
+216AT  G  108.8    1   0.45  6   M1                    10.0                     
+216ATS G KC=8.08 2$  LC=1.45 1$  MC=0.344 1$  NC+=0.119                         
+216AT CG M         ELC=1.5 5; theory: LC(M1)=1.45, LC(E1)=0.0618, LC(E2)=3.76   
+216AT  G  153.4    1   2.6   2   M1                     3.74                    
+216ATS G KC=3.03$  LC=0.543$  MC=0.129$  NC+=0.0443                             
+216AT CG M         EKC=4.2 8; theory: KC(M1)=3.03, KC(E1)=0.130, KC(E2)=0.283   
+216AT  L  160.73   5   (1)-                                                 B   
+216AT  A 6516.5    25 3.0       49     8                                        
+216AT  G   54.8    1   0.15  5  [M1]                   10.2                     
+216ATS G LC=7.72$  MC=1.83$  NC+=0.627                                          
+216AT  G  116.2    1   0.35  5   M1                     8.29  2                 
+216ATS G KC=6.70 2$  LC=1.21 1$  MC=0.285 1$  NC+=0.0986 3                      
+216AT CG M         EKC=14 5; theory: KC(M1)=6.70, KC(E1)=0.254, KC(E2)=0.401    
+216AT  G  160.73   5   3.8   2   M1                     3.28                    
+216ATS G KC=2.65$  LC=0.476$  MC=0.113$  NC+=0.0387                             
+216AT CG M         EKC=3.8 7; theory: KC(M1)=2.65, KC(E1)=0.116, KC(E2)=0.260   
+216AT  L  169.3    1   (3-)                                                 A   
+216AT  A 6508.6    25 0.6       230    40                                       
+216AT  G  112.1    2   0.05  2  [M1+E2]                 7.0   22                
+216ATS G KC=3.9 34$  LC=2.3 10$  MC=0.60 28$  NC+=0.21 10                       
+216AT  G  124.7    1   0.70  6  [M1+E2]                 4.9   18                
+216ATS G KC=2.9 25$  LC=1.5 5$  MC=0.38 15$  NC+=0.13 5                         
+216AT  L  199.2    2   (3)-                                                 B   
+216AT  A 6480.1    25 0.6       170    30                                       
+216AT  G   45.8                                                                S
+216AT  G  142.1    1   0.8   1   M1                     4.66                    
+216ATS G KC=3.77$  LC=0.676$  MC=0.160$  NC+=0.0551                             
+216AT CG M         EKC=7.0 23; theory: KC(M1)=3.77, KC(E1)=0.156, KC(E2)=0.322  
+216AT  G  154.5    3   0.4   1   M1                     3.67                    
+216ATS G KC=2.97$  LC=0.532$  MC=0.126$  NC+=0.0434                             
+216AT CG M         EKC=4.5 12; KC(M1)=2.97, KC(E1)=0.127, KC(E2)=0.280          
+216AT  L  208.0    1   (1,2)-                                                   
+216AT  A 6471.5    25 1.3        74    12                                       
+216AT  G   47.3                                                                S
+216AT  G  163.4    1   1.8   2   M1                     3.13                    
+216ATS G KC=2.53$  LC=0.454$  MC=0.108$  NC+=0.0369                             
+216AT CG M         EKC=2.7 5; theory: KC(M1)=2.53, KC(E1)=0.111, KC(E2)=0.253   
+216AT  G  208.0    4   0.07  3   [M1+E2]                1.0   6                 
+216ATS G KC=0.72 56$  LC=0.220 9$  MC=0.0551 6$  NC+=0.0188 2                   
+216AT  L  234.6    2   (1,2-)                                                   
+216AT  A 6444.8    25 0.01   AP 7.5E+3 AP                                       
+216AT  G  128.7    2   0.12  4                                                  
+216AT  L  254.8    4                                                            
+216AT  A 6427.6    20 0.24      260    40                                       
+216AT  G  132.8    3   0.07  3                                                  
+216AT  L  278.2    2   (4)-                                                 B   
+216AT  A 6402.1    20 1.25       40    7                                        
+216AT  G  156.1    1   1.1   2   M1                     3.56                    
+216ATS G KC=2.88$  LC=0.517$  MC=0.123$  NC+=0.0421                             
+216AT CG M         EKC=4.4 10; theory: KC(M1)=2.88, KC(E1)=0.124, KC(E2)=0.275  
+216AT  G  221.1    3   0.20  5  [M1+E2]                 0.85  49                
+216ATS G KC=0.61 47$  LC=0.178 15$  MC=0.0445 14$  NC+=0.0152 5                 
+216AT  G  233.6    2   0.35  6  [E2]                    0.296                   
+216ATS G KC=0.120$  LC=0.130$  MC=0.0343$  NC+=0.0117                           
+216AT  L  302.8    2   (1,2-)                                                   
+216AT  A 6378.2    20 0.35      113    18                                       
+216AT  G  196.9    2   0.20  5                                                  
+216AT  G  258.2    2   0.48  10                                                 
+216AT  G  302.7    4   0.30  5                                                  
+216AT  L 317       3                                                        D   
+216AT  A 6363.9    25 0.01      3.5E+3 6                                        
+216AT  L  381.1    2   (2-,3-)                                                  
+216AT  A 6303.1    30 0.015     1.3E+3 2                                        
+216AT  G  173.0    3   0.06  3                                                  
+216AT  G  182.1    4   0.05  2                                                  
+216AT  G  323.9    7   0.10  3                                                  
+216AT  G  381.0    5   0.32  5                                                  
+216AT  L  421.5    4                                                            
+216AT  A 6260         0.005  LT 2.5E+3 GT                                       
+216AT  G  260.5    5   0.07  3                                                  
+216AT  G  268.3    4   0.09  3                                                  
+216AT  L  479.3                                                                ?
+216AT  G  318.6    4   0.25  5                                                 ?
+                                                                                
+216RN    ADOPTED LEVELS, GAMMAS                                  97NDS    199703
+216RN  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216RN  Q -2729     15 6647   10 5783   10 8200   7     1995AU04                 
+216RN C                                                                         
+216RN C  Calculations, compilations, systematics:                               
+216RN C  Cluster formation: 1986Ir01                                            
+216RN C  p-n interaction energy: 1990Mo11                                       
+216RN C  ^Equilibrium deformation energy: 1988So08                              
+216RN C  Single-particle levels: 1984So09                                       
+216RN C  Spontaneous emission of heavy ions: 1986Po06                           
+216RN C  Superdeformed and hyperdeformed configurations: 1995We02               
+216RN C                                                                         
+216RN  XA220RA A DECAY                                                          
+216RN  XB208PB(14C,A2NG)                                                        
+216RN CL E         From EG                                                      
+216RN CL J         From band structure in 208PB(14C,A2NG) data set, unless      
+216RN2CL otherwise noted                                                        
+216RN CL BAND(A)   GS BAND                                                      
+216RN CG           All G data are from 208PB(14C,A2NG) data set                 
+216RN CG M(B)      Stretched Q from G(THETA)                                    
+216RN  L   0.0         0+               45 US    5                          A   
+216RN2 L %A=100                                                                 
+216RNX L XREF=AB                                                                
+216RN CL T         from 1961Ru06                                                
+216RN  L   461.9   2   2+                                                   A   
+216RNX L XREF=AB                                                                
+216RN CL J         stretched quadupole transition to 0+ GS                      
+216RN  G   461.9   2             E2                    0.0431               B   
+216RN  L   840.8   3  (4+)                                                  A   
+216RNX L XREF=B                                                                 
+216RN  G   378.9   2            [E2]                   0.0719                   
+216RN  L  1226.2   4  (6+)                                                  A   
+216RNX L XREF=B                                                                 
+216RN CL J         stretched quadrupole transition to (4+) level                
+216RN  G   385.4   2             E2                    0.0687               B   
+216RN  L  1645.6   4  (8+)                                                  A   
+216RNX L XREF=B                                                                 
+216RN  G   419.4   2            [E2]                   0.0550                   
+216RN  L  2111.5   5  (10+)                                                 A  ?
+216RNX L XREF=B                                                                 
+216RN  G   465.9   2                                                           ?
+                                                                                
+216RN    220RA A DECAY                 1961RU06,1970VA13         97NDS    199703
+216RN  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220RA  P 0             0+              18 MS     2              7595      7     
+216RN  N 1.0                   1.0                                              
+216RN PN                                                                     2  
+216RN CN NR        RI per 100 ALPHA decays                                      
+216RN CL J         From adopted levels                                          
+216RN CA HF        The requirement that HF(7455A)=1.00 yields R0(216RN)=1.553 6 
+216RN CG M         From adopted gammas                                          
+216RN  L 0             0+              45 US     5                              
+216RN  A 7455      10 99.0    4 1.00                                            
+216RN CA E         from 1970Va13. Others: 7460 20 (1989An13), 7450 (1961Ru06)   
+216RN CA IA        from IA(7001A) and requirement that SUMOF IA=100             
+216RN  L 461.9     2   2+                                                       
+216RN CL E         from adopted levels                                          
+216RN  A 7001         1.0     4 2.6    8                                        
+216RN CA E         from E(level)                                                
+216RN CA IA        from GAMMA data                                              
+216RN  G 465        4 1.0     4  E2                    0.0431                   
+216RN CG E,RI      from 1961Ru06. Intensity is photons per 100 ALPHA decays     
+                                                                                
+216RN    208PB(14C,A2NG)               1987CO11                  97NDS    199703
+216RN  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216RN PN                                                                     5  
+216RN C  E=67-68 MEV; measured: GG, GX, G(THETA)                                
+216RN CL BAND(A)   GS BAND                                                      
+216RN CG RI        Relative IG                                                  
+216RN CG E(D)      May be contaminated by a G in 219RA                          
+216RN CG E(E)      May be contaminated by a G in 218RA                          
+216RN CG M(B)      Stretched Q from G(THETA)                                    
+216RN  L     0.0       0+                                                   A   
+216RN  L   461.9   2   2+                                                   A   
+216RN  G   461.9   2   100   5   E2                    0.0431               B   
+216RN  L   840.8   3  (4+)                                                  A   
+216RN  G   378.9   2    67   4  [E2]                   0.0719               D   
+216RN  L  1226.2   4  (6+)                                                  A   
+216RN  G   385.4   2    59   3   E2                    0.0687               B   
+216RN  L  1645.6   4  (8+)                                                  A   
+216RN  G   419.4   2    56   3  [E2]                   0.0550               E   
+216RN  L  2111.5   5  (10+)                                                 A  ?
+216RN  G   465.9   2    13   2                                              D   
+                                                                                
+216FR    ADOPTED LEVELS, GAMMAS                                  97NDS    199703
+216FR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216FR  Q -308      15 5406   14 3136   15 9175   12    1995AU04                 
+216FR PN                                                                     6  
+216FR CL           Calculated n-p interaction energy (1990Mo11)                 
+216FR CL                                                                        
+216FR  XA220AC A DECAY                                                          
+216FR  XB208PB(11B,3NG)                                                         
+216FR CL E         From least squares fit to EG                                 
+216FR CL J         Arguments for JPI assignment for levels seen in ALPHA decay  
+216FR2CL are given. For additional JPI assignments based on proposed            
+216FR3CL configurations, see 220AC ALPHA decay data set. The JPI for levels     
+216FR4CL seen in (11B,3NG) reaction are based on E1 and E2 character of         
+216FR5CL deexciting transitions, band structure, unless otherwise noted.        
+216FR6CL Although the relative J and PI for these levels are well established,  
+216FR7CL JPI=(9-) for the bandhead is based on syst.                            
+216FR CL BAND(A)   PI=- BAND                                                    
+216FR CL BAND(B)   PI=+ BAND                                                    
+216FR CG           The data for G's from levels with known E(level) are from    
+216FR2CG 220AC ALPHA decay; the data for G's from bands built on the (9-) level 
+216FR3CG are from 208PB(11B,3NG)                                                
+216FR  L 0            (1-)             0.70 US   2                              
+216FR2 L %A=100$ %EC<2E-7 SY                                                    
+216FRX L XREF=A                                                                 
+216FR CL J         HF=1.3 to (1-)                                               
+216FR CL T         from 1970Bo13                                                
+216FR CL %A        From gross BETA decay strength function estimate of          
+216FR2CL 1973Ta30, %EC+%B+<2E-7. From LOGFT>3.6, %EC+%B+<6E-6 for the GS        
+216FR3CL branch, <4E-6 for the branch to the 465 level, and is smaller yet      
+216FR4CL for decay to any single higher excited state                           
+216FR  L   133.3   1  (3-)               71 NS   5                           M  
+216FR2 L %A GT 50                                                               
+216FRX L XREF=A                                                                 
+216FR CL J         E2 G to (1-)                                                 
+216FR CL T         from 1971EpZY                                                
+216FR CL %A        From 220AC ALPHA decay                                       
+216FR  G   133.3   1             E2                     2.70                    
+216FRS G KC=0.320$  LC=1.74$  MC=0.471$  NC+=0.167                              
+216FR  L   141.6   2  (0-,1-,2-)                                                
+216FRX L XREF=A                                                                 
+216FR CL J         M1 G to (1-) GS                                              
+216FR  G   141.6   2             M1                     5.61                    
+216FRS G KC=4.51$  LC=0.829$  MC=0.198$  NC+=0.0697                             
+216FR  L   191.2   2  (5-)                                                      
+216FRX L XREF=A                                                                 
+216FR CL J         E2 G to (3-); no G to (1-) GS                                
+216FR  G    57.9   1             E2                    121    1                 
+216FRS G LC=88.4 8$  MC=23.8 2$  NC+=8.36 7                                     
+216FR  L   212.0   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G    78.6   2                                                            
+216FR  L   226.1   2  (3-,4,5-)                                                 
+216FRX L XREF=A                                                                 
+216FR CL J         G's to (3-) and (5-) levels                                  
+216FR  G    34.9   3    5    AP (M1)                   65.0   16                
+216FRS G LC=4.93 13$  MC=11.8 3                                                 
+216FR  G    92.8   1  100    14  M1                     3.70  1                 
+216FRS G LC=2.80 1$  MC=0.668 2$  NC+=0.236 1                                   
+216FR  L   247.8   4                                                           ?
+216FRX L XREF=A                                                                 
+216FR  G   247.8   4                                                           ?
+216FR  L   249.4   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G    37.4   3                                                            
+216FR  L   254.4   2  (1-,2,3-)                                                 
+216FRX L XREF=A                                                                 
+216FR CL J         G's to (1-) and (3-) levels                                  
+216FR  G    42.5   2   38    AP                                                ?
+216FR  G   121.0   2  100    18                                                 
+216FR  G   254.4   5   68    21                                                 
+216FR  L   290.4   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G    64.3   1                                                            
+216FR  L   344.2   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G    53.6   2   12    AP                                                 
+216FR  G    94.8   1  100    16                                                 
+216FR  G   118.2   2   54    14  (M1)                   9.4                     
+216FRS G KC=7.55 4$  LC=1.39 1$  MC=0.331 2$ NC+=0.117 1                        
+216FR  G   153.1   2   73    14                                                 
+216FR  L   349.3   3                                                            
+216FRX L XREF=A                                                                 
+216FR  G   137.3   2                                                            
+216FR  L   409.3   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G   160.0   1             M1                     3.96                    
+216FRS G KC=3.19$  LC=0.585$  MC=0.140$  NC+=0.0491                             
+216FR  L   493.4   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G   149.0   3   53    16                                                 
+216FR  G   203.6   5   17    AP                                                 
+216FR  G   243.7   2  100    22  M1                     1.22                    
+216FRS G KC=0.98$  LC=0.179$  MC=0.0426$  NC+=0.0149                            
+216FR  G   267.8   3  100    22  M1                     0.937                   
+216FRS G KC=0.755$  LC=0.138$  MC=0.0327$  NC+=0.0114                           
+216FR  L   532.1   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G   123.3   3   38    10                                                 
+216FR  G   182.8   3   38    11                                                 
+216FR  G   187.8   2  100    21                                                 
+216FR  G   305.6   4   69    28                                                 
+216FR  L   539.4   4                                                            
+216FRX L XREF=A                                                                 
+216FR  G   130.4   4   29    AP                                                 
+216FR  G   312.9   4  100    14 (M1)                    0.611                   
+216FRS G KC=0.493$  LC=0.089$  MC=0.0213$  NC+=0.00743                          
+216FR  L   550.9   2                                                            
+216FRX L XREF=A                                                                 
+216FR  G   206.7   2   60    15                                                 
+216FR  G   296.4   3  100    25  M1                     0.709                   
+216FRS G KC=0.572$  LC=0.104$  MC=0.0247$  NC+=0.0086                           
+216FR  G   301.4   3   65    20                                                 
+216FR  L   568.8   4                                                            
+216FRX L XREF=A                                                                 
+216FR  G   342.7   3  100    14  M1                     0.477                   
+216FRS G KC=0.385$  LC=0.0696$   MC=0.0165$  NC+=0.00578                        
+216FR  G   378.0   10   6    AP                                                 
+216FR  L   581.5   3  (3-,4,5-)                                                 
+216FRX L XREF=A                                                                 
+216FR CL J         G's to (3-) and (5-) levels                                  
+216FR  G   172.2   3   76    20                                                 
+216FR  G   390.2   5  100    38                                                 
+216FR  G   448.4   10  30    AP                                                 
+216FR  L    X         (9-)                                                  A   
+216FRX L XREF=B                                                                 
+216FR CL J         from syst                                                    
+216FR  L  527.70+X 20 (11-)                                                 A   
+216FRX L XREF=B                                                                 
+216FR  G   527.7   2             E2                    0.0328                   
+216FR  L   762.6+X 3  (12+)                                                 B   
+216FRX L XREF=B                                                                 
+216FR  G   235.0   2             E1                    0.0606                   
+216FR  L   969.4+X 3  (13-)                                                 A   
+216FRX L XREF=B                                                                 
+216FR  G   206.7   2   12.2  11  E1                    0.0822                   
+216FR  G   441.6   2  100    11  E2                    0.0506                   
+216FR  L  1261.1+X 3  (14+)                                                 B   
+216FRX L XREF=B                                                                 
+216FR  G   291.5   2   26.3  17  E1                    0.0368                   
+216FR  G   498.6   2  100    12  E2                    0.0376                   
+216FR  L  1383.2+X 3  (15-)                                                 A   
+216FRX L XREF=B                                                                 
+216FR  G   121.9   2    4.9  9   E1                    0.297                    
+216FR  G   414.0   2  100    9   E2                    0.0596                   
+216FR  L  1659.9+X 4  (16+)                                                 B   
+216FRX L XREF=B                                                                 
+216FR  G   276.8   2  100    10  E1                    0.0414                   
+216FR  G   398.9   2   38    4   E2                    0.0657                   
+216FR  L  1834.8+X 4  (17-)                                                 A   
+216FRX L XREF=B                                                                 
+216FR  G   175.2   2   95    10  E1                    0.122                    
+216FR  G   451.3   2  100    15 [E2]                   0.0479                   
+216FR  L  1973.0+X 4  (18+)                                                 B   
+216FRX L XREF=B                                                                 
+216FR  G   138.2   2    23   7   E1                    0.218                    
+216FR  G   313.0   2   100   11  E2                    0.130                    
+                                                                                
+216FR    220AC A DECAY                 1995SM06                  97NDS    199703
+216FR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220AC  P 0                             26.4 MS    2             8350      50    
+216FR  N 0.100                 1.0                                              
+216FR PN                                                                     3  
+216FR CL           1996ShZZ: measured: ALPHA, G, CE, AG, a(CE), G(CE). Source:  
+216FR2CL 224PA + 220AC in secular equilibrium produced by 209BI(18O,2N).        
+216FR CL           1971EpZY: measured: ALPHA, AG, GG, AG(T)                     
+216FR CL           1970Bo13: measured: ALPHA                                    
+216FR CL E         From least squares fit to EG                                 
+216FR CL BAND(A)   CONF=((P,H9/2,+5,9/2-)(N,G9/2,+3,9/2+))                      
+216FR CL BAND(B)   CONF=((P,H9/2,+4,0)(P,F7/2,+1,7/2-)(N,G9/2,+3,9/2+))         
+216FR CL BAND(C)   CONF=((P,H9/2,+5,9/2-)(N,G9/2,+2,0)(N,I11/2,+1,11/2+))       
+216FR CL J         Assignments of JPI and configuration are those suggested     
+216FR2CL by 1996ShZZ. The JPI assignments are based on G multipolarities, on    
+216FR3CL HF in ALPHA decay, and on configuration assignments. From proposed     
+216FR4CL configurations, all levels have negative parity.                       
+216FR CA           All data are from 1996ShZZ, unless otherwise noted           
+216FR CA HF        R0(216FR)=1.555 10                                           
+216FR CA HF        No uncertainties on IA are given, therefore the              
+216FR2CA uncertainties on HF are lower limits only.                             
+216FR CG           All data are from 1995Sm06                                   
+216FR CG RI        RI/1000 ALPHA                                                
+216FR CG M         The method of CC measurements is not given                   
+216FR  G   112.7   3   5.7   20                                                 
+216FR  G   127.1   4   3     AP                                                 
+216FR  G   151.5   4   7.0   25                                                 
+216FR  G   169.2   3   4.3   11                                                 
+216FR  G   179.3   4   3.8   13                                                 
+216FR  G   197.3   5   3     AP                                                 
+216FR  G   214.8   3   5.1   16                                                 
+216FR  G   221.3   3   6.2   18                                                 
+216FR  G   238.8   3  10.5   28                                                 
+216FR  G   260.8   5   5.0   17                                                 
+216FR  G   263.6   4   6.2   20                                                 
+216FR  G   265.4   4   9     3                                                  
+216FR  G   327.0   6   4     AP                                                 
+216FR  L 0             1-                                                   A   
+216FR  A  8194          4       2.9E+3 7                                        
+216FR CA           EA=8195 10, IA=3 1 (1970Bo13)                                
+216FR  L   133.3   1   3-                71 NS   5                          AM  
+216FR2 L %A GT 50                                                               
+216FR CL T         from 1971EpZY                                                
+216FR CL %A        From intensity balance at the 133.3-KEV level (evaluator)    
+216FR  A  8063          2       2.4E+3 6                                        
+216FR  G   133.3   1   82    7   E2                     2.70                    
+216FRS G KC=0.320$  LC=1.74$  MC=0.471$  NC+=0.167                              
+216FR CG M         K/L LT 0.2, L2/L3=2.0 5 (1995Sm06); theory: K/L=1.74,        
+216FR2CG L2/L3=1.52                                                             
+216FR  L   141.6   2  (0)-                                                  A   
+216FR  A  8055          4       1.2E+3 3                                        
+216FR CA           EA=8060 10, IA=6 1 (1970Bo13)                                
+216FR  G   141.6   2   13.2  30  M1                     5.61                    
+216FRS G KC=4.51$  LC=0.829$  MC=0.198$  NC+=0.0697                             
+216FR CG M         XK/G=4 1; theory: KC(M1)=4.51, KC(E2)=0.298                  
+216FR  L   191.2   2  (5)-                                                  A   
+216FR  A  8006          3       1.1E+3 3                                        
+216FR CA           EA=8005 10, IA=5 3 (1970Bo13)                                
+216FR  G    57.9   1    6.6  20  E2                    121    1                 
+216FRS G LC=88.4 8$  MC=23.8 2$  NC+=8.36 7                                     
+216FR CG M         ELC=50 20; theory: LC(E2)=88.4, LC(M1)=11.1, LC(E1)=0.354    
+216FR  L   212.0   2   2,3                                                  B   
+216FR  G    78.6   2    5    2  [M1,E2]                17     11                
+216FR  L   226.1   2  (4)-                                                  A   
+216FR  A  7971          4       6.5E+2 16                                       
+216FR CA           EA=7985 10, IA=4 2 (1970Bo13)                                
+216FR  G    34.9   3    2    AP (M1)                   65.0   16                
+216FRS G LC=4.93 13$  MC=11.8 3                                                 
+216FR CG M         from intensity balance E2 and higher multipolarities are     
+216FR2CG ruled out.                                                             
+216FR  G    92.8   1   37    5   M1                     3.70  1                 
+216FRS G LC=2.80 1$  MC=0.668 2$  NC+=0.236 1                                   
+216FR CG M         ELC=2.3 5; theory: LC(M1)=2.80, LC(E1)=0.100, LC(E2)=9.30    
+216FR  L   247.8       0,1,2                                                B  ?
+216FR  G   247.8   4   4.7   14                                                ?
+216FR  L   249.4   2   3,4-                                                 B   
+216FR  G    37.4   3    2    AP [M1]                   52.9                     
+216FR CG M         from intensity balance G is not E2                           
+216FR CG M         M1 gives TI AP 106, E2 gives TI AP 2000, E1 gives TI AP 3    
+216FR  L   254.4   2  (2)                                                   A   
+216FR  A  7944          2    AP 1.1E+3 3                                        
+216FR  G    42.5   2    3    AP [M1]                   36.1                    ?
+216FR  G   121.0   2    8.0  14 [M1+E2]                6.4    24                
+216FRS G KC=3.7 34$  LC=2.0 7$  MC=0.52 21$  NC+=0.18 8                         
+216FR  G   254.4   5    5.4  17 [M1+E2]                0.66   42                
+216FRS G KC=0.49 39$  LC=0.133 25$  MC=0.033 5$  NC+=0.0116 16                  
+216FR  L   290.4   2   3,4,5                                                B   
+216FR  G    64.3   1   18    3  [M1]                   10.8                     
+216FR CG M         from intensity balance, not E2 (TI=1307); M1 gives TI=212    
+216FR  L   344.2   2   4,5-                                                 C   
+216FR  A  7855         26       45     11                                       
+216FR CA           EA=7850 10, IA=24 2                                          
+216FR  G    53.6   2    3    AP [M1]                   18.4                     
+216FR  G    94.8   1   25    4  [M1,E2]                7.5    40                
+216FR  G   118.2   2   13.5  35  (M1)                   9.4                     
+216FRS G KC=7.55 4$  LC=1.39 1$  MC=0.331 2$ NC+=0.117 1                        
+216FR CG M         EKC GT 3; theory: KC(M1)=7.55, KC(E2)=0.342                  
+216FR  G   153.1   2   18.2  35 [M1,E2]                 3.0   15                
+216FR  L   349.3   3   2,3,4                                                C   
+216FR  A  7850          5       2.2E+2 6                                        
+216FR  G   137.3   2   15    3  [M1,E2]                 4.3   19                
+216FR  L   409.3   2   2,3,4,5-                                             C   
+216FR  A  7792         10        73    18                                       
+216FR CA           EA=7790 10, IA=13 2 (1970Bo13)                               
+216FR  G   160.0   1   33    5   M1                     3.96                    
+216FRS G KC=3.19$  LC=0.585$  MC=0.140$  NC+=0.0491                             
+216FR CG M         K/L=5 1; theory: K/L(M1)=5.45, K/L(E1)=5.06, K/L(E2)=0.32    
+216FR  L   493.4   2   3,4,5-                                               C   
+216FR  A  7709         11       37     9                                        
+216FR  G   149.0   3    9.5  28 [M1,E2]                 3.3   16                
+216FR  G   203.6   5    3    AP [M1,E2]                 1.3   8                 
+216FR  G   243.7   2   18    4   M1                     1.22                    
+216FRS G KC=0.98$  LC=0.179$  MC=0.0426$  NC+=0.0149                            
+216FR CG M         EKC=1.1 5; theory: KC(M1)=0.98, KC(E2)=0.110                 
+216FR  G   267.8   3   18    4   M1                     0.937                   
+216FRS G KC=0.755$  LC=0.138$  MC=0.0327$  NC+=0.0114                           
+216FR CG M         EKC=1.2 5; theory: KC(M1)=0.755, KC(E2)0.0899                
+216FR  L   532.1   2   3,4,5                                                C   
+216FR  A  7670          8       38     10                                       
+216FR CA           EA=7680 20, IA=21 5 (1970Bo13)                               
+216FR  G   123.3   3    5.5  14 [M1,E2]                 6.0   23                
+216FR  G   182.8   3    5.4  16 [M1,E2]                 1.8   9                 
+216FR  G   187.8   2   14.4  30 [M1,E2]                 1.6   9                 
+216FR  G   305.6   4   10    4  [M1,E2]                 0.40  26                
+216FR  L   539.4   4   3,4,5-                                               C   
+216FR  A  7664          4       73     18                                       
+216FR  G   130.4   4    4    AP [M1,E2]                 5.0   21                
+216FR  G   312.9   4   14    2  (M1)                    0.611                   
+216FRS G KC=0.493$  LC=0.089$  MC=0.0213$  NC+=0.00743                          
+216FR CG M         EKC AP 0.7; theory: KC(M1)=0.493, KC(E2)=0.0646              
+216FR  L   550.9   2  (3)-                                                  C   
+216FR  A  7652          9       30     8                                        
+216FR  G   206.7   2   12    3  [M1,E2]                 1.2   7                 
+216FR  G   296.4   3   20    5   M1                     0.709                   
+216FRS G KC=0.572$  LC=0.104$  MC=0.0247$  NC+=0.0086                           
+216FR CG M         EKC=0.8 4; theory: KC(M1)=0.572, KC(E2)=0.0725               
+216FR  G   301.4   3   13    4  [M1,E2]                 0.41  27                
+216FR  L   568.8   4   4,5-                                                 C   
+216FR  A  7635          4       59     15                                       
+216FR  G   342.7   3   35    5   M1                     0.477                   
+216FRS G KC=0.385$  LC=0.0696$   MC=0.0165$  NC+=0.00578                        
+216FR CG M         EKC=0.5 2; theory: KC(M1)=0.385, KC(E2)=0.0533               
+216FR  G   378.0   10   2    AP [M1,E2]                 0.22  14                
+216FR  L   581.5   3  (3)                                                   C   
+216FR  A  7622          4       54     14                                       
+216FR CA           EA=7610 20, IA=9 4 (1970Bo13)                                
+216FR  G   172.2   3    5.0  13  [M1,E2]                2.1   11                
+216FR  G   390.2   5    6.6  25  [M1,E2]               0.20   13                
+216FR  G   448.4   10   2    AP  [M1,E2]               0.14   9                 
+                                                                                
+216FR    208PB(11B,3NG)                1990DE12                  97NDS    199703
+216FR  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216FR PN                                                                     5  
+216FR C  E=53-74 MEV; measured: ALPHA and G excit, CE, GG, G(T), DCO ratios     
+216FR CL E         From least squares fit to EG; the uncertainty does not       
+216FR2CL include the uncertainty in the energy of the bandhead                  
+216FR CL J         Based on E1 and E2 character of deexciting transitions,      
+216FR2CL band structure, unless otherwise noted. Although the relative J and    
+216FR3CL PI are well established, JPI=(9-) for the bandhead is based on syst.   
+216FR CL BAND(A)   PI=- BAND                                                    
+216FR CL BAND(B)   PI=+ BAND                                                    
+216FR CG RI        Relative IG                                                  
+216FR CG M         Based on ^DCO and/or EKC, ELC                                
+216FR CG RI(E)     Contaminated line, intensity deduced from coin spectra       
+216FR CG M(D)      ^D or ^Q from ^DCO. ^D transitions are E1 from level         
+216FR2CG scheme, ^Q transition are assumed to be E2.                            
+216FR  L    X         (9-)                                                  A   
+216FR CL J         from syst                                                    
+216FR  L  527.70+X 20 (11-)                                                 A   
+216FR  G   527.7   2   100   6   E2                    0.0328                   
+216FR CG M         EKC=0.044 10; theory: KC=0.0221                              
+216FR  L   762.6+X 3  (12+)                                                 B   
+216FR  G   235.0   2    38   3   E1                    0.0606               E   
+216FR CG M         ELC=0.009 2: theory: LC=0.00906                              
+216FR  L   969.4+X 3  (13-)                                                 A   
+216FR  G   206.7   2    8.8  7   E1                    0.0822               D   
+216FR  G   441.6   2   72    8   E2                    0.0506                   
+216FR CG M         EKC=0.039 9; theory: KC=0.0315                               
+216FR  L  1261.1+X 3  (14+)                                                 B   
+216FR  G   291.5   2   13.7  9   E1                    0.0368               E   
+216FR CG M         EKC=0.030 6, ELC=0.006 2: theory: KC=0.0297, LC=0.00608      
+216FR  G   498.6   2   52    6   E2                    0.0376                   
+216FR CG M         EKC=0.030 15, ELC=0.012 6; theory: KC=0.0247, LC=0.0095      
+216FR  L  1383.2+X 3  (15-)                                                 A   
+216FR  G   121.9   2    2.2  4   E1                    0.297                D   
+216FR  G   414.0   2   45    4   E2                    0.0596               D   
+216FR  L  1659.9+X 4  (16+)                                                 B   
+216FR  G   276.8   2   21    2   E1                    0.0414                   
+216FR CG M         EKC=0.018 10; theory: KC=0.0334                              
+216FR  G   398.9   2    7.9  9   E2                    0.0657               D   
+216FR  L  1834.8+X 4  (17-)                                                 A   
+216FR  G   175.2   2    5.9  6   E1                    0.122                D   
+216FR  G   451.3   2    6.2  9  [E2]                   0.0479               E   
+216FR  L  1973.0+X 4  (18+)                                                 B   
+216FR  G   138.2   2    1.7  5   E1                    0.218                D   
+216FR  G   313.0   2    7.3  8   E2                    0.130                    
+216FR CG M         EKC=0.14 6; theory: KC=0.0646                                
+                                                                                
+216RA    ADOPTED LEVELS, GAMMAS                                  97NDS    199703
+216RA  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216RA  Q -4850     30 7313   11 4315   11 9526   8     1995AU04                 
+216RA PN                                                                     6  
+216RA C                                                                         
+216RA C  Calculations, compilations, systematics:                               
+216RA C  Cluster model for ALPHA decay, Geiger-Nuttall plot: 1991Bu05           
+216RA C  Equilibrium deformation energy: 1988So08                               
+216RA C  Octupole deformation: 1989Eg02                                         
+216RA C  Proton-neutron interaction energy: 1990Mo11                            
+216RA C  Quasi-bands in even-even nuclei: 1984Sa37                              
+216RA C  Super- and hyperdeformed configurations: 1995We02                      
+216RA C                                                                         
+216RA  XA220TH A DECAY                                                          
+216RA  XB(HI,XNG)                                                               
+216RA CL           For proposed configurations for 216RA levels, see            
+216RA2CL 1983It01, 1985Ad09, 1990Sc29 and 1991Dr08                              
+216RA CL           See (HI,XNG) for a tabulation of ALPHA branches from         
+216RA2CL excited states of 216RA                                                
+216RA CL E         From a least-squares fit to the EG in (HI,XNG)               
+216RA CL J         From G(THETA) and GAMMA multipolarities, the transitions up  
+216RA2CL to the 3712 level are stretched E2's (except E1 for the 309G and 613G  
+216RA3CL from the 2335 and 3292 levels, respectively)                           
+216RA CG           All G data are from (HI,XNG)                                 
+216RA  L 0             0+              182 NS     10                            
+216RA2 L %A=100$%EC<1E-8                                                        
+216RAX L XREF=AB                                                                
+216RA CL T         from 1973No09. Other: <1 MS (1961Gr43)                       
+216RA CL %EC       From LOGFT>3.6, %EC<1.2E-8 for the GS branch, and            
+216RA2CL is smaller for possible branches to the excited states                 
+216RA  L 688.2      2  2+                                                       
+216RAX L XREF=B                                                                 
+216RA  G 688.2      2            E2                    0.0192                   
+216RA  L 1164.1     3  4+                                                       
+216RA2 L %A=0.23                                                                
+216RAX L XREF=B                                                                 
+216RA  G 475.9      2            E2                    0.0442                   
+216RA  L 1507.6     3  6+               0.2 NS   LT                             
+216RA2 L %A=0.58                                                                
+216RAX L XREF=B                                                                 
+216RA  G 343.5      1            E2                    0.104                    
+216RAB G BE2W>6.9                                                               
+216RA  L 1711.1     3  8+               1.42 NS  20                             
+216RA2 L %A=1.86$  MOMM1=+3.2 32 (1987RA19)                                     
+216RAX L XREF=B                                                                 
+216RA  G 203.5      1            E2                    0.560                    
+216RAB G BE2W=9.5 14                                                            
+216RA  L 2026.0     4  10+              0.6 NS   1                              
+216RA2 L %A=0.12$  MOMM1=+1.0 20                                                
+216RAX L XREF=B                                                                 
+216RA CL MOMM1     From G-FACTOR=+0.1 2 (1990Sc29)                              
+216RA  G 314.9      1            E2                    0.134                    
+216RAB G BE2W=3.5 6                                                             
+216RA  L 2335.2     4  11-                                                      
+216RAX L XREF=B                                                                 
+216RA  G 309.2      1            E1                    0.0331                   
+216RA  L 2679.4     4  13-              0.96 NS  20                             
+216RA2 L MOMM1=-1.3 26                                                          
+216RAX L XREF=B                                                                 
+216RA CL MOMM1     From G-FACTOR=-0.1 2 (1990Sc29)                              
+216RA  G 344.2      1            E2                    0.103                    
+216RAB G BE2W=1.4 3                                                             
+216RA  L 3292.7     4  14+                                                      
+216RAX L XREF=B                                                                 
+216RA  G 613.3      2            E1                    0.0079                   
+216RA  L 3412.7     5                                                          ?
+216RAX L XREF=B                                                                 
+216RA  G 120.1      2            D                                             ?
+216RA  L 3491.6     5  16+                                                      
+216RAX L XREF=B                                                                 
+216RA  G 198.9      1            E2                    0.608                    
+216RA  L 3580.7                                                                ?
+216RAX L XREF=B                                                                 
+216RA  G 168                                                                   ?
+216RA  L 3582.2     5  16+                                                      
+216RAX L XREF=B                                                                 
+216RA  G 289.5      2            E2                    0.172                    
+216RA  L 3712.0     5  18+                                                      
+216RAX L XREF=B                                                                 
+216RA  G 130.4      5 23      6                                                 
+216RA  G 220.4      2 100    13  E2                    0.423                    
+216RA  L 3763.4     5  19-              5.34 NS  15                             
+216RA2 L MOMM1=9.7 (1989RA17,1985AD09)                                          
+216RAX L XREF=B                                                                 
+216RA CL J         stretched E1 G to 18+. No G to 16+                           
+216RA CL MOMM1     From G-FACTOR=0.51 3 (1985Ad09); other: G-FACTOR=0.49 5      
+216RA2CL (1990Sc29)                                                             
+216RA  G 51.4       1            E1                    0.661                    
+216RAB G BE1W=0.000156 5                                                        
+216RA  L 4320.3     6 (20)-                                                     
+216RAX L XREF=B                                                                 
+216RA CL J         M1+E2 G to 19-. No G to LE 18+                               
+216RA  G 556.9      3            M1+E2                 0.09   6                 
+216RA  L 4718.9     6 (21)-                                                     
+216RAX L XREF=B                                                                 
+216RA CL J         M1+E2 G to (20)-. No G to LE 19-                             
+216RA  G 398.6      2            M1+E2                 0.21   14                
+216RA  L 4976.9     7 (23)-                                                     
+216RAX L XREF=B                                                                 
+216RA CL J         stretched E2 G to (21)-                                      
+216RA  G 258.0      2            E2                    0.248                    
+216RA  L 5170.4     7                   6.6 NS   3                              
+216RAX L XREF=B                                                                 
+216RA CL           G-FACTOR=0.63 6 (1989Ra17,1985Ad09); other: 0.7 2 (1990Sc29) 
+216RA CL J         1983It01 suggest 25- on the basis of theoretical estimates   
+216RA2CL of the expected energy of the CONF=((214RA 17-)(N,2G9/2,+2,8+)).       
+216RA3CL Measured G-FACTOR agrees with this assignment (1985Ad09). G-FACTOR     
+216RA4CL also agrees with JPI=24+, but not with 24- (see 1985Ad09).             
+216RA CL T         from 557G(T) (1983It01). The 399, 258 and 194G's are also    
+216RA2CL delayed with this half-life.                                           
+216RA  G 193.5      2           [E2]                   0.672                    
+216RAB G BE2W=2.46 12                                                           
+216RA  L 5471.2     7                                                           
+216RAX L XREF=B                                                                 
+216RA  G 300.8      3           (D+Q)                                           
+216RA  L 5832.4     8                                                           
+216RAX L XREF=B                                                                 
+216RA  G 361.2      2           (D+Q)                                           
+216RA  L 6266.0     8                                                           
+216RAX L XREF=B                                                                 
+216RA  G 433.6      5           (D+Q)                                           
+                                                                                
+216RA    220TH A DECAY                                                    199805
+216RA  H TYP=UPD$AUT=Y. AKOVALI$CIT=NDS 84, 1 (1998)$CUT=1-Jan-1997$            
+216RA2 H COM=ONLY A'S UPDATED$                                                  
+220TH  P 0.0          0+               9.7 US    6              8953      20    
+216RA  N                       1.0                                              
+216RA C  T1/2(220TH)=9.7 US 6, measured by 1973Ha32, is adopted by 1997Ar04 and 
+216RA2C  used in calculations here. The half-life, T1/2=12 US +4-3, measured    
+216RA3C  by 1991An13, agrees with the one adopted here.                         
+216RA C                                                                         
+216RA C  %A(220TH)=100 from the BETA decay branch of 2E-7%, estimated by        
+216RA2C  1997Ar04 from the gross BETA-decay calculations of 1973Ta30.           
+216RA D  NO CALCULATION FOR T1/2(B+) OF 220TH IS GIVEN IN 1997MoZW.             
+216RA C  Added-in-Proof: the partial half-life of 220TH B+ decay has been       
+216RA2C  calculated by 1997Mo25 as >100 S.                                      
+216RA C                                                                         
+216RA C  QA(220TH)=8953 20 is recommended by 1995Au04.                          
+216RA CA HF        R0(216RA)=1.566 9 is calculated from HF(8790A)=1.0.          
+216RA  L 0.0          0+                                                        
+216RA  A 8790      20           1.0                                             
+216RA CA E         measured by 1973Ha32.                                        
+216RA CA IA        only one ALPHA group has been observed. Intensity of an      
+216RA2CA unobserved 8115-KEV ALPHA to the 2+ state at 688.2 KEV is calculated   
+216RA3CA to be LE 1.4% by assuming its hindrance factor to be GE 1.0.           
+216RA CA           IA(8790A to GS)=99.3% 7 is used in computation.              
+                                                                                
+216RA    (HI,XNG)                      1983IT01                  97NDS    199703
+216RA  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216RA PN                                                                     5  
+216RA T  1975No09  207PB(12C,3NG), 208PB(12C,4NG)  E=60-90 MEV                  
+216RA2T          measured IG, IA, excit, G(THETA,T), CE(THETA,T)                
+216RA T  1982Ch25  206PB(13C,3NG), 208PB(12C,4NG)  E(12C)=67-83 MEV,            
+216RA2T          E(13C)=75-85 MEV  measured IG, excit, G(T), GG                 
+216RA T  1983It01  208PB(12C,4NG),(13C,5NG)  E=65-95 MEV                        
+216RA2T          measured IG, ICE, GG, G(T), G(THETA), G(lin pol)               
+216RA T  1983Lo01  208PB(13C,5NG)  E=75-95 MEV                                  
+216RA2T          measured IG, G(THETA), AG, G(T)                                
+216RA T  1985Ad09  208PB(12C,4NG)  E=80 MEV                                     
+216RA2T          measured G(THETA,H,t)                                          
+216RA T  1990Sc29  208PB(12C,4NG)  E=79 MEV                                     
+216RA2T          measured G(THETA,H,t)                                          
+216RA T  1991Dr08, 1992ByZY  208PB(12C,4NG), 208PB(13C,5NG)  E=78, 80 MEV       
+216RA2T          measured G, G(T)                                               
+216RA CL                                                                        
+216RA CL           The level scheme is that of 1983It01 based on IG, excitation 
+216RA2CL functions, GG, and G(T). This scheme differs from that of 1983Lo01     
+216RA3CL for levels above 3293 and in the order of the 344.2 and 613.3G's       
+216RA4CL connecting the 2335 and 3293 levels. G(T) data of 1982Ch25 establish   
+216RA5CL that the 613G precedes the 344G. See 1983It01 for a discussion of      
+216RA6CL the level scheme differences.                                          
+216RA CL                                                                        
+216RA TL $ A DECAY from excited levels (1975No09)                               
+216RA2TL  -----------------------------------                                   
+216RA3TL  E(level)     EA       WIDTHA/WIDTH      HF                            
+216RA4TL  --------   ------    ------     --                                    
+216RA5TL    1164     10491     0.0023                                           
+216RA6TL    1508     10823     0.0058                                           
+216RA7TL    1711     11028     0.0088    2250                                   
+216RA8TL              9551     0.0098     2.8                                   
+216RA9TL    2026     11345     0.0012                                           
+216RAATL                                                                        
+216RA CL E         From a least-squares fit to the EG                           
+216RA CL J         From 1983It01 based on excit, G(THETA) and GAMMA             
+216RA2CL multipolarity arguments                                                
+216RA CL T         From 1991Dr08, unless otherwise noted                        
+216RA CL E(G)      Combined G-FACTOR=+0.1 3 for 6+ and 8+ levels, deduced from  
+216RA2CL 475.0 and 688.2 G's (1990Sc29)                                         
+216RA CG           1982Ch25 give IG for the G's with                            
+216RA2CG 7 NS LE T1/2 LE 35 NS. They show that the TI for the cascade           
+216RA3CG transitions from the 3293 level are equal within the uncertainties     
+216RA CG E         From 1983It01                                                
+216RA CG RI        From 1983It01, E(12C)=80 MEV. The evaluator has calculated   
+216RA2CG RI from the TI given by 1983It01 using CC for the multipolarity        
+216RA3CG assumed by the authors. 1983It01 do not give the CC they used to       
+216RA4CG calculate TI given in their table 1.                                   
+216RA CG E(E)      Not in GAMMA table of 1983It01, but shown in their level     
+216RA2CG scheme. No IG available.                                               
+216RA CG E(H)      From 1982Ch25. The G is above the J=14 3292.7-KEV level in   
+216RA2CG level scheme; for coin data see 1982Ch25                               
+216RA CG RI(I)     RI taken at THETA=55 DEG                                     
+216RA CG M(A)      From GAMMA(THETA) and GAMMA(lin pol) measurements of         
+216RA2CG 1983It01.                                                              
+216RA CG M(B)      From EKC of 1983It01. Values are from relative IG and ICE    
+216RA2CG normalized so that EKC yields E2 theory values for the DJ=2 cascade    
+216RA3CG gammas below the 14+ level                                             
+216RA CG M(C)      Transition is stretched quadrupole from G(THETA). From       
+216RA2CG placement in level scheme, T1/2<7 NS so mult=M2 is ruled out.          
+216RA CG M(D)      1983It01 suggest mult=M1+E2 on the basis of G(THETA)         
+216RA CG M(F)      1983It01 suggest mult=E1 on the basis of G(THETA)            
+216RA  G  110.8    2                                             6.9      7     
+216RA  G  145.0    10                                                       H   
+216RA  G  145.8    10                                                       H   
+216RA  G  156.6    10                                                       H   
+216RA  G  217.3    10                                                       H   
+216RA  G  304.0    10                                                       H   
+216RA  G  328.5    10                                                       H   
+216RA  G  545.1    10                                                       H   
+216RA  G  583.4    10                                                       H   
+216RA  L 0             0+                                                       
+216RA  L 688.2      2  2+                                                       
+216RA  G 688.2      2 98     5   E2                    0.0192               A   
+216RA  L 1164.1     3  4+                                                       
+216RA  G 475.9      2 92     5   E2                    0.0442               A   
+216RA  L 1507.6     3  6+                0.2 NS  LT                         G   
+216RA  G 343.5      1 81     4   E2                    0.104                A   
+216RA  L 1711.1     3  8+               1.42 NS  20                         G   
+216RA CL T         weighted average of 1.7 7 (1982Ch25), 1.4 2 (1991Dr08)       
+216RA  G 203.5      1 51     3   E2                    0.560                A   
+216RA  L 2026.0     4  10+              0.6 NS   1                              
+216RA CL T         from 1992ByZY (value replaces that quoted in 1991Dr08)       
+216RA CL           G-FACTOR=+0.1 2 (1990Sc29)                                   
+216RA  G 314.9      1 66     3   E2                    0.134                A   
+216RA  L 2335.2     4  11-                                                      
+216RA  G 309.2      1 65     3   E1                    0.0331               A   
+216RA  L 2679.4     4  13-              0.96 NS  20                             
+216RA CL           G-FACTOR=-0.1 2 (1990Sc29)                                   
+216RA CL T         weighted average of 0.90 NS 21 (1991Dr08), 1.6 NS 7          
+216RA2CL (1982Ch25)                                                             
+216RA  G 344.2      1 46     3   E2                    0.103                A   
+216RA  L 3292.7     4  14+                                                      
+216RA  G 613.3      2 47.4   20  E1                    0.0079               A   
+216RA  L 3412.7     5                                                          ?
+216RA  G 120.1      2 2.4     5  D                                          F  ?
+216RA CG RI        from TI with CC(E1)=0.313                                    
+216RA  L 3491.6     5  16+                                                      
+216RA  G 198.9      1 9.2    11  E2                    0.608                C   
+216RA  L 3580.7                                                                ?
+216RA  G 168                                                                E  ?
+216RA  L 3582.2     5  16+                                                      
+216RA  G 289.5      2 7.4     8  E2                    0.172                C   
+216RA  L 3712.0     5  18+                                                      
+216RA  G 130.4      5 2.0     5 [E2]                   3.17                     
+216RA  G 132                                                                E  ?
+216RA  G 220.4      2 8.6    11  E2                    0.423                C   
+216RA  L 3763.4     5  19-              5.34 NS  15                             
+216RA CL           G-FACTOR=0.51 3 (1985Ad09), 0.49 5 (1990Sc29)                
+216RA CL T         weighted average of 5.27 NS 14 (1991Dr08), 5.3 NS 3          
+216RA2CL (1985Ad09), 6.0 NS 4 (1983It01); others: 8.1 NS 2 (1983Lo16), 6.9 NS 2 
+216RA3CL (1982Ch25), 7.0 NS 7 (1975No09). Note that 1975No09 and 1983Lo16 assign
+216RA4CL this half-life to the 8+ 1711 level, while 1982Ch25 assign it to an    
+216RA5CL unspecified isomer feeding the 14+ 3290-KEV level.                     
+216RA  G 51.4       1 17.8   11  E1                    0.661                    
+216RA CG M         from intensity balance. For any multipolarity other than     
+216RA2CG E1, TI(51G) would be greater than TI(688G). Note that                  
+216RA3CG MR(M2/E1)<0.07 from the requirement TI(51G)<TI(688G). From RUL,        
+216RA4CG MR<0.002                                                               
+216RA  L 4320.3     6  20-                                                      
+216RA  G 556.9      3 10.4   11  M1+E2                 0.09   6             B   
+216RA  L 4718.9     6  21-                                                      
+216RA  G 398.6      2 8.7    14  M1+E2                 0.21   14            B   
+216RA  L 4976.9     7  23-                                                      
+216RA  G 258.0      2 5.0     9  E2                    0.248                C   
+216RA  L 5170.4     7 (25-)            6.6 NS    3                              
+216RA CL           G-FACTOR=0.63 6 (1985Ad09), 0.7 2 (1990Sc29)                 
+216RA CL T         from 557G(T): 6.6 NS 3 (1985Ad09), 6.7 NS 6 (1983It01).      
+216RA2CL The 399, 258 and 194G's are also delayed with this half-life.          
+216RA3CL Other: 1983Lo16, 1983Lo01 report 10 NS 3 which they assign to a level  
+216RA4CL at 5868 KEV                                                            
+216RA  G 193.5      2 3.0    AP [E2]                   0.672                I   
+216RA  L 5471.2       (26-)                                                     
+216RA  G 300.8      3 6.0    18 (D+Q)                                       D   
+216RA CG RI        from TI with CC(M1+E2)=0.45 30                               
+216RA  L 5832.4       (27-)                                                     
+216RA  G 361.2      2 5.4    13 (D+Q)                                       D   
+216RA CG RI        from TI with CC(M1+E2)=0.27 18                               
+216RA  L 6266.0       (28-)                                                     
+216RA  G 433.6      5   3.8  12 (D+Q)                                       D   
+216RA CG RI        from TI with CC(M1+E2)=0.17 11                               
+                                                                                
+216AC    ADOPTED LEVELS                                          97NDS    199703
+216AC  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216AC  Q -2170     30 5960   60 1680   30 9243   8     1995AU04                 
+216AC C                                                                         
+216AC C  Calculations:                                                          
+216AC C  Spontaneous emission of heavy ions: 1986Po06                           
+216AC C                                                                         
+216AC CL J(A)      1970To18 suggest JPI(GS)=1- and JPI(37)=(9-) on the          
+216AC2CL basis of analogy with 212AT and 214FR. The low relative cross          
+216AC3CL section and the shift to lower energy of the peak in the excitation    
+216AC4CL function suggest, again in analogy with 212AT and 214FR, that the      
+216AC5CL ground state is the low-spin member of the two activities.             
+216AC6CL Probable CONF=((P,1H9/2)(N,2G9/2))                                     
+216AC  L 0            (1-)             0.33 MS   AP                         A   
+216AC2 L %A=100                                                                 
+216AC CL %EC$%EC+%B+ AP 7E-5 from gross BETA-decay strength function (1973Ta30).
+216AC2CL Note that for LOGFT>5.9 for a possible 1- to 0+ (GS) transition,       
+216AC3CL %EC+%B+<1.0E-8                                                         
+216AC CL           Assignment: 209BI(12C,5N) excit (1970To18)                   
+216AC CL T         1970To18 state that T1/2 is the same as T1/2(37 level)       
+216AC2CL within the experimental error.                                         
+216AC  L 37        10 (9-)             0.33 MS    2                         A   
+216AC2 L %A=100                                                                 
+216AC CL %EC$%EC+%B+ AP 7E-5 from gross BETA-decay strength function (1973Ta30) 
+216AC CL E         from the difference in Q(a) for the 0.33-MS and AP 0.33-MS   
+216AC2CL activities                                                             
+216AC CL T         from 1970To18. Other: 0.39 MS 3 (1966Ro12)                   
+                                                                                
+216AC    220PA A DECAY                 1987FAZS                  97NDS    199703
+216AC  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+220PA  P  0.0+X                         0.78 US  16             9830      50    
+216AC  N                         1.00                                           
+216AC CL           Production and assignment: 204PB(19F,XN), ecit (1987FaZS)    
+216AC CL           1987MiZO produced an activity with T=1.1 US 1 and EA=9.16 MEV
+216AC2CL by 205TL(20NE) E=102-110 MEV. They assign this as possibly from 220PA. 
+216AC CA HF        R0(216AC)=1.55                                               
+216AC  L   0.0+Y                                                                
+216AC CL           It is not known which isomer of 216AC is fed by this         
+216AC2CL activity                                                               
+216AC  A  9650     50           2.6                                             
+                                                                                
+216TH    ADOPTED LEVELS                                          97NDS    199703
+216TH  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216TH  Q -7.51E3   11 8700   70 3000   60 8071   8     1995AU04                 
+216TH CL           Assignment:                                                  
+216TH CL           178HF,179HF,180HF(40AR,XN) excit; 94ZR,96ZR(124SN,xn)        
+216TH2CL excit (1983Hi08); 181TA(40AR,p4n) excit (1983Hi08)                     
+216TH CL           206PB(16O,6N) excit (1968Va18)                               
+216TH CL                                                                        
+216TH CL           Calculations, compilations, systematics:                     
+216TH CL           Cluster model for A DECAY, Geiger-Nuttall plot: 1991Bu05,    
+216TH2CL 1986Ir01                                                               
+216TH CL           n-p interaction energy: 1990Mo11                             
+216TH CL           Quasi-bands in even-even nuclei: 1984Sa37                    
+216TH CL           Spontaneous emission of heavy ions: 1986Po06                 
+216TH CL           Syper- and hyperdeformed configurations: 1995We02            
+216TH  L 0             0+              0.028 S    2                             
+216TH2 L %A=100$ %EC+%B+ AP 0.01 SY                                             
+216TH CL T         from 1968Va18                                                
+216TH CL %EC       From gross BETA-decay strength function (1973Ta30). 1968Va18 
+216TH2CL report %EC LT 0.6. LOGFT>3.6 gives %EC+%B+<0.2 for any single EC+B+    
+216TH3CL group.                                                                 
+216TH  L 2028      22 (8+)             180 US     40                            
+216TH2 L %A AP 3 $ %IT AP 97                                                    
+216TH CL E         from the high energy of the ALPHA, and the high hindrance    
+216TH2CL factor, it appears likely that the ALPHA decay goes to the GS of 212RA.
+216TH3CL The 2+ first excited state in 212RA is at 629.3 KEV. Any high          
+216TH4CL energy ALPHA-group with a large hindrance factor to this level would   
+216TH5CL probably be accompanied with an ALPHA-group to the 212RA GS. No        
+216TH6CL ALPHA-group with EA=10530 was seen by 1983Hi08 (fig.2 in 1983Hi08).    
+216TH7CL Decay to higher levels would make the energy of this isomeric state    
+216TH8CL too high to be compatible with systematics.                            
+216TH CL J         suggested by 1983Hi08 on the basis of systematics of         
+216TH2CL N=126 nuclei (210PO,212RN,214RA). Current systematics of Z=90 nuclei   
+216TH3CL (N=132,130,128) and Z=88 nuclei (N=130,128,126,124) confirm the        
+216TH4CL expectation of an 8+ level at AP 2 MEV. Another possible candidate     
+216TH5CL suggested by 1983Hi08 is an 11- level. Extrapolation from 210PO        
+216TH6CL (2849 KEV), 212RN (2760 KEV) and 214RA (2683 KEV) puts the 11- level   
+216TH7CL in 216TH at AP 2.6 MEV. This extrapolation is again supported by       
+216TH8CL the behaviour of the 11- level in Z=88 nuclei (218RA to 212RA)         
+216TH CL %IT       Calculated by 1983Hi08 from the observed isomer ratio        
+216TH2CL and comparison with that for 217PA(29/2 level). They                   
+216TH3CL deduce %IT=97 1                                                        
+                                                                                
+216PA    ADOPTED LEVELS                                          97NDS    199703
+216PA  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 80, 157 (1997)$CUT=1-Sep-1996$    
+216PA  Q             8.06E+3 14 4.1E+2 12 8100   50    1995AU04                 
+216PA C                                                                         
+216PA C  Calculations: spontaneous emission of heavy ions: 1986Po06             
+216PA C                                                                         
+216PA T  Assignment: 189OS(31P,4N) E=150-190 MEV excit (1971Su14)               
+216PA2T            190OS(31P,5N) E=150-190 MEV excit (1971Su14)                 
+216PA3T            197AU(24MG,5N) E=146 MEV (1971Su14)                          
+216PA4T            181TA(40AR,5N) E=165-202 MEV excit (1979Sc09)                
+216PA5T            p 212AC (1979Sc09)                                           
+216PA C                                                                         
+216PA C  1982SoZR searched for EC-delayed fission from 216PA. The following     
+216PA2C  upper limits in units of 1E-9 barns were obtained.                     
+216PA3C  197AU(24MG,5N) E=129-137 MEV ( LE 0.4), 140-146 MEV ( LE 0.6),         
+216PA4C  183W(37CL,4N) E LE 185 MEV ( LE 13),                                   
+216PA5C  182W(37CL,3n) E LE 185 MEV ( LE 7),                                    
+216PA6C  184W(37CL,5N) E LE 185 MEV ( LE 6)                                     
+216PA  L 0                             0.20 S     4                             
+216PA2 L %EC AP 2 SY$ %A AP 98 SY                                               
+216PA CL %EC       From gross BETA-decay strength function (1973Ta30).          
+216PA CL T         from 1971Su14. Other: 0.17 S +10-4 (1979Sc09)                
+                                                                                
