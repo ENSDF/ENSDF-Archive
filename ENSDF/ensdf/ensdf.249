@@ -1,0 +1,2381 @@
+249      COMMENTS                                                99NDS    199911
+249   C  TITL$NUCLEAR DATA SHEETS FOR A=249                                     
+249   C  AUTH$AGDA ARTNA-COHEN                                                  
+249   C  INST$Under subcontract to                                              
+249  #C       Nuclear Data Project                                              
+249  #C       Oak Ridge National Laboratory                                     
+249   C  ABST$Experimental data pertaining to nuclei with A=249 have been       
+249  2C  compiled and evaluated. Inconsistencies and discrepancies are noted.   
+249  3C  Where possible, level and decay schemes have been presented. If no     
+249  4C  experimental information is available, occasionally values from        
+249  5C  calculations or systematics are suggested.                             
+249   C  CUT$All data received by JULY 1999 have been included.                 
+249   c  ACKN$The advice and assistance of the members of the Nuclear Data      
+249  2c  Project (Oak Ridge National Laboratory) and National Nuclear Data      
+249  3c  Center (Brookhaven National Laboratory) are gratefully acknowledged.   
+249   c  FUND$Research sponsored by the Oak Ridge National Laboratory, managed  
+249  +c  by Lockheed Martin Energy Research Corporation for the U.S.            
+249  +c  Department of Energy, under contract DE-AC05-96OR22464, subcontract    
+249  +c  54X-SW654V.                                                            
+249   C  COMM$The following expressions were used for calculating the           
+249  2C  rotational parameters ^A, ^B, and a:                                   
+249  #C  For J=1/2 bands:                                                       
+249  #C  E(J)=E{-0} + ^A[J(J+1) + (-1){+(J+1/2)} a(J+1/2)]                      
+249  #C  For J NE 1/2 bands:                                                    
+249  #C  E(J)=E{-0} + ^AJ(J+1) + ^B[J(J+1)]{+2}                                 
+249   C  The nuclei radii, r{-0}, used in the calculations of A DECAY hindrance 
+249  2C  factors, HF, were obtained by interpolation from the data presented in 
+249  3C  1998Ak04.                                                              
+249   C  CIT$NDS 88, 155 (1999)                                                 
+                                                                                
+249      REFERENCES                                              99NDS    199911
+249    R 1956CH77 REPT UCRL-3322                                                
+249    R 1956HA80 JOUR PHRVA 104 1315                                           
+249    R 1956JO09 JOUR PHRVA 102 203                                            
+249    R 1957EA01 JOUR PHRVA 107 1635                                           
+249    R 1958EA06 JOUR JINCA 6 261                                              
+249    R 1959PE27 JOUR ZETFA 37 1558                                            
+249    R 1959SI88 JOUR JINCA 11 261                                             
+249    R 1959VA02 JOUR PHRVA 115 115                                            
+249    R 1960AS06 CONF Kingston(Nucl.Structure) p581                            
+249    R 1960AS08 REPT UCRL-9382                                                
+249    R 1963LE17 REPT UCRL-11028                                               
+249    R 1964NO08 JOUR NUPHA 60 593                                             
+249    R 1965HO13 PC M D Holtz, quoted by 67LE24 1967                           
+249    R 1965HO15 REPT UCRL-11828,P38,Holtz                                     
+249    R 1966AK01 JOUR AENGA 21 243                                             
+249    R 1966AS12 PC F Asaro, quoted by 67LE24 1967                             
+249    R 1966RG01 JOUR PHRVA 148 1192                                           
+249    R 1966RG04 CONF Oak Ridge(Trans-Uranium)                                 
+249    R 1967AH02 JOUR PHRVA 164 1537                                           
+249    R 1967GH01 JOUR PRLTA 18 401                                             
+249    R 1967LE24 BOOK Table of Isotopes, 6th Ed., John Wiley and Sons          
+249    R 1967MI03 JOUR AENGA 22 90                                              
+249    R 1967WO01 JOUR JOSAA 57 550                                             
+249    R 1968BE21 JOUR NUPAB A121 433                                           
+249    R 1969ME01 JOUR JINCA 31 1245                                            
+249    R 1969MI08 JOUR JINCA 31 1561                                            
+249    R 1969WO07 JOUR JASAA 59 1526                                            
+249    R 1970AH01 JOUR NUPAB A140 141                                           
+249    R 1971BA49 JOUR YAFIA 13 1135                                            
+249    R 1971BR27 JOUR PRVCA C4 247                                             
+249    R 1971GR05 JOUR CHDBA 272 283                                            
+249    R 1971HOZQ REPT UCRL-20426,P5, M D Holtz,9/14/71                         
+249    R 1972BB24 JOUR ZETFA 63 375                                             
+249    R 1972BO67 JOUR PYLAA 42A 93                                             
+249    R 1973ES01 JOUR PRVCA C7 280                                             
+249    R 1973ST15 JOUR JINCA 35 3369                                            
+249    R 1973TA30 JOUR ADNDA 12 101                                             
+249    R 1974BAXP CONF Rochester(Phys,Chem of Fission),Vol1 P3                  
+249    R 1974GL10 JOUR AENGA 37 78                                              
+249    R 1974SOZN REPT LBL-3411,mf                                              
+249    R 1975AH01 JOUR NUPAB A239 1                                             
+249    R 1975ER01 JOUR PRVCA C11 561                                            
+249    R 1975HOZA PREPRINT R W Hoff,10/22/75                                    
+249    R 1975YA11 JOUR PRVCA C12 442                                            
+249    R 1976AH03 JOUR NUPAB A258 221                                           
+249    R 1976AH07 JOUR PRVCA C14 218                                            
+249    R 1978HOZG CONF BNL(Neutron Capt |g-Ray Spectr),Contrib,P626,Hoff        
+249    R 1978LEZA BOOK Table of Isotopes, 7th Ed., John Wiley and Sons          
+249    R 1978RO21 JOUR ADNDA 21 291                                             
+249    R 1981HOZW PC R W Hoff,July 1981                                         
+249    R 1982BE12 JOUR PRVCA 25 1637                                            
+249    R 1982HO07 JOUR PRVCA 25 2232                                            
+249    R 1985HE22 JOUR ZPAAD 322 557                                            
+249    R 1985PO26 JOUR RADKA 2 238                                              
+249    R 1986HE28 JOUR JCOMA 122 445                                            
+249    R 1987TA26 JOUR AENGA 62 350                                             
+249    R 1988IO05 JOUR RRPQA 33 1075                                            
+249    R 1989BR25 JOUR NSENA 103 129                                            
+249    R 1989HA27 JOUR NUPAB 500 90                                             
+249    R 1989HE11 JOUR NUPAB 494 1                                              
+249    R 1989RA17 JOUR ADNDA 42 189                                             
+249    R 1990PO14 JOUR RADKA 32 2                                               
+249    R 1991PO17 JOUR RADKA 33 3                                               
+249    R 1991RY01 JOUR ADNDA 47 205                                             
+249    R 1992AN16 JOUR ZPAAD 344 225                                            
+249    R 1992BU03 JOUR JPGPE 18 143                                             
+249    R 1992RO05 JOUR JPGPE 18 165                                             
+249    R 1993AN10 JOUR ZPAAD 345 389                                            
+249    R 1993BU09 JOUR ADNDA 54 53                                              
+249    R 1993LI52 JOUR BRSPE 57 1625                                            
+249    R 1994AU04 JOUR PRVCA 50 1456                                            
+249    R 1994CW02 JOUR NUPAB 573 356                                            
+249    R 1995AU04 JOUR NUPAB 595 409                                            
+249    R 1995HEZZ PC R G Helmer                                                 
+249    R 1995MO25 JOUR ZPAAD 352 265                                            
+249    R 1995MO29 JOUR ADNDA 59 185                                             
+249    R 1996ST14 JOUR PRLTA 77 36                                              
+249    R 1996ST28 JOUR NUPAB 611 332                                            
+249    R 1997HE29 JOUR ZPAAD 359 415                                            
+249    R 1997MO25 JOUR ADNDA 66 131                                             
+249    R 1997MO29 JOUR JPGPE 23 1323                                            
+249    R 1998AK04 JOUR NDSBA 84 1                                               
+249    R 1999AH01 JOUR NUPAB 646 175                                            
+249    R 1999HE11 JOUR JPGPE 25 877                                             
+                                                                                
+249AM    ADOPTED LEVELS                                          99NDS    199911
+249AM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249AM  Q 2360      SY 5520   SY          5000    SY    1995AU04                 
+249AM CQ QA        Based on QA systematics of odd-even nuclei from 1995Au04.    
+249AM2CQ 5.11 MEV calc (1997Mo25)                                               
+249AM CQ           Estimated DQ-=300, DSN=360 (1995Au04)                        
+249AM C                                                                         
+249AM C  Calculations, compilations:                                            
+249AM C  GS properties: 1997Mo25, 1995Mo29                                      
+249AM C                                                                         
+249AM C  249AM has not been observed.                                           
+249AM C  T(B-) AP 1000 S from gross B decay theory (1973Ta30);                  
+249AM2C  T(A) AP 1E+14 S calc (1997Mo25). The nucleus is therefore expected to  
+249AM3C  decay mainly by B- decay.                                              
+                                                                                
+249CM    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM  Q 901       5  4713.5 3  7.1E+3 SY 5221   14    1995AU04                 
+249CM CQ           Estimated DSP=200 (1995Au04)                                 
+249CM PN                                                                     6  
+249CM C                                                                         
+249CM C  Calculations, compilations:                                            
+249CM C  GS properties: 1997Mo25, 1995Mo25                                      
+249CM C  Single-particle NILSSON levels: 1994Cw02                               
+249CM C                                                                         
+249CM C  1994Cw02 calculate the following single-particle level sequence:       
+249CM2C  GS 1/2[620], 0.10 MEV 7/2[613], 0.13 MEV 3/2[622], 0.17 MEV 9/2[734],  
+249CM3C  0.40 MEV 11/2[725], 0.61 MEV 9/2[615]                                  
+249CM  XA253CF A DECAY                                                          
+249CM  XB248CM(N,G) E=TH:SECONDARY                                              
+249CM  XC248CM(N,G) E=TH:PRIMARY                                                
+249CM  XD248CM(D,P)                                                             
+249CM  XE248CM(A,3HE)                                                           
+249CM C  For discussions of band assignments and deformation parameters,        
+249CM2C  see 1982Ho07 and 1971Br27                                              
+249CM CL E         From least-squares fit to EG, except for levels seen         
+249CM2CL only in 248CM(D,P) reaction                                            
+249CM CL BAND(A)   1/2[620]                                                     
+249CM2CL A=6.5688 KEV 10, a=0.3309 3, E{-0}=-2.7530 KEV 20                      
+249CM CL BAND(B)   7/2[613]                                                     
+249CM2CL A=6.8 KEV 11 (B=0.0), E{-0}=-58 KEV 17                                 
+249CM CL BAND(C)   3/2[622]                                                     
+249CM2CL A=6.892 KEV 12, B=-0.0073 KEV 7, E{-0}=182.26 KEV 5                    
+249CM CL BAND(D)   1/2[761]?                                                    
+249CM2CL A=3.6191 KEV 12, a=-3.2357 12, E{-0}=480.060 KEV 8                     
+249CM CL BAND(E)   5/2[622]                                                     
+249CM2CL A=6.971 KEV 4 (B=0.0), E{-0}=468.63 KEV 4                              
+249CM CL BAND(F)   3/2[752]                                                     
+249CM2CL A=9.221 KEV 9 (B=0.0), E{-0}=738.19 KEV 5                              
+249CM CL BAND(G)   1/2[501]                                                     
+249CM2CL A=8.399 KEV 7, a=0.8081 21, E{-0}=917.99 KEV 5                         
+249CM CL BAND(H)   9/2[615]?                                                    
+249CM CL BAND(L)   11/2[725]                                                    
+249CM CL E(M)      Resolution: FWHM=45 KEV                                      
+249CM CL J(I)      J from (D,P), based on ^DWBA analysis of cross-section       
+249CM2CL signatures                                                             
+249CM CL J(J)      Band structure and band parameters                           
+249CM CL J(K)      1/2 and 3/2 members are fed by primary capture gammas;       
+249CM2CL analogy with 239U suggests the 1/2[761] band with large negative       
+249CM3CL decoupling parameter a.                                                
+249CM CG           All G data are from 248CM(N,G) E=TH: secondary               
+249CM CG RI        Relative photon intensity deexciting level                   
+249CM CG E(A)      Assignment of G to this nucleus is tentative                 
+249CM  L 0            1/2(+)           64.15 M   3                          A   
+249CM2 L %B-=100$  FLAG=IJ                                                      
+249CMX L XREF=BCD                                                               
+249CM CL T         from 1974BaXP; other: 64 MIN 3 (1958Ea06)                    
+249CM CL J         1/2 or 3/2 from (N,G); NILSSON level systematics and         
+249CM2CL band parameters suggest the 1/2[620] band.                             
+249CM CL %B-       no ALPHA decay observed. Calculated T(A) AP 4E+8 D           
+249CM2CL (1997Mo25)                                                             
+249CM  L 26.228    7  3/2(+)                                                A   
+249CM2 L FLAG=IJ                                                                
+249CMX L XREF=BD                                                                
+249CM  G 26.228                                                                S
+249CM  L 48.203    9  5/2(+)                                                A   
+249CM2 L FLAG=IJ                                                                
+249CMX L XREF=BD                                                                
+249CM  L 48.758    17 (7/2+)              23 US                             B   
+249CMX L XREF=AB                                                                
+249CM CL J         favored ALPHA decay from (7/2+) 253CF. T(level) is           
+249CM2CL consistent with a ^K-forbidden transition to the 3/2+ level of         
+249CM3CL GS band.                                                               
+249CM CL T         from A DECAY (1966As12).                                     
+249CM  G 22.530       100    LE [E2]                    1.7E4                  S
+249CMB G BE2W AP 0.0027                                                         
+249CM  L 110       1  (9/2+)                                                B   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=AD                                                                
+249CM CL E         from (D,P)                                                   
+249CM CL J         band assignment from (D,P)                                   
+249CM  G 60.3      10                                                          S
+249CM3 G FL=48.758                                                              
+249CM  L 110.154   10 (7/2+)                                                A   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=BD                                                                
+249CM CL J         G to 3/2(+) level. E(7/2)=109.40 KEV 2 from band parameters  
+249CM  G 83.922    7                                                            
+249CM  L 146       3  (9/2+)                                                A   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=D                                                                 
+249CM CL J         E(9/2)=148.96 3 from band parameters                         
+249CM  L 208.001   6  (3/2+)                                                C   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=BCD                                                               
+249CM CL J         1/2, 3/2 from primary G in (N,G); G to (7/2+) level          
+249CM  G 97.799    10 28     4                                              A  ?
+249CM3 G FL=110.154                                                             
+249CM  G 159.215   21 63     15                                                 
+249CM  G 159.765   16 57     11                                                 
+249CM  G 181.778   11 65     14                                                 
+249CM  G 208.011   7  100    14                                                 
+249CM  L 220       5 (9/2+)                                                 H   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=D                                                                 
+249CM CL J         band assignment suggested from (D,P)                         
+249CM  L 242.008   21 (5/2+)                                                C   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=BD                                                                
+249CM CL J         G's to 1/2(+) and 5/2(+); band structure                     
+249CM  G 193.24    6  69     16                                             A  ?
+249CM  G 193.805   20 100    15                                                 
+249CM  G 242.01    8  35     5                                                  
+249CM  L 289.006   16 (7/2+)                                                C   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=BD                                                                
+249CM CL J         G's to 5/2(+) and (7/2+) levels; band structure              
+249CM  G 240.253   9  63     10                                                 
+249CM  G 240.780   20 100    18                                                 
+249CM  L 300       5 (11/2+)                                                H   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=D                                                                 
+249CM  L  306.8    6  1/2,3/2                                                  ?
+249CMX L XREF=C                                                                 
+249CM  L 350       1 (9/2+)                                                 C   
+249CM2 L FLAG=I                                                                 
+249CMX L XREF=D                                                                 
+249CM CL J         E(9/2)=348.4 KEV 5 from band parameters                      
+249CM  L 470.211   8  (3/2-)                                                D   
+249CM2 L FLAG=IK                                                                
+249CMX L XREF=BCD                                                               
+249CM  G 422.015   6  100    17                                                 
+249CM  G 444.10    8    6.9  22                                             A  ?
+249CM  G 470.198   9   83    19                                                 
+249CM  L 494.485   3  (1/2-)                                                D   
+249CM2 L FLAG=K                                                                 
+249CMX L XREF=BC                                                                
+249CM  G 468.259   8   78    15                                             &   
+249CM  G 494.484   3  100    22                                                 
+249CM  L 498       3  (7/2-)                                                D   
+249CM2 L FLAG=IK                                                                
+249CMX L XREF=D                                                                 
+249CM CL J         E(7/2)=490.22 KEV 2 from band parameters                     
+249CM  L 529.623   22 (5/2+)                                                E   
+249CMX L XREF=BD                                                                
+249CM CL J         NILSSON level systematics, rotational structure              
+249CM  G 240.618   15 100    17                                                 
+249CM  G 321.9     4  31     21                                             A  ?
+249CM  L 546.859   9  (5/2-)                                                D   
+249CM2 L FLAG=K                                                                 
+249CMX L XREF=BD                                                                
+249CM  G 76.647    4  39     8                                              &   
+249CM  G 257.74    5  100    31                                             A  ?
+249CM  G 339.23    12  26    7                                                  
+249CM  L 575       3                                                            
+249CMX L XREF=D                                                                 
+249CM  L 578.417   12 (7/2+)                                                E   
+249CMX L XREF=B                                                                 
+249CM CL J         G to (7/2+) level; band structure                            
+249CM  G 468.259   8  100                                                   &   
+249CM  L  593         (15/2-)                                               L   
+249CM2 L FLAG=M                                                                 
+249CMX L XREF=E                                                                 
+249CM CL J         from cross section angular distribution in 248CM(A,3HE)      
+249CM  L 634       2                                                            
+249CMX L XREF=D                                                                 
+249CM CL J         possibly the 9/2 member of the 5/2[622] band;                
+249CM2CL E(9/2)=642 KEV from band parameters                                    
+249CM  L  664                                                               M   
+249CMX L XREF=E                                                                 
+249CM  L 688       2                                                            
+249CMX L XREF=D                                                                 
+249CM  L   690.5   6                                                           ?
+249CMX L XREF=C                                                                 
+249CM  L 772.77    4  (3/2-)                                                F   
+249CMX L XREF=B                                                                 
+249CM CL J         G's to (1/2-), (3/2-) and (5/2-) levels; band structure.     
+249CM2CL Uncertain G's to 1/2(+) and 5/2(+) members of GS band.                 
+249CM  G 225.94    7  19     6                                                  
+249CM  G 278.23    7  15     5                                                  
+249CM  G 302.59    7  41     14                                                 
+249CM  G 531.7     5  45     5                                              A  ?
+249CM  G 724.44    7  100    32                                             A  ?
+249CM  G 772.80    10  55    14                                             A  ?
+249CM  L 818.875   15 (5/2-)                                                F   
+249CMX L XREF=B                                                                 
+249CM CL J         G's to (3/2-) and (7/2+) levels; band structure              
+249CM  G 240.451   10 42     8                                                  
+249CM  G 272.04    5  31     18                                                 
+249CM  G 348.75    4  100    26                                                 
+249CM  L 858.977   18 (1/2-,3/2)                                                
+249CMX L XREF=BC                                                                
+249CM CL J         (1/2,3/2) from primary capture G; G to (5/2-) rules out      
+249CM2CL 1/2+.                                                                  
+249CM  G 312.120   16 22     5                                                  
+249CM  G 832.70    10 100    17                                                 
+249CM  L 870       4                                                            
+249CMX L XREF=D                                                                 
+249CM  L 917.50    4  (1/2-)                                                G   
+249CMX L XREF=BCD                                                               
+249CM CL J         band structure                                               
+249CM  G 422.94    10   57   15                                                 
+249CM  G 447.31    7    34   11                                                 
+249CM  G 891.25    21 100    31                                                 
+249CM  L 963.06    4  (3/2-)                                                G   
+249CMX L XREF=BC                                                                
+249CM CL J         G's to 1/2(+) and 5/2(+) levels; band structure              
+249CM  G 914.74    11 100    21                                                 
+249CM  G 963.06    9   57    14                                                 
+249CM  L 971.12    4  (5/2-)                                                G   
+249CMX L XREF=B                                                                 
+249CM CL J         G's to (5/2+) and (7/2+) levels; band structure              
+249CM  G 441.55    11 23     7                                                  
+249CM  G 860.80    13 100    25                                                 
+249CM  L 1011.3    6  (1/2,3/2)                                                ?
+249CMX L XREF=C                                                                 
+249CM  L 1030      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L 1047.76   4  (1/2,3/2)                                                 
+249CMX L XREF=BC                                                                
+249CM  G 76.647    4    42   9                                              &   
+249CM  G 84.700    6    43   9                                                  
+249CM  G 130.260   12 100    27                                                 
+249CM  G 228.95    3   21    3                                              A  ?
+249CM  L 1153.57   10 (1/2-,3/2)                                                
+249CMX L XREF=BC                                                                
+249CM CL J         G to (5/2-) level                                            
+249CM  G 182.15    4  13.6   14                                             A  ?
+249CM3 G FL=971.12                                                              
+249CM  G 606.73    14 14     4                                                  
+249CM  G 683.35    16 14     5                                                  
+249CM  G 1127.37   22 100    18                                                 
+249CM  L 1175.90   5  (1/2,3/2)                                                 
+249CMX L XREF=BC                                                                
+249CM  G 705.65    5    48   14                                                 
+249CM  G 968.23    12   71   19                                                 
+249CM  G 1175.8    3  100    19                                                 
+249CM  L 1203.7    4  (1/2,3/2)                                                 
+249CMX L XREF=CD                                                                
+249CM  L 1263.3    6  (1/2,3/2)                                                ?
+249CMX L XREF=C                                                                 
+249CM  L 1269.31   14 (1/2,3/2)                                                 
+249CMX L XREF=BC                                                                
+249CM  G 1269.50   15 100                                                       
+249CM  L 1314.4    5  (1/2,3/2)                                                 
+249CMX L XREF=C                                                                 
+249CM  L 1353      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L 1382      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L 1528      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L 1550      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L  1560                                                              M   
+249CMX L XREF=E                                                                 
+249CM  L 1570      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L 1650      7                                                            
+249CMX L XREF=D                                                                 
+249CM  L  1898                                                              M   
+249CMX L XREF=E                                                                 
+249CM  L  4713.45  11   1/2+                                                    
+249CMX L XREF=C                                                                 
+249CM CL           SN                                                           
+                                                                                
+249CM    253CF A DECAY                 1968BE21                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM  N 1                      0.0031 4                                        
+253CF  P 0.0         (7/2+)            17.81 D   8              6126      4     
+249CM C  J(253CF GS)=(7/2+), therefore, the favored ALPHA branch                
+249CM2C  (HF=1.3 2) is unlikely to go to the 249CM g.s with J=1/2(+).           
+249CM3C  It most probably feeds the 48-KEV (7/2+) state.                        
+249CM CL E,J       From adopted levels                                          
+249CM CA E         Recommended value from 1991Ry01, based on adjusted values    
+249CM2CA from 1968Be21, 1966Rg01                                                
+249CM CA IA        Recommended value from 1991Ry01, based on measurements of    
+249CM2CA 1968Be21 and 1966Rg01                                                  
+249CM CA HF        R0(249CM)=1.509 5                                            
+249CM  L 0.0          1/2(+)                                                    
+249CM  L 48.758      (7/2+)              23 US                                  
+249CM CL T         from delayed coin (1966As12)                                 
+249CM  A  5980     4  94.7   9  1.3    2                                        
+249CM  L   110     1  (9/2+)                                                    
+249CM  A  5920     5  5.3    19 11     5                                        
+                                                                                
+249CM    248CM(N,G) E=TH:SECONDARY     1982HO07                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM  N  0.10                                                                  
+249CM PN                                                                     4  
+249CM CN NR        secondary G's normalized to the absolute intensities         
+249CM2CN of the 560.47 and 634.31 G's in 249CM B- decay; RI(560.47)=0.84 % 6    
+249CM3CN and RI(634.31)=1.50 % 10.                                              
+249CM C  1982Ho07: G curved-crystal; pair-spectrometer GELI.                    
+249CM2C  96.6% 248CM target, thermal neutron flux (1982Ho07)                    
+249CM C  Earlier reports by same authors: 1978HoZG, 1981HoZW                    
+249CM CL           Configurations and band assignments are from 1982Ho07 and    
+249CM2CL incorporate assignments by 1971Br27 from 248CM(D,P) reaction           
+249CM CL E         From 1982Ho07                                                
+249CM CL J         From adopted levels                                          
+249CM CL BAND(A)   1/2[620]                                                     
+249CM CL BAND(B)   7/2[613]                                                     
+249CM CL BAND(C)   3/2[622]                                                     
+249CM CL BAND(D)   1/2[761]                                                     
+249CM CL BAND(E)   5/2[622]                                                     
+249CM CL BAND(F)   3/2[752]                                                     
+249CM CL BAND(G)   1/2[501]                                                     
+249CM CG E         EG calibration linked to EG=411.8042 for 198AU decay line    
+249CM2CG (adopted value EG=411.80205 17 (1995HeZZ)).                            
+249CM CG RI        Absolute intensity per 1000 n captures                       
+249CM CG E(A)      Assignment of the G to this nucleus tentative                
+249CM  G 40.111    7  18     7                                                  
+249CM  G 40.146    6  20     7                                                  
+249CM  G 41.554    4  15.0   15                                                 
+249CM  G 57.963    6  17     3                                                  
+249CM  G 58.060    8  15     4                                                  
+249CM  G 59.282    5  43     6                                                  
+249CM  G 59.368    7  25     6                                                  
+249CM  G 65.139    8  11     3                                                  
+249CM  G 66.808    10 15     3                                                  
+249CM  G 66.901    10 10.0   23                                                 
+249CM  G 67.209    11 9.1    25                                                 
+249CM  G 68.179    14 8      3                                                  
+249CM  G 75.736    3  14.4   23                                                 
+249CM  G 75.87     8  8.2    20                                                 
+249CM  G 78.392    5  6.4    17                                                 
+249CM  G 100.395   12 2.9    9                                                  
+249CM  G 102.664   7  38     6                                              A   
+249CM  G 102.783   8  29     4                                                  
+249CM  G 111.113   16 2.4    7                                                  
+249CM  G 114.86    3  7.8    12                                                 
+249CM  G 115.06    5  15.6   23                                                 
+249CM  G 115.31    5  4.5    8                                                  
+249CM  G 116.338   15 2.8    10                                             A   
+249CM  G 116.775   25 3.8    9                                                  
+249CM  G 117.706   7  4.8    8                                                  
+249CM  G 125.061   16 5.3    19                                                 
+249CM  G 126.90    5                                                            
+249CM  G 129.149   20 8      3                                              A   
+249CM  G 129.862   15 11     4                                                  
+249CM  G 133.66    3  14     6                                                  
+249CM  G 137.19    4  6.3    8                                                  
+249CM  G 137.822   14 11.3   24                                                 
+249CM  G 138.360   14 8.7    16                                                 
+249CM  G 146.479   19 7.7    22                                                 
+249CM  G 147.84    3  4.0    19                                             A   
+249CM  G 148.155   18 5.7    13                                                 
+249CM  G 149.738   9  4.6    7                                                  
+249CM  G 150.266   16 9.9    18                                                 
+249CM  G 153.85    3  3.9    14                                                 
+249CM  G 158.54    3  9.9    19                                                 
+249CM  G 158.879   17 5.3    5                                              A   
+249CM  G 161.39    3  6.3    11                                                 
+249CM  G 162.314   14 8.0    9                                                  
+249CM  G 165.823   24 5.7    7                                                  
+249CM  G 167.65    4  4.9    7                                                  
+249CM  G 171.585   14 8.7    11                                                 
+249CM  G 194.33    4  2.2    3                                                  
+249CM  G 198.95    6  2.2    3                                              A   
+249CM  G 214.98    4  3.4    10                                             A   
+249CM  G 216.53    5  2.7    9                                                  
+249CM  G 218.702   23 5.7    11                                                 
+249CM  G 227.38    3  2.4    6                                                  
+249CM  G 229.343   25 2.0    3                                                  
+249CM  G 230.64    5  7.9    22                                             A   
+249CM  G 236.78    5  4.8    13                                                 
+249CM  G 265.72    6  4.6    9                                                  
+249CM  G 267.16    3  13     3                                                  
+249CM  G 269.67    3  12.3   24                                                 
+249CM  G 269.91    3  12.2   21                                                 
+249CM  G 275.388   23 7.3    14                                                 
+249CM  G 280.77    4  9.0    23                                             A   
+249CM  G 307.39    19 3.2    14                                             A   
+249CM  G 314.16    4  6.7    18                                                 
+249CM  G 316.33    5  6.0    14                                                 
+249CM  G 340.01    10 12     3                                                  
+249CM  G 340.369   10 10.4   19                                                 
+249CM  G 343.02    10 6.0    13                                                 
+249CM  G 343.17    7  4.8    16                                                 
+249CM  G 349.56    10 5.2    15                                                 
+249CM  G 349.827   14 6.6    14                                                 
+249CM  G 353.77    6  3.9    11                                                 
+249CM  G 357.68    17 5.6    16                                             A   
+249CM  G 366.69    11 7      3                                                  
+249CM  G 373.89    3  4.8    15                                                 
+249CM  G 400.20    5  11.9   12                                                 
+249CM  G 400.40    6  14     3                                                  
+249CM  G 400.58    4  17     4                                                  
+249CM  G 400.82    4  13     3                                                  
+249CM  G 401.63    16 6.7    6                                                  
+249CM  G 415.07    14 4.4    11                                                 
+249CM  G 418.07    14 3.3    11                                                 
+249CM  G 434.01    6  5.8    6                                              A   
+249CM  G 452.36    11 2.5    11                                                 
+249CM  G 490.56    16 3.3    11                                                 
+249CM  G 497.38    6  6.6    17                                                 
+249CM  G 505.95    3  11     4                                                  
+249CM  G 524.55    5  10.5   25                                                 
+249CM  G 535.55    5  7.7    11                                                 
+249CM  G 539.36    19 9.7    10                                             A   
+249CM  G 548.63    13 5.3    14                                             A   
+249CM  G 550.30    2  11.9   17                                                 
+249CM  G 575.58    7  3.6    8                                                  
+249CM  G 588.92    3  19     4                                                  
+249CM  G 589.84    13 9.6    19                                                 
+249CM  G 602.24    6  8.5    17                                             A   
+249CM  G 621.6     3  12.3   22                                             A   
+249CM  G 630.19    8  8.0    19                                                 
+249CM  G 658.45    6  10     3                                                  
+249CM  G 743.07    5  11.0   22                                                 
+249CM  G 778.44    11 6.3    17                                                 
+249CM  G 786.29    12 28     4                                                  
+249CM  G 787.35    15 6.9    22                                             A   
+249CM  G 819.58    5  17     3                                                  
+249CM  G 830.70    6  46     6                                                  
+249CM  G 831.06    5  50     15                                                 
+249CM  G 846.23    25 59     12                                                 
+249CM  G 861.39    24 9.4    19                                                 
+249CM  G 899.92    9  14     3                                                  
+249CM  G 941.96    10 36     9                                                  
+249CM  G 957.63    21 7.7    19                                                 
+249CM  G 981.68    11 80     17                                                 
+249CM  G 982.13    10 93     18                                                 
+249CM  G 983.06    3  117    22                                                 
+249CM  G 983.92    8  83     14                                                 
+249CM  G 1012.19   12 52     9                                                  
+249CM  G 1013.69   5  88     16                                                 
+249CM  G 1014.87   13 50     8                                                  
+249CM  G 1073.59   19 17     3                                                  
+249CM  G 1135.01   24 28     4                                                  
+249CM  G 1186.71   21 40     7                                                  
+249CM  G 1193.7    3  22     4                                                  
+249CM  G 1225.2    5  30     7                                                  
+249CM  G 1239.8    5  15     4                                                  
+249CM  G 1252.3    3  22     4                                                  
+249CM  G 1279.0    3  28     6                                                  
+249CM  G 1283.46   19 92     15                                                 
+249CM  G 1284.8    3  30     6                                                  
+249CM  G 1313.51   14 32     6                                                  
+249CM  G 1334.56   23 36     7                                                  
+249CM  G 1342.02   17 26     5                                                  
+249CM  G 1365.2    5  27     7                                                  
+249CM  G 1408.3    3  195    28                                                 
+249CM  G 1435.7    5  34     9                                                  
+249CM  G 1480.1    3  12     3                                                  
+249CM  G 1525.7    3  81     14                                                 
+249CM  G 1590.5    12 57     17                                                 
+249CM  G 1622.91   13 161    29                                                 
+249CM  L 0            1/2(+)                                                A   
+249CM  L   26.24   1  3/2(+)                                                A   
+249CM  L   48.20   1  5/2(+)                                                A   
+249CM  L   48.74   2  (7/2+)                                                B   
+249CM  L  110.17   1  (7/2+)                                                A   
+249CM  G 83.922    7  4.1    12                                                 
+249CM  L  208.00   1  (3/2+)                                                C   
+249CM  G  97.799   10  4.4   7                                              A  ?
+249CM  G 159.215   21 9.9    24                                                 
+249CM  G 159.765   16 9.0    18                                                 
+249CM  G 181.778   11 10.3   22                                                 
+249CM  G 208.011   7  15.8   22                                                 
+249CM  L  242.00   2  (5/2+)                                                C   
+249CM  G 193.24    6  5.5    13                                             A  ?
+249CM  G 193.805   20 8.0    12                                                 
+249CM  G 242.01    8  2.8    4                                                  
+249CM  L  288.97   2  (7/2+)                                                C   
+249CM  G 240.253   9  5.9    9                                                  
+249CM  G 240.780   20 9.3    17                                                 
+249CM  L  470.21   1  (3/2-)                                                D   
+249CM  G 422.015   6  36     6                                                  
+249CM  G 444.10    8  2.5    8                                              A  ?
+249CM  G 470.198   9  30     7                                                  
+249CM  L  494.49   1  (1/2-)                                                D   
+249CM  G 468.259   8  21     4                                              &   
+249CM  G 494.484   3  27     6                                                  
+249CM  L  529.58   1  (5/2+)                                                E   
+249CM  G 240.618   15 11.8   20                                                 
+249CM  G 321.9     4  3.7    25                                             A  ?
+249CM  L  546.86   1  (5/2-)                                                D   
+249CM  G 76.647    4  6.3    13                                             &   
+249CM  G 257.74    5  16     5                                              A  ?
+249CM  G 339.23    12 4.1    11                                                 
+249CM  L  578.43   1  (7/2+)                                                E   
+249CM  G 468.259   8  21     4                                              &   
+249CM  L  772.74   3  (3/2-)                                                F   
+249CM  G 225.94    7  4.2    14                                                 
+249CM  G 278.23    7  3.2    10                                                 
+249CM  G 302.59    7  9      3                                                  
+249CM  G 531.7     5  10.0   10                                             A  ?
+249CM  G 724.44    7  22     7                                              A  ?
+249CM  G 772.80    10 12     3                                              A  ?
+249CM  L  818.89   1  (5/2-)                                                F   
+249CM  G 240.451   10 3.0    6                                                  
+249CM  G 272.04    5  2.2    13                                                 
+249CM  G 348.75    4  7.2    19                                                 
+249CM  L  858.91   4  (1/2,3/2)                                                 
+249CM  G 312.120   16 5.3    13                                                 
+249CM  G 832.70    10 24     4                                                  
+249CM  L  917.49   6  (1/2-)                                                G   
+249CM  G 422.94    10 7.4    19                                                 
+249CM  G 447.31    7  4.4    14                                                 
+249CM  G 891.25    21 13     4                                                  
+249CM  L  963.00   21 (3/2-)                                                G   
+249CM  G 914.74    11 14     3                                                  
+249CM  G 963.06    9  8.0    19                                                 
+249CM  L  971.20   10 (5/2-)                                                G   
+249CM  G 441.55    11 2.8    8                                                  
+249CM  G 860.80    13 12     3                                                  
+249CM  L 1047.81   3  (1/2,3/2)                                                 
+249CM  G 76.647    4  6.3    13                                             &   
+249CM  G 84.700    6  6.4    14                                                 
+249CM3 G FL=963.00                                                              
+249CM  G 130.260   12 15     4                                                  
+249CM  G 228.95    3  3.1    5                                              A  ?
+249CM  L 1153.49   8  (1/2,3/2)                                                 
+249CM  G 182.15    4  3.0    3                                              A  ?
+249CM  G 606.73    14 3.0    8                                                  
+249CM  G 683.35    16 3.0    11                                                 
+249CM  G 1127.37   22 22     4                                                  
+249CM  L 1175.94   9  (1/2,3/2)                                                 
+249CM  G 705.65    5  10     3                                                  
+249CM  G 968.23    12 15     4                                                  
+249CM  G 1175.8    3  21     4                                                  
+249CM  L 1269.47   14 (1/2,3/2)                                                 
+249CM  G 1269.50   15 38     8                                                  
+                                                                                
+249CM    248CM(N,G) E=TH:PRIMARY       1982HO07                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM PN                                                                     5  
+249CM C  1982Ho07: G curved-crystal; pair-spectrometer GELI.                    
+249CM2C  96.6% 248CM target, thermal neutron flux (1982Ho07)                    
+249CM C  Earlier reports by same authors: 1978HoZG, 1981HoZW                    
+249CM CL           Configurations and band assignments are from 1982Ho07 and    
+249CM2CL incorporate assignments by 1971Br27 from 248CM(D,P) reaction           
+249CM CL E         From 1982Ho07                                                
+249CM CL J         From adopted levels                                          
+249CM CL BAND(A)   1/2[620]                                                     
+249CM CL BAND(C)   3/2[622]                                                     
+249CM CL BAND(D)   1/2[761]                                                     
+249CM CL BAND(G)   1/2[501]                                                     
+249CM CL E(M)      Existence of level not substantiated by observation of       
+249CM2CL secondary G's either feeding or depopulating level                     
+249CM CG RI        Relative intensities.                                        
+249CM CG E(A)      Assignment of the G to this nucleus tentative                
+249CM  L 0            1/2(+)                                                A   
+249CM  L  208.00   1  (3/2+)                                                C   
+249CM  L  306.8    6                                                        M   
+249CM  L  470.21   1  (3/2-)                                                D   
+249CM  L  494.49   1  (1/2-)                                                D   
+249CM  L  690.5    6                                                        M   
+249CM  L  858.91   4  (1/2,3/2)                                                 
+249CM  L  917.49   6  (1/2-)                                                G   
+249CM  L  963.00   21 (3/2-)                                                G   
+249CM  L 1011.3    6  (1/2,3/2)                                             M   
+249CM  L 1047.81   3  (1/2,3/2)                                                 
+249CM  L 1153.49   8  (1/2,3/2)                                                 
+249CM  L 1175.94   9  (1/2,3/2)                                                 
+249CM  L 1203.6    5  (1/2,3/2)                                             M   
+249CM  L 1263.3    6  (1/2,3/2)                                             M  ?
+249CM  L 1269.47   14 (1/2,3/2)                                                 
+249CM  L 1314.4    6  (1/2,3/2)                                             M   
+249CM  L 4713.5    4  1/2+                                                      
+249CM  G 3399.0    4  10.5   11                                                 
+249CM  G 3444.9    3  73     3                                                  
+249CM  G 3450.1    5  6.7    13                                             A  ?
+249CM  G 3509.7    3  37.9   19                                                 
+249CM  G 3538.3    3  100.0  4                                                  
+249CM  G 3560.6    10 36     5                                                  
+249CM CG           Interference from 27AL(N,G)                                  
+249CM  G 3663.5    3  29.5   18                                                 
+249CM CG           Energy fit in level scheme poor                              
+249CM3 G FL=1047.81                                                             
+249CM  G 3702.1    4  9.2    8                                                 ?
+249CM  G 3750.7    3  62     3                                                  
+249CM  G 3796.1    3  21.2   12                                                 
+249CM  G 3854.5    8  5.5    21                                             A  ?
+249CM  G 4022.9    4  12.9   12                                                 
+249CM CG           Complex line                                                 
+249CM  G 4219.0    3  57.1   24                                                 
+249CM  G 4243.5    3  35.2   16                                                 
+249CM  G 4406.5    4  7.5    7                                                  
+249CM  G 4505.0    3  12.4   8                                                  
+249CM  G 4713.4    4  8.6    7                                                  
+                                                                                
+249CM    248CM(D,P)                    1971BR27                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM C  E(D)=12 MEV, SIGMA at THETA=90 DEG, 140 DEG measured                   
+249CM C  See 1971Br27 for discussion of band assignments and deformation        
+249CM2C  parameters BETA(4),BETA(6).                                            
+249CM C  The 7/2+ bandhead of 7/2[613] band was not seen; it is not expected    
+249CM2C  to be seen in (D,P) reaction (1971Br27)                                
+249CM CL BAND(D)   1/2[620]                                                     
+249CM CL BAND(E)   7/2[613]                                                     
+249CM CL BAND(F)   3/2[622]                                                     
+249CM CL BAND(G)   9/2[615]                                                     
+249CM CL BAND(H)   1/2[750]                                                     
+249CM CL J         From 1971Br27 based on DWBA analysis of cross sections and   
+249CM2CL band signatures                                                        
+249CM  L 0            1/2+                                                  D   
+249CM  L 25        2  3/2+                                                  D   
+249CM  L 48        1  5/2+                                                  D   
+249CM  L 110       1  7/2+ & 9/2+                                           D   
+249CM2 L FLAG=E                                                                 
+249CM  L 146       3  9/2+                                                  D   
+249CM  L 208       1  3/2+                                                  F   
+249CM  L 220       5  (9/2+)                                                G   
+249CM  L 242       1  5/2+                                                  F   
+249CM  L 288       5  7/2+                                                  F   
+249CM  L 300       5  (11/2+)                                               G   
+249CM  L 350       1  9/2+                                                  F   
+249CM  L 469       2  3/2-                                                  H   
+249CM  L 498       3  7/2-                                                  H   
+249CM  L 518       4                                                           ?
+249CM  L 528       3                                                            
+249CM  L 550       3                                                            
+249CM  L 575       3  (11/2-)                                               H   
+249CM  L 634       2                                                            
+249CM  L 688       2                                                            
+249CM  L 870       4                                                            
+249CM  L 915       2                                                            
+249CM  L 1030      7                                                            
+249CM  L 1208      7                                                            
+249CM  L 1353      7                                                            
+249CM  L 1382      7                                                            
+249CM  L 1528      7                                                            
+249CM  L 1550      7                                                            
+249CM  L 1570      7                                                            
+249CM  L 1650      7                                                            
+                                                                                
+249CM    248CM(A,3HE)                  1999AH01                  99NDS    199911
+249CM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM C  E(ALPHA)=98.5 MEV; 3HE spectrum observed at THETA=4.1 DEG, 6.1 DEG,    
+249CM2C  10.2 DEG, 12.2 DEG, 16.2 DEG. Energy calibration with 208PB(A,3HE);    
+249CM3C  effectiveness of populating high J states determined with              
+249CM4C  232TH(A,3HE) reaction. DWBA analysis with ^DWUCK4 code.                
+249CM CL E         Resolution: FWHM=45 KEV                                      
+249CM CL J         From comparison of cross section angular distribution        
+249CM2CL with DWBA calculations.                                                
+249CM CL J(A)      Member of 11/2[725] band                                     
+249CM CL J(B)      Either 17/2 member of 1/2[880] band, or 15/2 member of       
+249CM2CL 13/2[716] band.                                                        
+249CM  L   593        15/2-                                                 A   
+249CM  L   664                                                                  
+249CM  L  1560                                                              B   
+249CM  L  1898                                                              B   
+                                                                                
+249BK    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+249BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249BK PN                                                                     6  
+249BK  Q 124.0     14 6300   SY 4832   5  5525.0 23    1994AU04                 
+249BK CQ           Estimated DSN=70 (1995Au04)                                  
+249BK C                                                                         
+249BK C  Calculations, compilation:                                             
+249BK C  ALPHA decay, deformation parameters: 1996St14, 1996St28                
+249BK C  ALPHA decay, T(ALPHA): 1993Bu09, 1992Bu03                              
+249BK C  Ground state properties: 1997Mo25, 1997Mo29                            
+249BK C  Pion decay: 1988Io05                                                   
+249BK C  Single-particle NILSSON levels: 1994Cw02                               
+249BK C                                                                         
+249BK C  1994Cw02 calculate the following single-particle level sequence:       
+249BK2C  GS 3/2[521], 0.15 MEV 7/2[633], 0.34 MEV 5/2[642], 0.44 MEV 1/2[660],  
+249BK3C  0.63 MEV 3/2[651], 0.82 MEV 5/2[523]                                   
+249BK C                                                                         
+249BK C  Measured relative ^L and ^M X-RAY intensities: 1990Po14                
+249BK  XA249CM B- DECAY                                                         
+249BK  XB253ES A DECAY                                                          
+249BK  XC248CM(A,T),(3HE,D)                                                     
+249BK  XDCOULOMB EXCITATION                                                     
+249BK C  See 1975Er01 for rotational band assignments                           
+249BK CL BAND(E)   7/2[633]                                                     
+249BK2CL A=4.480 KEV 16, B=0.0040 KEV 3, E{-0}=-70.56 25.                       
+249BK CL BAND(D)   3/2[521]                                                     
+249BK2CL A=6.20 KEV 8, B=-0.0023 KEV 43, E{-0}=-14.4 KEV 3                      
+249BK CL BAND(F)   1/2[400]  or maybe 1/2[660]                                  
+249BK2CL A=6.564 KEV 19, a=0.677 8, E{-0}=377.11 KEV 12                         
+249BK CL BAND(G)   5/2[642]                                                     
+249BK2CL A=6.56 KEV 5, B=0.0358 KEV 19, E{-0}=334.5 5                           
+249BK CL BAND(K)   1/2[530]                                                     
+249BK2CL A=4.83 KEV 8, a=-1.77 4, E{-0}=557.1 KEV 3.                            
+249BK3CL Configuration suggested by large negative decoupling                   
+249BK4CL parameter observed in PA and ^Np isotopes                              
+249BK CL BAND(L)   1/2[521]                                                     
+249BK2CL A=6.15 KEV 5 (a=0.0), E{-0}=638.51 11.                                 
+249BK CL BAND(I)   7/2[514]                                                     
+249BK2CL A=7.18 KEV (B=0.0), E{-0}=572 KEV 7.                                   
+249BK CL E         From least-squares fit to EG                                 
+249BK CL T$From 253ES A DECAY, unless otherwise noted                           
+249BK CG           All G data are from 253ES ALPHA decay, unless otherwise      
+249BK2CG noted.                                                                 
+249BK CG RI        Relative photon intensity deexciting level                   
+249BK CG E(A),RI(A),M(B),MR(C)$From 249CM B- decay                              
+249BK  L 0.0          7/2+             330 D     4                          E   
+249BK2 L %A=0.00145 8$ %B-=99.99855 8$ %SF=47E-9 2                              
+249BK3 L MOMM1=2.0 4 (1989RA17,1972BO67)$ MOME2=5.93 11 (1982BE12)              
+249BKX L XREF=ABD                                                               
+249BK CL J         electron paramagnetic resonance (1967Wo01); PI, CONF from    
+249BK2CL favored ALPHA decay from 253ES                                         
+249BK CL T         from 1985Po26. Others: 325 D 7 (1974Gl10), 314 D 8 (1957Ea01)
+249BK CL %A        from ALPHA/B-=1.45E-5 8 (1969Mi08). Other: 2.2E-5 3          
+249BKxCL (1957Ea01)                                                             
+249BK CL %SF       from T(SF)=1.87E+9 Y 9 (1969Mi08). Other: GE 1.4E+9 Y        
+249BK2CL (1957Ea01)                                                             
+249BK CL MOMM1     other: 5.1 7 (1969Wo07) believed to be based on invalid      
+249BK2CL assumptions (1972Bo67), +3.45 10 (from Coul.ex. 1982Be12)              
+249BK CL MOME2     other: 4.7 10 (1969Wo07)                                     
+249BK  L    8.80   10 (3/2-)           0.3 MS                               D   
+249BKX L XREF=ABCD                                                              
+249BK CL J         LOGFT=5.9 from 1/2(+) 249CM limits JPI to 1/2+-, 3/2+-;      
+249BK2CL T1/2 is consistent with M2 transition to GS, DL GE 3 ruled out         
+249BK3CL (BE3W AP 540 (RUL=100), BM3W AP 7000 (RUL=10)).                        
+249BK  G   8.80      100        [M2]                    3.17E6                 S
+249BKB G BM2W AP 0.0161                                                         
+249BK  L 39.64     10(5/2-)                                                 D   
+249BKX L XREF=ABC                                                               
+249BK CL J         M1+E2 G to (3/2-) level; band structure                      
+249BK  G 30.83     2            M1+E2    0.12    2     340    20                
+249BK  L 41.79     2  9/2+             9 PS      2                          E   
+249BKX L XREF=BCD                                                               
+249BK CL J         M1+E2 G to 7/2+ level; band structure                        
+249BK  G 41.79     2  100       M1+E2     0.13   2      126   7                 
+249BKB G BM1W=0.26 6$BE2W=7.E+2 3                                               
+249BK  L 82.62     10(7/2-)                                                 D   
+249BKX L XREF=ABC                                                               
+249BK CL J         M1+E2 G to (5/2-) level, E2 G to (3/2-) level;               
+249BK2CL band structure                                                         
+249BK  G 42.98     2  100       M1+E2     0.10   2      108   5                 
+249BK  G 73.82     2   11       E2                      87.0                    
+249BK  L 93.75     2  11/2+            5 PS      1                          E   
+249BKX L XREF=BD                                                                
+249BK CL J         M1+E2 G to 9/2+ level, E2 G to 7/2+ GS; rotational structure 
+249BK  G 51.96     2  100       M1+E2     0.15   2       65   10                
+249BKB G BM1W=0.44 15$BE2W=1.0E+3 5                                             
+249BK  G 93.75     2   11       E2                       28.3                   
+249BKB G BE2W=2.7E+2 7                                                          
+249BK  L 137.72    10(9/2-)                                                 D   
+249BKX L XREF=BC                                                                
+249BK CL J         M1+E2 G to (7/2-) level, E2 G to (5/2-) level; rotational    
+249BK2CL structure. E=137.6 33 from rotational parameters                       
+249BK  G 55.11     2  100       M1+E2     0.14   3       53   5                 
+249BK  G 98.09     2   39       E2                       22.9                   
+249BK  L 155.83    3  13/2+                                                 E   
+249BKX L XREF=BCD                                                               
+249BK CL J         M1+E2 G to 11/2+ level, (E2) G to 9/2+ level; rotational     
+249BK2CL structure. E=157.4 11 from rotational parameters                       
+249BK  G 62.09     2  100       M1+E2     0.14   5      37    2                 
+249BK  G 114.06    5   33    AP (E2)                    11.4                    
+249BK  L 204.59    11 (11/2-)                                               D   
+249BKX L XREF=BC                                                                
+249BK CL J         E2 G to (7/2-) level; rotational structure, E=204 6 from     
+249BK2CL rotational parameters                                                  
+249BK  G 66.85     4  100                                                       
+249BK  G 121.98    3   69       (E2)                    8.40                    
+249BK  G 162.6        1.4                                                       
+249BK  L 229.27    6 (15/2+)                                                E   
+249BKX L XREF=BD                                                                
+249BK CL J         G's to 13/2+ and 11/2+ levels; rotational structure,         
+249BK2CL E=231.4 16 from rotational parameters                                  
+249BK  G 73.43     5  100                                                       
+249BK  G 135.5     3   30    AP                                                 
+249BK  L 283.17    11(13/2-)                                                D   
+249BKX L XREF=B                                                                 
+249BK CL J         E2 G to (9/2-) level, G to level; rotational structure,      
+249BK2CL E=282 11 from rotational parameters                                    
+249BK  G 78.4      5  100    AP                                                 
+249BK  G 145.44    5  100        E2                     3.96                    
+249BK  L 313       3  (17/2+)                                               E  ?
+249BKX L XREF=B                                                                 
+249BK CL J         rotational structure, E=317.4 24 from rotation parameters    
+249BK  L 372.9       (15/2-)                                                D   
+249BKX L XREF=B                                                                 
+249BK CL J         G to (11/2-) level; rotational structure, E=371 18 from      
+249BK2CL rotational parameters                                                  
+249BK  G  168.3                                                                ?
+249BK  L 377.59    11 (1/2+)                                                F   
+249BKX L XREF=AC                                                                
+249BK CL J         (E1+M2) to (3/2-) level; rotational structure                
+249BK  G 368.76    6   100      (E1+M2)   0.47   5      0.50  8             A   
+249BK2 G FLAG=BC                                                                
+249BK  L 389.18    5  (5/2)+                                                G   
+249BKX L XREF=AB                                                                
+249BK CL J         M1 to 7/2+ GS, G to (3/2-) level; rotational structure       
+249BK  G 306.5          0.10                                                    
+249BK  G 347.2          0.68                                                    
+249BK  G 349.6          0.53                                                    
+249BK  G 380.3          1.4  4                                                  
+249BK  G 389.17    5  100.0  11    M1                   0.824                   
+249BK CG E         weighted average of measurements in 249CM B- decay and       
+249BK2CG 253ES ALPHA decay.                                                     
+249BK  L 410.62    14 (3/2+)                                                F   
+249BKX L XREF=ABC(*413)                                                         
+249BK CL J         G from (1/2-) 569 level; rotational structure                
+249BK  L 421.21    10 (5/2+)                                                F   
+249BKX L XREF=ABC(*413)                                                         
+249BK CL J         G to 7/2+ GS; rotational structure                           
+249BK  G 421.29    13 100                                                   A   
+249BK  L 428.94    5  (7/2)+                                                G   
+249BKX L XREF=B                                                                 
+249BK CL J         M1 G to 9/2+ level, M1+E2 G to 7/2+ GS; rotational           
+249BK2CL structure                                                              
+249BK  G 291.1        0.19                                                      
+249BK  G 335.1        0.82                                                      
+249BK  G 346.3        0.95                                                      
+249BK  G 387.1        100        M1                     0.84                    
+249BK  G 428.94    5   33        M1+E2    0.35   15     0.57  5                 
+249BK  L 474.9     2  (9/2+)                                                G   
+249BKX L XREF=BC                                                                
+249BK CL J         (M1) G's to 7/2+ GS and 11/2+ level                          
+249BK  G 319.1        0.67                                                      
+249BK  G 337.3        0.97                                                      
+249BK  G 381.1        100       (M1)                    0.87                    
+249BK  G  392.1         2.3  18                                                 
+249BK  G 433.1         52       (M1)                    0.616                   
+249BK  G 474.9        6.3       (M1)                    0.479                   
+249BK  L 518.9     7  (7/2+)                                                F   
+249BKX L XREF=B                                                                 
+249BK CL J         G's to 9/2+ and 11/2+ levels; rotational structure,          
+249BK2CL E=528.3 4 from rotational parameters                                   
+249BK  G 425.1        100                                                       
+249BK  G 477.2         50                                                       
+249BK  L 542.0     4 (11/2+)                                                G   
+249BKX L XREF=B                                                                 
+249BK CL J         (M1) G's to 9/2+ and 13/2+. E=523 3 from rotational          
+249BK2CL parameters                                                             
+249BK  G 312.8         0.31  16                                                 
+249BK  G 386.0        100    38 (M1)                    0.84                    
+249BK  G 404.5        0.43                                                      
+249BK  G 448.2        53        (M1+E2)   0.55   15     0.45  5                 
+249BK  G 500.1        13        (M1)                    0.416                   
+249BK  G 541.9         1.8                                                      
+249BK  L  553      6                                                            
+249BKX L XREF=C                                                                 
+249BK  L 558.08    10 (3/2-)                                                K   
+249BKX L XREF=AB                                                                
+249BK CL J         G's to (1/2+) and (7/2-) levels; rotational structure;       
+249BK2CL low ^K value, possibly member of a K=1/2 band from (A,T),(3HE,D)       
+249BK  G 136.90    6  44     4                                              A   
+249BK  G 168.83    12 2.5    2                                              A   
+249BK  G 180.52    6  23     2                                              A   
+249BK  G 475.44    19 8.2    14                                             A   
+249BK  G 518.48    6  100    7                                              A   
+249BK  G 549.36    7  34     6                                              A   
+249BK  L 569.24    11 (1/2-)                                                K   
+249BKX L XREF=AB                                                                
+249BK CL J         (M1+E2) G to (3/2-) level, G to (1/2+) level; rotational     
+249BK2CL structure                                                              
+249BK  G 158.62    9  0.35   5                                              A   
+249BK  G 191.59    7  1.19   11                                             A   
+249BK  G 529.50    13 0.83   9                                              A   
+249BK  G 560.47    4  100    7  (M1+E2)   0.75   20     0.21  3             A   
+249BK2 G FLAG=BC                                                                
+249BK  L  570      3                                                            
+249BKX L XREF=C                                                                 
+249BK  L 597.6     6 (13/2+)                                                G   
+249BKX L XREF=BC                                                                
+249BK CL J         (M1) G to 13/2+ level; possible rotational structure,        
+249BK2CL E=569 5 from rotational parameters.                                    
+249BK  G 368.4        100                                                       
+249BK  G 441.7         24       (M1)                    0.584                   
+249BK  G 503.8          5.7                                                     
+249BK  L 606.6     6  (7/2-)                                                K   
+249BKX L XREF=B                                                                 
+249BK CL J         G's to (5/2-), (7/2-) and (9/2-) levels; rotational          
+249BK2CL structure, E=598.7 11 from rotational parameters                       
+249BK  G 468.8        100                                                       
+249BK  G 524.0        66                                                        
+249BK  G 567.0        59                                                        
+249BK  L 625.0     8  (5/2-)                                                K   
+249BKX L XREF=B                                                                 
+249BK CL J         G's to (5/2-) and (3/2-) levels; rotational structure        
+249BK  G 585.2        100                                                       
+249BK  G 616.3        11                                                        
+249BK  L  625      1                                                            
+249BKX L XREF=C                                                                 
+249BK  L 643.12    10 (1/2-)                                                L   
+249BKX L XREF=AC(650)                                                           
+249BK CL J         (M1+E2) G to (3/2-) level; LOGFT=5.84 (LOGF1UT=5.5) from     
+249BK2CL 1/2(+) rules out 5/2-; rotational structure                            
+249BK  G 85.19     7  0.36   3                                              A   
+249BK  G 603.35    11 0.43   6                                              A   
+249BK  G 634.31    2  100    7  (M1+E2)   0.65   4      0.166 5             A   
+249BK2 G FLAG=BC                                                                
+249BK  L 661.56    11 (3/2-)                                                L   
+249BKX L XREF=AC(650)                                                           
+249BK CL J         (M1+E2) G's to (5/2-) and (3/2-) levels; LOGFT=6.45          
+249BK2CL (LOGF1UT=6.0) from 1/2(+) rules out 5/2-                               
+249BK  G 621.86    6  100    7  (M1+E2)                  0.14 10            A   
+249BK2 G FLAG=B                                                                 
+249BK  G 652.80    6  79     6  (M1+E2)   1.0    5       0.12 5             A   
+249BK2 G FLAG=BC                                                                
+249BK  L 682       6                                                            
+249BKX L XREF=C                                                                 
+249BK  L 700       3  (11/2-)                                               K   
+249BKX L XREF=B                                                                 
+249BK CL J         rotational structure, E=678.5 23 from rotational             
+249BK2CL parameters                                                             
+249BK  L 709       4                                                            
+249BKX L XREF=BC                                                                
+249BK  L  719      4                                                            
+249BKX L XREF=C                                                                 
+249BK  L  734      10                                                          ?
+249BKX L XREF=B                                                                 
+249BK  L 750       1  (9/2-)                                                I   
+249BKX L XREF=C                                                                 
+249BK CL J         from (A,T) (3HE,D) 1975Er01                                  
+249BK  L 769       5                                                            
+249BKX L XREF=C                                                                 
+249BK  L  794      5                                                            
+249BKX L XREF=C                                                                 
+249BK  L 829       3 (11/2-)                                                I   
+249BKX L XREF=C                                                                 
+249BK CL J         from (A,T) (3HE,D) 1975Er01                                  
+249BK  L  840      3                                                            
+249BKX L XREF=C                                                                 
+249BK  L  909      5                                                            
+249BKX L XREF=C                                                                 
+249BK  L 932.3                                                                  
+249BKX L XREF=BC                                                                
+249BK  G 932.3                                                                 ?
+249BK  L  947      10                                                           
+249BKX L XREF=C                                                                 
+249BK  L  986      8                                                            
+249BKX L XREF=C                                                                 
+249BK  L 1134      8                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1158     6                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1186     8                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1229     2                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1311     5                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1347     7                                                            
+249BKX L XREF=C                                                                 
+249BK  L  1390     6                                                            
+249BKX L XREF=C                                                                 
+                                                                                
+249BK    249CM B- DECAY                1975HOZA                  99NDS    199911
+249BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CM  P 0            1/2(+)           64.15 M   3               901      5     
+249BK  N 0.1          0.1      1         1.0                                    
+249BK PN                                                                     3  
+249BK CN NR        from 1975HoZA, based on G/B measurements                     
+249BK C  1975HoZA: measured G, CE (Ge(Li), Si(Li))                              
+249BK C  Other: 1982Ho07, 1958Ea06, 1956Jo09                                    
+249BK C  The decay scheme given is from 1975HoZA.                               
+249BK CL E         Rounded-off values from adopted levels                       
+249BK CL J         From adopted levels                                          
+249BK CB           Existence of two B- branches deduced by 1958Ea06 from        
+249BK2CB absorption measurement                                                 
+249BK CB IB        Deduced from intensity balance in decay scheme.              
+249BK CG           I(XK)=5.66 25 (1975HoZA); calculated from level scheme       
+249BK2CG I(XK)=5.3 4.                                                           
+249BK CG E,RI,M    From 1975HoZA, unless otherwise noted                        
+249BK CG E(A)      Weighted average of measurements of 1975HoZA and 1982Ho07    
+249BK2CG (measurements of 1975HoZA quoted in 1982Ho07)                          
+249BK  L 0            7/2+                                                      
+249BK  L 8.8         (3/2-)                                                     
+249BK  B              96.5   5              5.90 1                              
+249BKS B EAV=278.9 18                                                           
+249BK CB E         860 100 (1958Ea06)                                           
+249BK  G 8.8                      [M2]                  3.17E6   1000          S
+249BKS G                             MC=2.38E+6                                 
+249BK CG TI        from intensity balance at 8.8-KEV level                      
+249BK  L 39.6        (5/2-)                                                     
+249BK  G 30.7                                                                  S
+249BK  L 82.6        (7/2-)                                                     
+249BK  G 43.0                                                                  S
+249BK  G 73.8                                                                  S
+249BK  L 377.6       (1/2+)                                                     
+249BK  B              0.46   5             7.44   5                             
+249BKS B EAV=152.9 17                                                           
+249BK  G 368.76    6  3.5    2  (E1+M2)   0.47   5      0.50  8                 
+249BK3 G KC= 0.35 6$LC=  0.109 19$MC=  0.028  5$NC+= 0.0109 19                  
+249BK CG M         EKC=0.36 5. Theory: KC(E1+M2)=0.35 6. However,               
+249BK2CG KC(M1+E2,MR=1.2 2)=0.34 7                                              
+249BK  L 389.2       (5/2)+                                                     
+249BK  G 389.03    13 0.063  8  M1                      0.825                   
+249BKS G KC=0.646$ LC=0.133$ MC=0.0328$  NC+=0.0124                             
+249BK CG M         from 253ES A DECAY                                           
+249BK  L 410.6       (3/2+)                                                    ?
+249BK  L 421.2       (5/2+)                                                     
+249BK  G 43.7                   [E2]                    1070     0.3      AP   S
+249BK CG TI        from intensity balance at 421.2 level                        
+249BK  G 421.29    13 0.092  10 [M1+E2]                 0.4   3                 
+249BKS G KC=0.28 24$ LC= 0.07 4$ MC=0.018 8$ NC+=0.007 3                        
+249BK  L 558.1       (3/2-)                                                     
+249BK  B              0.15   LT             7.3  GT                             
+249BKS B EAV=95.8 16                                                            
+249BK  G 136.90    6  0.39   3 [E1]                     0.262                   
+249BKS G KC=0.197 $LC=0.0490$  MC=0.0121$  NC+=0.00445                          
+249BK  G 168.83    12 0.022  2 [E1]                     0.162                   
+249BKS G KC=0.123  $LC=0.0290$  MC=0.00713$  NC+= 0.00263                       
+249BK  G 180.52    6  0.20   2 [E1]                     0.139                   
+249BKS G KC=0.107  $LC=0.0246$  MC=0.00604$  NC+=0.00222                        
+249BK  G 475.44    19 0.072  12 [E2]                    0.0722                  
+249BKS G KC= 0.0381   $LC=0.0248    $MC=0.00669   $NC+=0.00260                  
+249BK  G 518.48    6  0.88   6  [M1,E2]                 0.22  16                
+249BKS G KC=0.16 13$ LC=0.040 21                                                
+249BK  G 549.36    7  0.30   5  [M1,E2]                 0.19  14                
+249BKS G KC= 0.14 11$ LC=0.034 18                                               
+249BK  L 569.2       (1/2-)                                                     
+249BK  B              1.04   8             6.45   4                             
+249BKS B EAV=92.5 16                                                            
+249BK  G 158.62    9  0.029  4 [E1]                     0.187                   
+249BKS G KC=0.142 $ LC=0.0339$ MC=0.00833$  NC+=0.00307                         
+249BK  G 191.59    7  0.100  9 [E1]                     0.122                   
+249BKS G KC=0.0934 $LC=0.0212$  MC=0.00521$  NC+=0.00192                        
+249BK  G 529.50    13 0.070  8 [E2]                     0.0550                  
+249BKS G KC= 0.0317   $LC=0.0175                                                
+249BK  G 560.47    4  8.4    6 (M1+E2)    0.75   20     0.21  3             A   
+249BK3 G KC=  0.16 3$LC=  0.037  5                                              
+249BK CG M         EKC=0.17 3. Theory: KC=0.16 3                                
+249BK  L 643.1       (1/2-)                                                     
+249BK  B              1.9    2             5.84   6                             
+249BKS B EAV=70.4 15                                                            
+249BK  G 85.19     7  0.054  5 [M1,E2]                  29    16                
+249BKS G LC=21 11$  MC=5.7 33$  NC+=2.2 13                                      
+249BK  G 603.35    11 0.064  9 [E2]                     0.0410                  
+249BKS G KC= 0.0254   $LC=0.0118                                                
+249BK  G 634.31    2  15.0   10 (M1+E2)   0.65   4      0.166 5             A   
+249BK3 G KC= 0.128 4$  LC=  0.0279 7                                            
+249BK CG M         EKC=0.130 15. Theory: KC=0.128 4                             
+249BK  L 661.6       (3/2-)                                                     
+249BK  B              0.37   3             6.45   5                             
+249BKS B EAV=65.0 15                                                            
+249BK  G 621.86    6  1.82   13 (M1+E2)                 0.14  10            A   
+249BK3 G KC=0.10 8$  LC=0.024 13                                                
+249BK CG M         EKC=0.12 7. Theory: KC=0.10 8                                
+249BK  G 652.80    6  1.43   10 (M1+E2)   1.0    5      0.12  5                 
+249BK3 G KC= 0.09 4 $LC=  0.021 7                                               
+249BK CG M         EKC=0.09 4. Theory: KC=0.09 4                                
+                                                                                
+249BK    253ES A DECAY                 1975AH01,1971HOZQ         99NDS    199911
+249BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253ES  P 0           7/2+              20.47 D   3              6739.16   5     
+249BK  N  1.0E-5      1.0E-5     1.0                                            
+249BK CN NR,NT     1971HoZQ states that IG are per 1E+7 ALPHA.                  
+249BK PN                                                                    C3  
+249BK2PN IA PER 100 A DECAYS OF PARENT                                          
+249BK C  Others: 1991Po17, 1974SoZN, 1972Bb24, 1971Ba49, 1960As06, 1960As08,    
+249BKxC  1956Jo09                                                               
+249BK C  ALPHA(THETA) studied by 1974SoZN                                       
+249BK C  Measured relative ^L and ^M X-RAY intensities: 1990Po14                
+249BK CL           The level scheme shown is from 1975Ah01 (ALPHA measurements) 
+249BK2CL and from 1971HoZQ (G studies). It is a refinement of earlier level     
+249BK3CL schemes by 1960As06, 1960As08, 1963Le17, 1965Ho13. Although the level  
+249BK4CL energies obtained from ALPHA and GAMMA studies are in agreement,       
+249BK5CL the intensity balance between the ALPHA and GAMMA measurements is      
+249BK6CL not good at a number of levels. No attempt has been made to improve    
+249BK7CL the agreement by adding unobserved transitions (except for the 8.8G    
+249BK8CL from the first excited level).                                         
+249BK CL E         From adopted levels, least squares fit to EG; or from EA     
+249BK2CL if no G's have been observed                                           
+249BK CL J         From adopted levels                                          
+249BK CL BAND(A)   7/3+[633]                                                    
+249BK CL BAND(B)   3/2-[521]                                                    
+249BK CL BAND(C)   5/2+[642]                                                    
+249BK CL T(D)      From RDM in ALPHA(CE) experiment (1965Ho15)                  
+249BK CA           Looked for ALPHA groups at 6460-, 6415-, 6367- and 6304-KEV  
+249BK2CA - established upper limit 1.0E-4% (1975Ah01). For other possible       
+249BK3CA weak low energy ALPHA groups, see 1972Bb24, 1963Le17.                  
+249BK CA           For comparison of measured IA to theoretical intensities     
+249BK2CA to the rotational bands, see 1975Ah01.                                 
+249BK CA E,IA      From 1975Ah01, unless otherwise noted.                       
+249BK CA HF        R0(249BK)=1.4950 10                                          
+249BK CA E(A),IA(A)$From 1972Bb24                                               
+249BK cG           All ce data are from M. D. Holtz,                            
+249BK2cG J. M. Hollander, R. L. Graham, T. Novakov (1965), priv. comm. to       
+249BK3CG "Table of Isotopes" (1967Le24,1978LeZA), unless otherwise noted        
+249BK CG E         From 1971HoZQ, unless otherwise noted                        
+249BK CG RI        From 1971HoZQ, unless otherwise noted. The RI below 200 KEV  
+249BK2CG may be unreliable because of absorption in the source and its          
+249BK3CG container.                                                             
+249BK CG M,MR      From 1971HoZQ; deduced from CE data reported by 1965Ho13 and 
+249BK2CG RI of 1971HoZQ.                                                        
+249BK CG E(D)      The existence of this G in 249BK is in doubt                 
+249BK CG E(G)      From CE measurements of 1965Ho13                             
+249BK CG E(H)      GAMMA observed but unplaced by 1971HoZQ                      
+249BK2CG placed in level scheme by evaluator                                    
+249BK CG E(I)      GAMMA observed but unplaced by 1971HoZQ; GAMMA placed from   
+249BK2CG this level on the basis of 249CM B- decay.                             
+249BK CG M(J),MR(J)$From adopted gammas                                         
+249BK CG RI(F)     The specific activity measurements are not in agreement with 
+249BK2CG the values deduced from CE measurements. The value obtained from       
+249BK3CG the CE data gives an intensity balance at the 39.6 level, and          
+249BK4CG improves the intensity imbalance at the 41.7 level.                    
+249BK CG RI(E)     RI(73.43G+73.82G)=83 (1971HoZQ)                              
+249BK CG RI(A)     Absolute RI(386G+387G+389G)=0.046 % 5 (spec. act. 1991Po17); 
+249BK2CG 0.046 from RI measurements of 1971HoZQ.                                
+249BK  G   74.7        52                                                   D   
+249BK  G   84.6        17                                                   D   
+249BK  G  189.9         0.60                                                D   
+249BK  G 283.4        0.69                                                      
+249BK  G  312.7         0.4                                                 D   
+249BK  G  456.7         1.7                                                 D   
+249BK  G  487.7         0.2                                                 D   
+249BK  G  494.2         0.7                                                 D   
+249BK  G 514.4        0.7                                                       
+249BK  G  621.5         0.17                                                D   
+249BK  G  653.0         0.2                                                 D   
+249BK  G 663.8        0.35                                                      
+249BK  G  669.4         0.49                                                D   
+249BK  G  761.9         0.42                                                D   
+249BK  G  768.2         2.9                                                     
+249BK  G 900.2        0.83                                                      
+249BK  G 946.3        0.76                                                      
+249BK  G 1040.4       0.28                                                      
+249BK  G 1075.0       0.52                                                      
+249BK  G 1106.4       0.14                                                      
+249BK  G  1266.5        1.6                                                 D   
+249BK  L 0            7/2+                                                  A   
+249BK  A 6632.51   5  89.9   16  1.76  4                                        
+249BK CA E         recommended value from 1991Ry01, based on adjusted           
+249BK2CA measurements of 1972Bb24, 1971Gr05, 1960As06                           
+249BK CA IA        recommended value from 1991Ry01, based on measurements       
+249BK2CA by 1975Ah01, 1972Bb24, 1960As06                                        
+249BK  L 8.80      10 (3/2-)           0.3 MS                               B   
+249BK CL T         from (ALPHA)(CE)(T) (1960As06)                               
+249BK  A 6624      2  0.8       180    AP                                   A   
+249BK  G    8.80                [M2]                    3.17E6                 S
+249BK CG E         deduced from E(level)                                        
+249BK  L 39.64     10 (5/2-)                                                B   
+249BK  A 6593      2  0.7       150    AP                                   A   
+249BK CA           IA(6593)+IA(6590.5)=7.3 1 (1975Ah01)                         
+249BK  G   30.83   2  320       M1+E2    0.12    2     340    20            F   
+249BK2 G FLAG=G                                                                 
+249BK CG RI        from ICE(M1)=1.34E+4 and M1C=42.0.                           
+249BK2CG RI=5.6E-4 % 6 (specific activity, 1991Po17)                            
+249BK CG M,MR      M1:M2:M3=100:32:15, N1:N2:N3=23:7:5, M/N=4.2.                
+249BK2CG Theory: M1:M2:M3=100: 34 7: 19 6                                       
+249BK  L 41.79     2  9/2+             9 PS      2                          A   
+249BK2 L FLAG=D                                                                 
+249BK  A 6590.5    14 6.6    1   15.6  3                                        
+249BK CA E         recommended value from 1991Ry01, based on adjusted           
+249BK2CA measurements of 1975Ah01, 1972Bb24, 1960As06                           
+249BK CA IA        recommended value from 1991Ry01, based on measurements       
+249BK2CA of 1975Ah01, 1972Bb24, 1960As06                                        
+249BK  G 41.79     2            M1+E2     0.13   2      126   7  3.70E+5    F   
+249BK2 G FLAG=G                                                                 
+249BKS G              LC=95 5$  MC=23.9 14                                      
+249BK CG TI        from SUMOF (ICE)                                             
+249BK CG           RI=2850 from ICE(L1)=1.99E+5 and L1C=69.9 3.                 
+249BK2CG RI=4.4E-3 % 4 (specific ACTIVITY, 1991Po17), RI=480 (1971HoZQ).        
+249BK CG M,MR      L1:L2:L3=100:28.9:12.0, M1:M2:M3:M4=23.5:7.1:3.5:0.08        
+249BK2CG L/M=4.12. Theory: L1:L2:L3=100: 25 4: 11 3, L/M=3.96 2                 
+249BK  L 82.62     10 (7/2-)                                                B   
+249BK  A 6552      2  0.71   2   95    3                                        
+249BK  G 42.98     2  400       M1+E2     0.10   2      108   5                 
+249BK2 G FLAG=G                                                                 
+249BKS G              LC=81 3$  MC=20.3 9                                       
+249BK CG RI        from ICE(L1)=2.56E+4 and L1C=64.7. RI=80 (1971HoZQ)          
+249BK CG M         L1:L2:L3=100:27.4: 7.1, M1:M3=25.6: 2.5, L/M=4.6.            
+249BK2CG Theory: L1:L2:L3=100: 19 5: 6.1 6, M1:M3=24.4: 1.8 7, L/M=4.0          
+249BK  G   73.82   2  45        E2                      87.0                E   
+249BK2 G FLAG=G                                                                 
+249BKS G              LC=   62.3  $MC=  17.7$  NC+=   6.93                      
+249BK CG RI        from ICE(L2)=1610 and L2C=35.8                               
+249BK CG M         L2:L3:M2:M3=100:63:30:24. Theory:                            
+249BK2CG L2:L3:M2:M3=100: 69.5: 27.3: 20.1                                      
+249BK  L 93.75     2  11/2+            5 PS      1                          A   
+249BK2 L FLAG=D                                                                 
+249BK  A 6540      2  0.85   2   70    2                                        
+249BK  G   51.96   2            M1+E2     0.15   2       65   10 4.15E+4    G   
+249BKS G              LC=   48.6  $MC=  12.21  $NC+=   4.70                     
+249BK CG TI        from |S(ICE)                                                 
+249BK CG           RI=650 from ICE(L1)=2.38E+4 and L1C=36.7;                    
+249BK2CG RI=480 (1971HoZQ)                                                      
+249BK CG M         L1/L2=4.35 3, L1/L3=11.33 15, L2/L3=2.60 4 (1964No08);       
+249BK2CG L1:L2:L3=100: 23.1: 9.1, M1:M2:M3=22.1: 7.1: 2.3, L/M=4.2.             
+249BK2CG Theory: L1:L2:L3=100: 23 3: 9.1 24,                                    
+249BK3CG M1:M2:M3=22.1: 5.8 8: 2.4 3                                            
+249BK  G   93.75   2  69        E2                       28.3               G   
+249BKS G              LC=  20.3$  MC=5.76  $NC+=  2.27                          
+249BK CG RI        RI=59 from ICE(L2)=710 and L2C=12.1.                         
+249BK CG M         L2:L3:M2:M3=100: 63: 27: 21. Theory:                         
+249BK2CG L2:L3:M2:M3=100: 63.2: 27.3: 18.3                                      
+249BK  L 137.72    10 (9/2-)                                                B   
+249BK  A 6498      2  0.26   1   145   6                                        
+249BK  G 55.11     2   250      M1+E2     0.14   3       53   5             G   
+249BKS G              LC=39.6 19 $ MC=9.9 6$  NC+=3.80 22                       
+249BK CG RI        from ICE(L1)=7.60E+3 and L1C=30.9. RI=191 (1971HoZQ)         
+249BK CG M         L1:L2:M1:M2=100: 22: 24: 6.4. Theory:                        
+249BK2CG L1:L2:M1:M2=100: 21 4: 24.3: 5.7 12                                    
+249BK  G 98.09     2  97        E2                       22.9               G   
+249BKS G              LC=  16.4$  MC=   4.66  $NC+=  1.84                       
+249BK CG RI        RI=89 from ICE(L2)=870 and L2C=9.80                          
+249BK CG M         L2:L3:M2:M3=100: 60: 30: 18. Theory:                         
+249BK2CG L2:L3:M2:M3=100: 62.0: 27.3: 18.0                                      
+249BK  L 155.83    3  13/2+                                                 A   
+249BK  A 6480      2  0.085  3  365    13                                       
+249BK  G 62.09     2  170    AP M1+E2     0.14   5      37    2             G   
+249BKS G LC=27.2 18$ MC=6.8 5$  NC+=2.60 21                                     
+249BK CG RI        from ICE(L2)=713 and L2C=4.3 12; RI=104 (1971HoZQ)           
+249BK CG M         L2:M1:M2:M3=100: 82: 24: 7. Theory:                          
+249BK2CG L2:M1:M2:M3=100 28: 124 2: 27 8: 8 6                                   
+249BK  G 114.06    5  56     AP (E2)                    11.4                G   
+249BKS G              LC=   8.18  $MC=  2.32$  NC+=  0.916                      
+249BK CG RI        RI=25 from ICE(L2)=124 and L2C=4.96                          
+249BK CG M         L2/L3=1.6. Theory: L2/L3=1.71                                
+249BK  L 204.59    11 (11/2-)                                               B   
+249BK  A 6432      2  0.061  3   301   15                                       
+249BK  G   66.85   4  97        [M1,E2]                 83    56            G   
+249BKS G LC=60 40$  MC=17 12$  NC+=7 5                                          
+249BK CG RI        from 1971HoZQ. RI=230 from from ICE(L1)=2.3E+3 and L1C=10 8. 
+249BK CG M         L1/M1=3.2. Theory: L1/M1(M1)=4.1, L1/M1(E2)=3.1              
+249BK  G 121.98    3  67        (E2)                      8.40              G   
+249BKS G              LC=   6.02  $MC=  1.71$ NC+=  0.672                       
+249BK CG RI        RI=72 from ICE(L2)=264 and L2C=3.68                          
+249BK CG M         L2/L3=1.3. Theory: L2/L3(E2)=1.77, L2/L3(M1)=31.2            
+249BK  G 162.6        1.4         [E1]                  0.176                   
+249BKS G KC= 0.13$ LC= 0.0318  $MC=0.00783  $NC+=0.00288                        
+249BK  L 229.27    6 (15/2+)                                                A   
+249BK  A 6408      2  0.013  1  1.08E3 8                                        
+249BK  G   73.43   5   53    40   [M1,E2]               55    34            E   
+249BK2 G FLAG=G                                                                 
+249BKS G              LC=40 25$ MC=11 7$ NC+=4 3                                
+249BK CG RI        from ICE(L1)=422 and L1C=8 6.                                
+249BK CG M         L1/M1=4. Theory L1/M1(M1)=4.1, L1/M1(E2)=3.1                 
+249BK  G  135.5    3  15          [E2]                  5.35                G   
+249BKS G KC= 0.139$ LC=   3.74  $MC=  1.06$ NC+=  0.416                         
+249BK CG           RI=17 from ICE(L2)=40 and L2C=2.31                           
+249BK  L 283.17    11 (13/2-)                                               B   
+249BK  A 6354      2  0.0082 4  950    50                                       
+249BK  G 78.4      5  28        [M1,E2]                 41    24                
+249BKS G              LC=30 17$ MC=8 5$ NC+=3.2 20                              
+249BK  G  145.44   5  28        E2                      3.96                    
+249BKS G KC= 0.159$ LC=   2.72  $MC=  0.771  $NC+=  0.302                       
+249BK CG RI        RI=24 from ICE(L2)=40 and L2C=1.70                           
+249BK CG M         L2/L3=1.2. Theory: L2/L3(E2)=1.93, L2/L3(M1)=32.2            
+249BK  L 313       3  (17/2+)                                               A  ?
+249BK  A 6325      3  4.0E-4 10 1.4E4  4                                       ?
+249BK  L 372.9       (15/2-)                                                B   
+249BK  A 6266      2  8.0E-4 8  3.6E3  4                                        
+249BK  G 168.3        5.2    AP   [E2]                  2.15                   ?
+249BKS G KC= 0.167$  LC=  1.43$ MC=  0.403  $NC+= 0.158                         
+249BK  L 389.18    5 (5/2)+                                                 C   
+249BK  A 6250      2  0.045  2   53    3                                        
+249BK  G 306.5        2.7         [E1]                  0.0430                  
+249BKS G KC=0.0337$ LC=0.00701$ MC=0.00171$  NC+=0.00063                        
+249BK  G 347.2        18.0        [E2]                  0.168                   
+249BKS G KC= 0.0648  $LC= 0.0745  $MC=0.0205$  NC+=0.00804                      
+249BK  G 349.6        14.0        [E1]                  0.0327                  
+249BKS G KC= 0.0257  $LC=0.00523  $MC=0.00127  $NC+=0.00047                     
+249BK  G 380.3        38     12   [E1]                  0.0275                  
+249BKS G KC=0.0217$ LC=0.00436  $MC=0.00106  $NC+=0.00039                       
+249BK  G 389.18    4  2640   30 M1                      0.824               A   
+249BK2 G FLAG=G                                                                 
+249BKS G KC=  0.646  $LC= 0.133$  MC= 0.0327  $NC+=0.0124                       
+249BK CG M         K:L1:L2:L3=500:100:10:AP 0.5. Theory:                        
+249BK2CG L1:L2:L3=100: 14.2: 0.365, K/L=4.85                                    
+249BK  L 410.62    14 (3/2+)                                                   ?
+249BK  A 6230      3  1.2E-4 4  1.6E4  5                                       ?
+249BK  L 421.21    10 (5/2+)                                                    
+249BK  A 6217      3  1.5E-3 AP 1100   AP                                       
+249BK  G 421.3        10.6      [M1,E2]                 0.4   3                 
+249BKS G KC=0.28 24$ LC= 0.07 4$ MC= 0.018 8$ NC+=0.007 3                       
+249BK  L 428.94    5 (7/2)+                                                 C   
+249BK  A 6211      2  0.039  2    39   3                                        
+249BK  G 291.1        3.5         [E1]                  0.0480                  
+249BKS G KC= 0.0375  $LC=0.00788  $MC=0.00192  $NC+=0.00071                     
+249BK  G 335.1        14.9        [E2]                  0.186                   
+249BKS G KC= 0.0688$  LC= 0.0851  $MC=0.0234$ NC+=0.0092                        
+249BK  G 346.3        17.2        [E1]                  0.0333                  
+249BKS G KC= 0.0262  $LC=0.00534  $MC=0.00130  $NC+=0.00048                     
+249BK  G 387.1        1.81E+3     M1                    0.84                A   
+249BKS G KC=  0.655  $LC= 0.135$ MC= 0.0332  $NC+=0.0126                        
+249BK CG M         EKC=0.65 8 (1971HoZQ); K/L=4.5, L1/L2=10.                    
+249BK2CG Theory: KC=0.655, K/L=4.85, L1/L2=7.17                                 
+249BK  G 428.94    5  604       M1+E2     0.35   15     0.57  5             G   
+249BKS G KC=0.45 4$ LC=0.095 6$  MC= 0.0234 15$ NC+=0.0089 6                    
+249BK CG M,MR      from EKC=0.45 3 (1971HoZQ),                                  
+249BK2CG K/L12=4.2, L1/L2=10. Theory: KC=0.45 4, K/L12=4.76 11, L1/L2=6.1 8     
+249BK  L 474.9     2 (9/2+)                                                 C   
+249BK  A 6166      2  0.015  1    60   4                                        
+249BK  G 319.1        3.7         [E2]                  0.216                   
+249BKS G KC= 0.0745  $LC= 0.102$  MC= 0.0283  $NC+=0.0111                       
+249BK  G 337.3        5.4         [E1]                  0.0352                  
+249BKS G KC=  0.0276$  LC= 0.00566$  MC= 0.00138$ NC+=0.00051                   
+249BK  G 381.1        555       (M1)                    0.87                    
+249BKS G KC=  0.684  $LC= 0.141$  MC= 0.0347  $NC+=0.0131                       
+249BK CG M         EKC=0.66 6 (1971HoZQ). Theory: KC=0.684                      
+249BK  G 392.1        13     10   [E1]                  0.0258                 ?
+249BKS G KC=0.0204$ LC=0.00408$  MC=0.00099$ NC+=0.00037                        
+249BK  G 433.1        289         (M1)                  0.616                   
+249BKS G KC=  0.482  $LC= 0.099$  MC=0.0244$  NC+=0.0093                        
+249BK CG M         from EKC=0.49 3 (1971HoZQ). Theory: KC=0.482                 
+249BK  G 474.9        34.9      (M1)                    0.479                   
+249BKS G KC=0.376$ LC= 0.0774$ MC=0.0190$ NC+=0.00721                           
+249BK CG M         from EKC=0.34 4 (1971HoZQ). Theory: KC(M1)=0.376,            
+249BK2CG KC(E2)=0.0382                                                          
+249BK  L 518.9     7  (7/2+)                                                    
+249BK  A 6122      2  7.8E-4 8   700   70                                       
+249BK  G 425.1        24.2        [E2]                  0.096               H   
+249BKS G KC=0.0461$ LC=0.0361$ MC=0.0098$ NC+=0.00383                           
+249BK  G 477.2        12        [M1,E2]                 0.27  20            H   
+249BKS G KC=0.20 17$ LC=0.05 3$ MC=0.013 6$ NC+=0.0048 23                       
+249BK  L 542.0     4 (11/2+)                                                C   
+249BK  A 6100      2  0.0034 2   122   8                                        
+249BK  G 312.8         0.4   2    [E2]                  0.230                   
+249BKS G KC=0.0770$ LC=0.110$ MC=0.0305$ NC+=0.0120                             
+249BK  G 386.0        130    50 (M1)                    0.84                A   
+249BKS G KC=  0.660  $LC= 0.136$ MC= 0.0335  $NC+=0.0127                        
+249BK CG M         from EKC=0.59 20 (1971HoZQ). Theory: KC(M1)=0.660,           
+249BK2CG KC(E2)=0.0543                                                          
+249BK  G 404.5        0.56      [E1]                    0.0243                  
+249BKS G KC=0.0192$ LC=0.00382$ MC=0.00093$ NC+=0.00034                         
+249BK  G 448.2        69.5      (M1+E2)   0.55   15     0.45  5                 
+249BKS G KC=   0.35 4$LC=  0.077 6$MC= 0.0190 14$ NC+= 0.0072 5                 
+249BK CG M,MR      from EKC=0.35 4 (1971HoZQ). Theory: KC(M1)=0.440,            
+249BK2CG KC(E2)=0.0421                                                          
+249BK  G 500.1        16.8      (M1)                    0.416                   
+249BKS G KC=  0.327  $LC= 0.0673                                                
+249BK CG M         from EKC=0.30 10 (1971HoZQ); theory: KC(M1)=0.327,           
+249BK2CG KC(E2)=0.0350                                                          
+249BK  G 541.9        2.4         [E2]                  0.0522                  
+249BKS G KC=0.0305$ LC=0.0163                                                   
+249BK  L 558.08    10 (3/2-)                                                    
+249BK  A 6084      3  2.5E-4 5   1.4E3 3                                        
+249BK  G  180.2         1.4     [E1]                   0.139                I   
+249BKS G KC=0.107$ LC=0.0246$ MC=0.00604$ NC+=0.00222                           
+249BK3 G FL=389.18                                                              
+249BK  G 518.5        11        [M1,E2]                0.22   16            I   
+249BKS G KC=0.16 14$ LC=0.04022                                                 
+249BK  G 549.4        3.2       [M1,E2]                0.19   14            I   
+249BKS G KC=0.14 12$ LC=0.034 19                                                
+249BK  L 569.24    11 (1/2-)                                                    
+249BK  A 6071      AP 5E-5   LE 6000   GT                                      ?
+249BK  G 560.4        4.0       (M1+E2)   0.75   20    0.21   3             I  ?
+249BK2 G FLAG=J                                                                 
+249BKS G KC=0.16 3$ LC=0.037 5                                                  
+249BK  L 597.6     6 (13/2+)                                                C   
+249BK  A 6046      3  4.0E-4 9  5.4E2  13                                       
+249BK  G 368.4         35       [M1,E2]                0.5    4                 
+249BKS G KC=0.40 35$ LC=0.11 5$ MC=0.027 11$ NC+=  0.010 4                      
+249BK CG M         EKC=0.45 15 (1971HoZQ)                                       
+249BK  G 441.7        8.5       (M1)                    0.584                   
+249BKS G KC=  0.457  $LC= 0.094$ MC=0.0231$ NC+=0.0088                          
+249BK CG M         from EKC=0.47 14 (1971HoZQ). Theory: KC(M1)=0.457,           
+249BK2CG KC(E2)=0.0432                                                          
+249BK  G 503.8        2.0       [M1,E2]                 0.23  18                
+249BKS G KC=0.18 15$  LC=0.043 23                                               
+249BK  L 606.6     6  (7/2-)                                                    
+249BK  A 6037      3  2.9E-4 7  6.7E2  17                                       
+249BK  G 468.8        8.7       [M1,E2]                 0.29  21            H   
+249BKS G KC=0.21 18$ LC=0.05 3$ MC=0.013 7$ NC+=0.0051 24                       
+249BK  G 524.0        5.7       [M1,E2]                 0.21  16            H   
+249BKS G KC=0.16 13$ LC=0.039 21                                                
+249BK  G 567.0        5.1       [M1,E2]                 0.17  13            H   
+249BKS G KC=0.13 11$ LC=0.031 17                                                
+249BK  L 625.0     8  (5/2-)                                                    
+249BK  A 6019      3  1.8E-4 5  8.6E2  24                                       
+249BK  G 585.2        3.7       [M1,E2]                 0.16  12            H   
+249BKS G KC=0.12 10$ LC=0.028 16                                                
+249BK  G 616.3        0.42      [M1,E2]                 0.14  10            H   
+249BKS G KC=0.11 9$ LC=0.025 14                                                 
+249BK  L 669       3                                                           ?
+249BK  A 5974      AP 6E-5   AP 1500   AP                                      ?
+249BK  L 700       3  (11/2-)                                                   
+249BK  A 5944      3  1.5E-4 5  4.2E2  14                                       
+249BK  L 709       4                                                            
+249BK  A 5935      4  4E-5   AP 1400   AP                                       
+249BK  L 734       10                                                          ?
+249BK  A 5910      10 2.7E-5 8  1.5E3  5                                       ?
+249BK CA E,IA      from 1963Le17 as quoted in 1978LeZA                          
+249BK  L 932.3                                                                  
+249BK  A 5730      10 8E-5   3    42   AP                                       
+249BK CA E,IA      complex, from 1963Le17 as quoted in 1978LeZA                 
+249BK  G 932.3        4.6                                                       
+                                                                                
+249BK    248CM(A,T),(3HE,D)            1975ER01                  99NDS    199911
+249BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249BK C  248CM(A,T): E(ALPHA)=29 MEV, spectra measured at 80 DEG                
+249BK C  248CM(3HE,D): E(3HE)=29 MEV, spectra measured at 60 DEG                
+249BK CL J$From 1975Er01. The JPI and band assignments are based on             
+249BK2CL cross-sections and (A,T)/(3HE,D) cross-section ratios. Previous        
+249BK3CL assignments based on decay studies were also considered.               
+249BK3CL See Adopted Levels for evaluator's assignments                         
+249BK CL BAND(D)   3/2[521]                                                     
+249BK CL BAND(E)   7/2[633]                                                     
+249BK CL BAND(F)   1/2[400]                                                     
+249BK CL BAND(G)   5/2[642]                                                     
+249BK CL BAND(H)   5/2[523].                                                    
+249BK CL BAND(I)   7/2[514]                                                     
+249BK CL BAND(J)   9/2[624]                                                     
+249BK CL E(B)      Consistent with low L transfer; possible KPI=1/2- band       
+249BK  L 7         3  3/2-                                                  D   
+249BK  L  43       3  9/2+ & 5/2-                                           E   
+249BK2 L FLAG=D                                                                 
+249BK CL           Unresolved doublet                                           
+249BK  L 83           7/2-                                                  D   
+249BK CL           Reference state, excitation energy assumed to be 83 KEV      
+249BK  L 130       3  9/2-                                                  D   
+249BK  L 155       1  13/2+                                                 E   
+249BK  L 199       3  11/2-                                                 D   
+249BK  L 377       2 (1/2+)                                                 F   
+249BK  L 413       2 (3/2+,5/2+)                                            F   
+249BK  L 483       5 (9/2+)                                                 G   
+249BK  L 553       6 (1/2)                                                  B   
+249BK  L 570       3 (3/2)                                                  B   
+249BK  L 599       4 (13/2+)                                                G   
+249BK  L 625       1 (9/2-)                                                 H   
+249BK  L 650       5                                                            
+249BK CL           Unresolved doublet                                           
+249BK  L 682       6 (11/2-)                                                H   
+249BK  L 709       5                                                            
+249BK  L 719       4                                                            
+249BK  L 750       1 (9/2-)                                                 I   
+249BK  L 769       5                                                            
+249BK  L 794       5                                                            
+249BK  L 829       3 (11/2-)                                                I   
+249BK  L 840       3                                                            
+249BK  L 909       5                                                            
+249BK  L 936       4                                                            
+249BK  L 947       10                                                           
+249BK  L 986       8                                                            
+249BK  L 1134      8                                                            
+249BK  L 1158      6                                                            
+249BK  L 1186      8                                                            
+249BK  L 1229      2 (13/2+)                                                J   
+249BK  L 1311      5                                                            
+249BK  L 1347      7                                                            
+249BK  L 1390      6                                                            
+                                                                                
+249BK    COULOMB EXCITATION            1982BE12                  99NDS    199911
+249BK  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249BK C  249BK(A,A'), E(A)=17 MEV. Magnetic spectrometer, THETA=150 DEG.        
+249BK2C  WINTHER De-Boer analysis assuming rigid-rotor model and pure E2        
+249BK3C  excitation. The values of the inelastic-cross sections to the GS       
+249BK4C  7/2[633] band members are consistent with intrinsic-quadrupole         
+249BK5C  moment Q(20)=12.70 24 and GS spectroscopic quadrupole moment           
+249BK6C  MOME2=5.93 11 (1982Be12).                                              
+249BK CL E,J       From adopted levels                                          
+249BK  L 0            7/2+                                                      
+249BK  L 41.79        9/2+                                                      
+249BK2 L           BE2=6.81 25                                                  
+249BK CL BE2       from 1982Be12 and ^F. K. McGowan priv. comm. 1988.           
+249BK CL           T=11 PS 3 from BE2 and MR(41.79G)=0.13 2 (adopted G's).      
+249BK2CL Adopted T=9 PS 2                                                       
+249BK  L 93.75        11/2+                                                     
+249BK2 L           BE2=1.75 25                                                  
+249BK CL BE2       from 1982Be12 and ^F. K. McGowan priv. comm. 1988.           
+249BK CL           T AP 10 PS from BE2 and TI(93.75G)/TI(51.96) AP 0.05         
+249BK2CL (adopted G's). Adopted T=5 PS 1                                        
+249BK  L 155.83       13/2+                                                     
+249BK  L 229.27       (15/2+)                                                  ?
+                                                                                
+249CF    ADOPTED LEVELS, GAMMAS                                  99NDS    199911
+249CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CF PN                                                                     6  
+249CF  Q -1450     SY 5585   5  5640   SY 6295.0 7     1995AU04                 
+249CF CQ           Estimated DQ-=30, DSP=70 (1995Au04)                          
+249CF C                                                                         
+249CF C  Calculations, compilations:                                            
+249CF C  ALPHA decay: 1996St28, 1993Bu09, 1992Bu03, 1992Ro05                    
+249CF C  Delayed neutron yield: 1989Br25                                        
+249CF C  Ground state properties: 1997Mo25                                      
+249CF C  Pion decay: 1988Io05                                                   
+249CF C  Single-particle NILSSON levels: 1994Cw02                               
+249CF C                                                                         
+249CF C  1994Cw02 calculate the following single-particle level sequence:       
+249CF2C  GS 9/2[734], 0.22 MEV 7/2[624], 0.49 MEV 5/2[622], 0.62 MEV 1/2[620],  
+249CF3C  0.78 MEV 3/2[622], 0.79 MEV 7/2[613], 0.98 MEV 1/2[631], 1.05 MEV      
+249CF4C  11/2[725]                                                              
+249CF C                                                                         
+249CF C  Measured relative ^L and ^M x-ray intensities: 1990Po14                
+249CF  XA249BK B- DECAY (330 D)                                                 
+249CF  XB249ES EC DECAY                                                         
+249CF  XC253FM A DECAY                                                          
+249CF  XD249CF(D,D')                                                            
+249CF CL E         From least-squares fit to EG for levels seen in decays,      
+249CF2CL others from (D,D').                                                    
+249CF CL BAND(D)   9/2[734]                                                     
+249CF2CL A=5.70 KEV 5, B=-0.4 EV 11, E{-0}=-141.4 KEV 13.                       
+249CF CL BAND(E)   5/2[622]                                                     
+249CF2CL A=6.16 KEV 5, B=-0.8 EV 14, E{-0}=91.1 KEV 4.                          
+249CF CL BAND(M)   7/2[624]                                                     
+249CF2CL A=6.447 KEV 9 (B=0.0), E{-0}=278.00 KEV 14                             
+249CF CL BAND(L)   1/2[620]                                                     
+249CF2CL A=5.9 KEV 5, a=0.32 20, E{-0}=414.2 KEV 13                             
+249CF CL BAND(N)   7/2[613]                                                     
+249CF2CL A=6.40 KEV 3 (B=0.0), E{-0}=342.2 KEV 5                                
+249CF CL BAND(S)   9/2[615]                                                     
+249CF CL BAND(F)   9/2[734]+2+ KPI=13/2-                                        
+249CF2CL A=5.5 KEV 3 (B=0.0), E{-0}=398 KEV 13                                  
+249CF CL BAND(R)   9/2[734]-2+ KPI=5/2-                                         
+249CF2CL A=5.54 KEV 7, B=1.34 EV 23, E{-0}=764.7 KEV 6                          
+249CF CL BAND(H)   9/2[734]+1- KPI=11/2+                                        
+249CF2CL A=5.54 KEV 23 (B=0.0), E{-0}=722 KEV 8                                 
+249CF CL BAND(I)   9/2[734]+2- KPI=13/2+                                        
+249CF2CL A=5.8 KEV 22, B=-4 EV 18, E{-0} AP 789                                 
+249CF CL BAND(J)   9/2[734]+3- KPI=15/2+                                        
+249CF2CL A=5.88 KEV 24 (B=0.0), E{-0}=697 KEV 15                                
+249CF CL BAND(K)   9/2[734]-1- KPI=7/2+                                         
+249CF2CL A=3.8 KEV 22, B=38 EV 44, E{-0}=1346 KEV 37                            
+249CF CL BAND(T)   KPI=7/2- THREE-QUASIPARTICLE STATE                           
+249CF2CL A=5.47 KEV (if B=0.0)                                                  
+249CF CL J(B)      Strong E2 transitions from 813 and 852                       
+249CF2CL levels to GS band, as well as high cross-sections in (D,D') suggest    
+249CF3CL that these levels are members of a 2+ collective vibration built       
+249CF4CL on the 9/2[734] GS of 249CF.                                           
+249CF CG           All G data are from 249ES EC decay, unless otherwise noted   
+249CF CG E(B),M(D)$From 253FM ALPHA decay                                       
+249CF CG RI        Relative photon intensity deexciting level.                  
+249CF CG M(A)      For analysis of anomalous M2 conversion coefficients, see    
+249CF2CG 1993Li52                                                               
+249CF  L 0            9/2-             351 Y     2                          D   
+249CF2 L %A=100$  %SF=5.0E-7 4                                                  
+249CFX L XREF=ABCD                                                              
+249CF CL J         favored ALPHA to 9/2-, 9/2[734] level in 245CM.              
+249CF CL T         weighted average of 350.6 Y 21 (1973St15), 352 Y 6           
+249CF2CL (1969Me01), 345 Y 15 (1969Mi08). Other: 360 Y 40 (1957Ea01)            
+249CF CL %SF       from T(SF)=7.0E+10 6; weighted average of                    
+249CF2CL 8.5E+10 Y 5 (1987Ta26), 6.9E+10 Y 3 (1969Mi08), 6.2E+10 Y 4 (1966Rg04) 
+249CF  L 62.48     5  11/2-                                                 D   
+249CFX L XREF=BCD                                                               
+249CF CL J         M1+E2 G to GS; band structure                                
+249CF  G 62.47     5            M1+E2     0.29   3        50   3                
+249CF  L 136.2     2  (13/2-)                                               D   
+249CFX L XREF=BD                                                                
+249CF CL J         from (D,D'); band structure                                  
+249CF  G   73.7                                                                S
+249CF  G  136.2                                                                S
+249CF  L 144.98    5  5/2+              45 US    5                          E   
+249CFX L XREF=BC                                                                
+249CF CL J         M2+E3 G to GS, E2 G from 1/2+ level.                         
+249CF CL T         from 253FM A DECAY                                           
+249CF  G 144.99    6  100       M2+E3     0.39   +6-8   68.6  2             A   
+249CFB G BM2W=0.0034 5$ BE3W=10 4                                               
+249CF  L 187.97    6  7/2+                                                  E   
+249CFX L XREF=BCD                                                               
+249CF CL J         M1 G to 5/2+ level; band structure                           
+249CF  G 43.00     5            M1                      108                     
+249CF  L 220       2  (15/2-)                                               D   
+249CFX L XREF=CD                                                                
+249CF CL J         from (D,D'); band structure (E=221 6 from band parameters)   
+249CF  L 243.13    7  9/2+                                                  E   
+249CFX L XREF=BCD                                                               
+249CF CL J         M1 G to 7/2+ level; band structure                           
+249CF  G 55.14     5            M1                      52.7                    
+249CF  L 315       3  (17/2-)                                               D   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure (E=317 8 from band parameters)   
+249CF  L 315       3  (11/2+)                                               E   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure (E=310 3 from band parameters)   
+249CF  L 379.54    5   7/2+                                                 M   
+249CFX L XREF=B                                                                 
+249CF CL J         E1 G to 9/2- GS, E2+M1 G to 5/2+ level; CONF=7/2[624]        
+249CF2CL suggested by 1976Ah07 on the basis of LOGFT from 249ES EC decay.       
+249CF  G 136.37    8    0.16 4                                                  
+249CF  G 191.6     1    1.00 8  M1+E2     0.52   12     5.4   4                 
+249CF  G 234.6     1    0.64 8  E2+M1     3.6    +13-6  0.9   3                 
+249CF  G 379.5     1  100    6   E1                     0.0283                  
+249CF  L 384       4  (13/2+)                                               E   
+249CFX L XREF=D                                                                 
+249CF CL J         (D,D'); band structure (E=390 4 from band parameters)        
+249CF  L 416.8     4  (1/2)+                                                L   
+249CFX L XREF=C                                                                 
+249CF CL J         E2 G to 5/2+ level, no G's to J>5/2. Band structure.         
+249CF2CL HF=3.0 for favored ALPHA-decay from 253FM indicates that the CONF      
+249CF3CL of this level is same as that of GS 253FM.                             
+249CF  G 271.8     4  100       E2                      0.388               B   
+249CF2 G FLAG=D                                                                 
+249CF  L 425       4  (19/2-)                                               D   
+249CFX L XREF=D                                                                 
+249CF CL J         (D,D'); band structure, E=424 12 from band parameters        
+249CF  L 437.56    5  9/2+                                                  M   
+249CFX L XREF=B                                                                 
+249CF CL J         E1 G's to 9/2- GS and to 11/2- level, M1+E2 G to 7/2+ level  
+249CF  G 58.01     5  1.33   21 M1+E2     0.53   6      101   10                
+249CF  G 375.1     1  100    9   E1                     0.0290                  
+249CF  G 437.6     1  22.7   15  E1                     0.0213                  
+249CF  L 440       4  (3/2+)                                                L   
+249CFX L XREF=C                                                                 
+249CF CL J         band structure                                               
+249CF  L 442.99    6  (7/2)+                                                N   
+249CFX L XREF=B                                                                 
+249CF CL J         M1 G to 7/2+ level, M1+E2 G to 5/2+ level, G to 9/2- g.s.    
+249CF  G 63.45     5  10.4   13 M1(+E2)   0.18   LT     37.4  19                
+249CF  G 255.0     2  20     5   M1                      2.91                   
+249CF  G 298.0     1  100    7  M1+E2     0.40   17      1.66 18                
+249CF  G 443.1     3  5.5    16                                                 
+249CF  L 460       4  (5/2+)                                                L   
+249CFX L XREF=C                                                                 
+249CF CL J         band structure                                               
+249CF  L 500.6     3  (9/2+)                                                N  ?
+249CFX L XREF=B                                                                 
+249CF CL J         band structure                                               
+249CF  L 550       2  (1/2+,3/2,5/2+)                                           
+249CFX L XREF=C                                                                 
+249CF CL J         G's to (1/2)+ and 5/2+ levels                                
+249CF  G   134                                                              B   
+249CF  G 405       2                                                        B   
+249CF  L 606       AP                                                           
+249CFX L XREF=C                                                                 
+249CF  L 668       2 (13/2-)                                                F   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D')                                                  
+249CF  L 751       3 (15/2-)                                                F   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D')                                                  
+249CF  L 813.21    8  (5/2)-                                                R   
+249CF2 L FLAG=B                                                                 
+249CFX L XREF=BD                                                                
+249CF CL J         E2 G to 9/2- GS; LOGFT=6.3 from 7/2+ 249ES; ^K from          
+249CF2CL (D,D'), band structure                                                 
+249CF  G 370.1     2 1.5     5                                                  
+249CF  G 433.7     3 0.67    11                                                 
+249CF  G 625.3     2 1.41    14                                                 
+249CF  G 668.3     2 2.6     2                                                  
+249CF  G 813.2     1  100    7  E2                      0.0234                  
+249CF  L 852.19    8  (7/2)-                                                R   
+249CF2 L FLAG=B                                                                 
+249CFX L XREF=BD                                                                
+249CF CL J         E2 G's to 9/2- GS AND 11/2- level. GAMMA to 5/2+.            
+249CF  G 609.2     4    3    AP                                                 
+249CF  G 664.0     5    1    AP                                                 
+249CF  G 707.0     5    3    AP                                                 
+249CF  G 789.7     1  100    8  E2                     0.0248                   
+249CF  G 852.2     1  77     6  E2                     0.0213                   
+249CF  L 902.5     2  (9/2-)                                                R   
+249CFX L XREF=BD                                                                
+249CF CL J         G's to 9/2- GS, 11/2- and (13/2-) levels; band structure     
+249CF  G 766.3     3   103   10                                             &   
+249CF  G 840.0     2   100   9                                                  
+249CF  G 902.6     3    19   6                                                  
+249CF  L 920       2 (11/2+)                                                H   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure                                  
+249CF  L 962       3 (11/2-)                                                R   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure (E=964.3 7 from band parameters) 
+249CF  L 992       2 (13/2+)                                                H   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure                                  
+249CF  L 1007.92   7  9/2+                                                  S   
+249CFX L XREF=BD                                                                
+249CF CL J         (E1) G's to 9/2- GS and 11/2- level, M1 G's to 7/2+          
+249CF2CL and 9/2+ levels. CONF=9/2[615] from NILSSON model                      
+249CF  G 507.3     3  5.5    14                                                 
+249CF  G 565.0     2  28.8   23 M1                       0.328                  
+249CF  G 570.3     3  7.4    19 M1                       0.320                  
+249CF  G 628.5     2  28.8   23 M1(+E2)   0.8    5        0.17 7                
+249CF  G 766.3     3  14     2                                              &  ?
+249CF3 G FL=243.13                                                              
+249CF  G 820.5     5  1.4    AP                                                 
+249CF  G 862.8     3  2.5    8                                                  
+249CF  G 945.4     1  33     3  (E1)                                            
+249CF  G 1007.9    1  100    8  (E1)                                            
+249CF  L 1031      5                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1063      2 (13/2+)                                                I   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1078      3 (15/2+)                                                J   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1115      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1145      3 (15/2+)                                                I   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1164      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1178      3 (17/2+)                                                J   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L  1192     4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1199.8    4  (7/2-,9/2)                                                
+249CFX L XREF=B                                                                 
+249CF CL J         G's to 9/2- GS and 11/2- level; LOGFT=7.8 (LOGF1UT=7.4)      
+249CF2CL from 7/2+ 249ES EC decay                                               
+249CF  G 1137.3    5  63     AP                                                 
+249CF  G 1199.8    5  100    38                                                 
+249CF  L 1218.50   10 (7/2)-                                                T   
+249CFX L XREF=BD                                                                
+249CF CL J         M1(+E2) G to 9/2- GS; LOGFT=5.9 (LOGF1UT=5.5) from 7/2+      
+249CF2CL 249ES EC decay. The low LOGFT indicates that this is not the           
+249CF3CL 7/2[743] hole state. 1976Ah07 has suggested that this is a             
+249CF4CL 3-quasiparticle state with                                             
+249CF5CL CONF=((P,7/2(633))(P,3/2(521))(N,3/2(622))) (see 1976Ah07)             
+249CF  G 1218.5    1            M1(+E2)   0.8    3       0.030 6                
+249CF  L 1236      3 (17/2+)                                                I   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1238.1    2  (5/2-,7/2,9/2+)                                           
+249CFX L XREF=B                                                                 
+249CF CL J         G's to 9/2- GS and 5/2+ level                                
+249CF  G 1093.2    3 100     19                                                 
+249CF  G 1238.0    2 74      10                                                 
+249CF  L 1251      5                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1267.7    4  (9/2-)                                                T   
+249CFX L XREF=B                                                                 
+249CF CL J         G's to 9/2- GS, 11/2- level; LOGFT=7.2 from 7/2+ 249ES       
+249CF2CL EC decay; energy spacing from the 1218.50 level.                       
+249CF  G 1205.1    5 100     20                                                 
+249CF  G 1267.8    5 20      7                                                  
+249CF  L 1304.3    3                                                            
+249CFX L XREF=BD                                                                
+249CF  G 1304.3    3                                                            
+249CF  L 1340      4 (19/2+)                                                I   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure (E AP 1332 from band parameters) 
+249CF  L 1415      3 (7/2+)                                                 K   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1463      3 (9/2+)                                                 K   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1482      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1498      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1530      3 (11/2+)                                                K   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'), band structure                                  
+249CF  L 1541      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1603      3 (13/2+)                                                K   
+249CFX L XREF=D                                                                 
+249CF CL J         from (D,D'); band structure (E AP 1620 from band parameters) 
+249CF  L 1648      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1674      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1709      4                                                            
+249CFX L XREF=D                                                                 
+249CF  L 1914      3                                                            
+249CFX L XREF=D                                                                 
+                                                                                
+249CF    249BK B- DECAY (330 D)        1959VA02                  99NDS    199911
+249CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249BK  P 0            7/2+             330 D     4              124.0     14    
+249CF  N                       1.00      1.00                                   
+249CF C  Others: 1956Ch77, 1957Ea01, 1974Gl10                                   
+249CF C  No internal conversion lines with EG>40 KEV observed                   
+249CF2C  (1959Va02).                                                            
+249CF CB           From adopted JPI, the B transition to the 62.5 level         
+249CF2CB would be first forbidden unique with LOGF1UT>8.5, which gives          
+249CF3CB IB<0.06%                                                               
+249CF  L 0.0          9/2-                                                      
+249CF  B              100                  7.03  2                              
+249CFS B EAV=32.4 4                                                             
+249CF CB E         123 3 (1974Gl10), 125 2 (1959Va02), 114 15 (1957Ea01)        
+                                                                                
+249CF    249ES EC DECAY                1976AH07                  99NDS    199911
+249CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249ES  P 0            7/2+              102.2 M   6               1450    SY    
+249CF  N 1.01      9 1.01    9  0.9943 8 1.0057                                 
+249CF PN                                 1.0                                    
+249CF CN NR        from SUMOF (TI + IE) to g.s. =100                            
+249CF C  Mass-separated sources, G's GELI, CE SILI                              
+249CF CL E         From least-squares fit to EG                                 
+249CF CL J         From adopted levels. Band assignments are from 1976Ah07.     
+249CF CL BAND(A)   9/2-[734] BAND                                               
+249CF CL BAND(B)   5/2+[622] BAND                                               
+249CF CL BAND(C)   7/2+[624] BAND                                               
+249CF CL BAND(D)   7/2+[613] BAND                                               
+249CF CL BAND(E)   KPI=5/2-; GAMMA VIBRATIONAL BAND BUILT ON 9/2[734]           
+249CF CL BAND(F)   9/2+[615] ^Nilsson state                                     
+249CF CL BAND(G)   KPI=7/2-; THREE-QUASIPARTICLE STATE                          
+249CF2CL CONF=((P,7/2(633))(P,3/2(521))(N,3/2(622)))                            
+249CF CE           Q+=1450 SY, estimated DQ+=30 (1995Au04)                      
+249CF CE           JPI(249ES)=7/2+                                              
+249CF CG           I(XK)=81.8 50 (XKA2=24.4 15, XKA1=38.0 23, XKB=18.2 8)       
+249CF2CG (1976Ah07); from the adopted decay scheme: I(XK)(from CEK)=10.6 8,     
+249CF3CG I(XK)(from EC to excited states)=52.5 27,                              
+249CF4CG I(XK)(from EC to g.s.)=18.7 57                                         
+249CF CG           The authors normalized the CE and G spectra through          
+249CF2CG comparison with 137CS and 203HG standards, CC used not stated.         
+249CF CG M,MR      From 1976Ah07, based on conversion coefficients and CE ratios
+249CF CG M(A)      For analysis of anomalous M2 conversion coefficients, see    
+249CF2CG 1993Li52                                                               
+249CF  G 1000.5    5 0.020   8                                                  
+249CF  G 1021.4    5 0.01    AP                                                 
+249CF  L 0            9/2-                                                  A   
+249CF  E              0.0024 11   25   8   6.74  14             25        8     
+249CFS E EAV=222 14 $CK=0.7428 $CL=0.1884 5 $CM+=0.06871 23                     
+249CF CE IE        calculated by evaluator from measured I(XK) - (I(XK) from    
+249CF2CE CEK + I(XK) from EC to excited levels from level scheme)               
+249CF  L   62.48   5  11/2-                                                 A   
+249CF  E                          1.4  8    8.7   3             1.4       8  1U 
+249CFS E  CK=0.7038 19 $CL=0.2152 13 $CM+=0.0810 6                              
+249CF  G 62.47     5  0.127  10 M1+E2     0.29   3          50 3                
+249CFS G               LC=   36.8 19$MC=    9.5  6$NC+=   3.71 22               
+249CF CG M,MR      EL1C=20.5, L1/L3=4.3 7. Theory: L1C=22.5 3, L1/L3=4.6 11     
+249CF  L 136.2     2 (13/2-)                                                A   
+249CF  G    73.7                [M1,E2]                 59    37 0.1      LT   S
+249CF CG TI        from intensity balance at 136.2 level                        
+249CF  G   136.2                [E2]                    5.58     0.1      LT   S
+249CF CG TI        from intensity balance at 136.2 level                        
+249CF  L 144.98    5  5/2+                                                  B   
+249CF  E                          6.7  18  7.21  12             6.7       18    
+249CFS E  CK=0.7391 9 $CL=0.1910 7 $CM+=0.0699 3                                
+249CF  G 144.99    6  0.18   2  M2+E3     0.39   +6-8   68.6  2             A   
+249CFS G KC=   33.4 17$LC=   25.2 11$MC=    7.2  4$NC+=   2.93 19               
+249CF CG M,MR      EL1C=12.8, L:M:N=4.2 3:1.25 10: 0.28 3,                      
+249CF2CG L1:L2:L3=2.30 25:1.07 10:0.83 7, M12:^M345=0.97 10: 0.28 3.            
+249CF3CG Theory: L1C=14.2 6, L1:L2:L3=2.30 10: 1.02 20: 0.73 8                  
+249CF  L  187.97   6  7/2+                                                  B   
+249CF  G 43.00     5  0.033  7  M1                       108                    
+249CFS G               LC=   81.6   $MC=  20.1                                  
+249CF CG M         ENC+=9.1 20. Theory: NC+=7.7 (1978Ro21)                      
+249CF  L  243.13   7  9/2+                                                  B   
+249CF  E                          0.5  5    8.3   5             0.5       5     
+249CFS E  CK=0.7359 11 $CL=0.1932 8 $CM+=0.0709 4                               
+249CF  G 55.14     5  0.032  7  M1                        52.7                  
+249CFS G               LC=   39.3   $MC=   9.67   $NC+=   3.74                  
+249CF CG M         EL12C=31, L12:M=1.0 2: 0.36 5. Theory: L12=39.1,             
+249CF2CG L12:M=1.0: 0.25                                                        
+249CF  L  379.54   5  7/2+                                                  C   
+249CF  E                          39   5   6.26   7             39        5     
+249CFS E  CK=0.7304 15 $CL=0.1970 10 $CM+=0.0726 5                              
+249CF  G 136.37    8  0.065  15   [M1]                   17.0                   
+249CFS G KC=  13.2$  LC=   2.82$  MC=  0.695$  NC+=  0.270                      
+249CF  G 191.6     1  0.40   3  M1+E2     0.52   12     5.4   4                 
+249CFS G KC=4.0 4$  LC=  1.03 1$  MC=  0.261 1$  NC+= 0.101                     
+249CF CG M,MR      EL2C=0.80, L12/L3=15 5, L/M=3.9 8, EKC AP 4.2 (conversion    
+249CF2CG peak corrected for CE(M) of 62.47+63.45 G's)                           
+249CF3CG theory: L12C=0.97, L12/L3=18 9, KC=4.0 4                               
+249CF  G 234.6     1  0.26   3  E2+M1     3.6    +13-6  0.9   3                 
+249CFS G KC=0.32 9$  LC=  0.395 20$  MC=0.110 4$  NC+= 0.0433 5                 
+249CF CG M,MR      EKC=0.20, K/L=0.50 21, L12/L3=3.5 19. Theory: KC=0.32 9,     
+249CF2CG K/L=0.80 20, L12/L3=3.54 23                                            
+249CF  G 379.5     1  40.6   25  E1                     0.0283                  
+249CFS G KC=0.0223$  LC=0.00454$  MC=0.00111$  NC+=0.00041                      
+249CF CG M         EKC=0.025, K:L:M=1.02 9: 0.21 2: 0.06 1,                     
+249CF2CG L12/L3=10 3.                                                           
+249CF2CG Theory: KC=0.0223, K:L:M=1.02: 0.208: 0.0508, L12/L3=8.79              
+249CF  L  437.56   5  9/2+                                                  C   
+249CF  E                          8.6  12  6.86   7             8.6       12    
+249CFS E  CK=0.7276 17 $CL=0.1990 12 $CM+=0.0734 5                              
+249CF  G 58.01     5  0.044  7  M1+E2     0.53   6      101   10                
+249CFS G               LC=     73  7$MC=   19.9 21$NC+=    7.8  8               
+249CF CG M,MR      EL1C=23 5, L/M=3.4 4, L1:L2:L3=1.00 15: 1.39 17: 0.72 9,     
+249CF2CG M12/^M345=2.5 5. Theory: L1C=24.5 10, L1:L2:L3=1.00 4:1.20 18:0.80 10  
+249CF  G 375.1     1  3.3    3   E1                     0.0290                  
+249CFS G KC=0.0228$  LC=0.00466   $MC=0.00114   $NC+=0.00042                    
+249CF CG M         EKC=0.025, K/L12=4.6 14. Theory: KC=0.0228, K/L12=5.45       
+249CF  G 437.6     1  0.75   5   E1                    0.0213                   
+249CFS G KC=0.0168$  LC=0.00336   $MC=0.00082   $NC+=0.00031                    
+249CF CG M         EKC=0.024. Theory: KC=0.0168                                 
+249CF  L  442.99   6 (7/2)+                                                 D   
+249CF  E                          3.8  5   7.21   7             3.8       5     
+249CFS E  CK=0.7273 17 $CL=0.1992 12 $CM+=0.0735 6                              
+249CF  G 63.45     5  0.058  7  M1(+E2)   0.18   LT     37.4  19                
+249CF CG M         EL1C AP 22 (CE-line adjusted for the contribution from the   
+249CF2CG 62.447 L2 line), EL3C<1.4. Theory: L1C=22.7 3, L3C=1.0 9               
+249CF  G 255.0     2  0.11   3   M1                       2.91                  
+249CFS G KC=  2.26$  LC=  0.480   $MC= 0.118$  NC+= 0.0452                      
+249CF CG M         EL12C=0.55 20. Theory: L12C=0.478                            
+249CF  G 298.0     1  0.56   4  M1+E2     0.40   17     1.66  18                
+249CFS G KC=   1.28 15$LC=  0.288 18$MC=  0.071  4$NC+= 0.0274 14               
+249CF CG M,MR      EKC=1.27 20, K:L:M:N=0.71 7: 0.17 2: 0.045 6: 0.020 6,       
+249CF2CG L12/L3 AP 12. Theory: KC=1.28 15, K/L=4.4 2                            
+249CF  G 443.1     3 0.031   9  [E1]                    0.0207                  
+249CFS G KC=0.0164$ LC=0.00328$ MC=0.00080$  NC+=0.00030                        
+249CF  L 500.6     3  (9/2+)                                                D  ?
+249CF  G   63.1                 [M1,E2]                1.3E+2 9  0.050    15   S
+249CF CG TI        from intensity balance at 500.6 level                        
+249CF  L  813.21   8 (5/2)-                                                 E   
+249CF  E                         10.0  11  6.33   7             10.0      11    
+249CFS E  CK=0.693 5 $CL=0.223 4 $CM+=0.0841 16                                 
+249CF  G 370.1     2 0.14    4  [E1]                    0.0298                  
+249CFS G KC=0.0234$ LC=0.00480$  MC=0.00117$  NC+=0.000437                      
+249CF  G 433.7     3 0.062   10 [E1]                    0.0217                  
+249CFS G KC=0.0171$  LC=0.00342$  MC=0.000834$  NC+=0.000312                    
+249CF  G 625.3     2 0.130   13 [E1]                    0.0109                  
+249CFS G KC=0.00866$  LC=0.00165                                                
+249CF  G 668.3     2 0.240   19 [E1]                                            
+249CFS G CC=0.0096$ KC=0.00769$ LC=0.00145                                      
+249CF CG M         EKC AP 0.038. Theory: KC(E1)=0.00769, KC(E2)=0.0223          
+249CF  G 813.2     1  9.2    6  E2                     0.0234                   
+249CFS G KC=0.0160$ LC=0.00554                                                  
+249CF CG M         EKC=0.015, K:L:M:N+=0.140 15: 0.051 5: 0.014 3: AP 0.006.    
+249CF2CG L12/L3=9 4. Theory: KC=0.0160, L12/L3=14.8                             
+249CF  L  852.19   8 (7/2)-                                                 E   
+249CF  E                          2.2  3   6.92   8              2.2      3     
+249CFS E  CK=0.687 6 $CL=0.227 4 $CM+=0.0862 19                                 
+249CF  G 609.2     4 0.03    AP [E1]                   0.0114                   
+249CFS G KC=0.00908$ LC=0.00173                                                 
+249CF  G 664.0     5 0.01    AP [E1]                                            
+249CFS G CC=0.00974$  KC=0.00778$ LC=0.00147                                    
+249CF  G 707.0     5 0.03    AP [E1]                                            
+249CFS G CC=0.00870$ KC=0.00697$  LC=0.00130                                    
+249CF  G 789.7     1  1.15   9  E2                     0.0248                   
+249CFS G KC=0.0168$ LC=0.00599                                                  
+249CF CG M         EKC=0.017. Theory: KC=0.0168                                 
+249CF  G 852.2     1  0.88   7  E2                     0.0213                   
+249CFS G KC=0.0148$ LC=0.00491                                                  
+249CF CG M         EKC=0.015, K/L12=2.2 8. Theory: KC=0.0148, K/L12=3.21        
+249CF  L  902.5    2 (9/2-)                                                 E   
+249CF  E                         0.23  3   7.81   9              0.23     3     
+249CFS E  CK=0.676 8 $CL=0.234 6 $CM+=0.0895 24                                 
+249CF  G 766.3     3 0.10    1  [E2]                   0.0263               &   
+249CFS G KC=0.0177$ LC=0.00649                                                  
+249CF  G 840.0     2 0.097   9  [M1,E2]                0.07   5                 
+249CFS G KC=0.05 4$ LC=0.0035 16                                                
+249CF  G 902.6     3 0.018   6  [M1,E2]                0.06   4                 
+249CFS G KC=0.043 30$ LC=0.010 6                                                
+249CF  L 1007.92   7  9/2+                                                  F   
+249CF  E                          1.7  2   6.70  10              1.7      2     
+249CFS E  CK=0.644 14 $CL=0.257 10 $CM+=0.100 5                                 
+249CF  G 507.3     3 0.04    1  [M1,E2]                 0.25  19                
+249CFS G KC=0.19 15$ LC=0.047 25                                                
+249CF  G 565.0     2  0.210  17 M1                       0.328                  
+249CFS G KC=  0.257   $LC= 0.0535                                               
+249CF CG M         EKC=0.23 3, K/L12=4.8 16. Theory: KC=0.257, K/L12=4.81       
+249CF  G 570.3     3  0.054  14 M1                       0.320                  
+249CFS G KC=  0.251   $LC= 0.0522                                               
+249CF CG M         EKC=0.19 7. Theory: KC=0.251                                 
+249CF  G 628.5     2  0.210  17 M1(+E2)   0.8    5        0.17 7                
+249CFS G KC=   0.13  6$LC=  0.029  9                                            
+249CF CG M         EKC=0.12 3. Theory: KC(M1)=0.193, KC(E2)=0.0247              
+249CF  G 766.3     3 0.10    1  [M1,E2]                 0.09  6             &  ?
+249CFS G KC=0.07 5$ LC=0.015 9                                                  
+249CF3 G FL=243.13                                                              
+249CF  G 820.5     5 0.01    AP [M1,E2]                 0.07  5                 
+249CFS G KC=0.06 4$ LC=0.013 7                                                  
+249CF  G 862.8     3 0.018   6  [E2]                    0.0208                  
+249CFS G KC=0.0145$ LC=0.00475                                                  
+249CF  G 945.4     1 0.24    2  (E1)                                            
+249CFS G CC=0.00524$ KC=0.00422$ LC=0.00077                                     
+249CF CG M         deduced from upper limit set for CEK                         
+249CF  G 1007.9    1 0.73    6  (E1)                                            
+249CFS G CC=0.00469$ KC=0.00378$ LC=0.00069                                     
+249CF CG M         deduced from upper limit set for CEK                         
+249CF  L 1199.8    4  (7/2-,9/2)                                                
+249CF  E                         0.026 7   7.81  22              0.026    7     
+249CFS E  CK=0.46 8 $CL=0.38 6 $CM+=0.16 3                                      
+249CF  G 1137.3    5 0.01    AP                                                 
+249CF  G 1199.8    5 0.016   6                                                  
+249CF  L 1218.50   10(7/2)-                                                 G   
+249CF  E                          1.6  2   5.91  21              1.6      2     
+249CFS E  CK=0.41 11 $CL=0.41 7 $CM+=0.18 4                                     
+249CF  G 1218.5    1  1.51   10 M1(+E2)   0.8    3       0.030 6                
+249CFS G KC=  0.023  5$LC= 0.0049  9                                            
+249CF CG M         EKC=0.023 3, K/L12=4.3 12. Theory: KC=0.023, K/L12=4.75 9    
+249CF  L 1238.1    2  (5/2-,7/2,9/2+)                                           
+249CF  E                         0.054 9   7.25  24              0.054    9     
+249CFS E  CK=0.35 14 $CL=0.45 9 $CM+=0.20 5                                     
+249CF  G 1093.2    3 0.031   6                                                  
+249CF  G 1238.0    2 0.023   3                                                  
+249CF  L 1267.7    4  (9/2-)                                                    
+249CF  E                         0.037 8    7.2   3              0.037    8     
+249CFS E  CK=0.22 17 $CL=0.54 11 $CM+=0.24 7                                    
+249CF  G 1205.1    5 0.030   6  [M1,E2]                0.027  16                
+249CFS G KC=0.021 13$  LC=0.0045 24                                             
+249CF  G 1267.8    5 0.006   2  [M1,E2]                0.024  14                
+249CFS G KC=0.019 11$  LC=0.0040 21                                             
+249CF  L 1304.3    3                                                            
+249CF  E                         0.038 6    6.9   3              0.038    6     
+249CFS E  CK=0.02 17 $CL=0.66 10 $CM+=0.32 7                                    
+249CF  G 1304.3    3 0.038   4                                                  
+                                                                                
+249CF    253FM A DECAY                 1967AH02                  99NDS    199911
+249CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253FM  P 0.0         (1/2)+            3.00 D    12             7197      4     
+249CF  N 1.00      15           0.12   1                                        
+249CF PN                                                                    C   
+249CF2PN IA PER 100 A DECAYS OF PARENT                                          
+249CF CN NR        I(271.8G)=22 3 per 100 ALPHA (1967Ah02)                      
+249CF CL E         From adopted levels                                          
+249CF CL J         From adopted levels. Band assignments are those of 1967Ah02  
+249CF CL BAND(A)   9/2-[734] BAND                                               
+249CF CL BAND(B)   5/2+[622] BAND                                               
+249CF CL BAND(C)   1/2+[620] BAND                                               
+249CF CA E         Recommended by 1991Ry01 from adjusted measurements of        
+249CF2CA 1967Ah02, unless otherwise noted. Other: 1959Si88                      
+249CF CA HF        R0(249CF)=1.4779 12                                          
+249CF CA E(A)      Measurements of 1967Ah02 adjusted by evaluator with          
+249CF2CA correction recommended by 1991Ry01 (-8.8 KEV)                          
+249CF CG           Measured relative ^L and ^M x-ray intensities: 1990Po14      
+249CF CG M,MR,E(A)$From adopted gammas                                          
+249CF  L 0             9/2-                                                 A   
+249CF  A 7083      4  1.3    2  3.2E+3 6                                        
+249CF  L  62.48        11/2-                                                A   
+249CF  A 7023      4  6.7    4  3.5E+2 4                                        
+249CF  G   62.47               M1+E2     0.29    3      50    3             A  S
+249CFS G LC=36 2$ MC=9 1                                                        
+249CF  L  144.98       5/2+            45 US     5                          B   
+249CF CL T         AG(T) (1967Ah02)                                             
+249CF  A 6943      3  42.7   11  25    3                                        
+249CF  G 144.8     4  1.6    2  M2+E3     0.39   +6-8   68.6  2                 
+249CFS G KC=   33.4 17$LC=   25.2 11$MC=    7.2  4$NC+=   2.93 19               
+249CF CG M         L12/M+=2.7 6 (1967Ah02). Theory: L12/M+(M2)=2.19,            
+249CF2CG L12/M+(E3)=1.65                                                        
+249CF  L  187.97       7/2+                                                 B   
+249CF  A 6901      4  9.8    5   72    8                                        
+249CF  G 43.00                  M1                       108                A  S
+249CFS G               LC=   81.6   $MC=  20.1                                  
+249CF  L  220         (15/2-)                                                   
+249CF  A 6867      AP 0.9    AP  560   AP                                   A   
+249CF  L  243.13       9/2+                                                 B   
+249CF  A 6846      3  8.4    5   48    6                                        
+249CF  G 55.14                  M1                        52.7              A  S
+249CFS G               LC=   39.3   $MC=   9.67   $NC+=   3.74                  
+249CF  L  416.8       (1/2)+                                                C   
+249CF  A 6673      3  23.2   9    3.0  3                                        
+249CF  G 271.8     4  22     3  E2                       0.388                  
+249CFS G KC= 0.0974   $LC= 0.2089   $MC= 0.0585   $NC+=0.02314                  
+249CF CG RI        absolute intensity per 100 A DECAYS=22 3 (1967Ah02)          
+249CF CG M         K:L12:M=0.9 2: 2.0 2: 0.8 1 (1967Ah02). Theory:              
+249CF2CG K:L12:M=0.90: 1.50: 0.540                                              
+249CF  L 440          (3/2+)                                                C   
+249CF  A 6650      4  2.4    4   23    5                                    A   
+249CF  L 460          (5/2+)                                                C   
+249CF  A 6630      4  2.6    5   17    4                                    A   
+249CF  L 550          (1/2+,3/2,5/2+)                                           
+249CF  A 6541      5  1.5    4   11    4                                    A   
+249CF  G 134                                                                    
+249CF CG           EXISTENCE of G deduced from (ALPHA,GAMMA) coin (1967Ah02)    
+249CF  G 405       2  0.7    AP [E2]                    0.116                   
+249CFS G KC= 0.0516   $LC= 0.0467   $MC=0.0128$ NC+=0.00505                     
+249CF  L 606       AP                                                           
+249CF  A 6487      AP 0.3    AP  31    AP                                   A   
+                                                                                
+249CF    249CF(D,D')                   1975YA11                  99NDS    199911
+249CF  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249CF C  ED=15-MEV. Measured SIGMA(THETA); THETA from 20 DEG to 140 DEG at      
+249CF2C  10 DEG intervals.                                                      
+249CF CL           All the observed levels were analyzed on the assumption      
+249CF2CL that they belong to collective states coupled to the 9/2-[734]         
+249CF3CL neutron state. Previously reported single-particle states,             
+249CF4CL 7/2[624] and 1/2[620], were not seen. (1975Ya11)                       
+249CF CL J         The JPI assignments are from 1975Ya11 and are based on       
+249CF2CL rotational structure, deduced ^K-value from the level spacing,         
+249CF3CL and previously identified level assignments.                           
+249CF CL BAND(D)   9/2[734]                                                     
+249CF CL BAND(E)   5/2[622] + 9/2[734]-2-                                       
+249CF CL BAND(F)   9/2[734]+2+                                                  
+249CF CL BAND(G)   9/2[734]-2+                                                  
+249CF CL BAND(H)   9/2[734]+1-                                                  
+249CF CL BAND(I)   9/2[734]+2-                                                  
+249CF CL BAND(J)   9/2[734]+3-                                                  
+249CF CL BAND(K)   9/2[734]-1-                                                  
+249CF CL S$LABEL=DSIGMA/DOMEGA (125 DEG)                                        
+249CF  L 0            9/2-                                      1.91E+4   10D   
+249CF  L 61        1  11/2-                                     1.31E+3   14D   
+249CF  L 135       2  13/2-                                      330      33D   
+249CF  L  145         5/2+                                                  E  S
+249CF CL           Level obscured by the strong 13/2- member of GS band         
+249CF  L 186       3  7/2+                                        13      2 E   
+249CF  L 220       2  15/2-                                       44      5 D   
+249CF  L 241       3  9/2+                                         8      2 E   
+249CF  L 315       3  17/2-                                       22      3 D   
+249CF CL           Probably includes the weaker 11/2+ member of the 5/2+ band   
+249CF  L 384       4  13/2+                                                 E   
+249CF CL           Level not identified at 125 DEG.                             
+249CF2CL DSIGMA/DOMEGA (140 DEG)=2 1                                            
+249CF  L 425       4  19/2-                                        7      2 D   
+249CF  L 668       2  13/2-                                        9      2 F   
+249CF  L 751       3  15/2-                                        5      1 F   
+249CF  L 812       2  5/2-                                        10      2 G   
+249CF  L 851       2  7/2-                                         5      1 G   
+249CF  L 902       3  9/2-                                         5      2 G   
+249CF  L 920       2  11/2+                                       17      2 H   
+249CF  L 962       3  11/2-                                        4      1 G   
+249CF  L 992       2  13/2+                                       13      4 H   
+249CF  L 1007      4                                               6      2     
+249CF  L 1031      5                                                            
+249CF CL           Level not identified at 125 DEG.                             
+249CF2CL DSIGMA/DOMEGA (140 DEG)=6 2                                            
+249CF  L 1063      2  13/2+                                       20      4 I   
+249CF  L 1078      3  15/2+                                       16      4 J   
+249CF  L 1115      4                                               4      1     
+249CF  L 1145      3  15/2+                                       12      4 I   
+249CF  L 1164      4                                               7      3     
+249CF  L 1178      3  17/2+                                       19      2 J   
+249CF  L 1192      4                                               6      2     
+249CF  L 1218      4                                               5      2     
+249CF  L 1236      3  17/2+                                        6      1 I   
+249CF  L 1251      5                                               2      1     
+249CF  L 1304      5                                               3      1     
+249CF  L 1340      4  19/2+                                        4      1 I   
+249CF  L 1415      3  7/2+                                        19      3 K   
+249CF  L 1463      3  9/2+                                        23      3 K   
+249CF  L 1482      4                                               7      2     
+249CF  L 1498      4                                               9      2     
+249CF  L 1530      3  11/2+                                       19      2 K   
+249CF  L 1541      4                                               8      2     
+249CF  L 1603      3  13/2+                                       17      4 K   
+249CF  L 1648      4                                               6      3     
+249CF  L 1674      4                                               8      3     
+249CF  L 1709      4                                               6      2     
+249CF  L 1914      3                                              21      4     
+                                                                                
+249ES    ADOPTED LEVELS                                          99NDS    199911
+249ES  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249ES  Q -2440     SY 7190   SY 3350   SY 6940   SY    1995AU04                 
+249ES CQ           Estimated DQ-=150, DSN=60, DSP=30, DQA=30 (1995Au04)         
+249ES C                                                                         
+249ES C  Calculations, compilations:                                            
+249ES C  Favored ALPHA decays: 1993Bu09, 1992Bu03                               
+249ES C  Ground state properties: 1997Mo25, 1995Mo29                            
+249ES C  Single-particle NILSSON levels: 1994Cw02                               
+249ES C                                                                         
+249ES C  1994Cw02 calculate the following single-particle level sequence:       
+249ES2C  GS 7/2[633], 0.28 MEV 3/2[521], 0.39 MEV 1/2[521], 0.81 MEV 7/2[514],  
+249ES3C  0.83 MEV 5/2[642], 0.92 MEV 1/2[660]                                   
+249ES  L 0            7/2+             102.2 M   6                              
+249ES2 L %EC+%B+=99.43 8$ %A=0.57 8                                             
+249ES CL           CONF=(P,7/2(633))                                            
+249ES CL           IA/I(XK)=0.007 1 (1970Ah01)                                  
+249ES CL J         LOGFT=6.7 to 9/2- GS and                                     
+249ES2CL LOGFT=7.2 to 5/2+ level in 249CF limits J to 7/2; LOGFT=8.9 to         
+249ES3CL 11/2- level in 249CF rules out JPI=7/2-.                               
+249ES4CL From NILSSON model either 7/2[633] or 3/2[521] is                      
+249ES5CL expected for the 99{+th} proton.                                       
+249ES CL T         from 1976Ah07. Others: 102 M 42 (1989Ha27), 1.7 H 1          
+249ES2CL (1970Ah01), 2 H (1956Ha80)                                             
+249ES CL %A        from (1976Ah03) deduced from IA/XK=0.007 1 (1970Ah01) and    
+249ES2CL I(XK)=82 % 5 per 249ES EC decay (1976Ah07); other: 0.13 (1956Ha80).    
+                                                                                
+249FM    ADOPTED LEVELS                                          99NDS    199911
+249FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249FM  Q -3700     SY 6360   SY 3970   SY 7810   SY    1995AU04                 
+249FM CQ           Estimated DQ-=300, DSN=140, DSP=150, DQA=100 (1995Au04)      
+249FM C                                                                         
+249FM C  Calculations, compilations:                                            
+249FM C  Favored ALPHA decays: 1993Bu09                                         
+249FM C  Ground state properties: 1997Mo25, 1995Mo29                            
+249FM C  Single-particle NILSSON levels: 1994Cw02                               
+249FM C                                                                         
+249FM C  1994Cw02 calculate the following single-particle level sequence:       
+249FM2C  GS 7/2[624], 0.07 MEV 9/2[734], 0.12 MEV 5/2[622]                      
+249FM  XA253NO A DECAY                                                          
+249FM  L 0            (7/2+)           2.6 M     7                              
+249FM2 L %EC+%B+=67 9$ %A=33 9                                                  
+249FM CL J         analogy with other ^N=149 nuclei (243PU, 245CM, 247CF).      
+249FM2CL Expected NILSSON model configuration is 7/2[624]                       
+249FM CL T         from 1966Ak01; other: 2.5 M 10 (1959Pe27)                    
+249FM CL $%EC+%B+,%A from ^N(ALPHA 249FM)/^N(ALPHA 253NO)=15/45 (1993An10)      
+249FM CL           From gross BETA-decay theory T(EC+B+) AP 5 M (1973Ta30)      
+249FM CL           Calculated: T(EC+B+)=39 S, T(A)=6E+4 S (1997Mo25)            
+249FM CL E         from 253NO A DECAY                                           
+249FM  L   125                                                                  
+249FMX L XREF=A                                                                 
+249FM  L   207                                                                  
+249FMX L XREF=A                                                                 
+249FM  L   233                                                                  
+249FMX L XREF=A                                                                 
+249FM  L   260                                                                  
+249FMX L XREF=A                                                                 
+                                                                                
+249FM    253NO A DECAY                 1997HE29                  99NDS    199911
+249FM  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253NO  P 0.0          (9/2-)           1.62 M    15              8400     SY    
+249FM  N                        1.0    LE                                       
+249FM C  From parent ALPHA (257RF) - daughter ALPHA (253NO)                     
+249FM2C  correlations there may be some indication that the 253NO ALPHA         
+249FM3C  decay involves the decay of two isomers. Possibly the 8063 ALPHA       
+249FM4C  are correlated with the ALPHAS from 3.9 S 257RF. However, on the       
+249FM5C  basis of the current data a final conclusion is not possible           
+249FM6C  (1997He29).                                                            
+249FM CL E         Calculated from QA(253NO)=8400 200 (systematics, 1995Au04)   
+249FM2CL and measured EA. Uncertainty given does not include the uncertainty    
+249FM3CL in QA.                                                                 
+249FM CA HF        R0(249FM)=1.48 2                                             
+249FM  L  125                                                                   
+249FM CL           May consist of an unresolved doublet                         
+249FM  A   8144         8    2   14    5                                        
+249FM CA           May consist of an unresolved doublet                         
+249FM  L    207    21                                                           
+249FM  A   8063    21  28    3     2.1 5                                        
+249FM  L    233    17                                                           
+249FM  A   8038    17  31    3     1.5 4                                        
+249FM  L    260    21                                                           
+249FM  A   8011    21  33    3     1.2 3                                        
+249FM CA E         others: 8.01 MEV 2 (1967Gh01), 8.01 MEV 3 (1967Mi03)         
+                                                                                
+249MD    ADOPTED LEVELS                                          99NDS    199911
+249MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249MD  Q  -4500    SY 8000   SY 1870   SY 8460   SY    1995AU04                 
+249MD CQ           Estimated DQ-=400, DSN=300, DSP=230, DQA=100 (1995Au04)      
+249MD C                                                                         
+249MD C                                                                         
+249MD C  Calculations, compilations:                                            
+249MD C  Favored ALPHA decay: 1993Bu09                                          
+249MD C  Ground state properties: 1997Mo25, 1995Mo29                            
+249MD C  Single-particle NILSSON levels: 1994Cw02                               
+249MD C                                                                         
+249MD C  1994Cw02 calculate the following single-particle level sequence:       
+249MD2C  GS 1/2[521], 0.31 MEV 7/2[514], 0.43 MEV 7/2[633], 0.68 MEV 9/2[624],  
+249MD3C  0.83 MEV 3/2[521]                                                      
+249MD C                                                                         
+249MD C  Assignment: 241AM(12C,4N), 243AM(12C,6N), parent of 245ES,             
+249MD2C  grandparent of 245CF (1973Es01).                                       
+249MD C                                                                         
+249MD C  Both 253LR isomers are parents of 24 S 249MD (1999He11)                
+249MD  XA253LR A DECAY (1.5 S)                                                  
+249MD  XB253LR A DECAY (0.57 S)                                                 
+249MD  L   0.0                         24 S      4                              
+249MDX L XREF=A                                                                 
+249MD2 L %A GT 60$ %EC+%B+ LE 40                                                
+249MD CL T         from 1973Es01. Other: 25 S +14-7 (1985He22)                  
+249MD CL J         1994Cw02 give the available NILSSON levels for ^Z=101        
+249MD2CL (see above).                                                           
+249MD CL %A        from ALPHA-ALPHA correlations %A>60 (1985He22); from         
+249MD2CL production cross-section considerations %EC+%B+<80 (1973Es01).         
+249MD CL           Calculated: T(A)=68 S, T(EC+B+)=90 S (1997Mo25)              
+249MD  L  0.0+X    20                                                           
+249MDX L XREF=A                                                                 
+249MD CL E         if the 1.5 S isomer is the GS of 253LR, then                 
+249MD2CL x=130 40 from QA=8990 40 (systematics, 1995Au04) and measured EA.      
+249MD  L  0.0+Y                                                                 
+249MDX L XREF=B                                                                 
+                                                                                
+249MD    253LR A DECAY (1.5 S)         1989HE11                  99NDS    199911
+249MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253LR  P  0.0+X                          1.5 S   +3-2           8990      SY    
+249MD  N                        0.9    1                                        
+249MD CN BR$>0.8 (1985He22); from IA(253LR)/IA(257DB)                           
+249MD2CN (1985He22,1986He28). The measurement is based on the number of ALPHAS  
+249MD3CN from both isomers in 253LR and 253DB.                                  
+249MD C  ALPHA-ALPHA correlation from evaporation residues implanted in         
+249MD2C  position-sensitive surface barrier detectors, FWHM=30 KEV. Daughter    
+249MD3C  of 257DB and parent of 249MD (1985He22).                               
+249MD CA HF        R0(249MD)=1.470 20                                           
+249MD  L  0.0+X                                                                 
+249MD CL E         if the 1.5 S isomer is the GS of 253LR, then                 
+249MD2CL x=130 40 from QA=8990 40 (systematics, 1995Au04) and measured EA.      
+249MD  A  8723     10  100   LE  1.2   3                                        
+249MD CA E         from 1999He11; others: 8740 (1992An16), 8722 20 (1985He22)   
+249MD CA HF        if branching=0.9 1 and IA=100                                
+                                                                                
+249MD    253LR A DECAY (0.57 S)        1999HE11                  99NDS    199911
+249MD  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+253LR  P  0.0+Y                          0.57 S  +7-6           8990      SY    
+249MD  N                        0.9    1                                        
+249MD CN BR$>0.8 (1985He22); from IA(253LR)/IA(257DB)                           
+249MD2CN (1985He22,1986He28). The measurement is based on the number of ALPHAS  
+249MD3CN from both isomers in 253LR and 253DB.                                  
+249MD C  ALPHA-ALPHA correlation from evaporation residues implanted in         
+249MD2C  position-sensitive surface barrier detectors, FWHM=30 KEV. Daughter    
+249MD3C  of 257DB and parent of 249MD (1985He22).                               
+249MD CA HF        R0(249MD)=1.470 20                                           
+249MD  L  0.0+Y                                                                 
+249MD  A  8794     10  100   LE   0.72 13                                       
+249MD CA E         from 1999He11; other 8800 20 (1985He22)                      
+249MD CA HF        if branching=0.9 1 and IA=100                                
+                                                                                
+249NO    ADOPTED LEVELS                                          99NDS    199911
+249NO  H TYP=FUL$AUT=AGDA ARTNA-COHEN$CIT=NDS 88, 155 (1999)$CUT=31-Jul-1999$   
+249NO  Q                        2.7E3  SY 9.17E3 SY    1995AU04                 
+249NO CQ           Estimated DSP=400, DQA=200 (1995Au04)                        
+249NO C                                                                         
+249NO C  Calculations: GS properties: 1997Mo25, 1995Mo29                        
+249NO C                                                                         
+249NO C  249NO has not been observed                                            
+249NO C  Calculations of 1997Mo25 give: Q(EC)=4.38 MEV, T(EC)=11 S,             
+249NO2C  QA=9.02 MEV, T(A)=1.35 S which suggests both ALPHA and EC decay.       
+                                                                                
