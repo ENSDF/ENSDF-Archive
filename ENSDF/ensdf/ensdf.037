@@ -1,0 +1,2314 @@
+ 37      COMMENTS                                                98NP     200103
+ 37   C  TITL$Evaluation for A=37                                               
+ 37   c  AUTH$P. M. ENDT, R.B. FIRESTONE                                        
+ 37   c  INST$Nuclear Science Division                                          
+ 37  #c       Lawrence Berkeley National Laboratory                             
+ 37  #c       1 Cyclotron Road                                                  
+ 37  #c       Berkeley, California 94720                                        
+ 37   c  CUT$January 1, 1999                                                    
+ 37   c  ABST$This evaluation of A=37 has been mostly excerpted from 1998En04   
+ 37  2c  ("Energy Levels of A=21-44 Nuclei (vii), P.M. Endt, Nucl. Phys.        
+ 37  3c  A633, 1 (1998) and 1990En08"), ("Energy Levels of A=21-44 Nuclei (vii),
+ 37  2c  P.M. Endt,Nuclear Phys. A521, 1 (1990) and 1978En02"), ("Energy Levels 
+ 37  4c  of A=21-44 Nuclei (vi), P.M. Endt and C. Van der Leun, Nucl. Phys.     
+ 37  5c  A210,1 (1978)") by R.B. Firestone, LBNL Berkeley. Coverage             
+ 37  6c  includes properties of adopted levels and |g rays, decay-scheme        
+ 37  7c  data (energies, intensities and placement of radiations), and cross    
+ 37  8c  reference entries. These latter associate levels seen in various       
+ 37  9c  reactions ( or decay modes) with specific adopted levels. For more     
+ 37  ac  details it would be necessary to consult 1998En04, 1990En08 following  
+ 37  dc  changes are made. Mean-lives are converted to half-lives, and the sign 
+ 37  ec  convention for the g-ray mixing ratios,|d, is reversed.  |g-rays are   
+ 37  fc  calculated from the adopted excitation energies, corrected for recoil. 
+ 37   c  COMM$The compiler (RBF) thanks J. Zipkin for volunteering her services 
+ 37  2c  to this project.                                                       
+ 37   C  CIT$NP A633, 1 (1988)                                                  
+                                                                                
+ 37      REFERENCES                                                             
+ 37    R 1946BL01 JOUR HPACA 19 137                                             
+ 37    R 1958SC29 JOUR PHRVA 110 1414                                           
+ 37    R 1959EL41 JOUR NSENA 5 55                                               
+ 37    R 1964HA42 JOUR PRLTA 13 764                                             
+ 37    R 1964KA24 JOUR PHLTA 12 229                                             
+ 37    R 1965ST09 JOUR SCIEA 148 1325                                           
+ 37    R 1966HO03 JOUR NUPHA 79 505                                             
+ 37    R 1966MC13 JOUR NUPHA 88 257                                             
+ 37    R 1966PO12 JOUR PHRVA 152 995                                            
+ 37    R 1967GO18 JOUR PHRVA 161 1156                                           
+ 37    R 1969DU08 JOUR PHRVA 185 1515                                           
+ 37    R 1970AJ01 JOUR NUPAB A142 641                                           
+ 37    R 1970HA56 JOUR PHSTB 1 85                                               
+ 37    R 1970TH05 JOUR NUPAB A150 531                                           
+ 37    R 1971CA40 JOUR NUPAB A176 273                                           
+ 37    R 1971CH09 JOUR NUPAB A164 307                                           
+ 37    R 1971IV01 JOUR NUPAB A163 418                                           
+ 37    R 1971RA03 JOUR PRVCA C3 1152                                            
+ 37    R 1971SE04 JOUR PRVCA C3 2314                                            
+ 37    R 1972BR45 JOUR PRVCA C6 1298                                            
+ 37    R 1972LU02 JOUR PRVCA C6 196                                             
+ 37    R 1972TA10 JOUR CJPHA 50 1182                                            
+ 37    R 1972WO17 JOUR NUPAB A192 279                                           
+ 37    R 1973BE23 JOUR PRVCA C8 210                                             
+ 37    R 1973BE26 JOUR PRVCA C8 660                                             
+ 37    R 1973BR26 JOUR NCLTA 8 342                                              
+ 37    R 1973CO26 JOUR IJARA 24 391                                             
+ 37    R 1973KR04 JOUR NUPAB A202 530                                           
+ 37    R 1973PI10 JOUR PHSTB 9 236                                              
+ 37    R 1974DO12 JOUR NUPAB A230 329                                           
+ 37    R 1974GA12 JOUR JPAGB A7 83                                              
+ 37    R 1974LI09 JOUR NUPAB A223 620                                           
+ 37    R 1974SE11 JOUR NUPAB A234 130                                           
+ 37    R 1975AV03 JOUR RRPQA 20 959                                             
+ 37    R 1975KI10 JOUR PRVCA C12 21                                             
+ 37    R 1975NO01 JOUR JPHGB G1 35                                              
+ 37    R 1975PA08 JOUR NUPAB A250 309                                           
+ 37    R 1975VA15 JOUR CJPHA 53 2534                                            
+ 37    R 1976CO11 JOUR JPHGB G2 131                                             
+ 37    R 1976MA14 JOUR NUPAB A258 341                                           
+ 37    R 1976ME03 JOUR JOPQA 37 1                                               
+ 37    R 1976NO05 JOUR JPHGB G2 569                                             
+ 37    R 1976WA11 JOUR PRVCA C14 996                                            
+ 37    R 1977AZ01 JOUR PRVCA C15 1847                                           
+ 37    R 1977NA10 JOUR PRVCA C15 1959                                           
+ 37    R 1978BA56 JOUR PRVCA C18 2110                                           
+ 37    R 1978NA04 JOUR PRVCA C17 916                                            
+ 37    R 1979AU03 JOUR ZPAAD A289 255                                           
+ 37    R 1979WE10 JOUR PRLTA 43 1859                                            
+ 37    R 1984NO05 JOUR NUPAB 423 197                                            
+ 37    R 1984PI03 JOUR NUPAB 414 219                                            
+ 37    R 1984RA09 JOUR PRVCA 30 26                                              
+ 37    R 1984TH08 JOUR PRVCA 30 1442                                            
+ 37    R 1986DU07 JOUR ZPAAD 324 487                                            
+ 37    R 1986LA10 JOUR ZPAAD 323 375                                            
+ 37    R 1988DE03 JOUR NUPAB 476 316                                            
+ 37    R 1988MU08 JOUR ZPAAD 330 63                                             
+ 37    R 1989EC01 JOUR NUPAB 491 205                                            
+ 37    R 1989GE09 JOUR FECAA 20 930                                             
+ 37    R 1989RA17 JOUR ADNDA 42 189                                             
+ 37    R 1990EN08 JOUR NUPAB 521 1                                              
+ 37    R 1991GA23 JOUR PRLTA 67 3654                                            
+ 37    R 1991JA11 JOUR PRAMC 37 269                                             
+ 37    R 1991OR01 JOUR PYLBB 258 29                                             
+ 37    R 1992MO15 JOUR ZPAAD 342 273                                            
+ 37    R 1992WI13 JOUR NUPAB 549 223                                            
+ 37    R 1995AU04 JOUR NUPAB 595 409                                            
+ 37    R 1995MA36 JOUR PRVCA 51 2806                                            
+ 37    R 1995REZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P587,Reeder  
+ 37    R 1995TR03 JOUR PYLBB 349 267                                            
+ 37    R 1996SA34 JOUR PRVCA 54 R2802                                           
+ 37    R 1997AU04 JOUR NUPAB 624 1                                              
+ 37    R 1997BE42 JOUR NUPAB 621 235c                                           
+ 37    R 1997KA10 JOUR PRVCA 55 640                                             
+ 37    R 1997TR05 JOUR NUPAB 620 191                                            
+ 37    R 1998EN04 JOUR NUPAB 633 1                                              
+ 37    R 1999IB01 JOUR PRVCA 59 642                                             
+                                                                                
+ 37MG    ADOPTED LEVELS                                          98NP     200103
+ 37MG  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37MG2 H CUT=1-Jan-1999$                                                        
+ 37MG C  181Ta(50Ti,x),E=80 MeV/nucleon; measured fragment total energy, TOF,   
+ 37MG2C  (1996Sa34,1997Au04)                                                    
+ 37MG  Q 19500     SY-100    SY                        1995AU04                 
+ 37MG  L 0.0             (7/2-)        260 NS    GT                             
+ 37MG2 L %B-=100$%B-N=?                                                         
+ 37MG CL T$from 1996Sa34                                                        
+ 37MG CL J$from systematics                                                     
+                                                                                
+ 37AL    ADOPTED LEVELS                1991OR01                  98NP     200103
+ 37AL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AL2 H CUT=1-Jan-1999$                                                        
+ 37AL C  Existence established in TA(48CA,X) by 1991Or01.                       
+ 37AL  Q 1.61E4     6 4.4E3   6 18600  SY-1.83E4  16   1995AU04                 
+ 37AL  L 0                                                                      
+ 37AL3 L %B-=100                                                                
+                                                                                
+ 37SI    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 37SI  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37SI2 H CUT=1-Jan-1999$                                                        
+ 37SI C  TOF spectrometer at the LAMPF accelerator (1995ReZZ,1997Au04)          
+ 37SI C  Particle stability established in 238U(40AR,X) (1979Au03) and          
+ 37SI2C  beryllium + 48CA reactions (1979We10).                                 
+ 37SI CL E$from COULOMB EXCITATION 1999IB01:                                    
+ 37SI  Q 12.47E+3  132.19E+3 1619.73E+330-14.2E+32     1995AU04                 
+ 37SI  L  0.0            (7/2-)        90 MS     60                             
+ 37SI2 L %B-=100$%B-N=17 13                                                     
+ 37SI CL T$from 1995ReZZ                                                        
+ 37SI CL J$from systematics                                                     
+ 37SI  L 1437      27                                                           
+ 37SI  G 1437      27 100       E2                                              
+ 37SI2 G BE2=0.101 45                                                           
+                                                                                
+ 37P     ADOPTED LEVELS                                          98NP     200103
+ 37P   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37P 2 H CUT=1-Jan-1999$                                                        
+ 37P   Q 7900      40 6820   40 1.388E411 -12910 80    1995AU04                 
+ 37P   L 0                             2.31 S    13                             
+ 37P 2 L %B-=100                                                                
+ 37P  CL T$from 1986Du07.                                                       
+                                                                                
+ 37S     ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S   XA37P B- DECAY                                                           
+ 37S   XB38P B-N DECAY                                                          
+ 37S   XC36S(N,G) E=THERMAL                                                     
+ 37S   XD36S(D,P)                                                               
+ 37S   XE37CL(T,3HE) E=20 MEV                                                   
+ 37S  PN                                                                     6  
+ 37S   Q 4865.30   25 4303.58 9 13934  13 -8829  16    1995AU04                 
+ 37S   L 0            7/2-             5.05 M    2                              
+ 37S X L XREF=ACDE                                                              
+ 37S 2 L %B-=100                                                                
+ 37S  CL T$weighted average of 5.04 MIN 2 (1946Bl01), 5.07 MIN 1                
+ 37S 2CL (1959El41), and 4.99 MIN 2 (1974Li09).                                 
+ 37S   L 646.18     1 3/2-                                                      
+ 37S X L XREF=ACDE                                                              
+ 37S   G     646.17   100                                                       
+ 37S   L 1397.51   18 3/2+,(5/2+)                                               
+ 37S X L XREF=ACDE                                                              
+ 37S   G     751.32   100                                                       
+ 37S   L 1991.93    5 3/2-                                                      
+ 37S X L XREF=CD                                                                
+ 37S   G    1345.72   100    AP                                                 
+ 37S   G    1991.87   32     AP                                                 
+ 37S   L 2022.87   10 7/2-,(5/2-)                                               
+ 37S X L XREF=CDE                                                               
+ 37S   G    1376.66   100    AP                                                 
+ 37S   G    2022.81   61     AP                                                 
+ 37S   L 2514.8     3 5/2-,(7/2-)                                               
+ 37S X L XREF=D                                                                 
+ 37S   L 2637.86    3 1/2-                                                      
+ 37S X L XREF=CD                                                                
+ 37S   G    1991.62   100                                                       
+ 37S   L 2776.3     7                                                           
+ 37S X L XREF=DE                                                                
+ 37S   L 2978      15                                                           
+ 37S X L XREF=E                                                                 
+ 37S   L 3120       2 9/2+,(7/2+)                                               
+ 37S X L XREF=D                                                                 
+ 37S   L 3261.90    5 3/2-                                                      
+ 37S X L XREF=CDE                                                               
+ 37S   G    1239.01   52      8                                                 
+ 37S   G    2615.62   100     8                                                 
+ 37S   L 3355.4     4                                                           
+ 37S X L XREF=DE                                                                
+ 37S   L 3442.1     4 7/2-,(5/2-)                                               
+ 37S X L XREF=DE                                                                
+ 37S   L 3492.71    8 3/2-                                                      
+ 37S X L XREF=CD                                                                
+ 37S   G    1469.81   100                                                       
+ 37S   L 3555       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 3605       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 3666       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 3918       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 3967       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4008       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4072       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4368       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4411       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4471       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4492       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4548       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4675       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4745       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4858       2 5/2-                                                      
+ 37S X L XREF=D                                                                 
+ 37S   L 4880       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 4893       2                                                           
+ 37S X L XREF=D                                                                 
+ 37S   L 5054       2 9/2+,(7/2+)                                               
+ 37S X L XREF=D                                                                 
+ 37S   L 5090       2 9/2+,(7/2+)                                               
+ 37S X L XREF=D                                                                 
+ 37S   L 5122       2 9/2+,(7/2+)                                               
+ 37S X L XREF=D                                                                 
+ 37S   L 5505       2 5/2-                                                      
+ 37S X L XREF=D                                                                 
+ 37S   L 5666       2 5/2-                                                      
+ 37S X L XREF=D                                                                 
+ 37S   L 5720       2 5/2-                                                      
+ 37S X L XREF=D                                                                 
+                                                                                
+ 37S     37P B- DECAY                  1986DU07                  98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S  CG RI$Relative to RI=100 4 for 646.2G.                                    
+ 37P   P 0                             2.31 S    13             7900      40    
+ 37S   N                        1.0                                             
+ 37S  PN                                                                     5  
+ 37S   G 1582.9     4 74.4   30                                                 
+ 37S   G 2100.8     4 6.1     8                                                 
+ 37S   G 2254.1     4 8.2    10                                                 
+ 37S   L 0            7/2-             5.05 M    2                              
+ 37S   L 646.18     1 3/2-                                                      
+ 37S   G     646.17   100     4                                                 
+ 37S   L 1397.51   18 3/2+,(5/2+)                                               
+ 37S   G     751.32   7.2     6                                                 
+                                                                                
+ 37S     38P B-N DECAY                 1988MU08                  98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S  C  %B-N LT 10.                                                            
+ 38P   P 0                             0.64 S    14             4160      SY    
+ 37S   N                       0.10    LT              0.10   LT                
+                                                                                
+ 37S     36S(N,G) E=THERMAL            1984RA09,1997BE42         98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S  C  MEASURED EG, IG WITH PAIR SPECTROMETER.                                
+ 37S  CL E,J,T$from ADOPTED LEVELS                                              
+ 37S  CG M,MR$from ADOPTED GAMMAS                                               
+ 37S   N 0.45       5                                                           
+ 37S  CN NR$NORMALIZED ASSUMING IG(GS)=100.                                     
+ 37S   L 0           7/2-              5.05 M    2                              
+ 37S   L 646.18    1 3/2-                                                       
+ 37S   G 646.171   14 215    23                                                 
+ 37S   L 1397.51   18 (3/2+,5/2+)                                               
+ 37S   G 751.32    18 1.5    3                                                  
+ 37S   L 1991.93   5 3/2-                                                       
+ 37S   G 1345.75   5 7.3     8                                                  
+ 37S   G 1991.9    5 2       AP                                                 
+ 37S   L 2022.87   10 (5/2-,7/2-)                                               
+ 37S   G 1376.99   21 1.2    3                                                  
+ 37S   G 2022.9    5 3       AP                                                 
+ 37S   L 2637.86   3 1/2-                                                       
+ 37S   G 1991.585  36 54     7                                                  
+ 37S   L 3261.90   5 3/2-                                                       
+ 37S   G 1239.18   11 3.1    5                                                  
+ 37S   G 2615.68   12 6.0    10                                                 
+ 37S   L 3492.71   8 3/2-                                                       
+ 37S   G 1469.50   22 1.4    3                                                  
+ 37S   L 4303.58   9  1/2+                                                      
+ 37S  CL E$from 1995AU04. OBSERVED DEEXCITATION INTENSITY IS 105% OF GS FEEDING 
+ 37S   G 810.85    7 2.4     3                                                  
+ 37S   G 1041.713  35 8.1    10                                                 
+ 37S   G 1665.695  22 52     7                                                  
+ 37S   G 2311.65   8 9.4     12                                                 
+ 37S   G 3657.28   7 161     18                                                 
+                                                                                
+ 37S     36S(D,P)                                                98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S  C  1984PI03: 36S(D,P) E=12.3 MEV                                          
+ 37S  C  1984TH08: 36S(D,P) E=25 MEV                                            
+ 37S  C  1989EC01: 36S(POL D,P) E=20 MEV                                        
+ 37S   L 0                                             3        4.0             
+ 37S   L 645.85    17                                  1        2.2             
+ 37S   L 1397.9    3                                   2        0.10            
+ 37S   L 1991.1    2                                   1        0.11            
+ 37S   L 2020.9    5                                   3        0.03            
+ 37S   L 2514.8    3                                   3        0.10            
+ 37S   L 2637.8    2                                   1        0.94            
+ 37S   L 2776.3    7                                                           ?
+ 37S   L 3120      2                                   4        0.09            
+ 37S   L 3262.6    2                                   1        0.31            
+ 37S   L 3355.4    4                                                            
+ 37S   L 3442.1    4                                   3        0.12            
+ 37S   L 3493.3    3                                   1        0.14            
+ 37S   L 3555      2                                                            
+ 37S   L 3605      2                                                            
+ 37S   L 3666      2                                                            
+ 37S   L 3918      2                                                            
+ 37S   L 3967      2                                                            
+ 37S   L 4003      3                                                            
+ 37S   L 4072      2                                                            
+ 37S   L 4368      2                                                            
+ 37S   L 4411      2                                                            
+ 37S   L 4471      2                                                            
+ 37S   L 4492      2                                                            
+ 37S   L 4548      2                                                            
+ 37S   L 4675      2                                                            
+ 37S   L 4745      2                                                            
+ 37S   L 4858      2                                   3        0.11            
+ 37S   L 4880      2                                                            
+ 37S   L 4898      2                                                            
+ 37S   L 5054      2                                   4        (0.06)          
+ 37S   L 5090      2                                   4        0.09            
+ 37S   L 5122      2                                   4        0.06            
+ 37S   L 5505      2                                   3        0.80            
+ 37S   L 5666      2                                   3        0.68            
+ 37S   L 5720      2                                   3        0.35            
+                                                                                
+ 37S     37CL(T,3HE) E=20 MEV          1970AJ01                  98NP     200103
+ 37S   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37S 2 H CUT=1-Jan-1999$                                                        
+ 37S   L 0                                                                      
+ 37S   L 647       15                                                           
+ 37S   L 1399      20                                                          ?
+ 37S   L 2020      20                                                           
+ 37S   L 2775      15                                                           
+ 37S   L 2978      15                                                           
+ 37S   L 3262      15                                                          ?
+ 37S   L 3337      15                                                           
+ 37S   L 3430      30                                                           
+                                                                                
+ 37CL    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 37CA  H TYP=FMT$AUT=J. TULI$DAT=23-JUN-2003$COM=Fixed JPI(Y)$                  
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL  XA37S B- DECAY                                                           
+ 37CL  XB37AR EC DECAY                                                          
+ 37CL  XC(HI,XNG)                                                               
+ 37CL  XD34S(A,PG)                                                              
+ 37CL  XE36S(P,G),(P,P')                                                        
+ 37CL  XF37CL(P,P'G)                                                            
+ 37CL  XG38AR(D,3HE)                                                            
+ 37CL  XH3H(35CL,PG) E=55 MEV                                                   
+ 37CL  XI37CL(N,N'): E=FAST                                                     
+ 37CL PN                                                                     6  
+ 37CL  Q -813.5     310310.96 9 8386.5323 -7848.711    1995AU04                 
+ 37CL  L 0            3/2+             STABLE                                   
+ 37CLX L XREF=ABCDEFGHI                                                         
+ 37CL2 L MOMM1=+0.6841236 4$ MOME2=-0.06493 2                                   
+ 37CL CL MOMM1,MOME2$From 1989Ra17                                              
+ 37CL  L 1726.58    4 1/2+             130 FS    20                             
+ 37CLX L XREF=DEFGI                                                             
+ 37CL  G    1726.54   100       M1+E2    -0.25   2                              
+ 37CLB G BM1W=0.031 5$BE2W=2.3 5                                                
+ 37CL  L 3086.14    7 5/2+             27 FS     6                              
+ 37CLX L XREF=ADEFGI                                                            
+ 37CL  G    1359.53   0.5    LT                                                 
+ 37CL  G    3086.00   100       M1+E2    +0.74   2                              
+ 37CLB G BM1W=0.018 4$BE2W=3.6 9                                                
+ 37CL  L 3103.50    2 7/2-             15 PS     2                              
+ 37CLX L XREF=ACDEFGHI                                                          
+ 37CL  G    1376.89   0.1    LT                                                 
+ 37CL  G    3103.36   100       M2+E3    +0.18   1                              
+ 37CLB G BM2W=0.63 9$BE3W=11.3 20                                               
+ 37CL  L 3626.82    6 3/2(+)           31 FS     7                              
+ 37CLX L XREF=DEF                                                               
+ 37CL  G     523.32   0.8    LT                                                 
+ 37CL  G     540.68   1.8    LT                                                 
+ 37CL  G    1900.19   75      4                                                 
+ 37CL  G    3626.63   100     4                                                 
+ 37CL  L 3707.79    9 3/2+             45 FS     11                             
+ 37CLX L XREF=DEF                                                               
+ 37CL  G     604.28   1.4    LT                                                 
+ 37CL  G     621.64   14      2 M1+E2    +0.19   16                             
+ 37CLB G BM1W=0.20 6                                                            
+ 37CL  G    1981.15   23      4                                                 
+ 37CL  G    3707.59   100     4                                                 
+ 37CL  L 3741.22   11 5/2-             21 FS     6                              
+ 37CLX L XREF=ADEF                                                              
+ 37CL  G     637.71   1      LT                                                 
+ 37CL  G     655.07   1      LT                                                 
+ 37CL  G    2014.58   1      LT                                                 
+ 37CL  G    3741.02   100       E1(+M2)  +0.02   2                              
+ 37CLB G BE1W=0.00055 16                                                        
+ 37CL  L 4009.87    8 9/2-             23 PS     2                              
+ 37CLX L XREF=ACDEFGH                                                           
+ 37CL  G     383.05   4.4    LT                                                 
+ 37CL  G     906.36   100     2 M1+E2    +0.52   4                              
+ 37CLB G BM1W=0.00070 7$BE2W=0.81 12                                            
+ 37CL  G     923.72   1.4    LT                                                 
+ 37CL  G    2283.21   2.8    LT                                                 
+ 37CL  G    4009.64   45      2 E3(+M4)  0.00    2                              
+ 37CLB G BE3W=12.1 12                                                           
+ 37CL  L 4016.29    7 3/2+             100 FS    30                             
+ 37CLX L XREF=DEF                                                               
+ 37CL  G     275.07   2      LT                                                 
+ 37CL  G     308.50   2      LT                                                 
+ 37CL  G     389.47   2      LT                                                 
+ 37CL  G     912.78   2      LT                                                 
+ 37CL  G     930.14   100     6 M1+E2    -0.12   8                              
+ 37CLB G BM1W=0.13 4                                                            
+ 37CL  G    2289.63   40      4                                                 
+ 37CL  G    4016.05   69      6                                                 
+ 37CL  L 4176.64    9 3/2-             0.8 PS    +14-3                          
+ 37CLX L XREF=DEF                                                               
+ 37CL  G     435.42   4.8    24                                                 
+ 37CL  G     468.85   4.8    LT                                                 
+ 37CL  G     549.82   62      5                                                 
+ 37CL  G    1073.12   21      5 E2(+M3)  +0.06   10                             
+ 37CL  G    1090.48   50      5 E1(+M2)  -0.03   5                              
+ 37CL  G    2449.97   10     LT                                                 
+ 37CL  G    4176.39   100     5                                                 
+ 37CL  L 4268.87    9 1/2+             40 FS     15                             
+ 37CLX L XREF=D(*)EFG(*)                                                        
+ 37CL  G     527.65   1      LT                                                 
+ 37CL  G     561.08   2      LT                                                 
+ 37CL  G     642.04   2      LT                                                 
+ 37CL  G    1165.35   1      LT                                                 
+ 37CL  G    1182.71   1      LT                                                 
+ 37CL  G    2542.20   100                                                       
+ 37CL  G    4268.60   3      LT                                                 
+ 37CL  L 4272.59    8 7/2-             75 FS     30                             
+ 37CLX L XREF=AD(*)EFG(*)                                                       
+ 37CL  G     531.37   2.1    11                                                 
+ 37CL  G     564.80   1      LT                                                 
+ 37CL  G     645.76   1      LT                                                 
+ 37CL  G    1169.07   100.0  11 M1+E2    -0.06   2                              
+ 37CLB G BM1W=0.17 7                                                            
+ 37CL  G    1186.43   3.2    11                                                 
+ 37CL  G    2545.92   2.2    LT                                                 
+ 37CL  G    4272.32   2.2    LT                                                 
+ 37CL  L 4396.3     2 5/2              13 FS     5                              
+ 37CLX L XREF=ADEF                                                              
+ 37CL  G      655.1   2       1                                                 
+ 37CL  G      688.5   2      LT                                                 
+ 37CL  G      769.5   2      LT                                                 
+ 37CL  G     1292.8   2      LT                                                 
+ 37CL  G     1310.1   2      LT                                                 
+ 37CL  G     2669.6   3      LT                                                 
+ 37CL  G     4396.0   100     1 D+Q      +0.04   3                              
+ 37CL  L 4459.97   15 7/2-             55 FS     20                             
+ 37CLX L XREF=DEF                                                               
+ 37CL  G     718.74   1.8    LT                                                 
+ 37CL  G     752.17   1.8    LT                                                 
+ 37CL  G     833.14   1.8    LT                                                 
+ 37CL  G    1356.44   100     2                                                 
+ 37CL  G    1373.80   75      2 E1(+M2)  0.00    2                              
+ 37CLB G BE1W=0.0018 7                                                          
+ 37CL  G    2733.28   8      LT                                                 
+ 37CL  G    4459.68   8      LT                                                 
+ 37CL  L 4545.6     4 11/2-            2.4 PS    7                              
+ 37CLX L XREF=CDF                                                               
+ 37CL  G      535.7   100       M1+E2    +0.07   4                              
+ 37CLB G BM1W=0.059 18                                                          
+ 37CL  G     1442.1   5      LT                                                 
+ 37CL  L 4801.21   11 5/2+             7 FS      LT                             
+ 37CLX L XREF=EG                                                                
+ 37CL  G    1059.97   2      LT                                                 
+ 37CL  G    1093.40   2      LT                                                 
+ 37CL  G    1174.37   2      LT                                                 
+ 37CL  G    1697.67   2      LT                                                 
+ 37CL  G    1715.03   1      LT                                                 
+ 37CL  G    3074.49   2      LT                                                 
+ 37CL  G    4800.87   100       M1+E2    -0.236  14                             
+ 37CL  L 4810.9     3 7/2              40 FS     9                              
+ 37CLX L XREF=EDF                                                               
+ 37CL  G     1069.7   27      4 D+Q      +0.03   2                              
+ 37CL  G     1103.1   1.2    LT                                                 
+ 37CL  G     1184.1   1.2    LT                                                 
+ 37CL  G     1707.4   100     4 D+Q      -0.03   2                              
+ 37CL  G     1724.7   1.2    LT                                                 
+ 37CL  G     3084.2   1.2    LT                                                 
+ 37CL  L 4837.61   10 5/2              4 FS      2                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G    1096.37   1.4    LT                                                 
+ 37CL  G    1129.80   1.4    LT                                                 
+ 37CL  G    1210.77   1.4    LT                                                 
+ 37CL  G    1734.07   7       3                                                 
+ 37CL  G    1751.43   32      4                                                 
+ 37CL  G    3110.89   1.4    LT                                                 
+ 37CL  G    4837.27   100     6 D+Q      +0.047  13                             
+ 37CL  L 4853.96   13 3/2              3 FS      LT                             
+ 37CLX L XREF=DEF                                                               
+ 37CL  G    1112.72   25      3 [D]                                             
+ 37CL  G    1146.15   10     LT                                                 
+ 37CL  G    1227.12   63      6 [D]                                             
+ 37CL  G    1750.42   16     LT                                                 
+ 37CL  G    1767.77   53      6 [D]                                             
+ 37CL  G    3127.24   100    22                                                 
+ 37CL  G    4853.62   72     19                                                 
+ 37CL  L 4904.2     7 7/2+             24 FS     11                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1163.0   3.8    LT                                                 
+ 37CL  G     1196.4   3.8    LT                                                 
+ 37CL  G     1277.4   3.8    LT                                                 
+ 37CL  G     1800.7   5      LT                                                 
+ 37CL  G     1818.0   25      9 M1(+E2)  +0.03   5                              
+ 37CL  G     3177.5   10     LT                                                 
+ 37CL  G     4903.8   100     9 E2(+M3)  +0.04   5                              
+ 37CLB G BE2W=0.9 4                                                             
+ 37CL  L 4920.6    10 (7/2 TO 11/2-)   55 FS     30                             
+ 37CLX L XREF=DF                                                                
+ 37CL  G      910.7   35     14                                                 
+ 37CL  G     1817.1   100    14                                                 
+ 37CL  L 4923       4                  140 FS    LT                             
+ 37CLX L XREF=F                                                                 
+ 37CL  G       4923   100                                                       
+ 37CL  L 4960.8     5 3/2              14 FS     6                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1219.6   4.8    LT                                                 
+ 37CL  G     1253.0   2.4    LT                                                 
+ 37CL  G     1334.0   2.4    LT                                                 
+ 37CL  G     1857.2   3.6    LT                                                 
+ 37CL  G     1874.6   100     6                                                 
+ 37CL  G     3234.1   6      LT                                                 
+ 37CL  G     4960.4   18      6                                                 
+ 37CL  L 4974       3                                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G        964   82                                                       ?
+ 37CLF G FL=4009.87                                                             
+ 37CL  G       1870   100                                                      ?
+ 37CL  L 5009.3     8 (1/2,3/2,5/2)    5 FS      3                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1268.1   2      LT                                                 
+ 37CL  G     1301.5   2      LT                                                 
+ 37CL  G     1382.5   2      LT                                                 
+ 37CL  G     1905.7   3      LT                                                 
+ 37CL  G     1923.1   3      LT                                                 
+ 37CL  G     3282.6   5      LT                                                 
+ 37CL  G     5008.9   100                                                       
+ 37CL  L 5055.2     5 (1/2 TO 5/2+)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1314.0   4.2    LT                                                 
+ 37CL  G     1347.4   4.2    LT                                                 
+ 37CL  G     1951.6   8      LT                                                 
+ 37CL  G     3328.5   43     11                                                 
+ 37CL  G     5054.8   100    11                                                 
+ 37CL  L 5059.1     7 (3/2- TO 7/2+)                                            
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1317.9   10     LT                                                 
+ 37CL  G     1351.3   10     LT                                                 
+ 37CL  G     1432.3   18      9                                                 
+ 37CL  G     1955.5   27      9                                                 
+ 37CL  G     1972.9   36      9                                                 
+ 37CL  G     3332.4   10     LT                                                 
+ 37CL  G     5058.7   100    15                                                 
+ 37CL  L 5143       5                                                          ?
+ 37CL  G       5143   100                                                      ?
+ 37CL  L 5228.7     7 (1/2,3/2,5/2)    7 FS      LT                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1487.4   4.4    LT                                                 
+ 37CL  G     1520.9   4.4    LT                                                 
+ 37CL  G     1601.8   11      3                                                 
+ 37CL  G     2125.1   4.4    LT                                                 
+ 37CL  G     2142.5   4.4    LT                                                 
+ 37CL  G     3501.9   8      LT                                                 
+ 37CL  G     5228.3   100     3                                                 
+ 37CL  L 5270.6     4 13/2-            2.4 PS    6                              
+ 37CLX L XREF=CD                                                                
+ 37CL  G      725.0   100       M1+E2    +0.11   2                              
+ 37CLB G BM1W=0.024 6$BE2W=1.9 9                                                
+ 37CL  G     1260.7   5      LT                                                 
+ 37CL  L 5283       3                                                           
+ 37CL  G       3556   100                                                       
+ 37CL  L 5307.4     5 (1/2+ TO 5/2+)                                            
+ 37CLX L XREF=D(*)E                                                             
+ 37CL  G     2221.2   100    20                                                 
+ 37CL  G     3580.6   50     14                                                 
+ 37CL  G     5307.0   50     14                                                 
+ 37CL  L 5317.1     7 (3/2 TO 7/2+)                                             
+ 37CLX L XREF=D(*)E                                                             
+ 37CL  G     1575.8   67     16                                                 
+ 37CL  G     1609.3   4.4    LT                                                 
+ 37CL  G     1690.2   8      LT                                                 
+ 37CL  G     2213.5   6      LT                                                 
+ 37CL  G     2230.9   100    22                                                 
+ 37CL  G     3590.3   6      LT                                                 
+ 37CL  G     5316.7   56     16                                                 
+ 37CL  L 5372.5     6 (1/2,3/2,5/2)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1631.2   100    13                                                 
+ 37CL  G     1664.7   20     LT                                                 
+ 37CL  G     1745.6   16     LT                                                 
+ 37CL  G     2268.9   16     LT                                                 
+ 37CL  G     2286.3   16     LT                                                 
+ 37CL  G     3645.7   100    13                                                 
+ 37CL CG           Also, additional G ray (RI=50) from 5372.5 level.            
+ 37CL  L 5379       4 (5/2-,9/2)       100 FS    40                             
+ 37CLX L XREF=D                                                                 
+ 37CL  G       2275   100                                                       
+ 37CL  L 5406      20 (1/2,3/2)                                                 
+ 37CLX L XREF=D                                                                 
+ 37CL  G       3679   100                                                       
+ 37CL  L 5490.68   11 5/2+             15 FS     6                              
+ 37CLX L XREF=EG                                                                
+ 37CL  G    1749.42   16     LT                                                 
+ 37CL  G    1782.84   100    30                                                 
+ 37CLB G BM1W=0.08 4                                                            
+ 37CL  G    2387.10   67     17 [E1]                                            
+ 37CLB G BE1W=0.0006 3                                                          
+ 37CL  G    2404.46   67     17                                                 
+ 37CL  G    3763.89   10     LT                                                 
+ 37CL  G    5490.24   50     17                                                 
+ 37CL CG           Also, additional G ray (RI=50) from 5490.7 level.            
+ 37CL  L 5528.4     6 9/2              210 FS    70                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1518.5   100    13                                                 
+ 37CL  G     5528.0   6      LT                                                 
+ 37CL CG           Also, additional G ray (RI=25) from 5528.4 level.            
+ 37CL  L 5547       3 (7/2- TO 13/2-)                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       1001   100    10                                                 
+ 37CL  G       1537   100    10                                                 
+ 37CLF G FL=4009.87                                                             
+ 37CL  L 5570.1     3 (3/2- TO 7/2)    12 FS     6                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1110.1   12      3                                                 
+ 37CL  G     1828.8   12      3                                                 
+ 37CL  G     1862.3   2.6    LT                                                 
+ 37CL  G     1943.2   2.6    LT                                                 
+ 37CL  G     2466.5   100     3                                                 
+ 37CL  G     2483.9   9       3                                                 
+ 37CL  G     3843.3   8      LT                                                 
+ 37CL  G     5569.6   2.6    LT                                                 
+ 37CL  L 5595      20                                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       2509   100                                                       
+ 37CLF G FL=3086.14                                                             
+ 37CL3 G FL=3086.14                                                             
+ 37CL  L 5617.9     9 (1/2,3/2,5/2)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1876.6   14      6                                                 
+ 37CL  G     1910.1   4.6    LT                                                 
+ 37CL  G     1991.0   4.6    LT                                                 
+ 37CL  G     2514.3   4.6    LT                                                 
+ 37CL  G     2531.7   4.6    LT                                                 
+ 37CL  G     3891.1   6      LT                                                 
+ 37CL  G     5617.4   100     6                                                 
+ 37CL  L 5645.3     3 (3/2,5/2)+       9 FS      LT                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1904.0   8      LT                                                 
+ 37CL  G     1937.5   21      7                                                 
+ 37CL  G     2018.4   8      LT                                                 
+ 37CL  G     2559.1   100    14                                                 
+ 37CL  G     3918.5   12     LT                                                 
+ 37CL CG           Also, additional G ray (RI=21) from 5645.3 level.            
+ 37CL  L 5700.9     5 9/2-             210 FS    LT                             
+ 37CLX L XREF=DE                                                                
+ 37CL  G     1155.3   83     17 M1(+E2)  +0.03   6                              
+ 37CL  G     1240.9   100    17 M1(+E2)  -0.01   3                              
+ 37CL  G     1428.3   67     17                                                 
+ 37CL  G     2074.0   16     LT                                                 
+ 37CL  G     3974.1   16     LT                                                 
+ 37CL CG           Also, additional G ray (RI=83) from 5700.9 level.            
+ 37CL  L 5726.3     3 7/2-             15 FS     6                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1716.4   17      8                                                 
+ 37CL  G     1985.0   100     8                                                 
+ 37CL  G     2018.5   6      LT                                                 
+ 37CL  G     2099.4   8      LT                                                 
+ 37CL  G     2622.7   8      LT                                                 
+ 37CL  G     2640.1   8      LT                                                 
+ 37CL  G     3999.5   8      LT                                                 
+ 37CL  G     5725.8   14     LT                                                 
+ 37CL CG           Also, additional G ray (RI=50) from 5726.3 level.            
+ 37CL  L 5909.3     6                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2805.7   67     17                                                 
+ 37CL  G     2823.0   100    17                                                 
+ 37CL  L 5915.0     5 (1/2 TO 5/2+)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2173.7   17      8                                                 
+ 37CL  G     4188.2   50      8                                                 
+ 37CL  G     5914.5   100     8                                                 
+ 37CL  L 5931       4                                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       2827   100                                                       
+ 37CL  L 5944       2                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G       5943   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=43) from 5944 level.              
+ 37CL  L 5978       2 5/2+                                                      
+ 37CLX L XREF=E                                                                 
+ 37CL  G       2351   33     17                                                 
+ 37CL  G       2892   33     17                                                 
+ 37CL  G       5977   100    17                                                 
+ 37CL  L 5985.9     8 (1/2+ TO 5/2)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2278.0   63     13                                                 
+ 37CL  G     2899.6   100    18                                                 
+ 37CL  G     5985.4   38     13                                                 
+ 37CL CG           Also, additional G ray (RI=50) from 5985.9 level.            
+ 37CL  L 6000.6    10 (7/2- TO 15/2-)                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G     1455.0   100                                                       
+ 37CL  L 6015.3     5 3/2,(5/2)        6 FS      5                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2274.0   71     14                                                 
+ 37CL  G     2388.4   100    14                                                 
+ 37CL  G     2929.0   23      9                                                 
+ 37CL  G     6014.8   57     14                                                 
+ 37CL CG           Also, additional G ray (RI=34) from 6015.3 level.            
+ 37CL  L 6042.2     5 (1/2,3/2,5/2)    14 FS     9                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2415.3   100    14                                                 
+ 37CL  G     6041.7   43     14                                                 
+ 37CL  L 6047       2 (5/2- TO 13/2-)  1.4 PS    GT                             
+ 37CLX L XREF=DE                                                                
+ 37CL  G       2037   100                                                       
+ 37CL  L 6197       3                  220 FS    55                             
+ 37CLX L XREF=DE                                                                
+ 37CL  G       1276   100                                                       
+ 37CLF G FL=4920.6                                                              
+ 37CL3 G FL=4920.6                                                              
+ 37CL  L 6305.1     8 (1/2 TO 5/2+)                                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     4578.2   29     14                                                 
+ 37CL  G     6304.5   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=14) from 6305.1 level.            
+ 37CL  L 6323.8     4                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2582.5   100    14                                                 
+ 37CL  G     6323.2   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=86) from 6323.8 level.            
+ 37CL  L 6358       3                                                           
+ 37CLX L XREF=EG                                                                
+ 37CL  G       2731   100    33                                                 
+ 37CL  G       3272   100    33                                                 
+ 37CL CG           Also, additional G ray (RI=100) from 6358 level.             
+ 37CL  L 6372       2 5/2+                                                      
+ 37CLX L XREF=E                                                                 
+ 37CL  G       6371   100     7                                                 
+ 37CL CG           Also, additional G ray (RI=43) from 6372 level.              
+ 37CL  L 6415       2                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G       2146   88     25                                                 
+ 37CL  G       2707   63     25                                                 
+ 37CL  G       2788   100    25                                                 
+ 37CL  L 6488.3     8                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G     6487.7   100    29                                                 
+ 37CL CG           Also, additional G ray (RI=43) from 6488.3 level.            
+ 37CL  L 6601       5 (5/2- TO 13/2-)                                           
+ 37CLX L XREF=DE                                                                
+ 37CL  G       2055   43      7                                                 
+ 37CL  G       2591   100     7                                                 
+ 37CLF G FL=4009.87                                                             
+ 37CL  L 6668.9     8 (3/2,5/2)+                                                
+ 37CLX L XREF=EG                                                                
+ 37CL  G     6668.3   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=33) from 6668.9 level.            
+ 37CL  L 6701.8     4 5/2+             3 FS      LT                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     2241.8   100    13 D(+Q)    +0.09   10                             
+ 37CL  G     6701.1   75     13 D(+Q)    -0.01   5                              
+ 37CL CG           Also, additional G ray (RI=75) from 6701.8 level.            
+ 37CL  L 6732       5                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G       6731   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=43) from 6732 level.              
+ 37CL  L 7020.2     9 (11/2,15/2)      2.1 PS    11                             
+ 37CLX L XREF=D                                                                 
+ 37CL  G     1749.6   100                                                       
+ 37CL  L 7079.4    12 5/2+                                                      
+ 37CLX L XREF=EG                                                                
+ 37CL  G     7078.7   100                                                       
+ 37CL  L 7150       2                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G       7149   100    14                                                 
+ 37CL CG           Also, additional G ray (RI=43) from 7150 level.              
+ 37CL  L 7200       4                                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       1003   22     11                                                 
+ 37CL  G       2279   100    18                                                 
+ 37CLF G FL=4920.6                                                              
+ 37CL3 G FL=4923                                                                
+ 37CL  G       2654   100    18                                                 
+ 37CL  L 7224.4     5 5/2+,(3/2+)      7 FS      LT                             
+ 37CLX L XREF=E                                                                 
+ 37CL  G     5497.4   55     27                                                 
+ 37CL  G     7223.6   100    27 [M1]                                            
+ 37CL CG           Also, additional G ray (RI=28) from 7224.4 level.            
+ 37CL  L 7254.5    18                                                           
+ 37CLX L XREF=E                                                                 
+ 37CL  G     7253.7   100    13                                                 
+ 37CL CG           Also, additional G ray (RI=25) from 7254.5 level.            
+ 37CL  L 7300       2 5/2+                                                      
+ 37CLX L XREF=EG                                                                
+ 37CL  G       5573   33     17                                                 
+ 37CL  G       7299   100    17                                                 
+ 37CL CG           Also, additional G ray (RI=33) from 7300 level.              
+ 37CL  L 7686.8     5                  13 FS     5                              
+ 37CLX L XREF=E                                                                 
+ 37CL  G     7685.9   100                                                       
+ 37CL CG           Also, additional G ray (RI=67) from 7686.8 level.            
+ 37CL  L 7735      10 (7/2- TO 15/2-)                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       1538                                                             
+ 37CL  G       1688                                                             
+ 37CLF G FL=6047                                                                
+ 37CL3 G FL=6047                                                                
+ 37CL  G       3189                                                             
+ 37CL  L 7920      20                                                           
+ 37CLX L XREF=G                                                                 
+ 37CL  L 7990      20 (7/2- TO 15/2-)                                           
+ 37CLX L XREF=D                                                                 
+ 37CL  G       3444   100                                                       
+ 37CL  L 8177.4    13                                                          ?
+ 37CL  G     1157.2   100                                                       
+ 37CL  L 8678       5 (9/2- TO 17/2-)                                           
+ 37CLX L XREF=D                                                                 
+ 37CL CL           Also, 184 additional levels between 8885 and                 
+ 37CL2CL 10308 KEV, including the following level.                              
+ 37CL  G       3407   100                                                       
+ 37CL  L 10222.2    4 7/2-             35 EV     8                              
+ 37CL2 L ISPIN=5/2                                                              
+ 37CL  L 10312.3    1 (3/2,5/2)+                                                
+ 37CLX L XREF=E                                                                 
+ 37CL  L 10314.6    2 (1/2+ TO 5/2+)                                            
+ 37CLX L XREF=E                                                                 
+ 37CL  L 10319.0    9                                                           
+ 37CLX L XREF=E                                                                 
+                                                                                
+ 37CL    37S B- DECAY                  1984RA09                  98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL CG RI$from 1984Ra09.                                                      
+ 37S   P 0            7/2-             5.05 M    2              4865.30   25    
+ 37CL  N 0.0940     6          1.0       1.0                                    
+ 37CL PN                                                                     4  
+ 37CL  L 0            3/2+             STABLE                                   
+ 37CL  B              5.6     6              9.33 5                          1U 
+ 37CLS B EAV=2221.31 12                                                         
+ 37CL  L 3086.14    7 5/2+                                                      
+ 37CL  B              0.04    2               7.8 2                             
+ 37CLS B EAV= 725.25 12                                                         
+ 37CL  G    3086.00   0.66   22 M1+E2    +0.74   2                              
+ 37CL  L 3103.50    2 7/2-                                                      
+ 37CL  B              94.0    6              4.39 1                             
+ 37CLS B EAV= 717.22 11                                                         
+ 37CL  G    3103.36   1000      M2+E3    +0.18   1                              
+ 37CL  L 3741.22   11 5/2-                                                      
+ 37CL  B              0.267  11              6.14 2                             
+ 37CLS B EAV= 428.89 12                                                         
+ 37CL  G    3741.02   2.8     3 E1(+M2)  +0.02   2                              
+ 37CL  L 4009.87    8 9/2-                                                      
+ 37CL  B              0.090   4              6.15 2                             
+ 37CLS B EAV= 313.01 11                                                         
+ 37CL  G     906.36   0.57    7 M1+E2    +0.52   4                              
+ 37CL  G    4009.64   0.29   11 E3(+M4)  0.00    2                              
+ 37CL  L 4272.59    8 7/2-                                                      
+ 37CL  B              0.056   6              5.76 5                             
+ 37CLS B EAV= 204.93 10                                                         
+ 37CL  G    1169.07   0.36    7 M1+E2    -0.06   2                              
+ 37CL  L 4396.3     2 5/2                                                       
+ 37CL  B              0.004   2               6.5 2                             
+ 37CLS B EAV= 156.53 12                                                         
+ 37CL  G     4396.0   0.04    2 D+Q      +0.04   3                              
+                                                                                
+ 37CL    37AR EC DECAY                                           98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL  N                       1.0       1.0                                    
+ 37AR  P 0           3/2+                 35.04 D 4                  813.5 3    
+ 37CL  L 0           3/2+              STABLE                                   
+ 37CL  E                           100       5.10 2             100             
+ 37CLS E CK=   0.9023 13$CL=   0.08659 13$CM+=   0.011158 16                    
+                                                                                
+ 37CL    3H(35CL,PG) E=55 MEV          1976CO11                  98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL  L 0                                                                      
+ 37CL  L 3103.50   2                   14 PS     2                              
+ 37CL  L 4009.87   8                   24 PS     3                              
+                                                                                
+ 37CL    34S(A,PG)                                               98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL C  1973BR26: 34S(A,PG) E=11.2 MEV                                         
+ 37CL C  1975AV03: 34S(A,P) E=18.0 MEV                                          
+ 37CL C  1976NO05: 34S(A,PG) E=14,17 MEV                                        
+ 37CL  L 0                                                                      
+ 37CL  L 1726.5    3                   100 FS    50                             
+ 37CL  L 3086.6    8                   25 FS     LT                             
+ 37CL  L 3105.0    6                                                            
+ 37CL  L 3626.0    6                   35 FS     17                             
+ 37CL  L 3707.9    6                   42 FS     17                             
+ 37CL  L 3740.5    6                   22 FS     17                             
+ 37CL  L 4011.4    2                   21 PS     2                              
+ 37CL  L 4016.29   7                   130 FS    130                            
+ 37CL  L 4195      10                  0.4 PS    GT                             
+ 37CL  L 4270      3                   31 FS     LT                             
+ 37CL  L 4396.3    2                   190 FS    100                            
+ 37CL  L 4461      3                   0.15 PS   +42-7                          
+ 37CL  L 4546.9    3                   1.7 PS    4                              
+ 37CL  L 4820      15                  350 FS    GT                             
+ 37CL  L 4853.96   13                  87 FS     35                             
+ 37CL  L 4921      2                   120 FS    100                            
+ 37CL  L 4974      3                                                            
+ 37CL  L 5271.2    3                   1.9 PS    3                              
+ 37CL  L 5310      30                                                           
+ 37CL  L 5379      4                   100 FS    40                             
+ 37CL  L 5406      20                                                           
+ 37CL  L 5547      3                                                            
+ 37CL  L 5595      20                                                           
+ 37CL  L 5708      3                                                            
+ 37CL  L 5931      4                                                            
+ 37CL  L 6050      3                   1 PS      GT                             
+ 37CL  L 6197      3                   220 FS    60                             
+ 37CL  L 6601      5                                                            
+ 37CL  L 7020      3                   1 PS      GT                             
+ 37CL  L 7200      4                                                            
+ 37CL  L 7735      10                                                           
+ 37CL  L 7990      20                                                           
+ 37CL  L 8678      5                                                            
+                                                                                
+ 37CL    36S(P,G),(P,P')                                         98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL C  1973PI10: 36S(P,G) E=1-1.9 MEV                                         
+ 37CL C  1975AV03: 36S(P,P') E=15 MEV                                           
+ 37CL C  1984NO05: 36S(P,G) E=0.5-2 MEV                                         
+ 37CL  L 0                                                                      
+ 37CL  L 1726.58   4                   100 FS    40                             
+ 37CL  L 3086.12   7                   24 FS     8                              
+ 37CL  L 3103.59   8                                                            
+ 37CL  L 3626.82   6                   35 FS     14                             
+ 37CL  L 3707.79   9                   35 FS     14                             
+ 37CL  L 3741.05   15                  31 FS     7                              
+ 37CL  L 4011.3    6                                                            
+ 37CL  L 4016.27   9                   100 FS    35                             
+ 37CL  L 4176.64   9                   0.2 PS    GT                             
+ 37CL  L 4268.87   9                   40 FS     14                             
+ 37CL  L 4272.52   17                  76 FS     28                             
+ 37CL  L 4396.3    7                   13 FS     5                              
+ 37CL  L 4459.97   15                  90 FS     30                             
+ 37CL  L 4801.21   11                  7 FS      LT                             
+ 37CL  L 4810.9    3                   35 FS     14                             
+ 37CL  L 4837.61   10                  4 FS      2                              
+ 37CL  L 4853.96   13                  4 FS      LT                             
+ 37CL  L 4904.2    7                   24 FS     10                             
+ 37CL  L 4960.8    5                   14 FS     6                              
+ 37CL  L 5009.3    8                   5 FS      3                              
+ 37CL  L 5055.2    5                                                            
+ 37CL  L 5059.1    7                                                            
+ 37CL  L 5228.7    7                   7 FS      LT                             
+ 37CL  L 5307.4    5                                                            
+ 37CL  L 5317.1    7                                                            
+ 37CL  L 5372.5    6                                                            
+ 37CL  L 5490.68   11                  15 FS     6                              
+ 37CL  L 5528.4    6                   210 FS    70                             
+ 37CL  L 5570.1    3                   12 FS     6                              
+ 37CL  L 5617.9    9                                                            
+ 37CL  L 5645.3    3                   8 FS                                     
+ 37CL  L 5700.9    5                   210 FS    LT                             
+ 37CL  L 5726.3    3                   15 FS     8                              
+ 37CL  L 5909.3    6                                                            
+ 37CL  L 5915.0    5                                                            
+ 37CL  L 5944      2                                                            
+ 37CL  L 5978      2                                                            
+ 37CL  L 5985.9    8                                                            
+ 37CL  L 6000.6    10                                                           
+ 37CL  L 6015.3    5                   6 FS      5                              
+ 37CL  L 6042.2    5                   14 FS     8                              
+ 37CL  L 6047      2                   1 PS      GT                             
+ 37CL  L 6197      3                                                            
+ 37CL  L 6305.1    8                                                            
+ 37CL  L 6323.8    4                                                            
+ 37CL  L 6358      3                                                            
+ 37CL  L 6372      2                                                            
+ 37CL  L 6415      2                                                            
+ 37CL  L 6488.3    8                                                            
+ 37CL  L 6601      5                                                            
+ 37CL  L 6668.9    8                                                            
+ 37CL  L 6701.8    4                   4 FS      LT                             
+ 37CL  L 6732      5                                                            
+ 37CL  L 7079.4    12                                                           
+ 37CL  L 7150      2                                                            
+ 37CL  L 7224.4    5                   7 FS      LT                             
+ 37CL  L 7254.5    18                                                           
+ 37CL  L 7300      2                                                            
+ 37CL  L 7686.8    5                   13 FS     5                              
+ 37CL  L 10312.3   1                                                            
+ 37CL  L 10314.4   3                                                            
+ 37CL  L 10319.0   9                                                            
+                                                                                
+ 37CL    37CL(N,N'): E=FAST            1989GE09                  98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL  L 0                               143 FS  14                             
+ 37CL  L 1727                            69 FS   24                             
+ 37CL  L 3086                            1.5 PS  4                              
+ 37CL  L 3104                                                                   
+                                                                                
+ 37CL    37CL(P,P'G)                                             98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL C  1969DU08: 37CL(P,P'G) E=4.6-6.2 MEV                                    
+ 37CL C  1972BR45: 37CL(P,P'G) E=6 MEV                                          
+ 37CL C  1986LA10: 37CL(P,P'G) E=6 MEV, 37CL(A,A'G) E=12 MEV,                   
+ 37CL2C    34S(A,PG) E=11.685-11.91 MEV                                         
+ 37CL  L 0                                                                      
+ 37CL  L 1726.3    2                   130 FS    30                             
+ 37CL  L 3085.7    8                   30 FS     LT                             
+ 37CL  L 3103.8    4                                                            
+ 37CL  L 3626.7    3                   28 FS     14                             
+ 37CL  L 3707.7    3                   66 FS     21                             
+ 37CL  L 3741.2    4                   21 FS     LT                             
+ 37CL  L 4010.6    4                                                            
+ 37CL  L 4015.9    4                   125 FS    55                             
+ 37CL  L 4179.6    5                   0.8 PS    +14-4                          
+ 37CL  L 4270.2    6                   42 FS     LT                             
+ 37CL  L 4272.9    6                   190 FS    140                            
+ 37CL  L 4397.5    7                                                            
+ 37CL  L 4459.2    2                                                            
+ 37CL  L 4545.3    5                                                            
+ 37CL  L 4811.5    15                                                           
+ 37CL  L 4854.8    15                                                           
+ 37CL  L 4920.6    10                                                           
+ 37CL  L 4923      4                                                            
+                                                                                
+ 37CL    38AR(D,3HE)                   1974DO12                  98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL  L 0                                             2        3.1             
+ 37CL  L 1726.58   4                                   0        1.6             
+ 37CL  L 3086.14   7                                   (2)      0.04      LT    
+ 37CL  L 3103.50   2                                   3        0.41            
+ 37CL  L 4000      20                                  2        0.11            
+ 37CL  L 4250      20                                  2        0.23            
+ 37CL  L 4790      20                                  2        1.9             
+ 37CL  L 5500      20                                  2        0.32            
+ 37CL  L 5960      20                                  2        0.79            
+ 37CL  L 6350      20                                  2        1.2             
+ 37CL  L 6670      20                                  2        0.68            
+ 37CL  L 7080      20                                  2        0.25            
+ 37CL  L 7300      20                                  2        0.32            
+ 37CL  L 7920      20                                  (1)      (0.15)          
+                                                                                
+ 37CL    (HI,XNG)                                                98NP     200103
+ 37CL  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CL2 H CUT=1-Jan-1999$                                                        
+ 37CL C  1976ME03: 27AL(12C,X) E=31 MEV                                         
+ 37CL C  1976WA11: VARIOUS REACTIONS                                            
+ 37CL C  1978BA56: 27AL(19F,P2A) E=45-80 MEV, 27AL(12C,2P) E=40 MEV             
+ 37CL  L 0                                                                      
+ 37CL  L 3103.54   20                  15 PS     3                              
+ 37CL  L 4009.88   22                  23.6 PS   14                             
+ 37CL  L 4545.79   24                  3.3 PS    8                              
+ 37CL  L 5270.24   29                  3.0 PS    10                             
+                                                                                
+ 37AR    ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR  XA37K EC DECAY                                                           
+ 37AR  XB36AR(N,G) E=THERMAL                                                    
+ 37AR  XC(HI,XNG)                                                               
+ 37AR  XD34S(A,NG)                                                              
+ 37AR  XE37CL(P,NG)                                                             
+ 37AR  XF36AR(D,PG),(D,P)                                                       
+ 37AR  XG39K(D,A) E=10,11 MEV                                                   
+ 37AR  XH38AR(P,D) E=26 MEV                                                     
+ 37AR  XI37CL(3HE,P)                                                            
+ 37AR  XJ37CL(A,D) E=40 MEV                                                     
+ 37AR PN                                                                     6  
+ 37AR  Q -6148.8   4  8788.9  4 8715.1  3 -6786.73     1995AU04                 
+ 37AR  L 0            3/2+             35.04 D   4                              
+ 37ARX L XREF=ABCDEFGHIJ                                                        
+ 37AR2 L %EC=100$ MOMM1=+1.145 5                                                
+ 37AR CL MOMM1$From 1989Ra17                                                    
+ 37AR CL T$weighted average of 35.1 D 1 (1965St09), 35.06 D 18 (1973Co26),      
+ 37AR2CL and 35.02 D 5 (1975Ki10).                                              
+ 37AR  L 1409.82   10 1/2+             660 FS    140                            
+ 37ARX L XREF=BDEFHI                                                            
+ 37AR  G    1409.79   100                                                       
+ 37AR  L 1611.27    7 7/2-             4.37 NS   9                              
+ 37ARX L XREF=BCDEFH                                                            
+ 37AR2 L MOMM1=-1.33 5                                                          
+ 37AR CL MOMM1$From 1989Ra17                                                    
+ 37AR  G     201.45   0.2    LT                                                 
+ 37AR  G    1611.23   100       M2+E3    -0.12   1                              
+ 37ARB G BM2W=0.0580 13$BE3W=1.7 3                                              
+ 37AR  L 2217.1     2 7/2+             350 FS    60                             
+ 37ARX L XREF=CDEFI                                                             
+ 37AR  G      605.8   3      LT                                                 
+ 37AR  G      807.3   1      LT                                                 
+ 37AR  G     2217.0   100       E2(+M3)  0.00    1                              
+ 37ARB G BE2W=4.1 7                                                             
+ 37AR  L 2490.6     3 3/2-             560 FS    100                            
+ 37ARX L XREF=BDEFHI                                                            
+ 37AR  G      879.3   7.5     5 [E2]                                            
+ 37ARB G BE2W=18 4                                                              
+ 37AR  G     1080.8   1      LT                                                 
+ 37AR  G     2490.5   100.0   5 E1(+M2)  -0.08   9                              
+ 37ARB G BE1W=6.6E-5 12                                                         
+ 37AR  L 2796.1     3 5/2+             14 FS     4                              
+ 37ARX L XREF=ADEFHI                                                            
+ 37AR  G      579.0   2       1 [M1]                                            
+ 37AR  G     1184.8   5      LT                                                 
+ 37AR  G     1386.3   6      LT                                                 
+ 37AR  G     2796.0   100     1 M1+E2    +0.16   1                              
+ 37ARB G BM1W=0.069 20$BE2W=0.79 25                                             
+ 37AR  L 3171.3    14 5/2+             55 FS     7                              
+ 37ARX L XREF=DEFI                                                              
+ 37AR  G      375.2   2      LT                                                 
+ 37AR  G      680.7   2      LT                                                 
+ 37AR  G      954.2   3      LT                                                 
+ 37AR  G     1560.0   5      LT                                                 
+ 37AR  G     1761.4   3      LT                                                 
+ 37AR  G     3171.2   100       M1+E2    -0.47   8                              
+ 37ARB G BM1W=0.0103 15$BE2W=0.79 25                                            
+ 37AR  L 3185.1     2 9/2-             205 FS    20                             
+ 37ARX L XREF=CDEFI                                                             
+ 37AR  G      389.0   4      LT                                                 
+ 37AR  G      694.5   3      LT                                                 
+ 37AR  G      968.0   4      LT                                                 
+ 37AR  G     1573.8   100       M1+E2    +0.60   4                              
+ 37ARB G BM1W=0.0203 21$BE2W=10.3 15                                            
+ 37AR  G     1775.2   6      LT                                                 
+ 37AR  G     3185.0   10     LT                                                 
+ 37AR  L 3273.9     2 5/2-             31 FS     6                              
+ 37ARX L XREF=DEFI                                                              
+ 37AR  G      477.8   4.2    LT                                                 
+ 37AR  G      783.3   17      2 M1(+E2)  +0.01   4                              
+ 37ARB G BM1W=0.12 3                                                            
+ 37AR  G     1056.8   10     LT                                                 
+ 37AR  G     1662.6   100     4 M1+E2    -0.27   4                              
+ 37ARB G BM1W=0.068 14$BE2W=6.3 22                                              
+ 37AR  G     3273.7   96      4 E1+M2    +0.08   4                              
+ 37ARB G BE1W=0.00025 5                                                         
+ 37AR  L 3518.3     3 3/2-             38 FS     20                             
+ 37ARX L XREF=BDEFI                                                             
+ 37AR  G      333.2   10     LT                                                 
+ 37AR  G      722.2   8      LT                                                 
+ 37AR  G     1027.7   35      4 [M1]                                            
+ 37AR  G     1301.2   10     LT                                                 
+ 37AR  G     2108.4   100     4 [E1]                                            
+ 37AR  G     3518.1   8      LT                                                 
+ 37AR  L 3527.2     2 7/2-             410 FS    75                             
+ 37ARX L XREF=DEF                                                               
+ 37AR  G      253.3   6.0     8 [M1]                                            
+ 37ARB G BM1W=0.13 3                                                            
+ 37AR  G      342.1   31      3 M1(+E2)  -0.10   14                             
+ 37ARB G BM1W=0.28 6                                                            
+ 37AR  G      731.1   12      2 E1+M2    +0.07   4                              
+ 37ARB G BE1W=0.00030 8                                                         
+ 37AR  G     1036.6   14     LT                                                 
+ 37AR  G     1310.1   9      LT                                                 
+ 37AR  G     1915.9   100.0  15 M1+E2    -3.1    10                             
+ 37ARB G BE2W=4.4 9                                                             
+ 37AR  G     3527.0   8      LT                                                 
+ 37AR  L 3602.0     7 3/2+             45 FS     11                             
+ 37ARX L XREF=ADEFI                                                             
+ 37AR  G      416.9   3      LT                                                 
+ 37AR  G      805.9   3      LT                                                 
+ 37AR  G     1384.9   5      LT                                                 
+ 37AR  G     2192.1   5      LT                                                 
+ 37AR  G     3601.8   100       M1+E2    -0.25   5                              
+ 37ARB G BM1W=0.0099 25$BE2W=0.17 8                                             
+ 37AR  L 3706.5     4 11/2-            255 FS    40                             
+ 37ARX L XREF=CD                                                                
+ 37AR  G      521.4   17.6   12 M1(+E2)  0.00    4                              
+ 37ARB G BM1W=0.091 16                                                          
+ 37AR  G     2095.2   100.0  12 E2+M3    -0.03   2                              
+ 37ARB G BE2W=6.4 10                                                            
+ 37AR  L 3936.7     4 3/2+             18 FS     11                             
+ 37ARX L XREF=DE                                                                
+ 37AR  G     2526.8   19.0   12                                                 
+ 37AR  G     3936.5   100.0  12 M1+E2    +0.6    +7-2                           
+ 37AR  L 3979.8     8 (1/2 TO 5/2+)    30 FS     LT                             
+ 37ARX L XREF=DE                                                                
+ 37AR  G     3979.6   100                                                       
+ 37AR  L 4021.4     2 9/2-             28 FS     11                             
+ 37ARX L XREF=CDFG                                                              
+ 37AR  G      836.3   38.0   21 M1(+E2)  -0.02   7                              
+ 37ARB G BM1W=0.35 14                                                           
+ 37AR  G     1804.3   100.0  21 E1(+M2)  0.00    2                              
+ 37ARB G BE1W=0.0025 10                                                         
+ 37AR  G     2410.0   8.8     3 M1+E2    +1.9    4                              
+ 37ARB G BE2W=1.6 7                                                             
+ 37AR  L 4191       9                                                           
+ 37ARX L XREF=FG                                                                
+ 37AR  G       2781                                                             
+ 37AR  G       4191                                                             
+ 37AR  L 4283.3     3 7/2-             28 FS     14                             
+ 37ARX L XREF=DFG                                                               
+ 37AR  G     1487.2   15      3 E1+M2    +0.17   10                             
+ 37AR  G     2066.1   38      5 [E1]                                            
+ 37AR  G     2671.9   100     5 M1+E2    +0.45   15                             
+ 37AR  L 4318      16                                                           
+ 37ARX L XREF=G                                                                 
+ 37AR  L 4396.4     9 5/2-             7 FS      LT                             
+ 37ARX L XREF=BFG                                                               
+ 37AR  G     4396.1   100       E1(+M2)  -0.02   2                              
+ 37AR  L 4443.5    10 1/2-             14 FS     LT                             
+ 37ARX L XREF=DEFG                                                              
+ 37AR  G     4443.2   100       [E1]                                            
+ 37AR  L 4573.1    10 (3/2,5/2+)       14 FS     LT                             
+ 37ARX L XREF=DEG                                                               
+ 37AR  G     4572.8   100                                                       
+ 37AR  L 4624.1     7 7/2+             7 FS      LT                             
+ 37ARX L XREF=DI                                                                
+ 37AR  G     3012.7   100.0  15 E1+M2    -0.08   5                              
+ 37AR  G     4623.8   53.8   15 E2(+M3)  -0.01   3                              
+ 37AR  L 4634.3     7 3/2-             21 FS     14                             
+ 37ARX L XREF=DEFG                                                              
+ 37AR  G     2143.6   20      4                                                 
+ 37AR  G     3224.3   100     4 [E1]                                            
+ 37AR  L 4743.2    10 7/2+             7 FS      LT                             
+ 37ARX L XREF=DFI                                                               
+ 37AR  G     4742.9   100       E2(+M3)  -0.01   3                              
+ 37AR  L 4798.5    10 (3/2+,5/2)       7 FS      LT                             
+ 37ARX L XREF=DG                                                                
+ 37AR  G     4798.2   100                                                       
+ 37AR  L 4886.7     6 (7/2- TO 15/2-)                                           
+ 37ARX L XREF=CDFI                                                              
+ 37AR  G     1180.2     100                                                     
+ 37AR  L 4980.8     7 (7/2,11/2)-      35 FS     11                             
+ 37ARX L XREF=DGI                                                               
+ 37AR  G     3369.4   100                                                       
+ 37AR  L 4993       6 3/2+                                                      
+ 37ARX L XREF=FGH                                                               
+ 37AR2 L ISPIN=3/2                                                              
+ 37AR  L 5048.3     6 5/2-             21 FS     LT                             
+ 37ARX L XREF=DFGI                                                              
+ 37AR  G     3436.9   100     3                                                 
+ 37AR  G     5047.9   49      3 E1(+M2)  +0.04   4                              
+ 37AR  L 5089.8     8 1/2-             11 FS     LT                             
+ 37ARX L XREF=DEFI                                                              
+ 37AR  G     2599.1   39      3                                                 
+ 37AR  G     3679.8   100     3 E1                                              
+ 37AR  L 5101.7    12 (3/2,5/2+)       7 FS      LT                             
+ 37ARX L XREF=DG                                                                
+ 37AR  G     5101.3   100                                                       
+ 37AR  L 5129.8    12 (3/2,5/2)+       18 FS     7                              
+ 37ARX L XREF=DFGI                                                              
+ 37AR  G     5129.4   100                                                       
+ 37AR  L 5213.4     2 11/2+            2.5 PS    2                              
+ 37ARX L XREF=CDFGI                                                             
+ 37AR  G     1192.0   27      5 E1+M2    +0.11   5                              
+ 37ARB G BE1W=1.6E-5 4                                                          
+ 37AR  G     1506.9   100     5 E1+M2    -0.08   3                              
+ 37ARB G BE1W=2.9E-5 3                                                          
+ 37AR  G     2028.2   46      3 E1+M2    -0.08   2                              
+ 37ARB G BE1W=5.5E-6 7                                                          
+ 37AR  G     2996.2   49      5 E2(+M3)  +0.02   2                              
+ 37ARB G BE2W=0.026 4                                                           
+ 37AR  G     3601.9   22     10 M2+E3    +0.16   9                              
+ 37ARB G BM2W=0.16 8                                                            
+ 37AR  L 5259      20                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 5346.4    16 3/2-                                                      
+ 37ARX L XREF=EFGI                                                              
+ 37AR  L 5407.8     6 3/2-             7 FS      LT                             
+ 37ARX L XREF=DFGI                                                              
+ 37AR  G     5407.4   100       [E1]                                            
+ 37AR  L 5435.5     8 (5/2,7/2-,9/2+)  14 FS     LT                             
+ 37ARX L XREF=DFI                                                               
+ 37AR  G     3824.0   100                                                       
+ 37AR  L 5536       8                                                           
+ 37ARX L XREF=I                                                                 
+ 37AR  L 5577      16 3/2-                                                      
+ 37ARX L XREF=FI                                                                
+ 37AR  L 5671       8 (3/2,5/2)+                                                
+ 37ARX L XREF=HI                                                                
+ 37AR  L 5771       8                                                           
+ 37ARX L XREF=FI                                                                
+ 37AR  L 5793.4     2 13/2-            85 FS     20                             
+ 37ARX L XREF=CD                                                                
+ 37AR  G     2086.8   100    17                                                 
+ 37AR  G     2608.2   67     17 E2(+M3)  -0.05   5                              
+ 37ARB G BE2W=3.0 11                                                            
+ 37AR  L 5842       8                                                           
+ 37ARX L XREF=FI                                                                
+ 37AR  L 5948      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6069      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6133      10 1/2-                                                      
+ 37ARX L XREF=FH                                                                
+ 37AR  L 6150.7     2 13/2+            3.2 PS    3                              
+ 37ARX L XREF=CDJ                                                               
+ 37AR  G      937.3   100     7 M1+E2    +0.10   1                              
+ 37ARB G BM1W=0.0062 7$BE2W=0.25 6                                              
+ 37AR  G     1264.0   33      7                                                 
+ 37AR  L 6202      10 1/2-                                                      
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6283      10                                                           
+ 37ARX L XREF=FH                                                                
+ 37AR  L 6320      10                                                           
+ 37ARX L XREF=J                                                                 
+ 37AR  L 6385      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6421      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6430      10 (7/2 TO 17/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 6441      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6473.5     2 15/2+            4.7 PS    3                              
+ 37ARX L XREF=CDJ                                                               
+ 37AR  G      322.8   100     5 M1+E2    -0.07   2                              
+ 37ARB G BM1W=0.090 7                                                           
+ 37AR  G      680.1   46      5 E1(+M2)  -0.03   3                              
+ 37ARB G BE1W=0.00012 2                                                         
+ 37AR  G     1260.1   8       3 E2+M3    -0.04   3                              
+ 37ARB G BE2W=0.27 11                                                           
+ 37AR  L 6514      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6562      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6583       2 (1/2 TO 5/2+)                                             
+ 37ARX L XREF=EF                                                                
+ 37AR  L 6654      10 1/2+                                                      
+ 37ARX L XREF=FH                                                                
+ 37AR2 L ISPIN=3/2                                                              
+ 37AR  L 6726      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6790      10 (7/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 6797      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6824      10 (1/2 TO 5/2+)                                             
+ 37ARX L XREF=EF                                                                
+ 37AR  L 6840      10 (7/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 6847      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6924      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 6998      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7057      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7071.4     3 (13/2,17/2)+     380 FS    100                            
+ 37ARX L XREF=CDJ                                                               
+ 37AR  G      597.9   100       M1(+E2)  +0.02   3                              
+ 37ARB G BM1W=0.29 9                                                            
+ 37AR CG MR$measured values: +0.03 2 (for JPI=13/2+), +0.01 1                   
+ 37AR2CG (for JPI=17/2+).                                                       
+ 37AR  L 7079      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7134      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7227      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7235      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7258      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7288      10                                                           
+ 37ARX L XREF=F(*)J(*)                                                          
+ 37AR  L 7290      10 (7/2 TO 13/2)+                                            
+ 37ARX L XREF=F(*)J(*)                                                          
+ 37AR  L 7351      20                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7412      10                                                           
+ 37AR  L 7440      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7543      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7584      10 1/2-                                                      
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7710      10 (3/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 7770      10 (3/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 7785      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7878      10 1/2-                                                      
+ 37ARX L XREF=F                                                                 
+ 37AR  L 7890      10 (3/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 7963      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8017      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8098      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8130      10 (7/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 8219      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8291      10 7/2-                                                      
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8300      10 (7/2 TO 13/2)+                                            
+ 37ARX L XREF=J                                                                 
+ 37AR  L 8405      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8570      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8693      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8753      10 (1/2,3/2)-                                                
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8837      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 8875      10                                                           
+ 37ARX L XREF=F                                                                 
+ 37AR  L 9003      10                                                           
+ 37ARX L XREF=F                                                                 
+                                                                                
+ 37AR    37K EC DECAY                  1976MA14                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR CG RI$from EC+B+ branchings to each level.                                
+ 37K   P 0            3/2+             1.226 S   7              6148.8     4    
+ 37AR  N  1.0                   1.0        1.0                                  
+ 37AR PN                                                                     4  
+ 37AR  L 0            3/2+             35.04 D   4                              
+ 37AR  E                 98.1 3 0.077   1    3.66 1              98.2      3    
+ 37ARS E EAV=  2373.9 7$CK= 0.0007093 4                                         
+ 37AR  L 2796.1     3 5/2+                                                      
+ 37AR  E                  1.8 3 0.015   3    3.85 6              1.8       3    
+ 37ARS E EAV=  1026.1 7$CK=  0.007421 7$CL=  0.0007181 7$CM+= 0.00010523 10     
+ 37AR  G     2796.0   1.8     3 M1+E2    +0.16   1                              
+ 37AR  L 3602.0     7 3/2+                                                      
+ 37AR  E                0.018 3 5.6E-4  9    5.03 6              0.019     3    
+ 37ARS E EAV=   652.7 8$CK=   0.02655 4$CL=   0.002571 3$CM+=   0.0003768 5     
+ 37AR  G     3601.8   0.019   3 M1+E2    -0.25   5                              
+                                                                                
+ 37AR    34S(A,NG)                                               98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  1971RA03: 34S(A,NG) E=7.6-8.8 MEV                                      
+ 37AR C  1974GA12: 34S(A,NG) E=9.0,9.5,11.5 MEV                                 
+ 37AR C  1975NO01: 34S(A,NG) E=10.5-16.0 MEV                                    
+ 37AR C  1975VA15: 34S(A,NG) E=10.5 MEV                                         
+ 37AR  L 0                                                                      
+ 37AR  L 1409.8    2                   750 FS    150                            
+ 37AR  L 1611.2    2                                                            
+ 37AR  L 2217.6    3                   260 FS    50                             
+ 37AR  L 2490.7    2                   540 FS    100                            
+ 37AR  L 2796.4    4                   10 FS     8                              
+ 37AR  L 3172.6    7                   50 FS     10                             
+ 37AR  L 3185.2    3                   190 FS    30                             
+ 37AR  L 3273.9    2                   24 FS     5                              
+ 37AR  L 3518.3    3                   17 FS     10                             
+ 37AR  L 3527.2    2                   410 FS    80                             
+ 37AR  L 3601.8    8                                                            
+ 37AR  L 3707.3    4                                                            
+ 37AR  L 3936.7    4                                                            
+ 37AR  L 3979.8    8                                                            
+ 37AR  L 4021.1    3                                                            
+ 37AR  L 4283.3    3                                                            
+ 37AR  L 4396.4    9                                                            
+ 37AR  L 4443.5    10                                                           
+ 37AR  L 4573.1    10                                                           
+ 37AR  L 4624.1    7                                                            
+ 37AR  L 4634.3    7                                                            
+ 37AR  L 4743.2    10                                                           
+ 37AR  L 4798.5    10                                                           
+ 37AR  L 4896.0    10                                                           
+ 37AR  L 4980.8    7                                                            
+ 37AR  L 5048.3    6                                                            
+ 37AR  L 5089.8    8                                                            
+ 37AR  L 5101.7    12                                                           
+ 37AR  L 5129.8    12                                                           
+ 37AR  L 5213.4    3                   2.5 PS    2                              
+ 37AR  L 5407.8    6                                                            
+ 37AR  L 5435.5    8                                                            
+ 37AR  L 5793.4    3                                                            
+ 37AR  L 6150.5    3                   3.2 PS    4                              
+ 37AR  L 6473.3    3                   4.4 PS    4                              
+ 37AR  L 7071.1    4                                                            
+                                                                                
+ 37AR    36AR(N,G) E=THERMAL           1970HA56                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  MEASURED EG, IG WITH GE(LI) AND PAIR SPECTROMETER.                     
+ 37AR CL E,J,T$from ADOPTED LEVELS                                              
+ 37AR CG M,MR$from ADOPTED GAMMAS                                               
+ 37AR  N 44.6                                                                   
+ 37AR CN NR$NORMALIZED ASSUMING IG(GS)=100.                                     
+ 37AR  L 0           3/2+              35.04 D   4                              
+ 37AR  L 1409.82   10 1/2+             660 FS    140                            
+ 37AR  G 1409.7    10  0.8                                                      
+ 37AR  L 1611.27   7 7/2-              4.37 NS   9                              
+ 37AR  G 1611.23       0.08    M2+E3     -0.12   1                             S
+ 37AR  L 2490.6    3 3/2-              560 FS    100                            
+ 37AR  G 879.3        0.08                                                     S
+ 37AR  G 2490.8    8   1.1     E1(+M2)   -0.08   9                              
+ 37AR  L 3518.3    3 3/2-              38 FS     20                             
+ 37AR  G 1027.7        0.17                                                    S
+ 37AR  G 2108.0    15  0.48                                                     
+ 37AR  L 8788.9     4 1/2+                                                      
+ 37AR CL E$from 1995AU04. OBSERVED DEEXCITATION INTENSITY IS 77% OF GS FEEDING. 
+ 37AR  G 5270.6    12  0.47                                                     
+ 37AR  G 6298.9    10  0.96                                                     
+ 37AR  G 7380.3    20  0.04                                                     
+ 37AR  G 8787.7    20  0.26                                                     
+                                                                                
+ 37AR    36AR(D,PG),(D,P)                                        98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  1966HO03: 36AR(D,P) E=11 MEV                                           
+ 37AR C  1971CH09: 36AR(D,PG) E=2.800,2.975,3.100 MEV                           
+ 37AR C  1971SE04: 36AR(D,P) E=9.162 MEV                                        
+ 37AR  L 0                                             2        2.1             
+ 37AR  L 1408.8    15                                  0        0.47            
+ 37AR  L 1611.2    8                                   3        4.4             
+ 37AR  L 2218.2    15                                                           
+ 37AR  L 2490.6    13                                  1        1.5             
+ 37AR  L 2796.3    18                                  2        0.39            
+ 37AR  L 3171.3    17                                                           
+ 37AR  L 3186.4    17                                                           
+ 37AR  L 3273.4    16                                                           
+ 37AR  L 3516.1    18                                  1        1.0             
+ 37AR  L 3526.1    21                                                           
+ 37AR  L 3607.7    29                                  1        0.04            
+ 37AR  L 4047      10                                                           
+ 37AR  L 4213      10                                                           
+ 37AR  L 4284      10                                                           
+ 37AR  L 4396.4    9                                   3        0.25            
+ 37AR  L 4421      10                                                           
+ 37AR  L 4443.5    10                                  1        0.29            
+ 37AR  L 4466      10                                                           
+ 37AR  L 4563      20                                                           
+ 37AR  L 4657      10                                  1        0.08            
+ 37AR  L 4764      10                                  1        0.08            
+ 37AR  L 4909      10                                                           
+ 37AR  L 5010      10                                                           
+ 37AR  L 5070      10                                                           
+ 37AR  L 5089.8    8                                   1        1.0             
+ 37AR  L 5110      10                                                           
+ 37AR  L 5158      10                                                           
+ 37AR  L 5241      10                                  1        0.08            
+ 37AR  L 5264      20                                                           
+ 37AR  L 5376      10                                  1        0.16            
+ 37AR  L 5439      10                                  1        0.06            
+ 37AR  L 5467      10                                                           
+ 37AR  L 5565      10                                                           
+ 37AR  L 5598      20                                  1        0.04            
+ 37AR  L 5701      10                                                           
+ 37AR  L 5802      10                                                           
+ 37AR  L 5870      10                                                           
+ 37AR  L 5979      10                                  1        0.04            
+ 37AR  L 6100      10                                  1        0.10            
+ 37AR  L 6164      10                                  1        0.10            
+ 37AR  L 6233      10                                                           
+ 37AR  L 6283      10                                  3        0.95            
+ 37AR  L 6314      10                                                           
+ 37AR  L 6416      10                                                           
+ 37AR  L 6452      10                                                           
+ 37AR  L 6472      10                                                           
+ 37AR  L 6540      10                                                           
+ 37AR  L 6588      10                                                           
+ 37AR  L 6604      10                                                           
+ 37AR  L 6680      10                                                           
+ 37AR  L 6752      10                                                           
+ 37AR  L 6824      10                                                           
+ 37AR  L 6852      10                                                           
+ 37AR  L 6875      10                                                           
+ 37AR  L 6952      10                                                           
+ 37AR  L 7026      10                                                           
+ 37AR  L 7085      10                                                           
+ 37AR  L 7107      10                                  1        0.10            
+ 37AR  L 7162      10                                                           
+ 37AR  L 7255      10                                  1        0.10            
+ 37AR  L 7263      10                                                           
+ 37AR  L 7286      10                                                           
+ 37AR  L 7316      10                                                           
+ 37AR  L 7351      20                                                           
+ 37AR  L 7440      10                                                           
+ 37AR  L 7478      10                                                           
+ 37AR  L 7571      10                                  1        0.16            
+ 37AR  L 7612      10                                                           
+ 37AR  L 7813      10                                                           
+ 37AR  L 7906      10                                  1        0.14            
+ 37AR  L 7991      10                                                           
+ 37AR  L 8045      10                                                           
+ 37AR  L 8126      10                                  1        0.06            
+ 37AR  L 8247      10                                                           
+ 37AR  L 8319      10                                                           
+ 37AR  L 8433      10                                  1        0.04            
+ 37AR  L 8598      10                                                           
+ 37AR  L 8721      10                                                           
+ 37AR  L 8753      10                                  1        0.08            
+ 37AR  L 8781      10                                                           
+ 37AR  L 8865      10                                                           
+ 37AR  L 8903      10                                                           
+ 37AR  L 9031      10                                                           
+                                                                                
+ 37AR    37CL(P,NG)                                              98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  1971CA40: 37CL(P,NG) E=4.15-6.15 MEV                                   
+ 37AR C  1972LU02: 37CL(P,NG) E=3.45-6.0 MEV                                    
+ 37AR C  1972TA10: 37CL(P,NG) E=3.98,4.17,4.38,4.81 MEV                         
+ 37AR C  1972WO17: 37CL(P,NG) E=3.25-5.90 MEV                                   
+ 37AR C  1973KR04: 37CL(P,NG) E=3.61-5.8 MEV                                    
+ 37AR  L 0                                                                      
+ 37AR  L 1409.82   10                  430 FS    130                            
+ 37AR  L 1611.26   10                                                           
+ 37AR  L 2217.1    4                   370 FS    100                            
+ 37AR  L 2490.0    4                   530 FS    120                            
+ 37AR  L 2795.5    6                   16 FS     6                              
+ 37AR  L 3169.7    8                   56 FS     10                             
+ 37AR  L 3184.9    10                  210 FS    60                             
+ 37AR  L 3271.6    10                  26 FS     10                             
+ 37AR  L 3515.9    10                  66 FS     24                             
+ 37AR  L 3525.7    20                  420 FS    210                            
+ 37AR  L 3603.0    20                  55 FS     17                             
+ 37AR  L 3938.5    12                                                           
+ 37AR  L 3980.5    5                                                            
+ 37AR  L 4448.5    5                                                            
+ 37AR  L 4578.6    6                                                            
+ 37AR  L 4637.8    7                                                            
+ 37AR  L 5090.4    4                                                            
+ 37AR  L 5346.4    16                                                           
+ 37AR  L 6583      2                                                            
+ 37AR  L 6824      3                                                            
+                                                                                
+ 37AR    37CL(3HE,P)                                             98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  1966MC13: 37CL(3HE,P) E=11.5 MEV                                       
+ 37AR C  1971IV01: 37CL(3HE,PG) E=7.0 MEV                                       
+ 37AR  L 0                                                                      
+ 37AR  L 1409.82   10                  450 FS    240                            
+ 37AR  L 2217.1    2                   420 FS    120                            
+ 37AR  L 2490.6    3                   280 FS    90                             
+ 37AR  L 2796.1    3                   17 FS     LT                             
+ 37AR  L 3171.3    14                  21 FS     10                             
+ 37AR  L 3185.1    2                   660 FS    310                            
+ 37AR  L 3273.9    2                   31 FS     21                             
+ 37AR  L 3518.3    3                   150 FS    80                             
+ 37AR  L 3602.0    7                   35 FS     10                             
+ 37AR  L 4623      16                                                           
+ 37AR  L 4733      16                                                           
+ 37AR  L 4877      16                                                           
+ 37AR  L 4976      16                                                           
+ 37AR  L 5035      16                                                           
+ 37AR  L 5087      16                                                           
+ 37AR  L 5122      16                                                           
+ 37AR  L 5204      16                                                           
+ 37AR  L 5338      16                                                           
+ 37AR  L 5400      16                                                           
+ 37AR  L 5426      16                                                           
+ 37AR  L 5533      16                                                           
+ 37AR  L 5568      16                                                           
+ 37AR  L 5664      16                                                           
+ 37AR  L 5762      16                                                           
+ 37AR  L 5840      16                                                           
+                                                                                
+ 37AR    37CL(A,D) E=40 MEV            1977NA10                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR  L 0                                                                      
+ 37AR  L 6150      10                                                           
+ 37AR  L 6320      10                                                           
+ 37AR  L 6430      10                                                           
+ 37AR  L 6470      10                                                           
+ 37AR  L 6790      10                                                           
+ 37AR  L 6840      10                                                           
+ 37AR  L 7070      10                                                           
+ 37AR  L 7290      10                                                           
+ 37AR  L 7710      10                                                           
+ 37AR  L 7770      10                                                           
+ 37AR  L 7890      10                                                           
+ 37AR  L 8130      10                                                           
+ 37AR  L 8300      10                                                           
+                                                                                
+ 37AR    38AR(P,D) E=26 MEV            1975PA08                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR  L 0                                             2        3.5             
+ 37AR  L 1409.82   10                                  0        0.87            
+ 37AR  L 1611.27   7                                   3        0.22            
+ 37AR  L 2490.6    3                                   1        0.03            
+ 37AR  L 2796.1    3                                   2        1.1             
+ 37AR  L 4993      6                                   2        3.0             
+ 37AR  L 5671      8                                   2        0.32            
+ 37AR  L 5880      20                                                           
+ 37AR  L 6120      20                                  2        0.24            
+ 37AR  L 6290      20                                  2        0.24            
+ 37AR  L 6650      20                                  0        3.5             
+                                                                                
+ 37AR    39K(D,A) E=10,11 MEV          1966MC13                  98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR  L 0                                                                      
+ 37AR  L 4020      16                                                           
+ 37AR  L 4215      16                                                          ?
+ 37AR  L 4282      16                                                           
+ 37AR  L 4320      16                                                           
+ 37AR  L 4402      16                                                           
+ 37AR  L 4451      16                                                           
+ 37AR  L 4582      16                                                           
+ 37AR  L 4634      16                                                           
+ 37AR  L 4750      16                                                           
+ 37AR  L 4894      16                                                           
+ 37AR  L 4991      16                                                           
+ 37AR  L 5055      16                                                           
+ 37AR  L 5110      16                                                           
+ 37AR  L 5140      16                                                          ?
+ 37AR  L 5221      16                                                           
+ 37AR  L 5354      16                                                           
+ 37AR  L 5417      16                                                           
+ 37AR  L 5460      16                                                           
+                                                                                
+ 37AR    (HI,XNG)                                                98NP     200103
+ 37AR  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37AR2 H CUT=1-Jan-1999$                                                        
+ 37AR C  1976ME03: 27AL(12C,X) E=31 MEV                                         
+ 37AR C  1976WA11: VARIOUS REACTIONS                                            
+ 37AR C  1991JA11: 27AL(16O,NPA) E=60 MEV                                       
+ 37AR  L 0                                                                      
+ 37AR  L 1611.28   9                                                            
+ 37AR  L 2216.87   20                                                           
+ 37AR  L 3185.00   22                                                           
+ 37AR  L 3706.18   23                                                           
+ 37AR  L 4021.8    4                                                            
+ 37AR  L 4887.1    7                                                            
+ 37AR  L 5213.36   24                                                           
+ 37AR  L 5793.4    4                                                            
+ 37AR  L 6150.9    3                    2.1 PS   10                             
+ 37AR  L 6473.7    3                    6.1 PS   6                              
+ 37AR  L 7071.6    4                                                            
+                                                                                
+ 37K     ADOPTED LEVELS, GAMMAS                                  98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K   XA37CA EC DECAY                                                          
+ 37K   XG39TI EC2P DECAY                                                        
+ 37K   XB39K(P,T)                                                               
+ 37K   XC36AR(P,G)                                                              
+ 37K   XD36AR(D,NG)                                                             
+ 37K   XE40CA(P,A) E=18 MEV                                                     
+ 37K   XF36AR(P,P'),(POL P,P')                                                  
+ 37K  PN                                                                     6  
+ 37K   Q -11639    22 15445   8 1857.779 -6220.6 6     1995AU04                 
+ 37K   L 0            3/2+             1.226 S   7                              
+ 37K X L XREF=ABCDEFG                                                           
+ 37K 2 L %EC+%B+=100$ MOMM1=+0.20321 6                                          
+ 37K  CL T$adopted value based on 1.23 S 2 (1958Sc29), 1.25 S 4                 
+ 37K 2CL (1964Ka24), and 1.223 S 8 (1977Az01).                                  
+ 37K   L 1370.85    2 1/2+             1.1 PS    LT                             
+ 37K X L XREF=ABCD                                                              
+ 37K   G    1370.82   100                                                       
+ 37K   L 1380.25    3 7/2-             10.4 NS   5                              
+ 37K X L XREF=BCD                                                               
+ 37K 2 L MOMM1=+5.2 3                                                           
+ 37K  CL              G=+1.5 1                                                  
+ 37K   G    1380.22   100       M2+E3    +0.13   2                              
+ 37K B G BM2W=0.053 3$BE3W=2.5 8                                                
+ 37K   L 2170.18   13 3/2-             1.0E+2 FS +28-3                          
+ 37K X L XREF=CDG                                                               
+ 37K   G     799.32   15      5                                                 
+ 37K   G    2170.11   100     5 E1(+M2)  -0.01   7                              
+ 37K   L 2285.24   12 7/2+,(5/2+)      240 FS    GT                             
+ 37K X L XREF=BC                                                                
+ 37K   G     904.98   4      LT                                                 
+ 37K   G     914.38   4      LT                                                 
+ 37K   G    2285.16   100                                                       
+ 37K   L 2750.27    6 5/2+             0.30 EV   5                              
+ 37K X L XREF=ABC                                                               
+ 37K 3 L WIDTHP=0.20 EV 3$WIDTHG=0.11 EV 3                                      
+ 37K  CL T$from 1995Tr03                                                        
+ 37K   G     465.03   0.07   LT                                                 
+ 37K   G     580.09   0.3     1 E1(+M2)  +0.02   5                              
+ 37K   G    1369.99   1.5     1 E1(+M2)  -0.01   2                              
+ 37K   G    1379.39   0.7    LT                                                 
+ 37K   G    2750.16   100.0   1 M1+E2    +0.09   1                              
+ 37K  CG MR$other value: -0.11 2.                                               
+ 37K   L 2967       2                                                           
+ 37K X L XREF=CE                                                                
+ 37K   L 3081.99    9 5/2-             0.021 EV  4                              
+ 37K X L XREF=C                                                                 
+ 37K   G     796.74   0.6    LT                                                 
+ 37K   G     911.80   24.1    7 M1+E2    +0.13   4                              
+ 37K   G    1701.70   100.0   7 M1+E2    +0.20   2                              
+ 37K   G    1711.10   1.2    LT                                                 
+ 37K   G    3081.85   13.5    7 E1(+M2)  0.00    5                              
+ 37K   L 3239.3     2 5/2+             0.0048 EV 13                             
+ 37K X L XREF=ABCE                                                              
+ 37K   G 3239.1     2 100                                                       
+ 37K   L 3272       2                                                           
+ 37K X L XREF=E                                                                 
+ 37K   L 3314       2 3/2-             2.2 KEV   3                              
+ 37K X L XREF=CDE                                                               
+ 37K   G        564   1.2    LT                                                 
+ 37K   G       1029   1.0    LT                                                 
+ 37K   G       1144   9.8     6 M1+E2    -0.09   4                              
+ 37K   G       1934   0.6    LT                                                 
+ 37K   G       1943   100.0   8 E1(+M2)  -0.01   1                              
+ 37K   G       3314   3.9     7 E1(+M2)  +0.05   11                             
+ 37K   L 3622       3 3/2+                                                      
+ 37K X L XREF=ABC                                                               
+ 37K   L 3840       7 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 3962      15                                                           
+ 37K X L XREF=C                                                                 
+ 37K   L 4008       8 1/2-             35 KEV                                   
+ 37K X L XREF=C                                                                 
+ 37K   L 4127      15                                                          ?
+ 37K X L XREF=E                                                                 
+ 37K   L 4191       9 (1/2,3/2,5/2)                                             
+ 37K X L XREF=A                                                                 
+ 37K   L 4278       5                                                           
+ 37K X L XREF=CE                                                                
+ 37K   L 4412.8    13 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 4413.2     4 7/2+             2 FS      LT                             
+ 37K X L XREF=CE                                                                
+ 37K   G     1662.9   1.6    LT                                                 
+ 37K   G     2127.9   1.2    LT                                                 
+ 37K   G     2242.9   0.8    LT                                                 
+ 37K   G     3032.8   100.0   4                                                 
+ 37K   G     3042.2   0.8    LT                                                 
+ 37K   G     4412.9   9.1     4 E2(+M3)  -0.02   4                              
+ 37K   L 4432.4     3 3/2+             4 FS      LT                             
+ 37K X L XREF=C                                                                 
+ 37K   G     1682.1   4.4    LT                                                 
+ 37K   G     2147.1   3      LT                                                 
+ 37K   G     2262.1   3      LT                                                 
+ 37K   G     3052.0   3      LT                                                 
+ 37K   G     3061.4   45.6   17                                                 
+ 37K   G     4432.1   100.0  17                                                 
+ 37K   L 4500       6 1/2+             0.5 KEV   3                              
+ 37K X L XREF=ACE                                                               
+ 37K   L 4584       3 1/2-             83 KEV    11                             
+ 37K X L XREF=C                                                                 
+ 37K   L 4669.9     7 (3/2- TO 11/2-)                                           
+ 37K X L XREF=C                                                                 
+ 37K   G     1919.6   4      LT                                                 
+ 37K   G     2384.6   2      LT                                                 
+ 37K   G     2499.6   3      LT                                                 
+ 37K   G     3289.5   100                                                       
+ 37K   G     3298.9   3      LT                                                 
+ 37K   G     4669.6   4      LT                                                 
+ 37K   L 4732.2     4 7/2+             4 FS      LT                             
+ 37K X L XREF=BC                                                                
+ 37K   G     1981.9   3.6    LT                                                 
+ 37K   G     2446.9   100.0  18                                                 
+ 37K   G     2561.9   3.6    LT                                                 
+ 37K   G     3351.8   35.7   22 E1(+M2)  +0.08   12                             
+ 37K   G     3361.2   3.6    LT                                                 
+ 37K   G     4731.9   48.2   22 E2(+M3)  -0.02   4                              
+ 37K   L 4737.7     6                                                           
+ 37K X L XREF=CE                                                                
+ 37K   L 4814.5     6 5/2+                                                      
+ 37K X L XREF=C                                                                 
+ 37K   L 4842.4     6 5/2+             0.20 KEV  8                              
+ 37K X L XREF=C                                                                 
+ 37K   G     2557.1   8      LT                                                 
+ 37K   G     2672.1   8      LT                                                 
+ 37K   G     3462.0   100                                                       
+ 37K   L 5018.5     6 3/2+             1.3 KEV   1                              
+ 37K X L XREF=AC                                                                
+ 37K   L 5049.7     8 3/2+             38 EV     6                              
+ 37K X L XREF=ABC                                                               
+ 37K 2 L ISPIN=3/2                                                              
+ 37K   G     3668.8   100                                                       
+ 37K   L 5120.2    16 1/2+             0.2 KEV   1                              
+ 37K X L XREF=AC                                                                
+ 37K   L 5132       6 5/2-             0.5 KEV   2                              
+ 37K X L XREF=C                                                                 
+ 37K   L 5208       7                  0.04 KEV  2                              
+ 37K X L XREF=C                                                                 
+ 37K   L 5266       5 3/2-             17 KEV                                   
+ 37K X L XREF=C                                                                 
+ 37K   L 5323.0    18 3/2+             0.4 KEV                                  
+ 37K X L XREF=AC                                                                
+ 37K   L 5341       7 (5/2,7/2)-       0.12 KEV                                 
+ 37K X L XREF=C                                                                 
+ 37K   L 5357       7 (1/2,3/2,5/2)                                             
+ 37K X L XREF=A                                                                 
+ 37K   L 5424       4 (3/2,5/2)+       5.0 KEV                                  
+ 37K X L XREF=AC                                                                
+ 37K   L 5448       4 1/2+             5.0 KEV                                  
+ 37K X L XREF=AC                                                                
+ 37K   L 5467       4 (3/2,5/2)+       1.0 KEV                                  
+ 37K X L XREF=AC                                                                
+ 37K   L 5569       4 5/2-             0.12 KEV                                 
+ 37K X L XREF=AC                                                                
+ 37K   L 5623       2 (1/2,3/2,5/2)+   0.6 KEV   LT                             
+ 37K X L XREF=AC                                                                
+ 37K   L 5719      10                  0.6 KEV   LT                             
+ 37K X L XREF=C                                                                 
+ 37K   L 5737      10 (5/2,7/2)-       0.2 KEV                                  
+ 37K X L XREF=C                                                                 
+ 37K   L 5787       4 (3/2,5/2)+       2.7 KEV   5                              
+ 37K X L XREF=ACF                                                               
+ 37K   L 5931       5 5/2+             11 KEV    2                              
+ 37K X L XREF=ACF                                                               
+ 37K   L 6015       3 5/2+             6.7 KEV   13                             
+ 37K X L XREF=ACF                                                               
+ 37K   L 6046      10 1/2-             30 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6053      10 1/2+             0.4 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6091       3 1/2+             1.0 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 6111      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6124      10 5/2+             12 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6137      10 (5/2,7/2)-       4.0 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6153      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6224      10 (3/2,5/2)+       10 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6236      10 (5/2,7/2)-       0.6 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6274      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6323       4 5/2+             2.3 KEV   5                              
+ 37K X L XREF=AF                                                                
+ 37K   L 6345      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6413       4 1/2+             2.0 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 6431       3 (1/2,3/2,5/2)+   0.6 KEV   LT                             
+ 37K X L XREF=AF                                                                
+ 37K   L 6452      10 (5/2,7/2)-       2.0 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6479      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6535      10 3/2-             30 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6603       4 3/2+             4.9 KEV   10                             
+ 37K X L XREF=AF                                                                
+ 37K   L 6619       6 5/2+             2.9 KEV   6                              
+ 37K X L XREF=F                                                                 
+ 37K   L 6626       6 5/2-             5.9 KEV   12                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6677      10                  0.6 KEV   LT                             
+ 37K X L XREF=BF                                                                
+ 37K   L 6686      20 1/2+             2.9 KEV   11                             
+ 37K X L XREF=AF                                                                
+ 37K 2 L ISPIN=3/2                                                              
+ 37K   L 6713      10 3/2-             60 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6726      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 6741       4 1/2+             6.0 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 6801      10 (5/2,7/2)-       0.3 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6823       4 1/2-             2.0 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 6867      10                  40 KEV                                   
+ 37K X L XREF=F                                                                 
+ 37K   L 6911      10 (5/2,7/2)-       0.2 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 6974       4 5/2+             26 KEV                                   
+ 37K X L XREF=A                                                                 
+ 37K   L 7006      10                  0.6 KEV   LT                             
+ 37K X L XREF=F                                                                 
+ 37K   L 7073       5 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 7182       4 5/2+             2.5 KEV   5                              
+ 37K X L XREF=AF                                                                
+ 37K   L 7235       4 3/2+             6.1 KEV   12                             
+ 37K X L XREF=AF                                                                
+ 37K   L 7368       3 5/2+             19 KEV    4                              
+ 37K X L XREF=AF                                                                
+ 37K   L 7473       3 5/2+             6.8 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 7496       8 7/2-             0.1 KEV                                  
+ 37K X L XREF=F                                                                 
+ 37K   L 7539       5 3/2+             4.2 KEV                                  
+ 37K X L XREF=AF                                                                
+ 37K   L 7634       4 5/2+             15 KEV                                   
+ 37K X L XREF=AF                                                                
+ 37K   L 7660       4 3/2+             12 KEV                                   
+ 37K X L XREF=AF                                                                
+ 37K   L 7805       4 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 7834       5 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 8027       5 (1/2,3/2,5/2)+                                            
+ 37K X L XREF=A                                                                 
+ 37K   L 8058       4                                                           
+ 37K 2 L ISPIN=3/2                                                              
+                                                                                
+ 37K     37CA EC DECAY                 1991GA23                  98NP     200103
+ 37K   H TYP=ERR$AUT=J. TULI$DAT=11-Sep-2003$COM=Many format errors, ran logft$ 
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K  C  37CA also decays to 36AR by ECP (76% 3).                               
+ 37K  CG RI(A)$from EC+B+ branching level.                                      
+ 37K  CE TI(A)$from 1995Tr03                                                    
+ 37CA  P 0            3/2+             181.1 MS  10             11639     22    
+ 37K   N  1.0                   1.0       1.0                                   
+ 37K  PN                                                                     4  
+ 37K   L 0            3/2+             1.226 S   7                              
+ 37K   E               15.6  5  0.001716   5.110 15              15.6      5    
+ 37K S E EAV=5087 11$CK=9.86E-5 6$CL=9.67E-6 6$CM+=1.566E-6 10                  
+ 37K  CE TI$inferred value based on LOGFT for mirror 37AR B- decay.             
+ 37K   L 1370.85    2 1/2+                                                      
+ 37K   E                2.1   1            5.693 22              2.1       1A   
+ 37K S E EAV=4406 11                                                            
+ 37K   G    1370.82   2.1     1 [M1]                                        A   
+ 37K   L 2750.27    6 5/2+                                                      
+ 37K   E                8.0  5  0.0021 1   4.78   3              8.0       5A   
+ 37K S E EAV=3723 11$CK=0.0002400 2$CL=2.354E-5 20$CM+=3.81E-6 4                
+ 37K   G 2750.4     2     2.8 1                                             A   
+ 37K  CG E$from 1995Tr03                                                        
+ 37K   L 3239.3     2 5/2+                                                      
+ 37K  CL E$from 1995Tr03                                                        
+ 37K   E                5.0  2  0.0016 1   4.851 19              5.0       2A   
+ 37K S E EAV=3481 11$CK=0.000290 3$CL=2.85E-5 3$CM+=4.61E-6 5                   
+ 37K   G 3239.3     2     4.8 2                                             A   
+ 37K  CG E$from 1995Tr03                                                        
+ 37K   L 3622       3 3/2+                                                      
+ 37K   E                3.2  2  0.0012 1   4.94   3              3.2       2    
+ 37K S E EAV=3292 11$CK=0.000340 4$CL=3.33E-5 4$CM+=5.40E-6 6                   
+ 37K   L 3840       3 (1/2,3/2,5/2)+                                            
+ 37K   E                3.5  2  0.0015 1   4.83   3              3.5       2    
+ 37K S E EAV=3185 11$CK=0.000373 4$CL=3.66E-5 4$CM+=5.93E-6 6                   
+ 37K   L 4191       9 (1/2,3/2,5/2)                                             
+ 37K   E               0.06   2            6.49  15              0.06      2    
+ 37K S E EAV=3012 12                                                            
+ 37K   L 4412.8    13 (1/2,3/2,5/2)+                                            
+ 37K   E               1.10   5            5.155 22              1.10      5    
+ 37K S E EAV=2903 11                                                            
+ 37K   L 4500       6 1/2+                                                      
+ 37K   E                1.4   1            5.02   4              1.4       1    
+ 37K S E EAV=2860 12                                                            
+ 37K   L 5018.5     6 3/2+                                                      
+ 37K   E                 2   LT  0.001 LT   4.7  GT              2        LT    
+ 37K S E EAV=2605 11$CK=0.000658 8$CL=6.45E-5 8$CM+=1.045E-5 13                 
+ 37K   L 5049.7     8 3/2+                                                      
+ 37K   E               46.7     0.0348      3.3                  46.7           
+ 37K S E EAV=2590 11$CK=0.000669 8$CL=6.56E-5 8$CM+=1.062E-5 13                 
+ 37K  CE TI$inferred from LOGFT from shell-model theory.                        
+ 37K   L 5120.2    16 1/2+                                                      
+ 37K   E                8.5  4  0.0066 3   4.022 23              8.5       4    
+ 37K S E EAV=2555 11$CK=0.000694 9$CL=6.81E-5 9$CM+=1.103E-5 14                 
+ 37K   L 5323.0    18 3/2+                                                      
+ 37K   E               0.56   4            5.13   4              0.56      4    
+ 37K S E EAV=2456 11                                                            
+ 37K   L 5357       7 (1/2,3/2,5/2)                                             
+ 37K   E               0.052  7            6.15   6              0.052     7    
+ 37K S E EAV=2439 12                                                            
+ 37K   L 5424       3 (3/2,5/2)+                                                
+ 37K   E               0.058 13            6.07  10              0.058    13    
+ 37K S E EAV=2407 11                                                            
+ 37K   L 5448       4 1/2+                                                      
+ 37K   E               0.13   1            5.71   4              0.13      1    
+ 37K S E EAV=2395 11                                                            
+ 37K   L 5467       4 (3/2,5/2)+                                                
+ 37K   E               0.22   2            5.48   4              0.22      2    
+ 37K S E EAV=2386 11                                                            
+ 37K   L 5569       4 5/2-                                                      
+ 37K   E               0.039  7            6.19   8              0.039     7    
+ 37K S E EAV=2336 11                                                            
+ 37K   L 5623       2 (1/2,3/2,5/2)+                                            
+ 37K   E               0.15  2  0.000152   5.58   6              0.15      2    
+ 37K S E EAV=2309 11$CK=0.000923 13$CL=9.05E-5 12$CM+=1.466E-5 20               
+ 37K   L 5931       4 5/2+                                                      
+ 37K   E               0.18  2  0.000223   5.38   5              0.18      2    
+ 37K S E EAV=2159 11$CK=0.001114 16$CL=0.0001094 1$CM+=1.77E-5 3                
+ 37K   L 6015       3 5/2+                                                      
+ 37K   E               0.58  4  0.000765   4.83   4              0.58      4    
+ 37K S E EAV=2118 11$CK=0.001176 17$CL=0.0001154 1$CM+=1.87E-5 3                
+ 37K   L 6091       3 1/2+                                                      
+ 37K   E               0.37  3  0.000514   4.99   4              0.37      3    
+ 37K S E EAV=2081 11$CK=0.001235 19$CL=0.0001212 1$CM+=1.96E-5 3                
+ 37K   L 6323       4 5/2+                                                      
+ 37K   E               0.14  1  0.000232   5.31   4              0.14      1    
+ 37K S E EAV=1968 11$CK=0.001444 23$CL=0.0001417 2$CM+=2.30E-5 4                
+ 37K   L 6413       4 1/2+                                                      
+ 37K   E               0.076 12 0.000132   5.53   7              0.076    12    
+ 37K S E EAV=1924 11$CK=0.001538 25$CL=0.0001509 2$CM+=2.44E-5 4                
+ 37K   L 6431       3 (1/2,3/2,5/2)+                                            
+ 37K   E               0.13  2  0.000233   5.29   7              0.13      2    
+ 37K S E EAV=1916 11$CK=0.001558 25$CL=0.0001529 2$CM+=2.48E-5 4                
+ 37K   L 6603       4 3/2+                                                      
+ 37K   E               0.06  3  0.0001 1   5.54  22              0.06      3    
+ 37K S E EAV=1832 11$CK=0.00176 3$CL=0.000173 3$CM+=2.80E-5 5                   
+ 37K   L 6686       2 1/2+                                                      
+ 37K   E               0.020 4  4.2E-5 8   5.98   9              0.020     4    
+ 37K S E EAV=1792 11$CK=0.00188 4$CL=0.000184 4$CM+=2.98E-5 5                   
+ 37K   L 6741       4 1/2+                                                      
+ 37K   E               0.008 2   2.E-5 0   6.35  11              0.008     2    
+ 37K S E EAV=1765 11$CK=0.00196 4$CL=0.000192 4$CM+=3.11E-5 6                   
+ 37K   L 6823       4 1/2-                                                      
+ 37K   E               0.015 4  3.5E-5 9   6.03  12              0.015     4    
+ 37K S E EAV=1726 11$CK=0.00209 4$CL=0.000205 4$CM+=3.32E-5 6                   
+ 37K   L 6974       4 5/2+                                                      
+ 37K   E               0.16  2  0.000425   4.93   6              0.16      2    
+ 37K S E EAV=1653 11$CK=0.00235 5$CL=0.000231 5$CM+=3.74E-5 7                   
+ 37K   L 7073       5 (1/2,3/2,5/2)+                                            
+ 37K   E               0.11  1  0.000313   5.03   5              0.11      1    
+ 37K S E EAV=1605 11$CK=0.00255 5$CL=0.000251 5$CM+=4.06E-5 8                   
+ 37K   L 7182       4 5/2+                                                      
+ 37K   E               0.30  7  0.0009422  4.54  11              0.30      7    
+ 37K S E EAV=1553 11$CK=0.00280 6$CL=0.000275 6$CM+=4.46E-5 9                   
+ 37K   L 7235       4 3/2+                                                      
+ 37K   E               0.046 7  0.000152   5.32   7              0.046     7    
+ 37K S E EAV=1527 11$CK=0.00294 6$CL=0.000288 6$CM+=4.67E-5 10                  
+ 37K   L 7368       3 5/2+                                                      
+ 37K   E               0.21  2  0.000778   4.58   5              0.21      2    
+ 37K S E EAV=1463 11$CK=0.00331 7$CL=0.000325 7$CM+=5.26E-5 11                  
+ 37K   L 7473       3 5/2+                                                      
+ 37K   E               0.35  4  0.0014 2   4.30   6              0.35      4    
+ 37K S E EAV=1413 11$CK=0.00365 8$CL=0.000358 8$CM+=5.80E-5 13                  
+ 37K   L 7539       5 3/2+                                                      
+ 37K   E               0.021 4  9.1E-5 17  5.48   9              0.021     4    
+ 37K S E EAV=1381 11$CK=0.00389 9$CL=0.000382 9$CM+=6.18E-5 14                  
+ 37K   L 7634       4 5/2+                                                      
+ 37K   E               0.100 10 0.000485   4.74   5              0.10      1    
+ 37K S E EAV=1336 11$CK=0.00427 10$CL=0.000419 10$CM+=6.79E-5 16                
+ 37K   L 7660       4 3/2+                                                      
+ 37K   E               0.034 7  0.000173   5.19   9              0.034     7    
+ 37K S E EAV=1324 11$CK=0.00438 10$CL=0.000430 10$CM+=6.97E-5 16                
+ 37K   L 7805       4 (1/2,3/2,5/2)+                                            
+ 37K   E               0.16  2  0.0009112  4.42   6              0.16      2    
+ 37K S E EAV=1255 11$CK=0.00509 13$CL=0.000500 12$CM+=8.09E-5 20                
+ 37K   L 7834       5 (1/2,3/2,5/2)+                                            
+ 37K   E               0.099 10 0.000586   4.60   5              0.10      1    
+ 37K S E EAV=1241 11$CK=0.00525 13$CL=0.000516 13$CM+=8.35E-5 21                
+ 37K   L 8027       5 (1/2,3/2,5/2)+                                            
+ 37K   E               0.039 7  0.000285   4.88   8              0.039     7    
+ 37K S E EAV=1149 11$CK=0.00651 18$CL=0.000639 17$CM+=0.000104 3                
+                                                                                
+ 37K     39TI EC2P DECAY               1992MO15                  98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 39TI  P 0            (3/2+)               26 MS 8               4870     40    
+ 37K   N                       0.14                      0.14                   
+ 37K   L 0                                                                      
+ 37K   DP 4750     40 5      AP 8820                                            
+ 37K   L 2170.18   13 3/2-                                                      
+ 37K   DP 2480        9      AP 8820                                            
+                                                                                
+ 37K     36AR(P,G)                                               98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K  C  1967GO18: 36AR(P,G) E=                                                 
+ 37K  C  1988DE03: 36AR(P,G) E=0.9-3.3 MEV                                      
+ 37K   L 0                                             2                        
+ 37K   L 1370.85   2                   1 PS      LT    0                        
+ 37K   L 1380.25   3                   10.4 NS   5     3                        
+ 37K   L 2170.18   13                  0.1 PS    +28-3                          
+ 37K   L 2285.24   12                  240 FS    GT                             
+ 37K   L 2750.27   6                   2 FS      LT             415       60    
+ 37K   L 2970                                                   2         LT   ?
+ 37K   L 3081.99   9                   7 FS      3              26        4     
+ 37K   L 3240      10                                           4         LT    
+ 37K   L 3314      2                   1.5 KEV   2     1        62        8     
+ 37K   L 3498      20                                           16        6    ?
+ 37K   L 3623      15                                           28        6     
+ 37K   L 3962      15                  7 KEV     LT             140       40    
+ 37K   L 4001      4                   24 KEV                   140       40    
+ 37K   L 4281      20                                           46        25    
+ 37K   L 4413.2    4                   2 FS      LT             3.40E2    10    
+ 37K   L 4432.4    3                   4 FS      LT             225       70    
+ 37K   L 4509      5                   0.4 KEV   2              58        45    
+ 37K   L 4584      3                   58 KEV    8              1.4E3      4    
+ 37K   L 4669.9    7                                            105       40    
+ 37K   L 4732.2    4                   4 FS      LT             195       80    
+ 37K   L 4737.7    6                                            8         LT    
+ 37K   L 4814.5    6                                            105       40    
+ 37K   L 4842.4    6                   0.20 KEV  8              25        AP    
+ 37K   L 5018.5    6                   0.60 KEV  15             65        35    
+ 37K   L 5049.2    10                                           2.20E2    10    
+ 37K   L 5123      7                   0.2 KEV   1              100       60    
+ 37K   L 5132      6                   0.5 KEV   2              100       60    
+ 37K   L 5208      7                   0.04 KEV  2              3.60E2    16    
+ 37K   L 5266      5                   17 KEV                   2.80E2    12    
+ 37K   L 5320      5                   0.4 KEV                  95        50    
+ 37K   L 5341      7                   0.12 KEV                                 
+ 37K   L 5417      5                   5.0 KEV                                  
+ 37K   L 5450      5                   5.0 KEV                                  
+ 37K   L 5469      5                   1.0 KEV                                  
+ 37K   L 5568      5                   0.12 KEV                                 
+ 37K   L 5624      15                  0.6 KEV   LT                             
+ 37K   L 5719      10                  0.6 KEV   LT                             
+ 37K   L 5737      10                  0.2 KEV                                  
+ 37K   L 5789      10                  0.8 KEV                                  
+ 37K   L 5935      10                  12 KEV                                   
+ 37K   L 6017      10                  10 KEV                                   
+                                                                                
+ 37K     36AR(P,P'),(POL P,P')                                   98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K  C  1970TH05: 36AR(P,P') E=2.1-5.3 MEV                                     
+ 37K  C  1992WI13: 36AR(POL P,P') E=RESONSANCE                                  
+ 37K  C  1997KA10: 36AR(POL P,P') E=3.20-6.0 MEV                                
+ 37K   L 0                                                                      
+ 37K   L 5783      8                                                            
+ 37K   L 5926      8                                                            
+ 37K   L 6016      8                                                            
+ 37K   L 6046      10                                                           
+ 37K   L 6053      10                                                           
+ 37K   L 6090      10                                                           
+ 37K   L 6111      10                                                           
+ 37K   L 6124      10                                                           
+ 37K   L 6137      10                                                           
+ 37K   L 6153      10                                                           
+ 37K   L 6224      10                                                           
+ 37K   L 6236      10                                                           
+ 37K   L 6274      10                                                           
+ 37K   L 6320      8                                                            
+ 37K   L 6345      10                                                           
+ 37K   L 6411      10                                                           
+ 37K   L 6430      10                                                           
+ 37K   L 6452      10                                                           
+ 37K   L 6479      10                                                           
+ 37K   L 6535      10                                                           
+ 37K   L 6600      8                                                            
+ 37K   L 6616      8                                                            
+ 37K   L 6623      8                                                            
+ 37K   L 6677      10                                                           
+ 37K   L 6689      10                                                           
+ 37K   L 6713      10                                                           
+ 37K   L 6726      10                                                           
+ 37K   L 6747      10                                                           
+ 37K   L 6801      10                                                           
+ 37K   L 6821      10                                                           
+ 37K   L 6867      10                                                           
+ 37K   L 6911      10                                                           
+ 37K   L 7006      10                                                           
+ 37K   L 7181      8                                                            
+ 37K   L 7231      8                                                            
+ 37K   L 7360      8                                                            
+ 37K   L 7473      8                                                            
+ 37K   L 7496      8                                                            
+ 37K   L 7530      8                                                            
+ 37K   L 7639      8                                                            
+ 37K   L 7659      8                                                            
+                                                                                
+ 37K     36AR(D,NG)                    1990EN08                  98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K   L 0                                             2        2.0             
+ 37K   L 1369      2                                   0        0.20            
+ 37K   L 1378      2                                   3        4.5             
+ 37K   L 2174      2                                   1        1.6             
+ 37K   L 3314      2                                            1               
+                                                                                
+ 37K     39K(P,T)                                                98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K  C  1973BE23,1973BE26: 39K(P,T)                                            
+ 37K  C  1978NA04: 39K(P,T) E=40 MEV                                            
+ 37K   L 0                                             0                        
+ 37K   L 1370.85   2                                   2                        
+ 37K   L 1380.25   3                                   2                        
+ 37K   L 2285.24   12                                  2                        
+ 37K   L 2750.27   6                                   2                        
+ 37K   L 3240      10                                  2+4                      
+ 37K   L 3617      8                                   0+2                      
+ 37K   L 4720      10                                  2                        
+ 37K   L 5045      4                                                            
+ 37K   L 6670      20                                                           
+                                                                                
+ 37K     40CA(P,A) E=18 MEV            1995MA36                  98NP     200103
+ 37K   H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37K 2 H CUT=1-Jan-1999$                                                        
+ 37K   L 0                                                                      
+ 37K   L 2967      2                                                            
+ 37K   L 3240      2                                                            
+ 37K   L 3272      2                                                            
+ 37K   L 3314      2                                                            
+ 37K   L 4018      5                                                            
+ 37K   L 4278      5                                                            
+ 37K   L 4419      6                                                            
+ 37K   L 4498      6                                                            
+ 37K   L 4740      6                                                            
+                                                                                
+ 37CA    ADOPTED LEVELS                                          98NP     200103
+ 37CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CA2 H CUT=1-Jan-1999$                                                        
+ 37CA  XA40CA(3HE,6HE)                                                          
+ 37CA  Q -16000    SY 14790  50 3025   24 -6200  40    1995AU04                 
+ 37CA  L 0            3/2+             181.1 MS  10                             
+ 37CA2 L %EC+%B+=100$ %ECP=82.1 7                                               
+ 37CAX L XREF=A                                                                 
+ 37CA CL %ECP$from 1997Tr05.  Other: 76 3 (1974Se11).                           
+ 37CA CL T$from 1995Tr03. Other values: 173 MS 4 (1964Ha42) and 177 MS 5        
+ 37CAxCL (1966Po12).                                                            
+ 37CA  L 1613      17                                                           
+ 37CAX L XREF=A                                                                 
+                                                                                
+ 37CA    40CA(3HE,6HE) E=70.7 MEV      1973BE23                  98NP     200103
+ 37CA  H TYP=FUL$AUT=P. M. ENDT, R.B. FIRESTONE$CIT=NP A633, 1 (1988)$          
+ 37CA2 H CUT=1-Jan-1999$                                                        
+ 37CA  L 0                                                                      
+ 37CA  L 1613      17                                                           
+                                                                                
