@@ -1,0 +1,2119 @@
+ 22      COMMENTS                                                98NP     200004
+ 22   C  TITL$Evaluation for A= 22                                              
+ 22   c  AUTH$P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN               
+ 22   c  INST$Nuclear Science Division                                          
+ 22  #c       Lawrence Berkeley National Laboratory                             
+ 22  #c       1 Cyclotron Road                                                  
+ 22  #c       Berkeley, California 94720                                        
+ 22   c  CUT$January 1, 2000                                                    
+ 22   c  ABST$This evaluation of A=22 has been mostly excerpted from 1998EN04,  
+ 22  2c  1990En08, and 1978En02. Coverage includes                              
+ 22  7c  properties of adopted levels and |g rays, decay-scheme data (energies, 
+ 22  8c  intensities and placement of radiations), and cross reference          
+ 22  9c  entries. The latter associate levels seen in various reactions ( or    
+ 22  ac  decay modes) with specific adopted levels. For more details please     
+ 22  bc  see 1998EN04,                                                          
+ 22  cc  1990En08 and 1978En02. In order to conform to ENSDF conventions, the   
+ 22  dc  following changes are made. Mean-lives are converted to half-lives, and
+ 22  ec  the sign convention for the g-ray mixing ratios, |d, is reversed.      
+ 22  fc  E(|g) are calculated from the adopted excitations energies, corrected  
+ 22  gc  for recoil.                                                            
+ 22   C  CIT$NP A633, 1 (1998)                                                  
+                                                                                
+ 22      REFERENCES                                                       200005
+ 22    R 1964HI05 Nucl.Phys. 51, 427(1964)                                      
+ 22    R 1965AN07 REPT NP-15663                                                 
+ 22    R 1967KAZW JOUR BAPSA 12 913,T4,Kavanagh                                 
+ 22    R 1967WA13 JOUR PHRVA 160 938                                            
+ 22    R 1968BL03 JOUR NUPAB A107 411                                           
+ 22    R 1968PA11 JOUR PHRVA 173 1063                                           
+ 22    R 1969ST07 JOUR PHRVA 178 1789                                           
+ 22    R 1970AN06 JOUR ZEPYA 234 455                                            
+ 22    R 1970MC06 JOUR NUPAB A144 593                                           
+ 22    R 1971BE34 JOUR ATKEA 17 145                                             
+ 22    R 1971GA04 JOUR NUPAB A164 449                                           
+ 22    R 1971GA22 JOUR PRVCA C4 1138                                            
+ 22    R 1972NE11 JOUR PRVCA C6 885                                             
+ 22    R 1972PA02 JOUR PRVCA C5 485                                             
+ 22    R 1972RO20 JOUR NUPAB A191 209                                           
+ 22    R 1972SC29 JOUR PRVCA C6 893                                             
+ 22    R 1972SN01 JOUR PRVCA C6 204                                             
+ 22    R 1973AN01 JOUR NUPAB A201 513                                           
+ 22    R 1973BA10 JOUR PRVCA C7 1356                                            
+ 22    R 1973GU05 JOUR NUPAB A205 574                                           
+ 22    R 1973HA55 JOUR PRVCA C8 2169                                            
+ 22    R 1973MA23 JOUR NUPAB A209 91                                            
+ 22    R 1974DA02 JOUR PRVCA C9 216                                             
+ 22    R 1974FL07 JOUR NUPAB A228 189                                           
+ 22    R 1974MA43 JOUR PRVCA C10 2257                                           
+ 22    R 1975GR04 JOUR NUPAB A237 18                                            
+ 22    R 1975HA21 JOUR NUPAB A246 61                                            
+ 22    R 1975SP02 JOUR PRVCA C11 742                                            
+ 22    R 1976BR06 JOUR PRVCA C13 953                                            
+ 22    R 1976FI02 JOUR PRVCA C13 1515                                           
+ 22    R 1977OG03 JOUR JUPSA 42 376                                             
+ 22    R 1977RA01 JOUR NUPAB A275 141                                           
+ 22    R 1978BI11 JOUR NUPAB A306 189                                           
+ 22    R 1978EN02 JOUR NUPAB A310 1                                             
+ 22    R 1978HA29 JOUR NUPAB A306 229                                           
+ 22    R 1978TR05 JOUR NUPAB A297 489                                           
+ 22    R 1979AL01 JOUR NUPAB A313 425                                           
+ 22    R 1979BE10 JOUR NUPAB A318 453                                           
+ 22    R 1979MA13 JOUR PRVCA C19 1624                                           
+ 22    R 1980HO17 JOUR IJARA 31 153                                             
+ 22    R 1982CA16 JOUR PRVCA 26 1778                                            
+ 22    R 1982GO11 JOUR NUPAB 385 57                                             
+ 22    R 1983GO21 JOUR NUPAB 408 372                                            
+ 22    R 1985JA07 JOUR PRVCA 31 1576                                            
+ 22    R 1986AL15 JOUR NUPAB 457 317                                            
+ 22    R 1986PO13 JOUR EULEE 2 505                                              
+ 22    R 1986PR05 JOUR ZPAAD 325 321                                            
+ 22    R 1987GI05 JOUR PYLBB 192 39                                             
+ 22    R 1987SA24 JOUR PRLTA 59 33                                              
+ 22    R 1987WI03 JOUR NUPAB 464 315                                            
+ 22    R 1988CL04 JOUR JPHGB 14 1399                                            
+ 22    R 1989HU07 JOUR ZPAAD 333 237                                            
+ 22    R 1989MUZT REPT IPNO-DRE-89-50,Mueller                                   
+ 22    R 1989OR04 JOUR NUPAB 491 457                                            
+ 22    R 1989VE01 JOUR PYLBB 217 28                                             
+ 22    R 1990EN08 JOUR NUPAB 521 1                                              
+ 22    R 1990KU10 JOUR PHSTB T32 31                                             
+ 22    R 1990MU06 JOUR NUPAB 513 1                                              
+ 22    R 1990VO06 JOUR PRVCA 42 753                                             
+ 22    R 1992UN01 JOUR NIMAE 312 349                                            
+ 22    R 1993OL05 JOUR ZPAAD 347 99                                             
+ 22    R 1994GI01 JOUR NUPAB 567 146                                            
+ 22    R 1994MA37 JOUR PRVCA 50 2116                                            
+ 22    R 1995AU04 JOUR NUPAB 595 409                                            
+ 22    R 1995JA07 JOUR PRVCA 51 3465                                            
+ 22    R 1995REZZ CONF Arles(Exotic Nuclei and Atomic Masses) Proc,P587,Reeder  
+ 22    R 1995TI08 JOUR PRVCA 52 R2298                                           
+ 22    R 1996BL11 JOUR PRVCA 54 572                                             
+ 22    R 1996SA06 JOUR NIMAE 369 503                                            
+ 22    R 1997AU04 JOUR NUPAB 624 1                                              
+ 22    R 1997BL03 JOUR NUPAB 615 52                                             
+ 22    R 1997CZ02 JOUR NUPAB 616 278c                                           
+ 22    R 1998EN04 JOUR NUPAB 633 1                                              
+ 22    R 1998YO06 JOUR JPGPE 24 1395                                            
+                                                                                
+ 22C     ADOPTED LEVELS                                          98NP     200004
+ 22C   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22C 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22C  D  ADDED Q RECORD (TWB. 940531)                                           
+ 22C  c  1986Po13 have found that {+22}C is particle stable                     
+ 22C   Q 2.050E+4  SY 1400   SY                        1995AU04                 
+ 22C  cQ Q-        Estimated uncertainty=930 keV                                
+ 22C  cQ SN        Estimated uncertainty=1030 keV                               
+ 22C   L 0                                 9 MS  3                              
+ 22C 2 L %B-=100$%B-N GT 0$%B-2N GT 0                                           
+ 22C  CL T$FROM 1998YO06                                                        
+ 22C  CL %B-N$NEUTRON EMISSION PROBABILITY P{-N}=99 39 (1998YO06)               
+                                                                                
+ 22N     ADOPTED LEVELS                                          98NP     200004
+ 22N   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22N 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22N  c  {+181}Ta({+48}Ca,X), E=2110 MeV. GANIL. (1990Mu06,1997Au04)            
+ 22N  c  tof spectrometer at the LAMPF accelerator (1995ReZZ)                   
+ 22N  c  1987Gi05 have measured mass                                            
+ 22N  c  1989MuZT have measured delayed neutron branching                       
+ 22N   Q 2.280E4   211.22E+3 2221170   SY-22670  SY    1995AU04                 
+ 22N   L 0.0                           18 MS     5                              
+ 22N 2 L %B-=100$%B-N=35 5 (1995REZZ)                                           
+ 22N  cL T$average of 24 ms {I+7-6} (1990Mu06), 14 ms {I6} (1995ReZZ)           
+                                                                                
+ 22O     ADOPTED LEVELS                                          98NP     200004
+ 22O   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22O 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22O   Q 6490      606850    6023.24E+311-1.806E47     1995AU04                 
+ 22O   L 0.0         0+                2.25 S    15                             
+ 22O 2 L %B-=100$%B-N LT 22 (1995REZZ)                                          
+ 22O  cL T$from 1989Hu07                                                        
+                                                                                
+ 22F     ADOPTED LEVELS, GAMMAS                                  98NP     200004
+ 22F   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22F 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22F  c  See abstract for special evaluation policies used in the               
+ 22F 2c  A=22 OR Comments data set in ENSDF                                     
+ 22F   Q 10818     125230    13 12557  17-12748  24    1995AU04                 
+ 22F  PN                                                                     6  
+ 22F   XA22O B- DECAY                                                           
+ 22F   XB22NE(3HE,T)                                                            
+ 22F   XD22NE(7LI,7BE)                                                          
+ 22F   L 0.0         4+,(3+)           4.23 S    4                              
+ 22F 2 L %B-=100$%B-N LT 11 (1995REZZ)                                          
+ 22F X L XREF=ABD                                                               
+ 22F  cL T$from 1974Da02, other:4.24 s {I8} (1973Gu05)                          
+ 22F   L 71.6      2                                                            
+ 22F X L XREF=AB                                                                
+ 22F   G 71.6      2 100                                                        
+ 22F   L 310       30 (2,3)+                                                    
+ 22F X L XREF=BD                                                                
+ 22F   L 709.0     3  (2,3)+                                                    
+ 22F X L XREF=A                                                                 
+ 22F   G 637.4     2 100                                                        
+ 22F   L 1418      13 5+                                                        
+ 22F X L XREF=BD                                                                
+ 22F   L 1627.0    3  1+                                                        
+ 22F X L XREF=ABD                                                               
+ 22F   G 1555.5    2 100                                                        
+ 22F   L 2018      13 (2+)                                                      
+ 22F X L XREF=BD                                                                
+ 22F   L 2571.6    4   1+                                                       
+ 22F X L XREF=ABD                                                               
+ 22F   G 2500.0    2 100                                                        
+ 22F   L 2913      19  (2,3)+                                                   
+ 22F X L XREF=BD                                                                
+ 22F   L 2990      30                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 3170      30                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 3381      20  4+                                                       
+ 22F X L XREF=B                                                                 
+ 22F   L 3590      20  (4,5)+                                                   
+ 22F X L XREF=B                                                                 
+ 22F   L 3980      50                                                           
+ 22F X L XREF=BD                                                                
+ 22F   L 4200      40                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 4366      22                                                           
+ 22F X L XREF=BD                                                                
+ 22F   L 4630      30                                                           
+ 22F X L XREF=BD                                                                
+ 22F   L 4780      40                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 4883      23                                                           
+ 22F X L XREF=BD                                                                
+ 22F   L 5238      22                                                           
+ 22F X L XREF=BD                                                                
+ 22F   L 5590      40                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 5770      40                                                           
+ 22F X L XREF=B                                                                 
+ 22F   L 6600      40                                                           
+ 22F X L XREF=B                                                                 
+                                                                                
+ 22F     22O B- DECAY                  1989HU07                  98NP     200004
+ 22F   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22F 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22O   P 0.0         0+                2.25 S    15             6490      60    
+ 22F   N   1       AP          1.0       1.0                                    
+ 22F  PN                                                                     5  
+ 22F   G 709.6     3                                                            
+ 22F   G 1874.2    10 8      4                                                  
+ 22F   L 0.0         4+,(3+)           4.23 S    4                              
+ 22F   L 71.6                                                                   
+ 22F   G 71.6      2 100     32                                                 
+ 22F   L 709.0     10 (2,3)+                                                    
+ 22F   B             9       LE          5.5     GT                             
+ 22F S B EAV=2752 45                                                            
+ 22F   G 637.4     2 100     7                                                  
+ 22F   L 1627.0    101+                                                         
+ 22F   B             34      LE          4.6     GT                             
+ 22F S B EAV=2299 45                                                            
+ 22F   G 918.0     2 34      4                                                  
+ 22F   L 2571.5    101+                                                         
+ 22F   B             56      LT          3.4     GT                             
+ 22F S B EAV=1837 44                                                            
+ 22F   G 1862.6    3 56      7                                                  
+                                                                                
+ 22F     22NE(3HE,T)                   1988CL04                  98NP     200004
+ 22F   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22F 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22F  C  22Ne(t,3He), E=33.4 MeV                                                
+ 22F  C  Other: 1969ST07: 22Ne(t,3He), E=22 MeV;                                
+ 22F   L 0                                                                      
+ 22F   L 310       30                                                           
+ 22F   L 708       20                                                          ?
+ 22F   L 1411      22                                                           
+ 22F   L 1637      22                                                           
+ 22F   L 2000      24                                                           
+ 22F   L 2590      26                                                           
+ 22F   L 2881      26                                                           
+ 22F   L 2986      29                                                           
+ 22F   L 3167      32                                                           
+ 22F   L 3374      28                                                           
+ 22F   L 3592      32                                                           
+ 22F   L 3975      48                                                           
+ 22F   L 4198      35                                                           
+ 22F   L 4372      31                                                           
+ 22F   L 4615      35                                                           
+ 22F   L 4779      38                                                           
+ 22F   L 4888      35                                                           
+ 22F   L 5210      34                                                           
+ 22F   L 5586      37                                                           
+ 22F   L 5773      37                                                           
+ 22F   L 6595      41                                                           
+                                                                                
+ 22F     22NE(7LI,7BE)                 1989OR04                  98NP     200004
+ 22F   H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22F 2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22F  C  22Ne(7Li,7Be) E=54-108 MeV.                                            
+ 22F 2C  Enriched targets.                                                      
+ 22F   L 0                                                                      
+ 22F   L 710       10                                                           
+ 22F   L 1430      20                                                           
+ 22F   L 1640      20                                                           
+ 22F   L 2030      20                                                           
+ 22F   L 2580      30                                                           
+ 22F   L 2920      30                                                           
+ 22F   L 3390      30                                                           
+ 22F   L 4360      30                                                           
+ 22F   L 4650      40                                                           
+ 22F   L 4880      30                                                           
+ 22F   L 5260      30                                                           
+                                                                                
+ 22NE    ADOPTED LEVELS, GAMMAS        1998EN04                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE c  See abstract for special evaluation policies used in the               
+ 22NE2c  A=22 OR Comments data set in ENSDF                                     
+ 22NE  Q -2842.2   4 10363.9522 15265.718-9667.2 8     1995AU04                 
+ 22NE PN                                                                     6  
+ 22NE  XA22F B- DECAY                                                           
+ 22NE  XB22NA B+ DECAY                                                          
+ 22NE  XC18O(7LI,T)                                                             
+ 22NE  XD18O(A,G)                                                               
+ 22NE  XE18O(A,N)                                                               
+ 22NE  XF20NE(T,P)                                                              
+ 22NE  XG19F(A,PG)                                                              
+ 22NE  XH22NE(E,E')                                                             
+ 22NE  XI22NE(G,G')                                                             
+ 22NE  XJ4HE(19F,PG)                                                            
+ 22NE  XK21NE(D,P)                                                              
+ 22NE  XL23NA(T,A)                                                              
+ 22NE  XM22NE(P,P')                                                             
+ 22NE  XN21NE(N,G) E=THERMAL                                                    
+ 22NE  XO18O(6LI,D)                                                             
+ 22NE  L 0.0         0+                 STABLE                                  
+ 22NEX L XREF=ABCDEFGHIJKLN                                                     
+ 22NE  L 1274.542  7 2+                3.63 PS   5                              
+ 22NE2 L MOMM1=+0.65 2 $ MOME2=-0.17 3                                          
+ 22NEX L XREF=ABCFGKLN                                                          
+ 22NE  G 1274.53   2 100       E2                                               
+ 22NEB G BE2W=12.5 5                                                            
+ 22NE  L 3358.2    5 4+                225 FS    4                              
+ 22NEX L XREF=ACFGKL                                                            
+ 22NE2 L MOMM1=+2.2 6                                                           
+ 22NE  G 2082.5    4 100       E2                                               
+ 22NEB G BE2W=17.5 4                                                            
+ 22NE  L 4456.3    8 2+                37 FS     6                              
+ 22NEX L XREF=ACFGJKL                                                           
+ 22NE  G 3181.8    16   100.021M1+E2     -0.09   2                              
+ 22NEB G BM1W>0.065$BE2W>0.21                                                   
+ 22NE  G 4456             3.121E2                                               
+ 22NEB G BE2W>0.26                                                              
+ 22NE  L 5146.3    8 2-                0.8 PS    2                              
+ 22NEX L XREF=CFGJKL                                                            
+ 22NE  G 691               89 6 (E1+M2)  -0.04   8                              
+ 22NEB G BE1W=0.0015 4                                                          
+ 22NE  G 3873             100 6(E1+M2)   -0.29   2                              
+ 22NE  L 5329      4 1+                1.1 FS    2                              
+ 22NEX L XREF=FGHIKL                                                            
+ 22NE  G 4051              49 8(M1+E2)   +1.9    5                              
+ 22NE  G 5325             100 8(M1)                                             
+ 22NEB G BM1W=0.088 19                                                          
+ 22NE  L 5363.4    112+                69 FS     12                             
+ 22NEX L XREF=CFGKL                                                             
+ 22NE  G 4090           100.0GT(M1+E2)   -0.19   4                              
+ 22NE  G 5364           11.11LT(E2)                                             
+ 22NEB G BE2W>0.087                                                             
+ 22NE  L 5523.7    6 4+                21 FS     2                              
+ 22NEX L XREF=ACFGJKL                                                           
+ 22NE  G 2165.9    7    100.0 3 (M1+E2)  +0.04   3                              
+ 22NEB G BM1W=0.112 18                                                          
+ 22NE  G 4248.2    6      1.6 3(E2)                                             
+ 22NEB G BE2W=0.093 23                                                          
+ 22NE  L 5641.4    6 3+                7 FS      LT                             
+ 22NEX L XREF=ACFGJKL                                                           
+ 22NE  G 2284.0    8       41 5(M1+E2)   -0.00   10                             
+ 22NEB G BM1W>0.038                                                             
+ 22NE  G 4366.2    7      100 5(M1+E2)   +0.15   2                              
+ 22NE  L 5909.9    183-                32 FS     9                              
+ 22NEX L XREF=ACFGL                                                             
+ 22NE  G 1453.1    24      12 4                                                 
+ 22NE  G 2552.5    18       7 4 M1+E2    +0.19   10                             
+ 22NE  G 4634.8    18     100 4(E1+M2)   -0.02   2                              
+ 22NE  L 6119.9    162+                16 FS     5                              
+ 22NEX L XREF=CFGHKL                                                            
+ 22NE  G 1664            10.313                                                 
+ 22NE  G 4845             100 4(M1+E2)   -0.09   6                              
+ 22NE  G 6119              18 3(E2+M3)   +1.1    3                              
+ 22NE  L 6235      2 0+                235 FS    83                             
+ 22NEX L XREF=CF                                                                
+ 22NE  L 6311.1    8 6+                50 FS     3                              
+ 22NEX L XREF=GJL                                                               
+ 22NE  G 2954           100    (E2+M3)   0       AP                             
+ 22NEB G BE2W=13.7 17                                                           
+ 22NE  L 6345.2    9 4+                13 FS     3                              
+ 22NEX L XREF=ACFGJKL                                                           
+ 22NE  G 2987.8      100       M1+E2     +0.68   16                             
+ 22NE  L 6635.8    7 (2,3)+            50 FS     21                             
+ 22NEX L XREF=FGJKL                                                             
+ 22NE  G 3279             100 6                                                 
+ 22NE  G 5361              75 6                                                 
+ 22NE  L 6691      4 1-                240 FS    130                            
+ 22NEX L XREF=CFGL                                                              
+ 22NE  G 5416              14 4                                                 
+ 22NE  G 6690             100 4(E1)                                             
+ 22NE  L 6819.4    162+                  7 FS    LT                             
+ 22NEX L XREF=CFGJKL                                                            
+ 22NE  G 2360              64 7(M1+E2)   -0.06   16                             
+ 22NE  G 5542             100 7                                                 
+ 22NE  L 6853.5    121+                236 AS    42                             
+ 22NEX L XREF=FHIKL                                                             
+ 22NE  G 5579              3910                                                 
+ 22NE  G 6853             10010(M1)                                             
+ 22NEB G BM1W=0.21 5                                                            
+ 22NE  L 6900      2 (0,1)+            76 FS     8                              
+ 22NEX L XREF=CFGL                                                              
+ 22NE  G 5629        100                                                        
+ 22NE  L 7051      3 1-                104 FS    22                             
+ 22NEX L XREF=CFGKL                                                             
+ 22NE  G 5777           100.011                                                 
+ 22NE  G 7051             9.911(E1)                                             
+ 22NE  L 7341.1    11 0+               7 FS      LT                             
+ 22NEX L XREF=ACGKL                                                             
+ 22NE  G 1431.1    21      3013                                                 
+ 22NE  G 1817.8           6.5LT                                                 
+ 22NE  G 3983.5    12     10013                                                 
+ 22NE  L 7343.7    19(3,4)+            35 FS     20                             
+ 22NEX L XREF=FL                                                                
+ 22NE  G 2006             100 4(M1)                                             
+ 22NE  G 2885              20 4(E2)                                             
+ 22NE  L 7405.9    7  3-               32 FS     10                             
+ 22NEX L XREF=CFGKL                                                             
+ 22NE  G 2258              7511                                                 
+ 22NE  G 6131             10011                                                 
+ 22NE  L 7423.0    6 (3,5)+            47 FS     15                             
+ 22NEX L XREF=AGL                                                               
+ 22NE  G 1899.7    10100                                                        
+ 22NE  L 7469      2  1- TO 5-         55 FS     20                            ?
+ 22NEX L XREF=GL                                                                
+ 22NE  L 7489      4 1-                                                         
+ 22NEX L XREF=CFGKL                                                             
+ 22NE  G 2124              37 6                                                 
+ 22NE  G 6213              39 7                                                 
+ 22NE  G 7488             100 7(E1)                                             
+ 22NE  L 7643.1    132+                0.8 FS    3                              
+ 22NEX L XREF=CFGK                                                              
+ 22NE  L 7664      8 2-                                                         
+ 22NEX L XREF=FK                                                                
+ 22NE  G 3197              19 5                                                 
+ 22NE  G 6388             100 9(M1+E2)   -0.08   5                              
+ 22NE  G 7663              18 7(E2)                                             
+ 22NE  L 7722.0    113-                                                         
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 1606              19 4                                                 
+ 22NE  G 3264             100 6                                                 
+ 22NE  G 4363              44 4                                                 
+ 22NE  G 6445              29 6                                                 
+ 22NE  L 7921      2 2+                                                         
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 6648        100       (M1+E2)   -0.00   7                              
+ 22NE  L 8076.9    14      4+                                                   
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 4723           69                                                      
+ 22NE  G 6805           100                                                     
+ 22NE  L 8134.3    4 2+                                                         
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 6859        100        (M1+E2)  -0.48   5                              
+ 22NE  L 8162.2    133                                                          
+ 22NEX L XREF=FG                                                                
+ 22NE  G 4804            11.123                                                 
+ 22NE  G 6886           100.023                                                 
+ 22NE  L 8375.9    16 3-                                                        
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 5014           100.023                                                 
+ 22NE  G 7101            11.123                                                 
+ 22NE  L 8489.6    122+                                                         
+ 22NEX L XREF=CFGK                                                              
+ 22NE  G 2146             100 5                                                 
+ 22NE  G 5133              67 5                                                 
+ 22NE  L 8561.4    19(1,2)+                                                     
+ 22NEX L XREF=GIJK                                                              
+ 22NE  G 8561             100                                                   
+ 22NE  L 8596.0    9    2+                                                      
+ 22NEX L XREF=CFGK                                                              
+ 22NE  L 8741.0    143-                                                         
+ 22NEX L XREF=FGK                                                               
+ 22NE  G 4280              89 6                                                 
+ 22NE  G 5379             100 6                                                 
+ 22NE  L 8855.3    15      4+                                                   
+ 22NEX L XREF=FGK                                                               
+ 22NE CL E$DOUBLET ASSIGNED 1- AND (4,5)+                                       
+ 22NE  G 2544        100                                                        
+ 22NE  L 8900.3    16                                                           
+ 22NEX L XREF=FGK                                                               
+ 22NE CL J$Reported as doublet of 1- and (4,5)+ 1998En04.                       
+ 22NE  L 8976      3 (0 TO 3-)                                                  
+ 22NEX L XREF=FG                                                                
+ 22NE  L 9045      3  (2+,3-)                                                   
+ 22NEX L XREF=FGK                                                               
+ 22NE  L 9097      3 (1 TO 3)-                                                  
+ 22NEX L XREF=FK                                                                
+ 22NE  G 4640        100                                                        
+ 22NE  L 9178      3  1+               83 AS     7                              
+ 22NEX L XREF=FGHIJ                                                             
+ 22NE  G 9176         100                                                       
+ 22NE  L 9178.1    7  (3,4)+                                                    
+ 22NEX L XREF=G                                                                 
+ 22NE  L 9229      3   (1,2)+                                                   
+ 22NEX L XREF=FG                                                                
+ 22NE  L 9250      3   (1 TO 4)                                                 
+ 22NEX L XREF=FG                                                                
+ 22NE  G 3135        100                                                        
+ 22NE  L 9324      2   (1- TO 5-)                                               
+ 22NEX L XREF=FG                                                                
+ 22NE  L 9508      7                                                            
+ 22NEX L XREF=FGO                                                               
+ 22NE  L 9541      8   (1 TO 3)-                                                
+ 22NEX L XREF=CF                                                                
+ 22NE  L 9652      8   5                                                        
+ 22NEX L XREF=CFO                                                               
+ 22NE  L 9725      7                                                            
+ 22NEX L XREF=CFO                                                               
+ 22NE  L 9842      8                                                            
+ 22NEX L XREF=CFGO                                                              
+ 22NE  L 10066     8                                                            
+ 22NEX L XREF=CFO                                                               
+ 22NE  L 10137     7   2+                                                       
+ 22NEX L XREF=CFO                                                               
+ 22NE  L 10208.9   13  1-              40 AS     20                             
+ 22NEX L XREF=CDFIO                                                             
+ 22NE  L 10280.8   13  (0+,1-,2+)      1.4 KEV   LT                             
+ 22NEX L XREF=D                                                                 
+ 22NE  L 10295.3   13  (0+,1-,2+)       1 KEV    LT                             
+ 22NEX L XREF=CDFO                                                              
+ 22NE cL J         |<4                                                          
+ 22NE  L 10384     15                                                           
+ 22NEX L XREF=F                                                                 
+ 22NE  L 10423     9   (6,8)                                                    
+ 22NEX L XREF=CO                                                                
+ 22NE  L 10469     8  (2 TO 4)-                                                 
+ 22NEX L XREF=F                                                                 
+ 22NE  L 10493.3   19 (1 TO 3)+                                                 
+ 22NEX L XREF=F                                                                 
+ 22NE  L 10618     3                    5 KEV    LT                             
+ 22NEX L XREF=DE                                                                
+ 22NE  L 10696     4                    4 KEV    LT                             
+ 22NEX L XREF=D                                                                 
+ 22NE  L 10706     4                    10 KEV   LT                             
+ 22NEX L XREF=D                                                                 
+ 22NE  L 10751     3    5-              5 KEV    LT                             
+ 22NEX L XREF=DE                                                                
+ 22NE  L 10858     3                    7 KEV    LT                             
+ 22NEX L XREF=DE                                                                
+ 22NE  L 10922     3    1-              25 KEV   5                              
+ 22NEX L XREF=DE                                                                
+ 22NE  L 11032     6    8+              10 KEV   LT                             
+ 22NEX L XREF=D                                                                 
+ 22NE  L 11130     5                    5 KEV    LT                             
+ 22NEX L XREF=D                                                                 
+ 22NE  L 11195     3                    5 KEV    LT                             
+ 22NEX L XREF=DE                                                                
+ 22NE  L 11271     4                    5 KEV    LT                             
+ 22NEX L XREF=DEF                                                               
+ 22NE  L 11433     6                    48 KEV                                  
+ 22NEX L XREF=DE                                                                
+ 22NE  L 11466     3   1-               3 KEV    LT                             
+ 22NEX L XREF=DE                                                                
+ 22NE  L 11520     15  7-                                                       
+ 22NEX L XREF=EF                                                                
+ 22NE  L 14070     40                                                           
+ 22NEX L XREF=M                                                                 
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 15400     50                                                           
+ 22NEX L XREF=M                                                                 
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 15610     60                                                           
+ 22NEX L XREF=M                                                                 
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 16060     60                                                           
+ 22NEX L XREF=M                                                                 
+ 22NE2 L ISPIN=2                                                                
+                                                                                
+ 22NE    22F B- DECAY                                            98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22F   P 0.0         4+,(3+)           4.23 S    4              10818     12    
+ 22NE  N 1.0                   1.0       1.0                                    
+ 22NE PN                                                                     3  
+ 22NE  L 0.0         0+                STABLE                                   
+ 22NE  L 1274.57   2 2+                                                         
+ 22NE  G 1274.53   2 100                                                        
+ 22NE  L 3357.2    4 4+                                                         
+ 22NE  B             3.4     17              6.6922                             
+ 22NE2 B EAV=    3517 15                                                        
+ 22NE  G 2082.5    4 85.1    7                                                  
+ 22NE  L 4456.7    162+                                                         
+ 22NE  G 3181.8    160.03    1                                                  
+ 22NE  L 5523.2    6 4+                                                         
+ 22NE  B             59.3    16             4.75817                             
+ 22NE2 B EAV=    2449 15                                                        
+ 22NE  G 2165.9    7 67.8    16                                                 
+ 22NE  G 4248.2    6 1.1     2                                                  
+ 22NE  L 5641.3    9 3+                                                         
+ 22NE  B             18.0    8              5.23123                             
+ 22NE2 B EAV=    2391 15                                                        
+ 22NE  G 2284.0    8 5.2     6                                                  
+ 22NE  G 4366.2    7 12.8    6                                                  
+ 22NE  L 5909.9    183-                                                         
+ 22NE  G 1453.1    240.03    1                                                  
+ 22NE  G 2552.5    180.02    1                                                  
+ 22NE  G 4634.8    181.1     2                                                  
+ 22NE  L 6345.2    194+                                                         
+ 22NE  B             7.7     14              5.31 8                             
+ 22NE2 B EAV=    2046 15                                                        
+ 22NE  G 2987.8    107.7     14                                                 
+ 22NE  L 7341.1    11(3,4)+                                                     
+ 22NE  B             1.3     2               5.59 7                             
+ 22NE2 B EAV=    1560 15                                                        
+ 22NE  G 1431.1    210.30    13                                                 
+ 22NE  G 3983.5    121.0     2                                                  
+ 22NE  L 7423.0    8 (3,5)+                                                     
+ 22NE  B             9.6     4               4.68 3                             
+ 22NE2 B EAV=    1521 15                                                        
+ 22NE  G 1899.7    109.6     4                                                  
+                                                                                
+ 22NE    22NA B+ DECAY                                           98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  The EC/B+ RATIO HAS BEEN MEASURED AS 0.1050 29 (1990KU10)              
+ 22NA  P 0.0         3+                2.6019 Y  4              2842.2    4     
+ 22NE  N 1.0                   1.0       1.0                                    
+ 22NE PN                                                                     3  
+ 22NE  L 0           0+                STABLE                                   
+ 22NE  E             0.056   14             14.9211             0.056     14 2U 
+ 22NE CE IB$ 1996SA06 MEASURED IB = 0.07 2                                      
+ 22NE2 E EAV=  835.00 23$CK=0.016184 17                                         
+ 22NE  L 1274.57   2 2+                                                         
+ 22NE  E               90.498 3   9.502 3  7.411115             99.944    14    
+ 22NE2 E EAV=  215.54 21$CK=  0.0933  3$CL=0.007722 21                          
+ 22NE  G 1274.53   2 99.944  14                                                 
+                                                                                
+ 22NE    4HE(19F,PG)                   1979AL01                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  4He(19F,PG),E=41 MeV; measured pg-coin,Doppler-shift                   
+ 22NE2C  attenuation.                                                           
+ 22NE  L 0                                                                      
+ 22NE  L 4460                          15 FS     LT                             
+ 22NE  L 5150                          1.3 PS    5                              
+ 22NE  L 5520                          27 FS     4                              
+ 22NE  L 5640                          20 FS     LT                             
+ 22NE  L 6310                          70 FS     10                             
+ 22NE  L 6350                          15 FS     LT                             
+ 22NE  L 6640                          20 FS     LT                             
+ 22NE  L 6820                          15 FS     LT                             
+                                                                                
+ 22NE    18O(A,G)                      1978TR05                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  18O(A,G),E=0.6-2.3 MeV;                                                
+ 22NE C  measured Eg,Ig,Ig(sigma),Ig(E);  Enriched 18O                          
+ 22NE C  targets. Ge(Li) detector.                                              
+ 22NE  L 0                                                                      
+ 22NE  L 10208.9   13                       2 KEV LT                0.230 25    
+ 22NE CL E$ FROM 1990VO06                                                       
+ 22NE  L 10280.8   13                     1.7 KEV LT                0.56   6    
+ 22NE CL E$ FROM 1990VO06                                                       
+ 22NE  L 10295.3   13                     1.7 KEV LT                1.20  12    
+ 22NE CL E$ FROM 1990VO06                                                       
+ 22NE  L 10617     5                                                            
+ 22NE  L 10696     4                                                            
+ 22NE  L 10706     6                                                            
+ 22NE  L 10752     4                                                            
+ 22NE  L 10860     4                                                            
+ 22NE  L 10925     5                                                            
+ 22NE  L 11032     6                                                            
+ 22NE  L 11130     5                                                            
+ 22NE  L 11196     4                                                            
+ 22NE  L 11272     5                                                            
+ 22NE  L 11428     10                                                           
+ 22NE  L 11470     5                                                            
+ 22NE  L 11519                                                                  
+ 22NE  L 11578     5                                                            
+ 22NE  L 11686     5                                                            
+ 22NE  L 11746                                                                  
+ 22NE  L 11752                                                                  
+ 22NE  L 11886     10                                                           
+ 22NE  L 11920     10                                                           
+ 22NE  L 12040     10                                                           
+ 22NE  L 12056     10                                                           
+ 22NE  L 12250     10                                                           
+ 22NE  L 12280     10                                                           
+ 22NE  L 12380     10                                                           
+ 22NE  L 12480     10                                                           
+ 22NE  L 12580     10                                                           
+ 22NE  L 12610     10                                                           
+ 22NE  L 12810     10                                                           
+ 22NE  L 12830     10                                                           
+ 22NE  L 12880     10                                                           
+                                                                                
+ 22NE    18O(A,N)                      1973BA10                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  18O(A,N),E=1-5 MeV;                                                    
+ 22NE2C  measured sigma(E)                                                      
+ 22NE  L 0                                                                      
+ 22NE  L 10618     3                                                            
+ 22NE  L 10751     3                                                            
+ 22NE  L 10857     3                                                            
+ 22NE  L 10921     3                                                            
+ 22NE  L 11194     3                                                            
+ 22NE  L 11269     5                                                            
+ 22NE  L 11436     8                                                            
+ 22NE  L 11465     3                                                            
+ 22NE  L 11521                                                                  
+                                                                                
+ 22NE    18O(6LI,D)                    1994GI01                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  18O(6Li,D),E=32 MeV                                                    
+ 22NE  L 0.0                                                                    
+ 22NE  L 9525      10                                                           
+ 22NE  L 9630      12                                                           
+ 22NE  L 9717      10                                                           
+ 22NE  L 9837      15                                                           
+ 22NE  L 10053     15                                                           
+ 22NE  L 10132     12                                                           
+ 22NE  L 10207     10                                                           
+ 22NE  L 10293     10                                                           
+ 22NE  L 10422     10                                                           
+                                                                                
+ 22NE    18O(7LI,T)                    1972SC29                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  18O(7Li,t),E=12 MeV                                                    
+ 22NE  L 0                                                                      
+ 22NE  L 1280      25                                                           
+ 22NE  L 3340      25                                                           
+ 22NE  L 4460      25                                                           
+ 22NE  L 5160      25                                                           
+ 22NE  L 5370      25                                                           
+ 22NE  L 5540      25                                                           
+ 22NE  L 5660      25                                                           
+ 22NE  L 5930      25                                                           
+ 22NE  L 6110      25                                                           
+ 22NE  L 6240      25                                                           
+ 22NE  L 6340      25                                                           
+ 22NE  L 6700      25                                                           
+ 22NE  L 6820      25                                                           
+ 22NE  L 6900      25                                                           
+ 22NE  L 7060      25                                                           
+ 22NE  L 7340      25                                                           
+ 22NE  L 7410      25                                                           
+ 22NE  L 7490      25                                                           
+ 22NE  L 7640      25                                                           
+ 22NE  L 7730      25                                                           
+ 22NE  L 7920      25                                                           
+ 22NE  L 8080      25                                                           
+ 22NE  L 8140      25                                                           
+ 22NE  L 8380      25                                                           
+ 22NE  L 8500      25                                                           
+ 22NE  L 8590      25                                                           
+                                                                                
+ 22NE    19F(A,PG)                     1993OL05,1976BR06,1976FI0298NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  1976BR06: 19F(A,PG),E=20.0 MeV;                                        
+ 22NE C  1976FI02: 19F(A,PG),E=12.0,15.0,18.5,19.0 MeV                          
+ 22NE C  1993OL05: 19F(A,PG),E=12 MeV; measured gp-coin.                        
+ 22NE C  E$ FROM 1993OL05 up to E(level)= 9324                                  
+ 22NE  L 0                                                                      
+ 22NE  L 1274.61   11                                                           
+ 22NE  G 1274.61   11                                                           
+ 22NE  L 3358.7    3                                                            
+ 22NE  G 2081.4    9                                                            
+ 22NE  L 4456.2    9                   40 FS     LT                             
+ 22NE  G 3181.2    15                                                           
+ 22NE  L 5146.0    9                   1.15 PS   45                             
+ 22NE  G 690.6     6                                                            
+ 22NE  L 5334      2                                                            
+ 22NE  G 5334.0    20                                                           
+ 22NE  L 5363.4    11                  30 FS     LT                             
+ 22NE  G 4089.8    19                                                           
+ 22NE  L 5524.5    14                  27 FS     4                              
+ 22NE  G 2164.8    9                                                            
+ 22NE  L 5641.5    11                  60 FS     LT                             
+ 22NE  G 2283.1    12                                                           
+ 22NE  G 4366.4    20                                                           
+ 22NE  L 5911      2                   51 FS     23                             
+ 22NE  G 1453.3    14                                                           
+ 22NE  G 4633.0    26                                                           
+ 22NE  L 6119.9    16                                                           
+ 22NE  L 6235      2                                                            
+ 22NE  G 897.9     14                                                           
+ 22NE  L 6311.0    10                  78 FS     15                             
+ 22NE  G 2953.9    14                                                           
+ 22NE  L 6345.1    17                  24 FS     16                             
+ 22NE CL E$ Not given by 1993OL05                                               
+ 22NE  G 2987.6    14                                                           
+ 22NE  L 6635.8    8                   69 FS     20                             
+ 22NE  G 3278.9    14                                                           
+ 22NE  L 6689      11                                                           
+ 22NE  G 6687.1    50                                                           
+ 22NE  L 6819.4    16                                                           
+ 22NE  G 2360.0    16                                                           
+ 22NE  L 6900      2                                                            
+ 22NE  L 7051      3                                                            
+ 22NE  L 7341.1    11                                                           
+ 22NE  G 3983.6    58                                                           
+ 22NE  L 7405.9    7                   90 FS     40                             
+ 22NE  G 2257.5    13                                                           
+ 22NE  L 7423.0    11                  68 FS     21                             
+ 22NE  G 1898.4    8                                                            
+ 22NE  L 7469      2                                                            
+ 22NE  G 1559      4                                                            
+ 22NE  L 7489      5                                                            
+ 22NE  L 7643.1    13                                                           
+ 22NE  L 7722.0    11                                                           
+ 22NE  L 7921      2                                                            
+ 22NE  L 8076.9    14                                                           
+ 22NE  G 6803.8    50                                                           
+ 22NE  L 8134.3    4                                                            
+ 22NE  L 8162.2    13                                                           
+ 22NE  G 6884.0    70                                                           
+ 22NE  L 8375.9    16                                                           
+ 22NE  L 8489.6    12                                                           
+ 22NE  G 2145.0    16                                                           
+ 22NE  L 8552      4                                                            
+ 22NE  L 8596.0    9                                                            
+ 22NE  L 8741.0    14                                                           
+ 22NE  L 8855.3    15                                                           
+ 22NE  G 2548.2    30                                                           
+ 22NE  L 8900.3    16                                                           
+ 22NE  L 8976.3    3                                                            
+ 22NE  L 9045      3                                                            
+ 22NE  L 9178.1    7                                                            
+ 22NE  L 9229      3                                                            
+ 22NE  L 9234      2                                                            
+ 22NE  L 9250      3                                                            
+ 22NE  G 3133.8    15                                                           
+ 22NE  L 9324      2                                                            
+ 22NE  L 9485      20                                                           
+ 22NE  L 9609      20                                                           
+ 22NE  L 9697      20                                                           
+ 22NE  L 9838      20                                                           
+ 22NE  L 10105     20                                                           
+ 22NE  L 10183     20                                                           
+ 22NE  L 10269     20                                                           
+ 22NE  L 10405     20 6,8                                                      ?
+ 22NE  L 10634     20 5                                                         
+ 22NE  L 10755     20 5                                                         
+ 22NE  L 11000     20 8                                                         
+ 22NE  L 11102     20 6 TO 8                                                   ?
+ 22NE  L 11482     20 7                                                         
+                                                                                
+ 22NE    20NE(T,P)                     1994MA37,1974FL07,1961SI0398NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  20Ne(T,P),E=15,20 MeV;                                                 
+ 22NE2C  Enriched target.                                                       
+ 22NE CL E(A)$ From 1994MA37                                                    
+ 22NE  L 0                                                                      
+ 22NE  L 1275      5                                                            
+ 22NE  L 3359      5                                                            
+ 22NE  L 4453      5                                                            
+ 22NE  L 5139      15                                                           
+ 22NE  L 5340      15                                                           
+ 22NE  L 5360      10                                                           
+ 22NE  L 5522      10                                                           
+ 22NE  L 5643      10                                                           
+ 22NE  L 5911      10                                                           
+ 22NE  L 6115      10                                                           
+ 22NE  L 6238      10                                                           
+ 22NE  L 6345      10                                                           
+ 22NE  L 6642      10                                                           
+ 22NE  L 6691      10                                                           
+ 22NE  L 6825      10                                                           
+ 22NE  L 6860      15                                                           
+ 22NE  L 6908      10                                                           
+ 22NE  L 7047      15                                                           
+ 22NE  L 7331      15                                                           
+ 22NE  L 7345      10                                                           
+ 22NE  L 7405      10                                                           
+ 22NE  L 7491      10                                                           
+ 22NE  L 7643      10                                                           
+ 22NE  L 7663      15                                                           
+ 22NE  L 7726      10                                                           
+ 22NE  L 7924      10                                                           
+ 22NE  L 8085      10                                   (4)                     
+ 22NE  L 8125      10                                                           
+ 22NE  L 8163      10                                                           
+ 22NE  L 8386      10                                   3                       
+ 22NE  L 8504      15                                                           
+ 22NE  L 8593      10                                   (2)                     
+ 22NE  L 8738      10                                                           
+ 22NE  L 8867      10                                                           
+ 22NE  L 8890      15                                                           
+ 22NE  L 8981      10                                   (2,4)                   
+ 22NE  L 9034      15                                   (4,5)                   
+ 22NE  L 9092      10                                                           
+ 22NE  L 9179      10                                   4                       
+ 22NE  L 9225      10                                   2                       
+ 22NE  L 9242      15                                                           
+ 22NE  L 9329      10                                                           
+ 22NE  L 9510      10                                                       A   
+ 22NE  L 9541      10                                   2                   A   
+ 22NE  L 9654      10                                                       A   
+ 22NE  L 9734      10                                                       A   
+ 22NE  L 9841      10                                                       A   
+ 22NE  L 10072     10                                   2                   A   
+ 22NE  L 10142     10                                                       A   
+ 22NE  L 10230     15                                                       A   
+ 22NE  L 10316     15                                                       A   
+ 22NE  L 10466     10                                   3                   A   
+ 22NE  L 10504     10                                   2                   A   
+ 22NE  L 11276     15                                                           
+ 22NE  L 11520     15                                                           
+ 22NE  L 11760     15                                                           
+ 22NE  L 11895     15                                                           
+ 22NE  L 12384     15                                                           
+                                                                                
+ 22NE    21NE(N,G) E=THERMAL           1986PR05                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  OTHER: 71BE34.                                                         
+ 22NE C  TARGET JPI=3/2+.                                                       
+ 22NE C  86PR05: MEASURED EG, IG FOR ENERGY RANG 1.8 TO 10 MEV WITH A HIGH-     
+ 22NE2C  RESOLUTION PAIR SPECTROMETER; DEDUCED NEUTRON SEPARATION               
+ 22NE4C  ENERGY SN=10364.4 KEV 3 WITH IMPROVED PRECISION.                       
+ 22NE C  OTHER MEASURED SN=10362.0 KEV 33 (71BE34).                             
+ 22NE C  EVALUATED SN=10363.95 KEV 22 (95AU04).                                 
+ 22NE CL J,T$FROM ADOPTED LEVELS                                                
+ 22NE CG M$FROM ADOPTED GAMMAS                                                  
+ 22NE  N 1.0                                                                    
+ 22NE CN NR$NORMALIZED ASSUMING IG(GS)=100.                                     
+ 22NE PN                                                                     5  
+ 22NE  G 5920.5    171.0     5                                                  
+ 22NE  G 5420.64   751.8     5                                                  
+ 22NE  G 4884.85   831.3     5                                                  
+ 22NE  L 0.0         0+                STABLE                                   
+ 22NE  L 1274.542  7 2+                3.63 PS   5                              
+ 22NE  G 1274.53   2 100     20 E2                                              
+ 22NE3 G FL=0.0 $                                                               
+ 22NE CG E$FROM ADOPTED GAMMAS.  1274.58 FROM 86PR05.                           
+ 22NE  L 10364.4   3 1+,2+                                                      
+ 22NE CL J$FROM S-WAVE NEUTRON CAPTURE.                                         
+ 22NE CL E$OBSERVED DEEXCITATION INTENSITY IS 100% OF GS FEEDING.               
+ 22NE  G 9087.79   25100     20                                                 
+ 22NE3 G FL=1274.542 $                                                          
+ 22NE CG E         9087.79 25 (86PR05).                                         
+                                                                                
+ 22NE    21NE(D,P)                     1972NE11                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  21Ne(D,P),E=12 MeV; m                                                  
+ 22NE  L 0                                                                      
+ 22NE  L 1275      10                                                           
+ 22NE  L 3358      10                                                           
+ 22NE  L 4458      10                                                           
+ 22NE  L 5152      10                                                           
+ 22NE  L 5331      10                                                           
+ 22NE  L 5359      10                                                           
+ 22NE  L 5516      10                                                           
+ 22NE  L 5638      10                                                           
+ 22NE  L 6120      10                                                           
+ 22NE  L 6350      10                                                           
+ 22NE  L 6644      10                                                           
+ 22NE  L 6821      10                                                           
+ 22NE  L 6858      10                                                           
+ 22NE  L 7055      10                                                           
+ 22NE  L 7341      10                                                           
+ 22NE  L 7402      10                                    1                      
+ 22NE  L 7488      10                                                           
+ 22NE  L 7630      10                                                           
+ 22NE  L 7658      10                                                           
+ 22NE  L 7722      10                                                           
+ 22NE  L 7927      10                                                           
+ 22NE  L 8079      10                                                           
+ 22NE  L 8141      10                                                           
+ 22NE  L 8387      10                                                           
+ 22NE  L 8504      10                                                           
+ 22NE  L 8548      10                                                           
+ 22NE  L 8585      10                                    0                      
+ 22NE  L 8736      10                                                           
+ 22NE  L 8859      10                                    2                      
+ 22NE  L 8903      10                                    1                      
+ 22NE  L 9042      10                                                           
+ 22NE  L 9097      10                                                           
+                                                                                
+ 22NE    22NE(G,G')                    1979BE10                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  22Ne(G,G),E <18 MeV.  Enriched target.                                 
+ 22NE  L 0                                                                      
+ 22NE  L 5330                          1.2 PS    5                              
+ 22NE  L 6850                          260 AS    100                            
+ 22NE  L 8560        1,2+              170 AS    70                            ?
+ 22NE CL T$Assuming J=1                                                         
+ 22NE  L 9180        1+                120 AS    50                             
+ 22NE  L 10210                         59 AS     25                             
+                                                                                
+ 22NE    22NE(E,E')                    1974MA43,1979MA13         98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  22Ne(E,E'),E=60-110 MeV;                                               
+ 22NE2C  measured sigma(E). Enriched target.                                    
+ 22NE  L 0                                                                      
+ 22NE  L 5330                          1.7 PS    3                              
+ 22NE  L 6120                          19 FS     8                              
+ 22NE  L 6850                          385 AS    70                             
+ 22NE  L 9180                          120 AS    11                             
+                                                                                
+ 22NE    22NE(P,P')                    1978EN02                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  See also 1987WI03                                                      
+ 22NE  L  0.0                                                                   
+ 22NE  L 14070     40                                                           
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 15400     50                                                           
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 15610     60                                                           
+ 22NE2 L ISPIN=2                                                                
+ 22NE  L 16060     60                                                           
+ 22NE2 L ISPIN=2                                                                
+                                                                                
+ 22NE    23NA(T,A)                     1990EN08                  98NP     200004
+ 22NE  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NE2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NE C  THIS DATA ARE private communication from Hints to 1978EN02             
+ 22NE  L 0                                                                      
+ 22NE  L 1277      20                                                          ?
+ 22NE  L 3360      20                                                           
+ 22NE  L 4460      20                                                           
+ 22NE  L 5150      20                                                           
+ 22NE  L 5350      20                                                           
+ 22NE  L 5360      20                                                           
+ 22NE  L 5520      20                                                           
+ 22NE  L 5640      20                                                           
+ 22NE  L 5900      20                                                           
+ 22NE  L 6100      20                                                           
+ 22NE  L 6300      20                                                           
+ 22NE  L 6330      20                                                           
+ 22NE  L 6640      20                                                           
+ 22NE  L 6680      20                                                           
+ 22NE  L 6800      20                                                           
+ 22NE  L 6840      20                                                           
+ 22NE  L 6890      20                                                           
+ 22NE  L 7040      20                                                           
+ 22NE  L 7320      20                                                           
+ 22NE  L 7330      20                                                           
+ 22NE  L 7400      20                                                           
+ 22NE  L 7430      20                                                           
+ 22NE  L 7470      20                                                           
+ 22NE  L 7490      20                                                           
+                                                                                
+ 22NA    ADOPTED LEVELS, GAMMAS                                  98NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA c  See abstract for special evaluation policies used in the               
+ 22NA2c  A=22 OR Comments data set in ENSDF                                     
+ 22NA  Q -4785.3   1411069.2 8  6739.4 4 -8480.5 7     1995AU04                 
+ 22NA PN                                                                     6  
+ 22NA  XA22MG B+ DECAY                                                          
+ 22NA  XB23AL B+P DECAY                                                         
+ 22NA  XC23NA(3HE,A)                                                            
+ 22NA  XD20NE(3HE,P)                                                            
+ 22NA  XF12C(14N,A)                                                             
+ 22NA  XG21NE(P,G)                                                              
+ 22NA  XH19F(A,N)                                                               
+ 22NA  L 0.0         3+                2.6019 Y   4                             
+ 22NA2 L MOMM1=+1.746 3 $ %EC+%B+=100                                           
+ 22NA cL T$weighted av: 2.602 y {I2} (1965An07), 2.6091 y {I4} (1980Ho17),      
+ 22NA2cL  OTHER:  2.60 y {I4} (1992Un01)                                        
+ 22NAX L XREF=ABCDFGH                                                           
+ 22NA  L 583.03    9 1+                244 NS    6                              
+ 22NA2 L MOMM1=+0.535 10                                                        
+ 22NAX L XREF=ACDGH                                                             
+ 22NA  G 583.02    9 100       (E2)                                             
+ 22NAB G BE2W=0.00940 24                                                        
+ 22NA  L 657.00    140+                19.3 PS   10                             
+ 22NA2 L ISPIN=1                                                                
+ 22NAX L XREF=ACDH                                                              
+ 22NA  G 73.97     17100       (M1)                                             
+ 22NAB G BM1W=2.82 15                                                           
+ 22NA  L 890.89    174+                 9.8 PS   2                              
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 890.9       100       (M1+E2)   +3.3    2                              
+ 22NAB G BM1W=0.00027 3$BE2W=25.7 6                                             
+ 22NA  L 1528.06   155+                3.40 PS   14                             
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 637.2            6.7 4(M1+E2)   +2.10   13                             
+ 22NAB G BM1W=0.00029 4$BE2W=22.1 17                                            
+ 22NA  G 1528           100.0 4(E2)                                             
+ 22NAB G BE2W=5.11 22                                                           
+ 22NA  L 1936.9    2 1+                13 FS     4                              
+ 22NAX L XREF=ACDGH                                                             
+ 22NA  G 1279.9    2 100       (M1)                                             
+ 22NAB G BM1W=0.81 25                                                           
+ 22NA  L 1951.8    3 2+                8 FS      2                              
+ 22NA2 L ISPIN=1                                                                
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 424       1  0.5    LT                                                 
+ 22NA  G 1061      1  0.4    LT                                                 
+ 22NA  G 1295      1  0.29   4                                                  
+ 22NA  G 1369      1 100       (M1+E2)   -0.04   6                              
+ 22NA  G 1952      1  0.7    LT                                                 
+ 22NA  L 1983.8    2 3+                1.58 PS   9                              
+ 22NAX L XREF=CGH                                                               
+ 22NA  G 1092.9          1.3421                                                 
+ 22NA  G 1401           100.0 3(E2+M3)   -0.02   2                              
+ 22NAB G BE2W=17.4 16$BM3W=2.E+4 5                                              
+ 22NA  G 1983.7          1.8621                                                 
+ 22NA  L 2211.5    3 1-                14.6 PS   3                              
+ 22NAX L XREF=CDGH                                                              
+ 22NA2 L MOMM1=0.36 7                                                           
+ 22NA  G 1554.4         100.0 4(E1)                                             
+ 22NAB G BE1W=1.51E-5 4                                                         
+ 22NA  G 2211.4           2.0 4                                                 
+ 22NA  L 2571.5    3 2-                5.3 PS    3                              
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 360              1.4 6                                                 
+ 22NA  G 1914             2.1 4(M2)                                             
+ 22NAB G BM2W=0.46 10                                                           
+ 22NA  G 1988              28 3(E1+M2)   -0.04   5                              
+ 22NA  G 2571             100 3(E1+M2)   -0.02   3                              
+ 22NA  L 2968.7    5 3+                32 FS     4                              
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 1017        100       (M1+E2)   -0.040  13                             
+ 22NAB G BM1W=0.65 9$BE2W=7 5                                                   
+ 22NA  L 3059.6    5 2+                22 FS     5                              
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 1108           100.012(M1+E2)   +0.01   5                              
+ 22NA  G 2476            17.612(M1+E2)   +0.13   7                              
+ 22NA  L 3519.2    4 3-                464 FS    83                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 948             11.4 8(M1+E2)   +2.1    3                              
+ 22NAB G BM1W=0.00059 18$BE2W=20 5                                              
+ 22NA  G 1308            46.020(E2+M3)   -0.07   8                              
+ 22NA  G 1567             100 6(E1+M2)   -0.014  16                             
+ 22NA  G 2628              14 4                                                 
+ 22NA  G 3519              28 6(E1+M2)   -0.19   3                              
+ 22NAB G BE1W=5.8E-6 17$BM2W=0.08 4                                             
+ 22NA  L 3706.6    6 6+                69 FS     10                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 2178              47 5(M1+E2)   -7      LT                             
+ 22NA  G 2816             100 5(E2+M3)   -0.0    1                              
+ 22NAB G BE2W=8.6 14                                                            
+ 22NA  L 3943.5    8 1+                0.7 FS    LT                             
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 1992             7.511                                                 
+ 22NA  G 3286           100.011(M1)                                             
+ 22NAB G BM1W>0.82                                                              
+ 22NA  L 4071.3    5 4+                0.7 FS    LT                             
+ 22NAX L XREF=CDGH                                                              
+ 22NA2 L ISPIN=1                                                                
+ 22NA  G 2087             100 6(M1+E2)   -0.0    7                              
+ 22NA  G 2543              15 6                                                 
+ 22NA  L 4296.1    4 (0-)               3.5 PS   +83-14                         
+ 22NAX L XREF=D                                                                 
+ 22NA  G 1725              6717                                                 
+ 22NA  G 2359             10017                                                 
+ 22NA  L 4319.0    5 1+                17 FS     8                              
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 3662        100       (M1)                                             
+ 22NA  L 4360.0    4 2+                4.9 FS    14                             
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 2408             100 6(M1+E2)   +0.02   9                              
+ 22NA  G 3777               8 4                                                 
+ 22NA  G 4360              24 4                                                 
+ 22NA  L 4468.3    5 4-                104 FS    42                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 1897             100 6                                                 
+ 22NA  G 2484              14 5                                                 
+ 22NA  G 2940              21 5                                                 
+ 22NA  G 3577              17 5                                                 
+ 22NA  L 4523.8    4 7+,(5+)           76 FS     26                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 2995        100                                                        
+ 22NA  L 4582.8    172-                69 PS     LT                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 2631             10015                                                 
+ 22NA  G 4582              4315                                                 
+ 22NA  L 4621.7    181                 69 PS     LT                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 2670             10020                                                 
+ 22NA  G 3964              6720                                                 
+ 22NA  L 4710.0    4 5+                38 FS     14                             
+ 22NAX L XREF=DH                                                                
+ 22NA  G 638.7             83 6(M1+E2)   -0.04   4                              
+ 22NA  G 1741.2           9.620(E2+M3)   -0.04   10                             
+ 22NA  G 2726             100 4(E2+M3)   +0.06   6                              
+ 22NAB G BE2W=14 6$BM3W=5.E+4 10                                                
+ 22NA  L 4771      2 3+                5.9 PS    14                             
+ 22NAX L XREF=CDGH                                                              
+ 22NA  G 2819        100       (M1+E2)   -0.0    2                              
+ 22NAB G BM1W=0.00017 4                                                         
+ 22NA  L 5062.4    4 2+                14 FS     LT                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 3110        100       (M1+E2)   +0.04   8                              
+ 22NA  L 5100.6    134+                38 FS     12                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 1030             100 9(M1+E2)   -0.0    9                              
+ 22NAB G BM1W=0.20 7                                                            
+ 22NA  G 2041              49 6(E2+M3)   +0.07   9                              
+ 22NA  G 3572              32 6                                                 
+ 22NA  G 4209              4114(M1+E2)   -1      LT                             
+ 22NA  G 5100              49 6(M1+E2)   +8      GT                             
+ 22NAB G BM1W=0.00039 14$BE2W=0.11 4                                            
+ 22NA  L 5131      7                   69 PS     LT                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  L 5174      2  2+                1 FS     LT                             
+ 22NAX L XREF=CDFGH                                                             
+ 22NA2 L ISPIN=1                                                                
+ 22NA  G 3191         20     6                                                  
+ 22NA  G 4591         100    6                                                  
+ 22NA  L 5318      5 (1,3)+            0.7 FS    LT                             
+ 22NAX L XREF=CDH                                                               
+ 22NA  G 3367      5  100                                                       
+ 22NA  L 5442      5 (2,3)-                                                     
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 5603      5 (1,2)+            3.1 FS    LT                             
+ 22NAX L XREF=CDFGH                                                             
+ 22NA  G 3652      5  100                                                       
+ 22NA  L 5700      2 (0+ TO 4+)                                                 
+ 22NAX L XREF=GH                                                                
+ 22NA  G 3749      5  100                                                       
+ 22NA  L 5725      2 (0 TO 4)                                                   
+ 22NAX L XREF=G                                                                 
+ 22NA  L 5739      2 (0,1)+                                                     
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 5832      6                                                            
+ 22NAX L XREF=CD                                                                
+ 22NA  L 5863      6 (1,2)+                                                     
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 5920      6                                                            
+ 22NAX L XREF=CD                                                                
+ 22NA  L 5959      2 2-                2.9 FS    8                              
+ 22NAX L XREF=CDG                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  G 1599      5  10     2                                                  
+ 22NA  G 2900      5  13     2                                                  
+ 22NA  G 5376      5  43     4                                                  
+ 22NA  G 5959      5  100    4                                                  
+ 22NA  L 5988      2 (2,3+)                                                     
+ 22NAX L XREF=CG                                                                
+ 22NA  L 5995      2 (0 TO 3+)                                                  
+ 22NAX L XREF=DFG                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  G 5412      5  100                                                       
+ 22NA  L 6090      5 (1,2)+                                                     
+ 22NAX L XREF=CDF                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  G 5507      5  100                                                       
+ 22NA  L 6189      5 (1,2)+                                                     
+ 22NAX L XREF=CDF                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 6242      5                                                            
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6329      5 (0 TO 3)-                                                  
+ 22NA2 L ISPIN=1                                                                
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6433      5                                                            
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6523      6                                                            
+ 22NAX L XREF=CD                                                                
+ 22NA  L 6551      5 (1,2)+                                                     
+ 22NAX L XREF=CDF                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 6580      6                                                            
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6636      8                                                            
+ 22NAX L XREF=CF                                                                
+ 22NA  L 6668      5                                                            
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6714      5                                                            
+ 22NAX L XREF=CD                                                                
+ 22NA  L 6756      6                                                            
+ 22NAX L XREF=CDF                                                               
+ 22NA  L 6834      7 (0,1)+                                                     
+ 22NAX L XREF=D                                                                 
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 6860.3    5  (1 TO 3-)        12 EV     LT                             
+ 22NAX L XREF=CDFGH                                                             
+ 22NA  L 6957      6                                                            
+ 22NAX L XREF=CD                                                                
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 6981      15                                                           
+ 22NAX L XREF=F                                                                 
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 6997.7    5  (3+ TO 5+)       5 EV      LT                             
+ 22NAX L XREF=CF                                                                
+ 22NA  L 6998.6    5  3+               3 EV      LT                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 7016.6    5  3                11 EV     LT                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 7049                                                                   
+ 22NAX L XREF=F                                                                 
+ 22NA  L 7076      2  (1-,2)           0.1 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA  L 7151      4 (3,4)+            0.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 7219      3 (1+,2)            0.4 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA  L 7239      2 (2+ TO 4+)        0.3 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA  L 7277      3 (1-,2+)           0.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 7278      3 (4+ TO 6+)        1.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 7359      3 (3+,4-)           1.0 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA  L 7371      3 2                 0.5 KEV   LT                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 7377.5    18(2,3)+            0.5 KEV   LT                             
+ 22NAX L XREF=FG                                                                
+ 22NA  L 7400      3 (1,2)+            1.5 KEV   LT                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 7407.9    16 1+               3.2 KEV   6                              
+ 22NAX L XREF=CDG                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 7422      3  2                2.5 KEV   5                              
+ 22NAX L XREF=FG                                                                
+ 22NA  L 7470.9    162+                4.0 KEV   4                              
+ 22NAX L XREF=G                                                                 
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 7514.4    18  3+                                                       
+ 22NAX L XREF=CDG                                                               
+ 22NA2 L ISPIN=0                                                                
+ 22NA  L 7546.2    18 (1 TO 3+)        0.6 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 7572.6    18(3+ TO 5+)        0.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 7599      3 2-                1.9 KEV   10                             
+ 22NAX L XREF=DFG                                                               
+ 22NA  L 7604      3 (1,2)+             0.6 KEV   LT                            
+ 22NAX L XREF=G                                                                 
+ 22NA  L 7635      3 (2+,3)            0.5 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA2 L ISPIN=0                                                                
+ 22NA  L 7682      3 (2+ TO 4+)        0.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA  L 7777.3    18(1 TO 3)-          2.8 KEV   7                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 7799.8    18(1,2)+            2.4 KEV   7                              
+ 22NA2 L ISPIN=0                                                                
+ 22NAX L XREF=DG                                                                
+ 22NA  L 7820.2    18(1,2+)            0.5 KEV   LT                             
+ 22NAX L XREF=CDFG                                                              
+ 22NA2 L ISPIN=0                                                                
+ 22NA  L 7882.9    17                  2.6 KEV   LT                             
+ 22NAX L XREF=CDG                                                               
+ 22NA  L 7888.3    19(3,4)+            0.5 KEV   LT                             
+ 22NAX L XREF=FG                                                                
+ 22NA  L 7918      3 1-                17 KEV    4                              
+ 22NA2 L ISPIN=1                                                                
+ 22NAX L XREF=G                                                                 
+ 22NA  L 7943      6                                                            
+ 22NAX L XREF=DF                                                                
+ 22NA  L 7964      3 (1 TO 3+)         0.5 KEV   LT                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 7976      3 1-                10 KEV    3                              
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8017      4 4+,5+             1.0 KEV   LT                             
+ 22NAX L XREF=DFG                                                               
+ 22NA  L 8039      3 (2,3)             0.5 KEV   LT                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8100      4 (1,2)+            3.8 KEV   7                              
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8106      3 (3+,4)            1.5 KEV   LT                             
+ 22NA2 L ISPIN=1                                                                
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8113      2 3-                3.1 KEV   8                              
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8128      8                                                            
+ 22NAX L XREF=DF                                                                
+ 22NA  L 8164      2 3-                22.5 KEV  25                             
+ 22NAX L XREF=DG                                                                
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 8196      4 (2,3)+            0.6 KEV   LT                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8210      2 2+                5.1 KEV   15                             
+ 22NA2 L ISPIN=0                                                                
+ 22NAX L XREF=FG                                                                
+ 22NA  L 8221      4 (4 TO 6+)                                                  
+ 22NAX L XREF=F                                                                 
+ 22NA  G 4511      5  31     10                                                 
+ 22NA  G 6693      5  65     13                                                 
+ 22NA  G 7330      5  100    15                                                 
+ 22NA  L 8232      2 2+                11 KEV    2                              
+ 22NAX L XREF=G                                                                 
+ 22NA2 L ISPIN=1                                                                
+ 22NA  L 8286      2 (1 TO 3)-         4.5 KEV   1                              
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8327      2 (1,2)-            2.7 KEV   8                              
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8370      2                                                            
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8403      5                                                            
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8434      2 2-                5.4 KEV   15                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8439      15                                                           
+ 22NAX L XREF=F                                                                 
+ 22NA  L 8495      2 2+                44 KEV    4                              
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8536      2 (1 TO 3)-         13.2 KEV  15                             
+ 22NAX L XREF=GD                                                                
+ 22NA  L 8561      3                                                            
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8566      3 (0 TO 4)+                                                  
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8572      3                                                            
+ 22NAX L XREF=F                                                                 
+ 22NA  G 4048      5  43     5                                                  
+ 22NA  G 4865      5  100    8                                                  
+ 22NA  L 8600      2 (1 TO 3)-         11.2 KEV  20                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8611      2                                                            
+ 22NAX L XREF=FG                                                                
+ 22NA  G 1562      5  100    12                                                 
+ 22NA  G 3904      5  96     10                                                 
+ 22NA  L 8635      3 3-                11.0 KEV  20                             
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8674      2   2+              5.3 KEV   15                             
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8724      4                                                            
+ 22NAX L XREF=DF                                                                
+ 22NA  G 2892      5  100                                                       
+ 22NA  L 8740      5                                                            
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8791      5                                                            
+ 22NAX L XREF=G                                                                 
+ 22NA  L 8846      5                                                            
+ 22NAX L XREF=DG                                                                
+ 22NA  L 8874      5                                                            
+ 22NAX L XREF=DFG                                                               
+ 22NA  L 8950      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9008      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9051      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9122      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9150      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9195      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9240      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9312      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9360      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9438      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9527      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9582      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9647      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9682      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9756      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9794      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9859      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9908      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 9957      10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 10009     10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 10051     10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 10118     10                                                           
+ 22NAX L XREF=D                                                                 
+ 22NA  L 10167     10                                                           
+ 22NAX L XREF=D                                                                 
+                                                                                
+ 22NA    22MG B+ DECAY                 1975HA21                  98NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG  P 0.0          0+               3.857 S   9              4785.3    14    
+ 22NA  N 1.0                   1.0       1.0                                    
+ 22NA PN                                                                     3  
+ 22NA  L 0.0          3+                                                        
+ 22NA  L 583.0        1+                                                        
+ 22NA  E                 40.2110.02579022   3.65412                             
+ 22NAS E EAV=  1425.4 10$               CL=5.035E-5 10$CM+= 1.492E-6 3          
+ 22NA  G 582.0     7  100      (E2)                                             
+ 22NA  L 657.0        0+                                                        
+ 22NA  E                 54.0110.03715820   3.480 9                             
+ 22NAS E EAV=  1389.9 10$               CL=5.400E-5 11$CM+= 1.600E-6 3          
+ 22NA  G 73.92     10 59.5   13(M1)                                             
+ 22NA  L 1936.2       1+                                                        
+ 22NA  E                  5.8 3 0.01942 6   3.44023                             
+ 22NAS E EAV=   785.2 10$CK=0.003094 11$CL=0.0002644 9$CM+=  7.83E-6 3          
+ 22NA  G 1278.82   20 5.71   10                                                 
+ 22NA  G 1936      1  0.09                                                      
+                                                                                
+ 22NA    23AL B+P DECAY                1995TI08                  98NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA c  Delayed proton emission                                                
+ 23AL  P 0            5/2+             0.47 S    3              12240     25    
+ 22NA  N                        0.011  AP               0.011 AP                
+ 22NA c  1995Ti08 have observed four proton lines.  Intensity calculated        
+ 22NA2c  assuming measured relative proton brnachings, logft=3.3 to 7795 IAS,   
+ 22NA2c  100 microbarn cross section for {+23}Al production (calculated),       
+ 22NA3c  and ~100 nanobarn cross section for the 223 proton group (measured).   
+ 22NA  L 0             3+                2.6019 Y 4                             
+ 22NA  DP 223      20 0.5     1 7795                                            
+ 22NA  DP 285      20 0.20    7 7852                                            
+ 22NA  DP 560      5  0.16    2 8155                                            
+ 22NA  DP 839      5  0.23      8453                                            
+                                                                                
+ 22NA    12C(14N,A)                    1989VE01,1978HA29         98NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA C  1989VE01 12C(14N,A),E=32,33 MeV                                        
+ 22NA C  1978HA29,12C(14N,A),E=30.3,35.0,40.0,45.5 MeV,                         
+ 22NA2C  14N(12C,A),E=39.3 MeV                                                  
+ 22NA  L 0                                                                      
+ 22NA  L 5173      10                                                           
+ 22NA  L 5448      10                                                           
+ 22NA  L 5608      10                                                           
+ 22NA  L 5740      10                                                           
+ 22NA  L 5858      10                                                           
+ 22NA  L 5936      10                                                           
+ 22NA  L 6007      10                                                           
+ 22NA  L 6097      10                                                           
+ 22NA  L 6196      10                                                           
+ 22NA  L 6240      10                                                           
+ 22NA  L 6339      10                                                           
+ 22NA  L 6428      10                                                           
+ 22NA  L 6445      10                                                           
+ 22NA  L 6565      15                                                           
+ 22NA  L 6625      15                                                           
+ 22NA  L 6667      15                                                           
+ 22NA  L 6780      15                                                           
+ 22NA  L 6865      15                                                           
+ 22NA  L 6981      15                                                           
+ 22NA  L 6992      15                                                           
+ 22NA  L 7049      15                                                           
+ 22NA  L 7153      15                                                           
+ 22NA  L 7190      15                                                           
+ 22NA  L 7255      15                                                           
+ 22NA  L 7281      15                                                           
+ 22NA  L 7380      15                                                           
+ 22NA  L 7418      15                                                           
+ 22NA  L 7574      15                                                           
+ 22NA  L 7595      15                                                           
+ 22NA  L 7694      15                                                           
+ 22NA  L 7832      15                                                           
+ 22NA  L 7887      15                                                           
+ 22NA  L 7947      15                                                           
+ 22NA  L 8013      15                                                           
+ 22NA  L 8128      15                                                           
+ 22NA  L 8217      15                                                           
+ 22NA  L 8221      4                                                            
+ 22NA  L 8439      15                                                           
+ 22NA  L 8572      3                                                            
+ 22NA  L 8610      3                                                            
+ 22NA  L 8724      4                                                            
+ 22NA  L 8876      20                                                           
+                                                                                
+ 22NA    19F(A,N)                      1968BL03,1968PA11,1973MA2398NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA C  OTHER REFERENCES: 1967KAZW,1967WA13,1972SN01,1973AN01,1973HA55         
+ 22NA2C  ,1977OG03,1977RA01                                                     
+ 22NA  L 583.05    10                      244 NS 6                             
+ 22NA  L 657.00    14                     14.5 PS10                             
+ 22NA CL T$ 14 PS 2(1967KAZW)                                                   
+ 22NA  L 890.89    20                     9.84 PS21                             
+ 22NA CL T$ 11 PS 3(1967KAZW),  7.5 PS 17((1968BL03),  9.3 PS 21(1968PA11),     
+ 22NA2CL T$ 11.2 PS 21(1972SN01), 11.4 PS 12(1973HA55),  9.6 PS 6(1977OG03),    
+ 22NA3CL T$ 10.7 PS 4(1977RA01)                                                 
+ 22NA  L 1528.2    2                      3.40 PS14                             
+ 22NA CL T$ 3.3 PS 11(1967KAZW), 2.6 PS 6(1967WA13), 2.3 PS 4(1968PA11),        
+ 22NA2CL T$ 4.0 PS 8 (1973MA23), 3.1 PS 6(1972SN01), 3.26 PS 24(1973AN01),      
+ 22NA3CL T$ 3.5 PS 4(1973HA55), 4.1 PS 5(1977OG03), 3.7 PS 2(1977RA01)          
+ 22NA  L 1936.9    2                        20 FS 4                             
+ 22NA CL T$1967WA13                                                             
+ 22NA  L 1951.8    3                                                            
+ 22NA  L 1984.0    2                      1.58 PS 9                             
+ 22NA CL T$ 1.1 PS 3 (1967WA13),1.3 PS 3(1968PA11), 1.7 PS 3 (1973MA23),        
+ 22NA2CL T$ 1.66 PS 17(1973AN01), 1.71 ps 15(1977RA01)                          
+ 22NA  L 2211.4    3                      14.6 PS 4                             
+ 22NA CL T$ 8.3 PS 21(1968BL03), 15.5 PS 10(1973AN01), 14.1 PS 15(1973HA55),    
+ 22NA2CL T$ 13.7 PS 12(1977OG03), 14.7 PS 6(1977RA01)                           
+ 22NA  L 2571.5    3                       5.3 PS 5                             
+ 22NA CL T$ 3.1 PS 8 (1968BL03), 4.5 PS 8 (1968PA11), 6.1 PS 6(1973HA55),       
+ 22NA2CL T$ 5.6 PS 4(1977RA01)                                                  
+ 22NA  L 2968.6    6                        42 FS 7                             
+ 22NA CL T$1968PA11                                                             
+ 22NA  L 3059.4    6                        28 FS 7                             
+ 22NA CL T$1968PA11                                                             
+ 22NA  L 3519.1    4                       464 FS80                             
+ 22NA CL T$ 485 FS 100(1973MA23), 444 FS 110(1972SN01)                          
+ 22NA  L 3706.7    4                        69 FS21                             
+ 22NA CL T$ 36 FS 12(1967KAZW),  76 FS 13(1973MA23),  90 FS 17(1973AN01)        
+ 22NA  L 3941.9    9                        10 FSLT                             
+ 22NA CL T$1973MA23                                                             
+ 22NA  L 4069      2                                                            
+ 22NA  L 4296.2    4                       3.5 PS+8-2                           
+ 22NA CL T$ 3.5 PS +8-2(1973MA23),                                              
+ 22NA  L 4319.0    5                        30 FS 8                             
+ 22NA CL T$1973MA23                                                             
+ 22NA  L 4360.0    4                         7 FSLT                             
+ 22NA CL T$1973MA23                                                             
+ 22NA  L 4468.7    4                       104 FS40                             
+ 22NA CL T$ 180 FS 40(1973MA23), 100 FS 40(1972SN01)                            
+ 22NA  L 4523.9    5                        76 FS30                             
+ 22NA CL T$ 38 FS 14(1973MA23),  80 FS 30(1972SN011), 110 FS 16(1973HA55)       
+ 22NA  L 4583      2                       69 PS LT                             
+ 22NA CL T$  69 PS LT(1967WA13)                                                 
+ 22NA  L 4622      2                       69 PS LT                             
+ 22NA CL T$  69 PS LT((1967WA13)                                                
+ 22NA  L 4710.0    4                        38 FS14                             
+ 22NA CL T$ 35 FS 14 (1973MA23), 55 FS 40(1972SN01)                             
+ 22NA  L 4770      2                                                            
+ 22NA  L 5062.5    4                       14 FS LT                             
+ 22NA CL T$ 14 FS LT(1973MA23)                                                  
+ 22NA  L 5100.4    13                       38 FS12                             
+ 22NA CL T$ 38 FS 12(1973MA23)                                                  
+ 22NA  L 5130                              69 FS LT                             
+ 22NA CL T$  69 FS LT(1967WA13)                                                 
+ 22NA  L 5165      4                                                            
+                                                                                
+ 22NA    20NE(3HE,P)                   1971GA04                  98NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA C  20Ne(3He,P) E=15,18 MeV. Enriched target.                              
+ 22NA  L 0                                                                      
+ 22NA  L 586       4                                                            
+ 22NA  L 658       4                                                            
+ 22NA  L 893       4                                                            
+ 22NA  L 1529      4                                                            
+ 22NA  L 1939      4                                                            
+ 22NA  L 1968      10                                                           
+ 22NA  L 2214      4                                                            
+ 22NA  L 2575      4                                                            
+ 22NA  L 2970      4                                                            
+ 22NA  L 3061      4                                                            
+ 22NA  L 3520      4                                                            
+ 22NA  L 3708      4                                                            
+ 22NA  L 3945      4                                                            
+ 22NA  L 4074      4                                                            
+ 22NA  L 4293      4                                                            
+ 22NA  L 4316      4                                                            
+ 22NA  L 4361      4                                                            
+ 22NA  L 4468      4                                                            
+ 22NA  L 4526      4                                                            
+ 22NA  L 4580      4                                                            
+ 22NA  L 4619      4                                                            
+ 22NA  L 4712      4                                                            
+ 22NA  L 4774      4                                                            
+ 22NA  L 5063      7                                                            
+ 22NA  L 5097      10                                                           
+ 22NA  L 5130      10                                                           
+ 22NA  L 5169      7                                                            
+ 22NA  L 5317      7                                                            
+ 22NA  L 5440      7                                                            
+ 22NA  L 5605      7                                                            
+ 22NA  L 5752      7 0                                                          
+ 22NA  L 5830      7                                                            
+ 22NA  L 5858      10                                                           
+ 22NA  L 5918      7                                                            
+ 22NA  L 5958      10                                                           
+ 22NA  L 5995      10                                                           
+ 22NA  L 6088      7                                                            
+ 22NA  L 6185      7                                                            
+ 22NA  L 6247      7                                                            
+ 22NA  L 6326      7                                                            
+ 22NA  L 6437      7                                                            
+ 22NA  L 6521      7                                                            
+ 22NA  L 6557      7                                                            
+ 22NA  L 6582      7                                                            
+ 22NA  L 6664      7                                                            
+ 22NA  L 6715      7                                                            
+ 22NA  L 6750      7                                                            
+ 22NA  L 6834      7 0                                                          
+ 22NA  L 6862      7                                                            
+ 22NA  L 6961      7                                                            
+ 22NA  L 7008      7                                                            
+ 22NA  L 7081      7                                                            
+ 22NA  L 7153      7                                                            
+ 22NA  L 7220      7                                                            
+ 22NA  L 7242      7                                                           ?
+ 22NA  L 7278      7                                                            
+ 22NA  L 7367      7                                                            
+ 22NA  L 7413      7                                                            
+ 22NA  L 7512      7                                                            
+ 22NA  L 7543      10                                                           
+ 22NA  L 7575      10                                                           
+ 22NA  L 7595      10                                                           
+ 22NA  L 7633      10                                                           
+ 22NA  L 7682      7                                                            
+ 22NA  L 7806      10                                                           
+ 22NA  L 7884      7                                                            
+ 22NA  L 7942      7                                                            
+ 22NA  L 7963      7                                                            
+ 22NA  L 8026      10                                                           
+ 22NA  L 8100      10                                                           
+ 22NA  L 8128      10                                                           
+ 22NA  L 8157      10                                                           
+ 22NA  L 8198      10                                                           
+ 22NA  L 8323      10                                                           
+ 22NA  L 8367      10                                                           
+ 22NA  L 8417      10                                                           
+ 22NA  L 8497      10                                                           
+ 22NA  L 8525      10                                                           
+ 22NA  L 8602      10                                                           
+ 22NA  L 8674      10                                                           
+ 22NA  L 8726      10                                                           
+ 22NA  L 8794      15                                                           
+ 22NA  L 8841      15                                                           
+ 22NA  L 8874      10                                                           
+ 22NA  L 8950      10                                                           
+ 22NA  L 9008      10                                                           
+ 22NA  L 9051      10                                                           
+ 22NA  L 9122      10                                                           
+ 22NA  L 9150      10                                                           
+ 22NA  L 9195      10                                                           
+ 22NA  L 9240      10                                                           
+ 22NA  L 9312      10                                                           
+ 22NA  L 9360      10                                                           
+ 22NA  L 9438      10                                                           
+ 22NA  L 9527      10                                                           
+ 22NA  L 9582      10                                                           
+ 22NA  L 9647      10                                                           
+ 22NA  L 9682      10                                                           
+ 22NA  L 9756      10                                                           
+ 22NA  L 9794      10                                                           
+ 22NA  L 9859      10                                                           
+ 22NA  L 9908      10                                                           
+ 22NA  L 9957      10                                                           
+ 22NA  L 10009     10                                                           
+ 22NA  L 10051     10                                                           
+ 22NA  L 10118     10                                                           
+ 22NA  L 10167     10                                                           
+                                                                                
+ 22NA    21NE(P,G)                     1970AN06,1978BI11,1992BE3598NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA C  1970AN06 21Ne(P,G), E=0.3-1.3 MeV;                                     
+ 22NA C  Doppler shift attenuation                                              
+ 22NA C  OTHERS have measured only resonances. 1982GO11,1983GO21                
+ 22NA  L 0                                                                      
+ 22NA  L 582.8     3                                                            
+ 22NA  L 890.9     3                                                            
+ 22NA  L 1527.7    3                                                            
+ 22NA  L 1937.0    5                       11 FS  2                             
+ 22NA  L 1951.7    5                        8 FS  2                             
+ 22NA  L 1983.1    5                                                            
+ 22NA  L 2211.8    6                                                            
+ 22NA  L 2570.8    10                                                           
+ 22NA  L 2969.0    10                      30 FS  4                             
+ 22NA  L 3059.9    7                       21 FS  3                             
+ 22NA  L 3520                             420 FS  LT                            
+ 22NA  L 3944.4    7                      0.7 FS  LT                            
+ 22NA  L 4071.3    10                     0.7 FS  LT                            
+ 22NA  L 4320                              10 FS  6                             
+ 22NA  L 4360.2    12                     4.9 FS  14                            
+ 22NA  L 4773.5    20                     5.9 FS  14                           ?
+ 22NA  L 5174      2                        1 FS  LT                            
+ 22NA  L 5320                             0.7 FS  LT                            
+ 22NA  L 5603      2                        3 FS  LT                            
+ 22NA  L 5700      2                                                            
+ 22NA  L 5725      2                                                            
+ 22NA  L 5739      2                                                            
+ 22NA  L 5959      2                      2.9 FS  7                             
+ 22NA  L 5988      2                                                            
+ 22NA  L 5995      2                                                            
+ 22NA  L 6860.3    5                        12 EV LT            0.3E-3    6     
+ 22NA  L 6997.7    5                         5 EV LT             0.017    3     
+ 22NA  L 6998.6    5                         3 EV LT             0.66     10    
+ 22NA  L 7016.6    5                        11 EV LT             0.016    3     
+ 22NA  L 7074.4    16                                           65E-3     11    
+ 22NA  L 7151      4                                            0.15      3     
+ 22NA  L 7219      3                                            1.6       3     
+ 22NA  L 7239      2                                            6.1       12    
+ 22NA  L 7277      3                                            1.0       2     
+ 22NA  L 7278      3                                            0.23      7     
+ 22NA  L 7359      3                                            0.25      5     
+ 22NA  L 7371      3                                            0.24      5     
+ 22NA  L 7377.5    18                                           0.47      10    
+ 22NA  L 7400      3                                            1.1       3     
+ 22NA  L 7407.9    16                                           6.8       14    
+ 22NA  L 7422.3                                                 0.21      5     
+ 22NA  L 7470.9    16                                           27        7     
+ 22NA  L 7514.4    18                                           2.3       5     
+ 22NA  L 7546.2    18                                           2.7       5     
+ 22NA  L 7572.6    18                                           1.4       3     
+ 22NA  L 7599      3                                            1.3       3     
+ 22NA  L 7604      3                                            0.81      16    
+ 22NA  L 7635      3                                            0.9       2     
+ 22NA  L 7682      3                                            0.24      5     
+ 22NA  L 7777.3    18                                           2.9       10    
+ 22NA  L 7799.8    18                                           4.3       13    
+ 22NA  L 7820.2    18                                           1.0       3     
+ 22NA  L 7882.9    17                                                           
+ 22NA  L 7888.3    19                                           8         2     
+ 22NA  L 7918      3                                            9         3     
+ 22NA  L 7964      3                                            1.7       5     
+ 22NA  L 7976      3                                            3.7       11    
+ 22NA  L 8017      4                                            1.0       3     
+ 22NA  L 8039      3                                            3.3       10    
+ 22NA  L 8100      4                                            2.1       8     
+ 22NA  L 8106      3                                            1.7       5     
+ 22NA  L 8113      2                                            1.6       5     
+ 22NA  L 8164      2                                            21        7     
+ 22NA  L 8196      4                                            1.0       3     
+ 22NA  L 8210      3                                            7         2     
+ 22NA  L 8232      3                                            26        8     
+ 22NA  L 8286      2                                                            
+ 22NA  L 8327      2                                                            
+ 22NA  L 8370      2                                                            
+ 22NA  L 8403      5                                                            
+ 22NA  L 8434      2                                            3.5       7     
+ 22NA  L 8495      2                                            25        5     
+ 22NA  L 8536      2                                                            
+ 22NA  L 8561      3                                            3.6       7     
+ 22NA  L 8566      3                                                            
+ 22NA  L 8600      2                                                            
+ 22NA  L 8611      3                                                            
+ 22NA  L 8635      3                                                            
+ 22NA  L 8674      3                                            4.9       10    
+ 22NA  L 8740      5                                                            
+ 22NA  L 8791      5                                                            
+ 22NA  L 8844      5                                                            
+ 22NA  L 8874      5                                                            
+                                                                                
+ 22NA    23NA(3HE,A)                   1964HI05,1971GA22,1975SP0298NP     200004
+ 22NA  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22NA2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22NA C  1975SP02: 23Na(3He,AG),E=8.46 MeV. Measured ag-coin.                   
+ 22NA  L 0                                                                      
+ 22NA  L 583       5                                                            
+ 22NA  L 658       5                                                            
+ 22NA  L 889       5                                                            
+ 22NA  L 1528      5                                                            
+ 22NA  L 1933      7                                                            
+ 22NA  L 1946      7                                                            
+ 22NA  L 1980      7                                                            
+ 22NA  L 2211      7                                                            
+ 22NA  L 2566      7                                                            
+ 22NA  L 2966      7                                                            
+ 22NA  L 3058      7                                                            
+ 22NA  L 3527      10                                                           
+ 22NA  L 3704.4    10                                                           
+ 22NA  G 2176.5    10                                                           
+ 22NA  L 3947      10                                                           
+ 22NA  L 4071.4    6                                                            
+ 22NA  G 2088.2    5                                                            
+ 22NAF G FL=1980                                                                
+ 22NA  L 4325      10                                                           
+ 22NA  L 4346      10                                                           
+ 22NA  L 4467.0    7                                                            
+ 22NA  G 1895.5    6                                                            
+ 22NA  L 4523.4    7                                                            
+ 22NA  G 2995.5    6                                                            
+ 22NA  L 4594      10                                                           
+ 22NA  L 4631      10                                                           
+ 22NA  L 4727      10                                                           
+ 22NA  L 4782      10                                                           
+ 22NA  L 5073      10                                                           
+ 22NA  L 5111      15                                                           
+ 22NA  L 5132      10                                                           
+ 22NA  L 5184      15                                                           
+ 22NA  L 5317      15                                                           
+ 22NA  L 5446      10                                                           
+ 22NA  L 5605      15                                                           
+ 22NA  L 5734      15                                                           
+ 22NA  L 5745      15                                                           
+ 22NA  L 5837      10                                                           
+ 22NA  L 5871      10                                                           
+ 22NA  L 5938      15                                                           
+ 22NA  L 5953      15                                                           
+ 22NA  L 5988      15                                                           
+ 22NA  L 6089      10                                                           
+ 22NA  L 6190      15                                                           
+ 22NA  L 6241      15                                                           
+ 22NA  L 6329      15                                                           
+ 22NA  L 6435      10                                                           
+ 22NA  L 6528      10                                                           
+ 22NA  L 6556      15                                                           
+ 22NA  L 6591      15                                                           
+ 22NA  L 6640      10                                                           
+ 22NA  L 6671      15                                                           
+ 22NA  L 6713      15                                                           
+ 22NA  L 6752      15                                                           
+ 22NA  L 6860      10                                                           
+ 22NA  L 6952      10                                                           
+ 22NA  L 7000      20                                                           
+ 22NA  L 7090      20                                                           
+ 22NA  L 7160      20                                                           
+ 22NA  L 7210      20                                                           
+ 22NA  L 7280      20                                                           
+ 22NA  L 7360      20                                                           
+ 22NA  L 7410      20                                                           
+ 22NA  L 7510      20                                                           
+ 22NA  L 7550      20                                                           
+ 22NA  L 7570      20                                                           
+ 22NA  L 7630      20                                                           
+ 22NA  L 7680      20                                                           
+ 22NA  L 7820      20                                                           
+ 22NA  L 7880      20                                                           
+                                                                                
+ 22MG    ADOPTED LEVELS, GAMMAS        1990EN08                  98NP     200004
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG c  See abstract for special evaluation policies used in the               
+ 22MG2c  A=22 or Comments data set in ENSDF                                     
+ 22MG  Q -18580    SY19380   16 5501.5 15-8128.5 20    1995AU04                 
+ 22MG PN                                                                     6  
+ 22MG  XA22AL B+ DECAY                                                          
+ 22MG  XB20NE(3HE,NG)                                                           
+ 22MG  XC23SI ECP DECAY                                                         
+ 22MG  XD20NE(3HE,N)                                                            
+ 22MG  XF24MG(P,T)                                                              
+ 22MG  L 0.0         0+                3.857 S   9                              
+ 22MG2 L %EC+%B+=100                                                            
+ 22MG cL T$from 1975Ha21                                                        
+ 22MGX L XREF=ABCDF                                                             
+ 22MG  L 1246.3    6 2+                2.1 PS    8                              
+ 22MGX L XREF=BCDF                                                              
+ 22MG  G 1246        100       (E2)                                             
+ 22MGB G BE2W=25 10                                                             
+ 22MG  L 3308.2    8 (4)+              201 FS    45                             
+ 22MGX L XREF=BDF                                                               
+ 22MG  G 2062        100                                                        
+ 22MG  L 4400.9    14(2)+              21 FS     LT                             
+ 22MGX L XREF=BF                                                                
+ 22MG  G 3154             100 4(M1+E2)   +0.8    7                              
+ 22MG  G 4400               9 4                                                 
+ 22MG  L 5006      2 (0+ TO 4+)        17 NS     LT                             
+ 22MGX L XREF=B                                                                 
+ 22MG  G 605         (100)                                                      
+ 22MG  L 5037.0    142+                69 PS     LT                             
+ 22MGX L XREF=BDF                                                               
+ 22MG  G 3790             100 5                                                 
+ 22MG  G 5036              14 5(E2)                                             
+ 22MGB G BE2W>8.5E-5                                                            
+ 22MG  L 5292      3 (2+,3)            44 FS     14                             
+ 22MGX L XREF=B                                                                 
+ 22MG  G 891               6717                                                 
+ 22MG  G 1984             10017                                                 
+ 22MG  L 5317      5 (1 TO 3)          17 NS     LT                             
+ 22MGX L XREF=BDF                                                               
+ 22MG  G 4070             10022                                                 
+ 22MG  G 5316              4322                                                 
+ 22MG  L 5464      5 (2 TO 4)          69 PS     LT                             
+ 22MGX L XREF=B                                                                 
+ 22MG  G 2156              4315                                                 
+ 22MG  G 4217             10015                                                 
+ 22MG  L 5713.9    122+                28 FS     10                             
+ 22MGX L XREF=BF                                                                
+ 22MG  G 4467             100 4                                                 
+ 22MG  G 5713              15 4(E2)                                             
+ 22MGB G BE2W=0.12 6                                                            
+ 22MG  L 5837      5 LE 5              17 NS     LT                             
+ 22MGX L XREF=B                                                                 
+ 22MG  G 2529              2519                                                 
+ 22MG  G 4590             10019                                                 
+ 22MG  L 5965      250+                                                         
+ 22MGX L XREF=BD                                                                
+ 22MG  L 6267      15    4+            17 NS     LT                             
+ 22MGX L XREF=ABDF                                                              
+ 22MG  G 2961        (100)                                                      
+ 22MG  L 6585      35                                                           
+ 22MGX L XREF=ADF                                                               
+ 22MG  L 6783      19     3-                                                    
+ 22MGX L XREF=ADF                                                               
+ 22MG  L 6980      80     3-                                                    
+ 22MGX L XREF=D                                                                 
+ 22MG  L 7213      18     0+                                                    
+ 22MGX L XREF=ADF                                                               
+ 22MG  L 7840      90                                                           
+ 22MGX L XREF=D                                                                 
+ 22MG  L 7945      45                                                           
+ 22MGX L XREF=DF                                                                
+ 22MG  L 8290      40                                                           
+ 22MGX L XREF=D                                                                 
+ 22MG  L 8550      90                                                           
+ 22MGX L XREF=D                                                                 
+ 22MG  L 14044     15   4+                                                      
+ 22MGX L XREF=A                                                                 
+ 22MG CL J$ISPIN=2                                                              
+                                                                                
+ 22MG    22AL B+ DECAY                 1997CZ02,1997BL03         98NP     200004
+ 22MG  H TYP=ERR$AUT=J. K. TULI$DAT=30-JAN-2001$COM=Corrected parent JPI$       
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG C  PRODUCTION: "LISE3" FACILITY AT "GANIL" FROM FRAGMENTATION OF A        
+ 22MG2C  36AR BEAM AT 95 MeV/nucleon.                                           
+ 22MG C  MEASURED T ,|b-DELAYED PROTON EMISSION                                 
+ 22MG C  THEY FOUND FOR THE TWO-PROTON EMISSION FROM THE IAS IN 22MG            
+ 22MG2C  A VALUE OF 0.9 5 % AND FOR THE B+A EMISSION : 0.31 9 %                 
+ 22MG3C  WITH A |a PEAK OF 3270 KeV 40.                                         
+ 22MG C  Other: 1995Ja07.  Meaused two-proton emission.                         
+ 22MG CE TI$FROM 1997CZ02 RENORMALIZED BY A FACTOR OF 1.8 ASSUMING LOGFT=3.2    
+ 22MG2CE TO THE IAS.                                                            
+ 22MG CL E$FROM 1997CZ02                                                        
+ 22AL  P 0.0          (3)+             59 MS     3              18580           
+ 22MG  N                        1.0      1.0                                    
+ 22MG  L 0.0          0+                                                        
+ 22MG  L 6270      40 4+                                                        
+ 22MG  E                                    5.1                 8         AP    
+ 22MG  L 6280      40 3+                                                        
+ 22MG  E                                    5.1                 8         AP    
+ 22MG  L 6620      40 (2+)                                                      
+ 22MG  E                                    4.5                 28        AP    
+ 22MG  L 7780      40 3+                                                        
+ 22MG  E                                    5.1                 4         AP    
+ 22MG  L 9930      40 3+                                                        
+ 22MG  E                                    4.8                 3         AP    
+ 22MG  L 10360     40   4+                                                      
+ 22MG  E                                    4.6                 3         AP    
+ 22MG  L 12450     40   3+                                                      
+ 22MG  E                                    4.4                 1         AP    
+ 22MG  L 14044          4+                                                      
+ 22MG  E                2.7  AP             3.2                 2.7       AP    
+ 22MG CE TI$FROM 1985JA07.  RECALCULATED ASSUMING LOGFT=3.2.                    
+                                                                                
+ 22MG    23SI ECP DECAY                1997CZ02                  98NP     200004
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG C  PRODUCED BY 58NI(36AR,X) E(36AR)=95 MEV PER NUCLEON.  LISE2 AT GANIL.  
+ 22MG2C  TOF MASS IDENTIFICATION, SI PARTICLE TELESCOPE.                        
+ 22MG CL E$E(P) CORRECTED FOR RECOIL BY THE EVALUATOR.                          
+ 23SI  P 0                                42.3 MS 4                 16886 SY    
+ 22MG  N                         0.73  AP                 0.73AP                
+ 22MG  L 0           0+                                                         
+ 22MG  DP 1260     40 10      1  1450                                           
+ 22MG  DP 2910     40 8       1  3170                                           
+ 22MG  DP 3480     40 7       1  3770                                           
+ 22MG  DP 11150    40            11780                                          
+ 22MG  L 1246.3    6 2+                2.1 PS    8                              
+ 22MG  DP 2300     40 32      2  3770                                           
+ 22MG  DP 2710     40 14      1  4200                                           
+ 22MG  DP 9960     40            11780                                          
+                                                                                
+ 22MG    20NE(3HE,N)                   1986AL15                  98NP     200004
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG C  20Ne(3He,N), E=25.4 MeV. Time of flight, DWBA.                         
+ 22MG C  OTHER: (1970MC06) 20Ne(3He,N), E=3.4-9.4 MeV.                          
+ 22MG2C  Enriched target.                                                       
+ 22MG  L 0                                              0                       
+ 22MG  L 1260      30                                   (2)                     
+ 22MG  L 3340      30                                   (4)                     
+ 22MG  L 5030      30                                   2                       
+ 22MG  L 5330      50                                   (4)                     
+ 22MG  L 5680      30                                   2                       
+ 22MG  L 5980      30                                   0                       
+ 22MG  L 6220      50                                   4                       
+ 22MG  L 6760      90                                   3                       
+ 22MG  L 6980      80                                   3                       
+ 22MG  L 7.23E3    10                                   0                       
+ 22MG  L 7840      90                                                           
+ 22MG  L 7890      100                                                          
+ 22MG  L 8290      40                                                           
+ 22MG  L 8550      90                                                           
+                                                                                
+ 22MG    20NE(3HE,NG)                  1972RO20                  98NP     200004
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG C  20Ne(3He,NG),E=4.3-11.5 MeV. Enriched target.                          
+ 22MG C  OTHER: 1975GR04, 20Ne(3He,NG),E=10 MeV.                                
+ 22MG  L 0                                                                      
+ 22MG  L 1247.0    4                                                            
+ 22MG  G 1247.0    4                                                            
+ 22MG  L 3308.2    9                                                            
+ 22MG  L 4401.9    15                                                           
+ 22MG  G 1090      50                                                           
+ 22MG  G 3154.9    14                                                           
+ 22MG  G 4400      50                                                           
+ 22MG  L 5006      2                                                            
+ 22MG  G 604.6     18                                                           
+ 22MG  L 5037.0    14                                                           
+ 22MG  G 3790.0    13                                                           
+ 22MG  G 5037      6                                                            
+ 22MG  L 5290      2                                                            
+ 22MG  G 890.5     10                                                           
+ 22MG  G 1980      2                                                            
+ 22MG  L 5317      5                                                            
+ 22MG  G 4070      5                                                            
+ 22MG  G 5317      6                                                            
+ 22MG  L 5464      5                                                            
+ 22MG  G 2160      4                                                            
+ 22MG  G 4214      4                                                            
+ 22MG  L 5714.4    15                                                           
+ 22MG  G 4466.4    13                                                           
+ 22MG  G 5717      4                                                            
+ 22MG  L 5837      5                                                            
+ 22MG  G 2530      45                                                           
+ 22MG  G 4590      5                                                            
+ 22MG  L 6298      50                                                           
+ 22MG  G 2990      50                                                           
+                                                                                
+ 22MG    24MG(P,T)                     1972PA02                  98NP     200004
+ 22MG  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22MG2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22MG C  24MG(P,T),E=40-45 MeV.                                                 
+ 22MG  L 0                                              0                       
+ 22MG  L 1250      8                                    2                       
+ 22MG  L 3323      21                                                           
+ 22MG  L 4417      27                                   (2)                     
+ 22MG  L 5057      31                                   (2)                     
+ 22MG  L 5313      32                                                           
+ 22MG  L 5740      40                                                           
+ 22MG  L 6060      40                                   0                       
+ 22MG  L 6280      30                                                           
+ 22MG  L 6645      40                                                           
+ 22MG  L 6840      40                                                           
+ 22MG  L 7260      40                                                           
+ 22MG  L 7960      50                                                           
+                                                                                
+ 22AL    ADOPTED LEVELS                                          98NP     200004
+ 22AL  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22AL2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22AL  XA22SI B+ DECAY                                                          
+ 22AL  Q 13980     SY1.60E4  SY20      SY-9.6E3  SY    1995AU04                 
+ 22AL  L 0.0            (3)+           59 MS     3                              
+ 22AL cL T$from 1997BL03, Other ;70 MS +50-35 (1982Ca16)                        
+ 22ALX L XREF=A                                                                 
+ 22AL2 L %EC+%B+=100$%B+P AP 60$%B+2P=0.9 5$%B+A=0.31 9 (1997BL03)              
+ 22AL  L 1850           1+                                                      
+ 22ALX L XREF=A                                                                 
+ 22AL  L 2210           1+                                                      
+ 22ALX L XREF=A                                                                 
+                                                                                
+ 22AL    22SI B+ DECAY                 1997BL03                  98NP     200004
+ 22AL  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22AL2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22AL C  PRODUCTION: "LISE3" FACILITY AT "GANIL" FROM FRAGMENTATION OF A        
+ 22AL2C  36AR BEAM AT 95 MeV/nucleon                                            
+ 22AL C  MEASURED T ,|b-DELAYED PROTON EMISSION                                 
+ 22AL3C  They found a PROTON PEAK OF 1990 KeV 50.                               
+ 22SI  P 0.0          0+               29 MS     2              13980     SY    
+ 22AL  N                        1.0      1.0                                    
+ 22AL  L 0.0          4+                                                        
+ 22AL  L 1850         1+                                                        
+ 22AL  E                22   GE             4.3  LE             22        GE    
+ 22ALS E EAV=5331.21                                                            
+ 22AL  L 2210         1+                                                        
+ 22AL  E                 6   GE             4.8  LE             6         GE    
+ 22ALS E EAV=5152.19                                                            
+                                                                                
+ 22SI    ADOPTED LEVELS                                          98NP     200004
+ 22SI  H TYP=FUL$AUT=P. M. ENDT, J.BLACHOT, R.B. FIRESTONE, and J.ZIPKIN$       
+ 22SI2 H CIT=NP A633, 1 (1998)$CUT=1-Jan-2000$                                  
+ 22SI c  95 MeV/nucleon {+36}Ar primary beam fragmentation. (1996Bl11,1997Au04) 
+ 22SI c  22Si is particle stable (1987Sa24)                                     
+ 22SI  Q                       1200    SY              1995AU04                 
+ 22SI  L 0.0               0+          29 MS     2                              
+ 22SI2 L %EC+%B+=100$%B+P=32 4                                                  
+ 22SI cL T$from 1996Bl11                                                        
+                                                                                
