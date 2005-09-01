@@ -1722,6 +1722,7 @@
 129TE  G 2265.8    150.04    2                                              C  ?
                                                                                 
 129TE    129SB B- DECAY (17.7 M)       1987ST23                  96NDS    199605
+129TE  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 129TE  H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129TE C  1987St23: 235U(N,F) E=TH, on-line MS; semi, G, CE, GG-coin, T.         
 129TE C  1982Hu09: 235U(N,F) E=TH, on-line MS; semi, G, GG-coin, T.             
@@ -1732,7 +1733,7 @@
 129TE5CL tentative.                                                             
 129TE CG E         No EG's given in 1987St23. Calculated by the evaluator from  
 129TE2CG E(level) proposed by 1987St23. 1982Hu09 also report many G-rays, but   
-129TE3CG the data and decay scheme are significantly different from those 0f    
+129TE3CG the data and decay scheme are significantly different from those of    
 129TE4CG 1987St23 and also with 129SB GS decay.                                 
 129TE CG RI        No RI's given in 1987St23.                                   
 129TE  N                       0.85                                             
@@ -1932,6 +1933,7 @@
 129TE  L 4658      6                                                            
                                                                                 
 129TE    128TE(T,D)                    1981SH02                  96NDS    199605
+129TE  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 129TE  H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129TE C  1981Sh02: E=16 MEV; magnetic spectrograph, SIGMA(E,THETA),             
 129TE2C  deduced spectroscopic factors; enriched target.                        
@@ -1943,7 +1945,7 @@
 129TE  L 179       5                                   0        0.197           
 129TE CL S         if 3s1/2.                                                    
 129TE  L 542       5                                   2        .004, .002      
-129TE CL S         if 2d3/2 0R 2d5/2.                                           
+129TE CL S         if 2d3/2 or 2d5/2.                                           
 129TE  L 635       5                                   2        .008, .004      
 129TE CL S         if 2d3/2 or 2d5/2.                                           
 129TE  L 763       5                                   3        .026, .015      
@@ -2107,13 +2109,14 @@
 129TE CL S         if 1g7/2.                                                    
                                                                                 
 129I     ADOPTED LEVELS, GAMMAS                                  96NDS    199605
+129I   H TYP=FMT$AUT=J. TULI$COM=FIXED xref$DAT=19-Apr-2005$                    
 129I   H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129I   XA129TE B- DECAY (69.6 M)                                                
 129I   XB129TE B- DECAY (33.6 D)                                                
 129I   XC128TE(P,P),(P,P') IAR                                                  
 129I   XDCOULOMB EXCITATION                                                     
 129I   XE128TE(3HE,D)                                                           
-129I   XF130TE(A,T)                                                             
+129I   XF128TE(A,T)                                                             
 129I  CL E$Based on a least-squares fit to the adopted EG's.                    
 129I  CG E$From 1976Ma35.                                                       
 129I   Q 194        3 8832    5 6799    3 -2667   4    1993AU05                 
@@ -2512,7 +2515,8 @@
 129I 3 G FL=0.0                                                                 
                                                                                 
 129I     129TE B- DECAY (33.6 D)       1976MA35                  96NDS    199605
-129I   H TYP=ERR$AUT=O. Bersillon$DAt=12-Mar-2001$COM=Fixed CC(242G)$           
+129I   H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
+129I   H TYP=ERR$AUT=O. Bersillon$DAT=12-Mar-2001$COM=Fixed CC(242G)$           
 129I   H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129I  CL E         From adopted levels, gammas.                                 
 129I  CG RI(A)     From I(250G)/I(278G) in 129TE B- decay (69.6 M).             
@@ -2563,7 +2567,7 @@
 129I   L     729.57 3(9/2)+                                                     
 129I   B             1.9      8            9.91  21                             
 129I S B EAV=294.8 16                                                           
-129I   G 242.2      1 0.014   2 [E2]                   0.0816              DC   
+129I   G 242.2      1 0.014   2 [E2]                   0.0816               DC  
 129I S G KC=0.0664 $LC=0.01212 $MC=0.00248 $NC+=0.00059                         
 129I   G 701.7      3 0.53    2                                                 
 129I   G 729.57     5 14.9    6 M1+E2    -0.34   6                          M   
@@ -2711,41 +2715,8 @@
 129I   L 3.35E3    2                                   0        0.02            
 129I   L 3.45E3    2                                   0        0.03            
                                                                                 
-129I     COULOMB EXCITATION            1973RE08                  96NDS    199605
-129I   H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
-129I  C  1973Re08: 129I(A,A'G) E=6.0-11.0 MEV.                                  
-129I  PN                                                                     6  
-129I   L 0.0          7/2+                                                      
-129I   L 27.8      5  5/2+                                                      
-129I   L 278.4     5 (3/2)+                                                     
-129I 2 L BE2=0.035 4                                                            
-129I   G 250.6     5 41      1                                                  
-129I   G 278.4     5 59      1                                                  
-129I   L 487.8     5 (5/2)+                                                     
-129I 2 L BE2=0.016 3                                                            
-129I   G 459.7     5 82      1                                                  
-129I   G 487.8     5 18      1                                                  
-129I   L 696.2     5 11/2+                                                      
-129I 2 L BE2=0.122 13                                                           
-129I   G 696.2     5 100                                                        
-129I   L 729.8     5 (9/2)+                                                     
-129I 2 L BE2=0.078 8                                                            
-129I   G 729.8     5 100                                                        
-129I   L 769.4     5 (7/2)+                                                     
-129I 2 L BE2=0.011 4                                                            
-129I   G 741.1     5                                                            
-129I   L 830       1 3/2+,5/2+                                                  
-129I 2 L BE2=0.004 2                                                            
-129I   G 802       1                                                            
-129I   L 845       1 7/2+,9/2+                                                  
-129I 2 L BE2=0.015 3                                                            
-129I   G 817       1                                                            
-129I   L 1050      1 (7/2)+                                                     
-129I 2 L BE2=0.008 3                                                            
-129I   G 1022      1 52      12                                                 
-129I   G 1050      1 48      12                                                 
-                                                                                
-129I     130TE(A,T)                    1979SZ05                  96NDS    199605
+129I     128TE(A,T)                    1979SZ05                  96NDS    199605
+129I   H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 129I   H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129I  C  1979Sz05$ E=36 MEV; magnetic spectrograph, FWHM=13 KEV,                
 129I 2C  THETA=3 DEG-25 DEG.                                                    
@@ -2792,6 +2763,40 @@
 129I   L 2050      8                                                            
 129I   L 2071      8                                                            
 129I   L 2150      8                                                            
+                                                                                
+129I     COULOMB EXCITATION            1973RE08                  96NDS    199605
+129I   H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
+129I  C  1973Re08: 129I(A,A'G) E=6.0-11.0 MEV.                                  
+129I  PN                                                                     6  
+129I   L 0.0          7/2+                                                      
+129I   L 27.8      5  5/2+                                                      
+129I   L 278.4     5 (3/2)+                                                     
+129I 2 L BE2=0.035 4                                                            
+129I   G 250.6     5 41      1                                                  
+129I   G 278.4     5 59      1                                                  
+129I   L 487.8     5 (5/2)+                                                     
+129I 2 L BE2=0.016 3                                                            
+129I   G 459.7     5 82      1                                                  
+129I   G 487.8     5 18      1                                                  
+129I   L 696.2     5 11/2+                                                      
+129I 2 L BE2=0.122 13                                                           
+129I   G 696.2     5 100                                                        
+129I   L 729.8     5 (9/2)+                                                     
+129I 2 L BE2=0.078 8                                                            
+129I   G 729.8     5 100                                                        
+129I   L 769.4     5 (7/2)+                                                     
+129I 2 L BE2=0.011 4                                                            
+129I   G 741.1     5                                                            
+129I   L 830       1 3/2+,5/2+                                                  
+129I 2 L BE2=0.004 2                                                            
+129I   G 802       1                                                            
+129I   L 845       1 7/2+,9/2+                                                  
+129I 2 L BE2=0.015 3                                                            
+129I   G 817       1                                                            
+129I   L 1050      1 (7/2)+                                                     
+129I 2 L BE2=0.008 3                                                            
+129I   G 1022      1 52      12                                                 
+129I   G 1050      1 48      12                                                 
                                                                                 
 129XE    ADOPTED LEVELS, GAMMAS                                  96NDS    199605
 129XE  H TYP=FMT$AUT=J. Tuli$DAT=6-Jan-2003$COM=Removed blank J comments$       
@@ -3290,8 +3295,9 @@
 129XE  G 946.046   6 2.27    2                                                  
                                                                                 
 129XE    COULOMB EXCITATION            1978PA09,1990NA18         96NDS    199605
+129XE  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 129XE  H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
-129XE C  1978Pa09: 129XE(A,A') E=8,10 MEV, 129XE(160,160') E=42 MEV, semi G,    
+129XE C  1978Pa09: 129XE(A,A') E=8,10 MEV, 129XE(16O,16O') E=42 MEV, semi G,    
 129XE2C  GG-coin, ^B(E2).                                                       
 129XE C  1990Na18: NI(129XE,129XE') E=440 MEV, semi G, G(THETA), T, ^B(LAMBDA), 
 129XE2C  recoil-distance.                                                       
@@ -3680,6 +3686,7 @@
 129XE CG E         from 1981He04.                                               
                                                                                 
 129CS    ADOPTED LEVELS, GAMMAS                                  96NDS    199605
+129CS  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 129CS  H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
 129CS  XA129BA EC DECAY (2.23 H)                                                
 129CS  XB129BA EC DECAY (2.16 H)                                                
@@ -4103,7 +4110,7 @@
 129CS  G 957        1100       (E2)                                             
 129CS  L 7000.7    16(43/2-)                                                F   
 129CSX L XREF=C                                                                 
-129CS  G 1011       100        (E2)                                             
+129CS  G 1011        100       (E2)                                             
                                                                                 
 129CS    129BA EC DECAY (2.23 H)       1983TAZI                  96NDS    199605
 129CS  H TYP=FUL$AUT=Y. Tendow$CIT=NDS 77,631 (1996)$CUT=31-Dec-1995$           
