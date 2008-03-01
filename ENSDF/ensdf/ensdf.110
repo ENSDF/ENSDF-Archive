@@ -1,10 +1,11 @@
 110      COMMENTS                                                00NDS    200003
+110    H TYP=FUL$AUT=J. Tuli$DAT=17-Dec-2007$COM=Fixed typos noted by PNPI$     
 110    H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110  2 H CUT=1-Jan-1999$                                                        
 110   C  TITL$NUCLEAR DATA SHEETS FOR A=110                                     
 110   c  AUTH$D. DE FRENNE AND E. JACOBS                                        
-110   c  INST$Vakgroep Subatomaire E(n) Stralingsfysica                         
-110  #c       Proeftuinstraat 86, |b-9000 Gent, Belgium                         
+110   c  INST$Vakgroep Subatomaire EN Stralingsfysica                           
+110  #c       Proeftuinstraat 86, B-9000 Gent, Belgium                          
 110   c  ABST$The 1992 evaluation on mass A=110 has been revised, taking into   
 110  2c  account all data available before January 1999. Detailed experimental  
 110  3c  information is presented from the neutron rich nucleus {+110}Zr to the 
@@ -284,14 +285,109 @@
 110NB CL T$from 1996ME09                                                        
 110NB2 L %B-=100$%B-N=40 8 (1996ME09)$                                          
                                                                                 
-110MO    ADOPTED LEVELS                                          00NDS    200003
+110MO    COMMENTS                                                ENSDF    200710
+110MO  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110MO C  TITL$NUCLEAR DATA SHEETS FOR 110MO                                     
+110MO c  AUTH$BALRAJ SINGH                                                      
+110MO c  INST$Department of Physics and Astronomy                               
+110MO#c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
+110MO c  ABST$Nuclear Structure information for {+110}Mo has been evaluated,    
+110MO2c  with the addition of excited states and |g rays for this nuclide in    
+110MO3c  the ENSDF database. In the earlier evaluation published by 2000De11,   
+110MO4c  only the isotopic identification and half-life were known.             
+110MO c  CUT$All literature available up to Oct 15, 2007 has been considered.   
+110MO c  ACKN$                                                                  
+110MOUc  FUND$Research sponsored by NSERC of Canada and US Department of Energy 
+110MO C  CIT$ENSDF                                                              
+                                                                                
+110MO    ADOPTED LEVELS, GAMMAS                                  ENSDF    200710
+110MO  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
 110MO  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
-110MO2 H CUT=1-Jan-1999$                                                        
-110MO C  Isotope produced by 238U(P,F), 1992AY02, 1994LH02.                     
-110MO  Q 5906      SY  6283  SY  14648 SY -8.2E+3SY    1995AU04                 
-110MO  L  0            0+                 0.30 S  4                             
+110MO2 H CUT=1-JAN-1999$                                                        
+110MO  Q 6481      26  6280  SY  14650 SY -8180  SY    2003AU03                 
+110MO CQ $ DSN=500, DSP=DQA=640 (SYST,2003AU03)                                 
+110MO CQ Q-$ from measured mass excess(110MO)=-64547 24 (2006Ha03) and          
+110MO2CQ measured mass excess(110TC)=-71028 10 (2007Ha20). Other: 5510 410      
+110MO3CQ (syst,2003Au03)                                                        
+110MO CQ $ Q(B-N)=1010 410 (SYST,2003AU03)                                      
+110MO c  Isotope produced by {+238}U(p,F), 1992Ay02, 1994Lh02, 2004Wa03;        
+110MO2c  IGISOL facility at Jyvaskyla                                           
+110MO c  Mass measurement (Penning-trap method): 2006Ha03:                      
+110MO2c  measured mass excess=-64547 {I24} as compared to -65460 {I400}         
+110MO3c  (syst,2003Au03)                                                        
+110MO c  Nuclear structure calculations: 2002Sa54                               
+110MO cL E$From E|g's; |D(E|g)=0.3 keV assumed for each |g ray                  
+110MO cL J$ From possible assignment to g.s. band, only one of the              
+110MO2cL transitions has measured angular distribution coefficients             
+110MO3cL which support its multipolarity as |DJ=2, quadrupole (most likely      
+110MO4cL E2 since observed in prompt spectrum)                                  
+110MO CL BAND(A)$ GS band                                                       
+110MO  XA110NB B- DECAY (0.17 S)                                                
+110MO  XB248CM SF DECAY                                                         
+110MO PN                                                                     6  
+110MO  L  0.0          0+                 0.27 S  1                         A   
 110MO2 L %B-=100$                                                               
-110MO CL T$from 1994LH02. Other value: 0.25 S 10 from 1992AY02 and 1992JOZU.    
+110MOX L XREF=AB                                                                
+110MO CL $ From theoretical calculations by 1997Mo25, predicted %B-N=0          
+110MO cL T$ from timing of |g rays (2004Wa03). Others: 0.30 s {I4} (1994Lh02),  
+110MO2cL 0.25 s {I10} (1992Ay02)                                                
+110MO  L 213.7      3 (2+)                                                  A   
+110MOX L XREF=B                                                                 
+110MO  G 213.7        100                                                       
+110MO  L 599.3      5 (4+)                                                  A   
+110MOX L XREF=B                                                                 
+110MO  G 385.6        100       (Q)                                             
+110MO cG M$ from |g(|q)                                                         
+110MO  L 1130.9     6 (6+)                                                  A   
+110MOX L XREF=B                                                                 
+110MO  G 531.6        100                                                       
+110MO  L 1782.9     6 (8+)                                                  A   
+110MOX L XREF=B                                                                 
+110MO  G 652.0        100                                                       
+110MO  L 2531.1     7 (10+)                                                 A   
+110MOX L XREF=B                                                                 
+110MO  G 748.2        100                                                       
+                                                                                
+110MO    110NB B- DECAY (0.17 S)       1996ME09                  ENSDF    200710
+110MO  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
+110MO  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110MO c  Isotope produced by Pb({+238}U,F), 1994Be24; and by U(p,F), 1996Me09.  
+110NB  P 0                                0.17 S  2              10927    SY    
+110NB CP QP$ 10927 500 from mass excess({+110}Nb)=-53620 500 (SYST,2003AU03) and
+110NB2CP measured mass excess(110MO)=-64547 24 (2006Ha03). Other: 11840 640     
+110NB3CP (syst,2003Au03)                                                        
+110NB cP T$from 1996Me09                                                        
+110MO  N                       1                                                
+110MO CN BR$ %B-=100, %B-N=40 8 (1996Me09)                                      
+110MO  L  0           0+                                                        
+                                                                                
+110MO    248CM SF DECAY                2004UR03                  ENSDF    200710
+110MO  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110MO c  2004Ur03: Measured E|g, I|g, |g|g, |g(|q) with the EUROGAM2            
+110MO2c  array consisting of 52 large anti-Compton Ge detectors, including 24   
+110MO3c  four-crystal CLOVER detectors, which could act as Compton              
+110MO4c  polarimeters.  In addition, 4 LEPS detectors were used to measure      
+110MO5c  X rays and low energy transitions                                      
+110MO cG $ 2004Ur03 assigned E2 to 213.7|g and 385.6|g and (E2) to the          
+110MO2cG other three |g rays based on systematics and assignment of g.s. band   
+110MO cL E$From E|g's; |D(E|g)=0.3 keV assumed for each |g ray                  
+110MO cL J$ As proposed by 2004Ur03 based on systematics and assignment to      
+110MO2cL g.s. band                                                              
+110MO CL BAND(A)$ GS band                                                       
+248CM  P 0.0          0+                348E+3 Y 6                              
+110MO PN                                                                     5  
+110MO  L 0.0          0+                                                    A   
+110MO  L 213.7      3 2+                                                    A   
+110MO  G 213.7        100    5                                                  
+110MO  L 599.3      5 4+                                                    A   
+110MO  G 385.6        50     5  (Q)                                             
+110MO CG M$ from A2=+0.08 3, A4=-0.04 3                                         
+110MO  L 1130.9     6 (6+)                                                  A   
+110MO  G 531.6        25     5                                                  
+110MO  L 1782.9     6 (8+)                                                  A   
+110MO  G 652.0        14     4                                                  
+110MO  L 2531.1     7 (10+)                                                 A   
+110MO  G 748.2        6      2                                                  
                                                                                 
 110TC    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
 110TC  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
@@ -763,6 +859,7 @@
 110RH  G 554.8     5 8       3                                                  
                                                                                 
 110PD    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
+110PD  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110PD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110PD2 H CUT=1-Jan-1999$                                                        
 110PD  Q -892      118818    1110626   5 -4450   14    1995AU04                 
@@ -1075,7 +1172,7 @@
 110PD3 L XREF=HI$                                                               
 110PD CL J         from 110PD(POL D,D')                                         
 110PD CL E         level observed at 2496 in 110PD(P,P') and at 2500 in         
-110PD2CL 110PD(POL D,D')probably identical with this level                      
+110PD2CL 110PD(POL D,D') probably identical with this level                     
 110PD  G 1286.7    4 100     18                                                 
 110PD  G 1577.3    7  64     18                                                 
 110PD  L 2512      2 4+                                                     X   
@@ -1850,6 +1947,7 @@
 110PD  G 1859.5    110.043   12                                                 
                                                                                 
 110PD    110PD(P,P'),(D,D'),(POL D,D') 1992PI08,1990PI14,1993HE1300NDS    200003
+110PD  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110PD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110PD2 H CUT=1-Jan-1999$                                                        
 110PD C  1990PI14,1992PI08: EP=30.7 MEV. ED=50.7 MEV. Measured: SIGMA(EP,THETA),
@@ -1863,13 +1961,13 @@
 110PD2CL (1992PI08)                                                             
 110PD CL E         DE estimated by the evaluators based on data from 1993HE13   
 110PD2CL and 1992PI08.                                                          
-110PD CL E(X)      From 110PD(POL D,D') (93he123)                               
+110PD CL E(X)      From 110PD(POL D,D') (1993He13)                              
 110PD CL J         From 110PD(P,P') and 110PD(D,D'), unless noted otherwise.    
 110PD2CL JPI values obtained from L values, which are not explicitely given but 
 110PD3CL deduced from comparison of experimental data with coupled-channel calc 
 110PD3CL by as well 1990PI14 as 1992PI08                                        
-110PD CL J(X)      From 110PD(POL D,D') (93he123)                               
-110PD CL E(Z)      From 110PD(POL D,D') (93he123) but no JPI value given        
+110PD CL J(X)      From 110PD(POL D,D') (1993He13)                              
+110PD CL E(Z)      From 110PD(POL D,D') (1993He13) but no JPI value given       
 110PD CL E(D)      Unresolved multiplet in 110PD(POL D,D') (1993HE13)           
 110PD CL E(E)      Unresolved doublet in 110PD(POL D,D') with corresponding JPI 
 110PD2CL value for the doublet if available (1993HE13)                          
@@ -2501,6 +2599,7 @@
 110PD3 G BE2<0.2$                                                               
                                                                                 
 110AG    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
+110AG  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110AG  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110AG2 H CUT=1-Jan-1999$                                                        
 110AG  Q 2892.2    166809.20 107142.8  20-3519   9     1995AU04                 
@@ -2977,7 +3076,6 @@
 110AG3 L XREF=D$                                                                
 110AG  L 1659      4 1-,2-,3-                                                   
 110AG3 L XREF=D$                                                                
-110AG  L 6809.20   100-,1-                                                      
                                                                                 
 110AG    110AG IT DECAY (249.76 D)                               00NDS    200003
 110AG  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
@@ -3545,6 +3643,7 @@
 110AG  G 654.2                                                                  
                                                                                 
 110CD    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
+110CD  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110CD  H TYP=FMT$AUT=J. TULI$DAT=18-JUN-2003$COM=fixed fmt 3890 level$          
 110CD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110CD2 H CUT=1-Jan-1999$                                                        
@@ -3558,7 +3657,7 @@
 110CD  XI109AG(3HE,D)                                                           
 110CD  XK110CD(E,E')                                                            
 110CD  XL110CD(N,N'G)                                                           
-110CD  XM110CD(P,P'), 110PD(D,D')                                               
+110CD  XM110CD(P,P'),(D,D')                                                     
 110CD  XN110CD(P,P'G)                                                           
 110CD  XPCOULOMB EXCITATION                                                     
 110CD  XT112CD(P,T)                                                             
@@ -3701,7 +3800,7 @@
 110CD  G 1731.4                E0                                               
 110CD CG E,M$from CE to GS in 110IN EC decay (69 M) (1990GI01)                  
 110CD  L 1783.484  182+                1.0 PS    +14-4                      P   
-110CD3 L XREF=AMDJBLCGNEOI(1770)KLO$                                            
+110CD3 L XREF=AMDJBCGNEI(1770)KLO$                                              
 110CD CL J         E2 to GS                                                     
 110CD CL T         from BE2/BE2(658)=0.010 6 in (E,E')                          
 110CD  G  1125.705 14  100.0 15M1+E2     +0.33   8                              
@@ -3841,7 +3940,7 @@
 110CD  G 890.7     5 8       3                                                  
 110CD  G 957.40    6 100     4 M1+E2     -0.9    7                              
 110CD CG M         from G(THETA) and linear pol in (N,N'G)                      
-110CD CG MR        from 108PD(A,2NG). Other:-0.43 8 or -1.38 20 from (N,N'G)    
+110CD CG MR        from 108PD(A,2NG). Other: -0.43 8 or -1.38 20 from (N,N'G)   
 110CD  G   1775.44 3     42   4M1+E2                                            
 110CD CG M,MR$MR=-0.35 10 or -1.6 4 from G(THETA) and linear pol in (N,N'G)     
 110CD  L 2451      2                                                            
@@ -3880,7 +3979,7 @@
 110CD4 G FL=2078.861$                                                           
 110CD  G   997.25  12100.0   9 E1(+M2)   -0.30   46                         A   
 110CD CG M,MR$from 108PD(A,2NG)                                                 
-110CD CG MR        other:-0.025 +35-75 from IG(THETA,H,TEMP) in 110IN EC decay  
+110CD CG MR$other: -0.025 +35-75 from IG(THETA,H,TEMP) in 110IN EC decay        
 110CD2CG (4.9 H)                                                                
 110CDB G EKC=0.00041 5                                                          
 110CD CG EKC       from 110IN EC decay (4.9 H)                                  
@@ -4288,7 +4387,7 @@
 110CD  G 360.7     4 8.8     13E1                                           H  ?
 110CD  G 397.18    15    52  3                                                 ?
 110CD CG           Mult=M1+E2 given by 1990KE02. No MR given                    
-110CD  G    760.0  6 100.0   22M1+E2     + 0.29   10                        H   
+110CD  G    760.0  6 100.0   22M1+E2     +0.29    10                        H   
 110CD CG M         from G(THETA) in (A,2NG) but M1 from EKC in 110IN EC decay   
 110CD CG MR        from G(THETA) in (A,2NG)                                     
 110CDB G EKC=2.25E-3 9                                                          
@@ -4762,8 +4861,8 @@
 110CD CL E         from 108PD(A,2NG)                                            
 110CD CL T         from DSA in 108PD(A,2NG)                                     
 110CD  G 735.83    5 28      10M1+E2     -0.07   5                          H   
-110CD CG RI        unweighted average of 17.4 1.4 from (HI,XNG) and 17.4 14     
-110CD2CG from (A,2NG)                                                           
+110CD CG RI        From 17.4 14 from (HI,XNG) and                               
+110CD2CG (A,2NG)                                                                
 110CD  G 876.00    5 100      2E2                                           H   
 110CD  L     4619.9 310+                                                    S   
 110CD3 L XREF=EG$                                                               
@@ -5211,6 +5310,7 @@
 110CD  G 2004.4     2 0.080   8                                              C  
                                                                                 
 110CD    110AG B- DECAY (249.76 D)                               00NDS    200003
+110CD  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110CD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110CD2 H CUT=1-Jan-1999$                                                        
 110CD C  See also 110AG IT DECAY                                                
@@ -5342,7 +5442,7 @@
 110CD  B             0.031   4             10.67  6                             
 110CDS B EAV=102.6 6                                                            
 110CD  G 120.233   250.0180  6                                                  
-110CD CG RI$other: 0.066 1(1993KI18)                                            
+110CD CG RI$other: 0.066 1 (1993KI18)                                           
 110CD  G 409.6     1 0.0068  7                                              &   
 110CD  G 1117.48   3 0.052   1                                                  
 110CD  L 2662.52   100+                                                        ?
@@ -5353,7 +5453,7 @@
 110CD CG           Placement proposed by 1981MA09                               
 110CD  L    2705.74 64+                                                         
 110CD CL J         PI=+ from mult(1.60G)=M1 of 2707 level                       
-110CD  B             0.021   LT           10.642  8                             
+110CD  B             0.021   LT           10.642 GT                             
 110CDS B EAV=87.5 6                                                             
 110CD  G 1163.20   8 0.075   18                                                 
 110CD  L    2707.36 6(4)+                                                       
@@ -5380,7 +5480,7 @@
 110CD  B             0.392   9             8.229 20                             
 110CDS B EAV=35.5 5                                                             
 110CD  G 396.894   220.041   2                                                  
-110CD CG RI$other: 0.068 12(1979VE03)                                           
+110CD CG RI$other: 0.068 12 (1979VE03)                                          
 110CD  G 626.220   5 0.224   2                                                  
 110CD  G 1334.348  190.155   9                                                  
 110CD CG RI$other: 0.34 1 (1981MA09)                                            
@@ -6220,12 +6320,13 @@
 110CD  G 854.25    7 1.75     3Q                                             C  
                                                                                 
 110CD    109AG(P,P), (P,N) IAR         1969SH06                  00NDS    200003
+110CD  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110CD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110CD2 H CUT=1-Jan-1999$                                                        
 110CD C  EP=5.9-7.25 MEV, DE AP 8 KEV. Measured: excitation                     
 110CD2C  functions, enriched target                                             
 110CD C  Others: 1978LO14, 1967HA02                                             
-110CD CL E         Energy is sum of S(p)=8919.0 16 (1995AU02) and EP(C.M.)      
+110CD CL E         Energy is sum of SP=8919.0 16 (1995AU02) and EP(C.M.)        
 110CD2CL for resonance                                                          
 110CD CL T         Total decay WIDTH (KEV)                                      
 110CD  L 15357                         31 KEV                                   
@@ -6641,16 +6742,17 @@
 110CD  L     3772.810                                                           
 110CD  G 3772.7    100.04    2                                                  
                                                                                 
-110CD    110CD(P,P'), 110PD(D,D')      1990PI14,1992PI08         00NDS    200003
+110CD    110CD(P,P'),(D,D')            1990PI14,1992PI08         00NDS    200003
+110CD  H TYP=ERR$AUT=J. Tuli$DAT=25-FEB-2008$COM=Typos pointed out by PNPI$     
 110CD  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110CD2 H CUT=1-Jan-1999$                                                        
 110CD C  1990PI14,1992PI08: EP=30.7 MEV, ED=50.7 MEV. Measured: SIGMA(EP',THETA)
-110CD2C  and SIGMA(ED',THETA). Deduced: levels 110CD, JPI, B(elamda) from       
-110CD3C  coupled channel calc., IBM1 calc. In the SD|g boson scheme             
+110CD2C  and SIGMA(ED',THETA). Deduced: levels 110CD, JPI, B(LAMBDA) from       
+110CD3C  coupled channel calc., ^IBM-1 calc. In the SD|g boson scheme           
 110CD C  Others: 1965CO04, 1969LU02, 1969KO01, 1969MA34, 1966KI04               
 110CD CL J         From comparison of coupled channel calculations and          
 110CD2CL experimental angular distributions (1992PI08)                          
-110CD CL           For isoscalar reduced transition probabilities B(E4)(w.u)    
+110CD CL           For isoscalar reduced transition probabilities B(E4)(W.u)    
 110CD2CL deduced from coupled channel calc. Using the code ^Ecis, see 1992PI08  
 110CD CL           BL (deformation parameter) is given as unweighted average    
 110CD2CL from 1969LU02 and 1969KO01                                             
@@ -7505,6 +7607,7 @@
 110CD  G 1443      1           E2                                           B   
                                                                                 
 110IN    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
+110IN  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110IN  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110IN2 H CUT=1-Jan-1999$                                                        
 110IN  Q -637      208058    135255    12-1957   13    1995AU04                 
@@ -7527,7 +7630,7 @@
 110IN CG M(B)      From G(THETA) and linear pol in 100MO(14N,4NG)               
 110IN CG M(C)      From EKC and G(THETA) in 110CD(P,NG)                         
 110IN CG MR        From G(THETA) in 110CD(P,NG)                                 
-110IN  L 0.0         7+                4.9 H     1                           M1 
+110IN  L 0.0         7+                4.9 H     1                              
 110IN3 L XREF=BC$                                                               
 110IN2 L %EC+%B+=100                                                            
 110IN CL J         J=7 from atomic beam (1958MA43,1959MA19);                    
@@ -7540,7 +7643,7 @@
 110IN3 L MOME2=+1.000 22                                                        
 110IN CL MOME2     from collinear fast-beam LASER spectroscopy (adopted value   
 110IN2CL from 1989RA17)                                                         
-110IN  L    62.1   5 2+                69.1 M    5                           M2 
+110IN  L    62.1   5 2+                69.1 M    5                           M1 
 110IN3 L XREF=ACE$                                                              
 110IN2 L %EC+%B+=100                                                            
 110IN CL J         J=2 from atomic beam (1968CAZX,1967PR13);                    
@@ -7983,6 +8086,7 @@
 110IN3 L XREF=D$                                                                
                                                                                 
 110IN    110SN EC DECAY                1956ME94,1973KA45         00NDS    200003
+110IN  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110IN  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110IN2 H CUT=1-Jan-1999$                                                        
 110IN C  Production: 1956ME94: 108CD(A,2N)                                      
@@ -7994,7 +8098,7 @@
 110SN  P 0.0         0+                4.11 H    10             637       20    
 110IN  N             1.0       1.0       1                                      
 110IN CN NT        only one G has been observed                                 
-110IN  L 62.08     4 2+                69.1 M    5                           M2 
+110IN  L 62.08     4 2+                69.1 M    5                           M1 
 110IN CL J,T,E$from adopted levels                                              
 110IN  L 345         1+                                                         
 110IN CL E         recalculated by the evaluators                               
@@ -8007,7 +8111,7 @@
 110IN CG EKC       from 110CD(P,NG)                                             
 110IN CG M         from K/L ratio + EKC                                         
 110IN CG E         1973KA45 gives EG=281                                        
-110IN  E                       100     AP     3.2               100       AP    
+110IN  E                       100     AP     3.2AP             100       AP    
 110INS E                 CK=    0.835 5$CL=    0.131 4$CM+=  0.0341 12          
 110IN CE           Several B-transitions between NU(1g7/2) and                  
 110IN2CE PI(1g9/2) in this mass region have small LOGFT                         
@@ -8015,6 +8119,7 @@
 110IN4CE (if IE=100%) for 110SN-110IN EC-transition is unusually small          
                                                                                 
 110IN    100MO(14N,4NG)                1980BE49                  00NDS    200003
+110IN  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110IN  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110IN2 H CUT=1-Jan-1999$                                                        
 110IN C  E=62 MEV. Measured: EG, IG, GG(T), G(THETA), THETA from 0 DEG to       
@@ -8026,7 +8131,7 @@
 110IN CG E(A)      DE=1 KEV assigned by the evaluators                          
 110IN CG M         From G(THETA) and linear pol                                 
 110IN CL J         Suggested from G-multipolarity and G decay pattern           
-110IN  L 0.0         7+                4.9 H     1                           M1 
+110IN  L 0.0         7+                4.9 H     1                              
 110IN  L 413.60    16(7)+                                                       
 110IN  G 413.5     2 41      4 M1                                               
 110IN  L 714.6     4 (8)+                                                       
@@ -8584,6 +8689,7 @@
 110IN2C  110IN isomer production ratio.                                         
                                                                                 
 110SN    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
+110SN  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
 110SN  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110SN2 H CUT=1-Jan-1999$                                                        
 110SN  Q -8300     SY11270   176638    16-1126   17    1995AU04                 
@@ -8647,7 +8753,7 @@
 110SN3 L MOMM1=0.072 18                                                         
 110SN CL MOMM1     from G(THETA,H,T) in 108CD(A,2N) (1989VO17)                  
 110SN3 L MOME2=0.34 4                                                           
-110SN CL MOME2     from G(THETA,H,T) in 108CD(A,2N) (89v017)                    
+110SN CL MOME2     from G(THETA,H,T) in 108CD(A,2N) (1989VO17)                  
 110SN  G     280.8  8 100      E2                       0.0431                  
 110SNS G KC=0.0361 $LC=0.00566 $MC=0.00112 $NC+=0.00024                         
 110SNB G BE2W=1.71 13                                                           
@@ -9744,7 +9850,8 @@
 110SB  G 2124                  E2                                              ?
                                                                                 
 110TE    ADOPTED LEVELS, GAMMAS                                  00NDS    200003
-110TE  H TYP=ERR$AUT=j. TULI$dat=8-SEP-2005$COM=Fixed JPI for 657, 1403 levels$ 
+110TE  H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
+110TE  H TYP=ERR$AUT=J. TULI$DAT=8-SEP-2005$COM=Fixed JPI for 657, 1403 levels$ 
 110TE  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
 110TE2 H CUT=1-Jan-1999$                                                        
 110TE  Q -11929    SY12775   SY3310    SY2723    16    1995AU04                 
@@ -10160,47 +10267,340 @@
 110TE  L    10490.312                                                           
 110TE  G 1071.6    2 3.3     3                                                  
                                                                                 
-110I     ADOPTED LEVELS                                          00NDS    200003
-110I   H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
-110I 2 H CUT=1-Jan-1999$                                                        
-110I   Q -8627     SY10845   SY63      SY3584    50    1995AU04                 
-110I  CQ           QA=3586 5 (1994PA11)                                         
-110I   XA114CS A DECAY                                                          
-110I  C  110I was identified in the reaction 58NI(58NI,xpyn) at                 
-110I 2C  E(58NI)=290 MEV (1977KI11). An ALPHA branch with an energy of 3457 10  
-110I 3C  was observed by 1991HE21. More recent results are given                
-110I 4C  by 1994HE21, 1994PA11. Others: 1978RO19, 1979SC22, 1981SC17, 1981PL05, 
-110I xC  1985TI02,                                                              
-110I  C  Data are taken from 1981SC17, unless noted otherwise                   
-110I   L 0.0                           0.65 S    2                              
-110I 2 L %A=17 4$%EC+%B+=83 4$%B+P=11 3 (1985TI02)$%B+A=1.1 3 (1985TI02)        
-110I 3 L XREF=A$                                                                
-110I  CL T         average from different decay mode studies                    
+110I     COMMENTS                                                ENSDF    200710
+110I   H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110I  C  TITL$NUCLEAR DATA SHEETS FOR 110I                                      
+110I  c  AUTH$BALRAJ SINGH                                                      
+110I  c  INST$Department of Physics and Astronomy                               
+110I #c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
+110I  c  ABST$Nuclear Structure information for {+110}I has been evaluated,     
+110I 2c  with the addition of excited states and |g rays for this nuclide in    
+110I 3c  the ENSDF database. In the earlier evaluation published by 2000De11,   
+110I 4c  only the properties of the ground state were known.                    
+110I  c  CUT$All literature available up to Oct 15, 2007 has been considered.   
+110I  c  ACKN$                                                                  
+110I Uc  FUND$Research sponsored by NSERC of Canada and US Department of Energy 
+110I  C  CIT$ENSDF                                                              
                                                                                 
-110I     114CS A DECAY                 1979SC22,1980RO04,1981SC1700NDS    200003
+110I     ADOPTED LEVELS, GAMMAS                                  ENSDF    200710
+110I   H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
+110I   H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
 110I   H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
-110I 2 H CUT=1-Jan-1999$                                                        
-110I  C  Activity observed in 58NI(58NI,xpyn), E(58NI)=260 to 290 MEV.          
-110I 2C  Isotopically pure samples                                              
+110I 2 H CUT=1-JAN-1999$                                                        
+110I   Q -8420     SY 10780  SY 0      SY 3580   50    2003AU03                 
+110I  CQ $ DQ-=340, DSN=330, DSP=320 (SYST,2003AU03)                            
+110I  CQ $ Q(ECP)=8650 310 (syst,2003Au03)                                      
+110I  cQ           Q(|a)=3586 {I5} (1994Pa11)                                   
+110I   XA114CS A DECAY (0.57 S)                                                 
+110I   XB58NI(58NI,APNG)                                                        
+110I  c  {+110}I was identified in the reaction {+58}Ni({+58}Ni,3p3n) at        
+110I 2c  E({+58}Ni)=290 MeV (1977Ki11). An |a branch with an energy of 3457     
+110I 3c  {I10} was observed by 1991He21. More recent results are given          
+110I 4c  by 1994He21, 1994Pa11. Others: 1978Ro19, 1979Sc22, 1981Sc17, 1981Pl05, 
+110I 5c  1985Ti02,                                                              
+110I  cL J$ From systematics (comparisons with similar structures in {+112}I    
+110I 2cL and {+114}I.)                                                          
+110I  CL BAND(B)$ |ph{-11/2}~#|nh{-11/2}                                        
+110I  CL BAND(A)$ Band #1                                                       
+110I  CL BAND(C)$ Band #2                                                       
+110I   L 0                             0.65 S    2                              
+110I 2 L %A=17 4$%EC+%B+=83 4$%ECP=11 3 (1985TI02)$%ECA=1.1 3 (1985TI02)        
+110I X L XREF=A$                                                                
+110I  cL J$ 1+ proposed from systematics (2003Au02)                             
+110I  cL T         average from different decay mode studies                    
+110I   L      0+X                                                               
+110I X L XREF=B$                                                                
+110I   L     45.0+X20                                                           
+110I X L XREF=B$                                                                
+110I   L    191.0+X10                                                           
+110I X L XREF=B$                                                                
+110I   G       191                                                              
+110I F G FL=0+X                                                                 
+110I   L    269.0+X18                                                           
+110I X L XREF=B$                                                                
+110I   G       224                                                              
+110I   L    472.0+X15                                                       C   
+110I X L XREF=B$                                                                
+110I   G       281                                                              
+110I   L    502.0+X20                                                       A   
+110I X L XREF=B$                                                                
+110I   G       233                                                              
+110I   L    517.0+X15                                                           
+110I X L XREF=B$                                                                
+110I   G       248                                                              
+110I   G       326                                                              
+110I   L    784.0+X18                                                       C   
+110I X L XREF=B$                                                                
+110I   G       312                                                              
+110I   L    830.0+X15                                                           
+110I X L XREF=B$                                                                
+110I   G       639                                                              
+110I   L   1071.0+X23                                                       A   
+110I X L XREF=B$                                                                
+110I   G       569                                                              
+110I   L   1084.0+X17                                                           
+110I X L XREF=B$                                                                
+110I   G       254                                                              
+110I   G       567                                                              
+110I   L   1128.0+X20                                                       C   
+110I X L XREF=B$                                                                
+110I   G       344                                                              
+110I   L   1220.0+X17                                                           
+110I X L XREF=B$                                                                
+110I   G       703                                                              
+110I   L   1387.0+X23                                                       C   
+110I X L XREF=B$                                                                
+110I   G       259                                                              
+110I   L   1706.0+X18                                                           
+110I X L XREF=B$                                                                
+110I   G       622                                                              
+110I   L   1710.0+X25                                                       A   
+110I X L XREF=B$                                                                
+110I   G       639                                                              
+110I   L   1729.0+X25                                                       C   
+110I X L XREF=B$                                                                
+110I   G       342                                                              
+110I   L   1834.0+X25                                                           
+110I X L XREF=B$                                                                
+110I   G       763                                                              
+110I   L   2065.0+X18(11+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G       359                                                              
+110I F G FL=1706.0+X                                                            
+110I   G       845                                                              
+110I   L     2426+X 3                                                       A   
+110I X L XREF=B$                                                                
+110I   G       716                                                              
+110I F G FL=1710.0+X                                                            
+110I   L   2592.0+X21(13+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G       527                                                              
+110I   L     2676+X 3                                                           
+110I X L XREF=B$                                                                
+110I   G       842                                                              
+110I   L   3256.0+X23(15+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G       664                                                              
+110I   L     3309+X 3                                                       A   
+110I X L XREF=B$                                                                
+110I   G       883                                                              
+110I   L     3576+X 3                                                           
+110I X L XREF=B$                                                                
+110I   G       900                                                              
+110I   L   3998.0+X25(17+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G       742                                                              
+110I   L     4267+X 3                                                       A   
+110I X L XREF=B$                                                                
+110I   G       958                                                              
+110I   L     4966+X 3(19+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G       968                                                              
+110I   L     5412+X 4                                                       A   
+110I X L XREF=B$                                                                
+110I   G      1145                                                              
+110I   L     5973+X 3(21+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G      1007                                                              
+110I   L     7075+X 3(23+)                                                  B   
+110I X L XREF=B$                                                                
+110I   G      1102                                                              
+                                                                                
+110I     114CS A DECAY (0.57 S)        1979SC22,1980RO04,1981SC17ENSDF    200710
+110I   H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110I   H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
+110I 2 H CUT=1-JAN-1999$                                                        
+110I  c  Activity observed in {+58}Ni({+58}Ni,3p3n), E({+58}Ni)=260 to 290 MeV. 
+110I 2c  Isotopically pure samples.                                             
+110I  c  Studies by 1985Ti02, 1982Pl05, 1982Ti05, 1981Pl05, 1981Sc17, 1980Ro04, 
+110I 2c  1979Sc22, 1978Da07 and 1978Ro19. All, except 1978Da07, are by the      
+110I 3c  same group.                                                            
 110I   N                       0.00018 6                                        
-110I  CN BR        from 1980RO04                                                
-114CS  P 0.0         (1+)              0.57 S    2              3357      50    
-114CS CP T         from B-delayed proton measurement (1980RO04)                 
-114CS CP J         from 114CS EC decay results of 1980RO04                      
+110I  cN BR        from 1980Ro04                                                
+114CS  P 0.0         (1+)              0.57 S    2              3360      50    
+114CS cP T         from |b-delayed proton measurement (1980Ro04)                
+114CS cP J         from {+114}Cs |e decay results of 1980Ro04                   
 110I   L 0.0                                                                    
-110I   A 3239      30100                                                        
-110I  CA E         from 1981SC17                                                
-110I  CA IA        no other ALPHA branch observed                               
+110I   A 3239      30 100                                                       
+110I  cA E         from 1981Sc17                                                
+110I  cA IA        no other |a branch observed                                  
                                                                                 
-110XE    ADOPTED LEVELS                                          00NDS    200003
+110I     58NI(58NI,APNG)               2000ST27                  ENSDF    200710
+110I   H TYP=ERR$AUT=J. Tuli$DAT=17-Dec-2007$COM=fixed typos noted by PNPI$     
+110I   H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110I  c  2000St27: E=250 MeV. Measured E|g and |g|g using GAMMASPHERE array of  
+110I 2c  83 HPGe detectors, coupled with the Microball array of 95 CsI(Tl)      
+110I 3c  charged particle detectors, and an array of 15 scintillators.          
+110I  cL E$From least-squares fit to E|g's, assuming |D(E|g)=1 keV for          
+110I 2cL each |g ray                                                            
+110I  cL J$ From systematics (comparisons with similar structures in {+112}I    
+110I 2cL and {+114}I.)                                                          
+110I  CL BAND(B)$ |ph{-11/2}~#|nh{-11/2}                                        
+110I  CL BAND(A)$ Band #1                                                       
+110I  CL BAND(C)$ Band #2                                                       
+110I   L      0.0+X                                                             
+110I   L     45.0+X20                                                           
+110I   L    191.0+X10                                                           
+110I   G       191                                                              
+110I   L    269.0+X18                                                           
+110I   G       224                                                              
+110I   L    472.0+X15                                                       C   
+110I   G       281                                                              
+110I   L    502.0+X20                                                       A   
+110I   G       233                                                              
+110I   L    517.0+X15                                                           
+110I   G       248                                                              
+110I   G       326                                                              
+110I   L    784.0+X18                                                       C   
+110I   G       312                                                              
+110I   L    830.0+X15                                                           
+110I   G       639                                                              
+110I   L   1071.0+X23                                                       A   
+110I   G       569                                                              
+110I   L   1084.0+X17                                                           
+110I   G       254                                                              
+110I   G       567                                                              
+110I   L   1128.0+X20                                                       C   
+110I   G       344                                                              
+110I   L   1220.0+X17                                                           
+110I   G       703                                                              
+110I   L   1387.0+X23                                                       C   
+110I   G       259                                                              
+110I   L   1706.0+X18                                                           
+110I   G       622                                                              
+110I   L   1710.0+X25                                                       A   
+110I   G       639                                                              
+110I   L   1729.0+X25                                                       C   
+110I   G       342                                                              
+110I   L   1834.0+X25                                                           
+110I   G       763                                                              
+110I   L   2065.0+X18(11+)                                                  B   
+110I   G       359                                                              
+110I F G FL=1706.0+X                                                            
+110I   G       845                                                              
+110I   L     2426+X 3                                                       A   
+110I   G       716                                                              
+110I F G FL=1710.0+X                                                            
+110I   L   2592.0+X21(13+)                                                  B   
+110I   G       527                                                              
+110I   L     2676+X 3                                                           
+110I   G       842                                                              
+110I   L   3256.0+X23(15+)                                                  B   
+110I   G       664                                                              
+110I   L     3309+X 3                                                       A   
+110I   G       883                                                              
+110I   L     3576+X 3                                                           
+110I   G       900                                                              
+110I   L   3998.0+X25(17+)                                                  B   
+110I   G       742                                                              
+110I   L     4267+X 3                                                       A   
+110I   G       958                                                              
+110I   L     4966+X 3(19+)                                                  B   
+110I   G       968                                                              
+110I   L     5412+X 4                                                       A   
+110I   G      1145                                                              
+110I   L     5973+X 3(21+)                                                  B   
+110I   G      1007                                                              
+110I   L     7075+X 3(23+)                                                  B   
+110I   G      1102                                                              
+                                                                                
+110XE    COMMENTS                                                ENSDF    200710
+110XE  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110XE C  TITL$NUCLEAR DATA SHEETS FOR 110XE                                     
+110XE c  AUTH$BALRAJ SINGH                                                      
+110XE c  INST$Department of Physics and Astronomy                               
+110XE#c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
+110XE c  ABST$Nuclear Structure information for {+110}Xe has been evaluated,    
+110XE2c  with the addition of excited states and |g rays for this nuclide in    
+110XE3c  the ENSDF database. In the earlier evaluation published by 2000De11,   
+110XE4c  only the isotopic identification was known.                            
+110XE c  CUT$All literature available up to Oct 15, 2007 has been considered.   
+110XE c  ACKN$                                                                  
+110XEUc  FUND$Research sponsored by NSERC of Canada and US Department of Energy 
+110XE C  CIT$ENSDF                                                              
+                                                                                
+110XE    ADOPTED LEVELS, GAMMAS                                  ENSDF    200710
+110XE  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
 110XE  H TYP=FUL$AUT=D. DE FRENNE AND E. JACOBS$CIT=NDS 89, 481 (2000)$         
-110XE2 H CUT=1-Jan-1999$                                                        
-110XE C  110XE was identified in the reaction 58NI(58NI,xpyn) by                
-110XE2C  1981SC17 and more recently by 1991HE21. An ALPHA branch with energy    
-110XE3C  3737 30 was observed by 1981SC17 and of 3745 15 by 1991HE21. T1/2      
-110XE4C  is roughly estimated to be 0.2 S, assuming equal decay                 
-110XE4C  probabilities for ALPHA and BETA decay                                 
-110XE  Q                       1435    SY3885    14    1995AU04                 
-110XE  L  0.0      GE                                                           
-110XE2 L %A=?                                                                   
+110XE2 H CUT=1-JAN-1999$                                                        
+110XE  Q              13960  CA 1.58E3 17 3857   20    2003AU03,1997MO25        
+110XE cQ SN$ from 1997Mo25                                                      
+110XE cQ SP$ from 2003Au03                                                      
+110XE cQ QA$ from E|a=3717 {I19} (2007Sa36) which gives Q(|a)=3857 {I20}.       
+110XE2cQ Other: 3885 {I14} (2003Au03) from E|a=3745 {I15} (1991He21) and        
+110XE3cQ E|a=3737 {I30} (1981Sc17)                                              
+110XE CQ $ Q(ECP)=8420 150 (2003AU03)                                           
+110XE c  1981Sc17: {+110}Xe was first identified in the reaction                
+110XE2c  {+58}Ni({+58}Ni,2p4n), measured E|a                                    
+110XE c  1991He21: Measured E|a                                                 
+110XE c  2005Ja03: Measured E|a, isotopic half-life, GSI facility,              
+110XE2c  reaction: {+58}Ni({+58}Ni,2p4n) at 5 MeV/nucleon                       
+110XE c  2007Sa36: Measured E|a and isotopic half-life in reaction:             
+110XE2c  {+58}Ni({+54}Fe,2n) E=195 MeV. Also excited states in {+110}Xe         
+110XE3c  studied for the first time                                             
+110XE d  1993HeZS and 1993HeZV are the same reports and data are contained      
+110XE2d  in their publication 1991He21                                          
+110XE c  Other: 1996KiZZ: measured E|a and isotopic half-life                   
+110XE c  Structure calculations: 1980Pu02                                       
+110XE CL J(A)$ POSSIBLE MEMBERS OF YRAST BAND, SYSTEMATICS                      
+110XE CL BAND(A)$ POSSIBLE GS BAND                                              
+110XE  XA114BA A DECAY (0.43 S)                                                 
+110XE  XB58NI(54FE,2NG)                                                         
+110XE PN                                                                     6  
+110XE  L  0.0          0+               93 MS    3                          A   
+110XE2 L %A=64 35 (2002MA19)$ %EC+%B+=?$ %ECP=?                                 
+110XE cL $ From calculated T{-1/2}(|a)=0.1 |ms and T{-1/2}(|b)=0.6 s (1997Mo25),
+110XE2cL %|e+%|b{++} is predicted to be negligible                              
+110XEX L XREF=AB                                                                
+110XE cL T$ from timing of |a decay (2007Sa36). Others: 105 ms {I+35-25}        
+110XE2cL (2005Ja03), 0.16 s {I+29-6} (2002Ma19)                                 
+110XE  L 469.7     2 (2+)                                                   A   
+110XEX L XREF=B                                                                 
+110XE  G 469.7     2 100                                                        
+110XE  L 1113.1    4 (4+)                                                   A   
+110XEX L XREF=B                                                                 
+110XE  G 643.4     3 100                                                        
+110XE  L 1889.7    7 (6+)                                                   A   
+110XEX L XREF=B                                                                 
+110XE  G 776.6     6 100                                                        
+                                                                                
+110XE    114BA A DECAY (0.43 S)        2002MA19,1997JA12         ENSDF    200710
+110XE  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110XE c  2002Ma19 (also 2003Mb01): Measured E|a, |a branching                   
+114BA  P  0            0+                0.43 S  +30-15           3530    40    
+114BA CP QP$ FROM 2003AU03 BASED ON EA=3410 40 (2002Ma19)                       
+114BA cP T$ from 1997Ja12                                                       
+110XE  N                        0.009  3                                        
+110XE CN BR$ %A=0.9 3 (2002Ma19)                                                
+110XE  L  0            0+                                                       
+110XE  A  3410     40  100         1                                            
+110XE cA E$ from 2002Ma19 (also 2003Mb01,2003Ro08,2001Ro35). Others:            
+110XE2cA 1997Ja12, 1995Gu10 (also 1995Gu01)                                     
+                                                                                
+110XE    58NI(54FE,2NG)                2007SA36                  ENSDF    200710
+110XE  H TYP=FUL$AUT=BALRAJ SINGH$CUT=15-OCT-2007$CIT=ENSDF$                    
+110XE c  2007Sa36: E=195 MeV, produced with K130 Cyclotron at University of     
+110XE2c  Jyvaskyla, enriched target. Products separated with RITU and implanted 
+110XE3c  in double-sided silicon strip detectors of the GREAT spectrometer      
+110XE4c  facility. Measured E|g, I|g, |g|g, (recoil)|g coin using JUROGAM       
+110XE5c  array consisting of 43 Compton-suppressed HPGe detectors.              
+110XE CL J(A)$ POSSIBLE MEMBERS OF YRAST BAND, SYSTEMATICS                      
+110XE CL BAND(A)$ POSSIBLE GS BAND                                              
+110XE PN                                                                     5  
+110XE  G 531.5     5 13      3                                                  
+110XE  G 586.3     4 39      5                                                  
+110XE  G 671.7     5 36      5                                                  
+110XE  G 691.1     5 38      5                                                  
+110XE  G 735.4     5 13      3                                                  
+110XE  G 816.8     3 19      3                                                  
+110XE  L 0.0         0+                 93 MS    3                          A   
+110XE2 L %A=64 35 (2002MA19)                                                    
+110XE cL $ E|a=3717 {I19} (2007Sa36) which gives Q(|a)=3857 {I20}               
+110XE cL T$ from 2007Sa36                                                       
+110XE  L 469.7     2 (2+)                                                   A   
+110XE  G 469.7     2 100     9                                                  
+110XE  L 1113.1    4 (4+)                                                   A   
+110XE  G 643.4     3 81      7                                                  
+110XE  L 1889.7    7 (6+)                                                   A   
+110XE  G 776.6     6 66      7                                                  
                                                                                 
