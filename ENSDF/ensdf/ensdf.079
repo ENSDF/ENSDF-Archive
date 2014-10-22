@@ -348,23 +348,27 @@
  79    R 2002MA09 JOUR JPAMA 35 917                                             
  79    R 2002SC13 JOUR PRVCA 65 044326                                          
                                                                                 
- 79NI    COMMENTS                                                ENSDF    201008
- 79NI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
+ 79NI    COMMENTS                                                ENSDF    201407
+ 79NI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2014$                    
  79NI C  TITL$NUCLEAR DATA SHEETS FOR 79NI                                      
  79NI c  AUTH$BALRAJ SINGH                                                      
  79NI c  INST$Department of Physics and Astronomy,                              
  79NI#c       McMaster University, Hamilton, Ontario,                           
  79NI#c       Canada, L8S 4M1                                                   
- 79NI c  ABST$Information about identification of the {+79}Ni nuclide is        
- 79NI2c  presented.                                                             
- 79NI c  CUT$Literature available up to August 15, 2010 has been consulted.     
+ 79NI c  ABST$Information about identification and production of {+79}Ni nuclide
+ 79NI2c  from 2010Oh02 together with its measured half-life from 2014Xu07 is    
+ 79NI3c  presented.                                                             
+ 79NI c  CUT$Literature available up to July 31, 2014 has been consulted.       
  79NI C  CIT$ENSDF                                                              
  79NI c  FUND$                                                                  
                                                                                 
- 79NI    ADOPTED LEVELS                                          ENSDF    201008
- 79NI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
- 79NI  Q  14460    CA   520  CA 20420  CA -15320 CA    1997MO25                 
- 79NI cQ $ S(2n)=6500, S(2p)=39010 (1997Mo25,calculated)                        
+ 79NI    ADOPTED LEVELS                                          ENSDF    201407
+ 79NI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2014$                    
+ 79NI  Q  14190    SY  1650  SY 20420  CA -15320 CA    2012WA38,1997MO25        
+ 79NI CQ $Q- and SN from 2012Wa38; SP and QA from 1997Mo25                      
+ 79NI CQ $Estimated uncertainties (2012Wa38): 900 for Q-, 1130 for SN           
+ 79NI CQ $ ^S(2n)=7110 950, Q(B-N)=8720 950 (syst,2012Wa38).                    
+ 79NI2CQ ^S(2p)=39010 (1997Mo25,calculated)                                     
  79NI c  2010Oh02: {+79}Ni nuclide identified in Be({+238}U,F) and              
  79NI2c  Pb({+238}U,F) reactions with a {+238}U{+86+} beam energy of            
  79NI3c  345 MeV/nucleon produced by the cascade operation of the RBIF          
@@ -373,46 +377,118 @@
  79NI6c  made on the basis of magnetic rigidity, time-of-flight and energy loss 
  79NI7c  of the fragments using BigRIPS fragment separator. Experiments         
  79NI8c  performed at RIKEN facility.                                           
- 79NI c  Based on A/Q spectrum and Z versus A/Q plot, 3 counts were assigned    
- 79NI2c  to {+79}Ni isotope. (Q=charge state)                                   
- 79NI c  2008Ma17: calculated odd-even mass staggering, binding energy, S(2n),  
- 79NI2c  pairing gaps                                                           
- 79NI c  2006Id01: calculated single-particle states                            
- 79NI c  2005Bo19, 2003Bo06, 2003Bo48: calculated half-life, |b-delayed neutron 
- 79NI2c  emission probability                                                   
- 79NI c  2002Hu12: calculated binding energy, single-particle level energies.   
- 79NI c  2000Is13: calculated S(n), S(2n), Q(|b{+-}                             
- 79NI c  1999Du05: calculated single-particle orbits                            
- 79NI c  1989Kr02: calculated half-life, |b-delayed neutron                     
- 79NI2c  emission probability                                                   
- 79NI  L 0                              635 NS   GT                             
- 79NI2 L %B-=? $ %B-N=? $ %B-2N=?                                               
- 79NI cL $ Measured |s=5 pb (2010Oh02), systematic uncertainty|?50%             
- 79NI cL T$ lower limit from time-of-flight in 2010Oh02, as communicated to     
- 79NI2cL the evaluator by T. Kubo in an e-mail reply of July 14, 2010. Actual   
- 79NI3cL half-life is expected to be much longer as suggested by the calculated 
- 79NI3cL values of 156 ms (1997Mo25), 126 ms, 48 ms (2002Pf04)                  
+ 79NI9c  Based on A/Q spectrum and Z versus A/Q plot, 3 counts were assigned    
+ 79NIAc  to {+79}Ni isotope. (Q=charge state)                                   
+ 79NI c  2014Xu07: {+79}Ni nuclide produced in {+9}Be({+238}U,F)                
+ 79NI2c  reaction with a {+238}U{+86+} beam of 345 MeV/nucleon produced by the  
+ 79NI4c  RIKEN accelerator complex. Separation of {+79}Ni nuclei was made on    
+ 79NI5c  the basis of magnetic rigidity, time-of-flight and energy loss of the  
+ 79NI6c  fragments (|DE-B|r-tof method) using BigRIPS fragment separator and    
+ 79NI7c  and ZeroDegree Spectrometer (ZDS) at RIBF-RIKEN facility. Based on A/Q 
+ 79NI8c  spectrum and Z versus A/Q plot. Measured heavy fragment, |b and |g     
+ 79NI9c  spectra using wide-range active silicon strip stopper array (WAS3ABi)  
+ 79NIAc  for beta and ion detection, and EUROBALL-RIKEN Cluster array for |g    
+ 79NIBc  detection. Decay curves were obtained from time differences between    
+ 79NICc  implantation and correlated |b decays                                  
+ 79NI c  Theoretical calculations:                                              
+ 79NI c  2010Si08: levels, J, |p                                                
+ 79NI c  2005Bo19, 2003Bo06, 2003Bo48, 1989Kr02: half-life,                     
+ 79NI2c  |b-delayed neutron emission probability                                
+ 79NI c  2006Id01, 1999Du05: single-particle states                             
+ 79NI c  2002Hu12: binding energy, single-particle level energies.              
+ 79NI d  2008Ma17: odd-even mass staggering, binding energy, S(2n), pairing gaps
+ 79NI d  2000Is13: calculated S(n), S(2n), Q(|b{+-}                             
+ 79NI  L 0                              43.0 MS  +86-75                         
+ 79NI2 L %B-=100 $ %B-N=? $ %B-2N=?                                             
+ 79NI cL $Only the |b{+-} decay mode has been observed in 2014Xu07.             
+ 79NI2cL $Calculated %|b{+-}n=58.3, %|b{+-}2n=35.7 (1997Mo25);                  
+ 79NI3cL %|b{+-}n=92, 81 (2002Pf04)                                             
+ 79NI cL E$the observed activity is assumed to be in its ground state           
+ 79NI cL J$1/2+ in theoretical calculations (1997Mo25)                          
+ 79NI cL T$from 2014Xu07, decay curve of time difference between implantations  
+ 79NI2cL and correlated |b decays using maximum likelihood (MLH) method and     
+ 79NI3cL including half-lives of parent, daughter, and grand-daughter nuclei    
+ 79NI4cL together with |b-delayed neutron emission channels.                    
+ 79NI5cL Theoretical T{-1/2}=156 ms (1997Mo25), 126 ms, 48 ms (2002Pf04)        
  79NI cL $Since no events were observed for neighboring hydrogen-like peaks,    
- 79NI2cL the misidentification of {+79}NI is not possible (2010Oh02)            
- 79NI cL J$ 1/2+ predicted in calculations (1997Mo25)                           
- 79NI cL $Calculated %|b{+-}n=58.3, %|b{+-}2n=35.7 (1997Mo25).                  
- 79NI2cL Calculated %|b{+-}n=92, 81 (2002Pf04)                                  
+ 79NI2cL the misidentification of {+79}Ni in 2010Oh02 is not possible           
+ 79NI cL $ Measured |s=5 pb (2010Oh02), systematic uncertainty|?50%             
                                                                                 
- 79CU    ADOPTED LEVELS                                          02NDS    200206
+ 79CU    COMMENTS                                                ENSDF    201407
+ 79CU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2014$                    
+ 79CU C  TITL$NUCLEAR DATA SHEETS FOR 79CU                                      
+ 79CU c  AUTH$BALRAJ SINGH                                                      
+ 79CU c  INST$Department of Physics and Astronomy,                              
+ 79CU#c       McMaster University, Hamilton, Ontario,                           
+ 79CU#c       Canada, L8S 4M1                                                   
+ 79CU c  ABST$Spectroscopic data for ground state of {+79}Cu are updated based  
+ 79CU2c  on recent studies of 2010Ho12 and 2014Xu07. This revision supersedes   
+ 79CU3c  data presented in previous evaluation published in NDS (2002Si13)      
+ 79CU c  CUT$Literature available up to July 31, 2014 has been consulted.       
+ 79CU C  CIT$ENSDF                                                              
+ 79CU c  FUND$                                                                  
+                                                                                
+ 79CU    ADOPTED LEVELS                                          ENSDF    201407
+ 79CU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2014$                    
  79CU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 96, 1 (2002)$CUT=15-May-2002$         
- 79CU  Q  11742    SY 5771   SY 15225  SY -14210 CA    1995AU04                 
- 79CU CQ           |D(Q-)=943, |D(SN)=1208, |D(SP)=1423 (1995AU04)              
- 79CU CQ QA$from 1997MO25                                                       
- 79CU CQ           Q(B-N)=7494 918 (syst,1995AU04)                              
- 79CU C  The isotope produced by 238U(P,X) E=600 MEV and separated by           
- 79CU2C  thermochromatographic technique and mass separation (1991KR15).        
- 79CU3C  1995EN07 use 9BE(238U,F) reaction at 750 MEV/nucleon followed          
- 79CU4C  by TOF and magnetic methods to identify 79CU                           
- 79CU D  THEORY: 2000IS13                                                       
- 79CU  L 0.0                            188 MS   25                             
- 79CU2 L %B-=100 $ %B-N=55 17 (1991KR15)                                        
- 79CU CL T$from 1991KR15                                                        
- 79CU DL           Theoretical calculation of %B-N: 1988KRZR                    
+ 79CU  Q  11530    SY  5470  SY 15060  SY -15220 SY    2012WA38                 
+ 79CU CQ $Estimated uncertainties (2012Wa38): 400 for Q-, 640 for SN, 900 for   
+ 79CU2CQ SP, 810 for QA                                                         
+ 79CU CQ $^S(2n)=9530 430, Q(B-N)=7510 400 (syst,2012Wa38).                     
+ 79CU2CQ ^S(2p)=35050 (1997Mo25,calculated)                                     
+ 79CU c  1991Kr15: {+79}Cu produced by {+238}U(p,X) E=600 MeV and separated by  
+ 79CU2c  thermochromatographic technique and mass separation.                   
+ 79CU c  1995En07: {+9}Be({+238}U,F) reaction at 750 MeV/nucleon followed       
+ 79CU2c  by tof and magnetic methods to identify {+79}Cu                        
+ 79CU c  2010Ho12: {+9}Be({+86}Kr,X) E=140 MeV/nucleon; fully-ionized {+86}Kr   
+ 79CU2c  beam, A1900 fragment separator at NSCL facility using B|r-|DE-B|r      
+ 79CU3c  method. After separation, the mixed beam was implanted into the        
+ 79CU4c  NSCL |b-counting system (BCS) consisting of stacks of Si PIN           
+ 79CU5c  detectors, a double-sided Si strip detector (DSSD) for implantation of 
+ 79CU6c  ions, and six single-sided Si strip detectors (SSSD) followed by two   
+ 79CU7c  Si PIN diodes. The identification of each implanted event was made     
+ 79CU8c  from energy loss, time-of-flight information and magnetic rigidity.    
+ 79CU9c  The implantation detector measured time and position of ion            
+ 79CUAc  implantations and |b decays. Neutrons were detected with NERO detector.
+ 79CUBc  Measured |b- and |bn-correlated events with ion implants;              
+ 79CUCc  half-life of {+79}Cu and delayed-neutron emission probability.         
+ 79CU c  2014Xu07: {+79}Cu nuclide produced in {+9}Be({+238}U,F)                
+ 79CU2c  reaction with a {+238}U{+86+} beam of 345 MeV/nucleon produced by the  
+ 79CU4c  RIKEN accelerator complex. Separation of {+79}Cu nuclei was made on    
+ 79CU5c  the basis of magnetic rigidity, time-of-flight and energy loss of the  
+ 79CU6c  fragments (|DE-B|r-tof method) using BigRIPS fragment separator and    
+ 79CU7c  and ZeroDegree Spectrometer (ZDS) at RIBF-RIKEN facility. Based on A/Q 
+ 79CU8c  spectrum and Z versus A/Q plot. Measured heavy fragment, |b and |g     
+ 79CU9c  spectra using wide-range active silicon strip stopper array (WAS3ABi)  
+ 79CUAc  for beta and ion detection, and EUROBALL-RIKEN Cluster array for |g    
+ 79CUBc  detection. Decay curves were obtained from time differences between    
+ 79CUCc  implantation and correlated |b decays                                  
+ 79CU c  2012Ko29 (also 2009Gr06,2008Wi01): experimental study of |b{+-}n       
+ 79CU2c  decay of {+79}Cu at HRIBF-ORNL facility                                
+ 79CU c  2006Ha62: measured mass excess                                         
+ 79CU c  Theoretical calculations:                                              
+ 79CU c  2013Zh05, 2009Co21, 2005Bo19, 2003Bo06, 2003Mo09, 1988KrZR: half-life, 
+ 79CU2c  %|b{+-}n                                                               
+ 79CU c  2012Sr02, 2010Da06, 2010Si11, 2010Vi07, 2005Li54: levels, J, |p, B(E|L)
+ 79CU d  2009Ab18, 2005Ni02, 2002Hu12, 2000Is13: densities, S(n), S(2n)         
+ 79CU  L 0                              241.0 MS 32                             
+ 79CU2 L %B-=100 $ %B-N=66 12 $ %B-2N=?                                         
+ 79CU CL $%B-N: from weighted average of 72 12 (2010Ho12) and 55 17 (1991Kr15). 
+ 79CU cL E$the observed activity is assumed to be in its ground state           
+ 79CU cL J$5/2- from systematics (2012Au07,2012Ko29), 1/2- in theoretical       
+ 79CU2cL calculations (1997Mo25)                                                
+ 79CU cL T$weighted average of 241.3 ms {I21} (2014Xu07), 257 ms {I+29-26}      
+ 79CU2cL (2010Ho12), 188 ms {I25} (1991Kr15). If low value from 1991Kr15 is     
+ 79CU3cL excluded, weighted average is 241.4 ms {I22}                           
+ 79CU4cL In 2014Xu07, T{-1/2} is from |b|g-coin decay curve.                    
+ 79CU5cL In 2010Ho12, T{-1/2} is from measurement of time sequence of decay type
+ 79CU6cL events correlated with the implanted nuclei (of {+79}Cu) in Si         
+ 79CU7cL detectors, using method of maximum likelihood analysis                 
+ 79CU8cL which required, as input parameters, values of |b-detection efficiency,
+ 79CU9cL background, half-lives of daughter and granddaughter nuclei and        
+ 79CUAcL experimental or theoretical values of %|b{+-}n of all nuclei involved. 
+ 79CU cL $In 2010Ho12, a total of 754 implants were detected, and 81 correlated 
+ 79CU2cL |bn coincidences were observed                                         
                                                                                 
  79ZN    ADOPTED LEVELS                                          02NDS    200206
  79ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 96, 1 (2002)$CUT=15-May-2002$         
