@@ -361,34 +361,38 @@
 164    R 2000YA22 JOUR APHPF 12 295                                             
 164    R 2001KE05 JOUR APOBB 32 989                                             
                                                                                 
-164SM    COMMENTS                                                ENSDF    201309
-164SM  H TYP=FUL$AUT=Balraj SINGH, Michael Birch$CIT=ENSDF$CUT=30-Sep-2013$     
+164SM    COMMENTS                                                ENSDF    201501
+164SM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=21-JAN-2015$                    
+164SM  H TYP=FUL$AUT=Balraj SINGH, Michael Birch$CIT=ENSDF$CUT=30-SEP-2013$     
 164SM C  TITL$NUCLEAR DATA SHEETS FOR 164SM                                     
-164SM c  AUTH$BALRAJ SINGH AND MICHAEL BIRCH                                    
+164SM c  AUTH$BALRAJ SINGH                                                      
 164SM c  INST$Department of Physics and Astronomy,                              
 164SM#c       McMaster University, Hamilton, Ontario,                           
 164SM#c       Canada, L8S 4M1                                                   
-164SM c  ABST$Information about the identification of {+164}Sm nuclide          
-164SM2c  from 2012Ku26 is presented                                             
-164SM c  CUT$Literature available up to Sept 30, 2013 has been consulted.       
+164SM c  ABST$Levels, isomer and gamma-ray data for {+164}Sm from 2014Pa55 are  
+164SM2c  presented in this update. In an earlier ENSDF update in Sept 2013, only
+164SM3c  the information about isotopic identification from 2012Ku26 was        
+164SM4c  available. Half-life of the ground state of {+164}Sm is not known      
+164SM c  CUT$Literature available up to Jan 21, 2015 has been consulted.        
 164SM c  ACKN$                                                                  
-164SM c  FUND$Work supported by the office of Science of the U.S. Department    
-164SMxc  of Energy.                                                             
+164SM c  FUND$Work supported by the office of Science of the U.S. Department of 
+164SMxc  Energy through a contract from Brookhaven National Laboratory.         
 164SM C  CIT$ENSDF                                                              
                                                                                 
-164SM    ADOPTED LEVELS                                          ENSDF    201309
+164SM    ADOPTED LEVELS, GAMMAS                                  ENSDF    201501
+164SM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=21-JAN-2015$                    
 164SM  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=30-SEP-2013$  
 164SM  Q 5230      SY 5450   SY 12140  SY -3390  SY    2012Wa38                 
 164SM cQ $Estimated uncertainties (2012Wa38): |DQ{+-}=360, |DS(n)=420,          
 164SM2cQ |DS(p)=590, |DS(|a)=500                                                
-164SM cQ $S(2n)=9720 {I360}, Q(|b{+-}n)=470 {I310} from 2012Wa38 (syst).        
+164SM cQ $S(2n)=9720 {I360}, Q(|b{+-}n)=470 {I310} (syst,2012Wa38).             
 164SM2cQ S(2p)=23430 (1997Mo25, theory)                                         
 164SM c  2012Ku26: {+164}Sm produced and identified in {+9}Be({+238}U,F),       
 164SM2c  E=1 GeV/nucleon reaction using SIS-18 synchrotron facility at GSI.     
 164SM3c  Target=1.6 g/cm{+2} {+9}Be placed at the entrance of projectile        
 164SM4c  Fragment Separator (FRS). Particle identification was achieved by      
 164SM5c  event-by-event in-flight analysis of time-of-flight, energy loss       
-164SM6c  measurement, and magnetic rigidity (TOF-|DE'-B|r). Time-of-flight      
+164SM6c  measurement, and magnetic rigidity (tof-|DE'-B|r). Time-of-flight      
 164SM7c  measured using two plastic scintillation detectors, energy loss or     
 164SM8c  deposit by ionization chambers (MUSIC), and magnetic rigidity by four  
 164SM9c  time-projection chambers (TPC), which also provided energy deposit     
@@ -402,19 +406,118 @@
 164SMHc  EPAX-3 model                                                           
 164SM c  Nuclear structure calculations (levels, J, |p, moments): 2012Gh05,     
 164SM2c  1997Lo07, 1987Ne03, 1984Sa16                                           
-164SM  L 0              0+              160 NS   GT                             
+164SM cL E$From least-squares fit to E|g data                                   
+164SM cL J$As proposed by 2014Pa55 based on systematics of even-even nuclides   
+164SM2cL for low-lying levels and potential-energy surface calculations for     
+164SM3cL higher levels above 1 MeV, supported by multipolarities obtained from  
+164SM4cL intensity balances.                                                    
+164SM cL BAND(A)$The g.s. band.                                                 
+164SM2cL Calculations suggest |b{-2}=0.301, |b{-4}=0.030, |b{-6}=-0.023 for     
+164SM3cL the ground state                                                       
+164SM  XA164SM IT DECAY (0.60 US)                                               
+164SM PN                                                                     6  
+164SM  L 0              0+              160 NS   GT                         A   
 164SM2 L %B-=?                                                                  
+164SMX L XREF=A                                                                 
 164SM cL $ Mainly |b{+-} decay mode is expected. Predicted %|b{+-}n=0 (1997Mo25)
-164SM cL E$ the observed {+164}Sm fragments assumed to correspond to the g.s.   
-164SM cL T$ limiting value from time-of-flight of 160 ns in 2012Ku26. Actual    
+164SM cL E$the observed {+164}Sm fragments assumed to correspond to the g.s.    
+164SM cL T$limiting value from time-of-flight of 160 ns in 2012Ku26. Actual     
 164SM2cL |b-decay half-life is expected to be much longer as suggested by       
 164SM3cL 500 ms from systematics (2012Au07), and 2.43 s from theoretical        
 164SM4cL calculations (1997Mo25)                                                
 164SM cL $ Production |s=42 nb {I4} (2012Ku26)                                  
+164SM  L 69        1  (2+)                                                  A   
+164SMX L XREF=A                                                                 
+164SM  G 69        1   100      [E2]                    9.4   6                S
+164SM  L 224.9     11 (4+)                                                  A   
+164SMX L XREF=A                                                                 
+164SM  G 155.9     4  100       (E2)                    0.332 6                 
+164SMS G KC=0.264 5$LC=0.0551 10$MC=0.01108 20$NC=0.00199 4                     
+164SM  L 467.2     11 (6+)                                                  A   
+164SMX L XREF=A                                                                 
+164SM  G 242.2     3  100      (E2)                     0.0723                  
+164SMS G KC=0.0600 9$LC=0.00995 15$MC=0.00198 3$NC=0.000362 6                   
+164SM  L 1136.1    11 (5+)                                                      
+164SMX L XREF=A                                                                 
+164SM cL $Possible member of |g-vibrational band                                
+164SM  G   668.8   4  49     18                                                 
+164SM  G   911.3   3  100    28                                                 
+164SM  L 1485.5    12 (6-)              0.60 US  14                          M  
+164SM2 L %IT=100                                                                
+164SMX L XREF=A                                                                 
+164SM cL $Configuration=|n5/2[512]~#|n7/2[633], |b{-2}=0.295, |b{-4}=0.029,     
+164SM2cL |b{-6}=-0.020                                                          
+164SM cL T$from decay curves obtained from (ion implantation)(|g)(t)            
+164SM2cL correlations for 155-, 242-, 349-, 669-, and 911-keV |g rays           
+164SM  G 349.4     2  100      (E1)                    0.00576                  
+164SMB G BE1W=8.8E-9 21                                                         
+164SM cG $Reduced hindrance f{-|n}=487 {I38} (2014Pa55), assuming the           
+164SM2cG the 349-keV transition feeds the |g band with |n=3                     
+164SMS G KC=0.0051 7$LC=0.000606 9$MC=0.0001179 17$NC=2.21E-5 4                 
+                                                                                
+164SM    164SM IT DECAY (0.60 US)      2014PA55                  ENSDF    201501
+164SM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=21-JAN-2015$                    
+164SM c  2014Pa55: {+164}Sm produced in {+9}Be({+238}U,F),E=345 MeV/nucleon     
+164SM2c  reaction at the Radioactive Ion Beam Factory (RIBF) at RIKEN           
+164SM3c  accelerator laboratory. Nuclei were separated in terms of              
+164SM4c  mass-to-charge (A/q) ratio and atomic number Z using BigRIPS and       
+164SM5c  ZeroDegree spectrometers. Ions of {+164}Sm were implanted in a         
+164SM6c  copper passive stopper, and the gamma rays from the isomer were        
+164SM7c  detected using Euroball-RIKEN Cluster array (EURICA) consisting of     
+164SM8c  84 HPGe crystals in a 4|p configuration. Measured E|g, I|g, |g|g-coin, 
+164SM9c  (ion implants)|g correlations, delayed-gamma-ray spectroscopy, isomer  
+164SMAc  half-life. Deduced levels, J, |p, multipolarity. Comparison with       
+164SMBc  potential energy surface calculations including |b{-6} deformation     
+164SM cG M$As implied from transition intensity balances and |DJ|p. These are   
+164SM2cG not given explicitly in 2014Pa55                                       
+164SM cL E$From least-squares fit to E|g data, assuming energy of the first     
+164SM2cL 2+ level at 69 keV {I1} from rotational band systematics of nuclei     
+164SM3cL in this mass region                                                    
+164SM cL J$As proposed by 2014Pa55 based on systematics of even-even nuclides   
+164SM2cL for low-lying levels and potential-energy surface calculations for     
+164SM3cL higher levels above 1 MeV, supported by multipolarities obtained from  
+164SM4cL intensity balances.                                                    
+164SM cL BAND(A)$The g.s. band.                                                 
+164SM2cL Calculations suggest |b{-2}=0.301, |b{-4}=0.030, |b{-6}=-0.023 for     
+164SM3cL the ground state                                                       
+164SM  P  1485.5   12 (6-)              0.60 US  14                             
+164SM  N  0.9943      0.9943     1                                              
+164SM cN NR$Summed transition intensity=100 for 349.4|g                         
+164SM PN                                                                     3  
+164SM  G  694                                                                   
+164SM cG $Weak |g ray                                                           
+164SM  L  0           0+                                                    A   
+164SM  L 69        1  (2+)                                                  A   
+164SM  G 69        1   10    CA [E2]                    9.4   6    100         S
+164SM cG E$estimated by the evaluator from rotational band systematics of nuclei
+164SM2cG in this mass region                                                    
+164SM cG TI$from intensity balance                                              
+164SM  L 224.9     11 (4+)                                                  A   
+164SM  G 155.9     4  79     14 (E2)                    0.332 6                 
+164SMS G KC=0.264 5$LC=0.0551 10$MC=0.01108 20$NC=0.00199 4                     
+164SM  L 467.2     11 (6+)                                                  A   
+164SM  G 242.2     3  28     9 (E2)                     0.0723                  
+164SMS G KC=0.0600 9$LC=0.00995 15$MC=0.00198 3$NC=0.000362 6                   
+164SM  L 1136.1    11 (5+)                                                      
+164SM cL $Possible member of |g-vibrational band                                
+164SM  G   668.8   4  39     14                                                 
+164SM  G   911.3   3  79     22                                                 
+164SM  L 1485.5    12 (6-)              0.60 US  14                          M  
+164SM2 L %IT=100                                                                
+164SM cL $Configuration=|n5/2[512]~#|n7/2[633], |b{-2}=0.295, |b{-4}=0.029,     
+164SM2cL |b{-6}=-0.020                                                          
+164SM cL T$from decay curves obtained from (ion implantation)(|g)(t)            
+164SM2cL correlations for 155-, 242-, 349-, 669-, and 911-keV |g rays           
+164SM  G 349.4     2  100      (E1)                    0.00576                  
+164SM cG $Reduced hindrance f{-|n}=487 {I38} (2014Pa55), assuming the           
+164SM2cG the 349-keV transition feeds the |g band with |n=3                     
+164SMS G KC=0.0051 7$LC=0.000606 9$MC=0.0001179 17$NC=2.21E-5 4                 
                                                                                 
 164EU    ADOPTED LEVELS                                                   200808
 164EU  H TYP=FUL$AUT=BALRAJ SINGH$CUT=31-AUG-2008$CIT=ENSDF$                    
 164EU  H TYP=FUL$AUT=BALRAJ SINGH$CUT=31-OCT-2006$CIT=ENSDF$                    
+164EU  Q 6.44E3    7 4.77E3  SY9.9E3   SY-2.8E3  SY    2012WA38                 
+164EU CQ Note: Current evaluation has used the following Q record               
 164EU  Q  6430     70 4550   SY  9500  SY-2430   SY    2003AU03,2007HA57        
 164EU cQ $|D(S(n))=780, |D(S(p))=920, |D(Q(|a))=670 (syst,2003Au03)             
 164EU CQ Q-$ from total-absorption gamma-ray method (2007Ha57). Other           
@@ -462,6 +565,8 @@
 164GD    ADOPTED LEVELS, GAMMAS                                  NDS01    200612
 164GD  H TYP=FUL$AUT=BALRAJ SINGH$CUT=30-NOV-2006$CIT=ENSDF$                    
 164GD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164GD  Q 2.30E3    SY6.53E3  SY1.042E4 SY-1.96E3 SY    2012WA38                 
+164GD CQ Note: Current evaluation has used the following Q record               
 164GD  Q  2340     SY 6330   SY 10410  SY -1750  SY    2003AU03                 
 164GD cQ $ |D(Q(|b{+-}))=410, |D(S(n))=500, |D(S(p))=640, |D(Q(|a))=450         
 164GD2cQ (2003Au03).                                                            
@@ -528,6 +633,8 @@
                                                                                 
 164TB    ADOPTED LEVELS                                          NDS01    200107
 164TB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164TB  Q 3.89E3    105.55E3  108.05E3  10-1.02E3 10    2012WA38                 
+164TB CQ Note: Current evaluation has used the following Q record               
 164TB  Q 3.89E+3   105.53E+3 10 7888   SY-1140   SY    1995AU04                 
 164TB CQ           |D(SP)=314, |D(QA)=224 (1995AU04)                            
 164TB C  164TB produced by 164DY(N,P) and identified through                    
@@ -545,6 +652,8 @@
 164DY    ADOPTED LEVELS, GAMMAS                                  01NDS    200107
 164DY  H TYP=FMT$AUT=J. Tuli$DAT=19-Apr-2005$COM=fixed fmt/typo$                
 164DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164DY  Q -985.9    157658.12 7 8661    4 -450.6  13    2012WA38                 
+164DY CQ Note: Current evaluation has used the following Q record               
 164DY  Q -986.8    227658.08 12 8560.9 40 -449.6    13 1995AU04                 
 164DY  XC164TB B- DECAY (3.0 M)                                                 
 164DY  XO164HO EC DECAY (29 M)                                                  
@@ -2217,219 +2326,6 @@
 164DY  G 7415.80      0.49                                                  A   
 164DY  G 7584      3  0.33                                                      
                                                                                 
-164DY    163DY(N,G):NEUTRON RESONANCES 1975LI02,1970MU08         NDS01    200107
-164DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
-164DY C  JPI(163DY GS)=5/2-                                                     
-164DY C  1975LI02: E(N)=0.147-21.15 KEV. Measured energies and other level      
-164DY2C  parameters for 116 resonances                                          
-164DY C  1970MU08 (also 1970MU19,1973MU02): E(N)=1-224 EV. Deduced level        
-164DY2C  widths, binding energy and strength functions for 18 resonances        
-164DY C  1972WAYP: E=16.5-726 EV. Deduced resonances                            
-164DY C  1971BR16: deduced two resonances at 1.71 EV and 16.25 EV               
-164DY C  1965CE01: E=1-4 EV. Measured resonance parameters. Deduced spin=2      
-164DY2C  for the resonance at 1.71 EV                                           
-164DY C  Others: 1999VO02 (E=3-225 KEV), 1985SE22, 1974KAYY, 1975AL01           
-164DY CL E$Energies and widths of resonances are from 1975LI02, unless          
-164DY2CL otherwise stated. See also 1984MUZY for a complete list of             
-164DY3CL neutron-resonances and level parameters                                
-164DY CL T$LABEL=WIDTH{+0}{-n} (1975LI02)                                       
-164DY CL J,E(A)$From 1973MU02 (as listed in NDS for A=164 by 1974BU30)          
-164DY CL           SN=7658.08 12 (1995AU04)                                     
-164DY  L SN+1713E-6 4  2                                                    A   
-164DY cL           2g|G{-n}=1.68 meV 1, |G{-|g}=102.6 meV 8,                    
-164DY2cL 2g|G{+0}{-n}=1.28 meV 1                                                
-164DY  L SN+0.01623 3  3                                                    A   
-164DY cL           2g|G{-n}=20.6 meV 8, |G{-|g}=107 meV 15,                     
-164DY2cL 2g|G{+0}{-n}=5.11 meV 20                                               
-164DY  L SN+0.01965 3  3                                                    A   
-164DY cL           2g|G{-n}=0.95 meV 8, 2g|G{+0}{-n}=0.21 meV 2                 
-164DY  L SN+0.03579 4  2                                                    A   
-164DY cL           2g|G{-n}=6.4 meV 10                                          
-164DY  L SN+0.05027 5  3                                                    A   
-164DY cL           2g|G{-n}=3.5 meV 4, 2g|G{+0}{-n}=0.49 meV 5                  
-164DY  L SN+0.05585 8  3                                                    A   
-164DY cL           2g|G{-n}=28 meV 2, |G{-|g}=125 meV 12,                       
-164DY2cL 2g|G{+0}{-n}=3.8 meV 3                                                 
-164DY  L SN+0.05897 8  2                                                    A   
-164DY cL           2g|G{-n}=80 meV 6, |G{-|g}=100 meV 10,                       
-164DY2cL 2g|G{+0}{-n}=10.4 meV 8                                                
-164DY  L SN+0.0661110  3                                                    A   
-164DY cL           2g|G{-n}=8.8 meV 8, 2g|G{+0}{-n}=0.98 meV 10                 
-164DY  L SN+0.0713      2                                                   A   
-164DY  L SN+0.0723      3                                                   A   
-164DY  L SN+0.0754810   2                                                   A   
-164DY cL           2g|G{-n}=2.4 meV 2, 2g|G{+0}{-n}=0.28 meV 2                  
-164DY  L SN+0.0789913   2                                                   A   
-164DY cL           2g|G{-n}=14 meV 2, 2g|G{+0}{-n}=1.56 meV 23                  
-164DY  L SN+0.0863014   3                                                   A   
-164DY cL           2g|G{-n}=1.3 meV 4, 2g|G{+0}{-n}=0.14 meV 1                  
-164DY  L SN+0.09408 8   3                                                   A   
-164DY cL           2g|G{-n}=20 meV 2, 2g|G{+0}{-n}=2.05 meV 21                  
-164DY  L SN+0.1058810   3                                                   A   
-164DY cL           2g|G{-n}=62 meV 8, |G{-|g}=120 meV 25,                       
-164DY2cL 2g|G{+0}{-n}=6.0 meV 8                                                 
-164DY  L SN+0.1071818   2                                                   A   
-164DY DL E$ 117.0 12 IN 1970MU08                                                
-164DY cL           2g|G{-n}=28 meV 4, |G{-|g}=90 meV 20,                        
-164DY2cL 2g|G{+0}{-n}=2.7 meV 4                                                 
-164DY  L SN+0.1203312    3                                                  A   
-164DY cL           2g|G{-n}=9.8 meV 10, 2g|G{+0}{-n}=0.89 meV 9                 
-164DY  L SN+0.1265813    3                                                  A   
-164DY cL           2g|G{-n}=18 meV 9, 2g|G{+0}{-n}=1.6 meV 3                    
-164DY  L SN+0.1274613                                                       A   
-164DY cL           2g|G{-n}=13.2 meV 20, 2g|G{+0}{-n}=1.17 meV 18               
-164DY  L SN+0.1353114    3                                                  A   
-164DY cL           2g|G{-n}=5.6 meV 6, 2g|G{+0}{-n}=0.48 meV 5                  
-164DY  L SN+0.1433815    2                                                  A   
-164DY cL           2g|G{-n}=15.4 meV 18, 2g|G{+0}{-n}=1.29 meV 15               
-164DY  L SN+0.1449715    2                                                  A   
-164DY cL           2g|G{-n}=46 meV 6, |G{-|g}=85 meV 20,                        
-164DY2cL 2g|G{+0}{-n}=3.8 meV 5                                                 
-164DY  L SN+0.1470 3                    0.068 EV 4                              
-164DY  L SN+0.1550217  2                                                    A   
-164DY cL           2g|G{-n}=86 meV 8, |G{-|g}=85 meV 20,                        
-164DY2cL 2g|G{+0}{-n}=6.9 meV 6                                                 
-164DY  L SN+0.1638119   3                                                   A   
-164DY cL           2g|G{-n}=12.4 meV 14, 2g|G{+0}{-n}=0.97 meV 11               
-164DY  L SN+0.1771821    3                                                  A   
-164DY cL           2g|G{-n}=4.0 meV 8, 2g|G{+0}{-n}=0.30 meV 6                  
-164DY  L SN+0.1850922    3                                                  A   
-164DY cL           2g|G{-n}=5.2 meV 10, 2g|G{+0}{-n}=0.38 meV 7                 
-164DY  L SN+0.1889523    2                                                  A   
-164DY cL           2g|G{-n}=3.4 meV 5, 2g|G{+0}{-n}=0.25 meV 4                  
-164DY  L SN+0.2029025    2                                                  A   
-164DY cL           2g|G{-n}=18 meV 3, 2g|G{+0}{-n}=1.25 meV 21                  
-164DY  L SN+0.2052525    3                                                  A   
-164DY cL           2g|G{-n}=54 meV 6, |G{-|g}=110 meV 20,                       
-164DY2cL 2g|G{+0}{-n}=3.8 meV 4                                                 
-164DY  L SN+0.2137 3     3                                                  A   
-164DY cL           2g|G{-n}=6.8 meV 10, 2g|G{+0}{-n}=0.47 meV 7                 
-164DY  L SN+0.2242 3     2                                                  A   
-164DY cL           2g|G{-n}=200 meV 24, |G{-|g}=140 meV 50,                     
-164DY2cL 2g|G{+0}{-n}=13.4 meV 15                                               
-164DY  L SN+0.2276 4                   2.4E-5 EV 12                             
-164DY  L SN+0.2335 3     3                                                  A   
-164DY cL           2g|G{-n}=7.2 meV 10, 2g|G{+0}{-n}=0.47 meV 7                 
-164DY  L SN+0.2505518    3                                                  A   
-164DY cL           2g|G{-n}=18.2 meV 22, 2g|G{+0}{-n}=1.15 meV 14               
-164DY  L SN+0.2611319    3                                                  A   
-164DY cL           2g|G{-n}=106 meV 12, |G{-|g}=110 meV 20,                     
-164DY2cL 2g|G{+0}{-n}=6.6 meV 7                                                 
-164DY  L SN+0.4504 4                    0.012 EV 1                              
-164DY  L SN+0.4794 6                   7.3E-5 EV 23                             
-164DY  L SN+0.5363 3                    0.005 EV 4                              
-164DY  L SN+0.5488 3                   0.00029 EV4                              
-164DY  L SN+0.7409 6                   0.00011 EV6                              
-164DY  L SN+0.8042 5                   0.00031 EV4                              
-164DY  L SN+0.8539 6                    0.019 EV 2                              
-164DY  L SN+0.9259 8                   9.9E-5 EV 33                             
-164DY  L SN+0.9410 8                   0.00016 EV7                              
-164DY  L SN+0.9831 4                   0.0038 EV 5                              
-164DY  L SN+1.0520 4                   0.0071 EV 9                              
-164DY  L SN+1.2077 5                    0.020 EV 2                              
-164DY  L SN+1.2865 13                  0.00012 EV7                              
-164DY  L SN+1.3236 5                    0.025 EV 3                              
-164DY  L SN+1.4058 15                  0.00017 EV4                              
-164DY  L SN+1.5674 18                  0.00025 EV6                              
-164DY  L SN+1.5881 4                   0.0055 EV 8                              
-164DY  L SN+1.6447 19                  0.00057 EV10                             
-164DY  L SN+1.7090 4                   0.00024 EV6                              
-164DY  L SN+1.8962 9                    0.046 EV 7                              
-164DY  L SN+1.9602 5                    0.028 EV 3                              
-164DY  L SN+2.0387 5                   0.00064 EV13                             
-164DY  L SN+2.066  3                   0.00101 EV22                             
-164DY  L SN+2.251  3                   0.00017 EV8                              
-164DY  L SN+2.2851 6                   0.00065 EV13                             
-164DY  L SN+2.3193 6                    0.039 EV 6                              
-164DY  L SN+2.353  3                   0.00016 EV12                             
-164DY  L SN+2.3958 7                   0.0086 EV 12                             
-164DY  L SN+2.5366 7                   0.013 EV  2                              
-164DY  L SN+2.723  4                   0.00052 EV17                             
-164DY  L SN+2.804  4                   0.00030 EV11                             
-164DY  L SN+2.8719 9                   0.047 EV  8                              
-164DY  L SN+2.9687 9                   0.059 EV  7                              
-164DY  L SN+3.0482 9                   0.00031 EV14                             
-164DY  L SN+3.100  5                   0.00034 EV14                             
-164DY  L SN+3.209  5                   0.00094 EV25                             
-164DY  L SN+3.2816 10                  0.0038 EV 5                              
-164DY  L SN+3.417  6                   0.00080 EV21                             
-164DY  L SN+3.4605 11                  0.00095 EV20                             
-164DY  L SN+3.4806 11                  0.032 EV  5                              
-164DY  L SN+3.5203 12                  0.0012 EV 2                              
-164DY  L SN+3.621  6                   0.00028 EV17                             
-164DY  L SN+3.7344 13                  0.012 EV  2                              
-164DY  L SN+3.912  7                   0.00054 EV32                             
-164DY  L SN+4.096  7                   0.0009 EV 6                              
-164DY  L SN+4.1352 15                  0.0076 EV 12                             
-164DY  L SN+4.2315 15                  0.034 EV  5                              
-164DY  L SN+4.349  8                   0.0008 EV 5                              
-164DY  L SN+4.389  8                   0.0004 EV 4                              
-164DY  L SN+4.4458 16                  0.075 EV  10                             
-164DY  L SN+4.758  4                   0.0020 EV 9                              
-164DY  L SN+4.7801 18                  0.022 EV  4                              
-164DY  L SN+4.8101 19                  0.156 EV  23                             
-164DY  L SN+4.9160 19                  0.0012 EV 4                              
-164DY  L SN+4.9549 19                  0.0024 EV 7                              
-164DY  L SN+5.1699 20                  0.029 EV  6                              
-164DY  L SN+5.2119 21                  0.18 EV   3                              
-164DY  L SN+5.5921 23                  0.021 EV  4                              
-164DY  L SN+5.7025 24                  0.0032 EV 9                              
-164DY  L SN+5.923  5                   0.136 EV  26                             
-164DY  L SN+6.097  3                   0.023 EV  5                              
-164DY  L SN+6.110  3                   0.027 EV  5                              
-164DY  L SN+6.281  3                   0.087 EV  13                             
-164DY  L SN+6.445  3                   0.029 EV  4                              
-164DY  L SN+6.621  3                   0.047 EV  7                              
-164DY  L SN+6.854  3                   0.014 EV  2                              
-164DY  L SN+6.996  3                   0.012 EV  2                              
-164DY  L SN+7.432  4                   0.045 EV  7                              
-164DY  L SN+7.695  4                   0.087 EV  14                             
-164DY  L SN+7.959  4                   0.010 EV  2                              
-164DY  L SN+8.091  4                   0.034 EV  6                              
-164DY  L SN+8.252  4                   0.048 EV  8                              
-164DY  L SN+8.369  4                   0.0040 EV 16                             
-164DY  L SN+8.763  5                   0.0081 EV 19                             
-164DY  L SN+9.358  5                   0.011 EV  3                              
-164DY  L SN+9.400  5                   0.015 EV  3                              
-164DY  L SN+9.702  5                   0.024 EV  4                              
-164DY  L SN+10.974 6                   0.066 EV  10                             
-164DY  L SN+11.530 7                   0.063 EV  9                              
-164DY  L SN+11.753 7                   0.030 EV  5                              
-164DY  L SN+11.890 7                   0.019 EV  4                              
-164DY  L SN+12.411 8                   0.084 EV  14                             
-164DY  L SN+12.894 8                   0.017 EV  4                              
-164DY  L SN+12.942 8                   0.053 EV  11                             
-164DY  L SN+13.060 8                   0.26 EV   4                              
-164DY  L SN+13.280 9                   0.034 EV  7                              
-164DY  L SN+13.466 9                   0.023 EV  4                              
-164DY  L SN+13.762 9                   0.022 EV  4                              
-164DY  L SN+14.076 9                   0.014 EV  4                              
-164DY  L SN+14.141 9                   0.066 EV  13                             
-164DY  L SN+14.298 9                   0.022 EV  5                              
-164DY  L SN+14.690 10                  0.069 EV  13                             
-164DY  L SN+14.882 10                  0.034 EV  7                              
-164DY  L SN+15.335 11                  0.035 EV  7                              
-164DY  L SN+15.455 11                  0.051 EV  10                             
-164DY  L SN+15.550 11                  0.034 EV  7                              
-164DY  L SN+15.846 11                  0.017 EV  5                              
-164DY  L SN+16.179 11                  0.045 EV  9                              
-164DY  L SN+17.194 13                  0.028 EV  7                              
-164DY  L SN+17.744 13                  0.014 EV  5                              
-164DY  L SN+17.900 13                  0.17 EV   3                              
-164DY  L SN+18.212 14                  0.041 EV  8                              
-164DY  L SN+18.307 14                  0.033 EV  10                             
-164DY  L SN+18.368 14                  0.096 EV  22                             
-164DY  L SN+18.637 14                  0.045 EV  13                             
-164DY  L SN+18.685 14                  0.080 EV  22                             
-164DY  L SN+19.127 15                  0.046 EV  9                              
-164DY  L SN+19.295 15                  0.048 EV  10                             
-164DY  L SN+19.728 15                  0.030 EV  9                              
-164DY  L SN+19.804 15                  0.067 EV  20                             
-164DY  L SN+20.317 16                  0.046 EV  13                             
-164DY  L SN+20.573 16                  0.044 EV  13                             
-164DY  L SN+20.917 17                  0.063 EV  21                             
-164DY  L SN+21.151 17                  0.065 EV  21                             
-                                                                                
 164DY    163DY(N,G) E=RES              1983WA08                  NDS01    200107
 164DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
 164DY C  E=2 KEV, 24 KEV. Some data from E=1.713 EV, 16.2 ev205 EV resonances   
@@ -2687,6 +2583,219 @@
 164DY  G 6920.0    4  140    7                                                  
 164DY  G 7439.3    4   77    6                                                  
 164DY  G 7608.3    4  100    6                                                  
+                                                                                
+164DY    163DY(N,G):NEUTRON RESONANCES 1975LI02,1970MU08         NDS01    200107
+164DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164DY C  JPI(163DY GS)=5/2-                                                     
+164DY C  1975LI02: E(N)=0.147-21.15 KEV. Measured energies and other level      
+164DY2C  parameters for 116 resonances                                          
+164DY C  1970MU08 (also 1970MU19,1973MU02): E(N)=1-224 EV. Deduced level        
+164DY2C  widths, binding energy and strength functions for 18 resonances        
+164DY C  1972WAYP: E=16.5-726 EV. Deduced resonances                            
+164DY C  1971BR16: deduced two resonances at 1.71 EV and 16.25 EV               
+164DY C  1965CE01: E=1-4 EV. Measured resonance parameters. Deduced spin=2      
+164DY2C  for the resonance at 1.71 EV                                           
+164DY C  Others: 1999VO02 (E=3-225 KEV), 1985SE22, 1974KAYY, 1975AL01           
+164DY CL E$Energies and widths of resonances are from 1975LI02, unless          
+164DY2CL otherwise stated. See also 1984MUZY for a complete list of             
+164DY3CL neutron-resonances and level parameters                                
+164DY CL T$LABEL=WIDTH{+0}{-n} (1975LI02)                                       
+164DY CL J,E(A)$From 1973MU02 (as listed in NDS for A=164 by 1974BU30)          
+164DY CL           SN=7658.08 12 (1995AU04)                                     
+164DY  L SN+1713E-6 4  2                                                    A   
+164DY cL           2g|G{-n}=1.68 meV 1, |G{-|g}=102.6 meV 8,                    
+164DY2cL 2g|G{+0}{-n}=1.28 meV 1                                                
+164DY  L SN+0.01623 3  3                                                    A   
+164DY cL           2g|G{-n}=20.6 meV 8, |G{-|g}=107 meV 15,                     
+164DY2cL 2g|G{+0}{-n}=5.11 meV 20                                               
+164DY  L SN+0.01965 3  3                                                    A   
+164DY cL           2g|G{-n}=0.95 meV 8, 2g|G{+0}{-n}=0.21 meV 2                 
+164DY  L SN+0.03579 4  2                                                    A   
+164DY cL           2g|G{-n}=6.4 meV 10                                          
+164DY  L SN+0.05027 5  3                                                    A   
+164DY cL           2g|G{-n}=3.5 meV 4, 2g|G{+0}{-n}=0.49 meV 5                  
+164DY  L SN+0.05585 8  3                                                    A   
+164DY cL           2g|G{-n}=28 meV 2, |G{-|g}=125 meV 12,                       
+164DY2cL 2g|G{+0}{-n}=3.8 meV 3                                                 
+164DY  L SN+0.05897 8  2                                                    A   
+164DY cL           2g|G{-n}=80 meV 6, |G{-|g}=100 meV 10,                       
+164DY2cL 2g|G{+0}{-n}=10.4 meV 8                                                
+164DY  L SN+0.0661110  3                                                    A   
+164DY cL           2g|G{-n}=8.8 meV 8, 2g|G{+0}{-n}=0.98 meV 10                 
+164DY  L SN+0.0713      2                                                   A   
+164DY  L SN+0.0723      3                                                   A   
+164DY  L SN+0.0754810   2                                                   A   
+164DY cL           2g|G{-n}=2.4 meV 2, 2g|G{+0}{-n}=0.28 meV 2                  
+164DY  L SN+0.0789913   2                                                   A   
+164DY cL           2g|G{-n}=14 meV 2, 2g|G{+0}{-n}=1.56 meV 23                  
+164DY  L SN+0.0863014   3                                                   A   
+164DY cL           2g|G{-n}=1.3 meV 4, 2g|G{+0}{-n}=0.14 meV 1                  
+164DY  L SN+0.09408 8   3                                                   A   
+164DY cL           2g|G{-n}=20 meV 2, 2g|G{+0}{-n}=2.05 meV 21                  
+164DY  L SN+0.1058810   3                                                   A   
+164DY cL           2g|G{-n}=62 meV 8, |G{-|g}=120 meV 25,                       
+164DY2cL 2g|G{+0}{-n}=6.0 meV 8                                                 
+164DY  L SN+0.1071818   2                                                   A   
+164DY DL E$ 117.0 12 IN 1970MU08                                                
+164DY cL           2g|G{-n}=28 meV 4, |G{-|g}=90 meV 20,                        
+164DY2cL 2g|G{+0}{-n}=2.7 meV 4                                                 
+164DY  L SN+0.1203312    3                                                  A   
+164DY cL           2g|G{-n}=9.8 meV 10, 2g|G{+0}{-n}=0.89 meV 9                 
+164DY  L SN+0.1265813    3                                                  A   
+164DY cL           2g|G{-n}=18 meV 9, 2g|G{+0}{-n}=1.6 meV 3                    
+164DY  L SN+0.1274613                                                       A   
+164DY cL           2g|G{-n}=13.2 meV 20, 2g|G{+0}{-n}=1.17 meV 18               
+164DY  L SN+0.1353114    3                                                  A   
+164DY cL           2g|G{-n}=5.6 meV 6, 2g|G{+0}{-n}=0.48 meV 5                  
+164DY  L SN+0.1433815    2                                                  A   
+164DY cL           2g|G{-n}=15.4 meV 18, 2g|G{+0}{-n}=1.29 meV 15               
+164DY  L SN+0.1449715    2                                                  A   
+164DY cL           2g|G{-n}=46 meV 6, |G{-|g}=85 meV 20,                        
+164DY2cL 2g|G{+0}{-n}=3.8 meV 5                                                 
+164DY  L SN+0.1470 3                    0.068 EV 4                              
+164DY  L SN+0.1550217  2                                                    A   
+164DY cL           2g|G{-n}=86 meV 8, |G{-|g}=85 meV 20,                        
+164DY2cL 2g|G{+0}{-n}=6.9 meV 6                                                 
+164DY  L SN+0.1638119   3                                                   A   
+164DY cL           2g|G{-n}=12.4 meV 14, 2g|G{+0}{-n}=0.97 meV 11               
+164DY  L SN+0.1771821    3                                                  A   
+164DY cL           2g|G{-n}=4.0 meV 8, 2g|G{+0}{-n}=0.30 meV 6                  
+164DY  L SN+0.1850922    3                                                  A   
+164DY cL           2g|G{-n}=5.2 meV 10, 2g|G{+0}{-n}=0.38 meV 7                 
+164DY  L SN+0.1889523    2                                                  A   
+164DY cL           2g|G{-n}=3.4 meV 5, 2g|G{+0}{-n}=0.25 meV 4                  
+164DY  L SN+0.2029025    2                                                  A   
+164DY cL           2g|G{-n}=18 meV 3, 2g|G{+0}{-n}=1.25 meV 21                  
+164DY  L SN+0.2052525    3                                                  A   
+164DY cL           2g|G{-n}=54 meV 6, |G{-|g}=110 meV 20,                       
+164DY2cL 2g|G{+0}{-n}=3.8 meV 4                                                 
+164DY  L SN+0.2137 3     3                                                  A   
+164DY cL           2g|G{-n}=6.8 meV 10, 2g|G{+0}{-n}=0.47 meV 7                 
+164DY  L SN+0.2242 3     2                                                  A   
+164DY cL           2g|G{-n}=200 meV 24, |G{-|g}=140 meV 50,                     
+164DY2cL 2g|G{+0}{-n}=13.4 meV 15                                               
+164DY  L SN+0.2276 4                   2.4E-5 EV 12                             
+164DY  L SN+0.2335 3     3                                                  A   
+164DY cL           2g|G{-n}=7.2 meV 10, 2g|G{+0}{-n}=0.47 meV 7                 
+164DY  L SN+0.2505518    3                                                  A   
+164DY cL           2g|G{-n}=18.2 meV 22, 2g|G{+0}{-n}=1.15 meV 14               
+164DY  L SN+0.2611319    3                                                  A   
+164DY cL           2g|G{-n}=106 meV 12, |G{-|g}=110 meV 20,                     
+164DY2cL 2g|G{+0}{-n}=6.6 meV 7                                                 
+164DY  L SN+0.4504 4                    0.012 EV 1                              
+164DY  L SN+0.4794 6                   7.3E-5 EV 23                             
+164DY  L SN+0.5363 3                    0.005 EV 4                              
+164DY  L SN+0.5488 3                   0.00029 EV4                              
+164DY  L SN+0.7409 6                   0.00011 EV6                              
+164DY  L SN+0.8042 5                   0.00031 EV4                              
+164DY  L SN+0.8539 6                    0.019 EV 2                              
+164DY  L SN+0.9259 8                   9.9E-5 EV 33                             
+164DY  L SN+0.9410 8                   0.00016 EV7                              
+164DY  L SN+0.9831 4                   0.0038 EV 5                              
+164DY  L SN+1.0520 4                   0.0071 EV 9                              
+164DY  L SN+1.2077 5                    0.020 EV 2                              
+164DY  L SN+1.2865 13                  0.00012 EV7                              
+164DY  L SN+1.3236 5                    0.025 EV 3                              
+164DY  L SN+1.4058 15                  0.00017 EV4                              
+164DY  L SN+1.5674 18                  0.00025 EV6                              
+164DY  L SN+1.5881 4                   0.0055 EV 8                              
+164DY  L SN+1.6447 19                  0.00057 EV10                             
+164DY  L SN+1.7090 4                   0.00024 EV6                              
+164DY  L SN+1.8962 9                    0.046 EV 7                              
+164DY  L SN+1.9602 5                    0.028 EV 3                              
+164DY  L SN+2.0387 5                   0.00064 EV13                             
+164DY  L SN+2.066  3                   0.00101 EV22                             
+164DY  L SN+2.251  3                   0.00017 EV8                              
+164DY  L SN+2.2851 6                   0.00065 EV13                             
+164DY  L SN+2.3193 6                    0.039 EV 6                              
+164DY  L SN+2.353  3                   0.00016 EV12                             
+164DY  L SN+2.3958 7                   0.0086 EV 12                             
+164DY  L SN+2.5366 7                   0.013 EV  2                              
+164DY  L SN+2.723  4                   0.00052 EV17                             
+164DY  L SN+2.804  4                   0.00030 EV11                             
+164DY  L SN+2.8719 9                   0.047 EV  8                              
+164DY  L SN+2.9687 9                   0.059 EV  7                              
+164DY  L SN+3.0482 9                   0.00031 EV14                             
+164DY  L SN+3.100  5                   0.00034 EV14                             
+164DY  L SN+3.209  5                   0.00094 EV25                             
+164DY  L SN+3.2816 10                  0.0038 EV 5                              
+164DY  L SN+3.417  6                   0.00080 EV21                             
+164DY  L SN+3.4605 11                  0.00095 EV20                             
+164DY  L SN+3.4806 11                  0.032 EV  5                              
+164DY  L SN+3.5203 12                  0.0012 EV 2                              
+164DY  L SN+3.621  6                   0.00028 EV17                             
+164DY  L SN+3.7344 13                  0.012 EV  2                              
+164DY  L SN+3.912  7                   0.00054 EV32                             
+164DY  L SN+4.096  7                   0.0009 EV 6                              
+164DY  L SN+4.1352 15                  0.0076 EV 12                             
+164DY  L SN+4.2315 15                  0.034 EV  5                              
+164DY  L SN+4.349  8                   0.0008 EV 5                              
+164DY  L SN+4.389  8                   0.0004 EV 4                              
+164DY  L SN+4.4458 16                  0.075 EV  10                             
+164DY  L SN+4.758  4                   0.0020 EV 9                              
+164DY  L SN+4.7801 18                  0.022 EV  4                              
+164DY  L SN+4.8101 19                  0.156 EV  23                             
+164DY  L SN+4.9160 19                  0.0012 EV 4                              
+164DY  L SN+4.9549 19                  0.0024 EV 7                              
+164DY  L SN+5.1699 20                  0.029 EV  6                              
+164DY  L SN+5.2119 21                  0.18 EV   3                              
+164DY  L SN+5.5921 23                  0.021 EV  4                              
+164DY  L SN+5.7025 24                  0.0032 EV 9                              
+164DY  L SN+5.923  5                   0.136 EV  26                             
+164DY  L SN+6.097  3                   0.023 EV  5                              
+164DY  L SN+6.110  3                   0.027 EV  5                              
+164DY  L SN+6.281  3                   0.087 EV  13                             
+164DY  L SN+6.445  3                   0.029 EV  4                              
+164DY  L SN+6.621  3                   0.047 EV  7                              
+164DY  L SN+6.854  3                   0.014 EV  2                              
+164DY  L SN+6.996  3                   0.012 EV  2                              
+164DY  L SN+7.432  4                   0.045 EV  7                              
+164DY  L SN+7.695  4                   0.087 EV  14                             
+164DY  L SN+7.959  4                   0.010 EV  2                              
+164DY  L SN+8.091  4                   0.034 EV  6                              
+164DY  L SN+8.252  4                   0.048 EV  8                              
+164DY  L SN+8.369  4                   0.0040 EV 16                             
+164DY  L SN+8.763  5                   0.0081 EV 19                             
+164DY  L SN+9.358  5                   0.011 EV  3                              
+164DY  L SN+9.400  5                   0.015 EV  3                              
+164DY  L SN+9.702  5                   0.024 EV  4                              
+164DY  L SN+10.974 6                   0.066 EV  10                             
+164DY  L SN+11.530 7                   0.063 EV  9                              
+164DY  L SN+11.753 7                   0.030 EV  5                              
+164DY  L SN+11.890 7                   0.019 EV  4                              
+164DY  L SN+12.411 8                   0.084 EV  14                             
+164DY  L SN+12.894 8                   0.017 EV  4                              
+164DY  L SN+12.942 8                   0.053 EV  11                             
+164DY  L SN+13.060 8                   0.26 EV   4                              
+164DY  L SN+13.280 9                   0.034 EV  7                              
+164DY  L SN+13.466 9                   0.023 EV  4                              
+164DY  L SN+13.762 9                   0.022 EV  4                              
+164DY  L SN+14.076 9                   0.014 EV  4                              
+164DY  L SN+14.141 9                   0.066 EV  13                             
+164DY  L SN+14.298 9                   0.022 EV  5                              
+164DY  L SN+14.690 10                  0.069 EV  13                             
+164DY  L SN+14.882 10                  0.034 EV  7                              
+164DY  L SN+15.335 11                  0.035 EV  7                              
+164DY  L SN+15.455 11                  0.051 EV  10                             
+164DY  L SN+15.550 11                  0.034 EV  7                              
+164DY  L SN+15.846 11                  0.017 EV  5                              
+164DY  L SN+16.179 11                  0.045 EV  9                              
+164DY  L SN+17.194 13                  0.028 EV  7                              
+164DY  L SN+17.744 13                  0.014 EV  5                              
+164DY  L SN+17.900 13                  0.17 EV   3                              
+164DY  L SN+18.212 14                  0.041 EV  8                              
+164DY  L SN+18.307 14                  0.033 EV  10                             
+164DY  L SN+18.368 14                  0.096 EV  22                             
+164DY  L SN+18.637 14                  0.045 EV  13                             
+164DY  L SN+18.685 14                  0.080 EV  22                             
+164DY  L SN+19.127 15                  0.046 EV  9                              
+164DY  L SN+19.295 15                  0.048 EV  10                             
+164DY  L SN+19.728 15                  0.030 EV  9                              
+164DY  L SN+19.804 15                  0.067 EV  20                             
+164DY  L SN+20.317 16                  0.046 EV  13                             
+164DY  L SN+20.573 16                  0.044 EV  13                             
+164DY  L SN+20.917 17                  0.063 EV  21                             
+164DY  L SN+21.151 17                  0.065 EV  21                             
                                                                                 
 164DY    163DY(D,P)                    1964SH06                  NDS01    200107
 164DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
@@ -3866,6 +3975,8 @@
                                                                                 
 164HO    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164HO  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164HO  Q 960.8     156674.8  155889.9  15429.9   19    2012WA38                 
+164HO CQ Note: Current evaluation has used the following Q record               
 164HO  Q  962.8    23 6673.8 22 5888.9 22 431.6  23    1995AU04                 
 164HO  XA165HO(D,T)                                                             
 164HO  XB165HO(G,N)                                                             
@@ -4222,6 +4333,8 @@
                                                                                 
 164ER    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164ER  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164ER  Q -4038     258846    5 6853.25 131304.92 17    2012WA38                 
+164ER CQ Note: Current evaluation has used the following Q record               
 164ER  Q -3963     19 8847   5 6854.2  251304.1  25    1995AU04                 
 164ER  XA164TM EC DECAY (2.0 M)                                                 
 164ER  XB164TM EC DECAY (5.1 M)                                                 
@@ -7734,6 +7847,8 @@
                                                                                 
 164TM    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164TM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164TM  Q -8.9E2    3 7.25E3  3 4026    252.05E3  3     2012WA38                 
+164TM CQ Note: Current evaluation has used the following Q record               
 164TM  Q -8.0E2    107323    19 4102   19 1977   24    1995AU04                 
 164TM CQ Q-$from mass excess (164TM)=-61990 19 (1995AU04) and                   
 164TM2CQ mass excess (164YB)=-61190 100 (2000RA23). But the level scheme        
@@ -9686,6 +9801,8 @@
                                                                                 
 164YB    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164YB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164YB  Q -6.38E3   4 9790    225579    172.62E3  3     2012WA38                 
+164YB CQ Note: Current evaluation has used the following Q record               
 164YB  Q -6.46E3   149697    SY5545    SY2643    SY    1995AU04                 
 164YB CQ Q-$from mass excess (164YB)=-61190 100 (2000RA23) and                  
 164YB2CQ mass excess (164LU)=-54730 100 (2000RA23). 1995AU04 give -6237 72      
@@ -11125,6 +11242,8 @@
 164LU    ADOPTED LEVELS, GAMMAS                                  01NDS    200710
 164LU  H TYP=FUL$AUT=BALRAJ SINGH$CUT=30-SEP-2007$CIT=ENSDF$                    
 164LU D  In June 5, 2002 update, quadrupole moment from 2002Sc11 added.         
+164LU  Q -2.82E3   4 7.92E3  4 2.63E3  4 3.23E3  5     2012WA38                 
+164LU CQ Note: Current evaluation has used the following Q record               
 164LU  Q -2820     30 7920   40 2630   30 3240   40    2003AU03                 
 164LU  XA164HF EC DECAY (111 S)                                                 
 164LU  XF121SB(48CA,5NG)                                                        
@@ -13711,6 +13830,8 @@
                                                                                 
 164HF    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164HF  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164HF  Q -8.54E3   4 1.063E4 3 4.32E3  4 3922    23    2012WA38                 
+164HF CQ Note: Current evaluation has used the following Q record               
 164HF  Q -8561     SY10525   SY4291    SY3967    SY    1995AU04                 
 164HF CQ Q-$from mass excess (164HF)=-51810 100 (2000RA23) and                  
 164HF2CQ mass excess (164TA)=-43249 401 (syst,1995AU04); |D(Q-)=413             
@@ -14551,6 +14672,8 @@
 164TA    ADOPTED LEVELS, GAMMAS                                  ENSDF    200809
 164TA  H TYP=FUL$AUT=BALRAJ SINGH$CUT=31-AUG-2008$CIT=ENSDF$                    
 164TA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164TA  Q -5.05E3   3 8.82E3  5 1.31E3  4 4.56E3  7     2012WA38                 
+164TA CQ Note: Current evaluation has used the following Q record               
 164TA  Q -5050     30 8810   50 1290   40 4560   60    2003AU03                 
 164TA cQ           Q(|ep)=4220 {I40} (2003Au03)                                 
 164TA c  Assignments: {+127}I({+40}Ca,3n) (1983Sc18), {+151}Eu({+20}Ne,7n)      
@@ -14875,6 +14998,8 @@
                                                                                 
 164W     ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164W   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164W   Q -1.070E4  8 1.139E4 6 2.98E3  4 5278.5  20    2012WA38                 
+164W  CQ Note: Current evaluation has used the following Q record               
 164W   Q -10559    SY11377   SY 2952   785278.8  21    1995AU04                 
 164W  CQ           |D(Q-)=312, |D(SN)=308 (1995AU04)                            
 164W  CQ           Q(ECP)=3821 317 (syst,1995AU04)                              
@@ -15032,6 +15157,8 @@
                                                                                 
 164RE    ADOPTED LEVELS                                          NDS01    200107
 164RE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164RE  Q -7.05E3   149.59E3  8 -1.0E2  9 5926    5     2012WA38                 
+164RE CQ Note: Current evaluation has used the following Q record               
 164RE  Q -7.09E3   21  9606  SY 35     SY5923    50    1995AU04                 
 164RE CQ           |D(SN)=331, |D(SP)=436 (1995AU04)                            
 164RE CQ           Q(ECP)=7617 318 (syst,1995AU04)                              
@@ -15080,6 +15207,8 @@
                                                                                 
 164OS    ADOPTED LEVELS, GAMMAS                                  NDS01    200107
 164OS  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 243 (2001)$CUT=15-May-2001$       
+164OS  Q -1.29E4   SY1.22E4  SY1.75E3  166479    6     2012WA38                 
+164OS CQ Note: Current evaluation has used the following Q record               
 164OS  Q -12080    CA11910   SY 1738   SY6479    7     1995AU04                 
 164OS CQ Q-$ FROM 1997MO25                                                      
 164OS CQ           |D(SN)=699, |D(SP)=375 (1995AU04).                           
@@ -15226,6 +15355,8 @@
 164IR d  2006De07: Systematics of proton emission                               
 164IR d  2006Ji02, 2005Ba04, 2005Ba97: Calculated proton decay half-life        
 164IR d  2002So02: Compilation and evaluation of proton decay data              
+164IR  Q                       -1.56E3 SY6.97E3  SY    2012WA38                 
+164IR CQ Note: Current evaluation has used the following Q record               
 164IR  Q              10110  CA -1544  SY  6970  SY    2003AU03,1997MO25        
 164IR CQ $ |D(SP)=110, |D(QA)=100 (2003AU03)                                    
 164IR CQ $ SN FROM 1997MO25, QA FROM 2003AU03, SP FROM                          
