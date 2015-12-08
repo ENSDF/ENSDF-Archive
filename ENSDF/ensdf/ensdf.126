@@ -253,25 +253,26 @@
 126    R 2002HA20 JOUR PRVCA 65 044329                                          
 126    R 2002KO02 JOUR ARISE 56 543                                             
                                                                                 
-126RH    COMMENTS                                                ENSDF    201008
-126RH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
+126RH    COMMENTS                                                ENSDF    201507
+126RH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=20-JUL-2015$                    
 126RH C  TITL$NUCLEAR DATA SHEETS FOR 126RH                                     
 126RH c  AUTH$BALRAJ SINGH                                                      
 126RH c  INST$Department of Physics and Astronomy,                              
 126RH#c       McMaster University, Hamilton, Ontario,                           
 126RH#c       Canada, L8S 4M1                                                   
-126RH c  ABST$Information about identification of the {+126}Rh nuclide is       
-126RH2c  presented.                                                             
-126RH c  CUT$Literature available up to August 15, 2010 has been consulted.     
+126RH c  ABST$Information about the identification and half-life of the         
+126RH2c  {+126}Rh nuclide from 2010Oh02 and 2015Lo04 is presented.              
+126RH c  CUT$Literature available up to July 20, 2015 has been consulted.       
 126RH C  CIT$ENSDF                                                              
 126RH c  FUND$                                                                  
                                                                                 
-126RH    ADOPTED LEVELS                                          ENSDF    201008
-126RH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
-126RH  Q 1.43E4    SY3.6E3   SY                        2012WA38                 
-126RH CQ Note: Current evaluation has used the following Q record               
-126RH  Q  13820    CA 4470   CA 15210  CA -13890 CA    1997MO25                 
-126RH cQ $ S(2n)=9980,  S(2p)=33850 (1997Mo25,calculated)                       
+126RH    ADOPTED LEVELS                                          ENSDF    201507
+126RH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=20-JUL-2015$                    
+126RH  Q 14250     SY 3630   SY 15210  CA -13890 CA    2012WA38,1997MO25        
+126RH CQ $Q-, SN from 2012Wa38; SP and QA from 1997Mo25                         
+126RH cQ $Estimated uncertainties (2012Wa38): 710 for Q(|b{+-}) and S(n)        
+126RH cQ $S(2n)=8740 {I640}, Q(|b{+-}n)=8390 {I640} (syst,2012Wa38).            
+126RH2cQ S(2p)=33850 (1997Mo25,theory)                                          
 126RH c  2010Oh02: {+126}Rh nuclide identified in Be({+238}U,F) and             
 126RH2c  Pb({+238}U,F) reactions with a {+238}U{+86+} beam energy of            
 126RH3c  345 MeV/nucleon produced by the cascade operation of the RBIF          
@@ -280,41 +281,57 @@
 126RH6c  made on the basis of magnetic rigidity, time-of-flight and energy loss 
 126RH7c  of the fragments using BigRIPS fragment separator. Experiments         
 126RH8c  performed at RIKEN facility.                                           
-126RH c  Based on A/Q spectrum and Z versus A/Q plot, 1 count was assigned      
-126RH2c  to {+126}Rh isotope. (Q=charge state)                                  
+126RH9c  Based on A/Q spectrum and Z versus A/Q plot, one count was assigned    
+126RHAc  to {+126}Rh isotope (Q=charge state)                                   
+126RH c  2015Lo04: {+126}Rh nuclide produced at RIBF-RIKEN facility in          
+126RH2c  {+9}Be({+238}U,F) reaction at E=345 MeV/nucleon with an average        
+126RH3c  intensity of 6|*10{+10} ions/s. Identification of {+126}Rh was made by 
+126RH4c  determining atomic Z and mass-to-charge ratio A/Q, where Q=charge state
+126RH5c  of the ions. The selectivity of ions was based on magnetic rigidity,   
+126RH6c  time-of-flight and energy loss. The separated nuclei were implanted at 
+126RH7c  a rate of 50 ions/s in a stack of eight double-sided silicon-strip     
+126RH8c  detector (WAS3ABi), surrounded by EURICA array of 84 HPGe detectors.   
+126RH9c  Correlations were recorded between the implanted ions and |b rays. The 
+126RHAc  half-life of {+126}Rh isotope was measured from the correlated ion-|b  
+126RHBc  decay curves and maximum likelihood analysis technique as described in 
+126RHCc  2014Xu07. Comparison of measured half-lives with FRDM+QRPA, KTUY+GT2   
+126RHEc  and DF3+CQRPA theoretical calculations                                 
+126RH c  2013Fa08: theoretical calculations of T{-1/2} and %|b{+-}n             
 126RH d  1997Bo24: calculated |b{+-}-decay yield ratios                         
-126RH  L 0                              395 NS   GT                             
-126RH2 L %B-=? $ %B-N=? $ %B-2N=?                                               
-126RH cL $ Measured |s=0.7 pb (2010Oh02), systematic uncertainty|?40%           
-126RH cL T$ lower limit from time-of-flight in 2010Oh02, as communicated to     
-126RH2cL the evaluator by T. Kubo in an e-mail reply of July 14, 2010. Actual   
-126RH3cL half-life is expected to be much longer as suggested by the calculated 
-126RH3cL value of 37 ms (1997Mo25)                                              
-126RH cL $Probability of misidentification of {+126}Rh isotope=0.46% (2010Oh02) 
-126RH cL $Calculated %|b{+-}n=26.8, %|b{+-}2n=0.24 (1997Mo25)                   
+126RH  L 0                                19 MS  3                              
+126RH2 L %B-=100 $ %B-N=? $ %B-2N=?                                             
+126RH cL $Theoretical T{-1/2}=26.0 ms, %|b{+-}n=23.0, %|b{+-}2n=0.43 (2003Mo09) 
+126RH cL $Measured |s=0.7 pb (2010Oh02), systematic uncertainty|?40%.           
+126RH2cL Probability of misidentification of {+126}Rh isotope=0.46% (2010Oh02)  
+126RH cL E$measured half-life is assumed to correspond to the ground state of   
+126RH2cL {+126}Rh                                                               
+126RH cL T$measured by 2015Lo04 from (implanted ions)|b correlated curves in    
+126RH2cL time and position using maximum likelihood method. See 2015Lo04 for    
+126RH3cL comparison of their experimental value with theoretical values         
                                                                                 
-126PD    COMMENTS                                                ENSDF    201310
-126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-OCT-2013$                    
-126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-JUL-2010$                    
+126PD    COMMENTS                                                ENSDF    201507
+126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2015$                    
 126PD C  TITL$NUCLEAR DATA SHEETS FOR 126PD                                     
 126PD c  AUTH$BALRAJ SINGH                                                      
 126PD c  INST$Department of Physics and Astronomy,                              
 126PD#c       McMaster University, Hamilton, Ontario,                           
 126PD#c       Canada, L8S 4M1                                                   
 126PD c  ABST$Information about identification of the {+126}Pd nuclide from     
-126PD2c  2008Oh06, and excited-state data from 2013Wa24 are presented.          
-126PD c  CUT$Literature available up to Oct 15, 2013 has been consulted.        
+126PD2c  2008Oh06, ground-state half-life from 2015Lo04, isomers and            
+126PD3c  excited-state data with gamma rays from 2014Wa26, 2013Wa24 and         
+126PD4c  2013Wa28 are presented.                                                
+126PD c  CUT$Literature available up to July 31, 2015 has been consulted.       
 126PD C  CIT$ENSDF                                                              
-126PD c  FUND$ Work supported partially by Office of Science, DOE of U.S.A.     
+126PD c  FUND$Work supported partially by Office of Science, DOE of U.S.A.      
                                                                                 
-126PD    ADOPTED LEVELS, GAMMAS                                  ENSDF    201310
+126PD    ADOPTED LEVELS, GAMMAS                                  ENSDF    201507
+126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2015$                    
 126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-OCT-2013$                    
-126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-JUL-2010$                    
 126PD  Q  8770     SY 5860   SY 17100  SY -12030 SY    2012WA38                 
-126PD cQ $ Estimated uncertainties (2012Wa38): |DQ{+-}=540, |DS(n)=640,         
-126PD2cQ |DS(p)=710, |DQ(|a)=710                                                
-126PD cQ $ S(2n)=9600 590, S(2p)=32170 780, Q(|b{+-}n)=4140 780 (all from       
-126PD2cQ syst, 2012Wa38)                                                        
+126PD cQ $Estimated uncertainties (2012Wa38): |DQ{+-}=540, |DS(n)=640,          
+126PD2cQ |DS(p)=|DQ(|a)=710                                                     
+126PD cQ $S(2n)=9600 {I590}, S(2p)=32170 {I780}, Q(|b{+-}n)=4140 {I780}         
+126PD2cQ (syst, 2012Wa38)                                                       
 126PD c  2008Oh06: {+126}Pd nuclide identified in {+9}Be({+238}U,X) reaction    
 126PD2c  with a {+238}U{+86+} beam energy of 345 MeV/nucleon                    
 126PD3c  produced by the cascade operation of the RBIF accelerator complex      
@@ -322,58 +339,166 @@
 126PD5c  and SRC. Identification of {+126}Pd nuclei was made on the basis of    
 126PD6c  magnetic rigidity, time-of-flight and energy loss of the fragments     
 126PD7c  using BigRIPS fragment separator. Experiments performed at RIKEN       
-126PD8c  facility.                                                              
-126PD9c  Based on A/Q spectrum and Z versus A/Q plot, 3 counts were assigned to 
-126PDAc  {+126}Pd isotope. (Q=charge state)                                     
+126PD8c  facility. Based on A/Q spectrum and Z versus A/Q plot, three counts    
+126PDAc  were assigned to the {+126}Pd isotope. (Q=charge state)                
 126PD d  2008OhZZ is superseded by 2008Oh06                                     
-126PD c  Theoretical calculations:                                              
+126PD c  2015Lo04: {+126}Pd nuclide produced at RIBF-RIKEN facility in          
+126PD2c  {+9}Be({+238}U,F) reaction at E=345 MeV/nucleon with an average        
+126PD3c  intensity of 6|*10{+10} ions/s. Identification of {+126}Pd was made by 
+126PD4c  determining atomic Z and mass-to-charge ratio A/Q, where Q=charge state
+126PD5c  of the ions. The selectivity of ions was based on magnetic rigidity,   
+126PD6c  time-of-flight and energy loss. The separated nuclei were implanted at 
+126PD7c  a rate of 50 ions/s in a stack of eight double-sided silicon-strip     
+126PD8c  detector (WAS3ABi), surrounded by EURICA array of 84 HPGe detectors.   
+126PD9c  Correlations were recorded between the implanted ions and |b rays. The 
+126PDAc  half-life of {+126}Pd isotope was measured from the correlated ion-|b  
+126PDBc  decay curves and maximum likelihood analysis technique as described in 
+126PDCc  2014Xu07. Comparison of measured half-lives with FRDM+QRPA, KTUY+GT2   
+126PDEc  and DF3+CQRPA theoretical calculations                                 
+126PD c  Structure calculations:                                                
+126PD c  2014Wa21: calculated levels, J, |p, B(E2)                              
 126PD c  2010No01: IBM model, calculated potential energy surface               
 126PD2c  (PES)contours, low-spin positive-parity levels, B(E2) ratios           
-126PD c  1997Bo24: calculated |b-decay yield ratios                             
-126PD c  1996Kl08:IBM-II model, calculated low-spin positive-parity levels      
+126PD c  1996Kl08: IBM-II model, calculated low-spin positive-parity levels     
 126PD2c  up to 2.5 MeV, B(E2) from first 2+ level                               
 126PD c  1985Sc07: IBM model, calculated mixed symmetry, odd spin states,       
 126PD2c  F-spin factor and matrix elements for 1+ to 0+ and 3+ to 0+            
 126PD3c  transitions                                                            
-126PD cL E$ From E|g data, assuming 0.5 keV uncertainty for each |g ray         
-126PD cL J$ As proposed by 2013Wa24, based on systematics of even-even          
+126PD c  The |b-decay properties (theory):                                      
+126PD c  2013Fa08: calculated Q value, T{-1/2}, %|b{+-}n                        
+126PD d  1997Bo24: calculated |b-decay yield ratios                             
+126PD cL E$From least-squares fit to E|g data, assuming 0.5 keV uncertainty     
+126PD2cL for each |g ray                                                        
+126PD cL J$As proposed by 2013Wa24, based on systematics of even-even           
 126PD2cL and neighboring nuclides                                               
-126PD  XA9BE(238U,FG)                                                           
+126PD  XA126PD IT DECAY (23.9 MS)                                               
+126PD  XB9BE(133SN,XG)                                                          
+126PD  XC9BE(238U,FG)                                                           
 126PD PN                                                                     6  
-126PD  L 0              0+              230 NS   GT                             
+126PD  L 0              0+              48.6 MS  12                             
 126PD2 L %B-=? $ %B-N=?                                                         
-126PDX L XREF=A                                                                 
-126PD cL $ Measured |s=0.7 nb (2008Oh06)                                        
-126PD cL T$ lower limit from time-of-flight in 2008Oh06. Actual half-life       
-126PD2cL is expected to be much larger as suggested by the calculated value of  
-126PD3cL 0.25 s (1997Mo25)                                                      
-126PD cL $Theoretical %|b{+-}n=0.35 (1997Mo25)                                  
+126PDX L XREF=ABC                                                               
+126PD cL $Theoretical T{-1/2}=222 ms, %|b{+-}n=4.0 (2003Mo09)                   
+126PD cL $Measured |s=0.7 nb (2008Oh06)                                         
+126PD cL T$measured by 2014Wa26 from weighted average of values in ms obtained  
+126PD2cL from decay curves of several |g rays in {+126}Ag from the decay of     
+126PD3cL {+126}Pd: 54 ms {I3} for 254.3|g, 56 ms {I4} for 263.2|g,              
+126PD4cL 48 ms {I2} for 287.0|g, 48 ms {I3} for 365.0|g, 46 ms {I5} for 583.5|g,
+126PD5cL 46 ms {I3} for 661.9|g, 48 ms {I2} for 842.6|g, 46 ms {I4} for 914.7|g,
+126PD6cL 52 ms {I4} for 1133.2|g, and 41 ms {I3} for 1502.0|g. From these values
+126PD7cL the evaluator obtains weighted average of 48.2 ms with 0.9 ms internal 
+126PD8cL uncertainty and 1.2 ms external uncertainty, thus 1.2 ms uncertainty   
+126PD9cL is assigned instead of the quoted 0.8 ms in 2014Wa26 and 2015Lo04;     
+126PDAcL in the latter paper same value of 48.6 ms {I8} is given as in 2014Wa26 
+126PDBcL See 2015Lo04 for comparison of their experimental value with           
+126PDCcL theoretical values.                                                    
 126PD  L  693.3    5    (2+)                                                    
-126PDX L XREF=A                                                                 
+126PDX L XREF=ABC                                                               
 126PD  G  693.3       100                                                       
 126PD  L  1481.0   7    (4+)                                                    
-126PDX L XREF=A                                                                 
+126PDX L XREF=AC                                                                
 126PD  G  787.7        100                                                      
 126PD  L  2023.5   7    (5-)            0.33 US  4                           M1 
 126PD2 L %IT=100                                                                
-126PDX L XREF=A                                                                 
-126PD cL T$from (86|g)|g(t) (2013Wa24)                                          
+126PDX L XREF=AC                                                                
+126PD cL T$from time difference between the 86-keV transition and the |g        
+126PD2cL rays below the 2023 keV level (2013Wa24)                               
 126PD  G  542.4        100   6  [E1]                                            
 126PDB G BE1W=2.9E-9 5                                                          
 126PD  G 1330.2        77    6  [E3]                                            
 126PDB G BE3W=0.23 4                                                            
 126PD  L 2109.7    9    (7-)            0.44 US  3                           M2 
 126PD2 L %IT=100                                                                
-126PDX L XREF=A                                                                 
+126PDX L XREF=AC                                                                
 126PD cL T$from 86|g(t) relative to the beam implantation (2013Wa24)            
 126PD  G  86.2         100      [E2]                     2.37 6                 
 126PDB G BE2W=2.14 17                                                           
+126PD  L 2406.4    10   (10+)           23.0 MS  9                           M3 
+126PD2 L %IT=28 8 (2014Wa26) $ %B-=72 8                                         
+126PDX L XREF=A                                                                 
+126PD cL T$measured by 2014Wa26; from weighted average of values in ms obtained 
+126PD2cL from decay curves of several |g rays in {+126}Pd and {+126}Ag from the 
+126PD3cL decay of the 23.0-ms isomer in {+126}Pd: 1. |g rays in {+126}Pd:       
+126PD4cL 20 ms {I3} for 296.7|g, 20 ms {I3} for 542.4|g, 21 ms {I2} for 693.3|g,
+126PD5cL 18 ms {I4} for 787.7|g, 23 ms {I5} for 1330.2|g. 2. |g rays in         
+126PD6cL {+126}Ag: 25 ms {I2} for 193.7|g, 27 ms {I2} for 203.7|g,              
+126PD7cL 27 ms {I10} for 227.9|g, 17 ms {I4} for 359.5|g,                       
+126PD8cL 26 ms {I3} for 598.1|g, and 23 ms {I2} for 741.8|g. From these values  
+126PD9cL the evaluator obtains weighted average of 23.0 ms with 0.8 ms internal 
+126PDAcL uncertainty and 0.9 ms external uncertainty, thus 0.9 ms uncertainty   
+126PDBcL is assigned instead of the quoted 0.8 ms in 2014Wa26                   
+126PD  G 296.7         100      [E3]                   0.1197                   
                                                                                 
-126PD    9BE(238U,FG)                  2013WA24                  ENSDF    201310
+126PD    126PD IT DECAY (23.9 MS)      2014WA26                  ENSDF    201507
+126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2015$                    
+126PD c  2014Wa26: a high-spin isomer in {+126}Pd produced in {+9}Be({+238}U,F) 
+126PD2c  reaction at 345 MeV/nucleon at RIBF-RIKEN facility. Residual nuclei of 
+126PD3c  interest were separated and identified using BigRIPS and ZeroDegree    
+126PD4c  spectrometer. A total of 53,000 {+126}Pd fragments were implanted in   
+126PD5c  a highly segmented active stopper WAS3ABi consisting of eight double-  
+126PD6c  sided silicon-strip detectors (DSSSDs). These detectors were used for  
+126PD7c  detecting |b particles as well as conversion electrons form highly-    
+126PD8c  converted transitions in {126}Pd. The gamma rays were detected using   
+126PD9c  EURICA array with 12 Cluster-type HPGe detectors with a timing         
+126PDAc  window of 100 |ms relative to the trigger signal from a plastic        
+126PDBc  scintillator placed at the end of the beam line. Measured E|g, I|g,    
+126PDCc  (particle)|g(delayed) coincidence. Deduced levels in {+126}Pd and      
+126PDDc  {+126}Ag, J, |p, half-lives of isomer and ground state of {+126}Pd.    
+126PDEc  2014Wa26 discuss in detail the small energy difference of 297 keV      
+126PDFc  between the (10+) and (7-) isomers as compared to similar levels       
+126PDGc  in heavier N=80 isotones, and the role of configuration mixing         
+126PD cG E(X)$2013Wa24 state that 542 and 788 |g rays seem to appear in         
+126PD2cG |b|g-coin spectrum detected within 100 ms after the implantation of    
+126PD3cG {+126}Rh ions, suggesting that the 2023, (5-) and 2110, (7-) isomers   
+126PD4cG may be populated in |b decay of {+126}Rh                               
+126PD cG RI$Relative to 100 for 842.6|g in {+126}Ag from the decay of {+126}Pd  
+126PD2cG ground state                                                           
+126PD cL E$From least-squares fit to E|g data, assuming 0.5 keV uncertainty     
+126PD2cL for each |g ray                                                        
+126PD  P 2406           (10+)           23.0 MS  9                              
+126PD  N 7.4       AP           0.28   8                                        
+126PD CN NR$From average of 100 for I|g(693.3|g), I|g+ce(296.7|g) and           
+126PD2CN I|g(787.7|g+1330.2|g)                                                  
+126PD CN BR$From 2014Wa26                                                       
+126PD PN                                                                     3  
+126PD  L  0.0            0+             48.6 MS  12                             
+126PD cL T$measured by 2014Wa26; see detailed comment in {+126}Pd               
+126PD2cL Adopted Levels, where explanation is given for the assignment of       
+126PD3cL higher uncertainty of 1.2 ms instead of 0.8 ms given in 2014Wa26       
+126PD4cL and 2015Lo04                                                           
+126PD  L  693.3    5    (2+)                                                    
+126PD  G  693.3        6.6   9                                                  
+126PD  L  1481.0   7    (4+)                                                    
+126PD  G  787.7        3.8   5                                              X   
+126PD  L  2023.5   7    (5-)            0.33 US  4                           M1 
+126PD2 L %IT=100                                                                
+126PD cL T$from 2013Wa24                                                        
+126PD  G  542.4        4.1   6  [E1]                                        X   
+126PD  G 1330.2        3.5   8  [E3]                                            
+126PD  L 2109.7    9    (7-)            0.44 US  3                           M2 
+126PD2 L %IT=100                                                                
+126PD cL T$from 2013Wa24                                                        
+126PD cL $Dominant configuration=|n1h{-11/2}{+-1}~#|n2d{-3/2}{+-1}, with maximum
+126PD2cL alignment (2014Wa26)                                                   
+126PD  G  86.2                  [E2]                    2.37  6                 
+126PD  L 2406.4    10   (10+)           23.0 MS  9                           M3 
+126PD2 L %IT=28 8 (2014Wa26) $ %B-=72 8                                         
+126PD cL T$measured by 2014Wa26; see detailed comment in {+126}Pd               
+126PD2cL Adopted Levels, where explanation is given for the assignment of       
+126PD3cL higher uncertainty of 0.9 ms instead of 0.8 ms given in 2014Wa26       
+126PD cL $Dominant configuration=|n1h{-11/2}{+-2}, with maximum alignment       
+126PD2cL (2014Wa26)                                                             
+126PD  G 296.7         7.5   8  [E3]                   0.1197                   
+126PD cG $The 297-keV |g peak seen in coincidence with conversion electrons     
+126PD2cG for the 86-keV transition, and with other |g rays such as              
+126PD3cG 693|g in {+126}Pd and 598|g in {+126}Ag                                
+                                                                                
+126PD    9BE(238U,FG)                  2013WA24                  ENSDF    201507
+126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2015$                    
 126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-OCT-2013$                    
 126PD c  2013Wa24: E=345 MeV/nucleon {+238}U{+86+} beam incident on {+9}Be      
 126PD2c  target of 3 mm thickness. Identification of fission fragments was done 
-126PD3c  by |DE-TOF-B|r method using BigRIPS and ZeroDegree spectrometers at    
+126PD3c  by |DE-tof-B|r method using BigRIPS and ZeroDegree spectrometers at    
 126PD4c  at RIKEN. Separated fragments were deposited in highly segmented       
 126PD5c  stopper WAS3ABi consisting of an array of eight DSSSDs, each segmented 
 126PD6c  into 60 and 40 strips on horizontal and vertical dimensions. Besides,  
@@ -383,15 +508,16 @@
 126PDAc  |g|g-coin, |b|g-coin, isomer half-lives by delayed coincidence method. 
 126PDBc  Deduced levels, J, |p, isomer half-lives. Discussed shell structure    
 126PDCc  near N=82                                                              
-126PD cG E(X)$ 2013Wa24 state that 542 and 788 |g rays seem to appear in        
+126PD cG E(X)$2013Wa24 state that 542 and 788 |g rays seem to appear in         
 126PD2cG |b|g-coin spectrum detected within 100 ms after the implantation of    
 126PD3cG {+126}Rh ions, suggesting that the 2023, (5-) and 2110, (7-) isomers   
 126PD4cG may be populated in |b decay of {+126}Rh                               
-126PD cL E$ From E|g data, assuming 0.5 keV uncertainty for each |g ray         
+126PD cL E$From least-squares fit to E|g data, assuming 0.5 keV uncertainty     
+126PD2cL for each |g ray                                                        
 126PD cL E(X)$ This isomer may be populated in |b decay of {+126}Rh, as         
 126PD2cL suggested by 2013Wa24 from possible presence of 542 and 788 |g rays in 
 126PD3cL |b|g-coin spectrum                                                     
-126PD cL J$ As proposed by 2013Wa24, based on systematics of even-even          
+126PD cL J$As proposed by 2013Wa24, based on systematics of even-even           
 126PD2cL and neighboring nuclides                                               
 126PD PN                                                                     5  
 126PD  L  0.0            0+                                                     
@@ -401,7 +527,8 @@
 126PD  G  787.7        57    4                                              X   
 126PD  L  2023.5   7    (5-)            0.33 US  4                          XM1 
 126PD2 L %IT=100                                                                
-126PD cL T$from (86|g)|g(t) (2013Wa24)                                          
+126PD cL T$from time difference between the 86-keV transition and the |g        
+126PD2cL rays below the 2023 keV level (2013Wa24)                               
 126PD  G  542.4        52    3  [E1]                                        X   
 126PDB G BE1W=2.9E-9 5                                                          
 126PD  G 1330.2        40    3  [E3]                                            
@@ -412,21 +539,241 @@
 126PD  G  86.2         21    2  [E2]                    2.37  6                 
 126PDB G BE2W=2.14 17                                                           
                                                                                 
-126AG    ADOPTED LEVELS                                          02NDS    200301
+126PD    9BE(133SN,XG)                 2013WA28                  ENSDF    201507
+126PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-JUL-2015$                    
+126PD c  2013Wa28: In-beam |g-ray spectroscopy from {+9}Be+{+133}Sn interaction.
+126PD2c  {+133}Sn beam at 230 MeV were produced as cocktail beam in the         
+126PD3c  fission of 345 MeV {+238}U beam by tungsten target followed by fragment
+126PD4c  separation using BigRIPS separator at RIBF-RIKEN facility. Fragments   
+126PD5c  were separated using |DE-E and tof techniques. The cocktail beam of    
+126PD6c  mainly {+132},{+133}Sn at 230 MeV was incident on a secondary {+9}Be   
+126PD4c  target inducing reactions to produce excitations in                    
+126PD7c  {+120},{+122},{+124},{+126}Pd residues identified through energy loss, 
+126PD8c  tof and magnetic rigidity using ZeroDegree spectrometer. Measured E|g, 
+126PD9c  I|g, (particle)|g-coin using DALI2 array of 186 NaI(Tl) scintillation  
+126PDAc  detectors. Particles were detected by LaBr{-3}(Ce) scintillation       
+126PDBc  detectors                                                              
+126PD  L  0           0+                                                        
+126PD  L  686      17 (2+)                                                      
+126PD cL J$from Adopted Levels                                                  
+126PD  G  686      17                                                           
+                                                                                
+126AG    COMMENTS                                                ENSDF    201508
+126AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
+126AG C  TITL$NUCLEAR DATA SHEETS FOR 126AG                                     
+126AG c  AUTH$BALRAJ SINGH                                                      
+126AG c  INST$Department of Physics and Astronomy                               
+126AG#c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
+126AG c  ABST$Identification of a high-spin ms isomer by 2005Ka45 and 2014Ba18, 
+126AG2c  and a micro-sec isomer by 2012Ka36 and 2013La11 together with first    
+126AG3c  study of {+126}Pd decay to {+126}Ag by 2014Wa26, and a recent half-life
+126AG4c  measurement by 2015Lo04 are presented here, superseding previous data  
+126AG5c  in ENSDF and 2002-NDS (2002Ka66), where information was available for  
+126AG6c  only the ground state of {+126}Ag. In the current update, three new    
+126AG7c  datasets and gamma-ray data have been included based on recent studies.
+126AG c  CUT$All literature available up to August 20, 2015 has been considered.
+126AG c  ACKN$                                                                  
+126AG C  CIT$ENSDF                                                              
+                                                                                
+126AG    ADOPTED LEVELS, GAMMAS                                  ENSDF    201508
+126AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
 126AG  H TYP=FUL$AUT=J. KATAKURA AND K. KITAO$CIT=NDS 97, 765 (2002)$           
 126AG2 H CUT=5-Apr-2002$                                                        
-126AG  Q 1.148E4   SY4.6E3   SY1.38E4  SY-1.10E4 SY    2012WA38                 
-126AG CQ Note: Current evaluation has used the following Q record               
-126AG  Q 11314     SY4383    SY                        1995AU04                 
-126AG CQ           THE UNCERTAINTIES GIVEN BY 1995AU04 FOR Q- AND SN ARE        
-126AG2CQ 404 AND 566 KEV, RESPECTIVELY                                          
-126AG C  Production and assignment: PB(238U,F) (1994Be24); U(P,F) E=1 GEV,      
-126AG2C  ISOLDE, (1995FE12,2000KA48).                                           
-126AG  L  0                            107 MS    12                             
-126AG CL J         (3+) FROM SYSTEMATICS (1997AU04)                             
-126AG CL T$from 1995Fe12.                                                       
-126AG2CL Other: 95 MS (2000Ka48, AND ALSO 1998KAZM AND 1998KRZW).               
+126AG  Q 11480     SY 4620   SY 13850  SY -11030 SY    2012WA38                 
+126AG cQ $Estimated uncertainties (2012Wa38): 200 for Q(|b{+-}), 630 for S(n),  
+126AG2cQ 450 for S(p), 360 for Q(|a)                                            
+126AG cQ $S(2n)=10720 {I320}, S(2p)=30190 {I450}, Q(|b{+-}n)=4500 {I200}        
+126AG2cQ (syst,2012Wa38)                                                        
+126AG c  1994Be24, 1998Do08: {+126}Ag produced and identified in Pb({+238}U,F), 
+126AG2c  E=750 MeV/nucleon reaction using FRS separator and TOF at GSI          
+126AG c  1995Fe12: U(p,F),E=1 GeV, ISOLDE-CERN facility, measured half-life.    
+126AG c  2000Ka48, 2004KaZR, 2005Ka45: study of {+126}Ag decay and levels in    
+126AG2c  {+126}Cd. Isomeric activity suggested in 2005Ka45                      
+126AG d  2008Be36: production of {+126}Ag in {+9}Be({+136}Xe,X),E=1 GeV/nucleon 
+126AG c  2014Ba18 (also 2012Ba62): {+126}Ag produced in {+238}U(p,F) at beam    
+126AG2c  energy of E(p)=50 MeV at HRIBF-ORNL. Measured E|g, I|g, |g|g-coin,     
+126AG3c  half-lives of two activities in {+126}Ag, one of low-spin (|<4) and the
+126AG4c  other of high spin (|>8)                                               
+126AG c  2015Lo04: {+126}Ag nuclide produced at RIBF-RIKEN facility in          
+126AG2c  {+9}Be({+238}U,F) reaction at E=345 MeV/nucleon with an average        
+126AG3c  intensity of 6|*10{+10} ions/s. Measured half-life by ion-|b           
+126AG4c  correlation and maximum likelihood fits to the decay curve             
+126AG d  2003Bo06, 2003Bo48, 1997Bo24: calculated half-life of {+126}Ag decay,  
+126AG2d  |b-decay yield ratios                                                  
+126AG cG E(X)$Ordering of the transitions in the 359.5-227.9-741.8-598.1        
+126AG2cG cascade is not determined                                              
+126AG cL E(X)$Level energy is uncertain due to ambiguous                        
+126AG2cL Ordering of the transitions in the 359.5-227.9-741.8-598.1 cascade     
+126AG  XA126PD B- DECAY (48.6 MS)                                               
+126AG  XB126PD B- DECAY (23.0 MS)                                               
+126AG  XC126AG IT DECAY (27 US)                                                 
+126AG PN                                                                     6  
+126AG  L  0+X         (3+)              52 MS    10                             
 126AG2 L %B-=100$%B-N=?                                                         
+126AGX L XREF=AC                                                                
+126AG cL $Theoretical T{-1/2}=110 ms, %|b{+-}n=4.0 (2003Mo09)                   
+126AG cL J$as proposed in 2013La11 based on systematics of odd-odd Ag isotopes  
+126AG2cL as well as N=79 isotone {+128}In. However, shell-model calculations    
+126AG3cL by 2013La11 suggest 1- ground state and 3+ at 231 keV. 2012Au07 suggest
+126AG4cL 2+ from systematics. Other: J|<4 (2014Ba18) from decay pattern to      
+126AG5cL levels in {+126}Cd                                                     
+126AG cL T$from |g-decay curves (2014Ba18)                                      
+126AG  L  0+Y         (GE 8)            92 MS    9                           M1 
+126AG2 L %B-=100$%B-N=?                                                         
+126AG cL $Theoretical T{-1/2}=110 ms, %|b{+-}n=4.0 (2003Mo09)                   
+126AG cL E$2012Au07 suggest 100 {I100} from systematics                         
+126AG cL J$from 2014Ba18. 2012Au07 propose 8- from systematics                  
+126AG cL T$from |g(t) decay curves (2014Ba18). Other measured T{-1/2} values:   
+126AG2cL 98 ms {I5} (2015Lo04, from ion-|b decay curve), 107 ms {I12} (1995Fe12,
+126AG3cL from neutron decay curve), 95 ms (2000Ka48, probably from |g-decay     
+126AG4cL curves). Only one activity in {+126}Ag is reported by 2015Lo04,        
+126AG5cL 2000Ka48 and 1995Fe12, whose half-life agrees with that of the         
+126AG6cL high-spin isomer in 2014Ba18. Based on the population of low- and      
+126AG7cL high-spin states in {+126}Cd from the decay of {+126}Ag, 2005KaZR first
+126AG8cL suggested the existence of a high-spin isomer in {+126}Ag              
+126AG dL $1998KaZM and 1998KrZW are superseded by 2000Ka48                      
+126AG  L 0+Z                                                                    
+126AGX L XREF=B                                                                 
+126AG cL E$this level may be the same as 0+x, or the ground state of {+126}Ag   
+126AG  L  194+Z                                                                 
+126AGX L XREF=B                                                                 
+126AG  G 193.7         100                                                      
+126AGF G FL=0+Z                                                                 
+126AG  L 254.8+X   5  (1-)             27 US     6                           M2 
+126AG2 L %IT=100                                                                
+126AGX L XREF=A(?)C                                                             
+126AG cL J$based on systematics and observed decay pattern (2013La11). See      
+126AG2cL comment on J|p for g.s. from shell-model calculations where positions  
+126AG3cL of g.s. and 1- get reversed                                            
+126AG cL T$from |g(t) (2013La11). Other: >20 |ms (2012Ka36, |g(t))              
+126AG  G 254.8     5   100      (M2)                   0.1645                   
+126AGF G FL=0+X                                                                 
+126AGB G BM2W=0.037 9                                                           
+126AG  L 792+Z                                                              X  ?
+126AGX L XREF=B                                                                 
+126AG  G 598.1         100                                                  X   
+126AG  L 1534+Z                                                             X  ?
+126AGX L XREF=B                                                                 
+126AG  G 741.8         100                                                  X   
+126AG  L 1762+Z                                                             X  ?
+126AGX L XREF=B                                                                 
+126AG  G 227.9         100                                                  X   
+126AG  L 2121+Z                                                             X  ?
+126AGX L XREF=B                                                                 
+126AG  G 359.5         100                                                  X   
+                                                                                
+126AG    126PD B- DECAY (48.6 MS)      2014WA26                  ENSDF    201508
+126AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
+126AG c  2014Wa26: a high-spin isomer in {+126}Pd produced in {+9}Be({+238}U,F) 
+126AG2c  reaction at 345 MeV/nucleon at RIBF-RIKEN facility. Residual nuclei of 
+126AG3c  interest were separated and identified using BigRIPS and ZeroDegree    
+126AG4c  spectrometer. A total of 53,000 {+126}Pd fragments were implanted in   
+126AG5c  a highly segmented active stopper WAS3ABi consisting of eight double-  
+126AG6c  sided silicon-strip detectors (DSSSDs). These detectors were used for  
+126AG7c  detecting |b particles as well as conversion electrons form highly-    
+126AG8c  converted transitions in {126}Pd. The gamma rays were detected using   
+126AG9c  EURICA array with 12 Cluster-type HPGe detectors with a timing         
+126AGAc  window of 100 |ms relative to the trigger signal from a plastic        
+126AGBc  scintillator placed at the end of the beam line. Measured E|g, I|g,    
+126AGCc  (particle)|g(delayed) coincidence. Deduced levels in {+126}Pd and      
+126AGDc  {+126}Ag, J, |p, half-lives of isomer and ground state of {+126}Pd.    
+126AG cL J$From Adopted Levels                                                  
+126PD  P  0              0+             48.6 MS  12              8770     SY    
+126PD cP T$From {+126}Pd Adopted Levels in ENSDF database                       
+126PD cP QP$8770 {I540} (syst,2012Wa38)                                         
+126AG  N                        1                                               
+126AG CN BR$%B-=100                                                             
+126AG PN                                                                     5  
+126AG  G 263.2         21    3                                                  
+126AG  G 287.0         68    4                                                  
+126AG  G 365.0         30    3                                                  
+126AG  G 583.5         17    3                                                  
+126AG  G 661.9         35    3                                                  
+126AG  G 842.6         100   6                                                  
+126AG  G 914.7         30    3                                                  
+126AG  G 1133.2        30    4                                                  
+126AG  G 1502.0        27    4                                                  
+126AG  L 0+X          (3+)                                                      
+126AG cL E$assumed that the low-spin state of the {+126}Ag is populated in      
+126AG2cL the decay of {+126}Pd g.s.                                             
+126AG  L 254.3+X      (1-)                                                     ?
+126AG  G 254.3         52    4                                                 ?
+126AG cG E$this |g ray is proposed by the evaluator to be the same as 254.8 in  
+126AG2cG 2012Ka36 and 254 in 2013La11, placed from a 254.8+x level              
+                                                                                
+126AG    126PD B- DECAY (23.0 MS)      2014WA26                  ENSDF    201508
+126AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
+126AG c  2014Wa26: a high-spin isomer in {+126}Pd produced in {+9}Be({+238}U,F) 
+126AG2c  reaction at 345 MeV/nucleon at RIBF-RIKEN facility. Residual nuclei of 
+126AG3c  interest were separated and identified using BigRIPS and ZeroDegree    
+126AG4c  spectrometer. A total of 53,000 {+126}Pd fragments were implanted in   
+126AG5c  a highly segmented active stopper WAS3ABi consisting of eight double-  
+126AG6c  sided silicon-strip detectors (DSSSDs). These detectors were used for  
+126AG7c  detecting |b particles as well as conversion electrons form highly-    
+126AG8c  converted transitions in {126}Pd. The gamma rays were detected using   
+126AG9c  EURICA array with 12 Cluster-type HPGe detectors with a timing         
+126AGAc  window of 100 |ms relative to the trigger signal from a plastic        
+126AGBc  scintillator placed at the end of the beam line. Measured E|g, I|g,    
+126AGCc  (particle)|g(delayed) coincidence. Deduced levels in {+126}Pd and      
+126AGDc  {+126}Ag, J, |p, half-lives of isomer and ground state of {+126}Pd.    
+126AG cG E(X)$Ordering of the transitions in the 359.5-227.9-741.8-598.1        
+126AG2cG cascade is not determined                                              
+126AG cL E$Level energies above the 194+x level are uncertain due to ambiguous  
+126AG2cL Ordering of the transitions in the 359.5-227.9-741.8-598.1 cascade     
+126PD  P  2406.4   10  (10+)            23.0 MS  9               8770     SY    
+126PD cP E,J,T$From {+126}Pd Adopted Levels in ENSDF database, values are       
+126PD2cP are essentially from 2014Wa26                                          
+126PD cP QP$8770 {I540} (syst,2012Wa38)                                         
+126AG  N                        0.72   8                                        
+126AG CN BR$%IT=28 8 (2014Wa26)                                                 
+126AG PN                                                                     5  
+126AG  G  203.7        11    2                                                  
+126AG  L  0+Z                                                                   
+126AG cL E$this level may be the same as 0+x, or the ground state of {+126}Ag   
+126AG  L  194+Z                                                                 
+126AG  G 193.7         26    3                                                  
+126AG  L 792+Z                                                                 ?
+126AG  G 598.1         13    2                                              X   
+126AG  L 1534+Z                                                                ?
+126AG  G 741.8         12    2                                              X   
+126AG  L 1762+Z                                                                ?
+126AG  G 227.9         12    2                                              X   
+126AG  L 2121+Z                                                                ?
+126AG  G 359.5          7    2                                              X   
+                                                                                
+126AG    126AG IT DECAY (27 US)        2013LA11,2012KA36         ENSDF    201508
+126AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
+126AG c  2013La11: {+9}Be({+136}Xe,X),({+238}U,F),E=750 MeV/nucleon beams of    
+126AG2c  {+136}Xe from GSI, SIS-18 synchrotron. Targets=1 and 4 g/cm{+2} {+9}Be.
+126AG3c  Detectors: FRS, ionization chambers, multiwire chambers, scintillation 
+126AG4c  detectors, RISING multidetector array comprising 105 HPGe detectors,   
+126AG5c  mounted in 15 composite Cluster detectors without antiCompton shields. 
+126AG6c  Measured TOF, |DE, B|r, E|g, I|g, |g|g-coin, |g(t), isomer half-life.  
+126AG c  2012Ka36: {+9}Be({+238}U,F), E({+238}U)=345 MeV/nucleon beam provided  
+126AG2c  by the RIBF-RIKEN accelerator facility. Fission fragments were         
+126AG3c  separated and analyzed by BigRIPS separator, transported to focal      
+126AG4c  plane of ZeroDegree spectrometer and finally implanted in an aluminum  
+126AG5c  stopper. Particle identification was achieved by |DE-tof-B|r method.   
+126AG6c  Delayed gamma rays were detected by three clover-type HPGe detectors.  
+126AG7c  Measured E|g, I|g, |g|g-coin, |g(t), isomer half-life.                 
+126AG  P 254.8+X   5  (1-)             27 US     6                              
+126AG  N                        1                                               
+126AG cN BR$Assumed 100% IT decay                                               
+126AG  L 0+X          (3+)                                                      
+126AG cL J$as proposed in 2013La11 based on systematics of odd-odd Ag isotopes  
+126AG2cL as well as N=79 isotone {+128}In. However, shell-model calculations    
+126AG3cL by 2013La11 suggest 1- ground state and 3+ at 231 keV.                 
+126AG  L 254.8+X   5  (1-)             27 US     6                           M  
+126AG2 L %IT=100                                                                
+126AG cL $Number of implanted fragments=1.3|*10{+5} (2012Ka36)                  
+126AG cL J$based on systematics and observed decay pattern. However, shell-model
+126AG3cL calculations by 2013La11 suggest 1- ground state and 3+ at 231 keV.    
+126AG cL T$from |g(t) (2013La11). Other: >20 |ms (2012Ka36, |g(t), estimated    
+126AG2cL value because |g-ray events were equally distributed in the 20-|ms     
+126AG3cL range of the time spectrum)                                            
+126AG  G 254.8     5            (M2)                   0.1645                   
+126AG cG E$from 2012Ka36. E|g=254 (2013La11)                                    
+126AGB G BM2W=0.037 9                                                           
                                                                                 
 126CD    ADOPTED LEVELS, GAMMAS                                  02NDS    200301
 126CD  H TYP=FUL$AUT=J. KATAKURA AND K. KITAO$CIT=NDS 97, 765 (2002)$           
