@@ -12891,8 +12891,8 @@
  59CU CL           Gdr~#ias resonance; not a discrete level.                    
  59CU2CL Q=-32.7 MEV 4 (1991MO02).                                              
                                                                                 
- 59ZN    COMMENTS                                                ENSDF    200303
- 59ZN  H TYP=FUL$AUT=CORAL M. BAGLIN$CIT=NDS 95, 215 (2002)$CUT=26-Feb-2003$    
+ 59ZN    COMMENTS                                                ENSDF    201512
+ 59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=ENSDF$CUT=26-Feb-2003$                 
  59ZN C  TITL$NUCLEAR DATA SHEETS FOR 59ZN                                      
  59ZN c  AUTH$CORAL M. BAGLIN                                                   
  59ZN c  INST$Nuclear Science Division                                          
@@ -12915,44 +12915,52 @@
  59ZNxc  the U.S. Department of Energy under contract DE-AC03-76SF00098.        
  59ZN C  CIT$NDS 95, 215 (2002)                                                 
                                                                                 
- 59ZN    ADOPTED LEVELS, GAMMAS                                  ENSDF    200303
+ 59ZN    ADOPTED LEVELS, GAMMAS                                  ENSDF    201512
  59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=ENSDF$CUT=26-Feb-2003$                 
  59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 95, 215 (2002)$CUT=8-Feb-2002$     
- 59ZN  Q -1.324E4  SY1.299E4 5 2836.8  8 -4304.6 10    2012WA38                 
- 59ZN CQ Note: Current evaluation has used the following Q record               
- 59ZN  Q -13.14E3  SY 13.04E3 6 2886   37 -4352  39    1995AU04                 
- 59ZN CQ           Uncertainty in Q- is 170 (1995AU04).                         
- 59ZN CG E,RI      FROM 40CA(24MG,ANG).                                         
- 59ZN CL E         FROM LEAST-SQUARES ADJUSTMENT OF EG, EXCEPT AS NOTED.        
- 59ZN CL J         FROM (24MG,ANG); BASED ON ANALOGY WITH KNOWN STRUCTURE IN    
- 59ZN2CL MIRROR NUCLEUS, 59CU, EXCEPT AS NOTED.                                 
- 59ZN CL E(A),J(A) ENERGY IS CLOSE TO THAT OF A POSSIBLE                        
- 59ZN2CL (|p p{-3/2})~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR NUCLEUS,       
- 59ZN3CL 59CU (2002AN34).  HOWEVER, CONFIGURATION IN                            
- 59ZN4CL MIRROR NUCLEUS IS BELIEVED TO BE STRONGLY MIXED (2002AN20).            
- 59ZN CL E(B),J(B) ENERGY IS CLOSE TO THAT OF A POSSIBLE                        
- 59ZN2CL (|p f{-5/2})~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR NUCLEUS,       
- 59ZN3CL 59CU (2002AN34).  HOWEVER, CONFIGURATION IN                            
- 59ZN4CL MIRROR NUCLEUS IS BELIEVED TO BE STRONGLY MIXED (2002AN20).            
- 59ZN CL E(C),J(C) ENERGY IS VERY CLOSE TO THAT OF A POSSIBLE                   
- 59ZN2CL (|p f{-7/2}){+-1}~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR           
- 59ZN3CL NUCLEUS, 59CU (2002AN34).                                              
- 59ZN CL E(Z)      From (P,PI-).                                                
+ 59ZN c  Changes made Dec 23, 2015 by B. Singh: half-life measurement for the   
+ 59ZN2c  ground state by 2014Ro14 included in comments. The Q values and        
+ 59ZN3c  particle separation energies updated to 2012Wa38 values. New mass      
+ 59ZN4c  measurement references added. There are no other experimental structure
+ 59ZN5c  references since the previous 2003 update in ENSDF                     
+ 59ZN  Q -13240    SY 12990  50 2836.8 7 -4304.6 10    2012WA38                 
+ 59ZN cQ $Estimated uncertainty=170 for Q(|b{+-}) (2012Wa38)                    
+ 59ZN cQ $S(2n)=30810 {I210} (syst), S(2p)=5709.7 {I8}, Q(|ep)=5724.2 {I7}      
+ 59ZN2cQ (2012Wa38)                                                             
+ 59ZN c  Atomic mass measurements: 2010Ka26, 2011Tu09                           
+ 59ZN d  2007Bl09: production yield measured in Ni({+78}Kr,X),E=71.6 MeV/nucleon
+ 59ZN cG E,RI      From {+40}Ca({+24}Mg,|an|g).                                 
+ 59ZN cL E         From least-squares adjustment of E|g, except as noted.       
+ 59ZN cL J         From ({+24}Mg,|an|g); based on analogy with known structure  
+ 59ZN2cL in mirror nucleus, {+59}Cu, except as noted.                           
+ 59ZN cL E(A),J(A) Energy is close to that of a possible                        
+ 59ZN2cL (|p p{-3/2})~#(|n (fp){+2}{-0,2,4}) state in the mirror nucleus,       
+ 59ZN3cL {+59}Cu (2002An34). However, configuration in                          
+ 59ZN4cL mirror nucleus is believed to Be strongly mixed (2002An20).            
+ 59ZN cL E(B),J(B) Energy is close to that of a possible                        
+ 59ZN2cL (|p f{-5/2})~#(|n (fp){+2}{-0,2,4}) state in the mirror nucleus,       
+ 59ZN3cL {+59}Cu (2002An34). However, configuration in                          
+ 59ZN4cL mirror nucleus is believed to Be strongly mixed (2002An20).            
+ 59ZN cL E(C),J(C) Energy is very close to that of a possible                   
+ 59ZN2cL (|p f{-7/2}){+-1}~#(|n (fp){+2}{-0,2,4}) state in the mirror           
+ 59ZN3cL nucleus, {+59}Cu (2002An34).                                           
+ 59ZN cL E(Z)      From (p,|p{+-}).                                             
  59ZN  XA58NI(P,PI-)                                                            
  59ZN  XB40CA(24MG,ANG)                                                         
  59ZN PN                                                                     6  
  59ZN  L 0.0         3/2-              182.0 MS  18                         A   
  59ZN2 L %EC+%B+=100$ %ECP=0.10 3                                               
  59ZNX L XREF=AB                                                                
- 59ZN CL           %ECP is weighted average of 0.09% 2 (1984AR12) and 0.23% 8   
- 59ZN2CL (1981HO19).                                                            
- 59ZN CL MOMM1     predicted value is -0.57 10 (2001BU08), based on linear      
- 59ZN2CL correlation between GS G-FACTORS and superallowed B-decay strengths    
- 59ZN3CL of mirror nuclei.                                                      
- 59ZN CL J         from super-allowed EC decay with LOGFT=3.69 2 to 3/2-        
- 59ZN2CL 59CU(GS).                                                              
- 59ZN CL T         from B(T) with mass-separated source (1984AR12). Others:     
- 59ZN2CL 210 MS 20 (1981HO19), 173 MS 14 (2002LO13,2002BL17).                   
+ 59ZN cL           %|ep is weighted average of 0.09% {I2} (1984Ar12) and 0.23%  
+ 59ZN2cL {I8} (1981Ho19).                                                       
+ 59ZN cL MOMM1     predicted value is -0.57 {I10} (2001Bu08), based on linear   
+ 59ZN2cL correlation between g.s. g-factors and superallowed |b-decay strengths 
+ 59ZN3cL of mirror nuclei.                                                      
+ 59ZN cL J         from super-allowed |e decay with log| {Ift}=3.69 {I2} to 3/2-
+ 59ZN2cL {+59}Cu(g.s.).                                                         
+ 59ZN cL T         from |b(t) with mass-separated source (1984Ar12). Others:    
+ 59ZN2cL 210 ms {I20} (1981Ho19), 173 ms {I14} (2002Lo13,2002Bl17), 213 ms {I34}
+ 59ZN3cL (2014Ro14). Weighted average of all the four values is 182.2 ms {I18}  
  59ZN  L 540       50                                                       Z  ?
  59ZNX L XREF=A                                                                 
  59ZN  L 894.2     10 (5/2-)                                                B   
@@ -12978,29 +12986,29 @@
  59ZNX L XREF=B                                                                 
  59ZN  G 1053       1 100                                                       
                                                                                 
- 59ZN    40CA(24MG,ANG)                2002AN34                  ENSDF    200303
+ 59ZN    40CA(24MG,ANG)                2002AN34                  ENSDF    201512
  59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=ENSDF$CUT=26-Feb-2003$                 
- 59ZN C  E(24MG)=60 MEV, REDUCED TO 55 MEV BY TARGET; 99.98% 40CA TARGET;       
- 59ZN2C  ^GASP ARRAY (40 HPGe DETECTORS, 74 ^BGO ELEMENTS), ^ISIS 4|p           
- 59ZN3C  CHARGED-PARTICLE DETECTOR (40 E-DE SI TELESCOPES), NEUTRON-RING        
- 59ZN4C  ARRAY; MEASURED EG, IG, (CHARGED-PARTICLE)-G COIN, GG COIN.            
- 59ZN CL E         FROM LEAST-SQUARES ADJUSTMENT OF EG.                         
- 59ZN CL J         AUTHORS' VALUES BASED ON ANALOGY WITH KNOWN STRUCTURE IN     
- 59ZN2CL MIRROR NUCLEUS, 59CU, EXCEPT AS NOTED.                                 
- 59ZN CL E(A),J(A) ENERGY IS CLOSE TO THAT OF A POSSIBLE                        
- 59ZN2CL (|p p{-3/2})~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR NUCLEUS,       
- 59ZN3CL 59CU (2002AN34).  HOWEVER, CONFIGURATION IN                            
- 59ZN4CL MIRROR NUCLEUS IS BELIEVED TO BE STRONGLY MIXED (2002AN20).            
- 59ZN CL E(B),J(B) ENERGY IS CLOSE TO THAT OF A POSSIBLE                        
- 59ZN2CL (|p f{-5/2})~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR NUCLEUS,       
- 59ZN3CL 59CU (2002AN34).  HOWEVER, CONFIGURATION IN                            
- 59ZN4CL MIRROR NUCLEUS IS BELIEVED TO BE STRONGLY MIXED (2002AN20).            
- 59ZN CL E(C),J(C) ENERGY IS VERY CLOSE TO THAT OF A POSSIBLE                   
- 59ZN2CL (|p f{-7/2}){+-1}~#(|n (fp){+2}{-0,2,4}) state IN THE MIRROR           
- 59ZN3CL NUCLEUS, 59CU (2002AN34).                                              
+ 59ZN c  E({+24}Mg)={ 60 MeV}, reduced to { 55 MeV} by target; 99.98% {+40}Ca   
+ 59ZN2c  target; GASP array (40 HPGe detectors, 74 BGO elements), ISIS 4|p      
+ 59ZN3c  charged-particle detector (40 E-|DE Si telescopes), neutron-ring       
+ 59ZN4c  array; measured E|g, I|g, (charged-particle)-|g coin, |g|g coin.       
+ 59ZN cL E         From least-squares adjustment of E|g.                        
+ 59ZN cL J         Authors' values based on analogy with known structure in     
+ 59ZN2cL mirror nucleus, {+59}Cu, except as noted.                              
+ 59ZN cL E(A),J(A) Energy is close to that of a possible                        
+ 59ZN2cL (|p p{-3/2})~#(|n (fp){+2}\{-0,2,4}) state in the mirror nucleus,      
+ 59ZN3cL {+59}Cu (2002An34). However, configuration in                          
+ 59ZN4cL mirror nucleus is believed to be strongly mixed (2002An20).            
+ 59ZN cL E(B),J(B) Energy is close to that of a possible                        
+ 59ZN2cL (|p f{-5/2})~#(|n (fp){+2}\{-0,2,4}) state in the mirror nucleus,      
+ 59ZN3cL {+59}Cu (2002An34). However, configuration in                          
+ 59ZN4cL mirror nucleus is believed to be strongly mixed (2002An20).            
+ 59ZN cL E(C),J(C) Energy is very close to that of a possible                   
+ 59ZN2cL (|p f{-7/2}){+-1}~#(|n (fp){+2}\{-0,2,4}) state in the mirror          
+ 59ZN3cL nucleus, {+59}Cu (2002An34).                                           
  59ZN PN                                                                     5  
  59ZN  L  0.0         3/2-                                                  A   
- 59ZN CL J         FROM ADOPTED LEVELS.                                         
+ 59ZN cL J         from adopted levels.                                         
  59ZN  L  894.2    10 (5/2-)                                                B   
  59ZN  G 894        1 100    15                                                 
  59ZN  L  1397.0   20 (7/2-)                                                A  ?
@@ -13016,14 +13024,108 @@
  59ZN  L  3386.2   25 (13/2-)                                               B   
  59ZN  G 1053       1 33     16                                                 
                                                                                 
- 59ZN    58NI(P,PI-)                   1983SH31                  ENSDF    200303
+ 59ZN    58NI(P,PI-)                   1983SH31                  ENSDF    201512
  59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=ENSDF$CUT=26-Feb-2003$                 
  59ZN  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 95, 215 (2002)$CUT=8-Feb-2002$     
- 59ZN C  EP=190.8 MEV (1983SH31).                                               
+ 59ZN c  E(p)={ 190.8 MeV} (1983Sh31).                                          
  59ZN  L 0                                                                      
  59ZN  L 540       50                                                          ?
  59ZN  L 900       50                                                          ?
  59ZN  L 1320      50                                                           
  59ZN  L 1740      60                                                          ?
  59ZN  L 2680      80                                                           
+                                                                                
+ 59GA    COMMENTS                                                ENSDF    201512
+ 59GA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=23-DEC-2015$                    
+ 59GA C  TITL$NUCLEAR DATA SHEETS FOR 59GA                                      
+ 59GA c  AUTH$BALRAJ SINGH                                                      
+ 59GA c  INST$Department of Physics and Astronomy,                              
+ 59GA#c       McMaster University, Hamilton, Ontario,                           
+ 59GA#c       Canada, L8S 4M1                                                   
+ 59GA c  ABST$Information about experimental search for the {+59}Ga             
+ 59GA2c  nuclide from 2005St29 is presented. No events could be                 
+ 59GA3c  assigned to {+59}Ga, implying its unbound nature.                      
+ 59GA c  CUT$Literature available up to Dec 23, 2015 has been consulted.        
+ 59GA C  CIT$ENSDF                                                              
+ 59GA c  FUND$                                                                  
+                                                                                
+ 59GA    ADOPTED LEVELS:NOT OBSERVED                             ENSDF    201512
+ 59GA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=23-DEC-2015$                    
+ 59GA  Q -17660    SY  18550 SY -1040  SY  -4760 SY    2012WA38                 
+ 59GA cQ $Estimated uncertainties (2012Wa38): 340 for Q(|b{+-}), 260 for S(n),  
+ 59GA2cQ 180 for S(p), 230 for Q(|a)                                            
+ 59GA cQ $S(2n)=34470 {I340}, S(2p)=1240 {I170}, Q(|ep)=10410 {I170}            
+ 59GA2cQ (syst,2012Wa38)                                                        
+ 59GA c  2005St29 (also 2005St34): {+59}Ga isotope searched in fragmentation of 
+ 59GA2c  {+78}Kr{+34+} beam in a {+9}Be target at E=140 MeV/nucleon. Reaction   
+ 59GA3c  products selected according to their momentum/charge ratio using the   
+ 59GA4c  A1900 spectrometer of the National Superconducting Cyclotron Laboratory
+ 59GA5c  (NSCL) at MSU. Measured fragments, TOF and energy losses using timing  
+ 59GA6c  scintillator (SCI), a position-sensitive parallel-plate avalanche      
+ 59GA7c  counter (PPAC) and three silicon detectors (PIN). Half-life estimated  
+ 59GA8c  from comparison of upper limit of experimental production yield with   
+ 59GA9c  expected production yield from theoretical calculations                
+ 59GA c  No events could be assigned to {+59}Ga, implying that {+59}Ga is       
+ 59GA2c  most likely unbound towards proton emission.                           
+ 59GA  L  0                             43 NS    LT                            ?
+ 59GA2 L %P=?                                                                   
+ 59GA cL $Proton decay is expected to be the primary mode since                 
+ 59GA2cL S(p)=-1040 {I180} (2012Wa38)                                           
+ 59GA cL J$3/2- proposed from systematic trend (2012Au07); 1/2- neutron orbital 
+ 59GA2cL in theoretical calculations (1997Mo25)                                 
+ 59GA cL T$from experimental search for {+59}Ga combined with expected number of
+ 59GA2cL transmitted nuclei based on abrasion-ablation model cross sections and 
+ 59GA3cL the time of flight of 370 ns for {+59}Ga. Assuming a systematic        
+ 59GA4cL uncertainty of one order of magnitude in calculated cross section,     
+ 59GA5cL estimated T{-1/2}=43 ns +28-12. Theoretical T{-1/2} for |b decay=42 ms 
+ 59GA6cL (1997Mo25)                                                             
+                                                                                
+ 59GE    COMMENTS                                                ENSDF    201512
+ 59GE  H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN$CIT=ENSDF$CUT=23-DEC-2015$       
+ 59GE C  TITL$NUCLEAR DATA SHEETS FOR 59GE                                      
+ 59GE c  AUTH$BALRAJ SINGH                                                      
+ 59GE c  INST$Department of Physics and Astronomy,                              
+ 59GE#c       McMaster University, Hamilton, Ontario,                           
+ 59GE#c       Canada, L8S 4M1                                                   
+ 59GE c  AUTH$JUN CHEN                                                          
+ 59GE c  INST$National Superconducting Cyclotron Laboratory,                    
+ 59GE#c       Michigan State University,                                        
+ 59GE#c       East Lansing, Michigan 48824, USA                                 
+ 59GE c  ABST$Information about the identification of the {+59}Ge               
+ 59GE2c  nuclide from 2015Ci06 is presented.                                    
+ 59GE c  CUT$Literature available up to Dec 23, 2015 has been consulted.        
+ 59GE C  CIT$ENSDF                                                              
+ 59GE c  FUND$                                                                  
+                                                                                
+ 59GE    ADOPTED LEVELS                                          ENSDF    201512
+ 59GE  H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN$CIT=ENSDF$CUT=23-DEC-2015$       
+ 59GE  Q               16670 SY  110   SY  -3810 SY    2012WA38                 
+ 59GE cQ $Estimated uncertainties (2012Wa38): 500 for S(n), 360 for S(p),       
+ 59GE2cQ 760 for Q(|a)                                                          
+ 59GE cQ $S(2n)=36760 (theory,1997Mo25). S(2p)=-1660 {I360}, Q(|ep)=18700 {I300}
+ 59GE2cQ (syst,2012Wa38)                                                        
+ 59GE c  2015Ci06: {+59}Ge isotope produced and identified in {+9}Be({+78}Kr,X),
+ 59GE2c  E({+78}Kr)=150 MeV/nucleon beam from the NSCL facility at MSU on a 200 
+ 59GE3c  mg/cm{+2} beryllium target. Fragments were separated and identified    
+ 59GE4c  using the A1900 spectrometer and stopped in a detector setup consisting
+ 59GE5c  of a silicon detector for measuring energy loss, scintillators for     
+ 59GE6c  time-of-flight and the Warsaw Optical Time Projection Chamber (OTPC)   
+ 59GE7c  for particle spectroscopy of Ge isotopes. Measured energies, TOF, |s.  
+ 59GE8c  A total of four events were assigned to {+59}Ge nuclide                
+ 59GE c  2015Ci06 mention that a detailed paper on the decay spectroscopy       
+ 59GE2c  of {+59}Ge is forthcoming                                              
+ 59GE d  2015Ci06: PRC 92, 014622                                               
+ 59GE  L  0                             360 NS   GT                             
+ 59GE2 L %EC+%B+=? $ %2P=?                                                      
+ 59GE cL $2p decay mode is likely since S(2p)=-1660 {I360} (2012Wa38)           
+ 59GE cL $Measured production |s=17 fb {I+13-9}(stat) {I5}(syst) (2015Ci06).    
+ 59GE2cL This value is about a factor of 100 less than predicted by EPAX3       
+ 59GE3cL parameterization                                                       
+ 59GE cL E$detected activity is assumed to correspond to the g.s. of {+59}Ge    
+ 59GE cL J$7/2- proposed from systematic trend (2012Au07); 7/2- neutron orbital 
+ 59GE2cL in theoretical calculations (1997Mo25)                                 
+ 59GE cL T$estimated from TOF of |?360 ns through the separator system for A1900
+ 59GE2cL system at NSCL-MSU as quoted by 2005St29. Theoretical T{-1/2}=14.8 ms  
+ 59GE3cL for |e+|b{++} decay (1997Mo25), but 2p decay half-life may be much     
+ 59GE4cL shorter                                                                
                                                                                 
