@@ -388,14 +388,31 @@
  61    R 2014SU07 JOUR PRVCA 89 034317                                          
  61    R 2015WI02 JOUR NIMAE 769 65                                             
                                                                                 
- 61SC    ADOPTED LEVELS                                          15NDS    201503
+ 61SC    COMMENTS                                                ENSDF    201911
+ 61SC C  TITL$NUCLEAR DATA SHEETS FOR 61SC                                      
+ 61SC c  AUTH$BALRAJ SINGH                                                      
+ 61SC c  INST$Department of Physics and Astronomy,                              
+ 61SC#c       McMaster University, Hamilton, Ontario,                           
+ 61SC#c       Canada, L8S 4M1                                                   
+ 61SC c  ABST$Information about the identification and production of the {+61}Sc
+ 61SC2c  nuclide is presented with Q values taken from 2017Wa10, superseding    
+ 61SC3c  data in the previous evaluation by 2015Zu01. The half-life of {+61}Sc  
+ 61SC4c  decay is not yet known.                                                
+ 61SC c  CUT$Literature available up to March 25, 2019 has been consulted.      
+ 61SC C  CIT$ENSDF                                                              
+ 61SC c  FUND$                                                                  
+                                                                                
+ 61SC    ADOPTED LEVELS                                          ENSDF    201911
+ 61SC  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61SC  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61SC2 H CUT=25-Jan-2015$                                                       
- 61SC  Q 17280     SY 3090   SY 18780  CA -17560 CA    2012WA38,1997MO25        
- 61SC CQ $Estimated uncertainties (2012Wa38): 1000 for Q-, 1060 for SN          
- 61SC CQ $Q- and SN from 2012Wa38, SP and QA from 1997Mo25                      
- 61SC CQ $Q(B-N)=15190 950, ^S(2n)=4910 1000 (syst,2012Wa38). ^S(2p)=42610      
- 61SC2CQ (theoretical,1997Mo25)                                                 
+ 61SC  Q 17280     SY 3090   SY 18780  CA -17560 CA    2017WA10,1997MO25        
+ 61SC cQ $Estimated uncertainties (2017Wa10): 720 for Q(|b{+-}), 780 for S(n)   
+ 61SC cQ $Q(|b{+-}) and S(n) from 2017Wa10, S(p) and Q(|a) from 1997Mo25        
+ 61SC cQ $Q(|b{+-}n)=15190 {I670}, S(2n)=4910 {I720} (syst,2017Wa10).           
+ 61SC2cQ S(2p)=42610 (theoretical,1997Mo25). Q(|b{+-}2n)=10300 {I630},          
+ 61SC3cQ Q(|b{+-}3n)=7830 {I630} and Q(|b{+-}4n)=2570 {I650}, deduced by        
+ 61SC4cQ evaluator from mass excesses in 2017Wa10.                              
  61SC c  2009Ta24, 2009Ta05: {+61}Sc identified by fragmentation of {+76}Ge beam
  61SC2c  at 132 MeV/nucleon at NSCL facility using A1900 fragment separator     
  61SC3c  combined with S800 analysis beam line to form a two stage separator    
@@ -407,33 +424,63 @@
  61SC9c  different ways using plastic scintillators, Si detectors, and          
  61SCAc  parallel-plate avalanche counters. The simultaneous measurement of |DE 
  61SCBc  signals, the magnetic rigidity, total kinetic energy and the           
- 61SCCc  time-of-flight (tof) provided unambiguous identification of the        
+ 61SCCc  time-of-flight (TOF) provided unambiguous identification of the        
  61SCDc  atomic number, charge state and mass number.                           
  61SC c  1995Ri05: shell model calculations; predicted spin, binding energy,    
  61SC2c  and mass defect                                                        
- 61SC  L 0                               620 NS  GT                             
- 61SC2 L %B-=?$ %B-N=? $ %B-2N=?                                                
- 61SC cL $ Measured cross section=8 fb {I+14-5} for Be target and               
+ 61SC c  Theory references: consult the NSR database (www.nndc.bnl.gov/nsr/)    
+ 61SC2c  for six references for structure calculations.                         
+ 61SC  L 0                                                                      
+ 61SC2 L %B-=100$ %B-N=? $ %B-2N=? $ %B-3N=? $ %B-4N=?                          
+ 61SC cL $|b{+-} is the only possible decay mode, followed by |b-delayed        
+ 61SC2cL neutron emissions, thus 100% |b{+-} decay is assigned by inference,    
+ 61SC3cL although, no radiation from the decay of {+61}Sc has yet been observed.
+ 61SC cL $Theoretical T{-1/2}=5.4 ms, %|b{+-}n=46.1, %|b{+-}2n=1.3,             
+ 61SC2cL %|b{+-}3n=2.3, %|b{+-}4n=0.0 (2003Mo09)                                
+ 61SC cL $Theoretical T{-1/2}=8.1 ms, %|b{+-}n=94.4, %|b{+-}2n=1.4,             
+ 61SC2cL %|b{+-}3n=1.0 (2016Ma12)                                               
+ 61SC cL $Measured cross section=8 fb {I+14-5} for Be target and                
  61SC2cL 74 fb {I+133-56} for W target (data supplied by O. Tarasov in e-mail   
- 61SC3cL reply of Nov 11, 2009, corresponding to figure 2 in 2009Ta05 and figure
- 61SC4cL 8 in 2009Ta24)                                                         
- 61SC CL $Theoretical %B-N=58, %B-2N=1.5 (1997Mo25)                             
- 61SC cL E$fragment observed by 2009Ta05 and 2009Ta24 is assumed to be in the   
+ 61SC3cL reply of Nov 11, 2009, corresponding to Fig. 2 in 2009Ta05 and Fig. 8  
+ 61SC4cL in 2009Ta24)                                                           
+ 61SC cL E$fragments observed by 2009Ta05 and 2009Ta24 are assumed to be in the 
  61SC2cL ground state of {+61}Sc.                                               
- 61SC cL J$7/2 (predicted,1997Mo25,1995Ri05), 7/2- from systematics (2012Au07)  
- 61SC cL T$lower limit estimated from time-of-flight=620-650 ns, given          
- 61SC2cL in e-mail reply of Sept 23, 2009 from O. Tarasov. Actual half-life is  
- 61SC3cL expected to be much longer as suggested by theoretical value of 4.7 ms 
- 61SC4cL (1997Mo25), and systematics value of 2 ms (2012Au07)                   
+ 61SC cL J$7/2 predicted by 1997Mo25 and 1995Ri05, and 7/2- from systematics    
+ 61SC2cL (2017Au03)                                                             
+ 61SC cL T$half-life of the decay of {+61}Sc has not yet been measured.         
+ 61SC2cL T{-1/2}>650 ns from time-of-flight of 620-650 ns, given                
+ 61SC2cL in e-mail reply of Sept 23, 2009 from O. Tarasov.                      
+ 61SC3cL From a general decreasing trend of half-lives with increasing neutron  
+ 61SC4cL number, T{-1/2} for {+61}Sc g.s. is expected to be <10 ms, based on    
+ 61SC5cL measured half-lives of 12 ms for {+58}Sc, 22 ms for {+57}Sc, 26 ms {I6}
+ 61SC6cL for {+56}Sc, and 96 ms for {+55}Sc available in the ENSDF and/or XUNDL 
+ 61SC7cL database (as of March 25, 2019). 2017Au03 give 2 ms from systematic    
+ 61SC8cL trend                                                                  
                                                                                 
- 61TI    ADOPTED LEVELS                                          15NDS    201503
+ 61TI    COMMENTS                                                ENSDF    201911
+ 61TI C  TITL$NUCLEAR DATA SHEETS FOR 61TI                                      
+ 61TI c  AUTH$BALRAJ SINGH                                                      
+ 61TI c  INST$Department of Physics and Astronomy,                              
+ 61TI#c       McMaster University, Hamilton, Ontario,                           
+ 61TI#c       Canada, L8S 4M1                                                   
+ 61TI c  ABST$Gamma-ray and excited state data, with two nanosecond isomers     
+ 61TI2c  have become available from 2019Wi04. These data and updated Q values   
+ 61TI3c  from 2017Wa10 are included in this update, superseding data in the     
+ 61TI4c  previous evaluation by 2015Zu01.                                       
+ 61TI c  CUT$Literature available up to March 25, 2019 has been consulted.      
+ 61TI C  CIT$ENSDF                                                              
+ 61TI c  FUND$                                                                  
+                                                                                
+ 61TI    ADOPTED LEVELS, GAMMAS                                  ENSDF    201911
+ 61TI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61TI  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61TI2 H CUT=25-Jan-2015$                                                       
- 61TI  Q 14160     SY 2090   SY 19590  SY-11900  SY    2012WA38                 
- 61TI CQ $Estimated uncertainties (2012Wa38): 1080 for Q-, 780 for SN, 920 for  
- 61TI2CQ SP, 840 for QA                                                         
- 61TI CQ $ Q(B-N)=8820 640, ^S(2n)=6850 720 (syst,2012Wa38). ^S(2p)=38160       
- 61TI2CQ (1997Mo25,theory)                                                      
+ 61TI  Q 14160     SY 2090   SY 19590  SY-11900  SY    2017WA10                 
+ 61TI cQ $Estimated uncertainties (2017Wa10): 980 for Q(|b{+-}), 500 for S(n),  
+ 61TI2cQ 640 for S(p), 570 for Q(|a)                                            
+ 61TI cQ $Q(|b{+-}n)=8820 {I460}, S(2n)=6980 {I450} (syst,2017Wa10). S(2p)=38160
+ 61TI2cQ (1997Mo25,theory). Q(|b{+-}2n)=5340 {I430} deduced by evaluator from   
+ 61TI3cQ mass excesses in 2017Wa10                                              
  61TI c  {+61}Sc nuclide has been identified but no information about its       
  61TI2c  decay to {+61}Ti is available                                          
  61TI c  1997Be70: {+61}Ti identified in projectile fission of a 750 MeV/nucleon
@@ -449,29 +496,110 @@
  61TI6c  Si(Li) detector and surrounded by four clover type EXOGAM Ge detectors.
  61TI7c  Product identified by mass, atomic number, charge, energy loss and     
  61TI8c  time-of-flight methods. Measured half-life.                            
+ 61TI c  2019Wi04: two nanosecond isomers and gamma rays identified in this     
+ 61TI2c  work from {+9}Be({+238}U,X) reaction at RIBF-RIKEN.                    
  61TI c  A very weak |g ray at 126 {I2} reported by 2002MaZN was seen           
  61TI2c  in coincidence with heavy ions. This may either be an isomeric         
  61TI3c  transition in {+61}Ti or a |g ray in {+61}V emitted by the             
  61TI4c  decay of {+61}Ti. But a 127 {I2} |g has also been reported by          
- 61TI5c  2005Ga01 in the decay of {+61}V to {+61}Cr                             
- 61TI c  Theoretical calculations: 1995Ri05 Shell model calculations            
- 61TI2c  (predicted spin, binding energy, mass defect).                         
- 61TI  L   0          (1/2-)             15 MS   4                              
+ 61TI5c  2005Ga01 in the decay of {+61}V to {+61}Cr. The 126|g seen by          
+ 61TI6c  2002MaZN is probably the same as the 125.0|g by 2019Wi04               
+ 61TI c  Theoretical calculations: 1995Ri05 Shell model calculations:           
+ 61TI2c  predicted spin, binding energy, and mass defect.                       
+ 61TI c  Theory references: consult the NSR database (www.nndc.bnl.gov/nsr/)    
+ 61TI2c  for four references for structure calculations.                        
+ 61TI cL J$From predictions of large-scale shell-model calculations using       
+ 61TI2cL LNPS interaction (2019Wi04). Also shell-model calculations by 1995Ri05 
+ 61TI  XA9BE(238U,XG):ISOMERS                                                   
+ 61TI PN                                                                     6  
+ 61TI  L  0.0         (1/2-)             15 MS   4                              
  61TI2 L %B-=100 $ %B-N=? $ %B-2N=?                                             
- 61TI CL $Theoretical %B-N=0.8, %B-2N=0.7 (1997Mo25)                            
- 61TI cL J$spin predicted in shell-model calculations (1995Ri05), also          
- 61TI2cL in systematics (2012Au07) and theoretical calculations (1997Mo25)      
+ 61TIX L XREF=A                                                                 
+ 61TI cL $Theoretical T{-1/2}=22.2 ms, %|b{+-}n=2.5, %|b{+-}2n=0.8 (2003Mo09)   
+ 61TI cL $Theoretical T{-1/2}=19.8 ms, %|b{+-}n=1.3, %|b{+-}2n=0.4 (2016Ma12)   
  61TI cL T$from 2011Da08, based on time correlation between implantation and    
  61TI2cL |b-ray events in the DSSSD. Fitting procedure included five parameters:
  61TI3cL |b-detection efficiency, background rate, mother, daughter and         
  61TI4cL granddaughter half-lives                                               
+ 61TI  L  125.0    5   (5/2-)           200 NS   28                          M1 
+ 61TI2 L %IT=100                                                                
+ 61TIX L XREF=A                                                                 
+ 61TI cL T$from (implants)(125.0|g) correlated decay curve in                   
+ 61TI2cL {+9}Be({+238}U,X|g) (2019Wi04).                                        
+ 61TI  G  125.0    5   100      [E2]                    0.143 3                 
+ 61TIB G BE2W=5.7 8                                                             
+ 61TI cG $The 125.0|g may be the same as 126 keV {I2} reported by 2002MaZN      
+ 61TI2cG from its coincidence with heavy ions.                                  
+ 61TI  L  700.1    7   (9/2+)           354 NS   69                          M2 
+ 61TI2 L %IT=100                                                                
+ 61TIX L XREF=A                                                                 
+ 61TI cL T$from (implants)(575.1|g) correlated decay curve in                   
+ 61TI2cL {+9}Be({+238}U,X|g) (2019Wi04).                                        
+ 61TI  G  575.1    5   100      [M2]                                            
+ 61TIB G BM2W=0.090 18                                                          
                                                                                 
- 61V     ADOPTED LEVELS                                          15NDS    201503
+ 61TI    9BE(238U,XG):ISOMERS          2019WI04                  ENSDF    201911
+ 61TI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
+ 61TI c  2019Wi04: E({+238}U)=345 MeV/nucleon. Many neutron-rich nuclei were    
+ 61TI2c  produced in the fragmentation of {+238}U beam. Fragments were          
+ 61TI3c  identified in mass number A, and A/Q (Q=charge) using magnetic         
+ 61TI4c  rigidity, TOF, and energy loss (|DE-TOF-B|r method) information in the 
+ 61TI5c  BigRIPS magnetic spectrometer. The ions of interest, in the present    
+ 61TI6c  case centered on {+64}V and {+60}Ti, were transported to the           
+ 61TI7c  ZeroDegree magnetic spectrometer, and implanted in the Advanced        
+ 61TI8c  Implantation Detector Array (AIDA) surrounded by the EURICA array      
+ 61TI9c  of 84 HPGe detectors at RIBF-RIKEN accelerator facility. Measured      
+ 61TIAc  correlated E|g, I|g, |g|g-coin, delayed |g and half-lives of isomers.  
+ 61TIBc  Deduced levels, isomers, J|p, B(E2), B(M2). Comparison with large-scale
+ 61TICc  shell-model calculations.                                              
+ 61TI cG E(a)$The 125.0|g is about two times more intense than the 575.1|g,     
+ 61TI2cG as implied by a statement in 2019Wi04 about counts in the two peaks    
+ 61TI3cG and the relative efficiencies of the two gamma rays.                   
+ 61TI cL J$From predictions of large-scale shell-model calculations using       
+ 61TI2cL LNPS interaction (2019Wi04)                                            
+ 61TI  L  0.0          (1/2-)                                                   
+ 61TI  L  125.0    5   (5/2-)           200 NS   28                          M1 
+ 61TI2 L %IT=100                                                                
+ 61TI cL T$mean lifetime |t=289 ns {I40} from (implants)(|g) correlated decay   
+ 61TI2cL curve (2019Wi04).                                                      
+ 61TI  G  125.0    5            [E2]                    0.143 3             a   
+ 61TIB G BE2W=5.7 8 (2019Wi04)                                                  
+ 61TI cG $This |g may be the same as 126 keV {I2} reported by 2002MaZN          
+ 61TI2cG from its coincidence with heavy ions.                                  
+ 61TI  L  700.1    7   (9/2+)           354 NS   69                          M2 
+ 61TI2 L %IT=100                                                                
+ 61TI cL T$mean lifetime |t=510 ns {I100} from (implants)(|g) correlated decay  
+ 61TI2cL curve (2019Wi04).                                                      
+ 61TI  G  575.1    5            [M2]                                        a   
+ 61TIB G BM2W=0.09 2 (2019Wi04)                                                 
+                                                                                
+ 61V     COMMENTS                                                ENSDF    201911
+ 61V  C  TITL$NUCLEAR DATA SHEETS FOR 61V                                       
+ 61V  c  AUTH$BALRAJ SINGH                                                      
+ 61V  c  INST$Department of Physics and Astronomy,                              
+ 61V #c       McMaster University, Hamilton, Ontario,                           
+ 61V #c       Canada, L8S 4M1                                                   
+ 61V  c  ABST$Information about the identification and production of the {+61}V 
+ 61V 2c  nuclide is presented with Q values taken from 2017Wa10, and measured   
+ 61V 3c  mass excesses for Cr isotopes from 2018M014, superseding data in the   
+ 61V 4c  previous evaluation by 2015Zu01.                                       
+ 61V  c  CUT$Literature available up to March 25, 2019 has been consulted.      
+ 61V  C  CIT$ENSDF                                                              
+ 61V  c  FUND$                                                                  
+                                                                                
+ 61V     ADOPTED LEVELS                                          ENSDF    201911
+ 61V   H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61V   H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61V 2 H CUT=25-Jan-2015$                                                       
- 61V   Q 1195E1    90 534E1  92 15470  SY-11860  SY    2012Wa38                 
- 61V  CQ $ Estimated uncertainties (2012Wa38): 1030 for SP, 760 for QA          
- 61V  CQ $ Q(B-N)=7930 920, ^S(2n)=8820 910, ^S(2p)=34780 1080 (syst) (2012Wa38)
+ 61V   Q 1199E1    89 534E1  92 15470  SY-1194E1 158   2017Wa10                 
+ 61V  cQ $Q(|b{+-})=11987 {I890} from mass excess ({+61}V)=-30510 {I890}        
+ 61V 2cQ (2017Wa10) and measured mass excess ({+61}Cr)=-42496.5 {I18}           
+ 61V 3cQ (2018Mo14). 2017Wa10 give mass excess ({+61}Cr)=-42480 {I100}          
+ 61V  cQ $Estimated uncertainty=940 for S(p) (2017Wa10)                         
+ 61V  cQ $S(2n)=8820 {I910}, S(2p)=34780 {I980} (syst) (2017Wa10).              
+ 61V 2cQ Q(|b{+-}n)=8330 {I890} and Q(|b{+-}2n)=1460 {I890} deduced by          
+ 61V 3cQ evaluator from mass excess for {+61}V in 2017Wa10, and mass            
+ 61V 4cQ excesses for {+60}Cr and {+59}Cr from measurement by 2018Mo14          
  61V  c  1992We04: first identification of {+61}V in fragmentation of a         
  61V 2c  500 MeV/nucleon {+86}Kr beam incident on a Be target and identified    
  61V 3c  by a zero-degree magnetic spectrometer and separated by FRS at GSI     
@@ -509,35 +637,59 @@
  61V  c  Mass measurement by time-of-flight method: 2011Es06                    
  61V  c  Theoretical calculations: 1995Ri05 Shell model calculations            
  61V 2c  (predicted spin, binding energy, mass defect).                         
+ 61V  c  Theory references: consult the NSR database (www.nndc.bnl.gov/nsr/)    
+ 61V 2c  for three references for structure calculations.                       
  61V   L  0           (3/2-,5/2-)       48.3 MS  10                             
- 61V 2 L %B-=100$ %B-N GT 10 (2014SU07) $ %B-2N=?                               
+ 61V 2 L %B-=100$ %B-N GT 10 (2014Su07) $ %B-2N=?                               
  61V  cL $%|b{+-}n>10 (2014Su07) from observation and absolute intensity of     
  61V 2cL 644-keV transition in {+60}Cr. Other %|b{+-}n|>6 (2003So02).           
- 61V 3cL Theoretical %|b{+-}n=21 (1997Mo25)                                     
+ 61V  cL $Theoretical T{-1/2}=27.1 ms, %|b{+-}n=12.7, %|b{+-}2n=0.0 (2003Mo09)  
+ 61V  cL $Theoretical T{-1/2}=63.1 ms, %|b{+-}n=1.5, %|b{+-}2n=0.1 (2016Ma12)   
  61V  cL J$possible configuration=|p3/2[321] of f{-7/2} orbital (2005Ga01),     
  61V 2cL assuming small quadrupole deformation. 2014Su07 assign 3/2- or 5/2-,   
  61V 3cL former is more likely if ground state is prolate deformed, the latter  
  61V 4cL is possible if oblate deformation; further 5/2- is less likely due to  
  61V 5cL lack of observation of population of 4+ level in {+60}Cr by |b{+-}n    
  61V 6cL decay mode of {+61}V. A 7/2- spherical configuration was predicted in  
- 61V 7cL shell-model calculations (1995Ri05). From systematics, 2012Au07 suggest
- 61V 8cL 3/2-, while 5/2- is predicted in theoretical calculations by 1997Mo25  
+ 61V 7cL shell-model calculations (1995Ri05), and 5/2- in                       
+ 61V 8cL theoretical calculations by 1997Mo25                                   
  61V  cL T$weighted average of 49 ms {I1} (2014Su07, |b(fragment) correlations, 
  61V 2cL decay curve, including daughter and grand-daughter decays, fitted with 
- 61V 3cL exponential and constant background), 52.6 ms {I42} (2011Da08,2002MaZN,
+ 61V 3cL exponential and constant background); 52.6 ms {I42} (2011Da08,2002MaZN,
  61V 4cL |b(fragment) correlations, decay curve, including daughter and grand-  
- 61V 5cL daughter decays, fitted with exponential and constant background),     
+ 61V 5cL daughter decays, fitted with exponential and constant background);     
  61V 6cL and 47.0 ms {I12} (2003So02, timing of |b and {+61}V correlated events,
  61V 7cL also 47 ms {I1} in 2005Ga01; 41 ms 1 quoted in table 3 of 2005Ga01 is a
  61V 8cL misprint). Other: 43 ms {I7} (1999So20, older value from the           
  61V 9cL same experimental group as 2003So02, although a different reaction     
  61V AcL was used to produce the {+61}V activity)                               
                                                                                 
- 61CR    ADOPTED LEVELS, GAMMAS                                  15NDS    201503
+ 61CR    COMMENTS                                                ENSDF    201911
+ 61CR C  TITL$NUCLEAR DATA SHEETS FOR 61CR                                      
+ 61CR c  AUTH$BALRAJ SINGH                                                      
+ 61CR c  INST$Department of Physics and Astronomy,                              
+ 61CR#c       McMaster University, Hamilton, Ontario,                           
+ 61CR#c       Canada, L8S 4M1                                                   
+ 61CR c  ABST$Levels and gamma-ray data for {+61}Cr nuclide are presented with  
+ 61CR2c  Q values and separation energies deduced from recent mass measurement  
+ 61CR3c  for Cr isotopes by 2018Mo14, and from 2017Wa10 evaluation, superseding 
+ 61CR4c  data in the previous evaluation by 2015Zu01.                           
+ 61CR c  CUT$Literature available up to March 25, 2019 has been consulted.      
+ 61CR C  CIT$ENSDF                                                              
+ 61CR c  FUND$                                                                  
+                                                                                
+ 61CR    ADOPTED LEVELS, GAMMAS                                  ENSDF    201911
+ 61CR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61CR  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61CR2 H CUT=25-Jan-2015$                                                       
- 61CR  Q 929E1     13 402E1  25 1650E1 26-1101E1 28    2012WA38                 
- 61CR CQ $Q(B-N)=2440 130, ^S(2n)=10710 280, ^S(2p)=31390 420 (syst) (2012Wa38) 
+ 61CR  Q 9245.6    29 3659.3 21 1655E1 22-1100E1 26    2018MO14,2017WA10        
+ 61CR cQ $Q(|b{+-}n)=2400.1 {I29}, S(2n)=10523.2 {I19}, S(2p)=31565 {I200}      
+ 61CR2cQ (syst) (2018Mo14,2017Wa10)                                             
+ 61CR cQ $Q values and separation energies deduced by evaluator from measured   
+ 61CR2cQ mass excesses by 2018Mo14 for Cr isotopes, and mass excesses for       
+ 61CR3cQ other nuclei from 2017Wa10                                             
+ 61CR cQ $Mass excess({+61}Cr)=-42496.5 keV {I18} and -42503 keV {I20}          
+ 61CR2cQ (2018Mo14), as compared to -42480 keV {I100} in 2017Wa10 evaluation.   
  61CR c  1985Gu14: first identification of {+61}Cr from fragmentation of        
  61CR2c  {+86}Kr beam at 33 MeV/nucleon on tantalum and titanium targets        
  61CR3c  using time-of-flight and |DE-E measurements, LISE spectrometer         
@@ -564,8 +716,7 @@
  61CR6c  using the Beta Counting System and the Segmented Germanium Array, as   
  61CR7c  well as three Si PIN detectors. Measured E|g, I|g, |g|g, |b, |b|g coin,
  61CR8c  (fragment)|b coin, half-life of the {+61}Cr ground state.              
- 61CR C  Measured mass excess=-41.5 MEV 4 (1990TU01).                           
- 61CR c  Mass measurement: 1994Se12.                                            
+ 61CR c  Mass measurements: 2018Mo14, 2016Me07, 2015Xu14, 1994Se12, 1990Tu01.   
  61CR c  2014Su07: shell-model calculations using GXPF1A and KB3G interactions. 
  61CR2c  Predicted levels from GXPF1A calculation are: 0,1/2-; 35,5/2-;         
  61CR3c  139,3/2-; 575,3/2-; 895,5/2-; 1107,9/2-; 1115,7/2-; 1197,7/2-.         
@@ -574,23 +725,25 @@
  61CR6c  experimental data in 2014Su07                                          
  61CR c  1995Ri05: Shell model calculations; predicted binding energy,          
  61CR2c  and mass defect                                                        
+ 61CR c  Theory references: consult the NSR database (www.nndc.bnl.gov/nsr/)    
+ 61CR2c  for six references for structure calculations.                         
  61CR cL $No evidence was found for isomeric states in {+61}Cr based on         
  61CR2cL |g|g-coin data in {+61}V decay study (2014Su07)                        
- 61CR cL E$ From least-squares fit to E|g data                                  
+ 61CR cL E$From least-squares fit to E|g data                                   
  61CR  XA61V B- DECAY (48.3 MS)                                                 
  61CR PN                                                                     6  
- 61CR  L 0.0             (5/2-)        237 MS    11                             
+ 61CR  L 0.0             (5/2-)        234 MS    11                             
  61CR2 L %B-=100$ %B-N=?                                                        
  61CRX L XREF=A                                                                 
- 61CR cL $Theoretical %|b{+-}n=0.6 (1997Mo25)                                   
+ 61CR cL $Theoretical T{-1/2}=703 ms, %|b{+-}n=0.69 (2003Mo09)                  
+ 61CR cL $Theoretical T{-1/2}=365 ms, %|b{+-}n=0.2 (2016Ma12)                   
  61CR cL J$possible configuration=|n5/2[303] of f{-5/2} orbital or              
- 61CR2cL |n1/2[301] of p{-1/2} orbital. From likelihood of |b feeding           
- 61CR3cL to the ground state, |n5/2[303] configuration is favored by 2005Ga01.  
- 61CR4cL 5/2- from systematics (2012Au07), 3/2+ from theoretical predictions    
- 61CR5cL (1997Mo25)                                                             
- 61CR cL T$weighted average of 233 ms {I11} (2009Cr02), 251 ms {I22}            
- 61CR2cL (1999So20,1999Le67,2001So07).                                          
- 61CR3cL Others: 250 ms {I100} (2002MaZN), 0.27 s {I2} (1998Am04)               
+ 61CR2cL |n1/2[301] of p{-1/2} orbital. From likelihood of |b feeding to the    
+ 61CR3cL ground state, |n5/2[303] configuration is favored by 2005Ga01.         
+ 61CR4cL 3/2+ in theoretical calculations (1997Mo25)                            
+ 61CR cL T$weighted average of 233 ms {I11} (2009Cr02); 251 ms {I22}            
+ 61CR2cL (1999So20,1999Le67,2001So07, also 250 ms {I110} in 2002MaZN thesis).   
+ 61CR3cL Other: 0.27 s {I2} (1998Am04)                                          
  61CR  L 70.8       3 (3/2,5/2,7/2)                                             
  61CRX L XREF=A                                                                 
  61CR cL J$dipole |g to (5/2-)                                                  
@@ -642,7 +795,8 @@
  61CRX L XREF=A                                                                 
  61CR  G 2164.0    5  100                                                       
                                                                                 
- 61CR    61V B- DECAY (48.3 MS)        2014SU07,2005GA01         15NDS    201503
+ 61CR    61V B- DECAY (48.3 MS)        2014SU07,2005GA01         ENSDF    201911
+ 61CR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61CR  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61CR2 H CUT=25-Jan-2015$                                                       
  61CR c  2014Su07: {+61}V beam produced from fragmentation of 120 MeV/nucleon   
@@ -687,9 +841,12 @@
  61CR2cL 2014Su07; it is omitted here                                           
  61CR cL E$From least-squares fit to E|g data                                   
  61CR cL J,T$From Adopted Levels.                                               
- 61V   P 0.0         (3/2-,5/2-)       48.3 MS   10             1195E1    90    
+ 61V   P 0.0         (3/2-,5/2-)       48.3 MS   10             1199E1    89    
  61V  cP J,T$From Adopted Levels of {+61}V                                      
- 61V  cP QP$From 2012Wa38                                                       
+ 61V  cP QP$11987 {I890} from mass excess ({+61}V)=-30510 {I890}                
+ 61V 2cP (2017Wa10) and measured mass excess ({+61}Cr)=-42496.5 {I18}           
+ 61V 3cP (2018Mo14). 2017Wa10 give 11970 {I900}                                 
+ 61V  cP QP$From 2017Wa10                                                       
  61CR  N  1                     1         1                                     
  61CR cN NR$Absolute intensities/100 decays of {+61}V are given in 2014Su07.    
  61CR2cN Based on observation and absolute intensity of the 644-keV transition  
@@ -764,21 +921,41 @@
  61CR  B              2.5    8                                                  
  61CR  G 2164.0    5  2.5    8                                               C  
                                                                                 
- 61MN    ADOPTED LEVELS, GAMMAS                                  15NDS    201503
+ 61MN    COMMENTS                                                ENSDF    201911
+ 61MN C  TITL$NUCLEAR DATA SHEETS FOR 61MN                                      
+ 61MN c  AUTH$BALRAJ SINGH                                                      
+ 61MN c  INST$Department of Physics and Astronomy,                              
+ 61MN#c       McMaster University, Hamilton, Ontario,                           
+ 61MN#c       Canada, L8S 4M1                                                   
+ 61MN c  ABST$Measurements of spin, static magnetic dipole and electric         
+ 61MN2c  quadrupole moments, isotope shifts, and |d<r{+2}> for the ground state 
+ 61MN3c  of {+61}Mn available from 2016Ba44, 2016He14 and 2015Ba49 are included 
+ 61MN2c  in this update, together with Q values taken from 2017Wa10, superseding
+ 61MN3c  data in the previous evaluation by 2015Zu01.                           
+ 61MN c  CUT$Literature available up to March 25, 2019 has been consulted.      
+ 61MN C  CIT$ENSDF                                                              
+ 61MN c  FUND$                                                                  
+                                                                                
+ 61MN    ADOPTED LEVELS, GAMMAS                                  ENSDF    201911
+ 61MN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61MN  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61MN2 H CUT=25-Jan-2015$                                                       
- 61MN  Q 7178      3  6846   3  1253E1 21-994E1  23    2012WA38                 
- 61MN CQ $Q(B-N)=1599 4, ^S(2n)=12359 3, ^S(2p)=28490 160 (2012Wa38)            
+ 61MN  Q 7178      3  6846   3 12122.6 26 -994E1  23   2017WA10                 
+ 61MN cQ $S(p) deduced by evaluator from mass excess for {+61}Mn from 2017Wa10, 
+ 61MN2cQ and that for {+61}Cr from 2018Mo14 measurement.                        
+ 61MN cQ $Q(|b{+-}n)=1600 {I4}, S(2n)=12359 {I3}, S(2p)=28490 {I160} (2017Wa10) 
  61MN c  1985Ru05: first identification of {+61}Mn from fragmentation of {+82}Se
  61MN2c  beam at 11.5 MeV/nucleon on tungsten target using on-line mass         
  61MN3c  separator at GSI facility                                              
- 61MN c  1999Ha05: 1-GeV proton -induced spallation of uranium UC{-2} target    
+ 61MN c  1999Ha05: 1-GeV proton-induced spallation of uranium UC{-2} target     
  61MN2c  at ISOLDE-CERN facility. The laser ionized Mn isotopes were extracted  
  61MN3c  from the ion source and mass separated. Using tape systems measured    
  61MN4c  |b-delayed neutron multiscaling, E|g and |g|g coincidence. |b-delayed  
  61MN5c  neutron collected by multiscaling measurements using Mainz 4|p He      
  61MN6c  neutron counter.                                                       
  61MN c  Mass measurements: 2012Na15 (also 2012He13), 1994Se12, 1990Tu01.       
+ 61MN c  Theory references: consult the NSR database (www.nndc.bnl.gov/nsr/)    
+ 61MN2c  for ten references for structure calculations.                         
  61MN d  Theory/calculations:                                                   
  61MN d  1976Da02: prediction of mass excess.                                   
  61MN d  1988Be23: calculation of |b{+-}-decay half-lives with the              
@@ -786,37 +963,62 @@
  61MN d  1994Ku01: surface pairing                                              
  61MN d  1995Zh26: effective boson numbers                                      
  61MN d  1995Ba78: binding energy, isotope shift, ground state                  
- 61MN c  2013Ji04: levels, J, |p by shell-model calculations                    
- 61MN CG E,RI$ Weighted averages from all available data, unless noted otherwise
+ 61MN d  2013Ji04: levels, J, |p by shell-model calculations                    
+ 61MN cG E,RI$Weighted averages from all available data, unless noted otherwise 
  61MN cG M$Tentative assignment from |g|g(|q) data in {+238}U({+64}Ni,X|g)      
  61MN cL E$From least-square fit to E|g data                                    
- 61MN CL J(A)$|g to (5/2-) suggests 1/2- to 9/2-; 1/2 or 9/2 less likely from   
- 61MN2CL apparent |b feeding from (5/2-) parent state. Parity would be          
- 61MN3CL negative if the |b transition is allowed, as suggested by apparent     
- 61MN4CL LOGFT value                                                            
- 61MN CL J(B)$ Systematics of J|p of ground states of odd Mn nuclei and         
- 61MN2CL shell-model calculations (2009Cr02,2008Va08). See also shell-model     
+ 61MN cL J(A)$|g to 5/2(-) suggests 1/2- to 9/2-; 1/2 or 9/2 less likely from   
+ 61MN2cL apparent |b feeding from (5/2-) parent state. Parity would be          
+ 61MN3cL negative if the |b transition is allowed, as suggested by apparent     
+ 61MN4cL log| {Ift} value                                                       
+ 61MN cL J(B)$Systematics of J|p of ground states of odd Mn nuclei and          
+ 61MN2cL shell-model calculations (2009Cr02,2008Va08). See also shell-model     
  61MN3cL calculations by 2013Ji04, level spectrum shown in figure 3             
- 61MN cL BAND(D)$|g cascade based on (5/2-)                                     
- 61MN  XA61CR B- DECAY (237 MS)                                                 
+ 61MN cL SEQ(D)$|g cascade based on (5/2-)                                      
+ 61MN  XA61CR B- DECAY (234 MS)                                                 
  61MN  XCCOULOMB EXCITATION                                                     
  61MN  XD238U(64NI,XG)                                                          
  61MN  XB238U(70ZN,XG)                                                          
  61MN PN                                                                     6  
- 61MN  L 0.0         (5/2-)            0.709 S   8                          D   
- 61MN2 L %B-=100$                                                               
- 61MNF L FLAG=B                                                                 
+ 61MN  L 0.0          5/2(-)           0.709 S   8                          D   
+ 61MN2 L %B-=100$ %B-N LE 0.2 (2013Ra17)                                        
+ 61MN2 L MOMM1=+3.535 2 (2016Ba44)                                              
+ 61MN2 L MOME2=+0.36 3 (2016Ba44)                                               
  61MNX L XREF=ABCD                                                              
- 61MN CL $ Theoretical %B-N=0.01 (1997Mo25)                                     
- 61MN CL J$large-scale shell-model predictions and systematics of ground states 
- 61MN2CL of odd-^A ^Mn nuclei. Probable allowed |b feeding of (3/2-) g.s. in    
- 61MN3CL 61FE from 61MN decay supports this assignment, and also suggests the   
- 61MN4CL same parity for the ground states of 61MN and 61FE                     
+ 61MNF L FLAG=B                                                                 
+ 61MN cL $Other %|b{+-}n=0.6 {I1} from 2000HaZL is not adopted, as values for   
+ 61MN2cL other Mn isotopes in this work are in disagreement with published data.
+ 61MN cL $Theoretical T{-1/2}=224 ms, %|b{+-}n=0.02 (2003Mo09)                  
+ 61MN cL $Theoretical T{-1/2}=5.7 s, %|b{+-}n=0.4 (2016Ma12)                    
+ 61MN cL J$spin from analysis of hyperfine structure spectrum in 2015Ba49, using
+ 61MN2cL collinear laser spectroscopy. Spin of 7/2 gave unrealistically large   
+ 61MN3cL and negative static quadrupole moment of -5.6 {I8}. Parity from        
+ 61MN4cL probable allowed |b feeding of (3/2-) g.s. in {+61}Fe from {+61}Mn     
+ 61MN5cL decay. Large-scale shell-model calculations, and systematics of ground 
+ 61MN6cL states of odd-A Mn nuclei suggest 5/2-.                                
+ 61MN cL MOMM1,MOME2$from collinear laser spectroscopy technique at ISOLDE-CERN 
+ 61MN2cL (2016Ba44) The moments were measured with reference to                 
+ 61MN3cL |m=+3.46871790 {I9} (1974Lu08) and  Q=+0.33 {I1} (1979De19) for        
+ 61MN4cL {+55}Mn. Earlier value: |m=+3.534 {I1} (2015Ba49 and 2015He10, from    
+ 61MN5cL the same group as 2016Ba44). See also 2017Ne04 review article from     
+ 61MN6cL the same group.                                                        
+ 61MN cL $|d<r{+2}>({+55}Mn,{+61}Mn)=+0.504 fm{+2} {I15}(stat) {I53}(syst)      
+ 61MN2cL for atomic transitions; +0.504 fm{+2} {I5}(stat) {I54}(syst) for       
+ 61MN3cL ionic transitions (2016He14, from hyperfine structures using collinear 
+ 61MN4cL laser spectroscopy at ISOLDE-CERN)                                     
+ 61MN cL $Isotope shift: |d<|n>({+55}Mn,{+61}Mn)=1843 MHz {I7}(stat) {I25}(syst)
+ 61MN2cL for atomic transitions; 1215 MHz {I2}(stat) {I27}(syst) for            
+ 61MN3cL ionic transitions (2016He14, from hyperfine structures using collinear 
+ 61MN4cL laser spectroscopy at ISOLDE-CERN)                                     
+ 61MN cL J$large-scale shell-model predictions and systematics of ground states 
+ 61MN2cL of odd-A Mn nuclei. Probable allowed |b feeding of (3/2-) g.s. in      
+ 61MN3cL {+61}Fe from {+61}Mn decay supports this assignment, and also suggests 
+ 61MN4cL the same parity for the ground states of {+61}Mn and {+61}Fe           
  61MN cL T$weighted average of 0.708 s {I8} (2013Ra17, decay curves for several 
  61MN2cL |g rays) and 0.71 s {I1} (1985Ru05, from |g timing). Other:            
  61MN3cL 623 ms {I10} (1999Ha05, method not given, possibly |b-fragment         
  61MN4cL correlations). Low and discrepant value from 1999Ha05 is probably due  
- 61MN5cL to some mixture of impurities. Values obtained from |g-ray             
+ 61MN5cL to mixture of some impurities. Values obtained from |g-ray             
  61MN6cL measurements, being more specific, are preferred here.                 
  61MN  L 157.1     2 (7/2-)                                                 D   
  61MNX L XREF=ABCD                                                              
@@ -824,10 +1026,10 @@
  61MN cL T$<1.7 ns (minimum flight time between the secondary target and the    
  61MN2cL particle detector (2009Va16).                                          
  61MN  G 157.1     2   100      (M1+E2)                 0.044 35                
- 61MN CG E$unweighted average of 157.2 5 (B- data), 157.3 2 ((64NI,XG) data),   
- 61MN2CG 156.7 1 ((70ZN,XG) data). Weighted average is 156.8 2 but with reduced 
- 61MN3CG |h{+2}=3.9                                                             
- 61MN CG CC$value overlaps M1 and E2                                            
+ 61MN cG E$unweighted average of 157.2 {I5} (|b{+-} data), 157.3 {I2}           
+ 61MN2cG (({+64}Ni,X|g) data), 156.7 {I1} (({+70}Zn,X|g) data). Weighted        
+ 61MN3cG average is 156.8 {I2} but with reduced |h{+2}=3.9                      
+ 61MN cG CC$value overlaps M1 and E2                                            
  61MNB G BE2W=30 4 (2009Va16)                                                   
  61MN cG $B(E2)(W.u.) is obtained by 2009Va16 with constrained B(M1)=0.008      
  61MN2cG based on T{-1/2}(157 level)<1.7 ns (minimum flight time between the    
@@ -838,13 +1040,13 @@
  61MNF L FLAG=B                                                                 
  61MN  G 877.6     3   100      [M1(+E2)]                                       
  61MNB G BE2W=0 (2009Va16)                                                      
- 61MN CG $BE2W from Coulomb excitation                                          
+ 61MN cG $B(E2)(W.u.) from Coulomb excitation                                   
  61MN  G 1035                   [E2]                                           S
  61MNB G BE2W=7.5 15 (2009Va16)                                                 
- 61MN CG $BE2W from Coulomb excitation                                          
+ 61MN cG $B(E2)(W.u.) from Coulomb excitation                                   
  61MN  L 1142.3    4 (1/2-,3/2)                                                 
  61MNX L XREF=A                                                                 
- 61MN cL J$ |g to (5/2-); probably low spin since not                           
+ 61MN cL J$|g to 5/2(-); probably low spin, as the level is not                 
  61MN2cL populated in heavy-ion in-beam studies                                 
  61MN  G 1142.2    4    100                                                     
  61MN  L 1281.8     3(11/2-)                                                D   
@@ -855,7 +1057,7 @@
  61MN  G 1124.6    2  100    20 (Q)                                             
  61MN  L 1497.2    4 (3/2,5/2,7/2)                                              
  61MNX L XREF=A$                                                                
- 61MN CL J$ LOGFT=4.9 from (5/2-) parent value                                  
+ 61MN cL J$log| {Ift}=4.9 from (5/2-) parent value                              
  61MN  G 354.8     4  100    13                                                 
  61MN  G 1497.3    5   56    13                                                 
  61MN  L 1860.8    4  (3/2,5/2,7/2)                                         A   
@@ -889,7 +1091,8 @@
  61MNX L XREF=D                                                                 
  61MN  G 440.8     3  100                                                       
                                                                                 
- 61MN    61CR B- DECAY (237 MS)        2009CR02                  15NDS    201503
+ 61MN    61CR B- DECAY (234 MS)        2009CR02                  ENSDF    201911
+ 61MN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61MN  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61MN2 H CUT=25-Jan-2015$                                                       
  61MN c  2009Cr02:{+61}Cr produced through the {+9}Be({+76}Ge,X) reaction at a  
@@ -916,53 +1119,56 @@
  61MN3cB values are given by 2009Cr02 as 0.1 to 0.2, but the evaluators omit    
  61MN4cB these here since the decay scheme is most likely incomplete and        
  61MN5cB the log| {Ift} values can be treated as (lower) limits only            
- 61MN cL E$ From least-squares fit to E|g data                                  
- 61MN cL J$ From Adopted Levels                                                 
- 61MN CL J(A)$ Negative parity is suggested by the apparent LOGFT values        
- 61CR  P 0           (5/2-)            237 MS    11             929E1     13    
- 61CR CP QP$From 2012Wa38                                                       
+ 61MN cL E$From least-squares fit to E|g data                                   
+ 61MN cL J$From Adopted Levels                                                  
+ 61MN cL J(A)$Negative parity is suggested by the apparent log| {Ift} values    
+ 61CR  P 0           (5/2-)            234 MS    11             9245.6    29    
  61CR cP J,T$From {+61}Cr Adopted Levels                                        
+ 61CR cP QP$Deduced from mass excess=-42496.5 keV {I18} (measured by 2018Mo14)  
+ 61CR2cP for {+61}Cr, and mass excess=-51742.1 keV {I23} for {+61}Mn            
+ 61CR3cP from 2017Wa10. Other: 9270 keV {I100} (2017Wa10)                       
  61MN  N 1                     1         1                                      
- 61MN CN NR$The |g-ray intensities given by 2009Cr02 are absolute values from   
- 61MN2CN |b|g-coin data                                                         
+ 61MN cN NR$The |g-ray intensities given by 2009Cr02 are absolute values from   
+ 61MN2cN |b|g-coin data                                                         
  61MN PN                                                                     3  
  61MN  L 0           (5/2-)            0.709 S   8                              
- 61MN CL T$from {+61}Mn Adopted Levels                                          
+ 61MN cL T$from {+61}Mn Adopted Levels                                          
  61MN  B             30      5             5.1                                  
+ 61MNS B EAV=4333.9 15                                                          
  61MN cB IB$100-(summed |b feeding to excited states)                           
- 61MNS B EAV=4356 64                                                            
  61MN  L 157.2     5 (7/2-)                                                     
  61MN cL E,J$tentatively assigned from the in beam |g-ray (2008Va08).           
  61MN  B             9       2             5.6                                  
- 61MNS B EAV=4279 64                                                            
+ 61MNS B EAV=4257.1 15                                                          
  61MN  G 157.2     5 9       2  (M1+E2)                 0.044 35                
  61MN  L 1142.3    4 (1/2-,3/2)                                                 
  61MN  B             5       3              5.6                                ?
- 61MNS B EAV=3797 64                                                            
+ 61MNS B EAV=3775.3 15                                                          
  61MN cB $The |b feeding to 1142 level treated as uncertain by the evaluators   
  61MN  G 1142.2    4 21      2                                               C  
  61MN  L 1497.2    4 (3/2,5/2,7/2)                                          A   
- 61MN CL J$2009Cr02 suggested (3/2-,5/2-) based on apparent LOGFT value,        
+ 61MN cL J$2009Cr02 suggested (3/2-,5/2-) based on apparent log| {Ift} value,   
  61MN2cL competing (assumed M1) transitions to (5/2-), g.s. and (1/2-,3/2-),    
  61MN3cL 1142 level                                                             
  61MN  B             20      3             4.9                                  
- 61MNS B EAV=3623 64                                                            
+ 61MNS B EAV=3601.7 15                                                          
  61MN  G 354.8     4 16      2                                               C  
  61MN  G 1497.3    5 9       2                                                  
  61MN  L 1860.8    4  (3/2,5/2,7/2)                                         A   
  61MN  B             20      2             4.8                                  
- 61MNS B EAV=3446 64                                                            
+ 61MNS B EAV=3423.8 15                                                          
  61MN  G 1860.8    4 20      2                                                  
  61MN  L 2032                                                                  ?
  61MN  B             5       1             5.4                                 ?
- 61MNS B EAV=3362 64                                                            
+ 61MNS B EAV=3340.0 15                                                          
  61MN  G 534.6     5 5       1                                               C ?
  61MN  L 2378.2    4  (3/2,5/2,7/2)                                         A   
  61MN  B             11      1             4.9                                  
- 61MNS B EAV=3192 64                                                            
+ 61MNS B EAV=3170.7 15                                                          
  61MN  G 2378.2    4 11      1                                                  
                                                                                 
- 61MN    COULOMB EXCITATION            2009VA16                  15NDS    201503
+ 61MN    COULOMB EXCITATION            2009VA16                  ENSDF    201911
+ 61MN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61MN  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61MN2 H CUT=25-Jan-2015$                                                       
  61MN c  2009Va16: 2.87 MeV/nucleon beam of {+61}Mn was produced in fission of  
@@ -976,13 +1182,13 @@
  61MN2c  B(E2) value using GOSIA analysis. Comparison with shell-model          
  61MN3c  calculations. The data were normalized to excitations in the target    
  61MN4c  nucleus {+109}Ag                                                       
- 61MN cG E$ 2009Va16 list rounded values from 2008Va08                          
- 61MN cL E,J$ 2009Va16 list values from 2008Va08                                
+ 61MN cG E$2009Va16 list rounded values from 2008Va08                           
+ 61MN cL E,J$2009Va16 list values from 2008Va08                                 
  61MN  L 0           (5/2-)                                                     
  61MN  L 157         (7/2-)                                                     
  61MN  G 157                    (M1+E2)                                         
  61MNB G BE2W=30 4 (2009Va16)                                                   
- 61MN cG $BE2(W.u.) is obtained by 2009Va16 with constrained BM1=0.008          
+ 61MN cG $B(E2)(W.u.) is obtained by 2009Va16 with constrained B(M1)=0.008      
  61MN2cG based on T{-1/2}(157 level)<1.7 ns (minimum flight time between the    
  61MN3cG secondary target and the particle detector) since mixing ratio of      
  61MN4cG the 157-keV transition could not be obtained from their |g(|q) data.   
@@ -993,7 +1199,8 @@
  61MNB G BE2W=7.5 15 (2009Va16)                                                 
  61MN  L 1282        (11/2-)                                                    
                                                                                 
- 61MN    238U(64NI,XG)                 2010CH51                  15NDS    201503
+ 61MN    238U(64NI,XG)                 2010CH51                  ENSDF    201911
+ 61MN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61MN  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61MN2 H CUT=25-Jan-2015$                                                       
  61MN c  2010Ch51: E=430 MeV beam provided by ATLAS facility at ANL. Measured   
@@ -1001,13 +1208,13 @@
  61MN3c  delayed (within a time window of |?400 ns) spectra were sorted         
  61MN4c  from 3-dimensional cubes. Gammasphere with 100 Compton-suppressed      
  61MN5c  Ge detectors used for |g-ray measurements.                             
- 61MN cG E,RI$ From e-mail reply of Jan 3, 2011 from C. Chiara, first author    
+ 61MN cG E,RI$From e-mail reply of Jan 3, 2011 from C. Chiara, first author     
  61MN2cG of 2010Ch51                                                            
  61MN cG M$Tentative assignments from |g|g(|q) data in 2010Ch51, the            
  61MN2cG statistics were low. 2010Ch51 assign E2 for stretched quadrupole       
  61MN3cG and E1 for |DJ=(0) dipole                                              
  61MN cL E$ From E|g data of 2010Ch51                                           
- 61MN CL BAND(A)$ Band based on (5/2-)                                          
+ 61MN CL SEQ(A)$Band based on (5/2-)                                            
  61MN PN                                                                     5  
  61MN  L 0.0           (5/2-)                                               A   
  61MN  L 157.3     2   (7/2-)                                               A   
@@ -1032,7 +1239,8 @@
  61MN  L 3572.5     7                                                       A   
  61MN  G 440.8     3  0.27   11                                                 
                                                                                 
- 61MN    238U(70ZN,XG)                 2008VA08                  15NDS    201503
+ 61MN    238U(70ZN,XG)                 2008VA08                  ENSDF    201911
+ 61MN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=25-Mar-2019$                    
  61MN  H TYP=FUL$AUT=KAZIMIERZ ZUBER, BALRAJ SINGH$CIT=NDS 125, 1 (2015)$       
  61MN2 H CUT=25-Jan-2015$                                                       
  61MN c  2008Va08: E=460 MeV {+70}Zn beam provided by LNL Tandem-ALPI           
@@ -1044,11 +1252,11 @@
  61MN7c  Results are compared with large-scale shell-model calculations         
  61MN8c  employing the GXPF1A, KB3G and {Ifpg} effective interactions.          
  61MN d  2008LuZZ is superseded by 2008Va08                                     
- 61MN cG E,RI$ From ({+61}Mn fragment)|g coincidences                           
+ 61MN cG E,RI$From ({+61}Mn fragment)|g coincidences                            
  61MN cL $In analogy with the lighter odd-even isotopes, 156 keV transition is  
  61MN2cL proposed to feed 5/2- g.s. from low-lying 7/2 state                    
  61MN cL E$From E|g data                                                        
- 61MN cL J$ As assigned by 2008Va08 based on systematics of odd-A Mn            
+ 61MN cL J$As assigned by 2008Va08 based on systematics of odd-A Mn             
  61MN2cL isotopes (A=57 to 63) and shell-model predictions                      
  61MN PN                                                                     5  
  61MN  L 0.0         (5/2-)                                                     
