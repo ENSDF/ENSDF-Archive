@@ -405,6 +405,22 @@
   5H   L 16.3E3    6                   3.9 MEV   20             18.7       5    
   5H   L 24.2E3    5                   3.0 MEV   14             26.8       4    
                                                                                 
+  5H     9BE(PI-,DD)                   2003GO08,2005Gu17         ENSDF    201903
+  5H   H TYP=FUL$AUT=J.E. Purcell, C.G. Sheu$CUT=28-Feb-2019$CIT=ENSDF$         
+  5H  c  2003Go08,2005Gu07,2005Gu17: The experiment was performed               
+  5H 2c  at LAMPF. The negative                                                 
+  5H 3c  pions were stopped in a thin Be target, the reaction products p+t and  
+  5H 4c  d+d were observed and the {+5}H missing mass spectra were obtained. The
+  5H 5c  observed resonance energies E{-res} and widths |G are listed below.    
+  5H 6c  See similar discussion in (2009Gu17,2016Gu21).                         
+  5H  CL T$LABEL=|G                                                             
+  5H  CL S$LABEL=E{-res}({+3}H+2n)(MeV)                                         
+  5H  cL E$From E{-res}-E{-g.s.}=E{-res}-2.4 MeV {I3}                           
+  5H   L 3.7E3     5                   4.5 MEV   12             6.1        4    
+  5H   L 9.0E3     8                   5 MEV     1              11.4       7    
+  5H   L 16.3E3    6                   5.5 MEV   17             18.3       5    
+  5H   L 24.1E3    10                  6 MEV     3              26.5      10    
+                                                                                
   5H     9BE(A,8B)                     1968MC02                  ENSDF    201903
   5H   H TYP=FUL$AUT=J.E. Purcell, C.G. Sheu$CUT=28-Feb-2019$CIT=ENSDF$         
   5H  c  1968Mc02: The {+9}Be(|a,{+8}B) reaction was studied at the             
@@ -431,22 +447,6 @@
   5H 7c  for a narrow state. However, "there is a phase space contribution      
   5H 8c  from the {+14}0+{+5}H+n exit channel indicating a strong final         
   5H 9c  state interaction with a rather large width (|G|?10 MeV)"              
-                                                                                
-  5H     9BE(PI-,DD)                   2003GO08,2005Gu17         ENSDF    201903
-  5H   H TYP=FUL$AUT=J.E. Purcell, C.G. Sheu$CUT=28-Feb-2019$CIT=ENSDF$         
-  5H  c  2003Go08,2005Gu07,2005Gu17: The experiment was performed               
-  5H 2c  at LAMPF. The negative                                                 
-  5H 3c  pions were stopped in a thin Be target, the reaction products p+t and  
-  5H 4c  d+d were observed and the {+5}H missing mass spectra were obtained. The
-  5H 5c  observed resonance energies E{-res} and widths |G are listed below.    
-  5H 6c  See similar discussion in (2009Gu17,2016Gu21).                         
-  5H  CL T$LABEL=|G                                                             
-  5H  CL S$LABEL=E{-res}({+3}H+2n)(MeV)                                         
-  5H  cL E$From E{-res}-E{-g.s.}=E{-res}-2.4 MeV {I3}                           
-  5H   L 3.7E3     5                   4.5 MEV   12             6.1        4    
-  5H   L 9.0E3     8                   5 MEV     1              11.4       7    
-  5H   L 16.3E3    6                   5.5 MEV   17             18.3       5    
-  5H   L 24.1E3    10                  6 MEV     3              26.5      10    
                                                                                 
   5H     11B(PI-,D4HE),10B(PI-,P4HE)   2009GU03                  ENSDF    201903
   5H   H TYP=FUL$AUT=J.E. Purcell, C.G. Sheu$CUT=28-Feb-2019$CIT=ENSDF$         
@@ -601,6 +601,70 @@
   5LI2CL THE FINAL STATE IS 9 MEV, AND (LARGE) PARTIAL WIDTHS IN CLOSED         
   5LI3CL CHANNELS HAVE MEANING ONLY AS ASYMTOTIC NORMALIZATION CONSTANTS.       
                                                                                 
+  5LI    3HE(D,X),4HE(P,X)             2002TI10                  02NP     200211
+  5LI CL           LEVELS ARE BASED ON THE COMPLEX POLES AND RESIDUES OF THE    
+  5LI2CL ^S-MATRIX (EXTENDED ^R-MATRIX). SEE 2002TI10 FOR A DISCUSSION OF THE   
+  5LI3CL ADOPTED(^S-MATRIX) LEVELS AND THE ALTERNATE (^R-MATRIX) LEVELS.        
+  5LI4CL THE FITS ARE BASED ON DATA FROM ALL POSSIBLE REACTIONS FOR THE         
+  5LI5CL TWO-BODY CHANNELS D + 3HE AND P + 4HE AT ^CM ENERGIES CORRESPONDING TO 
+  5LI6CL E{-X} < 23 MEV. IN ADDITION, P + 4HE* CHANNELS ARE INCLUDED TO         
+  5LI7CL APPROXIMATE THE EFFECTS OF THREE-BODY BREAKUP PROCESSES.               
+  5LI  L 0.0          3/2-             1.23 MEV                                 
+  5LI2 L %P=? $ ISPIN=1/2                                                       
+  5LI3 L WIDTHP=10.06 MEV $ WIDTHP0=1.06 MEV                                    
+  5LI CL           WIDTHD=43.1 MEV                                              
+  5LI CL           NOTE THAT THE PARTIAL WIDTH CORRESPONDING TO EXCITED 4HE IN  
+  5LI2CL THE FINAL STATE IS 9 MEV, AND (LARGE) PARTIAL WIDTHS IN CLOSED         
+  5LI3CL CHANNELS HAVE MEANING ONLY AS ASYMTOTIC NORMALIZATION CONSTANTS.       
+  5LI  L  1490        1/2-             6.60 MEV                                 
+  5LI2 L %P=? $ ISPIN=1/2                                                       
+  5LI3 L WIDTHP=3.78 MEV                                                        
+  5LI CL           WIDTHD=16.4 MEV                                              
+  5LI2CL           BUT NOTE THAT (LARGE) PARTIAL WIDTHS IN CLOSED               
+  5LI3CL CHANNELS HAVE MEANING ONLY AS ASYMTOTIC NORMALIZATION CONSTANTS.       
+  5LI  L 16870        3/2+             267 KEV                                  
+  5LI2 L %P=? $ %D=? $ %IT=? $ ISPIN=1/2                                        
+  5LI3 L WIDTHP=55 KEV                                                          
+  5LI CL           WIDTHD=134 KEV                                               
+  5LI  G 15355                                                                  
+  5LI  G 16840                                                                  
+  5LI  L 19280        3/2-             959 KEV                                  
+  5LI2 L %P=? $ %D=? $ %N=? $ ISPIN=1/2                                         
+  5LI3 L WIDTHP=742 KEV                                                         
+  5LI CL           WIDTHD=40 KEV                                                
+  5LI  L 19450        7/2+             3.28 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=40 KEV                                                          
+  5LI CL           WIDTHD=1.82 MEV                                              
+  5LI  L 19710        5/2+             4.31 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=11 KEV                                                          
+  5LI CL           WIDTHD=2.03 MEV                                              
+  5LI  L 20530        1/2+             5.00 MEV                                 
+  5LI2 L %P=? $ %D=? $ %N=? $ ISPIN=1/2                                         
+  5LI3 L WIDTHP=222 KEV                                                         
+  5LI CL           WIDTHD=1.53 MEV                                              
+  5LI  L 22060        5/2-             15.0 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=928 KEV                                                         
+  5LI CL           WIDTHD=2.33 MEV                                              
+  5LI  L 23740        5/2+             5.43 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=234 KEV                                                         
+  5LI CL           WIDTHD=2.49 MEV                                              
+  5LI  L 25420        3/2+             534 KEV                                  
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=23 KEV                                                          
+  5LI CL           WIDTHD=467 KEV                                               
+  5LI  L 25440        7/2+             2.63 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=43 KEV                                                          
+  5LI CL           WIDTHD=1.94 MEV                                              
+  5LI  L 32530        1/2-             35.7 MEV                                 
+  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
+  5LI3 L WIDTHP=8.75 MEV                                                        
+  5LI CL           WIDTHD=13 KEV                                                
+                                                                                
   5LI    9C B+A DECAY                  1988MI03,2000GE09,2001BE51         201303
   5LI  H TYP=UPD$AUT=J. Kelley$CUT=26-FEB-2013$CIT=ENSDF$                       
   5LI2 H COM=Updated data set since last full evaluation$                       
@@ -670,70 +734,6 @@
   5LI  DA7204      310.005   6714655                                            
   5LI  L 1490        1/2-              6.60 MEV                                 
   5LI  DA4990      360.35    2412160                                            
-                                                                                
-  5LI    3HE(D,X),4HE(P,X)             2002TI10                  02NP     200211
-  5LI CL           LEVELS ARE BASED ON THE COMPLEX POLES AND RESIDUES OF THE    
-  5LI2CL ^S-MATRIX (EXTENDED ^R-MATRIX). SEE 2002TI10 FOR A DISCUSSION OF THE   
-  5LI3CL ADOPTED(^S-MATRIX) LEVELS AND THE ALTERNATE (^R-MATRIX) LEVELS.        
-  5LI4CL THE FITS ARE BASED ON DATA FROM ALL POSSIBLE REACTIONS FOR THE         
-  5LI5CL TWO-BODY CHANNELS D + 3HE AND P + 4HE AT ^CM ENERGIES CORRESPONDING TO 
-  5LI6CL E{-X} < 23 MEV. IN ADDITION, P + 4HE* CHANNELS ARE INCLUDED TO         
-  5LI7CL APPROXIMATE THE EFFECTS OF THREE-BODY BREAKUP PROCESSES.               
-  5LI  L 0.0          3/2-             1.23 MEV                                 
-  5LI2 L %P=? $ ISPIN=1/2                                                       
-  5LI3 L WIDTHP=10.06 MEV $ WIDTHP0=1.06 MEV                                    
-  5LI CL           WIDTHD=43.1 MEV                                              
-  5LI CL           NOTE THAT THE PARTIAL WIDTH CORRESPONDING TO EXCITED 4HE IN  
-  5LI2CL THE FINAL STATE IS 9 MEV, AND (LARGE) PARTIAL WIDTHS IN CLOSED         
-  5LI3CL CHANNELS HAVE MEANING ONLY AS ASYMTOTIC NORMALIZATION CONSTANTS.       
-  5LI  L  1490        1/2-             6.60 MEV                                 
-  5LI2 L %P=? $ ISPIN=1/2                                                       
-  5LI3 L WIDTHP=3.78 MEV                                                        
-  5LI CL           WIDTHD=16.4 MEV                                              
-  5LI2CL           BUT NOTE THAT (LARGE) PARTIAL WIDTHS IN CLOSED               
-  5LI3CL CHANNELS HAVE MEANING ONLY AS ASYMTOTIC NORMALIZATION CONSTANTS.       
-  5LI  L 16870        3/2+             267 KEV                                  
-  5LI2 L %P=? $ %D=? $ %IT=? $ ISPIN=1/2                                        
-  5LI3 L WIDTHP=55 KEV                                                          
-  5LI CL           WIDTHD=134 KEV                                               
-  5LI  G 15355                                                                  
-  5LI  G 16840                                                                  
-  5LI  L 19280        3/2-             959 KEV                                  
-  5LI2 L %P=? $ %D=? $ %N=? $ ISPIN=1/2                                         
-  5LI3 L WIDTHP=742 KEV                                                         
-  5LI CL           WIDTHD=40 KEV                                                
-  5LI  L 19450        7/2+             3.28 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=40 KEV                                                          
-  5LI CL           WIDTHD=1.82 MEV                                              
-  5LI  L 19710        5/2+             4.31 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=11 KEV                                                          
-  5LI CL           WIDTHD=2.03 MEV                                              
-  5LI  L 20530        1/2+             5.00 MEV                                 
-  5LI2 L %P=? $ %D=? $ %N=? $ ISPIN=1/2                                         
-  5LI3 L WIDTHP=222 KEV                                                         
-  5LI CL           WIDTHD=1.53 MEV                                              
-  5LI  L 22060        5/2-             15.0 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=928 KEV                                                         
-  5LI CL           WIDTHD=2.33 MEV                                              
-  5LI  L 23740        5/2+             5.43 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=234 KEV                                                         
-  5LI CL           WIDTHD=2.49 MEV                                              
-  5LI  L 25420        3/2+             534 KEV                                  
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=23 KEV                                                          
-  5LI CL           WIDTHD=467 KEV                                               
-  5LI  L 25440        7/2+             2.63 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=43 KEV                                                          
-  5LI CL           WIDTHD=1.94 MEV                                              
-  5LI  L 32530        1/2-             35.7 MEV                                 
-  5LI2 L %P=? $ %D=? $ ISPIN=1/2                                                
-  5LI3 L WIDTHP=8.75 MEV                                                        
-  5LI CL           WIDTHD=13 KEV                                                
                                                                                 
   5BE    ADOPTED LEVELS:UNOBSERVED                               ENSDF    201903
   5BE  H TYP=FUL$AUT=J.E. Purcell, C.G. Sheu$CUT=11-Jan-2018$CIT=ENSDF$         
