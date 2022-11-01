@@ -35,7 +35,7 @@
 207   c  FUND$This work is supported by the Office of Nuclear Physics,          
 207  2c  Office of Science, U.S. Department of Energy under contract            
 207  3c  DE-AC02-06CH11357.                                                     
-                                                                                
+
 207      REFERENCES                                              11NDS    201102
 207    R 1931CU01 JOUR RMPHA 3 427                                              
 207    R 1931MU02 JOUR ZEPYA 72 793                                             
@@ -479,33 +479,35 @@
 207    R 2008YA10 JOUR PYLBB 663 186                                            
 207    R 2009PI14 JOUR PYLBB 681 134                                            
 207    R 2009SY01 JOUR PRVCA 79 024316                                          
-                                                                                
-207PT    COMMENTS                                                ENSDF    201309
-207PT  H TYP=FUL$AUT=Balraj SINGH, Michael Birch$CIT=ENSDF$CUT=30-Sep-2013$     
+
+207PT    COMMENTS                                                ENSDF    202208
+207PT  H TYP=FUL$AUT=Balraj Singh$CIT=ENSDF$CUT=31-Aug-2022$                    
 207PT C  TITL$NUCLEAR DATA SHEETS FOR 207PT                                     
-207PT c  AUTH$BALRAJ SINGH AND MICHAEL BIRCH                                    
+207PT c  AUTH$Balraj Singh                                                      
 207PT c  INST$Department of Physics and Astronomy,                              
 207PT#c       McMaster University, Hamilton, Ontario,                           
 207PT#c       Canada, L8S 4M1                                                   
-207PT c  ABST$Information about the identification of {+207}Pt nuclide          
-207PT2c  from 2012Ku26 is presented                                             
-207PT c  CUT$Literature available up to Sept 30, 2013 has been consulted.       
+207PT c  ABST$Information about the identification of {+207}Pt nuclide from     
+207PT2c  2012Ku26 is presented                                                  
+207PT c  CUT$Literature available up to August 31, 2022 has been consulted.     
 207PT c  ACKN$                                                                  
-207PT c  FUND$Work supported by the office of Science of the U.S. Department    
-207PTxc  of Energy.                                                             
 207PT C  CIT$ENSDF                                                              
-                                                                                
-207PT    ADOPTED LEVELS                                          ENSDF    201309
+
+207PT    ADOPTED LEVELS                                          ENSDF    202208
+207PT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-AUG-2022$                    
 207PT  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=30-SEP-2013$  
-207PT  Q 6670      CA 2440   CA 10840  CA 1410   CA    1997MO25                 
-207PT cQ $S(2n)=7240, S(2p)=20490 from 1997Mo25 (theory).                       
-207PT cQ $ Q(|b{+-}n)=2010 {I420} deduced from values in 1997Mo25 and 2012Wa38  
+207PT  Q 6500      SY 2970   SY 10820  CA 710    SY    2021WA16,2019MO01        
+207PT cQ $Estimated uncertainties (2021Wa16): 500 for Q(|b{+-}) and S(n),       
+207PT2cQ 570 for Q(|a).                                                         
+207PT cQ $Q(|b{+-}), S(n) and Q(|a) from 2021Wa16. S(p) from 2019Mo01 (theory)  
+207PT cQ $Q(|b{+-}n)=1980 {I500}, S(2n)=7460 {I500} (syst, 2021Wa16).           
+207PT2cQ S(2p)=20430 from 2019Mo01 (theory).                                    
 207PT c  2012Ku26: {+207}Pt produced and identified in {+9}Be({+238}U,F),       
 207PT2c  E=1 GeV/nucleon reaction using SIS-18 synchrotron facility at GSI.     
 207PT3c  Target=1.6 g/cm{+2} {+9}Be placed at the entrance of projectile        
 207PT4c  Fragment Separator (FRS). Particle identification was achieved by      
 207PT5c  event-by-event in-flight analysis of time-of-flight, energy loss       
-207PT6c  measurement, and magnetic rigidity (TOF-|DE'-B|r). Time-of-flight      
+207PT6c  measurement, and magnetic rigidity (tof-|DE'-B|r). Time-of-flight      
 207PT7c  measured using two plastic scintillation detectors, energy loss or     
 207PT8c  deposit by ionization chambers (MUSIC), and magnetic rigidity by four  
 207PT9c  time-projection chambers (TPC), which also provided energy deposit     
@@ -517,38 +519,48 @@
 207PTFc  a scintillator for veto signal. Measured production cross section.     
 207PTGc  Comparison of measured |s with predictions from ABRABLA model and      
 207PTHc  EPAX-3 model                                                           
-207PT  L 0                              160 NS   GT                             
-207PT2 L %B-=?$ %B-N=?                                                          
-207PT cL $ Predicted %|b{+-}n=2.3 (1997Mo25)                                    
-207PT cL E$ the observed {+207}Pt fragments assumed to correspond to the g.s.   
-207PT cL J$ 3/2+ predicted (1997Mo25)                                           
-207PT cL T$ limiting value from time-of-flight of 160 ns in 2012Ku26. Actual    
+207PT c  No references for theoretical calculations exist in the NSR database   
+207PT2c  (www.nndc.bnl.gov/nsr/)                                                
+207PT  L 0                                                                      
+207PT2 L %B-=100$ %B-N=?                                                        
+207PT cL $Only the |b{+-} decay is expected, followed possibly by |b{+-}n       
+207PT2cL decay from theoretical T{-1/2}(|b)=9.2 s, T{-1/2}(|a)>10{+20} s        
+207PT3cL (2019Mo01), thus 100% |b{+-} decay is assigned by inference.           
+207PT cL $Theoretical T{-1/2}=9.2 s, %|b{+-n}=1 (2019Mo01)                      
+207PT cL $Theoretical T{-1/2}=                                                  
+207PT cL E$observed {+207}Pt fragments are assumed to correspond to the g.s.    
+207PT cL J$|W{-n}=3/2+ (theory, 2019Mo01); 9/2+ (syst, 2021Ko07)                
+207PT cL T$limiting value from time-of-flight of 160 ns in 2012Ku26. Actual     
 207PT2cL |b-decay half-life is expected to be much longer as suggested by       
-207PT3cL >100 s from theoretical calculations (1997Mo25)                        
-207PT cL $ Production |s=0.008 nb {I3} (2012Ku26)                               
-                                                                                
-207AU    COMMENTS                                                         201105
+207PT3cL 9.2 s from theoretical calculations (2019Mo01), and 600 ms from        
+207PT4cL systematics (2021Ko07). From a decreasing trend of half-lives with     
+207PT5cL increasing neutron number in neutron-rich nuclei, expected             
+207PT6cL T{-1/2}<10 s from known half-lives of 10.3 s for {+204}Pt,             
+207PT7cL 22 s for {+203}Pt and 44 h for {+202}Pt.                               
+207PT cL $Production |s=0.008 nb {I3} (2012Ku26)                                
+
+207AU    COMMENTS                                                         202208
+207AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-AUG-2022$                    
 207AU  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=15-MAY-2011$  
 207AU C  TITL$NUCLEAR DATA SHEETS FOR 207AU                                     
-207AU c  AUTH$BALRAJ SINGH AND MICHAEL BIRCH                                    
+207AU c  AUTH$Balraj Singh                                                      
 207AU c  INST$Department of Physics and Astronomy,                              
 207AU#c       McMaster University, Hamilton, Ontario,                           
 207AU#c       Canada, L8S 4M1                                                   
-207AU c  ABST$ Information about the identification and production of the       
+207AU c  ABST$Information about the identification and production of the        
 207AU2c  {+207}Au nuclide is presented.                                         
-207AU c  CUT$Literature available up to May 15, 2011 has been consulted.        
+207AU c  CUT$Literature available up to August 31, 2022 has been consulted.     
 207AU C  CIT$ENSDF                                                              
 207AU c  FUND$                                                                  
-                                                                                
-207AU    ADOPTED LEVELS                                                   201105
+
+207AU    ADOPTED LEVELS                                                   202208
+207AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-AUG-2022$                    
 207AU  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=15-MAY-2011$  
-207AU  Q 5.7E3     SY4.7E3   SY8.5E3   SY1.5E3   SY    2012WA38                 
-207AU CQ Note: Current evaluation has used the following Q record               
-207AU  Q  5410     SY 4570   SY  8330  CA  1530  CA    2011AUZZ,1997MO25        
-207AU CQ $ Estimated uncertainties in 2011AuZZ: 330 for Q-, 500 for SN.         
-207AU CQ $ Q- and SN from 2011AuZZ, SP and QA from 1997Mo25                     
-207AU CQ $ Q(B-N)=2070 300, ^S(2n)=8040 420 (syst,2011AuZZ),                    
-207AU2CQ ^S(2p)=19170 (1997Mo25,calculated)                                     
+207AU  Q  5850     SY 4520   SY  8690  SY   1310 SY    2021WA16                 
+207AU cQ $Estimated uncertainties (2021Wa16): 300 for Q(|b{+-}), 420 for S(n)   
+207AU2cQ and S(p), 500 for Q(|a).                                               
+207AU cQ $Q(|b{+-}n)=2230 {I300}, S(2n)=8210 {I360}, S(2p)=19620 {I500}         
+207AU2cQ (syst, 2021Wa16)                                                       
 207AU c  2010Al24: {+207}Au nuclide identified in {+9}Be({+238}U,X) reaction    
 207AU2c  with a beam energy of 1 GeV/nucleon produced by the SIS synchrotron    
 207AU3c  at GSI facility. Target=2500 mg/cm{+2}. The fragment residues were     
@@ -559,44 +571,60 @@
 207AU8c  multisampling ionization chambers. The FRS magnet was tuned to         
 207AU9c  center on {+210}Au, {+216}Pb, {+219}Pb, {+227}At and {+229}At          
 207AUAc  nuclei along the central trajectory of FRS.                            
-207AU c  Unambiguous identification of nuclides required the separation of      
-207AU2c  different charge states of the nuclei passing through the FRS. At      
-207AU3c  1 GeV/nucleon incident energy of {+238}U, fraction of fully stripped   
-207AU4c  {+226}Po nuclei was about 89%. Through the measurement of difference in
-207AU5c  magnetic rigidity in the two sections of the FRS and the difference    
-207AU6c  in energy loss in the two ionization chambers, the charge state of     
-207AU7c  the transmitted nuclei was determined, especially, that of the singly  
-207AU8c  charged (hydrogen-like) nuclei which preserved their charge in the     
-207AU9c  current experimental setup. Measured production cross sections with    
-207AUAc  10% statistical and 20% systematic uncertainties                       
-207AU c  Criterion established in 2010Al24 for acceptance of identification of  
-207AU2c  a new nuclide: 1. number of events should be compatible with the       
-207AU3c  corresponding mass and atomic number located in the expected range     
-207AU4c  of positions at both image planes of the FRS spectrometer; 2. number   
-207AU5c  of events should be compatible with >95% probability that at least     
-207AU6c  one of the counts does not correspond to a charge-state contaminant.   
-207AU7c  Comparisons of measured |s with model predictions using the            
-207AU8c  computer codes COFRA and EPAX.                                         
+207AUBc  Unambiguous identification of nuclides required the separation of      
+207AUCc  different charge states of the nuclei passing through the FRS. At      
+207AUDc  1 GeV/nucleon incident energy of {+238}U, fraction of fully stripped   
+207AUEc  {+226}Po nuclei was about 89%. Through the measurement of difference in
+207AUFc  magnetic rigidity in the two sections of the FRS and the difference    
+207AUGc  in energy loss in the two ionization chambers, the charge state of     
+207AUHc  the transmitted nuclei was determined, especially, that of the singly  
+207AUIc  charged (hydrogen-like) nuclei which preserved their charge in the     
+207AUJc  current experimental setup. Measured production cross sections with    
+207AUKc  10% statistical and 20% systematic uncertainties                       
+207AULc  Criterion established in 2010Al24 for acceptance of identification of  
+207AUMc  a new nuclide: 1. number of events should be compatible with the       
+207AUNc  corresponding mass and atomic number located in the expected range     
+207AUOc  of positions at both image planes of the FRS spectrometer; 2. number   
+207AUPc  of events should be compatible with >95% probability that at least     
+207AUQc  one of the counts does not correspond to a charge-state contaminant.   
+207AURc  Comparisons of measured |s with model predictions using the            
+207AUSc  computer codes COFRA and EPAX.                                         
+207AU c  2017Ca12: production of {+207}Au in {+9}Be({+238}U,X),E=1 GeV/nucleon  
+207AU2c  using FRS separator and segmented silicon detectors (SIMBA) at         
+207AU3c  UNILAC-GSI facility.                                                   
+207AU c  Theoretical calculations:                                              
+207AU c  2021Ku17: calculated shape evolution, quadrupole deformation           
+207AU2c  parameter, electric quadrupole moment, single-particle energy levels,  
+207AU3c  binding energy, nuclear charge radius, neutron and proton rms radii,   
+207AU4c  and neutron skin thickness using Hartree-Fock-Bogoliubov Model.        
+207AU c  2003Fa08: calculated Q values, half-life, |b{+-}n probability, logft,  
+207AU2c  first-forbidden to total ratio for the decay using spherical QRPA      
+207AU3c  with several interactions.                                             
 207AU  L 0                               300 NS  GT                             
-207AU2 L %B-=? $ %B-N=?                                                         
-207AU cL $ Production |s=1.65 nb (from e-mail reply of Oct 29, 2010 from        
-207AU2cL H. Alvarez-Pol, which also stated that further analysis was in         
-207AU3cL progress)                                                              
-207AU cL $The |b{+-} and delayed neutron decay are the only decay modes expected
-207AU cL E$ it is assumed that the observed fragments correspond to nuclei in   
-207AU2cL their ground state                                                     
-207AU cL $ From A/Z plot (figure 1 in 2010Al24), 8 events are assigned to       
+207AU2 L %B-=100 $ %B-N=?                                                       
+207AU cL $Only the |b{+-} decay is expected, followed possibly by |b{+-}n       
+207AU2cL decay from theoretical T{-1/2}(|b)=23.4 s, T{-1/2}(|a)>10{+20} s       
+207AU3cL (2019Mo01), thus 100% |b{+-} decay is assigned by inference.           
+207AU cL $Theoretical T{-1/2}=23.4 s, %|b{+-n}=3 (2019Mo01)                     
+207AU cL $Theoretical T{-1/2}=                                                  
+207AU cL $From A/Z plot (Fig. 1 in 2010Al24), eight events are assigned to      
 207AU2cL {+207}Au                                                               
-207AU cL T$ lower limit from time-of-flight as given in 2006Ca30 for a similar  
-207AU2cL setup. Actual half-life is expected to be much larger as suggested by  
-207AU3cL the calculated value of >100 s for |b decay and >10{+20} s for |a decay
-207AU4cL (1997Mo25); and systematic value of 10 s for |b decay (2011AuZY)       
-207AU cL J$ 3/2+ from systematics (2011AuZY), and 1/2+ predicted in 1997Mo25    
-207AU2cL calculations                                                           
-207AU cL $ Production cross section measured in 2010Al24, values are given      
-207AU2cL in figure 2, plot of |s versus mass number for Au isotopes.            
-207AU3cL Statistical uncertainty=10%, systematic uncertainty=20%                
-                                                                                
+207AU cL E$it is assumed that the observed fragments correspond to nuclei in    
+207AU2cL their ground state                                                     
+207AU cL J$|W{-p}=3/2+ (2019Mo01, theory); 3/2+ from systematics (2021Ko07)     
+207AU cL T$lower limit of 300 ns from time-of-flight as given in 2006Ca30 for a 
+207AU2cL similar setup. Actual half-life is expected to be much larger as       
+207AU3cL suggested by the theoretical value of 23.4 s ((2019Mo01) for |b decay; 
+207AU4cL and systematic value of 3 s (2021Ko07). From a decreasing trend of     
+207AU5cL half-lives with increasing neutron number in neutron-rich nuclei,      
+207AU6cL expected T{-1/2}<40 s from known half-lives of 40 s for {+206}Au,      
+207AU7cL 32 s for {+205}Au and 40 s for {+204}Au.                               
+207AU cL $Production cross section measured in 2010Al24, values are given       
+207AU2cL in Fig. 2, plot of |s versus mass number for Au isotopes, with         
+207AU3cL statistical uncertainty=10%, and systematic uncertainty=20%            
+207AU cL $Production |s=1.65 nb (from e-mail reply of Oct 29, 2010 from         
+207AU2cL H. Alvarez-Pol)                                                        
+
 207HG    ADOPTED LEVELS                                          11NDS    201102
 207HG  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207HG2 H CUT=1-Aug-2010$                                                        
@@ -610,7 +638,7 @@
 207HG CL T$from |b(t) and |g(t) following 207HG B- DECAY (1981JoZW)             
 207HG CL CONF$Expected |n(2g{-9/2}){++1} configuration. The assignment is       
 207HG2CL tentative                                                              
-                                                                                
+
 207TL    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -841,7 +869,7 @@
 207TL  L 8050        (7/2+,9/2+)                                            B  ?
 207TL2 L XREF=D$                                                                
 207TL CL J$L=4 in 208PB(D,3HE),(POL D,3HE)                                      
-                                                                                
+
 207TL    207HG B- DECAY                1981JOZW                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -925,7 +953,7 @@
 207TL  G 2009.5     3 24                                                        
 207TL  L 3591.7     4 (7/2,9/2+)                                               ?
 207TL  G 1909.2     3 2                                                        ?
-                                                                                
+
 207TL    207TL IT DECAY (1.33 S)       1965EC02                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -947,7 +975,7 @@
 207TL CL T$From 1965EC02, based on I|g(t)                                       
 207TL  G 997.1      3 87.26  21[M4]                    0.1460 21                
 207TL CG E$1000 in 1965EC02                                                     
-                                                                                
+
 207TL    211BI A DECAY                 1991RY01,1976BL13         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -991,7 +1019,7 @@
 207TL CA E$Not observed experimentally. Energy deduced from Q(|a) and the level 
 207TL2CA energy for the 11/2- isomer                                            
 207TL CA IA$Upper limit deduced by assuming HF(5299|a)=10                       
-                                                                                
+
 207TL    205TL(T,P)                    1969HA11                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1059,7 +1087,7 @@
 207TL  L 4352         1/2+                              0                       
 207TL  L 4536         1/2+                              0                       
 207TL  L 4574                                                                   
-                                                                                
+
 207TL    207PB(MU-,G)                  1981BU14,1983BU02         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1083,7 +1111,7 @@
 207TL CL T$differs from the adopted value, but such a short half-life is        
 207TL2CL characteristic for the |m- capture process (1981BU14,1983BU02)         
 207TL  G 351.06     4 6.3    12 M1+E2    +0.271  4      0.243 4                 
-                                                                                
+
 207TL    208PB(G,P)                    1995BO28                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1103,7 +1131,7 @@
 207TL  L 1348.18   16 11/2-                                                 B   
 207TL  L 1682.58   19 5/2+                                                  B   
 207TL  L 3474       67/2+                                                       
-                                                                                
+
 207TL    208PB(E,E'P)                  1994BO39,1995BO23         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1128,7 +1156,7 @@
 207TL CL CONF$|p(2d{-5/2}){+-1}                                                 
 207TL  L 3470         7/2+                                                      
 207TL CL CONF$|p(1g{-7/2}){+-1}                                                 
-                                                                                
+
 207TL    208PB(P,2P),208PB(POL P,2P)   2002NE12,1995CO25         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1149,7 +1177,7 @@
 207TL  L 351.06     5 3/2+                                                  A   
 207TL  L 1348.18   16 11/2-                                                 B   
 207TL  L 1682.58   19 5/2+                                                  B   
-                                                                                
+
 207TL    208PB(D,3HE),(POL D,3HE)      1992GR19,1984LA26         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1229,7 +1257,7 @@
 207TL  L 7400                                           2+5                 A  ?
 207TL  L 7750                                           4+1                 A  ?
 207TL  L 8050         (7/2+,9/2+)                       4                   A  ?
-                                                                                
+
 207TL    208PB(T,A),(POL T,A)          1970BA07,1977FL04         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1270,7 +1298,7 @@
 207TL  L 4920       6                                                           
 207TL  L 4982       6                                                           
 207TL  L 5037       6                                                           
-                                                                                
+
 207TL    208PB(A,A'P)                  2004HU04,2003HU13         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1287,7 +1315,7 @@
 207TL  L 1348.18   16 11/2-                                                 B   
 207TL  L 1682.58   19 5/2+                                                  B   
 207TL  L 3474       6 7/2+                                                      
-                                                                                
+
 207TL    208PB(11B,12C)                1974FO22                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1303,7 +1331,7 @@
 207TL  L 350          3/2+                                        3.2           
 207TL  L 1340         11/2-                                      11.2           
 207TL  L 1674         5/2+                                        4.4           
-                                                                                
+
 207TL    208PB(17O,18F)                1987FE04                  11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1318,7 +1346,7 @@
 207TL  L 350          3/2+                                       3.26           
 207TL  L 1520         11/2-,5/2+                                                
 207TL CL E$Unresolved doublet including 1348.05-keV and 1682.48-keV states.     
-                                                                                
+
 207TL    208PB(136XE,XG)               2000RE12,1999REZT         11NDS    201102
 207TL  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207TL2 H CUT=1-Aug-2010$                                                        
@@ -1361,7 +1389,7 @@
 207TL  G 479.9     2 100     10                                                 
 207TL  L 4418.0     5                                                           
 207TL  G 604.9     2 53       7                                                 
-                                                                                
+
 207PB    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -2834,7 +2862,7 @@
 207PB  L 22890     80                                                       G   
 207PB2 L XREF=P                                                                 
 207PB CL E$Possible isobaric analog state                                       
-                                                                                
+
 207PB    207TL B- DECAY                1988HI14,1967Da10         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -2901,7 +2929,7 @@
 207PB4CG 0.022 7 (private communication from first author in 1988Hi14, FEBRUARY 
 207PB5CG 1993) leading to the same ratio of IG(898G)/IG(351G)=0.0202 7.         
 207PB6CG Other: 0.270% 25 in 1968Br17.                                          
-                                                                                
+
 207PB    207PB IT DECAY                                          11NDS    201102
 207PB  H TYP=MOD$AUT=J.Tuli$DAT=17-Aug-2015$COM=Ran BRICC for S G recrds$       
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
@@ -2931,7 +2959,7 @@
 207PB  G 1063.656   3 88.8   13 M4+E5    +0.02   1     0.1257                   
 207PBS G  KC=0.0942 14$LC=0.0238 4$MC=0.00589 9                                 
 207PBS G  NC=0.001508 22$OC=0.000296 5$PC=2.87E-5 4                             
-                                                                                
+
 207PB    MUONIC ATOM                   1980BU12                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -2956,7 +2984,7 @@
 207PB  L 2669.05   24 7/2+                                                      
 207PB CL E$muonic isomer shift=6.6 KEV 6                                        
 207PB  G 2099.43   9  4.4    5                                                  
-                                                                                
+
 207PB    207BI EC DECAY                                          11NDS    201102
 207PB  H TYP=FMT$AUT=J. Tuli$DAT=7-Mar-2012$COM=Moved some EKC,ELC to 2 G rec$  
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
@@ -3108,7 +3136,7 @@
 207PB cG EMC+$ 0.00013 3, unweighted average of 0.00010 {I2} (1974Av03)         
 207PB2cG      and 0.000157 {I1} (1988Fu05).                                     
 207PB cG IPC$ |a{-|p} = 0.00025 {I5} 1971Al03; M1 theory 0.00027.               
-                                                                                
+
 207PB    211PO A DECAY (0.516 S)       1975JA04,2001Ch66         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -3177,7 +3205,7 @@
 207PBS G NC=0.001507 22$OC=0.000296 5$PC=2.87E-5 4                              
 207PB CG E$From adopted gammas                                                  
 207PB CG RI$From I(|g+ce)(1063|g)=I(5848.2|a) and |a(1063|g)=0.1257.            
-                                                                                
+
 207PB    211PO A DECAY (25.2 S)        1989KU08,1962PE15         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -3218,7 +3246,7 @@
 207PB  A 7275      15 91.05  15 1.90E3 38                                       
 207PB CA IA$Deduced by the evaluators as 100%-|S(IA{-i}); 91% in 1962PE15       
 207PB  G 1063.656   3                                                           
-                                                                                
+
 207PB    206PB(N,G) E=RES              2007BO24                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -3811,7 +3839,7 @@
 207PB cL $g|G{-n}=1263.0 eV, g|G{-|g}=3.58 eV                                   
 207PB  L SN+623.900    1/2-                            1        0.34            
 207PB cL $g|G{-n}=232.0 eV, g|G{-|g}=0.34 eV                                    
-                                                                                
+
 207PB    206PB(D,P)                    1970MO21,1970JOZS         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -3918,7 +3946,7 @@
 207PB  L 5576      13                                                       D   
 207PB  L 5619      13                                                       D   
 207PB  L 5693      13                                   (2,4)               D   
-                                                                                
+
 207PB    206PB(D,PG)                   1997RA17                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4102,7 +4130,7 @@
 207PB  L 6214.0     3                                           17        3     
 207PB  G 5316.1     3 100     5                                                 
 207PB  G 6213.8    10  17     3                                                 
-                                                                                
+
 207PB    206PB(118SN,117SN)            2003PE08                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4132,7 +4160,7 @@
 207PB cL CONF$|n(3d{-5/2}){++1}                                                 
 207PB  L 4630         1/2+                                      1.10            
 207PB cL CONF$|n(4s{-1/2}){++1}                                                 
-                                                                                
+
 207PB    207PB(G,G'),(POL G,G')        2003En07,1980Ch22,2009Pi1411NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4289,7 +4317,7 @@
 207PB  G 6818       4                                                       A   
 207PB  L 7306       4(1/2,3/2)                                   3.0       8A   
 207PB  G 7306       4                                                       A   
-                                                                                
+
 207PB    207PB(E,E')                   1979PaZP,1981Pa04         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4472,7 +4500,7 @@
 207PB CL E$From 1979PaZP                                                        
 207PB  L 7283      AP                                                           
 207PB CL E$From 1979PaZP                                                        
-                                                                                
+
 207PB    207PB(N,N'G)                  2000Ka07,1995AN36         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4738,7 +4766,7 @@
 207PB  G    3622.6       100                                                    
 207PB  L 4479.0                                                                ?
 207PB  G 2846.4     5                                                       c  ?
-                                                                                
+
 207PB    207PB(N,N')                                             11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -4772,7 +4800,7 @@
 207PB  L 4128                                                                   
 207PB  L 4368                                                                   
 207PB  L 4386                                                                   
-                                                                                
+
 207PB    207PB(P,P')                   1975WA03,1983BA44         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5053,7 +5081,7 @@
 207PB  L 6939       9                                                           
 207PB  L 6955       9                                                           
 207PB  L 7048       9                                                           
-                                                                                
+
 207PB    207PB(P,P'G) IAR              1981DI08                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5094,7 +5122,7 @@
 207PB  L 6150        (1/2+,3/2+)                                                
 207PB CL J$Enhanced on s1/2 resonance. Probable                                 
 207PB2CL CONF$((N,4S1/2)(N,3P3/2,-1)(N,3P1/2,-1))                               
-                                                                                
+
 207PB    207PB(D,D')                   1970MO21,1971Un01         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5217,7 +5245,7 @@
 207PB  L 5514      22                                                           
 207PB  L 5526      22                                                           
 207PB  L 5588      22                                                           
-                                                                                
+
 207PB    207PB(A,A')                   1967AL14,1966AL07         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5243,7 +5271,7 @@
 207PB  L 5200                                                                   
 207PB  L 5500                                                                   
 207PB  L 5800                                                                   
-                                                                                
+
 207PB    COULOMB EXCITATION            1972Ha59,1971GR33,1970Kl0311NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5323,7 +5351,7 @@
 207PB CG RI$From 1971Gr31                                                       
 207PB  G 2092.7    6  98     GT                                                 
 207PB CG RI$From 1971Gr31                                                       
-                                                                                
+
 207PB    208PB(G,N)                    1981BI13                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5339,7 +5367,7 @@
 207PB  L 0            1/2-                                                      
 207PB  L 570          5/2-                                                      
 207PB  L 898          3/2-                                                      
-                                                                                
+
 207PB    208PB(P,D),(POL P,D)          1971SM04,1982Di17,1997Ma2811NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5418,7 +5446,7 @@
 207PB  L 5600      20                                                           
 207PB  L 5690      20                                                           
 207PB  L 6780      20                                                           
-                                                                                
+
 207PB    208PB(D,T),(POL D,T)          1970MO21                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5501,7 +5529,7 @@
 207PB  L 5418      13                                                           
 207PB  L 5527      13                                                           
 207PB  L 5611      13                                                          ?
-                                                                                
+
 207PB    208PB(3HE,A)                  1978GA23,1978DU13,1969AL1811NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5653,7 +5681,7 @@
 207PB CL CONF$|n(2d{-5/2}){+-1}                                                 
 207PB  L 22890     80                                                           
 207PB CL E$Seen in 1978Ga09.                                                    
-                                                                                
+
 207PB    208PB(12C,13C)                1976To08,1984Vo06,1993Yo0111NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5696,7 +5724,7 @@
 207PB  L 2340         7/2-                                       8.5            
 207PB CL S$6.4 (1976To08)                                                       
 207PB cL CONF$|n(2f{-7/2}){+-1}                                                 
-                                                                                
+
 207PB    208PB(20NE,21NE)              1990FO04                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5725,7 +5753,7 @@
 207PB CL CONF$|n(2f{-7/2}){+-1}                                                 
 207PB  L 3410         9/2-                                      6.90            
 207PB CL CONF$|n(1h{-9/2}){+-1}                                                 
-                                                                                
+
 207PB    208PB(32S,33SG)               1993CO01                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5748,7 +5776,7 @@
 207PB  L 2339.8     7 7/2-                                                      
 207PB cL CONF$|n(2f{-7/2}){+-1}                                                 
 207PB  G 1770.2     5                                                           
-                                                                                
+
 207PB    208PB(136XE,XG),(208PB,XG)    2000RE12                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5775,7 +5803,7 @@
 207PB CL CONF$94%|n(1i{-13/2}){+-1}x3{+-} and 6%|n(1f{-7/2}){+-1}x(3{+-}){+2}   
 207PB2CL (2000RE12)                                                             
 207PB  G 2485                                                                   
-                                                                                
+
 207PB    209BI(MU-,NU2NG)              2007ME09,1971BA10         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5878,7 +5906,7 @@
 207PB  L 2728.7     7 9/2+                                      3.5       5     
 207PB  G 389        1 2.0    8                                                  
 207PB  G 1095       1 2.8    4                                                  
-                                                                                
+
 207PB    209BI(PI-,2NG)                1978BE24                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5902,7 +5930,7 @@
 207PB CL E$1978Be24 suggests that additional 1434 KEV transition deexcites      
 207PB2CL this level. However, EG is inconsistent with such a placement.         
 207PB  G 1769.7     5 0.004  1                                                  
-                                                                                
+
 207PB    209BI(D,A),(P,3HE)            1971Ya05,1971Ko04         11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5946,7 +5974,7 @@
 207PB  L 5190                                                                   
 207PB  L 5530                                                                   
 207PB  L 5810                                                                   
-                                                                                
+
 207PB    238U(206PB,XG)                1998HE02                  11NDS    201102
 207PB  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PB2 H CUT=1-Aug-2010$                                                        
@@ -5964,7 +5992,7 @@
 207PB cL E$Rounded off from adopted levels                                      
 207PB  L 2339.7    10 7/2-                                                      
 207PB  G 1770      1                                                            
-                                                                                
+
 207BI    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -6555,7 +6583,7 @@
 207BI CL J$672.5G to 29/2-. The assignment is tentative                         
 207BI CL CONF$|p((1h{-9/2}){++1})~#|n(i{-13/2}{+-2}){-12{++}}                   
 207BI  G 672.5      5 100                                                   b   
-                                                                                
+
 207BI    207BI IT DECAY (182 US)       1969BE47,1972MA24,1978LO1211NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -6650,7 +6678,7 @@
 207BI3CG value may be a misprint. A ratio of 0.55 would give good agreement     
 207BIS G KC=0.0223 4$LC=0.00844 12$MC=0.00214 3$NC+=0.000666 10                 
 207BIS G NC=0.000548 8$OC=0.0001070 15$PC=1.069E-5 15                           
-                                                                                
+
 207BI    207PO EC DECAY                1978SC12,1970AS01         11NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -6993,7 +7021,7 @@
 207BIS G CC=0.001366 20$KC=0.000906 13$LC=0.0001360 19$MC=3.14E-5 5$NC+=0.000293
 207BIS G NC=7.99E-6 12$OC=1.630E-6 23$PC=1.94E-7 3$IPC=0.000283 4               
 207BI CG M$EKC=0.0010 3 (ICE(K)=0.022 4 in 1958Ar56) (1970As01)                 
-                                                                                
+
 207BI    211AT A DECAY                 1975JA04,2001CH66         11NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -7054,7 +7082,7 @@
 207BI  A 4895.4    110.000096LT  9.2   GT                                       
 207BI CA E$From Q|a and adopted level energy                                    
 207BI CA IA$From 2001Ch66                                                       
-                                                                                
+
 207BI    205TL(A,2NG),208PB(D,3NG)     1978LO12,1979LO04,1969Be4711NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -7235,7 +7263,7 @@
 207BI  L 4559.7    11 (31/2-)                                                   
 207BI CL CONF$|p(1h{-9/2}{++1})~#|n(i{-13/2}{+-2}){-12{++}}                     
 207BI  G 672.5     5  10     LT                                             b   
-                                                                                
+
 207BI    206PB(3HE,D),(A,T)            1973ER08,1969RIZX         11NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -7294,7 +7322,7 @@
 207BI CL L$L=1 with ^S=0.61 for the doublet at 3310 KEV and 3345 KEV            
 207BI  L 3468       5 (3/2-)                           (1)       0.19           
 207BI  L 3530       5 (3/2-)                           (1)       0.11           
-                                                                                
+
 207BI    209BI(P,T)                    1973ER05                  11NDS    201102
 207BI  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207BI2 H CUT=1-Aug-2010$                                                        
@@ -7352,7 +7380,7 @@
 207BI  L 2174       5                                                           
 207BI  L 2231       5                                                           
 207BI  L 2265       5                                                           
-                                                                                
+
 207PO    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207PO  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PO2 H CUT=1-Aug-2010$                                                        
@@ -7952,7 +7980,7 @@
 207POS G KC=0.0825 12$LC=0.01420 20$MC=0.00334 5$NC+=0.001063 15                
 207POS G NC=0.000860 12$OC=0.000180 3$PC=2.33E-5 4                              
 207PO CG M$EKC=0.080 4; A2=-0.09 1, A4=0.04 8  in 208PB(A,5NG),206PB(A,3NG).    
-                                                                                
+
 207PO    207PO IT DECAY (2.79 S)       1978SC12                  11NDS    201102
 207PO  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PO2 H CUT=1-Aug-2010$                                                        
@@ -7995,7 +8023,7 @@
 207POS G NC=0.0490 7$OC=0.00945 14$PC=0.000897 13                               
 207PO CG M$EKC=0.224 18. K:L12:L3:M:N+=100.0 17:239 4:77.4 19:86.1 21:34.3 15   
 207PO CG MR$MR(M4/E3)<0.03                                                      
-                                                                                
+
 207PO    207AT EC DECAY                1981CH38,1981CH39         11NDS    201102
 207PO  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PO2 H CUT=1-Aug-2010$                                                        
@@ -8711,7 +8739,7 @@
 207PO  G 2342.65   10 16.3   12                                             f   
 207PO  G 2772.7     4 2.1     3                                             f   
 207PO  G 3458.3     7 0.5    AP                                             f   
-                                                                                
+
 207PO    211RN A DECAY                 1971GO35,1972AS11         11NDS    201102
 207PO  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PO2 H CUT=1-Aug-2010$                                                        
@@ -8770,7 +8798,7 @@
 207PO  A 5179      3  2.6E-3 2    28   3                                        
 207PO  L  811      4   9/2-                                                 B   
 207PO  A 5055      4  6E-4   2    23   8                                        
-                                                                                
+
 207PO    208PB(A,5NG),206PB(A,3NG)     1985RA18                  11NDS    201102
 207PO  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207PO2 H CUT=1-Aug-2010$                                                        
@@ -8918,7 +8946,7 @@
 207POS G KC=0.0825 12$LC=0.01420 20$MC=0.00334 5$NC+=0.001063 15                
 207POS G NC=0.000860 12$OC=0.000180 3$PC=2.33E-5 4                              
 207PO CG M$EKC=0.080 4; A2=-0.09 1, A4=0.04 8                                   
-                                                                                
+
 207AT    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207AT  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207AT2 H CUT=1-Aug-2010$                                                        
@@ -9270,7 +9298,7 @@
 207AT CG E$From 207RN EC DECAY                                                  
 207AT  G 1806.1     8                                                           
 207AT CG E$From 207RN EC DECAY                                                  
-                                                                                
+
 207AT    207RN EC DECAY                1975ZEZY,1973KEZP         11NDS    201102
 207AT  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207AT2 H CUT=1-Aug-2010$                                                        
@@ -9504,7 +9532,7 @@
 207AT  G 951.8      4 8       3                                                 
 207AT  G 1176.3     6                                                           
 207AT  G 1806.1     8                                                           
-                                                                                
+
 207AT    211FR A DECAY                 2005KU06                  11NDS    201102
 207AT  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207AT2 H CUT=1-Aug-2010$                                                        
@@ -9546,7 +9574,7 @@
 207AT  L 686.7      6 13/2-                                                     
 207AT  A 5866      6  0.009  5    15   9                                        
 207AT  G 686.7     6            E2                                              
-                                                                                
+
 207AT    204PB(6LI,3NG)                1981SJ01                  11NDS    201102
 207AT  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207AT2 H CUT=1-Aug-2010$                                                        
@@ -9624,7 +9652,7 @@
 207AT  G 219.6      3 13      1 E1                                              
 207AT CG M$A2=-0.11 7 A4=0.1 1; ECC deduced from an intensity balance in        
 207AT2CG the 108-ns delayed spectrum.                                           
-                                                                                
+
 207RN    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207RN  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RN2 H CUT=1-Aug-2010$                                                        
@@ -9775,7 +9803,7 @@
 207RN  L 3013       3 (37/2)                                                    
 207RN2 L XREF=C                                                                 
 207RN  G 172       1  100                                                       
-                                                                                
+
 207RN    207RN IT DECAY                2006HA17,1974RE06         11NDS    201102
 207RN  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RN2 H CUT=1-Aug-2010$                                                        
@@ -9816,7 +9844,7 @@
 207RN CG $234G was not seen in beam-on spectra, and hence was assigned to       
 207RN2CG depopulate the isomer directly                                         
 207RN CG M$EKC=3.6 9 from XK/IG in 1974Re06                                     
-                                                                                
+
 207RN    211RA A DECAY                 2003HE06,1967VA22         11NDS    201102
 207RN  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RN2 H CUT=1-Aug-2010$                                                        
@@ -9879,7 +9907,7 @@
 207RN  G 665.0     1 0.00059   [E2]                    0.0185                   
 207RNS G KC=0.01354 19$LC=0.00375 6$MC=0.000932 13$NC+=0.000301 5               
 207RNS G NC=0.000243 4$OC=5.15E-5 8$PC=6.87E-6 10                               
-                                                                                
+
 207RN    196PT(16O,5NG)                2003LU08                  11NDS    201102
 207RN  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RN2 H CUT=1-Aug-2010$                                                        
@@ -9935,7 +9963,7 @@
 207RN  G 710       1                                                            
 207RN  L 3013       3 (37/2)                                                    
 207RN  G 172       1                                                            
-                                                                                
+
 207FR    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 207FR  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207FR2 H CUT=1-Aug-2010$                                                        
@@ -9994,7 +10022,7 @@
 207FR  L 1885.2     9                                                           
 207FRX L XREF=B                                                                 
 207FR  G 730.4     5  100                                                       
-                                                                                
+
 207FR    211AC A DECAY                 2000He17,1968Va04         11NDS    201102
 207FR  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207FR2 H CUT=1-Aug-2010$                                                        
@@ -10017,7 +10045,7 @@
 207FR  L 0.0         9/2-              14.8 S    1                              
 207FR  A 7477      6 100         0.94  20                                       
 207FR CA E$Weighted average of 7472 KEV 10 (2000He17) and 7480 KEV 8 (1968VA04) 
-                                                                                
+
 207FR    181TA(30SI,4NG)               2008HA39                  11NDS    201102
 207FR  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207FR2 H CUT=1-Aug-2010$                                                        
@@ -10048,7 +10076,7 @@
 207FR  G 653.7     5  40     8                                                  
 207FR  L 1885.2     9                                                           
 207FR  G 730.4     5  20     6                                                  
-                                                                                
+
 207RA    ADOPTED LEVELS                                          11NDS    201102
 207RA  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RA2 H CUT=1-Aug-2010$                                                        
@@ -10085,7 +10113,7 @@
 207RA2CL (E|a{-1}=7331 KEV 15 and T1/2=63 MS 16) and the known isomer in the    
 207RA2CL daughter nuclide 203RN (E|a{-2}=6548 KEV 3 and T1/2=28 S 2) (1996Le09) 
 207RA CL CONF$((|p h{-9/2}){++6}{-0+}(|n i{-13/2}){+-1})                        
-                                                                                
+
 207RA    211TH A DECAY                 1995UU01                  11NDS    201102
 207RA  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207RA2 H CUT=1-Aug-2010$                                                        
@@ -10106,7 +10134,7 @@
 207RA  A   7792    14  100       1.2   AP                                       
 207RA CA E,IA$From 1995Uu01. It is assumed that the observed EA feeds directly  
 207RA2CA the 207RA GS                                                           
-                                                                                
+
 207AC    ADOPTED LEVELS                                          11NDS    201102
 207AC  H TYP=FUL$AUT=F.G. KONDEV, S. LALKOVSKI$CIT=NDS 112, 707 (2011)$         
 207AC2 H CUT=1-Aug-2010$                                                        
@@ -10140,4 +10168,62 @@
 207AC CL $EA=7693 KEV 25 form 1998Es02; superseded 7712 KEV 25 (1994Le05).      
 207AC2CL Other: 7734 KEV 50 (1998LuZV)                                          
 207AC CL $CONF=(P,H9/2,+1). The assignment is tentative                         
-                                                                                
+
+207TH    COMMENTS                                                         202208
+207TH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-AUG-2022$                    
+207TH C  TITL$NUCLEAR DATA SHEETS FOR 207TH                                     
+207TH c  AUTH$Balraj Singh                                                      
+207TH c  INST$Department of Physics and Astronomy,                              
+207TH#c       McMaster University, Hamilton, Ontario,                           
+207TH#c       Canada, L8S 4M1                                                   
+207TH c  ABST$Information about the identification and production of the        
+207TH2c  {+207}Th nuclide from 2022Ya15 is presented.                           
+207TH c  CUT$Literature available up to August 31, 2022 has been consulted.     
+207TH C  CIT$ENSDF                                                              
+207TH c  FUND$                                                                  
+
+207TH    ADOPTED LEVELS                                                   202208
+207TH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=31-AUG-2022$                    
+207TH  Q              8990   CA 1160   CA  8210  CA    2019MO01                 
+207TH cQ $S(2n)=19690, S(2p)=1120 (2019Mo01, theory)                            
+207TH c  2022Ya15: {+207}Th nuclide produced and identified in                  
+207TH2c  {+176}Hf({+36}Ar,5n){+207}Th,E({+36}Ar)=197-199 MeV reaction at the    
+207TH3c  sector focusing cyclotron of HIRFL, Lanzhou facility, followed by      
+207TH4c  mass separation of fragments of interest using gas-filled recoil       
+207TH5c  separator SHANS. Separated fragments were implanted in three           
+207TH6c  position-sensitive silicon strip detectors (PSSDs) surrounded by       
+207TH7c  eight non-position sensitive Si detectors. Measured evaporation        
+207TH8c  residues (ERs), E|a, and one ER-|a{-1}-|a{-2}-|a{-3}-|a{-4} correlated 
+207TH9c  |a-decay chain {+207}Th |) {+203}Ra |) {+199}Rn |) {+195}Po. Discussed 
+207THAc  odd-even staggering of Q(|a) for nuclei with Z=84-92 and N=102-126.    
+207TH c  Theoretical calculations: five primary references for decay            
+207TH2c  characteristics, and one for atomic masses are in the NSR              
+207TH3c  database (www.nndc.bnl.gov/nsr/) are listed in document records,       
+207TH4c  which can be accessed via web retrievals of the ENSDF database         
+207TH5c  (www.nndc.bnl.gov/ensdf/)                                              
+207TH d  Theoretical calculations:                                              
+207TH d  Theory (decay): 2022Yu01, 2021Ya06, 2019Sr04, 2013To12.                
+207TH d  Theory (atomic masses): 2013Ho05, 2013To12.                            
+207TH c                                                                         
+207TH c  Event #1: Evaporation residue: {+207}Th, energy=6448 keV (2022Ya15)    
+207TH c  E{-|a1}=8167 keV, |Dt{-|a1}=14.03 ms, assigned to {+207}Th |a decay.   
+207TH c  E{-|a2}=7593 keV, |Dt{-|a2}=0.322 ms, assigned to {+203}Ra |a decay.   
+207TH c  E{-|a3}=5461+1570 keV, |Dt{-|a3}=0.316 s, assigned to {+199}Rn |a      
+207TH2c  decay.                                                                 
+207TH c  E{-|a4}=6614 keV, |Dt{-|a4}=8.044 s, assigned to {+195}Po |a decay to  
+207TH2c  {+191}Pb, which decays 99.9% by |e+|b{++} decay                        
+207TH c                                                                         
+207TH  L 0                               10 MS   +46-5                          
+207TH2 L %A AP 100                                                              
+207TH cL $Only the |a-decay mode has been observed. From theoretical half-lives 
+207TH2cL of 1.24 s for |b decay and 15 ms for |a decay (2019Mo01), %|e+|b{++} is
+207TH3cL estimated as |<1.5%.                                                   
+207TH cL $Probability of misidentification of the decay chain (or that of random
+207TH2cL event) is estimated by 2022Ya15 as <1.0|*10{+-12}.                     
+207TH cL $Production |s of {+207}Th in {+176}Hf({+36}Ar,5n),                    
+207TH2cL E({+36}Ar)=197-199 MeV is estimated as 4 pb {I+9-3} (2022Ya15)         
+207TH cL J$|W{-n}=1/2+ in 2019Mo01 (theory)                                     
+207TH cL T$9.7 ms {I+466-44} (measured by 2022Ya15 from one correlated event)   
+207TH cL $Measured E|a=8167 keV {I21} (2022Ya15) from the decay of {+207}Th;    
+207TH2cL assumed to be a g.s. to g.s. transition                                
+
