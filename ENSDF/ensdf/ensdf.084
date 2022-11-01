@@ -70,7 +70,7 @@
  84  3c  A general 1.4% uncertainty is assumed in the quoted values of these    
  84  4c  coefficients.                                                          
  84   C  CIT$NDS 110,2815 (2009)                                                
-                                                                                
+
  84      REFERENCES                                              09NDS    200910
  84    R 1933KO02 JOUR ZEPYA 85 353                                             
  84    R 1939DO02 JOUR PHRVA 55 880                                             
@@ -386,93 +386,234 @@
  84    R 2009RE03 JOUR PLRAA 79 012506                                          
  84    R 2009ST04 JOUR PRVCA 79 015803                                          
  84    R 2009TU04 JOUR PANUE 72 960                                             
-                                                                                
- 84ZN    COMMENTS                                                ENSDF    201008
- 84ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
+
+ 84ZN    COMMENTS                                                ENSDF    202209
+ 84ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=09-SEP-2022$                    
  84ZN C  TITL$NUCLEAR DATA SHEETS FOR 84ZN                                      
  84ZN c  AUTH$BALRAJ SINGH                                                      
  84ZN c  INST$Department of Physics and Astronomy,                              
  84ZN#c       McMaster University, Hamilton, Ontario,                           
  84ZN#c       Canada, L8S 4M1                                                   
  84ZN c  ABST$Information about identification of the {+84}Zn nuclide is        
- 84ZN2c  presented.                                                             
- 84ZN c  CUT$Literature available up to August 15, 2010 has been consulted.     
+ 84ZN2c  presented, with two excited states.                                    
+ 84ZN c  CUT$Literature available up to September 09, 2022 has been consulted.  
  84ZN C  CIT$ENSDF                                                              
  84ZN c  FUND$                                                                  
-                                                                                
- 84ZN    ADOPTED LEVELS                                          ENSDF    201008
+
+ 84ZN    ADOPTED LEVELS, GAMMAS                                  ENSDF    202209
+ 84ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=09-SEP-2022$                    
  84ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-AUG-2010$                    
- 84ZN  Q 1.19E4    SY3.7E3   SY                        2012WA38                 
- 84ZN CQ Note: Current evaluation has used the following Q record               
- 84ZN  Q  11370    CA  3990  CA 19140  CA -10480 CA    1997MO25                 
- 84ZN cQ $ S(2n)=5530, S(2p)=35600 (1997Mo25,calculated)                        
- 84ZN c  2010Oh02: {+84}Zn nuclide identified in Be({+238}U,F) and              
+ 84ZN  Q 12260     SY 3610   SY 18730  SY -11020 SY    2021WA16                 
+ 84ZN cQ $Estimated uncertainties (2021Wa16): 400 for Q(|b{+-}), 500 for S(n),  
+ 84ZN2cQ 640 for S(p), 700 for Q(|a).                                           
+ 84ZN cQ $Q(|b{+-}n)=9360 {I400}, S(2n)=5660 {I400}, S(2p)=35690 {I890}         
+ 84ZN2cQ (syst,2021Wa16). Q(|b{+-}2n)=4960 {I400}, Q(|b{+-}3n)=1585 {I400}      
+ 84ZN3cQ (syst, deduced by evaluator from mass excesses in 2021Wa16)            
+ 84ZN c  2010Oh02: {+84}Zn nuclide identified in {+9}Be({+238}U,F) and          
  84ZN2c  Pb({+238}U,F) reactions with a {+238}U{+86+} beam energy of            
- 84ZN3c  345 MeV/nucleon produced by the cascade operation of the RBIF          
+ 84ZN3c  345 MeV/nucleon produced by the cascade operation of the RIBF-RIKEN    
  84ZN4c  accelerator complex of the linear accelerator RILAC and four           
  84ZN5c  cyclotrons RRC, fRC, IRC and SRC. Identification of {+84}Zn nuclei was 
  84ZN6c  made on the basis of magnetic rigidity, time-of-flight and energy loss 
- 84ZN7c  of the fragments using BigRIPS fragment separator. Experiments         
- 84ZN8c  performed at RIKEN facility.                                           
- 84ZN c  Based on A/Q spectrum and Z versus A/Q plot, 22 counts were assigned   
- 84ZN2c  to {+84}Zn isotope. (Q=charge state)                                   
- 84ZN c  2005Bo19: calculated half-life, |b-delayed neutron emission probability
- 84ZN  L 0             0+               633 NS   GT                             
- 84ZN2 L %B-=? $ %B-N=? $ %B-2N=?                                               
- 84ZN cL $ Measured |s=43 pb (2010Oh02), systematic uncertainty|?50%            
- 84ZN cL T$ lower limit from time-of-flight in 2010Oh02, as communicated to     
- 84ZN2cL the evaluator by T. Kubo in an e-mail reply of July 14, 2010. Actual   
- 84ZN3cL half-life is expected to be much longer as suggested by the calculated 
- 84ZN3cL values of 68.8 ms (1997Mo25), 65 ms, 387 ms (2002Pf04)                 
- 84ZN cL $Probability of misidentification of {+84}Zn isotope<0.001% (2010Oh02) 
- 84ZN cL $Calculated %|b{+-}n=35.0, %|b{+-}2n=3.8 (1997Mo25).                   
- 84ZN2cL Calculated %|b{+-}n=33.3, 100 (2002Pf04)                               
-                                                                                
- 84GA    ADOPTED LEVELS                                          09NDS    200910
+ 84ZN7c  of the fragments using BigRIPS fragment separator. Based on A/Q        
+ 84ZN8c  spectrum and Z versus A/Q plot, 22 counts were assigned to {+84}Zn     
+ 84ZN9c  isotope. Probability of misidentification of {+84}Zn isotope <0.001%   
+ 84ZNAc  (2010Oh02)                                                             
+ 84ZN c  2014XuZZ: {+84}Zn produced in {+9}Be({+238}U,F),E=345 MeV/nucleon at   
+ 84ZN2c  RIBF-RIKEN facility. Measured |b-decay curve, |b|g-coin, T{-1/2} of    
+ 84ZN3c  decay of {+84}Zn, and %|b{+-}n or Pn.                                  
+ 84ZN c  Theoretical calculations: seven primary references for structure and   
+ 84ZN2c  four primary references for decay characteristics retrieved from the   
+ 84ZN3c  NSR database at www.nndc.bnl.gov/nsr/ are listed in 'document'         
+ 84ZN4c  records which can be accessed via web retrieval of ENSDF database      
+ 84ZN5c  www.nndc.bnl.goc/ensdf/                                                
+ 84ZN d  Theory (structure): 2121So31, 2020Ab05, 2019Yu03, 2018Bh01, 2014Eb02,  
+ 84ZN2d  2013Ba14, 2013Si25.                                                    
+ 84ZN d  Theory (decay): 2019Yo02, 2016Sh39, 2014Mi23, 2005Bo19.                
+ 84ZN cG E,RI$From {+1}H({+85}Ga,2p|g) (2017Sh42).                              
+ 84ZN cL E$From E|g values.                                                     
+ 84ZN cL J(A)$Systematics of even-even nuclei, shell-model predictions and      
+ 84ZN2cL configuration=|pf{-5/2}{+2}~#|nd{-5/2}{+4}{-0+} (2017Sh42)             
+ 84ZN  XA1H(85GA,2PG)                                                           
+ 84ZN PN                                                                     6  
+ 84ZN  L 0             0+               53.6 MS  81                             
+ 84ZN2 L %B-=100 $ %B-N=73 26 (2014XuZZ) $ %B-2N=? $ %B-3N=?                    
+ 84ZNX L XREF=A                                                                 
+ 84ZN cL $%|b{+-}n from |b{+-}, |g data for {+84}Zn |) {+83}Ga |) {+82}Ge       
+ 84ZN2cL |b{+-}n decay chain (2014XuZZ)                                         
+ 84ZN cL $Theoretical T{-1/2}=42.7 ms, %|b{+-}n=50, %|b{+-}2n=1,                
+ 84ZN2cL %|b{+-}3n=0 (2019Mo01)                                                 
+ 84ZN cL $Theoretical T{-1/2}=44.1 ms, %|b{+-}n=31.5, 30.7;                     
+ 84ZN2cL %|b{+-}2n=0.52, 0.68; %|b{+-}3n=0, 0.003 (2021Mi17, two values for     
+ 84ZN3cL different fission barriers).                                           
+ 84ZN cL T$from 2014XuZZ, from (108.5|g)|b-coin data. Other: 65.0 ms {I60},     
+ 84ZN2cL from analysis of implant-|b correlated decay curve with theoretical    
+ 84ZN3cL %|b{+-}n values for {+84}Zn decay, half-lives and %|b{+-}n values      
+ 84ZN4cL daughter and grand-daughter decays. Evaluators prefer value from       
+ 84ZN5cL |b|g-coin data, although, 108.5|g from {+84}Zn to {+84}Ga remains to   
+ 84ZN6cL be confirmed. Weighted average of the two values is 61 ms {I6}.        
+ 84ZN cL $Measured |s=43 pb (2010Oh02), systematic uncertainty|?50%             
+ 84ZN cL $Configuration=|pf{-5/2}{+2}{-0+} (2017Sh42)                           
+ 84ZN  L 599       20  (2+)                                                 A   
+ 84ZNX L XREF=A                                                                 
+ 84ZN  G 599       20  100                                                      
+ 84ZN  L 1444      29  (4+)                                                 A   
+ 84ZNX L XREF=A                                                                 
+ 84ZN  G 845       21  100                                                      
+
+ 84ZN    1H(85GA,2PG)                  2017SH42                           202007
+ 84ZN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=09-SEP-2022$                    
+ 84ZN c  2017Sh42: |?270 MeV/nucleon secondary {+85}Ga beam was obtained        
+ 84ZN3c  from {+9}Be({+238}U,F),E=345 MeV/nucleon primary reaction, using       
+ 84ZN4c  BigRIPS separator for selection of ion based on B|r-|DE-B|r method at  
+ 84ZN5c  RIBF-RIKEN facility. For secondary reaction, 102-mm thick liquid       
+ 84ZN6c  hydrogen target was used which was surrounded by a time projection     
+ 84ZN7c  chamber (TPC). Measured E|g, I|g, |g|g-coin, outgoing protons using    
+ 84ZN8c  DALI2 array of 186 NaI(Tl) detectors for |g radiation and MINOS device 
+ 84ZN9c  for protons. The |g spectra were Doppler corrected using the reaction  
+ 84ZNAc  kinematics information from the MINOS system. Comparison with          
+ 84ZNBc  shell-model calculations.                                              
+ 84ZN cG E$From Doppler-corrected |g-spectra using reaction information from    
+ 84ZN2cG the MINOS system, and simulation of response of DALI2 array by GEANT4  
+ 84ZN3cG (2017Sh42)                                                             
+ 84ZN cG RI$In percent of detected (p,2p) reactions                             
+ 84ZN cL E$From E|g values.                                                     
+ 84ZN cL J$As proposed by 2017Sh42, based on systematics of even-even nuclei,   
+ 84ZN2cL and shell-model calculations.                                          
+ 84ZN cL E(A)$Configuration=|pf{-5/2}{+2}~#|nd{-5/2}{+4}{-0+} (2017Sh42)        
+ 84ZN  N  1.0                                                                   
+ 84ZN PN                                                                    C4  
+ 84ZN2PN $Intensities in percent of (p,2p) reactions                            
+ 84ZN  L  0            0+                                                       
+ 84ZN cL $Configuration=|pf{-5/2}{+2}{-0+} (2017Sh42)                           
+ 84ZN  L 599       20  (2+)                                                 A   
+ 84ZN  G 599       20  38    7                                               C  
+ 84ZN  L 1444      29  (4+)                                                 A   
+ 84ZN  G 845       21  11    3                                               C  
+
+ 84GA    ADOPTED LEVELS                                          ENSDF    202209
+ 84GA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=09-SEP-2022$                    
  84GA  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GA2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
- 84GA  Q 1.39E4    SY3.1E3   SY1.48E4  SY-1.03E4 SY    2012WA38                 
- 84GA CQ Note: Current evaluation has used the following Q record               
- 84GA  Q 13690     SY 3270   SY15010   SY-10280  SY    2009AUZZ                 
- 84GA CQ $Q(B-N)=8440 400 (syst), DQ-=400, DSN=400, DSP=640, DQA=720 (2009AUZZ).
- 84GA CQ $ The values in 2003AU03 are: Q-=14140 500, SN=2790 500,               
- 84GAaCQ SP=15100 640, QA=-10090 720, Q(B-N)=8720 450; all from systematics     
- 84GA c  {B{+84}Ga evaluated by A.A. Sonzogni, M. Fadil, and B. Pfeiffer }      
- 84GA C  1991Kr15: fission products, mass separation. Measured B, G, BG.  See   
- 84GAaC  also 2002PF04.                                                         
- 84GA C  2006PE20: 238U(n,F), measured G, G(T) following mass separation.       
- 84GA C  2009GR06: 238U(p,F), E=54 MeV, fission fragments decay studied using   
- 84GAaC  ORNL's Low-energy Radioactive Ion Beam Spectroscopy Station. Measured  
- 84GAaC  G, GB.                                                                 
- 84GA C  2009LeZZ: U(|g,F), E=50 MeV, fission fragments were mass separated and 
- 84GAaC  implanted on a tape system, measured |g, |b|g. The authors of this     
- 84GAaC  work propose two levels for 84GA on the basis of the gamma             
- 84GAaC  intensities in 84GE B- and 84GA B-N decays.  These gamma intensities   
- 84GAaC  are not published in 2009LeZZ, so it is hard to judge this idea.       
- 84GAaC  Also, with such a large Q(B-) (13.7 MeV), spin assignments from        
- 84GAaC  measured |g intensities are very difficult to make.  2009LeZZ suggest  
- 84GAaC  that the isomer would mainly decay by B-, so if there are two          
- 84GAaC  long-lived levels, the measured T1/2 and %B-N values will correspond   
- 84GAaC  to the GS.                                                             
- 84GA c  2009LeZZ is now published as Phys. Rev. C 80, 044308 (2009).           
- 84GA2c  The data in the published version are identical to those in preprint.  
- 84GA d  2008LeZV is superseded by 2009LeZZ                                     
- 84GA  L 0.0         (0-)              0.085 S   10                             
- 84GA2 L %B-=100$%B-N=70 15 (1991KR15,2002PF04)                                 
- 84GA CL $%B-N: from 1991Kr15, 2002PF04. Others: 80 15 (2009GR06), 47 10        
- 84GA2CL (2008WiZZ)                                                             
- 84GA CL T$from n(t) (1991Kr15,2002PF04). Other: 0.070 S 35 from fit to 867     
- 84GAaCL KEV |g, assigned to 83GE in 2006PE20 following 84GA B-N decay.  In     
- 84GAaCL 2009LeZZ, a fit to the 247.8 keV |g activity yields a half life of     
- 84GAaCL 0.075 S 33; this is another |g ray in 83GE populated in the 84GA B-N   
- 84GAaCL decay.                                                                 
- 84GA CL J$ from ^Paar model (2009LeZZ).                                        
- 84GA  L 0.0+X       (3-,4-)            0.085 S  LT                          M  
- 84GA2 L %B-=100$%B-N=?                                                         
- 84GA CL E$ level proposed by 2009LeZZ on the basis of gamma intensity balance  
- 84GAaCL in the daughter nuclides.                                              
- 84GA CL J$feeding of (4+) level in 84GE, |p from ^Paar model (2009LeZZ)        
-                                                                                
+ 84GA  Q 14054     30 2908   30 15090  SY -98404 SY    2021WA16                 
+ 84GA cQ $Estimated uncertainties (2021Wa16): 300 for S(p) and Q(|a)            
+ 84GA cQ $Q(|b{+-}n)=8811 {I30}, S(2n)=7306 {I30}, S(2p)=32940 {I400} (syst)    
+ 84GA2cQ (2021Wa16). Q(|b{+-}2n)=5180 {I30} (deduced by evaluator from          
+ 84GA3cQ mass excesses in 2021Wa16)                                             
+ 84GA c  1991Kr15: {+84}Ga produced and identified in {+238}U(p,F),E=600 MeV,   
+ 84GA2c  followed by mass separation of fission products. Measured |b-delayed   
+ 84GA3c  neutrons, T{-1/2} and %|b{+-}n from the decay of {+84}Ga at            
+ 84GA4c  CERN-ISOLDE facility.                                                  
+ 84GA c  2003Pe18, 2006Pe20: {+238}U(n,f), measured E|g, I|g, |g(t),            
+ 84GA2c  |g|g-coin, |b|g-coin following mass separation by ISOL method at the   
+ 84GA3c  PARRNe facility in Orsay.                                              
+ 84GA c  2009Le26 (also 2009Ve11): {+84}Ga isotope produced in U(|g,F),E=50 MeV 
+ 84GA2c  reaction at PARRNe on-line mass separator within the ALTO facility.    
+ 84GA3c  Bremsstrahlung beam was produced by 50-MeV electron beam hitting a     
+ 84GA4c  UC{-x} target, followed by mass separation of fission fragments.       
+ 84GA5c  Measured E|g, I|g, |b|g-coin. The authors propose an isomer based on   
+ 84GA6c  the gamma intensities from {+84}Ge |b{+-} decay and {+84}Ga |b-delayed 
+ 84GA7c  neutron decay.                                                         
+ 84GA d  2008LeZV and 2009LeZZ superseded by 2009Le26                           
+ 84GA c  2010Wi03 (also 2009Gr06): {+84}Ga produced in {+238}U(p,F),E(p)=54 MeV 
+ 84GA2c  reaction. Reaction products were accelerated to 225 MeV in the ORNL    
+ 84GA3c  Tandem van de Graaff generator. Measured E|g, I|g, |g|g-coin,          
+ 84GA3c  (fragment)|g-coin, (ion-tagged |g-ray spectra), |b|g(ion)-coin,        
+ 84GA4c  |bn|g-coin using an array composed of four Ge clover and two plastic   
+ 84GA5c  scintillator detectors. Comparison with spherical HFB calculations.    
+ 84GA6c  No evidence was found for the existence of two isomers in {+84}Ga,     
+ 84GA7c  as was proposed in 2009Le26. 2010Wi03 state that 1046|g is in {+83}Ge, 
+ 84GA8c  not in {+84}Ge as was suggested by 2009Le26.                           
+ 84GA d  2008WiZO, 2008WiZS, 2008WiZZ, 2007WiZX superseded by 2010Wi03.         
+ 84GA c  2013Ko32: {+84}Ga produced in U(|g,F),E=50 MeV, the bremsstrahlung beam
+ 84GA2c  was produced in 50 MeV (10 |mA) electron beam incident on a thick      
+ 84GA3c  UC{-x} target. It was followed by selective photoionization using the  
+ 84GA4c  ALTO resonant laser ion source. {+84}Ga was then mass separated at the 
+ 84GA5c  PARRNe online mass separator at IPN, Orsay facility, and implanted on  
+ 84GA6c  Al-coated mylar tape. Measured E|g, I|g, |g|g-coin, |b|g-coin and      
+ 84GA7c  T{-1/2} of {+84}Ga isotope using two HPGe detectors and a plastic      
+ 84GA8c  scintillator.                                                          
+ 84GA c  2016Ma50: {+84}Ga isotope produced in the reaction U(p,F),E(p)=50 MeV, 
+ 84GA2c  at the RIB-HRIBF-ORNL facility, where the {+84}Ga radioactive ion beam 
+ 84GA3c  was extracted, mass separated and transmitted to the Low Energy        
+ 84GA4c  Radioactive Ion Beam Spectroscopy Station. Measured E|g, I|g, E(n),    
+ 84GA5c  I(n), E(|b), n|b-coin using two HPGe detectors, the VANDLE array of 48 
+ 84GA6c  plastic scintillators for neutron time-of-flight measurements, and two 
+ 84GA7c  plastic scintillators surrounding the implantation point for |b        
+ 84GA8c  particles. Deduced |b-delayed neutron emission probability or P{-n}    
+ 84GA c  2017Ve01: radioactive ion beam of {+84}Ga at 30 keV was produced in    
+ 84GA2c  photofission of {+238}U using UC{-x} pellets containing about 60 g of  
+ 84GA3c  {+238}U. The photons were created by 50-MeV primary electron beam      
+ 84GA4c  bombarding a Ta target heated up to |?2000|'C. The Ga atoms were       
+ 84GA5c  ionized with the Resonant Ionization Laser Ion source (RILIS) using a  
+ 84GA6c  two-step ionization system. Extracted 30 keV ion beam was delivered    
+ 84GA7c  to PARRNe on-line separator at ALTO ISOL facility. Mass-separated      
+ 84GA8c  {+84}Ga beam was then sent to |b-decay counting station BEDO where     
+ 84GA9c  it was collected on mylar tape at the center of the detection system   
+ 84GAAc  of 4|p {+3}He neutron counter TETRA, an HPGe detector for |g radiation 
+ 84GABc  and plastic 4|p|b array for electrons. Measured E|g, I|g, |b spectrum, 
+ 84GACc  |b-gated |g and |b(neutron)-gated |g spectra, delayed neutrons,        
+ 84GADc  %|b{+-}n of {+84}Ga decay for 17971 counting cycles in                 
+ 84GAEc  beam-off and beam-on collection/counting steps.                        
+ 84GAFc  The measurements reported in this work were a test case for the        
+ 84GAGc  {+3}He neutron-counter TETRA installed behind the PARRNe mass          
+ 84GAHc  separator at the electron-driven ALTO-ISOL facility. Experimental      
+ 84GAIc  details are given in 2016Te09                                          
+ 84GA c  2019Yo03: {+84}Ga produced in {+9}Be({+238}U,F),E({+238}U)=345         
+ 84GA2c  MeV/nucleon on a 4-mm thick {+9}Be target at the RIBF-RIKEN facility.  
+ 84GA3c  Fragments separated and identified using the BigRIPS separator,        
+ 84GA4c  then implanted into active stoppers consisting of double-sided         
+ 84GA5c  silicon strip detectors.  Measured E|g, I|g, E(n), I(n),               
+ 84GA6c  n|b-coin, T{-1/2}, %|b{+-}n using two HPGe detectors for |g rays and   
+ 84GA7c  the BRIKEN detector consisting of 140 {+3}He counters for neutrons.    
+ 84GA d  2019Pe09: measured production |s and yield in {+208}Pb({+238}U,F),     
+ 84GA2d  E=950 MeV/nucleon at GSI.                                              
+ 84GA c  Mass measurement: 2020Re04                                             
+ 84GA c  No evidence for an isomer with T{-1/2}<0.085 s and J|p=(3-,4-)         
+ 84GA2c  as proposed in 2009Le26                                                
+ 84GA d  2005Bo19: theory: calculated |b{+-} decay T{-1/2}, %|b{+-}n.           
+ 84GA c  In literature, there are no studies of decay of {+84}Zn to {+84}Ga,    
+ 84GA2c  with an exception that 2014XuZZ report T{-1/2} of decay of {+84}Zn     
+ 84GA3c  by |b(108.5|g)-coin method, implying that 108.5-keV |g ray             
+ 84GA4c  possibly deexcites a level in {+84}Ga.                                 
+ 84GA  L 0           (0-)              95.2 MS   24                             
+ 84GA2 L %B-=100$ %B-N=46 5 $ %B-2N=1.6 2 (2019Yo03)                            
+ 84GA cL %B-N$weighted average of 44 {I4} (2019Yo03, from sum of neutron        
+ 84GA2cL intensity distribution normalized to the total number of decays        
+ 84GA3cL observed, systematic uncertainty included); 53 {I20} (2017Ve01, from   
+ 84GA4cL neutron and |b activity measurement, also 51 {I28} in 2014TeZY);       
+ 84GA5cL 40 {I7} (2016Ma50, from sum of the neutron intensity distribution      
+ 84GA6cL normalized to the total number of decays observed); 74 {I14}           
+ 84GA7cL (2010Wi03, from |b|g-coin data, 80 {I15} in 2009Gr06, 47 {I10} in      
+ 84GA8cL 2008WiZZ); 70 {I15} (1991Kr15, from neutron measurement)               
+ 84GA cL %B-2N$from 2019Yo03, sum of the two-neutron intensity distribution     
+ 84GA2cL normalized to the total number of decays observed.                     
+ 84GA cL T$unweighted average of 97.6 ms {I12} (2019Yo03, from binned maximum   
+ 84GA2cL likelihood fitting of |bn(t) as 1n spectra including contributions from
+ 84GA3cL parent, daughter, |b1n, and |b2n daughter and a linear background); and
+ 84GA4cL 92.7 ms {I7} (2014XuZZ, |b|g-coin, also 91.2 ms {I83} from analysis of 
+ 84GA5cL |b-decay curve). Others: 84 ms {I7} (2013Ko32, from evaluator's        
+ 84GA6cL weighted average of measured half-lives for eight |g rays) 76 ms {I48} 
+ 84GA8cL (2009Le26, from decay curve for 247.8|g, 75 ms {I33} in 2009Ve11);     
+ 84GA9cL 70 ms {I35} (2006Pe20, from decay curve for |g rays); 85 ms {I10}      
+ 84GAAcL (1991Kr15, neutron-decay curve)                                        
+ 84GA cL J$0- assigned by 2009Le26 based on configuration of                    
+ 84GA2cL |p1f{-5/2}{+3}~#|n2d{-5/2}{+3} and Paar model.                         
+
+ 84GA    COMMENTS                                                ENSDF    202209
+ 84GA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=09-SEP-2022$                    
+ 84GA C  TITL$NUCLEAR DATA SHEETS FOR 84GA                                      
+ 84GA c  AUTH$BALRAJ SINGH                                                      
+ 84GA c  INST$Department of Physics and Astronomy,                              
+ 84GA#c       McMaster University, Hamilton, Ontario,                           
+ 84GA#c       Canada, L8S 4M1                                                   
+ 84GA c  ABST$Information about identification, production, half-life and       
+ 84GA2c  decay modes of the ground state of {+84}Ga is presented, superceding   
+ 84GA3c  data in 2009Ab25 evaluation.                                           
+ 84GA c  CUT$Literature available up to September 09, 2022 has been consulted.  
+ 84GA C  CIT$ENSDF                                                              
+ 84GA c  FUND$                                                                  
+
  84GE    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84GE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -518,7 +659,7 @@
  84GE4cL delayed neutron decay, although, this possibility is considered as     
  84GE5cL less likely by 2009LeZZ                                                
  84GE  G 1046.1    7 100                                                        
-                                                                                
+
  84GE    84GA B- DECAY (0.085 S)       2009LEZZ                  09NDS    200910
  84GE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -538,7 +679,7 @@
  84GE  L 0.0         0+                                                         
  84GE  B             100     AP          5.0     AP                             
  84GES B EAV=6448                                                               
-                                                                                
+
  84GE    84GA B- DECAY: MIXED SOURCE   2009LEZZ,2009GR06,2008WIZZ09NDS    200910
  84GE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -594,7 +735,7 @@
  84GE  G 1046.1    7                                                            
  84GE CG E$from 2009LEZZ.  A gamma ray at 1045 keV is clearly seen by           
  84GEaCG 2009GR06, yet it was not placed in the decay scheme.                   
-                                                                                
+
  84GE    84GA B- DECAY (LT 0.085 S)    2009LEZZ                  09NDS    200910
  84GE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -630,7 +771,7 @@
  84GEaCG 2009GR06, yet it was not placed on the decay scheme.                   
  84GE  B             90      AP          4.8     AP                             
  84GES B EAV=5644                                                               
-                                                                                
+
  84GE    85GA B-N DECAY                2009GR06                  09NDS    200910
  84GE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -650,7 +791,7 @@
  84GE  L 0.0         0+                                                         
  84GE  L 624         (2+)                                                       
  84GE  G 624                                                                    
-                                                                                
+
  84AS    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84AS  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84AS2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -703,7 +844,7 @@
  84AS  L 1198.3    9                                                            
  84ASX L XREF=A                                                                 
  84AS  G 608.8     6 100                                                        
-                                                                                
+
  84AS    84GE B- DECAY                 1991OM01,2009LEZZ         09NDS    200910
  84AS  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84AS2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -755,7 +896,7 @@
  84AS  L 1198.3    9                                                            
  84AS  G 608.8     6                                                            
  84ASF G FLAG=C                                                                 
-                                                                                
+
  84AS    85GE B-N DECAY                1991KR15                  09NDS    200910
  84AS  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84AS2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -769,7 +910,7 @@
  84AS  N                       0.14    3               0.14   3                 
  84AS CN BR$%B-N=14 3 (1991KR15), same value in 2002Pf04 compilation            
  84AS  L 0.0             (3-)                                                   
-                                                                                
+
  84SE    ADOPTED LEVELS, GAMMAS                                  09NDS    201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=THREE NEW DATASETS ADDED FROM DATA IN 2015LI42, 2013DRZY, 2010GA14$
@@ -1104,7 +1245,7 @@
  84SE  L 6604.6    3                                                            
  84SEX L XREF=A                                                                 
  84SE  G 5149.9    3 100                                                        
-                                                                                
+
  84SE    84AS B- DECAY                 1991HO10                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1316,7 +1457,7 @@
  84SE  B             0.89    11          6.05    8                              
  84SES B EAV=1509.3 20                                                          
  84SE  G 5149.9    3 1.00    8                                                  
-                                                                                
+
  84SE    85AS B-N DECAY                1993RU01,1975KR08,1979KR0309NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1397,7 +1538,7 @@
  84SE  DN245       6 5         8103    7                                        
  84SE  G 1843.7    2 3.1     4                                                  
  84SEF G FLAG=A                                                                 
-                                                                                
+
  84SE    252CF SF DECAY                2006JO01                  09NDS    201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=3482 LEVEL AND 1360G: COMMENT ADDED ABOUT ITS UNCERTAIN NATURE$    
@@ -1435,7 +1576,7 @@
  84SE  G 1580                                                                   
  84SE  L 4405.7    19(7+)                                                       
  84SE  G 703.5                                                                  
-                                                                                
+
  84SE    82SE(T,P)                     1988MU02                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1491,7 +1632,7 @@
  84SE  L 6005      12                                  4(+0)    0.095+.094      
  84SE  L 6329      21                                  2        0.080           
  84SE  L 6382      18                                  4        0.116           
-                                                                                
+
  84SE    COULOMB EXCITATION            2002AOZY                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1511,7 +1652,7 @@
  84SE CL J$level originally thought to be a 1- by 2002AOZY.  The level was      
  84SEaCL later identified as (4+) in  |g spectroscopy studies.                  
  84SE  G 667                                                                    
-                                                                                
+
  84SE    192OS(82SE,XG)                2004ZH27                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1568,7 +1709,7 @@
  84SE  L 4406.2    4 (7+)                                                       
  84SE CL J$based on systematics, with reference to the N=50 {+86}Kr nucleus.    
  84SE  G 704.3     3 12      2                                                  
-                                                                                
+
  84SE    208PB(18O,XG)                 2004PR10                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
  84SE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -1607,7 +1748,7 @@
  84SE  G 704.4     4 10      3                                                  
  84SE  L 4898.1    6                                                            
  84SE  G 1361.4    4 3       1                                                  
-                                                                                
+
  84SE    84AS B- DECAY (4.02 S)        1991HO10                  09NDS    201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=2012WA38, 2013MA22 INCLUDED, T OF 84AS REVISED$                    
@@ -1836,7 +1977,7 @@
  84SE  B             0.89    11            6.04   6                             
  84SES B EAV=1509.3 20                                                          
  84SE  G 5149.9    3 1.00    8                                                  
-                                                                                
+
  84SE    85AS B-N DECAY (2.021 S)      1993RU01,1975KR08,1979KR0309NDS    201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=2014AG12, 2013MA22, 2012WA38 INCLUDED, %B-N OF 85AS REVISED$       
@@ -1922,7 +2063,7 @@
  84SE  DN245       6 5         8090    8                                        
  84SE  G 1843.7    2 3.1     4                                                  
  84SEF G FLAG=A                                                                 
-                                                                                
+
  84SE    238U(P,FG):PROMPT G           2013DRZY                           201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=NEW DATASET BASED ON 2013DRZY ADDED$                               
@@ -1954,7 +2095,7 @@
  84SE  G  924.4                                                                 
  84SE  L 6414.4       (9,10)                                                    
  84SE  G 1084.5                                                                 
-                                                                                
+
  84SE    238U(82SE,84SEG)              2015LI42                           201602
  84SE  H TYP=UPD$AUT=BALRAJ SINGH$CIT=ENSDF$DAT=31-JAN-2016$                    
  84SE2 H COM=NEW DATASET BASED ON 2015LI42 ADDED$                               
@@ -2026,7 +2167,7 @@
  84SE2cG feeding the first 6+ state, as reported by 2013DrZY or Doppler-shifted 
  84SE3cG peak of 1287|g from 3408 level feeding the first 4+ state, or a mixture
  84SE5cG of the contribution from both                                          
-                                                                                
+
  84BR    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84BR  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84BR  Q 4.66E3    3 6.84E3  3 9.73E3  3 -7.99E3 3     2012WA38                 
@@ -2101,7 +2242,7 @@
  84BRX L XREF=B                                                                 
  84BR  G 726       1                                                            
  84BRF G FL=2015.6                                                              
-                                                                                
+
  84BR    84SE B- DECAY                 1975HU02,1970EI02,1968RE1209NDS    200910
  84BR  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84BR c  1975Hu02: fast chemical separation of Se from fission products,        
@@ -2134,7 +2275,7 @@
  84BRS B EAV=540 12                                                             
  84BR  G 408.2      4 100                                                    C  
  84BR CG E$ weighted average of 1975Hu02 and 1968Re12.                          
-                                                                                
+
  84BR    208PB(18O,XG)                 2006AS07                  09NDS    200910
  84BR  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84BR c  2006As07 (also 2008AsZZ): E=85 MeV.  Measured E|g, I|g, |g|g with the  
@@ -2181,7 +2322,7 @@
  84BR  G 726       1                                                            
  84BRF G FL=2015.6                                                              
  84BR cG RI$ weak |g ray                                                        
-                                                                                
+
  84KR    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -2719,7 +2860,7 @@
  84KRX L XREF=C                                                                 
  84KR CL E,J$ thermal neutron-capture state by 9/2+ target. S(n) from           
  84KR2CL 2009AuZZ,2003Au03                                                      
-                                                                                
+
  84KR    84BR B- DECAY (31.76 M)       1972HI03,1970HA21,1980SA1009NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -2981,7 +3122,7 @@
  84KR  B                 0.21 5            5.9   1                             ?
  84KRS B EAV=136.2 55                                                           
  84KR  G 2094.2    5 0.51    10                                             XC  
-                                                                                
+
  84KR    84BR B- DECAY (6.0 M)         1970HA21                  09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3030,7 +3171,7 @@
  84KR2cG (1992Pr06) in NMR work on oriented nuclei. This anisotropy is larger   
  84KR3cG than expected from theory which has been attributed by 1992Pr06        
  84KR4cG to possible M2 admixture                                               
-                                                                                
+
  84KR    84RB EC DECAY                 1982GR07,1970GO44,1971BO0109NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3092,7 +3233,7 @@
  84KR  G 1016.158  110.506   15                                                 
  84KR  G 1897.751  111.07    3                                                  
  84KR cG E$sum of 881|g+1016|g (1995HeZZ)                                       
-                                                                                
+
  84KR    82SE(A,2NG)                   1990RO10,2006SC22         09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3299,7 +3440,7 @@
  84KRS G NC=4.42E-6 7                                                           
  84KR  L     7653.2 5(14-)             0.28 PS   7                          B   
  84KR  G 637.4     3 13      4 D                                                
-                                                                                
+
  84KR    83KR(N,G) E=THERMAL           1987HA21,1972MA42         09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3671,7 +3812,7 @@
  84KR  G 8423.8    200.93                                                       
  84KR  G 8618.9    200.07                                                       
  84KR  G 9636.4    200.33                                                       
-                                                                                
+
  84KR    83KR(N,G):RESONANCES          2006MUZX                  09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3691,7 +3832,7 @@
  84KR  L SN+0.515  2                                                            
  84KR  L SN+1.100  2                                                            
  84KR  L SN+1.55   2                                                           ?
-                                                                                
+
  84KR    84KR(P,P')                    1974AR29                  09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3743,7 +3884,7 @@
  84KR  L 4898                                                                   
  84KR  L 5358                                                                   
  84KR  L 5466                                                                   
-                                                                                
+
  84KR    COULOMB EXCITATION            2002OS07,2001ME20,1982KE0109NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3821,7 +3962,7 @@
  84KR  L  2345.4      4+                                                        
  84KR  G  446.9     3                                                       A  ?
  84KR  G  1463.84   9                                                       A  ?
-                                                                                
+
  84KR    (HI,XNG)                      1998POZX                  09NDS    200910
  84KR  H TYP=FUL$AUT=J.K. Tuli, A. Luca, S. Juutinen, and B. Singh$             
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -3839,7 +3980,7 @@
  84KR  G 1968                                                                   
  84KR  L 5373        12+                                                        
  84KR  G 169                                                                    
-                                                                                
+
  84RB    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB  Q 890.6     248760    4 7057.9  23-6295   3     2012WA38                 
@@ -4337,7 +4478,7 @@
  84RBX L XREF=F                                                                 
  84RB CL J$911.0G to (17-)                                                      
  84RB  G 911.0     3  100       (M1)                                            
-                                                                                
+
  84RB    84RB IT DECAY                 1984LA02,1982Gr07         09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB C  1984La02: GE(LI), FWHM=1.9 KEV at 1.33 MEV. Hyper-pure Ge              
@@ -4392,7 +4533,7 @@
  84RB CG RI$Limitation of Relative Statistical Weight (^LWM) of                 
  84RB2CG 61.3 29 (1984La02) and 60.0 15 (1982Gr07), 51.8 11 (1979Er03),         
  84RB3CG and 49.8 5 (1969Kn05). Others: 69 6 (1976Sl07) and 82 9 (1970Pa09)     
-                                                                                
+
  84RB    70ZN(18O,P3NG)                1999HA37                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB c  E({+18}O)=75 MeV. Enriched to 99.2% in {+70}Zn target of thickness     
@@ -4550,7 +4691,7 @@
  84RB  G      1755             E2                                           X   
  84RB  L      7669   (17-)                                                  D   
  84RB  G       874                                                              
-                                                                                
+
  84RB    76GE(11B,3NG)                 2002SC35                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB c  2002Sc35: E({+11}B)=50 and 45 MeV. Measured E|g, I|g, |g|g, |g|g|g,    
@@ -4751,7 +4892,7 @@
  84RB  L     7381.7 7 (18-)                                                 D   
  84RB  G 911.0     3  10.7   6  (M1)                                            
  84RB CG M$DCO=1.2 3   , deduced by gating on 186G                              
-                                                                                
+
  84RB    81BR(A,NG)                    1991DO04                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB C  E(A)=13,16,19, and 27 MEV; measured: G, GG, G(T), G(THETA), and        
@@ -4841,7 +4982,7 @@
  84RB  L 1759.4     9(10+)                                                  A   
  84RB  G 424.6     5                                                            
  84RB  G 1055.4    5                                                            
-                                                                                
+
  84RB    85RB(P,D)                     1978SH11                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB CL $JPI(target)=5/2-                                                      
@@ -4878,7 +5019,7 @@
  84RB  L 1165      3                                                            
  84RB  L 1286      3   (2,3,4)+                        1        0.37            
  84RB  L 1335      6                                                            
-                                                                                
+
  84RB    86SR(D,A)                     1972BU32                  09NDS    200910
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB CL $E(D)=11.62 MEV. Enriched to 96.8 % in 86SR target.                    
@@ -4897,7 +5038,7 @@
  84RB  L 1066      7  (1+,2+,3+)                       (2)                      
  84RB  L 1160      7  2-,3-,4-                         3                        
  84RB  L 1218      7  (1+)                             (0)                      
-                                                                                
+
  84SR    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5379,7 +5520,7 @@
  84SR CL J$ POSSIBLE G TO 22+; BAND MEMBER                                      
  84SR  G 2160        100                                                       ?
  84SR cG E$ A 2125|g is tentatively assigned in (36S,P2NG) from a 24+ to 22+    
-                                                                                
+
  84SR    84RB B- DECAY (32.82 D)       1958BE81                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5402,7 +5543,7 @@
  84SR6CB |g{+|+}|g{+|+} and |g{+|+}|g{+|+}881|g triple coincidences (1971Ge10), 
  84SR7CB respectively), EC(GS)/IB+(GS)=1.015 12 (theory, deduced using          
  84SR8CB Q-=-2686 KEV 3 (2009AuZZ)) and EC(881.4)/IB+(881.4)=4.43 18 (1970Go44) 
-                                                                                
+
  84SR    84Y EC DECAY (39.5 M)         1981FRZY,1970RE03,1969ZA0609NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5728,7 +5869,7 @@
  84SR  G 1330.7    4 2.9     3                                                 ?
  84SR DG $ EG=1330.9 3, IG=3.1 3 (1970RE03). EG=1330.1 5, IG=2.7 3 (1981FRZY).  
  84SR  G 1638.6    7 0.35    25                                             B  ?
-                                                                                
+
  84SR    84Y EC DECAY (4.6 S)          1976IA01,1981DEZD,2000DO1009NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5782,7 +5923,7 @@
  84SR  L 2072        0+                                                         
  84SR  G 617                                                                    
  84SR  G 1279                                                                   
-                                                                                
+
  84SR    51V(36S,P2NG)                 1993LI26                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5850,7 +5991,7 @@
  84SR  L 15044      3(24+)                                                  D  ?
  84SRF L FLAG=E                                                                 
  84SR  G 2125                                                                  ?
-                                                                                
+
  84SR    52CR(36S,2P2NG)               1994GA15                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -5927,7 +6068,7 @@
  84SR  G 1862           3                                                       
  84SR  L 15083      3(24+)                                                  B   
  84SR  G 2160                                                                  ?
-                                                                                
+
  84SR    59CO(28SI,3PG)                1994CH28                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6029,7 +6170,7 @@
  84SR  L 11058.8   23(20+)             0.14 PS   4                          B   
  84SR CL T$effective lifetime, not corrected for side feedings                  
  84SR  G 1635      2 5       2                                                  
-                                                                                
+
  84SR    76GE(12C,4NG),81BR(6LI,3NG)   1982DE05                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6235,7 +6376,7 @@
  84SR  L 6739.94   22 14+                                                   B   
  84SR  G 1086.4    1 2.6     2  Q                                           Y   
  84SR CG $A2=+0.16 3, A4=-0.06 1                                                
-                                                                                
+
  84SR    82KR(3HE,N)                   1979AL19                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6247,7 +6388,7 @@
  84SR CL S$ Enhancement factor from DWBA (see 1979Al19 for definition).         
  84SR  L 0                                             0        2.66            
  84SR  L 3.31E+3                                       0        0.31            
-                                                                                
+
  84SR    82KR(A,2NG)                   1981FI03                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6327,7 +6468,7 @@
  84SR  L 4639.5     4(9-)                                                   C   
  84SR  G 1149.9    3  6.0    6                                              X   
  84SR CG $A2=+0.37 7                                                            
-                                                                                
+
  84SR    84SR(P,P'),(P,P'G)            1973RE01                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6376,7 +6517,7 @@
  84SR  L     3400  30                                                           
  84SR  L     3480  30                                                          ?
  84SR  L     3530  30                                                          ?
-                                                                                
+
  84SR    84SR(D,D')                    1973RE01                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6388,7 +6529,7 @@
  84SR  L 0                                                                      
  84SR  L 793                                           2        0.154     15    
  84SR  L 2447                                          3        0.129     13    
-                                                                                
+
  84SR    84SR(A,A'),(A,A'G)            1973RE01                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6457,7 +6598,7 @@
  84SR  L     4550  30                                                           
  84SR  L     4660  30                                                           
  84SR  L     4740  30                                                           
-                                                                                
+
  84SR    COULOMB EXCITATION            1963AL31,1988KU01         09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6482,7 +6623,7 @@
  84SR TL $ -------------------------------------------------                    
  84SR  G  793                                                                   
  84SR CG E$ FROM 1988KU01. OTHER: 800 15 (1963AL31)                             
-                                                                                
+
  84SR    85RB(P,2NG)                   1979YO03                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6518,7 +6659,7 @@
  84SR  L   2808.4   5(6+)                                                   A   
  84SR  G 1040.3    3 16         (Q)                                             
  84SR CG $ A2=+0.097 4, A4=-0.037 7                                             
-                                                                                
+
  84SR    86SR(P,T)                     1973BA56,1973MO11         09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -6576,7 +6717,7 @@
  84SR cL $ d|s/d|W=1.58 at 15|'                                                 
  84SR  L 4530      30                                                           
  84SR cL $ d|s/d|W=2.19 at 15|'                                                 
-                                                                                
+
  84Y     ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84Y   H TYP=FUL$AUT=N. Nica and M. Bostan$                                     
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -7073,7 +7214,7 @@
  84Y   L  10973.2+V23   J2+10                                               K   
  84Y X L XREF=C                                                                 
  84Y   G  2508     1                                                            
-                                                                                
+
  84Y     84ZR EC DECAY                 2000DO10                  09NDS    200910
  84Y   H TYP=FUL$AUT=N. Nica and M. Bostan$                                     
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -7143,7 +7284,7 @@
  84Y  CL J$(2+) FROM 2000DO10 (PRESUMABLY FROM MULTIPOLARITIES) IS NOT ADOPTED  
  84Y   G 41.1      2 37      4                                                  
  84Y   G 131.6     2 28      4                                                  
-                                                                                
+
  84Y     58NI(29SI,3PG):SD             2003LE08                  09NDS    200910
  84Y   H TYP=FUL$AUT=N. Nica and M. Bostan$                                     
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -7208,7 +7349,7 @@
  84Y   G  2350     1                                                            
  84Y   L  10973.2+V23   J2+10                                               K   
  84Y   G  2508     1                                                            
-                                                                                
+
  84Y     59CO(28SI,2PNG)               1994CH01                  09NDS    200910
  84Y   H TYP=FUL$AUT=N. Nica and M. Bostan$                                     
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -7479,7 +7620,7 @@
  84Y   G 1880      5 3.5     15                                                ?
  84Y   L   17800     (31+)                                                  B   
  84Y   G 2030      5 3.5     15                                                ?
-                                                                                
+
  84Y     84SR(P,NG)                    2005IO02                  09NDS    200910
  84Y   H TYP=FUL$AUT=N. Nica and M. Bostan$                                     
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -7567,7 +7708,7 @@
  84Y 2CG likely, based on BE1W=6.9E-7 8, similar to values reported for E1      
  84Y 2CG transitions in this region (while BM1W is far from the                 
  84Y 2CG usual values for M1 transitions in this region)                        
-                                                                                
+
  84ZR    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84ZR  H TYP=FUL$AUT=T. Kibedi and J. Timar$                                    
  84ZR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -8134,7 +8275,7 @@
  84ZRF L FLAG=G$                                                                
  84ZR  G 2780        0.06    5                                                  
  84ZRF G FLAG=Z                                                                 
-                                                                                
+
  84ZR    84NB EC DECAY                 2003DO01                  09NDS    200910
  84ZR  H TYP=FUL$AUT=T. Kibedi and J. Timar$                                    
  84ZR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -8199,7 +8340,7 @@
  84ZR  E             8.2     140.050   116.19    13             8.2       14    
  84ZRS E EAV=3.39E3 15$CK=0.0053 7$CL=0.00063 9$CM+=0.000140 19                 
  84ZR  G 1426.7    3 9.3     15                                                 
-                                                                                
+
  84ZR    85MO ECP DECAY                1999HU05,1997HU15         09NDS    200910
  84ZR  H TYP=FUL$AUT=T. Kibedi and J. Timar$                                    
  84ZR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -8230,7 +8371,7 @@
  84ZR cL J$ from adopted levels                                                 
  84ZR  G  540                                                                   
  84ZR cG E$ observed in p|g coin (1999Hu05)                                     
-                                                                                
+
  84ZR    (HI,XNG)                      2003CA26,2003DO01,2006CH0909NDS    200910
  84ZR  H TYP=FUL$AUT=T. Kibedi and J. Timar$                                    
  84ZR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -8885,7 +9026,7 @@
  84ZR  G 2780        0.06    5                                                  
  84ZRF G FLAG=XZ                                                                
  84ZR CG E$OTHERS: 2770 1 (2003LE08), 2761 (1995Ji08)                           
-                                                                                
+
  84NB    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84NB  H TYP=FUL$AUT=D. Abriola and M. Galan$                                   
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -9212,7 +9353,7 @@
  84NBX L XREF=B$                                                                
  84NBF L FLAG=b                                                                 
  84NB  G 1513.4    4                                                            
-                                                                                
+
  84NB    84NB IT DECAY                 2000CH07                  09NDS    200910
  84NB  H TYP=FUL$AUT=D. Abriola and M. Galan$                                   
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -9260,7 +9401,7 @@
  84NB CL T$from 2000Ch07                                                        
  84NB  G 133.3       76      9 (E2)                    0.408  6 107       13    
  84NB  G 175.4       46      7 (E1)                    0.0234 4 47        7     
-                                                                                
+
  84NB    84MO EC DECAY                 2009ST04                  09NDS    200910
  84NB  H TYP=FUL$AUT=D. Abriola and M. Galan$                                   
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -9278,7 +9419,7 @@
  84NB  N                       1                                                
  84NB  L 0.0         (1+,2+,3+)        9.8 S     9                              
  84NB cL J,T$ from adopted levels                                               
-                                                                                
+
  84NB    28SI(58NI,NPG)                1991GR16                  09NDS    200910
  84NB  H TYP=FUL$AUT=D. Abriola and M. Galan$                                   
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -9408,7 +9549,7 @@
  84NB  L 6905.3      (19+)                                                      
  84NBF L FLAG=A                                                                 
  84NB  G 1434      2 45      15(E2)                                             
-                                                                                
+
  84NB    58NI(28SI,PNG)                1999MA23                  09NDS    200910
  84NB  H TYP=FUL$AUT=D. Abriola and M. Galan$                                   
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
@@ -9610,7 +9751,7 @@
  84NB  L 9092.4    14(22-)                                                      
  84NBF L FLAG=b                                                                 
  84NB  G 1513.4    4                                                            
-                                                                                
+
  84MO    ADOPTED LEVELS, GAMMAS                                  09NDS    200910
  84MO  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84MO  Q             1.59E4  SY3.4E3   SY-1.4E3  SY    2012WA38                 
@@ -9692,7 +9833,7 @@
  84MO  L    4276.4 15(10+)                                                  A   
  84MOX L XREF=A                                                                 
  84MO  G      1207  1                                                           
-                                                                                
+
  84MO    58NI(28SI,2NG),28SI(58NI,2NG) 2002MA30,1991GE01         09NDS    200910
  84MO  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84MO c  2002Ma30 (also 2004Ma32,1997Bu17): {+58}Ni({+28}Si,2n|g) E=90 MeV.     
@@ -9728,4 +9869,4 @@
  84MO  G    1063.0  6                                                           
  84MO  L    4276.4 15 10+                                                   A   
  84MO  G      1207  1                                                           
-                                                                                
+
