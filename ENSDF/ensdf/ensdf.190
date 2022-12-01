@@ -4,14 +4,14 @@
 190   C  TITL$NUCLEAR DATA SHEETS FOR A=190                                     
 190   c  AUTH$Balraj Singh,{+1} and Jun Chen{+2}                                
 190   c  INST${+1}Department of Physics and Astronomy,                          
-190  2c       McMaster University,                                              
-190  3c       Hamilton, Ontario L8S 4M1, Canada.                                
+190  #c       McMaster University,                                              
+190  #c       Hamilton, Ontario L8S 4M1, Canada.                                
 190  #c       {+2}National Superconducting Cyclotron Laboratory                 
-190  2c       Michigan State University,                                        
-190  3c       East Lansing, Michigan 48824, USA.                                
-190   c  ABST$The evaluated experimental data are presented and evaluated for 15
-190  2c  known nuclides of mass 190 (Hf, Ta, W, Re, Os, Ir, Pt, Au, Hg, Tl, Pb, 
-190  3c  Bi, Po). This work supersedes earlier full evaluations of A=190 by     
+190  #c       Michigan State University,                                        
+190  #c       East Lansing, Michigan 48824, USA.                                
+190   c  ABST$The evaluated experimental data are presented and evaluated for   
+190  2c  15 known nuclides of mass 190 (Hf, Ta, W, Re, Os, Ir, Pt, Au, Hg, Tl,  
+190  3c  Pb, Bi, Po). This work supersedes earlier full evaluations of A=190 by 
 190  4c  2003Si05, 1990Si09, 1982Le22 and 1973Sc42. For {+190}Hf, only the      
 190  5c  isotopic identification has been made, with no information about the   
 190  6c  half-life of the ground state or its decay properties. For {+190}Ta,   
@@ -20,32 +20,32 @@
 190  9c  and {+190}Po, available spectroscopic data are scarce. The decay       
 190  Ac  schemes of {+190}Ta, {+190}W, {+190}Au, {+190}Hg, {+190}Au isomer      
 190  Bc  decay, {+190}Tl (both the activities), {+190}Pb, and {+190}Bi (both    
-190  Cc  the activities) are considered incomplete by the evaluators.           
-190  Dc  At present, extensive level structures, both the low-spin and          
-190  Ec  high-spin, are known for {+190}Os, {+190}Ir, {+190}Pt, {+190}Au,       
-190  Fc  {+190}Hg, {+190}Tl and {+190}Pb, but data for level lifetimes, and     
-190  Gc  |g-ray transition probabilities are generally lacking.                 
+190  Cc  the activities) are considered incomplete by the evaluators.  At       
+190  Dc  present, extensive level structures, both the low-spin and high-spin,  
+190  Ec  are known for {+190}Os, {+190}Ir, {+190}Pt, {+190}Au, {+190}Hg,        
+190  Fc  {+190}Tl and {+190}Pb, but data for level lifetimes, and |g-ray        
+190  Gc  transition probabilities are generally lacking.                        
 190   c  CUT$Literature available up to October 15, 2020 has been consulted.    
-190  2c  Main bibliographic source was the NSR database (2011Pr03) at Brookhaven
-190  3c  laboratory webpage: www.nndc.bnl.gov/nsr/                              
+190  2c  Main bibliographic source was the NSR database (2011Pr03) at           
+190  3c  Brookhaven laboratory webpage: www.nndc.bnl.gov/nsr/                   
 190   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
 190  2c  is carried out through computer codes available at the Nuclear Data    
 190  3c  Services, IAEA website: https://www-nds.iaea.org/public/ensdf_pgm.     
 190  4c  The direct feedings to excited states in |b{+-} and |e decays have     
 190  5c  generally been computed from I(|g+ce) intensity balances at each       
-190  6c  level; the associated log| {Ift} values are calculated using the       
-190  7c  LOGFT code. Theoretical total conversion coefficients are              
-190  8c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
-190  9c  an implicit uncertainty of 1.4% when not stated. Q values and particle-
+190  6c  level; the associated log| {Ift} values are calculated using the log|  
+190  7c  {Ift} code. Theoretical total conversion coefficients are calculated   
+190  8c  using the BrIcc code (2008Ki07) for frozen-orbit option with an        
+190  9c  implicit uncertainty of 1.4% when not stated. Q values and particle-   
 190  Ac  separation energies have been adopted from 2017Wa10 (AME2016), unless  
-190  BC  newer and more precise mass measurements have become available. Static 
+190  Bc  newer and more precise mass measurements have become available. Static 
 190  Cc  magnetic dipole moments are taken from 2019StZV evaluation for odd-odd 
-190  DC  nuclei and from 2014StZZ compilation for even-even nuclei, and static  
-190  EC  electric quadrupole moments from 2016St14 evaluation. Nuclear rms      
-190  Fc  charge radii have been adopted from 2013An02 evaluation. In cases where
-190  Gc  weighted averaging procedures have been used, the assigned uncertainty 
-190  Hc  in the result is generally not lower than the lowest uncertainty       
-190  Ic  amongst the data points used in the procedure                          
+190  Dc  nuclei and from 2014StZZ compilation for even-even nuclei, and static  
+190  Ec  electric quadrupole moments from 2016St14 evaluation. Nuclear rms      
+190  Fc  charge radii have been adopted from 2013An02 evaluation. In cases      
+190  Gc  where weighted averaging procedures have been used, the assigned       
+190  Hc  uncertainty in the result is generally not lower than the lowest       
+190  Ic  uncertainty amongst the data points used in the procedure              
 190   c  ACKN$The evaluators thank reviewers at different stages of this work   
 190  2c  for many useful comments, and the staff at the National Nuclear Data   
 190  3c  Center of Brookhaven National Laboratory for facilitating this         
@@ -54,9 +54,9 @@
 190  6c  provided a useful resource for the present work.                       
 190   C  CIT$NDS 169, 1 (2020)                                                  
 190   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
-190  2c  Science, U.S. Department of Energy (DOE), B. Singh's work through      
-190  3c  the Brookhaven National Laboratory, and J. Chen's work through         
-190  4c  DE-SC0016948 grant at Michigan State University.                       
+190  xc  Science, U.S. Department of Energy (DOE), B. Singh's work through the  
+190  xc  Brookhaven National Laboratory, and J. Chen's work through             
+190  xc  DE-SC0016948 grant at Michigan State University.                       
 
 190HF    ADOPTED LEVELS                                          20NDS    202011
 190HF  H TYP=FUL$AUT=Balraj Singh,{+1} and Jun Chen{+2}$CIT=NDS 169, 1 (2020)$  
@@ -71,7 +71,7 @@
 190HF3c  Target=1.6 g/cm{+2} {+9}Be placed at the entrance of projectile        
 190HF4c  Fragment Separator (FRS). Particle identification was achieved by      
 190HF5c  event-by-event in-flight analysis of time-of-flight, energy loss       
-190HF6c  measurement, and magnetic rigidity (TOF-|DE-B|r). Time-of-flight       
+190HF6c  measurement, and magnetic rigidity (tof-|DE-B|r). Time-of-flight       
 190HF7c  measured using two plastic scintillation detectors, energy loss or     
 190HF8c  deposit by ionization chambers (MUSIC), and magnetic rigidity by four  
 190HF9c  time-projection chambers (TPC), which also provided energy deposit     
@@ -206,8 +206,8 @@
 190W  cL J$From systematics of even-even nuclei up to 1641, (8+), and band      
 190W 2cL assignment for higher positive-parity levels. For (10-) level,         
 190W 3cL the assignment is from (M2) transition to 1742, (8+) level             
-190W  cL BAND(A)$g.s. band                                                      
-190W  cL BAND(B)$K|p=8+, |n9/2[505]~#|n7/2[503]                                 
+190W  CL BAND(A)$g.s. band                                                      
+190W  CL BAND(B)$K|p=8+, |n9/2[505]~#|n7/2[503]                                 
 190W   XA190TA B- DECAY (5.3 S)                                                 
 190W   XB190W IT DECAY (111 NS)                                                 
 190W   XC190W IT DECAY (166 US)                                                 
@@ -360,7 +360,7 @@
 190W  cL E$From E|g data, assuming 1 keV for 102|g                              
 190W  cL J$From the Adopted Levels, essentially, based on data and              
 190W 2cL interpretation from 2010La16                                           
-190W  cL BAND(A)$g.s. band                                                      
+190W  CL BAND(A)$g.s. band                                                      
 190W   P 1743.6    10  (8+)               111 NS 17                             
 190W   N  1.0         1.0       1.0                                             
 190W  PN                                                                     3  
@@ -557,8 +557,8 @@
 190W  cL J$From 2010La16, based on systematics of even-even nuclei up to 8+,    
 190W 2cL and band assignment for higher positive-parity levels. For 10- level,  
 190W 3cL the assignment is from (M2) transition to 1742, 8+ level               
-190W  cL BAND(A)$g.s. band                                                      
-190W  cL BAND(B)$K|p=8+, |n9/2[505]~#|n7/2[503]                                 
+190W  CL BAND(A)$g.s. band                                                      
+190W  CL BAND(B)$K|p=8+, |n9/2[505]~#|n7/2[503]                                 
 190W  PN                                                                     6  
 190W   L 0             0+                                                   A   
 190W   L 206       1   2+                                                   A   
@@ -889,10 +889,10 @@
 190OS cL J(A)$Dipole (scissors mode) excitation and |g|g(|q) in (|g,|g')        
 190OS cL T$From recoil-distance method in Coulomb excitation, unless otherwise  
 190OS2cL stated                                                                 
-190OS cL BAND(F)$K|p=0+, g.s. band                                              
-190OS cL BAND(G)$K|p=2+ |g band                                                 
-190OS cL BAND(H)$K|p=0+ |b band                                                 
-190OS cL BAND(I)$K|p=4+ band.                                                   
+190OS CL BAND(F)$K|p=0+, g.s. band                                              
+190OS CL BAND(G)$K|p=2+ |g band                                                 
+190OS CL BAND(H)$K|p=0+ |b band                                                 
+190OS CL BAND(I)$K|p=4+ band.                                                   
 190OS2cL Based on B(E2) values in Coulomb excitation, 2001Wu03 interpret        
 190OS3cL the bandhead as a dominant two-phonon |g-vibrational excitation, but   
 190OS4cL B(E4) strength (|b{-4}=0.019) in (|a,|a') (1978Bu21) and               
@@ -903,7 +903,7 @@
 190OS9cL smaller components of two-phonon |g-vibrations. See also 1997Bu10 and  
 190OSAcL 1994Bu16 for discussion of the lowest K|p=4+ bands in even-even        
 190OSBcL nuclides in this mass region                                           
-190OS cL BAND(J)$K|p=3- octupole band                                           
+190OS CL BAND(J)$K|p=3- octupole band                                           
 190OS CL BAND(K)$|DJ=1 band based on (18+)                                      
 190OS CL BAND(L)$t-band                                                         
 190OS  XA190RE B- DECAY (3.0 M)                                                 
@@ -968,7 +968,7 @@
 190OS5cL 0.54 {I6} (1970Le04; IPAC in {+190}Ir |e decay using T{-1/2}=240 ps for
 190OS6cL 187 level).                                                            
 190OS cL MOME2$muonic x-ray method (1981Ho22). Others: in Coulomb excitation,   
-190OS2cL -0.99 {I13} (1970Pr03), -0.99 {I19} (1977RuZY), -0.95 21 (1972La16),   
+190OS2cL -0.99 {I13} (1970Pr03), -0.99 {I19} (1977RuZY), -0.95 {I21} (1972La16),
 190OS3cL -0.95 {I30}  (1980Ba42, relative to Q=-1.47 for first 2+ state in      
 190OS4cL {+188}Os), -0.8 {I3} (1980Ba42, relative to Q=-1.33 for first 2+ state 
 190OS5cL in {+188}Os), 1.08 {I10} (1975Ro24, relative to 1.0 for first 2+ state 
@@ -3120,7 +3120,7 @@
 190OS2 G K:L1=62 9:13 2 (1964Ha06)                                              
 190OS cG $ce(L) line partially resolved (1964Ha06)                              
 190OS  L 1705.80   22(10)-              9.86 M   3                           M  
-190OS2 L MOMM1=-0.56 +8-12 (1987BE54)                                           
+190OS2 L MOMM1=-0.56 +8-12 (1987Be54)                                           
 190OS cL MOMM1$from 616|g(|q,H,t) (1987Be54)                                    
 190OS  E                         91.4  2   4.94   1              91.4     2     
 190OSS E  CK=0.7910 $CL=0.15817 19 $CM+=0.05082 7                               
@@ -3149,7 +3149,7 @@
 190OS3c  measured at E(t)=17 MeV                                                
 190OS cL L$From DWBA analysis of |s(|q) in 1978Fl02. For other states |s(|q)    
 190OS2cL data are reported but unique L-values cannot be deduced (1978Fl02)     
-190OS cL S$LABEL=d|s/d|W (|mb/sr)                                               
+190OS CL S$LABEL=d|s/d|W (|mb/sr)                                               
 190OS cL S$At 30|' (1978Fl02)                                                   
 190OS  L    0                                          0          285           
 190OS  L  187      5                                               17           
@@ -3893,7 +3893,7 @@
 190OS5c  magnetic spectrograph (FWHM=15-20 keV). Measured |s(|q) (45|' to       
 190OS6c  108|'). Deduced levels See also 1973ThZM (thesis) from the same group  
 190OS cL E$Energies are defined relative to 186.7 keV level (1974Ya02)          
-190OS cL S$LABEL=d|s/d|W (rel)                                                  
+190OS CL S$LABEL=d|s/d|W (rel)                                                  
 190OS cL S$Quoted values are from 65|' in 1974Ya02. Cross sections at 45|',     
 190OS2cL 75|', 80|', and 108|' are also given by 1974Ya02                       
 190OS cL S(A)$At 45|' (1974Ya02)                                                
@@ -3967,7 +3967,7 @@
 190OS cL J$From 1999Fr06 based on |g|g(|q), with excited states above the first 
 190OS2cL 2+ state dipole states except the 1327 level which could be quadrupole 
 190OS3cL also. The |g|g(|q) results, however, are not quoted by 1999Fr06        
-190OS cL S$LABEL=Total |s (eV*b)                                                
+190OS CL S$LABEL=Total |s (eV*b)                                                
 190OS PN                                                                     6  
 190OS  L  0            0+                                                       
 190OS  L 186.7         2+                                                       
@@ -4279,8 +4279,8 @@
 190OS cL T$From recoil-distance Doppler-shift attenuation method (2001Wu03),    
 190OS2cL unless otherwise stated                                                
 190OS cL T(A)$Deduced from B(E2) and adopted branching ratios                   
-190OS cL BAND(B)$g.s. band                                                      
-190OS cL BAND(C)$|g band                                                        
+190OS CL BAND(B)$g.s. band                                                      
+190OS CL BAND(C)$|g band                                                        
 190OS PN                                                                     6  
 190OS  L   0.0       0+                                                     B   
 190OS  L 186.7       2+                371 PS    +5-9                       B   
@@ -4299,12 +4299,12 @@
 190OS2cL (reevaluated by 1987St14 from 0.350 {I11} given in their earlier work  
 190OS3cL (1985St05)) (transient-field technique); 0.33 {I3} (1970Be36,1967Gi02, 
 190OS4cL 1966Go06), +0.39 {I3} (1972Si43,1972Si03).                             
-190OS cL MOME2$others: -0.99 {I19} (1977RuZY), -0.95 21 (1972La16), -0.95 {I30} 
-190OS2cL (1980Ba42, relative to Q=-1.47 for first 2+ state in {+188}Os), -0.8   
-190OS3cL {I3} (1980Ba42, relative to Q=-1.33 for first 2+ state in {+188}Os),   
-190OS4cL 1.08 {I10} (1975Ro24, relative to 1.0 for first 2+ state in {+188}Os), 
-190OS5cL 1.03 {I30} (1964Sp09, relative to 1.0 for the first 2+ state in        
-190OS6cL {+192}Os)                                                              
+190OS cL MOME2$others: -0.99 {I19} (1977RuZY), -0.95 {I21} (1972La16), -0.95    
+190OS2cL {I30} (1980Ba42, relative to Q=-1.47 for first 2+ state in {+188}Os),  
+190OS3cL -0.8 {I3} (1980Ba42, relative to Q=-1.33 for first 2+ state in         
+190OS4cL {+188}Os), 1.08 {I10} (1975Ro24, relative to 1.0 for first 2+ state in 
+190OS5cL {+188}Os), 1.03 {I30} (1964Sp09, relative to 1.0 for the first 2+      
+190OS6cL state in {+192}Os)                                                     
 190OS cL $Static E2 matrix element (187 to 187)=-1.25 {I+22-13} (1996Wu07)      
 190OS cL $E2 matrix element (from g.s.,0+)=(+)1.530 {I+20-11} (1996Wu07)        
 190OS  G 186.7                   E2                     0.425                   
@@ -4517,7 +4517,7 @@
 190OS cL L(A)$Unique L-value cannot be deduced from |s(|q) data                 
 190OS2cL (1976Sh15 and/or 1975Th04), but data are generally consistent with     
 190OS3cL J|p values as given in the Adopted Levels                              
-190OS cL S$LABEL=d|s/d|W (|mb/sr)                                               
+190OS CL S$LABEL=d|s/d|W (|mb/sr)                                               
 190OS cL S$From 1975Th04, at 25|'. See also table above for cross section       
 190OS2cL data at 5|', 17.5|' and 30|' from 2006Me25                             
 190OS  L    0                                          0         823            
@@ -6429,7 +6429,7 @@
 190OS2cL E(n)(lab) from 2018MuZZ and S(n)=7792.34 {I19} (2017Wa10) for {+190}Os.
 190OS3cL For resonance level energies, use E(level)=S(n)+E(n){-c.m.}, with      
 190OS4cL E(n)(c.m.)=E(n)(lab)*0.994689                                          
-190OS cL T$LABEL=|G (eV)                                                        
+190OS CL T$LABEL=|G (eV)                                                        
 190OS  L SN+0.006711  1-                               0                        
 190OS cL $2g|G{-n}=3.4 meV {I2}, |G{-|g}=80 meV {I2}                            
 190OS  L SN+0.008962  2-                               0                        
@@ -7139,7 +7139,7 @@
 190OS4cL the uncertainties could be larger                                      
 190OS cL E(A)$Negative Ay indicates L-1/2 transfer (d3/2 for L=2) (1987Ci06)    
 190OS cL E(B)$Positive Ay indicates L+1/2 transfer (d5/2 for L=2) (1987Ci06)    
-190OS cL S$LABEL=d|s/d|W (|mb/sr)                                               
+190OS CL S$LABEL=d|s/d|W (|mb/sr)                                               
 190OS cL S$From 1979Ba25, at 50|'. The quoted uncertainties are from 1977Ba09.  
 190OS2cL See also 1987Ci06 for cross section data for levels up to 1163 keV.    
 190OS  L    0                                                    22.1     11A   
@@ -7206,9 +7206,9 @@
 190OS cL E$From E|g data.                                                       
 190OS cL J$As given in 2004Po06, based on band assignments and known assignments
 190OS2cL for low-lying states.                                                  
-190OS cL BAND(A)$g.s. band                                                      
-190OS cL BAND(B)$|DJ=1 band, based on 18+                                       
-190OS cL BAND(C)$t-band                                                         
+190OS CL BAND(A)$g.s. band                                                      
+190OS CL BAND(B)$|DJ=1 band, based on 18+                                       
+190OS CL BAND(C)$t-band                                                         
 190OS  L  0            0+                                                   A   
 190OS  L  187          2+                                                   A   
 190OS  G  187                                                                   
@@ -7278,23 +7278,23 @@
 190IR cL J(X)$Spin from comparison of observed and predicted (DWBA) strengths   
 190IR2cL in (p,t) (1995Ga04)                                                    
 190IR cL T$From |g|g(t) in (p,3n|g),(d,4n|g), unless otherwise stated           
-190IR cL BAND(C)$K|p=(4-),|n9/2[505]-|p1/2[400]                                 
-190IR cL BAND(J)$K|p=(1)-,|p3/2[402]-|n1/2[510]                                 
-190IR cL BAND(L)$K|p=(2)-,|p3/2[402]+|n1/2[510].                                
+190IR CL BAND(C)$K|p=(4-),|n9/2[505]-|p1/2[400]                                 
+190IR CL BAND(J)$K|p=(1)-,|p3/2[402]-|n1/2[510]                                 
+190IR CL BAND(L)$K|p=(2)-,|p3/2[402]+|n1/2[510].                                
 190IR2cL Tentative band assignment.                                             
-190IR cL BAND(M)$K|p=(0)-,|p3/2[402]-|n3/2[512]                                 
-190IR cL BAND(N)$K|p=(1)-,|n3/2[512]-|p1/2[400]                                 
-190IR cL BAND(O)$K|p=(4)+,|p11/2[505]-|n3/2[512]                                
+190IR CL BAND(M)$K|p=(0)-,|p3/2[402]-|n3/2[512]                                 
+190IR CL BAND(N)$K|p=(1)-,|n3/2[512]-|p1/2[400]                                 
+190IR CL BAND(O)$K|p=(4)+,|p11/2[505]-|n3/2[512]                                
 190IR2cL Tentative band assignment.                                             
-190IR cL BAND(A)$K|p=(4+),|n11/2[615]-|p3/2[402].                               
-190IR cL BAND(K)$K|p=(7+),|p3/2[402]+|n11/2[615]                                
-190IR cL BAND(G)$K|p=(5+),|n11/2[615]-|p1/2[400]                                
-190IR cL BAND(F)$K|p=(6+),|p1/2[400]+|n11/2[615]                                
-190IR cL BAND(D)$Band based on (6-).                                            
+190IR CL BAND(A)$K|p=(4+),|n11/2[615]-|p3/2[402].                               
+190IR CL BAND(K)$K|p=(7+),|p3/2[402]+|n11/2[615]                                
+190IR CL BAND(G)$K|p=(5+),|n11/2[615]-|p1/2[400]                                
+190IR CL BAND(F)$K|p=(6+),|p1/2[400]+|n11/2[615]                                
+190IR CL BAND(D)$Band based on (6-).                                            
 190IR2cL Possible configuration=|p3/2[402]~#|n9/2[505]                          
-190IR cL BAND(E)$Band based on (3-)                                             
-190IR cL BAND(H)$Band based on (6+)                                             
-190IR cL BAND(B)$Band based on (7+)                                             
+190IR CL BAND(E)$Band based on (3-)                                             
+190IR CL BAND(H)$Band based on (6+)                                             
+190IR CL BAND(B)$Band based on (7+)                                             
 190IR  XA190IR IT DECAY (1.120 H)                                               
 190IR  XB190IR IT DECAY (3.087 H)                                               
 190IR  XC189OS(3HE,D)                                                           
@@ -7305,8 +7305,8 @@
 190IR  L   0.0         4-              11.78 D   10                         C   
 190IRX L XREF=ABEF                                                              
 190IR2 L %EC+%B+=100$ %B+<0.002 (1960Ka14)                                      
-190IR2 L MOMM1=0.04 1 (1983Al15,2019STZV)                                       
-190IR2 L MOME2=+2.87 16 (1980Mu07,2016ST14)                                     
+190IR2 L MOMM1=0.04 1 (1983Al15,2019StZV)                                       
+190IR2 L MOME2=+2.87 16 (1980Mu07,2016St14)                                     
 190IR cL J$spin from direct |e feeding to 3-, 4+, 4-, and 5- levels in          
 190IR2cL {+190}Os, respectively; parity based on 22.5|g E2 from 6- and          
 190IR3cL L(d,t)=3 from 3/2+ to the lowest energy state which is most probably   
@@ -8064,7 +8064,7 @@
 190IR2c  electron measurements. In the first measurement, source was produced   
 190IR2c  via {+192}Os(p,3n) with E=18-31 MeV proton beams from the              
 190IR3c  Philips variable-energy cyclotron of the Paul Scherrer Institute       
-190IR4c  (PSI) in Switzerland; |g rays were detected with the Fribourg          
+190IR4c  (|Y) in Switzerland; |g rays were detected with the Fribourg           
 190IR5c  Fribourg anti-Compton spectrometer utilizing a PGT Ge detector;        
 190IR6c  measured E|g, I|g. In the second measurement, source was produced via  
 190IR7c  {+192}Os(d,4n) with E=27.8 MeV deuteron beam from the isochronous      
@@ -8114,18 +8114,18 @@
 190IR cL T$estimated by 1996Ga30 from absence of 36.1-keV transition in         
 190IR2cL ce-|g-coin spectrum shown in their Fig. 5.                             
 190IR  G    36.184 17    91  5 E1                       1.241                C  
-190IR2 G EL1C+EL2C=0.97 25 (1996GA30)                                           
+190IR2 G EL1C+EL2C=0.97 25 (1996Ga30)                                           
 190IRS G LC=0.955 14 $MC=0.225 4$ NC=0.0532 8$ OC=0.00817 12$ PC=0.000281 4     
 190IR  L   171.532 22  6+                3.7 NS  1                              
 190IR cL T$from ce-ce(t) (1996Ga30)                                             
 190IR  G   135.348 14  100.0 19 E2                       1.401               C  
-190IR2 G (EL1C+EL2C)/EL3C=1.41 9 (1996GA30)                                     
+190IR2 G (EL1C+EL2C)/EL3C=1.41 9 (1996Ga30)                                     
 190IRS G KC=0.438 7$LC=0.725 11$MC=0.186 3$NC=0.0450 7$                         
 190IRS G OC=0.00691 10$PC=4.40E-5 7                                             
 190IR  L     227.66 3  7+                3.7 NS  2                              
 190IR cL T$from ce-ce(t) (1996Ga30)                                             
 190IR  G    56.128 23   36.4 22 M1                        5.80               C  
-190IR2 G EL1C/EL2C=9.2 13 (1996GA30)                                            
+190IR2 G EL1C/EL2C=9.2 13 (1996Ga30)                                            
 190IRS G LC=4.47 7 $MC=1.030 15 $ NC=0.253 4$ OC=0.0448 7$ PC=0.00337 5         
 190IR cG $|d(E2/M1)=0.04 {I+3-4} from L1/L2 ratio (using BrIccMixing code),     
 190IR2cG which gives |a(theory)=5.89 {I20}                                      
@@ -8136,7 +8136,7 @@
 190IR4cG work (2000Ga03), both from the same group:                             
 190IR5cG I|g(205.2)/I|g(56.1)=100.0 {I29}/56.6 {I29} in in-beam |g-ray study    
 190IR6cG (2000Ga03) versus 100.0 {I45}/81.1 {I49} in IT decay (1996Ga30)        
-190IR2 G EKC=0.07 2 $ EL1C+EL2C LE 0.025 (1996GA30)                             
+190IR2 G EKC=0.07 2 $ EL1C+EL2C LE 0.025 (1996Ga30)                             
 190IRS G KC=0.0527 8$ LC=0.00870 13$ MC=0.00200 3$ NC=0.000486 7                
 190IRS G OC=8.28E-5 12 $ PC=5.00E-6 7                                           
 190IR  L     376.4     11-             3.087 H   12                          M2 
@@ -8177,7 +8177,7 @@
 190IR cL L$Dominant L-transfer deduced from experimental and calculated (DWBA)  
 190IR2cL |s({+3}He,d)/|s({+4}He,t) for several angle combinations. L- values    
 190IR3cL from this analysis are not precisely determined                        
-190IR cL S$LABEL=|s(|mb/sr) at 35|'                                             
+190IR CL S$LABEL=|s(|mb/sr) at 35|'                                             
 190IR cL J$From comparison of observed (at 35|') and predicted (DWBA) cross     
 190IR4cL sections (1995Ga04)                                                    
 190IR cL E(A)$K|p=1-, configuration=|p3/2[402]-|n1/2[510] (1995Ga04)            
@@ -8249,7 +8249,7 @@
 190IR cL L$Dominant L-transfer deduced from experimental and calculated (DWBA)  
 190IR2cL |s({+3}He,d)/|s({+4}He,t) for several angle combinations. L values     
 190IR3cL deduced from this analysis are not precisely determined                
-190IR cL S$LABEL=|s(|mb/sr) at 50|'                                             
+190IR CL S$LABEL=|s(|mb/sr) at 50|'                                             
 190IR cL J$From comparison of observed (at 50|') and predicted (DWBA) cross     
 190IR4cL sections (1995Ga04)                                                    
 190IR cL E(A)$K|p=1- band (1995Ga04).                                           
@@ -8320,9 +8320,9 @@
 190IR7c  from 6|' to 70|'. Deduced levels, J, |p, L-transfers, spectroscopic    
 190IR8c  strengths. Comparisons with Nilsson-model predictions.                 
 190IR c  Q value for lowest energy state populated=-1769.3 {I4} deduced by      
-190IR2c  1995Ga04 using the Q-value=-1514.6 {I2} for {+193}Ir(d,t) (based on    
-190IR3c  S(n)=7771.85 {I20} in 1993Au07 evaluation, the present value is        
-190IR4c  S(n)=7771.99 {I20} in 2017Wa10) and the measured energy                
+190IR2c  1995Ga04 using the Q(|b{+-})value=-1514.6 {I2} for {+193}Ir(d,t)       
+190IR3c  (based on S(n)=7771.85 {I20} in 1993Au07 evaluation, the present value 
+190IR4c  is S(n)=7771.99 {I20} in 2017Wa10) and the measured energy             
 190IR5c  difference between the lowest levels populated in {+190}Ir and         
 190IR6c  {+192}Ir, respectively.                                                
 190IR c  All data are from 1995Ga04.                                            
@@ -8496,7 +8496,7 @@
 190IR c  2000Ga03: two measurements were performed: |g-ray and conversion       
 190IR2c  electron measurements. In the measurement of {+192}Os(p,3n|g), E=18-31 
 190IR3c  MeV proton beams were produced from the Philips variable-energy        
-190IR4c  cyclotron of the Paul Scherrer Institute (PSI) in Switzerland; targets 
+190IR4c  cyclotron of the Paul Scherrer Institute (|Y) in Switzerland; targets  
 190IR5c  were 99.0% enriched {+192}Os metal on kapton foils; |g rays were       
 190IR6c  detected with the Fribourg anti-Compton spectrometers                  
 190IR7c  utilizing Ge detectors; measured E|g, I|g, |g|g-coin, |g(|q),          
@@ -8536,17 +8536,17 @@
 190IR5cL unless otherwise noted. When considered in the Adopted Levels, these   
 190IR6cL assignments are placed in parenthesis by evaluators if there is no firm
 190IR7cL evidence.                                                              
-190IR cL BAND(C)$K|p=(4-),|n9/2[505]-|p1/2[400]                                 
-190IR cL BAND(A)$K|p=(4+),|n11/2[615]-|p3/2[402]                                
-190IR cL BAND(B)$Band based on 7+                                               
-190IR cL BAND(F)$K|p=(6+),|p1/2[400]+|n11/2[615]                                
-190IR cL BAND(G)$K|p=(5+),|n11/2[615]-|p1/2[400]                                
-190IR cL BAND(H)$Band based on 6+                                               
-190IR cL BAND(K)$K|p=(7+),|p3/2[402]+|n11/2[615]                                
-190IR cL BAND(D)$Band based on 6-.                                              
+190IR CL BAND(C)$K|p=(4-),|n9/2[505]-|p1/2[400]                                 
+190IR CL BAND(A)$K|p=(4+),|n11/2[615]-|p3/2[402]                                
+190IR CL BAND(B)$Band based on 7+                                               
+190IR CL BAND(F)$K|p=(6+),|p1/2[400]+|n11/2[615]                                
+190IR CL BAND(G)$K|p=(5+),|n11/2[615]-|p1/2[400]                                
+190IR CL BAND(H)$Band based on 6+                                               
+190IR CL BAND(K)$K|p=(7+),|p3/2[402]+|n11/2[615]                                
+190IR CL BAND(D)$Band based on 6-.                                              
 190IR2cL Possible configuration=|p3/2[402]~#|n9/2[505]                          
-190IR cL BAND(E)$Band based on 3-                                               
-190IR cL BAND(J)$K|p=(1)-,|p3/2[402]-|n1/2[510]                                 
+190IR CL BAND(E)$Band based on 3-                                               
+190IR CL BAND(J)$K|p=(1)-,|p3/2[402]-|n1/2[510]                                 
 190IR PN                                                                     5  
 190IR  G     46.62  6    5.2  4                                                 
 190IR  G     69.12  3   2.74 23                                                 
@@ -9113,9 +9113,9 @@
 190PT9cL y, along with limits for double electron capture from various          
 190PTAcL combinations of the K and L shells (see 2011Be32 for details). Others: 
 190PTBcL T{-1/2}(0|n|b|e)>3.1x10{+11} (1952Fr23,2002Tr04)                       
-190PT cL BAND(A)$g.s. band                                                      
-190PT cL BAND(G)$Possible |g band                                               
-190PT cL BAND(F)$2-qusiparticle band based on 10+.                              
+190PT CL BAND(A)$g.s. band                                                      
+190PT CL BAND(G)$Possible |g band                                               
+190PT CL BAND(F)$2-qusiparticle band based on 10+.                              
 190PT2cL Configuration=|ni{-13/2}{+-2}                                          
 190PT cL SEQ(B)$|g cascade based on 7-.                                         
 190PT2cL Possible configuration=|ni{-13/2}{+-1}~#|n(p{-3/2}{+-1} or             
@@ -9126,7 +9126,7 @@
 190PT2cL Possible configuration=|ni{-13/2}{+-3}~#|n(p{-3/2}{+-1} or             
 190PT3cL f{-5/2}{+-1}) (2014Li21, assignment based on total Routhian            
 190PT4cL surface calculations)                                                  
-190PT cL BAND(C)$Band based on 14+.                                             
+190PT CL BAND(C)$Band based on 14+.                                             
 190PT2cL Possible configuration=|ni{-13/2}{+-2} ~#                              
 190PT3cL |nh{-9/2}{+-1}~#|n(p{-3/2}{+-1} or f{-5/2}{+-1}) (2008Ma58,            
 190PT4cL 2014Li21, assignment based on total Routhian surface calculations)     
@@ -10030,9 +10030,9 @@
 190PT  G 907.30    9 2.05    5 E0+(E2,M1)              0.049  6              C  
 190PT cG RI$from 1972Fi12. I|g=3.2 {I4} (1973Jo11)                              
 190PT2 G EKC=0.039 5 (1973Jo11) $ EKC=0.050 11 (1972Fi12)                       
-190PT2 G EL12C=0.0071 15 $ EL3C<0.00031 $EMC=0.0022 6 (1971Hu11)                
+190PT2 G EL1C+EL2C=0.0071 15 $ EL3C<0.00031 $EMC=0.0022 6 (1971Hu11)            
 190PT2 G K/L=6.8 8 (1973Jo11)$ K/L=7.6 20 (1971Hu11)$L12/L3>23 (1971Hu11)       
-190PT CG $EMC value is for M1 to M5 shells                                      
+190PT cG $|a(M)exp value is for M1 to M5 shells                                 
 190PT cG $I(E0)=0.10 {I2}                                                       
 190PT  G 1203.4    4  0.30   3 (E2)                    0.00382                  
 190PT2 G EKC=0.0039 13 (1973Jo11,1972Fi12)                                      
@@ -10516,7 +10516,7 @@
 190PT cG $E|g=591.4 {I2} (1976Hj01)                                             
 190PT cG $E|g=591.42 {I13}, I|g=5.6 {I5} (1974Ya03)                             
 190PT  L 2297.3     3  10-             48 NS     5                          H   
-190PT2 L G=0.009 8 (2001KO41)                                                   
+190PT2 L G=0.009 8 (2001Ko41)                                                   
 190PT cL T$from 219.2|g(t) (1976Hj01)                                           
 190PT cL G$from |g(|q,H) of 219|g, 447|g and 591|g                              
 190PT cL $Configuration=|n9/2[505]|n11/2[615] (2001Ko41) from consistency       
@@ -10874,9 +10874,9 @@
 190PT2c  Enriched target (0.85% {+190}Pt).                                      
 190PT  L   0         0+                                                         
 190PT  L 294         2+                62 PS     3                              
-190PT2 L G=0.285 13 (1995AN15)                                                  
+190PT2 L G=0.285 13 (1995An15)                                                  
 190PT cL G$g({+190}Pt)/g({+194}Pt,first 2+)=0.96 {I3} (1995An15)                
-190PT2 L BE2=1.82 9 (1995AN15)                                                  
+190PT2 L BE2=1.82 9 (1995An15)                                                  
 190PT cL BE2$other: 1.75 {I22} (1966Gr20 quoted 2.05 {I25}, relative to         
 190PT2cL 1.94 for first 2+ state in {+194}Pt. This value has been adjusted      
 190PT3cL using adopted B(E2)=1.642 {I22} for {+194}Pt (2001Ra27))               
@@ -11065,15 +11065,15 @@
 190PT cL E$From least-squares fit to the E|g data                               
 190PT cL E(X)$Level energy is uncertain due to ambiguous ordering of the        
 190PT2cL |g transitions in cascades                                             
-190PT cL BAND(A)$g.s. band                                                      
-190PT cL BAND(F)$2-qusiparticle band based on 10+                               
+190PT CL BAND(A)$g.s. band                                                      
+190PT CL BAND(F)$2-qusiparticle band based on 10+                               
 190PT cL SEQ(B)$|g cascade based on 7-.                                         
 190PT2cL Possible configuration=|ni{-13/2}{+-1}~#|n(p{-3/2}{+-1} or             
 190PT3cL f{-5/2}{+-1}) (2014Li12)                                               
-190PT cL BAND(E)$Band based on 17-.                                             
+190PT CL BAND(E)$Band based on 17-.                                             
 190PT2cL Possible configuration=|ni{-13/2}{+-3}~#|n(p{-3/2}{+-1} or             
 190PT3cL f{-5/2}{+-1}) (2014Li12)                                               
-190PT cL BAND(C)$Band based on 14+.                                             
+190PT CL BAND(C)$Band based on 14+.                                             
 190PT2cL Possible configuration=|ni{-13/2}{+-2}~#|nh{-9/2}{+-1}~#               
 190PT3cL |n(p{-3/2}{+-1} or f{-5/2}{+-1}) (2008Ma58, 2014Li21)                  
 190PT cL SEQ(D)$|g cascade based on 8-                                          
@@ -11354,27 +11354,27 @@
 190AU4cL Transitions with mult=Q are assumed as |DJ=2, E2; and mult=D           
 190AU5cL as |DJ=1. Generally ascending spins are assumed as the excitation      
 190AU6cL energy rises                                                           
-190AU cL BAND(A)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=1.                         
+190AU CL BAND(A)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=1.                         
 190AU2cL Rotation-aligned band based on 11+                                     
-190AU cL BAND(a)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=0.                         
+190AU CL BAND(a)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=0.                         
 190AU2cL Rotation-aligned band based on 12+                                     
-190AU cL BAND(B)$|ph{+-1}{-11/2}~#|ni{+-3}{-13/2}.                              
+190AU CL BAND(B)$|ph{+-1}{-11/2}~#|ni{+-3}{-13/2}.                              
 190AU2cL Band based on 22-                                                      
-190AU cL BAND(C)$Multi-qp band based on 26-.                                    
+190AU CL BAND(C)$Multi-qp band based on 26-.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#                                        
 190AU3cL |n[(i{+-3}{-13/2}h{+-1}{-9/2})(p{-3/2},f{-5/2}){+1}].                  
-190AU cL BAND(D)$Multi-qp band based on 23-.                                    
+190AU CL BAND(D)$Multi-qp band based on 23-.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#                                        
 190AU3cL |n[(i{+-3}{-13/2}h{+-1}{-9/2})(p{-3/2},f{-5/2}){+1}].                  
 190AU4cL Members of this band are not clearly labeled in either                 
 190AU5cL Fig. 1 or the text in 2004Gu07                                         
-190AU cL BAND(E)$|ph{-11/2}{+-1}|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=0.             
+190AU CL BAND(E)$|ph{-11/2}{+-1}|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=0.             
 190AU2cL eFBC configuration; band based on 20+ isomer.                          
-190AU cL BAND(e)$|ph{-11/2}{+-1}|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=1.             
+190AU CL BAND(e)$|ph{-11/2}{+-1}|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=1.             
 190AU2cL eFAC configuration; band based on 20+ isomer                           
-190AU cL BAND(F)$eFAB band based on 22+                                         
-190AU cL BAND(G)$Possible non-collective band based on 23+                      
-190AU cL BAND(H)$Multi-qp band based on 15+.                                    
+190AU CL BAND(F)$eFAB band based on 22+                                         
+190AU CL BAND(G)$Possible non-collective band based on 23+                      
+190AU CL BAND(H)$Multi-qp band based on 15+.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#|n[(i{+-2}{-13/2})(p{-3/2},f{-5/2}){+1}]
 190AU  XA190HG EC DECAY (20.0 M)                                                
 190AU  XD190AU IT DECAY (125 MS)                                                
@@ -11989,27 +11989,27 @@
 190AU cL E$From least-squares fit to E|g values                                 
 190AU cL J$As given by 2004Gu07 based on their |g(|q), |g(linear pol) and       
 190AU2cL ce data, together with band associations.                              
-190AU cL BAND(A)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=1.                         
+190AU CL BAND(A)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=1.                         
 190AU2cL Rotation-aligned band based on 11+                                     
-190AU cL BAND(a)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=0.                         
+190AU CL BAND(a)$|ph{-11/2}{+-1}~#|ni{-13/2}{+-1},|a=0.                         
 190AU2cL Rotation-aligned band based on 12+                                     
-190AU cL BAND(B)$|ph{+-1}{-11/2}~#|ni{+-3}{-13/2}.                              
+190AU CL BAND(B)$|ph{+-1}{-11/2}~#|ni{+-3}{-13/2}.                              
 190AU2cL Band based on 22-                                                      
-190AU cL BAND(C)$Multi-qp band based on 26-.                                    
+190AU CL BAND(C)$Multi-qp band based on 26-.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#                                        
 190AU3cL |n[(i{+-3}{-13/2}h{+-1}{-9/2})(p{-3/2},f{-5/2}){+1}].                  
-190AU cL BAND(D)$Multi-qp band based on 23-.                                    
+190AU CL BAND(D)$Multi-qp band based on 23-.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#                                        
 190AU3cL |n[(i{+-3}{-13/2}h{+-1}{-9/2})(p{-3/2},f{-5/2}){+1}].                  
 190AU4cL Members of this band are not clearly labeled in either                 
 190AU5cL Fig. 1 or the text in 2004Gu07                                         
-190AU cL BAND(E)$|ph{-11/2}{+-1}~#|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=0.           
+190AU CL BAND(E)$|ph{-11/2}{+-1}~#|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=0.           
 190AU2cL eFBC configuration; band based on 20+ isomer.                          
-190AU cL BAND(e)$|ph{-11/2}{+-1}~#|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=1.           
+190AU CL BAND(e)$|ph{-11/2}{+-1}~#|n(i{-13/2}{+-2}h{-9/2}{+-1}),|a=1.           
 190AU2cL eFAC configuration; band based on 20+ isomer                           
-190AU cL BAND(F)$eFAB band based on 22+                                         
-190AU cL BAND(G)$Possible non-collective band based on 23+                      
-190AU cL BAND(H)$Multi-qp band based on 15+.                                    
+190AU CL BAND(F)$eFAB band based on 22+                                         
+190AU CL BAND(G)$Possible non-collective band based on 23+                      
+190AU CL BAND(H)$Multi-qp band based on 15+.                                    
 190AU2cL Configuration=|ph{+-1}{-11/2}~#|n[(i{+-2}{-13/2})(p{-3/2},f{-5/2}){+1}]
 190AU PN                                                                     5  
 190AU  L 0.0+X        11-                 125 MS 20                         A   
@@ -12643,43 +12643,43 @@
 190HG cL $E: |n5/2[503],|a=-1/2                                                 
 190HG cL $F: |n5/2[503],|a=+1/2                                                 
 190HG cL $F': |n1/2[541],|a=+1/2                                                
-190HG cL BAND(C)$g.s., oblate band.                                             
+190HG CL BAND(C)$g.s., oblate band.                                             
 190HG2cL |b{-2}=0.13, |g=-60|'                                                  
-190HG cL BAND(O)$K|p=0+ band.                                                   
+190HG CL BAND(O)$K|p=0+ band.                                                   
 190HG2cL Band assignment from 1994De25 and 1991Ko03                             
-190HG cL BAND(D)$AB,|a=0 oblate band.                                           
+190HG CL BAND(D)$AB,|a=0 oblate band.                                           
 190HG2cL |b{-2}=0.14, |g=-54|'                                                  
-190HG cL BAND(I)$AF,|a=1 oblate band.                                           
+190HG CL BAND(I)$AF,|a=1 oblate band.                                           
 190HG2cL |b{-2}=0.14, |g=-54|'.                                                 
-190HG cL BAND(L)$AE,|a=0 oblate band.                                           
+190HG CL BAND(L)$AE,|a=0 oblate band.                                           
 190HG2cL |b{-2}=0.14, |g=-54|'.                                                 
-190HG cL BAND(N)$AF',|a=1 band (?)                                              
+190HG CL BAND(N)$AF',|a=1 band (?)                                              
 190HG2cL Band assignment from 1994Be27                                          
-190HG cL BAND(E)$ABCD,|a=0 band.                                                
-190HG cL BAND(e)$Band based on (20+),|a=0.                                      
+190HG CL BAND(E)$ABCD,|a=0 band.                                                
+190HG CL BAND(e)$Band based on (20+),|a=0.                                      
 190HG2cL Band assignment from 1994Be27                                          
-190HG cL BAND(J)$ABCF,|a=1 band.                                                
-190HG cL BAND(M)$ABCE,|a=0 band.                                                
-190HG cL BAND(K)$ABCF',|a=0 (?).                                                
+190HG CL BAND(J)$ABCF,|a=1 band.                                                
+190HG CL BAND(M)$ABCE,|a=0 band.                                                
+190HG CL BAND(K)$ABCF',|a=0 (?).                                                
 190HG2cL Band assignment from 1994Be27                                          
-190HG cL BAND(G)$Band based on (12+),|a=0.                                      
+190HG CL BAND(G)$Band based on (12+),|a=0.                                      
 190HG2cL Band assignment from 1994Be27                                          
-190HG cL BAND(T)$Dipole band based on (22+).                                    
+190HG CL BAND(T)$Dipole band based on (22+).                                    
 190HG2cL Band assignment from 2001Wi11                                          
-190HG cL BAND(U)$Magnetic-dipole rotational (MR-1) band.                        
+190HG CL BAND(U)$Magnetic-dipole rotational (MR-1) band.                        
 190HG2cL Band assignment from 2001Wi11                                          
-190HG cL BAND(V)$Magnetic-dipole rotational (MR-2) band.                        
+190HG CL BAND(V)$Magnetic-dipole rotational (MR-2) band.                        
 190HG2cL Band assignment from 2001Wi11                                          
-190HG cL BAND(W)$Magnetic-dipole rotational (MR-3) band                         
+190HG CL BAND(W)$Magnetic-dipole rotational (MR-3) band                         
 190HG2cL Band assignment from 2001Wi11                                          
 190HG cL SEQ(X)$|g sequence based on (8+).                                      
 190HG2cL Band assignment from 2001Wi11                                          
-190HG cL BAND(P)$SD-1 band.                                                     
+190HG CL BAND(P)$SD-1 band.                                                     
 190HG2cL Band assignment from 1991Dr04, 1995Cr02, 1996Wi08, 1997Am06, 2000Zw03. 
 190HG2cL Q(Intrinsic)=17.7 {I+10-12} (1997Am06), 18 {I3} (1991Dr04).            
 190HG3cL The systematic error in 1997Am06 could be as large as 10-15%.          
 190HG4cL Percent population |?0.8 (1991Dr04). See also 1992BeZL.                
-190HG cL BAND(Q)$SD-2 band.                                                     
+190HG CL BAND(Q)$SD-2 band.                                                     
 190HG2cL Band assignment from 1995Cr02, 1996Wi08, 1997Am06, 1994Cr08.           
 190HG2cL Q(Intrinsic)=17.6 {I15} (1997Am06). The systematic error               
 190HG3cL in this value could be as large as 10-15%.                             
@@ -12689,9 +12689,9 @@
 190HG7cL and negative parity for the excited band. Deduced E1 strengths         
 190HG8cL are interpreted (by 1996Wi08) as a support for octupole vibrational    
 190HG9cL character of this band                                                 
-190HG cL BAND(R)$SD-3 band.                                                     
+190HG CL BAND(R)$SD-3 band.                                                     
 190HG2cL Band assignment from 1996Wi08.                                         
-190HG cL BAND(S)$SD-4 band.                                                     
+190HG CL BAND(S)$SD-4 band.                                                     
 190HG2cL Band assignment from 1996Wi08.                                         
 190HG  XA190TL EC DECAY (2.6 M)                                                 
 190HG  XB190TL EC DECAY (3.6 M)                                                 
@@ -13668,7 +13668,7 @@
 190HGS E EAV=2064.5 80$CK=0.5228 22$CL=0.0931 4$CM+=0.02997 13                  
 190HG  G  862.2    3    0.42 3  [E2]                    0.0081                  
 190HG  G 1278.7    3            E0                                0.012     F   
-190HG2 G EKC>0.30 (1991KO03)                                                    
+190HG2 G EKC>0.30 (1991Ko03)                                                    
 190HG cG TI$from Ice(K)=0.01 (1991Ko03)                                         
 190HG  L 1558.76   19  2+                                                       
 190HG  E                3.1  LT   2.7  LT   6.7  GT               5.8     LT    
@@ -13752,12 +13752,12 @@
 190HG2cL assignments are implied by connection to the normal-deformed bands,    
 190HG3cL and from least-squares fit of E|g data in SD-1 band to empirical       
 190HG4cL expansion related to rotational model (1991Dr04)                       
-190HG cL BAND(A)$SD-1 band.                                                     
+190HG CL BAND(A)$SD-1 band.                                                     
 190HG2cL Band assignment from 1991Dr04, 1995Cr02, 1996Wi08, 2000Zw03.           
 190HG3cL Q(Intrinsic)=17.7 {I+10-12} (1997Am06), 18 {I3} (1991Dr04).            
 190HG4cL The systematic error in 1997Am06 could be as large as 10-15%.          
 190HG5cL Percent population |?0.8 (1991Dr04). See also 1992BeZL.                
-190HG cL BAND(B)$SD-2 band.                                                     
+190HG CL BAND(B)$SD-2 band.                                                     
 190HG2cL Band assignment from 1995Cr02 and 1996Wi08.                            
 190HG3cL Q(Intrinsic)=17.6 {I15} (1997Am06). The systematic error               
 190HG4cL in this value could be as large as 10-15%.                             
@@ -13767,9 +13767,9 @@
 190HG8cL and negative parity for the excited band. Deduced E1 strengths         
 190HG9cL are interpreted (by 1996Wi08) as a support for octupole vibrational    
 190HGAcL character of this band                                                 
-190HG cL BAND(C)$SD-3 band.                                                     
+190HG CL BAND(C)$SD-3 band.                                                     
 190HG2cL Band assignment from 1996Wi08.                                         
-190HG cL BAND(D)$SD-4 band.                                                     
+190HG CL BAND(D)$SD-4 band.                                                     
 190HG2cL Band assignment from 1996Wi08.                                         
 190HG PN                                                                     5  
 190HG  L   0.0         0+                                                       
@@ -14009,33 +14009,33 @@
 190HG2cL |n(i{-13/2}){+10}~#|nh{-9/2}{+-2}~#|nf{-7/2}{+-2} (1994Be27)           
 190HG cL E(Y)$x |?5600. This level decays to 3951, 13+ through an unknown       
 190HG2cL cascade of two transitions                                             
-190HG cL BAND(C)$g.s. band.                                                     
+190HG CL BAND(C)$g.s. band.                                                     
 190HG2cL Oblate-collective shape (|b{-2}=0.13, |g=-60|')                        
-190HG cL BAND(D)$AB band,|a=0.                                                  
+190HG CL BAND(D)$AB band,|a=0.                                                  
 190HG2cL Oblate-collective shape (|b{-2}=0.14, |g=-54|'). First band crossing   
 190HG3cL due to alignment of a pair of i{-13/2} neutrons                        
-190HG cL BAND(E)$ABCD band,|a=0.                                                
-190HG cL BAND(F)$Band based on (20+),|a=0.                                      
+190HG CL BAND(E)$ABCD band,|a=0.                                                
+190HG CL BAND(F)$Band based on (20+),|a=0.                                      
 190HG2cL Non-collective structure                                               
-190HG cL BAND(G)$Band based on (12+),|a=0.                                      
+190HG CL BAND(G)$Band based on (12+),|a=0.                                      
 190HG2cL Non-collective structure                                               
-190HG cL BAND(I)$AF band,|a=1.                                                  
+190HG CL BAND(I)$AF band,|a=1.                                                  
 190HG2cL Oblate-collective shape (|b{-2}=0.14, |g=-54|')                        
-190HG cL BAND(J)$ABCF band,|a=1.                                                
-190HG cL BAND(K)$ABCF' band,|a=0.                                               
+190HG CL BAND(J)$ABCF band,|a=1.                                                
+190HG CL BAND(K)$ABCF' band,|a=0.                                               
 190HG2cL Tentative assignment. Note that J|p values are based on                
 190HG3cL 20+ for 5282 level and 22+ for 6127 level in 2001Wi11.                 
 190HG4cL Values in 1994Be27 are higher by one unit                              
-190HG cL BAND(L)$AE band,|a=0.                                                  
+190HG CL BAND(L)$AE band,|a=0.                                                  
 190HG2cL Oblate-collective shape (|b{-2}=0.14, |g=-54|')                        
-190HG cL BAND(M)$ABCE band,|a=0.                                                
-190HG cL BAND(N)$AF' band,|a=1                                                  
+190HG CL BAND(M)$ABCE band,|a=0.                                                
+190HG CL BAND(N)$AF' band,|a=1                                                  
 190HG2cL Tentative assignment                                                   
 190HG cL SEQ(O)$|g sequence based on (8+)                                       
-190HG cL BAND(P)$Dipole band based on (22+)                                     
-190HG cL BAND(Q)$Magnetic-dipole rotational (MR-1) band                         
-190HG cL BAND(R)$Magnetic-dipole rotational (MR-2) band                         
-190HG cL BAND(S)$Magnetic-dipole rotational (MR-3) band                         
+190HG CL BAND(P)$Dipole band based on (22+)                                     
+190HG CL BAND(Q)$Magnetic-dipole rotational (MR-1) band                         
+190HG CL BAND(R)$Magnetic-dipole rotational (MR-2) band                         
+190HG CL BAND(S)$Magnetic-dipole rotational (MR-3) band                         
 190HG PN                                                                     5  
 190HG  G  125.8    3   0.4   2                                              K   
 190HG  G 413.2     3  1.7    3                                              A   
@@ -14126,7 +14126,7 @@
 190HG  L     3446.3 6  11+                                                  O   
 190HG  G  95.8     10                                                       N   
 190HG  G 163.6     3            D                                           N   
-190HG cG $DCO=0.94 8                                                            
+190HG cG $DCO=0.94 {I8}                                                         
 190HGF G FLAG=B                                                                 
 190HG  G 233.0     4                                                        N   
 190HG  L     3494.3 6   13-                                                 N   
@@ -14516,13 +14516,13 @@
 190HG cL E(H),J(H)$From the Adopted Levels                                      
 190HG cL E(X)$Uncertainty of 0.5 keV assigned for 23.9|g                        
 190HG cL E(Y)$Level not given by 1994Be27 or 1982Gu10                           
-190HG cL BAND(A)$g.s. band                                                      
-190HG cL BAND(B)$AB band,|a=0                                                   
-190HG cL BAND(C)$ABCD band,|a=0                                                 
-190HG cL BAND(D)$AE band,|a=1                                                   
-190HG cL BAND(E)$AEBC band,|a=1                                                 
-190HG cL BAND(F)$AF band,|a=0                                                   
-190HG cL BAND(G)$AFBC band,|a=0                                                 
+190HG CL BAND(A)$g.s. band                                                      
+190HG CL BAND(B)$AB band,|a=0                                                   
+190HG CL BAND(C)$ABCD band,|a=0                                                 
+190HG CL BAND(D)$AE band,|a=1                                                   
+190HG CL BAND(E)$AEBC band,|a=1                                                 
+190HG CL BAND(F)$AF band,|a=0                                                   
+190HG CL BAND(G)$AFBC band,|a=0                                                 
 190HG PN                                                                     5  
 190HG  G  296.0                                                             B   
 190HG cG $Complex peak. No intensity available                                  
@@ -14745,13 +14745,13 @@
 190HG cL J$As given by 1982Gu10 based on band assignments and previous          
 190HG2cL |g(|q) data, and band assignments. Exceptions are noted                
 190HG cL E(H),J(H)$From the Adopted Levels                                      
-190HG cL BAND(A)$g.s. band                                                      
-190HG cL BAND(B)$AB band,|a=0                                                   
-190HG cL BAND(C)$ABCD band,|a=0                                                 
-190HG cL BAND(D)$AF band,|a=1                                                   
-190HG cL BAND(E)$AFBC band,|a=1                                                 
-190HG cL BAND(F)$AE band,|a=0                                                   
-190HG cL BAND(G)$AEBC band,|a=0                                                 
+190HG CL BAND(A)$g.s. band                                                      
+190HG CL BAND(B)$AB band,|a=0                                                   
+190HG CL BAND(C)$ABCD band,|a=0                                                 
+190HG CL BAND(D)$AF band,|a=1                                                   
+190HG CL BAND(E)$AFBC band,|a=1                                                 
+190HG CL BAND(F)$AE band,|a=0                                                   
+190HG CL BAND(G)$AEBC band,|a=0                                                 
 190HG PN                                                                     5  
 190HG  G  784.5    9                                                            
 190HG cG $This |g ray is reported by 1972In02 only. Its existence               
@@ -14902,8 +14902,8 @@
 190HGxc  |g(t)                                                                  
 190HG cL E$From least-squares fit to E|g data                                   
 190HG cL J$From the Adopted Levels                                              
-190HG cL BAND(A)$g.s. band                                                      
-190HG cL BAND(B)$Band based on 5-                                               
+190HG CL BAND(A)$g.s. band                                                      
+190HG CL BAND(B)$Band based on 5-                                               
 190HG PN                                                                     1  
 190HG  L   0.0         0+                                                   A   
 190HG  L  416.2    3   2+                                                   A   
@@ -14941,7 +14941,7 @@
 190HG2 H CUT=15-Oct-2020$                                                       
 190HG c  1976Bi09 (also 1974Ha10): Measured: E|g, I|g, |g|g, ce, |b{++},        
 190HG2c  T{-1/2}. {+190}Tl source produced by mass separation of products from  
-190HG3c  Ta({+16}O,xn) E={ 143 MeV} and W({+16}O,xn) E=124 MeV. The ce data     
+190HG3c  Ta({+16}O,xn) E=143 MeV and W({+16}O,xn) E=124 MeV. The ce data        
 190HG4c  obtained with Si(Li) and |b{++} data with a plastic scintillator.      
 190HG c  1991Ko03 (also 1990Zg01): Measured E|g, I|g, |g|g, ce for part of the  
 190HG2c  level scheme related to the population of the excited 0+ band          
@@ -14949,9 +14949,9 @@
 190HG2c  and (mostly for positive parity) levels                                
 190HG c  1975Va20 (also 1970Va27): Measured |g, |g|g, ce, T{-1/2}. Source       
 190HG2c  produced by mass separation of products from spallation reaction on    
-190HG3c  Pb with { 600 MeV} protons, ce data  obtained with Si(Li) detector     
+190HG3c  Pb with 600 MeV protons, ce data  obtained with Si(Li) detector        
 190HG c  The decay scheme seems incomplete (in evaluators' opinion)             
-190HG2c  in view of the large gap of { 4.3 MeV} between Q value and the highest 
+190HG2c  in view of the large gap of 4.3 MeV between Q value and the highest    
 190HG3c  established level. Feedings to different levels are thus               
 190HG4c  considered as poorly known, and given as limits only.                  
 190HG c  2019Ol05: {+190}Tl ions were produced by a 500-MeV proton beam         
@@ -14989,8 +14989,8 @@
 190HGAcG and 1974Ha10 are for a source containing both isomers but with the main
 190HGBcG contribution from the 3.7-min, (7+) isomer                             
 190HG cG E$Generally from 1976Bi09. Averages taken when values are also         
-190HG2cG available from 1994De25. Uncertainty of { 0.2 keV} for strong |g rays  
-190HG3cG (I|g|>5) and { 0.3 keV} for weaker and poorly resolved lines           
+190HG2cG available from 1994De25. Uncertainty of 0.2 keV for strong |g rays     
+190HG3cG (I|g|>5) and 0.3 keV for weaker and poorly resolved lines              
 190HGxcG (evaluators).                                                          
 190HG cG RI$Uncertainty|?10% (1976Bi09). The separate intensities               
 190HG2cG for the two isomers obtained by 1976Bi09 from solutions of coupled     
@@ -15112,13 +15112,13 @@
 190HG  L   0.0        0+                                                        
 190HG  L 416.38    14 2+               15 PS     1                              
 190HG  G 416.4     2  100      E2                      0.0427                C  
-190HG2 G EKC=0.0093 14 (1976BI09)$ ELC=0.0106 14 (1975Va20)                     
+190HG2 G EKC=0.0093 14 (1976Bi09)$ ELC=0.0106 14 (1975Va20)                     
 190HG2 G K/L=2.8 3 (1975Va20)$ K/L=3.2 3 (1976Bi09)                             
 190HGS G  KC=0.0292 5$LC=0.01017 15$MC=0.00253 4                                
 190HGS G  NC=0.000630 9$OC=0.0001110 16$PC=3.85E-6 6                            
 190HG  L 1041.89   17 4+               5 PS      4                              
 190HG  G 625.4     2  90     9 E2                      0.01602               C  
-190HG2 G EKC=0.0130 13 (1991KO03)$ EKC=0.0123 18 (1976Bi09)$                    
+190HG2 G EKC=0.0130 13 (1991Ko03)$ EKC=0.0123 18 (1976Bi09)$                    
 190HG2 G EKC=0.0144 16 (1975Va20)$ ELC LE 0.0033 (1976Bi09)$                    
 190HG2 G ELC=0.0037 12 (1975Va20)                                               
 190HGS G  KC=0.01216 17$LC=0.00294 5$MC=0.000712 10                             
@@ -15126,7 +15126,7 @@
 190HG  L 1099.94   17  2+                                                       
 190HG cL $Intensity imbalance=3.0 {I11}                                         
 190HG  G 683.5     2   7.8   8 E2+M1     2.0     +10-5 0.019  3              C  
-190HG2 G EKC=0.015 3 (1976BI09)$ EKC<0.02 (1975Va20)                            
+190HG2 G EKC=0.015 3 (1976Bi09)$ EKC<0.02 (1975Va20)                            
 190HGS G  KC=0.015 3$LC=0.0029 4$MC=0.00070 8                                   
 190HGS G  NC=0.000174 20$OC=3.2E-5 4$PC=2.0E-6 4                                
 190HG  G 1099.9    3   4.8   5 E2                      0.00502               C  
@@ -15137,14 +15137,14 @@
 190HG  G  862.2    3                                                        A   
 190HG  G 1278.7    3            E0                                          F   
 190HGF G FLAG=A                                                                 
-190HG2 G EKC>0.30 (1991KO03)                                                    
+190HG2 G EKC>0.30 (1991Ko03)                                                    
 190HG  L 1558.77   18 2+                                                        
 190HG cL $Intensity imbalance=4.4 {I5}                                          
 190HG  G 458.7     3   1.0   1  [M1,E2]                 0.07  4             BC  
 190HG  G 516.8     3   0.7   1  [E2]                    0.0249                  
 190HG cG E,RI$from 1994De25                                                     
 190HG  G 1142.5    3   3.8   4 E2(+M1)   2       GT    0.0053 7             BC  
-190HG2 G EKC=0.0043 6 (1991KO03)                                                
+190HG2 G EKC=0.0043 6 (1991Ko03)                                                
 190HGS G  KC=0.0043 6$LC=0.00075 8$MC=0.000176 18                               
 190HGS G  NC=4.4E-5 5$OC=8.2E-6 9$PC=5.7E-7 8$IPC=8.9E-7 7                      
 190HG  G 1558.9    3   1.0   1                                              B   
@@ -15153,20 +15153,20 @@
 190HG  G  292.6    3    0.03 2  [E2]                   0.1147               F   
 190HG  G  529.7    3    0.18 7  [E2]                   0.0235                   
 190HG  G 1155.0    3    0.69 6 E0+M1+E2                0.052  7             M   
-190HG2 G EKC=0.043 6 (1991KO03)                                                 
+190HG2 G EKC=0.043 6 (1991Ko03)                                                 
 190HG  G 1571.2    3    0.21 12                                                 
 190HG  L 1657.10   18  3+                                                       
 190HG cL $Intensity imbalance=5.4 {I10}                                         
 190HG  G 557.0     2   7.0   7 E2+M1     3.5     10    0.024  3             DC  
-190HG2 G EKC=0.019 3 (1976BI09) $ EKC=0.014 6 (1975Va20)                        
+190HG2 G EKC=0.019 3 (1976Bi09) $ EKC=0.014 6 (1975Va20)                        
 190HGS G  KC=0.019 3  $LC=0.0045 4$MC=0.00109 8                                 
 190HGS G  NC=0.000271 19$OC=4.9E-5 4$PC=2.5E-6 4                                
 190HG  G 615.3     3   4.7   5 E2+M1     1.3     2     0.030  3             DC  
-190HG2 G EKC=0.024 3 (1976BI09) $ EKC<0.04 (1975Va20)                           
+190HG2 G EKC=0.024 3 (1976Bi09) $ EKC<0.04 (1975Va20)                           
 190HGS G  KC=0.024 3$LC=0.0046 4$MC=0.00109 8                                   
 190HGS G  NC=0.000272 19$OC=5.1E-5 4$PC=3.3E-6 4                                
 190HG  G 1240.9    3   1.5   2 (E2)                    0.00399              DC  
-190HG2 G EKC<0.0063 (1976BI09)                                                  
+190HG2 G EKC<0.0063 (1976Bi09)                                                  
 190HGS G  KC=0.00325 5$LC=0.000565 8$MC=0.0001320 19                            
 190HGS G  NC=3.30E-5 5$OC=6.16E-6 9$PC=4.24E-7 6$IPC=8.17E-6 12                 
 190HG cG M$E2(+M1) with |d>1 or mult=E1 from |a(K)exp                           
@@ -15176,7 +15176,7 @@
 190HG cE E$from E(|b{++})=4180 {I300} (1976Bi09). Assignment                    
 190HG2cE to the 1772.9 level is uncertain                                       
 190HG  G 731.1     2  41     4 E2                      0.01141               C  
-190HG2 G EKC=0.0092 9 (1991KO03)$ EKC=0.0082 13 (1976Bi09) $                    
+190HG2 G EKC=0.0092 9 (1991Ko03)$ EKC=0.0082 13 (1976Bi09) $                    
 190HG2 G EKC=0.0066 20 (1975Va20)                                               
 190HGS G  KC=0.00887 13$LC=0.00194 3$MC=0.000464 7                              
 190HGS G  NC=0.0001160 17$OC=2.12E-5 3$PC=1.175E-6 17                           
@@ -15191,37 +15191,37 @@
 190HG  E                4.1  LT   11   LT   8.2  GT             15        LT 1U?
 190HGS E EAV=1838.2 95$CK=0.585 3$CL=0.1047 5$CM+=0.03373 16                    
 190HG  G 839.7     2  26     3 E1                      0.00318               C  
-190HG2 G EKC=0.0023 4 (1976BI09)                                                
+190HG2 G EKC=0.0023 4 (1976Bi09)                                                
 190HGS G  KC=0.00266 4$LC=0.000402 6$MC=9.22E-5 13                              
 190HGS G  NC=2.30E-5 4$OC=4.32E-6 6$PC=3.20E-7 5                                
 190HG  L    1975.2320  4+                                                       
 190HG  E               0.52  LT  0.58  LT   7.5  GT             1.1       LT   ?
 190HGS E EAV=1847.3 99$CK=0.425 3$CL=0.0740 6$CM+=0.02375 18                    
 190HG  G 403.8     3    0.28 8 E2                      0.0462                   
-190HG2 G EKC=0.030 4 (1991KO03)                                                 
+190HG2 G EKC=0.030 4 (1991Ko03)                                                 
 190HGS G  KC=0.0313 5$LC=0.01127 16$MC=0.00281 4                                
 190HGS G  NC=0.000700 10$OC=0.0001230 18$PC=4.12E-6 6                           
 190HG  G 933.4     3    0.48 15E0+M1+E2                0.066  7             M   
-190HG2 G EKC=0.055 6 (1991KO03)                                                 
+190HG2 G EKC=0.055 6 (1991Ko03)                                                 
 190HG  G 1558.8    3    1.22 9                                                  
 190HG  L     2072.8 4 (4,5,6)+         0.2 NS    LT                         F   
 190HG  E               0.60  LT  0.70  LT   7.4  GT              1.3      LT   ?
 190HGS E EAV=1802.7 99$CK=0.439 4$CL=0.0765 6$CM+=0.02454 18                    
 190HG  G 1030.9    3   1.35  10 M1+E2    1.1     3     0.0095 14            F   
-190HG2 G EKC=0.0078 12 (1991KO03)                                               
+190HG2 G EKC=0.0078 12 (1991Ko03)                                               
 190HGS G  KC=0.0078 12$LC=0.00131 17$MC=0.00031 4                               
 190HGS G  NC=7.7E-5 10$OC=1.44E-5 18$PC=1.06E-6 16                              
 190HG  L 2078.26   24 7-                                                        
 190HG  E                6.9  LT   8.1  LT   6.3  GT             15        LT    
 190HGS E EAV=1800.2 99$CK=0.440 4$CL=0.0767 6$CM+=0.02459 18                    
 190HG  G 196.8     2  5.0    5 E2                      0.413                 C  
-190HG2 G EKC=0.19 3 (1976BI09)$ EKC=0.20 4 (1975Va20)                           
+190HG2 G EKC=0.19 3 (1976Bi09)$ EKC=0.20 4 (1975Va20)                           
 190HG2 G ELC=0.15 3 (1975Va20)$ ELC LE 0.13 (1976Bi09)                          
 190HGS G  KC=0.176 3$LC=0.178 3$MC=0.0459 7                                     
 190HGS G  NC=0.01141 17$OC=0.00193 3$PC=2.20E-5 4                               
 190HG cG $|a(K)exp gives |d(E2/M1)>5                                            
 190HG  G 305.3     2  17.0   17 E1                     0.0267                C  
-190HG2 G EKC=0.019 3 (1976BI09)$ EKC=0.035 13 (1975Va20) $ ELC<0.011 (1975Va20) 
+190HG2 G EKC=0.019 3 (1976Bi09)$ EKC=0.035 13 (1975Va20) $ ELC<0.011 (1975Va20) 
 190HGS G  KC=0.0220 3$LC=0.00362 5$MC=0.000838 12                               
 190HGS G  NC=0.000208 3$OC=3.84E-5 6$PC=2.48E-6 4                               
 190HG  L 2163.02   21 (4+)                                                  H   
@@ -15237,7 +15237,7 @@
 190HGS E EAV=1744.1 99$CK=0.458 4$CL=0.0798 6$CM+=0.02561 19                    
 190HG  G 428.1     3  0.30   3   [M1,E2]               0.09   5             H   
 190HG  G 543.9     2  6.2    6 E2                      0.0220                C  
-190HG2 G EKC=0.014 2 (1976BI09)                                                 
+190HG2 G EKC=0.014 2 (1976Bi09)                                                 
 190HGS G  KC=0.01626 23$LC=0.00439 7$MC=0.001072 15                             
 190HGS G  NC=0.000268 4$OC=4.79E-5 7$PC=2.16E-6 3                               
 190HG  G 1159.7    3  0.51   5                                              H   
@@ -15245,7 +15245,7 @@
 190HG  E                2.7  LT   3.7  LT   6.6  GT              6.4      LT    
 190HGS E EAV=1721.1 99$CK=0.465 4$CL=0.0812 6$CM+=0.02604 19                    
 190HG  G 370.3     3  4.9    5 E2(+M1)   7       GT    0.0598 17             C  
-190HG2 G EKC=0.036 5 (1976BI09)$ EKC=0.07 3 (1975Va20)                          
+190HG2 G EKC=0.036 5 (1976Bi09)$ EKC=0.07 3 (1975Va20)                          
 190HGS G  KC=0.0396 15$LC=0.0153 3$MC=0.00383 6                                 
 190HGS G  NC=0.000955 16$OC=0.000167 3$PC=5.19E-6 20                            
 190HG  G 478.3     3  1.3    1  [E1]                   0.0098                C  
@@ -15279,7 +15279,7 @@
 190HG  E               0.42  LT   1.6  LT   8.9  GT              2.0      LT 1U 
 190HGS E EAV=1639.9 95$CK=0.6381 25$CL=0.1148 5$CM+=0.03702 16                  
 190HG  G 257.0     3  1.7    2 (E2)                    0.1710                C  
-190HG2 G EKC<0.30 (1976BI09)                                                    
+190HG2 G EKC<0.30 (1976Bi09)                                                    
 190HGS G  KC=0.0919 14$LC=0.0595 9$MC=0.01520 23                                
 190HGS G  NC=0.00378 6$OC=0.000647 10$PC=1.166E-5 17                            
 190HG cG M$|a(K)exp gives mult=E1 or E2(+M1) with                               
@@ -15314,7 +15314,7 @@
 190HG  E                2.0  LT   3.2  LT   6.6  GT              5.2      LT    
 190HGS E EAV=1623.9 99$CK=0.498 4$CL=0.0869 6$CM+=0.02790 20                    
 190HG  G 692.1     2   5.2   5 E2                      0.01283               C  
-190HG2 G EKC=0.0094 10 (1991KO03)                                               
+190HG2 G EKC=0.0094 10 (1991Ko03)                                               
 190HGS G  KC=0.00990 14$LC=0.00224 4$MC=0.000538 8                              
 190HGS G  NC=0.0001343 19$OC=2.44E-5 4$PC=1.312E-6 19                           
 190HG cG $|d(E2/M1)>7                                                           
@@ -15323,13 +15323,13 @@
 190HGS E EAV=1603.6 99$CK=0.505 4$CL=0.0882 6$CM+=0.02830 20                    
 190HG  G  534.7    3  0.75   6  [E2]                   0.0229                   
 190HG  G 736.9     3  0.34   11 E0+M1+E2               0.080  8             M   
-190HG2 G EKC=0.067 7 (1991KO03)                                                 
+190HG2 G EKC=0.067 7 (1991Ko03)                                                 
 190HG  G 1468.1    3  0.38   3  [E2]                   0.00296                  
 190HG  L     2573.1 4 (8)+                                                  F   
 190HG  E               0.59  LT   1.0  LT   7.1  GT              1.6      LT    
 190HGS E EAV=1574.9 99$CK=0.514 4$CL=0.0899 6$CM+=0.02886 20                    
 190HG  G 800.1     3   1.63  14 E2                     0.00945              F   
-190HG2 G EKC=0.0067 14 (1991KO03)                                               
+190HG2 G EKC=0.0067 14 (1991Ko03)                                               
 190HGS G  KC=0.00743 11$LC=0.001541 22$MC=0.000368 6                            
 190HGS G  NC=9.19E-5 13$OC=1.684E-5 24$PC=9.82E-7 14                            
 190HG cG $|d(E2/M1)>4                                                           
@@ -15382,8 +15382,8 @@
 190TL2cL for energy, when not stated                                            
 190TL cL J(A)$Probable member of band based on 8-,                              
 190TL2cL configuration=|ph{-9/2}~#|ni{-13/2}                                    
-190TL cL BAND(A)$|ph{-9/2}~#|ni{-13/2} band                                     
-190TL cL BAND(B)$Band based on (11)                                             
+190TL CL BAND(A)$|ph{-9/2}~#|ni{-13/2} band                                     
+190TL CL BAND(B)$Band based on (11)                                             
 190TL  XA190PB EC DECAY (71 S)                                                  
 190TL  XB194BI A DECAY (95 S)                                                   
 190TL  XC194BI A DECAY (115 S)                                                  
@@ -15723,7 +15723,7 @@
 190TL cL J$none in 1981El03                                                     
 190TL  E                0.1  1    0.6  3   6.7                   0.7      4     
 190TLS E EAV=1135.2 67$CK=0.6713 21$CL=0.1199 4$CM+=0.03881 13                  
-190TL cE $B(GT)=0.0008 {I4} (2015Es07)                                          
+190TL cE $B(>)=0.0008 {I4} (2015Es07)                                           
 190TL  G 142.2     3  83     AP [M1,E2]                 2.3   9              C  
 190TLF G FLAG=S                                                                 
 190TLS G  KC=1.5 11   $LC=0.62 18 $MC=0.16 6 $ NC=0.039 13$ OC=0.0070 20        
@@ -15743,7 +15743,7 @@
 190TL  E               0.19  7    1.1  4                        1.3       5 x   
 190TL cE TI$combined feeding for 539.81 and 495.07 levels                       
 190TLS E EAV=1080.4 67$CK=0.6875 20$CL=0.1230 4$CM+=0.03982 12                  
-190TL cE $B(GT)=0.002 {I1} (2015Es07)                                           
+190TL cE $B(>)=0.002 {I1} (2015Es07)                                            
 190TL  G 381.66    15 20.4   20 [D,E2]                  0.11  9              C  
 190TL  L   598.33  18 (1-,2-,3-)                                                
 190TL cL J$(1)- (1981El03)                                                      
@@ -15774,7 +15774,7 @@
 190TL3cE evaluators based on |g-intensities from the two levels, assuming there 
 190TL4cE are no other |g transitions associated with these levels               
 190TLS E EAV=902.1 67$CK=0.7342 16$CL=0.1321 3$CM+=0.04280 11                   
-190TL cE $B(GT)=0.081 {I4} (2015Es07)                                           
+190TL cE $B(>)=0.081 {I4} (2015Es07)                                            
 190TL  G 566.0     2  51.7   26 (E1)                   0.00714               C  
 190TLS G  KC=0.00593 9$LC=0.000933 13$MC=0.000216 3                             
 190TLS G  NC=5.41E-5 8$OC=1.037E-5 15$PC=9.11E-7 13                             
@@ -15795,20 +15795,20 @@
 190TL cL J$1 (1981El03)                                                         
 190TL  E               0.64  3   10.7  4   5.2                  11.3      4     
 190TLS E EAV=773.0 66$CK=0.7607 12$CL=0.1376 3$CM+=0.04461 9                    
-190TL cE $B(GT)=0.024 {I2} (2015Es07)                                           
+190TL cE $B(>)=0.024 {I2} (2015Es07)                                            
 190TL  G 1235.50   15 51     5                                                  
 190TL  L   1854.5   3 (1+)                                                      
 190TL cL J$1 (1981El03)                                                         
 190TL  E               0.079 16   5.9  12  5.2                  6.0       12    
 190TLS E EAV=501.8 66$CK=0.7936 5$CL=0.14585 16$CM+=0.04741 6                   
-190TL cE $B(GT)=0.022 {I2} (2015Es07)                                           
+190TL cE $B(>)=0.022 {I2} (2015Es07)                                            
 190TL  G 1854.5    3  7.7    20                                                 
 190TL  L 279E1     91                                                           
 190TL cL E$1880 to 3700 keV is group of levels from TAGS data, not included in  
 190TL2cL the Adopted Levels                                                     
 190TL  E                                                          18      1     
-190TL CE $^B(^GT)=0.14 3 (2015Es07). Other: ^B(^GT)=0.32 4 for                  
-190TL2CE %|e+%|b{++}=98 {I1} in the excitation range 520-3700 keV (2015Es07)    
+190TL cE $B(GT)=0.14 {I3} (2015Es07). Other: B(GT)=0.32 {I4} for                
+190TL2cE %|e+%|b{++}=98 {i1} in the excitation range 520-3700 keV (2015Es07)    
 
 190TL    194BI A DECAY (95 S)          1991VA04,1988HU03         20NDS    202011
 190TL  H TYP=FUL$AUT=Balraj Singh,{+1} and Jun Chen{+2}$CIT=NDS 169, 1 (2020)$  
@@ -15926,8 +15926,8 @@
 190TL3cL fitting procedure. Absolute uncertainty for each level is 12 keV, the  
 190TL4cL same as that for 89-keV level                                          
 190TL cL J$As proposed by 2005Xi06 based on |g|g(|q) data and band assignments  
-190TL cL BAND(A)$|ph{-9/2}~#|ni{-13/2}                                          
-190TL cL BAND(B)$Band based on (11)                                             
+190TL CL BAND(A)$|ph{-9/2}~#|ni{-13/2}                                          
+190TL CL BAND(B)$Band based on (11)                                             
 190TL PN                                                                     5  
 190TL  L 325.2     5  9-                                                        
 190TL dL E$level energy held fixed in least-squares adjustment                  
@@ -16018,7 +16018,7 @@
 190TL5c  K| x ray intensity. An isomer of 0.75 ms and J|p=8-, decaying by       
 190TL6c  a 161.9|g to the 89-keV level proposed in this work, in addition       
 190TL7c  to a 272.4 - 280.5 - 382.2 |g cascade.                                 
-190TL cL BAND(A)$|ph{-9/2}~#|ni{-13/2}.                                         
+190TL CL BAND(A)$|ph{-9/2}~#|ni{-13/2}.                                         
 190TL2cL                                                                        
 190TL  L 83        10  7+               3.6 M    3                           M1?
 190TL dL E$level energy held fixed in least-squares adjustment                  
@@ -16086,14 +16086,14 @@
 190PB cL J$As proposed in {+166}Er({+28}Si,4n|g) (1998Dr06, 2001Dr05), which    
 190PB2cL are based on systematics, band structures and multipolarity            
 190PB3cL assignments from ce data                                               
-190PB cL BAND(A)$g.s. band                                                      
-190PB cL BAND(B)$K|p=2+ band.                                                   
+190PB CL BAND(A)$g.s. band                                                      
+190PB CL BAND(B)$K|p=2+ band.                                                   
 190PB cL SEQ(C)$|g cascade based on (11-)                                       
 190PB cL SEQ(D)$|g cascade based on (16+)                                       
 190PB cL SEQ(E)$|g cascade based on (5-)                                        
 190PB cL SEQ(F)$|g cascade based on (12+)                                       
 190PB cL SEQ(G)$|g cascade based on (7-)                                        
-190PB cL BAND(H)$SD band (2005Wi10).                                            
+190PB CL BAND(H)$SD band (2005Wi10).                                            
 190PB2cL Band assignment from 2005Wi10. Population intensity=0.5% of the        
 190PB3cL reaction channel.                                                      
 190PB  XA190BI EC DECAY (6.3 S+6.2 S)                                           
@@ -16473,14 +16473,14 @@
 190PB2cL for each |g ray                                                        
 190PB cL E(X)$Level from 2005Wi10 only                                          
 190PB cL J$As proposed by 1998Dr06                                              
-190PB cL BAND(A)$g.s. band                                                      
-190PB cL BAND(B)$K|p=2+ band.                                                   
+190PB CL BAND(A)$g.s. band                                                      
+190PB CL BAND(B)$K|p=2+ band.                                                   
 190PB cL SEQ(C)$|g cascade based on (11)-                                       
 190PB cL SEQ(D)$|g cascade based on (16+)                                       
 190PB cL SEQ(E)$|g cascade based on (5-)                                        
 190PB cL SEQ(F)$|g cascade based on (12+)                                       
 190PB cL SEQ(G)$|g cascade based on (7-)                                        
-190PB cL BAND(H)$SD band (2005Wi10).                                            
+190PB CL BAND(H)$SD band (2005Wi10).                                            
 190PB2cL Population intensity=0.5% of the reaction channel.                     
 190PB PN                                                                     7  
 190PB  L      0.0     0+                                                    A   
@@ -16713,7 +16713,7 @@
 190BI6cL excess=-19491 {I32} (2014Bo26) for {+186}Tl 10- isomer with known      
 190BI7cL E|g=374.2 keV from the 10- isomer to 7+ isomer, and mass excess=-19951 
 190BI8cL {I56} for {+186}Tl 2- g.s. from deduced {+186}Tl g.s. mass=185978582   
-190BI9cL |mu {I60} by 2020ST11 from measured Q(alpha)({+186}Tl g.s. to {+182}Au 
+190BI9cL |mu {I60} by 2020St11 from measured Q(alpha)({+186}Tl g.s. to {+182}Au 
 190BIAcL g.s.)=5924 {I52}, and known masses of {+182}Au and {+4}He. The value of
 190BIBcL 191 {I65} is in agreement with 182 {I57} in 2020St11. Other: 130 keV   
 190BICcL {I40} (2017Au03).                                                      
@@ -16959,7 +16959,7 @@
 190PO cG E$From {+144}Sm({+49}Ti,3n|g)                                          
 190PO cL E$From E|g data                                                        
 190PO cL J$From systematics of even-even nuclei and yrast band structure        
-190PO cL BAND(A)$g.s. band                                                      
+190PO CL BAND(A)$g.s. band                                                      
 190PO  XA194RN A DECAY (0.78 MS)                                                
 190PO  XB142ND(52CR,4NG)                                                        
 190PO  XC144SM(49TI,3NG)                                                        
@@ -17020,7 +17020,7 @@
 190PO4cL keV from the two levels                                                
 190PO cL J$As proposed by 2003Va05, based on |g|g coin and relative             
 190PO2cL intensities of |g rays                                                 
-190PO cL BAND(A)$g.s. band                                                      
+190PO CL BAND(A)$g.s. band                                                      
 190PO PN                                                                     5  
 190PO  L      0        0+                                                   A   
 190PO  L     233      (2+)                                                  A   
@@ -17107,7 +17107,7 @@
 190PO2cG authors of 2007Wi11 paper)                                             
 190PO cL E$From E|g data                                                        
 190PO cL J$Proposed by 2007Wi11 based on systematics.                           
-190PO cL BAND(A)$g.s. band                                                      
+190PO CL BAND(A)$g.s. band                                                      
 190PO PN                                                                     5  
 190PO  G 217.2     15                                                           
 190PO  G 305.4     3                                                            
