@@ -12,12 +12,12 @@
 125   c  ACKN$The evaluators would like to thank National Nuclear Data Center   
 125  2c  for the support to the evaluation work.                                
 125   c  FUND$Research sponsored by Japan Atomic Energy Agency.                 
-125   c  COMM$The theoretical conversion coefficients for |g                    
-125  2c  rays given in this evaluation are from 2002Ba85 and have been          
-125  3c  interpolated using the computer code BRICC (Band Raman Internal        
-125  4c  Conversion Coefficients) (2005KiZT). The direct feeding to excited     
-125  5c  states in |b{+-} and |e decays have generally been computed by         
-125  6c  evaluators from intensity balancing at each level.                     
+125   c  COMM$The theoretical conversion coefficients for |g rays given in this 
+125  2c  evaluation are from 2002Ba85 and have been interpolated using the      
+125  3c  computer code BRICC (Band Raman Internal Conversion Coefficients)      
+125  4c  (2005KiZT). The direct feeding to excited states in |b{+-} and |e      
+125  5c  decays have generally been computed by evaluators from intensity       
+125  6c  balancing at each level.                                               
 125   C  CIT$NDS 112, 495 (2011)                                                
 
 125      REFERENCES                                              11NDS    201102
@@ -397,7 +397,7 @@
 125RU4c  accelerator complex. Target={+9}Be with a thickness of 2.92 mm.        
 125RU6c  Nuclidic identification (PID) was made by determining the atomic number
 125RU7c  Z and mass-to-charge (A/Q) ratio of the ions using magnetic rigidity,  
-125RU7c  time-of-flight, and energy loss (TOF-B|r-|DE method) using the BigRIPS 
+125RU7c  time-of-flight, and energy loss (tof-B|r-|DE method) using the BigRIPS 
 125RU8c  fragment separator. The time-of-flight was measured using thin plastic 
 125RU9c  scintillators placed at foci of the BigRIPS. The B|r values were       
 125RUAc  deduced from trajectory reconstruction of measured position and angle  
@@ -452,7 +452,7 @@
 125RH    ADOPTED LEVELS                                          ENSDF    201507
 125RH  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=20-JUL-2015$                    
 125RH  Q 12020     SY 5110   SY 15080  SY -12440 CA    2012WA38,1997MO25        
-125RH CQ $Q-, SN and SP from 2012Wa38; QA from 1997Mo25                         
+125RH cQ $Q(|b{+-}), S(n) and S(p) from 2012Wa38; Q(|a) from 1997Mo25           
 125RH cQ $Estimated uncertainties (2012Wa38): 640 for Q(|b{+-}) and S(n),       
 125RH2cQ 780 for S(p)                                                           
 125RH cQ $S(2n)=8840 {I640}, Q(|b{+-}n)=8280 {I590} (syst,2012Wa38).            
@@ -502,8 +502,8 @@
 125PD c  INST$Department of Physics and Astronomy,                              
 125PD#c       McMaster University, Hamilton, Ontario,                           
 125PD#c       Canada, L8S 4M1                                                   
-125PD c  ABST$Information about the identification and half-life of the {+125}Pd
-125PD2c  nuclide from 2008Oh06 and 2015Lo04 is presented.                       
+125PD c  ABST$Information about the identification and half-life of the         
+125PD2c  {+125}Pd nuclide from 2008Oh06 and 2015Lo04 is presented.              
 125PD c  CUT$Literature available up to July 31, 2015 has been consulted.       
 125PD C  CIT$ENSDF                                                              
 125PD c  FUND$                                                                  
@@ -573,9 +573,10 @@
 125AG c  ABST$Identification of a micro-sec high-spin isomer by 2009St28,       
 125AG2c  2012Ka36 and 2013La11, and a recent half-life measurement for g.s. by  
 125AG3c  2015Lo04 are presented here, superseding previous data in ENSDF and    
-125AG4c  2011-NDS (2011Ka02), where information was available mainly for        
-125AG5c  the ground state of {+125}Ag                                           
-125AG c  CUT$All literature available up to August 20, 2015 has been considered.
+125AG4c  2011-Nuclear Data Sheets (2011Ka02), where information was available   
+125AG5c  mainly for the ground state of {+125}Ag                                
+125AG c  CUT$All literature available up to August 20, 2015 has been            
+125AGxc  considered.                                                            
 125AG c  ACKN$                                                                  
 125AG C  CIT$ENSDF                                                              
 
@@ -587,7 +588,7 @@
 125AG cQ $S(2n)=10820 {I600}, S(2p)=29320 {I700} (syst), Q(|b{+-}n)=4400 {I600} 
 125AG2cQ (2012Wa38)                                                             
 125AG c  1994Be24, 1998Do08: {+125}Ag produced and identified in Pb({+238}U,F), 
-125AG2c  E=750 MeV/nucleon reaction using FRS separator and TOF at GSI          
+125AG2c  E=750 MeV/nucleon reaction using FRS separator and tof at GSI          
 125AG c  1995Fe12: U(p,F),E=1 GeV, ISOLDE-CERN facility, measured half-life.    
 125AG d  1997So07: {+125}Ag produced in {+208}Pb({+238}U,F),E=20 MeV/nucleon    
 125AG d  2008Be36: production of {+125}Ag in {+9}Be({+136}Xe,X),E=1 GeV/nucleon 
@@ -662,7 +663,7 @@
 
 125AG    125AG IT DECAY (0.491 US)     2013LA11,2012KA36,2009ST28ENSDF    201508
 125AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
-125AG c  Reactions: {+9}Be({+136}Xe,X|g) (2009St28); {+9}BE({+238}U,F|g)        
+125AG c  Reactions: {+9}Be({+136}Xe,X|g) (2009St28); {+9}Be({+238}U,F|g)        
 125AG2c  (2012Ka36); {+9}Be({+136}Xe,X|g),({+238}U,F|g) (2013La11)              
 125AG c  2009St28 (also 2007To23, 2006ToZW, 2005WaZY): {+136}Xe beam of         
 125AG2c  E=120 MeV/nucleon. Reaction products separated by A1900 spectrometer,  
@@ -787,7 +788,7 @@
 125CD    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125CD  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CD  Q 7.13E3    3 4718    5 1.44E4  3 -9591   5     2012WA38                 
-125CD CQ Note: Current evaluation has used the following Q record               
+125CD cQ $Note: Current evaluation has used the following Q record              
 125CD  Q 7122      624733    70 14176  SY -9526  SY    2009AUZZ                 
 125CD cQ $|DS(p)=207, |DQ(|a)=508 (syst,2009AuZZ).                              
 125CD2cQ From a reanalysis of data of 1987Sp09, the evaluators suggest that the 
@@ -812,13 +813,13 @@
 125CD DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 125CDX L XREF=AB                                                                
 125CD2 L %B-=100                                                                
-125CD CL E$X=186 4 (2012AU07) from mass measurement                             
+125CD cL E$x=186 {I4} (2012Au07) from mass measurement                          
 125CD cL E$From systematics of the 11/2-, 3/2+ energy difference for Cd isotopes
 125CD2cL with N=67 to 75, X is expected to be |=350 keV. This value is          
-125CD3cL consistent with statements made in 1987Sp09, whose Q-determinations    
-125CD4cL were based on the assumption of a single parent source                 
-125CD5cL (data of 1986Ho24), now known to be a mixed gs+isomer source           
-125CD6cL (data of 1989Hu03).                                                    
+125CD3cL consistent with statements made in 1987Sp09, whose                     
+125CD4cL Q(|b{+-})determinations were based on the assumption of a single       
+125CD5cL parent source (data of 1986Ho24), now known to be a mixed gs+isomer    
+125CD6cL source (data of 1989Hu03).                                             
 125CD cL T         From |g decay curve (1989Hu03). Other: 0.66 s {I3}           
 125CD2cL from |g decay curve (1986Ma42).                                        
 125CD  L X+719.70  20 (15/2-)                                                   
@@ -919,7 +920,7 @@
 125IN    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125IN  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125IN  Q 5.42E3    3 7.68E3  4 1.106E4 3 -8.50E3 3     2012WA38                 
-125IN CQ Note: Current evaluation has used the following Q record               
+125IN cQ $Note: Current evaluation has used the following Q record              
 125IN  Q 5418      307683    43 11072  31-8514   30    2009AUZZ                 
 125IN cG E         From {+125}Cd |b{+-} decay (0.48 s), unless otherwise noted  
 125IN cG E(A)      From {+125}Cd |b{+-} decay (0.65 s)                          
@@ -941,7 +942,7 @@
 125IN  L 360.12    9 1/2(-)            12.2 S    2                           M  
 125IN DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 125INX L XREF=A                                                                 
-125IN2 L %B-=100$MOMM1=-0.433 4 (1987EB02)                                      
+125IN2 L %B-=100$MOMM1=-0.433 4 (1987Eb02)                                      
 125IN cL T         Weighted average of 12.2 s {I3} (1986Go10), 15.1 s {I11}     
 125IN2cL (1983Sh07) and 12.2 s {I1} (1974Gr29)                                  
 125IN cL J$J from LASER spectroscopy (1987Eb02); |p from systematics            
@@ -1483,7 +1484,7 @@
 125SN    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125SN  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125SN  Q 2360      3 5733.50 201.232E4 3 -7247.5 22    2012WA38                 
-125SN CQ Note: Current evaluation has used the following Q record               
+125SN cQ $Note: Current evaluation has used the following Q record              
 125SN  Q 2357.0    275733.1   6 12319  31 -7262  85    2009AUZZ                 
 125SN cG E,RI      From {+125}In |b{+-} decay (2.36 s), unless otherwise noted  
 125SN cG E(A)      From {+125}In |b{+-} decay (12.2 s)                          
@@ -1647,7 +1648,7 @@
 125SN  L 1892.8     3 (19/2+)          6.2 US    2                              
 125SNX L XREF=BGH                                                               
 125SN cL J         Systematics                                                  
-125SN cL T         From 2008Lo07;Other 6.2 |ms 7 (2000Pi03)                     
+125SN cL T         From 2008Lo07; Other 6.2 |ms 7 (2000Pi03)                    
 125SN  G 10        AP                                                           
 125SN  G 805.5     2 100     10                                             J   
 125SN  L 2059.5     4(23/2+)           0.6 US    2                              
@@ -1863,13 +1864,13 @@
 125SN  L 1059.26   177/2+                                                       
 125SN  B             9.6     13            5.43   6                         C   
 125SNS B EAV=1885 15                                                            
-125SN cB LOGFT$Allowed spectrum assumed for calcuations by LOGFT                
+125SN cB LOGFT$Allowed spectrum assumed for calcuations by log| {Ift}           
 125SN cB E         4340 {I280} from (|b)(1031.75|g)-coin (1978Al18)             
 125SN  G 1031.75   1010.3    6                                               C  
 125SN  L 1362.52   107/2+                                                       
 125SN  B             79      10            4.38   6                         C   
 125SNS B EAV=1742 15                                                            
-125SN cB LOGFT$Allowed spectrum assumed for calcuations by LOGFT                
+125SN cB LOGFT$Allowed spectrum assumed for calcuations by log| {Ift}           
 125SN cB  $E{-|b}=4080 {I7}, 4085 {I19}, and 4080 {I31} are reported by 1987Sp09
 125SN2cB from |b|g-coin with gates on the 1335, 745, and 426|g's, respectively. 
 125SN3cB The authors' systematic uncertainty of 30 keV must be added in         
@@ -1994,7 +1995,7 @@
 
 125SN    124SN(N,G) E=0.05-11.5 KEV    1977CA09                  11NDS    201102
 125SN  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
-125SN c  1977Ca09: E=0.05-11.5 keV, TOF, enriched target 93.28%, semi |g.       
+125SN c  1977Ca09: E=0.05-11.5 keV, tof, enriched target 93.28%, semi |g.       
 125SN2c  Measured: Primary |g's from five resonance states at 62, 2378, 3393,   
 125SN3c  5437, and 10180 eV; secondary |g's                                     
 125SN c  2007Eg02: E=thermal, in-beam |g-spectroscopy, measure absolute         
@@ -2324,7 +2325,7 @@
 125SB    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125SB  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125SB  Q 766.7     228707    3 7311    3 -4.84E3 3     2012WA38                 
-125SB CQ Note: Current evaluation has used the following Q record               
+125SB cQ $Note: Current evaluation has used the following Q record              
 125SB  Q 766.7     218706.7  267307.7  26 -4839  28    2009AUZZ                 
 125SB c  Other reaction: 1992NiZZ; heavy ion reaction, but no data are available
 125SB cG E         From {+125}Sn |b{+-} decay (9.64 d), unless otherwise noted  
@@ -2355,7 +2356,7 @@
 125SB PN                                                                     6  
 125SB  L 0.0         7/2+              2.75856 Y  25                            
 125SBX L XREF=BCDEFGHI                                                          
-125SB2 L %B-=100$MOMM1=+2.63 4 (1989RA17)                                       
+125SB2 L %B-=100$MOMM1=+2.63 4 (1989Ra17)                                       
 125SB cL J         L=4 in (d,{+3}He), ({+3}He,d), (t,|a); |DJ=2-yes shape       
 125SB2cL |b{+-} feeds 11/2- daughter (1959Na06,1964Ma30,1966Ma49)               
 125SB cL T$From weighted average of 1007.56 d {I10} (1992Un01), 1008.1 d {I8}   
@@ -3087,7 +3088,7 @@
 125SB c  Coulomb energy difference=13597 {I20}, calculated by                   
 125SB2c  evaluators from E(res) + S(n) ({+125}Sn) with the resonance            
 125SB3c  energy, E(res), of 3/2+ state                                          
-125SB cL E         Resonance energies are given in the C.M. system.             
+125SB cL E         Resonance energies are given in the c.m. system.             
 125SB2cL The uncertainties are 5-20 keV.                                        
 125SB cL J         From angular momentum and analyzing power measurements.      
 125SB CL S         LABEL=WIDTH (KEV)                                            
@@ -3217,7 +3218,7 @@
 125SB2 G EKC=0.022 5                                                            
 125SBS G KC=0.0226 4$LC=0.00344 5$MC=0.000689 10$NC+=0.0001420 21               
 125SBS G NC=0.0001303 19$OC=1.176E-5 17                                         
-125SB CG M$ EKC GIVES M1 OR E2; DJPI GIVES E2                                   
+125SB cG M$|a(K)exp gives M1 or E2; |DJ|p gives E2                              
 125SB  L 2472.2     5 (23/2)+          272 NS    16                             
 125SB  G 146.3     3  30.8   4 E2                      0.429  7                 
 125SB2 G EKC=0.34 2                                                             
@@ -3332,7 +3333,7 @@
 125TE    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125TE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125TE  Q -185.77   6 6568.97 3 8690.9  16-2250.4 17    2012WA38                 
-125TE CQ Note: Current evaluation has used the following Q record               
+125TE cQ $Note: Current evaluation has used the following Q record              
 125TE  Q -185.77   6 6568.97  3 8691.0 16-2242.2 24    2009AUZZ                 
 125TE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 125TE cG E         From {+125}Sb |b-decay, {+125}Te IT decay, {+124}Sn(|a,3n|g),
@@ -3349,10 +3350,10 @@
 125TE cL E         From a least-squares fit to the adopted E|g's for levels     
 125TE2cL connecting with |g's, others from (d,p), unless otherwise noted        
 125TE cL E(A)      The E1 81 |g to 9/2- requires J|p(402 level)|>7/2+ and so    
-125TE2cL the 402 gs transition has mult M2 or higher. From BM2W<10 (RUL), one   
-125TE3cL gets T{-1/2}(402 level)>1.8 ms. This is highly unlikely and so there   
-125TE4cL is a problem with the placement of one or more of the |g's from this   
-125TE5cL proposed level                                                         
+125TE2cL the 402 gs transition has mult M2 or higher. From B(M2)(W.u.)<10       
+125TE3cL (RUL), one gets T{-1/2}(402 level)>1.8 ms. This is highly unlikely and 
+125TE4cL so there is a problem with the placement of one or more of the |g's    
+125TE5cL from this proposed level                                               
 125TE cL E(B)      (d,p) experiment suggests L=1 for a sum peak of 3875 and     
 125TE2cL 3887 keV                                                               
 125TE  XACOULOMB EXCITATION                                                     
@@ -6069,7 +6070,7 @@
 125TE cG RI        0.35 with 2.0 % uncertainty (1998Ho16).                      
 125TE  G 1495.8                                                             C   
 125TE  G 1668.6                                                             C   
-125TE cG RI        1999Ho01 give the branching of 100. 0.32 with 2.9 %          
+125TE cG RI        1999Ho01 give the branching of 100. {I0}.32 with 2.9 %       
 125TE2cG uncertainty for 1669.89 {I6} (1998Ho16)                                
 125TE  G 1688.45   18                                                           
 125TE2 G FL=443.554                                                             
@@ -7030,8 +7031,8 @@
 125TE  L 321.1      99/2-                                                       
 125TE  G 176.3       2.0     1                                              B   
 125TE  L 443.571   133/2+              19.1 PS   6                              
-125TE CL           G=+0.620 58 (2009CH59), +0.66 18 (2007ST24)                  
-125TE2 L BE2=0.186 5 (1975BA04)                                                 
+125TE cL           g=+0.620 {I58} (2009Ch59), +0.66 {I18} (2007St24)            
+125TE2 L BE2=0.186 5 (1975Ba04)                                                 
 125TE cL T         Other: |>3.5 ps (1975An16)                                   
 125TE  G 408.10    2 60      1 M1+E2     +1.35   19     0.0151              A   
 125TE cG             A{-2}=+0.442 {I10} (1975Ba04)                              
@@ -7040,8 +7041,8 @@
 125TE cG             A{-2}=-126 {I23} (1975Ba04)                                
 125TES G KC=0.0100$LC=0.00140$MC=0.00028                                        
 125TE  L 463.385   135/2+              13.2 PS   5                              
-125TE CL $G=+0.199 25 (2009CH59), +0.34 9 (2007ST24)                            
-125TE2 L BE2=0.158 5 (1975BA04)                                                 
+125TE cL $g=+0.199 {I25} (2009Ch59), +0.34 {I9} (2007St24)                      
+125TE2 L BE2=0.158 5 (1975Ba04)                                                 
 125TE  G 427.90    2 99      1 M1+E2     -0.48   4      0.0137              A   
 125TE cG             A{-2}=-0.548 {I10} (1975Ba04)                              
 125TES G KC=0.0118$LC=0.00152$MC=0.00030                                        
@@ -7059,8 +7060,8 @@
 125TE  G 321.0       0.7     2                                              B   
 125TE  G 606.7       6.1     2                                              B   
 125TE  L 671.433   115/2+              1.26 PS   6                              
-125TE2 L G=-0.03 28 (2009CH59)                                                  
-125TE2 L BE2=0.130 4 (1975BA04)                                                 
+125TE2 L G=-0.03 28 (2009Ch59)                                                  
+125TE2 L BE2=0.130 4 (1975Ba04)                                                 
 125TE cL T         Other: 0.9 ps {I2} (Doppler-shift attenuation) (1974Er05)    
 125TE  G 208.07    2 2.2     2                                              A   
 125TE  G 227.89    2 1.1     1                                              A   
@@ -7291,7 +7292,7 @@
 125TE c  The |m{+-} beam obtained from decay of |p{+-} beam at 90 MeV/c.        
 125TE2c  Measured |g-ray yields using two HPGe detectors at TRIUMF facility.    
 125TE3c   (2007Me09)                                                            
-125TE CG RI$ |g-ray yield per 100 |m captures, not corrected for cascading.     
+125TE cG RI$|g-ray yield per 100 |m captures, not corrected for cascading.      
 125TE cL E(A)$Rounded-off value from adopted levels                             
 125TE cL J$ From adopted levels                                                 
 125TE CL S$LABEL=Percent yield per muon capture                                 
@@ -7326,7 +7327,7 @@
 125I     ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125I   H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125I   Q -1644.2   229542.8  195600.85 7 -1663.5 25    2012WA38                 
-125I  CQ Note: Current evaluation has used the following Q record               
+125I  cQ $Note: Current evaluation has used the following Q record              
 125I   Q -1644.5   229542.8  195600.85  7 -1665.8 19   2009AUZZ                 
 125I  DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
 125I  cG M,MR      From {+123}Sb(|a,2n|g),{+122}Sn({+6}Li,3n|g),                
@@ -7348,7 +7349,7 @@
 125I  CL BAND(C)$ |pd{-5/2}, |a=-1/2 yrast band (2001Sh02)                      
 125I  CL BAND(B)$ |pd{-5/2}, |a=+1/2 yrast band (2001Sh02)                      
 125I  CL BAND(D)$ Probable 3-qp band.                                           
-125I 2CL |ph{-11/2}|ng{-7/2}|nh{-11/2} (2001Sh02)                               
+125I 2cL |ph{-11/2}|ng{-7/2}|nh{-11/2} (2001Sh02)                               
 125I  CL BAND(E)$ Probable |ph{-11/2} 1/2[550] band (2001Sh02)                  
 125I  CL BAND(F)$ Probable |pg{-9/2} 9/2[404] band (2001Sh02)                   
 125I   XA123SB(A,2NG),122SN(6LI,3NG)                                            
@@ -8173,7 +8174,7 @@
 
 125I     123SB(A,2NG),122SN(6LI,3NG)   2001SH02,1999SH19,1977HA3611NDS    201102
 125I   H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
-125I  c  1999Sh19, 2001Sh02: {+123}SB(|a,2n|g) E=30 MeV; enriched target 99 %.  
+125I  c  1999Sh19, 2001Sh02: {+123}Sb(|a,2n|g) E=30 MeV; enriched target 99 %.  
 125I 2c  measured E|g, I|g and |g|g using                                       
 125I 3c  two HPGe detectors. |g(|q) measured by 2001Sh02                        
 125I  c  1977Ha36: {+123}Sb(|a,2n|g) E=19.8-27 MeV; enriched target 92%, semi   
@@ -8204,7 +8205,7 @@
 125I  CL BAND(C)$ |pd{-5/2}, |a=-1/2 yrast band (2001Sh02)                      
 125I  CL BAND(B)$ |pd{-5/2}, |a=+1/2 yrast band (2001Sh02)                      
 125I  CL BAND(D)$ Probable 3-p band.                                            
-125I 2CL |ph{-11/2}|ng{-7/2}|nh{-11/2} (2001Sh02)                               
+125I 2cL |ph{-11/2}|ng{-7/2}|nh{-11/2} (2001Sh02)                               
 125I  CL BAND(E)$ Probable |ph{-11/2} 1/2[550] band (2001Sh02)                  
 125I  CL BAND(F)$ Probable |pg{-9/2} 9/2[404] band (2001Sh02)                   
 125I  PN                                                                     5  
@@ -8493,13 +8494,13 @@
 125I     124TE(P,P),(P,P') IAR         1971BU09                  11NDS    201102
 125I   H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125I   Q -1644.2   229542.8  195600.85 7 -1663.5 25    2012WA38                 
-125I  CQ Note: Current evaluation has used the following Q record               
+125I  cQ $Note: Current evaluation has used the following Q record              
 125I   Q                       5600.85  7                                       
 125I  c  1971Bu09: E(p)=7.30-11.04 MeV; semi, enriched target 94% on            
 125I 2c  a carbon foil; FWHM(incident p)|<3 keV,                                
 125I 3c  FWHM(outgoing p)=40-50 keV; |q=90|', 125|', 165|'                      
 125I  c  Coulomb displacement energy=14.060 keV (1971Bu09)                      
-125I  cL E         Resonance energies are given in the C.M. system.             
+125I  cL E         Resonance energies are given in the c.m. system.             
 125I 2cL The uncertainties are better than 20 keV.                              
 125I  cL J         Spin and parity values are those proposed by 1971Bu09        
 125I 2cL on the basis of angular distribution of protons                        
@@ -8703,7 +8704,7 @@
 125XE    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125XE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125XE  Q -3105     8 7603.3  4 7116    3 -1.07E3 3     2012WA38                 
-125XE CQ Note: Current evaluation has used the following Q record               
+125XE cQ $Note: Current evaluation has used the following Q record              
 125XE  Q -3104      8 7603.3  4 7116.0 29 -1076  26    2009AUZZ                 
 125XE cG E         From {+116}Cd({+13}C,4nx) and                                
 125XE2cG {+122}Te(|a,n|g),{+123}Te(|a,2n|g) data set, unless otherwise noted.   
@@ -8798,7 +8799,7 @@
 125XEX L XREF=ABC                                                               
 125XE cL T         From {+122}Te(|a,n|g),{+123}Te(|a,2n|g) data set             
 125XE cL J         From differential perturbed angular distribution (1983Al21)  
-125XE2 L MOMM1=+0.92 4 (1983AL21)$ MOME2=1.40 15 (1983AL21)                     
+125XE2 L MOMM1=+0.92 4 (1983Al21)$ MOME2=1.40 15 (1983Al21)                     
 125XE cL MOMM1     From g-factor of +0.264 by differential perturbed angular    
 125XE2cL distribution (1983Al21).                                               
 125XE3cL See also 2005St24 compilation.                                         
@@ -9216,7 +9217,7 @@
 125XE  L 1310.2     4(15/2-)                                                B   
 125XEX L XREF=C                                                                 
 125XE  G 417                                                                    
-125XE CG           From {+48}Ca({+82}Se,5n|g)                                   
+125XE cG           From {+48}Ca({+82}Se,5n|g)                                   
 125XE  L     1311.4 71/2,3/2                                                    
 125XEX L XREF=D                                                                 
 125XE cL J         Log| {Ift}=6.94 from 1/2(+)                                  
@@ -9786,7 +9787,7 @@
 125XE  G 943.7     3 15      2 M1+E2     -5.2                                   
 125XES G CC=0.00186 3$KC=0.001605 23$LC=0.000207 3$MC=4.19E-5 6$NC+=9.71E-6 14  
 125XES G NC=8.64E-6 13$OC=1.070E-6 15                                           
-125XE cG MR        Uncertainty exceeds DMR columns; {I+24-260}.                 
+125XE cG MR        Uncertainty exceeds |D|d columns; {I+24-260}.                
 125XE  L 2414.9     3                                                           
 125XEX L XREF=A                                                                 
 125XE  G 555.9     3                                                            
@@ -11357,8 +11358,8 @@
 125XE CL BAND(C)$ |n7/2[523]~#|p1/2[550]{+2}.                                   
 125XE2cL The neutron and proton orbitals originate from respective              
 125XE3cL h{-11/2} orbitals                                                      
-125XE cL BAND(D,d)    d{-3/2},s{-1/2} mixture, decoupled                        
-125XE cL BAND(E,e)    g{-7/2}, decoupled                                        
+125XE CL BAND(D,d)    d{-3/2},s{-1/2} mixture, decoupled                        
+125XE CL BAND(E,e)    g{-7/2}, decoupled                                        
 125XE CL BAND(X,Y)    POSITIVE-PARITY BAND                                      
 125XE CL BAND(Z)      CONF=((N,H11/2)(P,H11/2,2))                               
 125XE PN                                                                     6  
@@ -11850,10 +11851,10 @@
 125XE cL E         From least-squares fit to E|g's                              
 125XE cL J         From adopted levels                                          
 125XE cL T         From |g(t) (1979He15)                                        
-125XE cL BAND(A,B)    d{-3/2},s{-1/2} mixture, decoupled                        
-125XE cL BAND(C,D)    g{-7/2}, decoupled                                        
-125XE cL BAND(E,F)    h{-11/2}-1, decoupled                                     
-125XE cL BAND(G)      h{-11/2}-2, decoupled                                     
+125XE CL BAND(A,B)    d{-3/2},s{-1/2} mixture, decoupled                        
+125XE CL BAND(C,D)    g{-7/2}, decoupled                                        
+125XE CL BAND(E,F)    h{-11/2}-1, decoupled                                     
+125XE CL BAND(G)      h{-11/2}-2, decoupled                                     
 125XE CL BAND(K)      PROBABLY PI=+                                             
 125XE CL BAND(M)      PROBABLY BAND-1.                                          
 125XE2cL decaying mainly to positive-parity state                               
@@ -12799,7 +12800,7 @@
 125XES G CC=0.00186 3$KC=0.001605 23$LC=0.000207 3$MC=4.19E-5 6$NC+=9.71E-6 14  
 125XES G NC=8.64E-6 23$OC=1.070E-6 15                                           
 125XE cG M         D+Q with large |d                                            
-125XE cG MR        Uncertainty exceeds DMR columns. Authors give {I+24-260}.    
+125XE cG MR        Uncertainty exceeds |D|d columns. Authors give {I+24-260}.   
 125XE cG           A{-2}=-0.25 {I6}, A{-4}=+0.13 {I10}, DCO-intensities         
 125XE2cG (1995Wi06).                                                            
 125XE  L 2414.7     3                                                           
@@ -12905,7 +12906,7 @@
 125CS    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125CS  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CS  Q -4419     1410428   123716    8 -261    10    2012WA38                 
-125CS CQ Note: Current evaluation has used the following Q record               
+125CS cQ $Note: Current evaluation has used the following Q record              
 125CS  Q -4420     1410428   11 3716   8 -263    10    2009AUZZ                 
 125CS DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 125CS cG E,RI      From {+110}Pd({+19}F,4n|g) except for |g's observed only     
@@ -13774,7 +13775,7 @@
 125BA    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125BA  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125BA  Q -5.91E3   3 8651    175227    14387     15    2012WA38                 
-125BA CQ Note: Current evaluation has used the following Q record               
+125BA cQ $Note: Current evaluation has used the following Q record              
 125BA  Q -5909     288649    175226    14380     16    2009AUZZ                 
 125BA cQ $Q(|ep)=703 {I11} (2009AuZZ)                                           
 125BA c  An isomer with |b{++} endpoint energy of 4.5 MeV {I3} and half-life of 
@@ -13792,13 +13793,13 @@
 125BA cL J         From |g(|q) in {+116}Sn({+12}C,3n|g),{+100}Mo({+29}Si,4n|g), 
 125BA2cL systematics and band structure, unless otherwise noted                 
 125BA cL E         From a least-squares fit to the adopted E|g's                
-125BA cL BAND(A)$ d{-5/2} qp band, 5/2+ band head, |a=+1/2                      
-125BA cL BAND(B)$ d{-5/2} qp band, 7/2+ band head, |a=-1/2                      
+125BA CL BAND(A)$ d{-5/2} qp band, 5/2+ band head, |a=+1/2                      
+125BA CL BAND(B)$ d{-5/2} qp band, 7/2+ band head, |a=-1/2                      
 125BA CL BAND(C,D) 3-QP BAND BUILT ON D5/2 BAND                                 
-125BA cL BAND(E)$ h{-11/2} qp band-1, 9/2- band head, |a=+1/2                   
-125BA cL BAND(F)$ h{-11/2} qp band-1, 7/2- band head, |a=-1/2                   
+125BA CL BAND(E)$ h{-11/2} qp band-1, 9/2- band head, |a=+1/2                   
+125BA CL BAND(F)$ h{-11/2} qp band-1, 7/2- band head, |a=-1/2                   
 125BA CL BAND(G,H)$ 3-QP BAND BUILT ON H11/2 BAND                               
-125BA cL BAND(O)$ h{-11/2} qp band-2.                                           
+125BA CL BAND(O)$ h{-11/2} qp band-2.                                           
 125BA  XA100MO(29SI,4NG),116SN(12C,3NG)                                         
 125BA  XB125LA EC DECAY                                                         
 125BA  XC64NI(64NI,3NG)                                                         
@@ -14370,11 +14371,11 @@
 125BA cL E(C,D)$ Some of the band members are belonged to another band          
 125BA2cL according to {+64}Ni({+64}Ni,3n|g). Assignment is questionable.        
 125BA cL J         From |g(|q), unless otherwise noted                          
-125BA cL BAND(A)$ d{-5/2} qp band, 5/2+ band head, |a=+1/2                      
-125BA cL BAND(B)$ d{-5/2} qp band, 7/2+ band head, |a=-1/2                      
+125BA CL BAND(A)$ d{-5/2} qp band, 5/2+ band head, |a=+1/2                      
+125BA CL BAND(B)$ d{-5/2} qp band, 7/2+ band head, |a=-1/2                      
 125BA CL BAND(C,D)$ 3-QP BAND BUILT ON D{-5/2} BAND                             
-125BA cL BAND(E)$ h{-11/2} qp band-1, 9/2- band head, |a=+1/2                   
-125BA cL BAND(F)$ h{-11/2} qp band-1, 7/2- band head, |a=-1/2                   
+125BA CL BAND(E)$ h{-11/2} qp band-1, 9/2- band head, |a=+1/2                   
+125BA CL BAND(F)$ h{-11/2} qp band-1, 7/2- band head, |a=-1/2                   
 125BA CL BAND(G,H)$ 3-QP BAND BUILT ON H{-11/2} BAND                            
 125BA CL BAND(O)$  h{-11/2} qp band-2                                           
 125BA PN                                                                     5  
@@ -14612,7 +14613,7 @@
 125LA    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125LA  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125LA  Q -7.10E3   SY1.157E4 7 1.96E3  3 9.2E2   3     2012WA38                 
-125LA CQ Note: Current evaluation has used the following Q record               
+125LA cQ $Note: Current evaluation has used the following Q record              
 125LA  Q -7102     SY11572   62 1959   29   916  29    2009AUZZ                 
 125LA cQ $|DQ(|b{+-})=197 (syst,2009AuZZ)                                       
 125LA cQ $Q(|ep)=683 {I27} (2009AuZZ)                                           
@@ -14628,14 +14629,14 @@
 125LA3cL {+94}Mo({+40}Ca,2|a,p|g),                                              
 125LA4cL unless otherwise noted.                                                
 125LA cL T         From recoil distance (1997St12), unless otherwise noted      
-125LA cL BAND(A)$ 3/2[422], |a=-1/2.                                            
-125LA cL BAND(B)$ 3/2[422](E{-p}F{-p}), |a=-1/2.                                
-125LA cL BAND(C)$ 1/2[420](E{-p}F{-p}), |a=-1/2.                                
-125LA cL BAND(c)$ 1/2[420](E{-p}F{-p}), |a=+1/2.                                
-125LA cL BAND(E)$ 1/2[550], |a=-1/2.                                            
-125LA cL BAND(F)$ 1/2[550](|g vibration), |a=-1/2.                              
-125LA cL BAND(G)$ 9/2[404] band, |a=+1/2.                                       
-125LA cL BAND(g)$ 9/2[404] band, |a=-1/2.                                       
+125LA CL BAND(A)$ 3/2[422], |a=-1/2.                                            
+125LA CL BAND(B)$ 3/2[422](E{-p}F{-p}), |a=-1/2.                                
+125LA CL BAND(C)$ 1/2[420](E{-p}F{-p}), |a=-1/2.                                
+125LA CL BAND(c)$ 1/2[420](E{-p}F{-p}), |a=+1/2.                                
+125LA CL BAND(E)$ 1/2[550], |a=-1/2.                                            
+125LA CL BAND(F)$ 1/2[550](|g vibration), |a=-1/2.                              
+125LA CL BAND(G)$ 9/2[404] band, |a=+1/2.                                       
+125LA CL BAND(g)$ 9/2[404] band, |a=-1/2.                                       
 125LA  XA112SN(16O,2NPG)                                                        
 125LA  XB125CE EC DECAY                                                         
 125LA  XC94MO(40CA,2APG)                                                        
@@ -15025,7 +15026,7 @@
 125LA    125CE EC DECAY                1994ASZY,1978BO32,1988GEZR11NDS    201102
 125LA  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125LA c  1999Ca21: {+94}Mo({+36}Ar,2p3n), E=175 MeV, enriched target 97.6 %, ms;
-125LA2c  ce-T, |g-T,ce-|g-t coin, X-rays                                        
+125LA2c  ce-t, |g-t,ce-|g-t coin, X-rays                                        
 125LA c  1998Be64: {+94}Mo+{+36}Ar, E=175 MeV, enriched target 97.6%, ms;       
 125LA2c  HPGe, |g|g|t, |gX(t), X(t), |g(t)                                      
 125LA c  1994AsZY: {+92}Mo({+36}Ar,2pn), E=195 MeV, enriched target, on-line ms;
@@ -15108,14 +15109,14 @@
 125LA cG E$ Uncertainties assigned (by evaluators) based on a general           
 125LA2cG by 1999Ha29 that |D(E|g)=0.2 keV for most intense transitions and      
 125LA3cG 0.5 keV for weak transitions.                                          
-125LA cL BAND(A)$ 3/2[422], |a=-1/2.                                            
-125LA cL BAND(B)$ 3/2[422](E{-p}F{-p}), |a=-1/2.                                
-125LA cL BAND(C)$ 1/2[420](E{-p}F{-p}), |a=-1/2.                                
-125LA cL BAND(c)$ 1/2[420](E{-p}F{-p}), |a=+1/2.                                
-125LA cL BAND(E)$ 1/2[550], |a=-1/2.                                            
-125LA cL BAND(F)$ 1/2[550](|g vibration), |a=-1/2.                              
-125LA cL BAND(G)$ 9/2[404] band, |a=+1/2.                                       
-125LA cL BAND(g)$ 9/2[404] band, |a=-1/2.                                       
+125LA CL BAND(A)$ 3/2[422], |a=-1/2.                                            
+125LA CL BAND(B)$ 3/2[422](E{-p}F{-p}), |a=-1/2.                                
+125LA CL BAND(C)$ 1/2[420](E{-p}F{-p}), |a=-1/2.                                
+125LA CL BAND(c)$ 1/2[420](E{-p}F{-p}), |a=+1/2.                                
+125LA CL BAND(E)$ 1/2[550], |a=-1/2.                                            
+125LA CL BAND(F)$ 1/2[550](|g vibration), |a=-1/2.                              
+125LA CL BAND(G)$ 9/2[404] band, |a=+1/2.                                       
+125LA CL BAND(g)$ 9/2[404] band, |a=-1/2.                                       
 125LA PN                                                                     5  
 125LA  L       0.0   (3/2+)                                                 A   
 125LA cL E$ 1999Ha29 assume the 3/2+ level, rather than the 11/2-,              
@@ -15491,7 +15492,7 @@
 125CE    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125CE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CE  Q -8.6E3    SY9.8E3   SY3.69E3  SY1.66E3  SY    2012WA38                 
-125CE CQ Note: Current evaluation has used the following Q record               
+125CE cQ $Note: Current evaluation has used the following Q record              
 125CE  Q -8747     SY9906    SY 3688   SY  1660  SY    2009AUZZ                 
 125CE cQ $|DQ(|b{+-})=446, |DS(n)=357, |DS(p)=204, |DQ(|a)=242 (syst,2009AuZZ)  
 125CE cQ $Q(|ep)=5143 {I196} (syst,2009AuZZ)                                    
@@ -15538,7 +15539,7 @@
 125CE  L 93.6       4 (1/2+)                                                c   
 125CEX L XREF=CDE                                                               
 125CE cL E$2007Su07 report an energy of 103 keV {I12} for the isomer.           
-125CE cL T$2007Su07 give 13E+1 s {I+64-6} for fully ionized ions from Schottky  
+125CE cL T$2007Su07 give 130 s {I+64-6} for fully ionized ions from Schottky    
 125CE2cL frequency spectra. This value corresponds to 3.4 s for the neutral     
 125CE3cL ions using |a=38 for a 92-keV, E3 transition.                          
 125CE cL J$From DCO in {+92}Mo({+40}Ca,|a2pn|g) (2002Pe15) and the existence    
@@ -16139,7 +16140,7 @@
 125CE5c  scintillators for particle detection.                                  
 125CE c  XUNDL data set compiled by J. Roedigers and B. Singh (McMaster),       
 125CE2c  April 29, 2004, is consulted.                                          
-125CE cG $ R: Angular correlation ratios at |q|?90\|' and |q|?40\|';            
+125CE cG $ R: Angular correlation ratios at |q|?90|' and |q|?40|';              
 125CE2cG R=0.7 for stretched dipole transition, R=1.3 for stretched quadrupole  
 125CE3cG transition.                                                            
 125CE cL $Quasiparticle notations:                                              
@@ -16855,7 +16856,7 @@
 125PR    ADOPTED LEVELS, GAMMAS                                  11NDS    201102
 125PR  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125PR  Q -1.04E4   SY1.30E4  SY4.E2    SY1.8E3   SY    2012WA38                 
-125PR CQ Note: Current evaluation has used the following Q record               
+125PR cQ $Note: Current evaluation has used the following Q record              
 125PR  Q -10293    SY12850   SY 377    SY 2065   SY    2009AUZZ                 
 125PR cQ $|DQ(|b{+-})=566, |DS(n)=718, |DS(p)=499, |DQ(|a)=643 (syst,2009AuZZ)  
 125PR cQ $Q(|ep)=5059 {I405} (syst,2009AuZZ)                                    
@@ -17309,11 +17310,11 @@
 125ND    ADOPTED LEVELS                                          11NDS    201102
 125ND  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125ND  Q             1.11E4  SY1.7E3   SY2.7E3   SY    2012WA38                 
-125ND CQ Note: Current evaluation has used the following Q record               
+125ND cQ $Note: Current evaluation has used the following Q record              
 125ND  Q -11100      11192   SY 1775   SY 2661   SY    2009AUZZ,2001GO20        
 125ND cQ $Q(|b{+-}) (2001Go20)                                                  
-125ND2cQ $|DS(n)=718, |DS(p)=718, |DQ(|a)=643 (syst,2009AuZZ)                   
-125ND3cQ $Q(|ep)=9916 {I499} (sys,2009AuZZ)                                     
+125ND2cQ $ |DS(n)=718, |DS(p)=718, |DQ(|a)=643 (syst,2009AuZZ)                  
+125ND3cQ $ Q(|ep)=9916 {I499} (sys,2009AuZZ)                                    
 125ND c  {+125}Nd isotope produced and identified by 1999Xu05 in                
 125ND2c  reaction {+92}Mo({+36}Ar,3n) at 169 MeV; measured T{-1/2}, delayed     
 125ND3c  proton spectra and (proton)(|g's in {+124}Ce) coin                     
