@@ -16,13 +16,13 @@
 252  2c  bibliographic source was the NSR database (2014Pr09) at Brookhaven     
 252  3c  National Laboratory webpage: www.nndc.bnl.gov/nsr                      
 252   c  COMM$Theoretical conversion coefficients from BrIcc code (2008Ki07)    
-252  2c  have an implied uncertainty of 1.4%, when not stated.  Q values        
-252  3c  and separation energies are adopted from 2017Wa10.                     
+252  2c  have an implied uncertainty of 1.4%, when not stated.  Q values and    
+252  3c  separation energies are adopted from 2017Wa10.                         
 252   c  ACKN$The evaluators are grateful to the compilers of the XUNDL         
 252  2c  database for their compilation of relevant datasets.  The evaluators   
-252  3c  thank the reviewer of this manuscript for a careful reading            
-252  4c  and valuable comments.  This work                                      
-252  5c  benefited from the previous A=252 evaluation (2005Ni22).               
+252  3c  thank the reviewer of this manuscript for a careful reading and        
+252  4c  valuable comments.  This work benefited from the previous A=252        
+252  5c  evaluation (2005Ni22).                                                 
 252   c  FUND$Research sponsored by Office of Nuclear Physics, Office of        
 252  xc  Science, US Department of Energy, under contract DE-AC02-98CH10946.    
 252   C  CIT$NDS 172, 543 (2021)                                                
@@ -217,10 +217,10 @@
 252CF  Q -1.26E+3  5  6172   4  6482   11 6216.95 4    2017WA10                 
 252CF cQ $S(2n)=11278.4 {I27}; S(2p)=11533 {I10} (2017Wa10)                     
 252CF cL E$From a least-squares fit to E|g, by evaluators.                      
-252CF cL BAND(E)$K|p=0+ g.s. band.                                              
-252CF cL BAND(F)$K|p=2+ |g-vibrational band. Mixed with the K=3 state at        
+252CF CL BAND(E)$K|p=0+ g.s. band.                                              
+252CF CL BAND(F)$K|p=2+ |g-vibrational band. Mixed with the K=3 state at        
 252CF2cL 969.83 keV.                                                            
-252CF cL BAND(G)$K|p=2- band.                                                   
+252CF CL BAND(G)$K|p=2- band.                                                   
 252CF cG E,RI$From {+252}Es |e decay, except where noted.                       
 252CF D  CC$FROM BrIcc v2.3d (03-Apr-2019) 2008Ki07, "Frozen Orbitals" appr.    
 252CF  XA256FM A DECAY                                                          
@@ -373,7 +373,7 @@
 252CF2c  {+249}Bk(|a,n) at the Argonne 152-cm cyclotron, and was chemically     
 252CF3c  separated from the targets and other reaction products. Detectors:     
 252CF4c  Ge(Li) with Be window, Si(Li) and NaI(Tl); Measured T{-1/2}, E{-|a},   
-252CF5c  I{-|a}, E{-|g}, I{-|g}, I{-ce}, |g|g, |gce, |a/EC ratio.               
+252CF5c  I{-|a}, E{-|g}, I{-|g}, I{-ce}, |g|g, |gce, |a/|e ratio.               
 252CF c  x-ray energies (1973Fi06): E(K|a{-2})=109.82 keV {I5};                 
 252CF2c  E(K|a{-1})=115.02 keV {I5}; E(K|b{-3})=128.58 keV {I10};               
 252CF3c  E(K|b{-1})=129.82 keV {I10}; E(K|b{-2}+K|b{-4})=133.60 keV {I10};      
@@ -533,7 +533,7 @@
 252CF2cG is expected to be > 1.0.                                               
 252CF cG RI,TI$From 2010Ta10.                                                   
 252CF cG E(B),M(B)$Not observed in 2010Ta10, from Adopted Gammas.               
-252CF cL BAND(A)$Yrast Cascade                                                  
+252CF CL BAND(A)$Yrast Cascade                                                  
 252CF cL J$Based on multipolarity of |g rays connecting levels (2010Ta10).      
 252CF D  CC$FROM BrIcc v2.3d (03-Apr-2019) 2008Ki07, "Frozen Orbitals" appr.    
 252CF PN                                                                     5  
@@ -561,8 +561,8 @@
 252ES  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252ES2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
 252ES  Q 4.8E+2    5  5.29E+35  4.13E+35  6790    SY   2017WA10                 
-252ES CQ $DQA=50 (2017Wa10)                                                     
-252ES cQ $S(2n)=12070 syst {I110};  S(2p)=1.023E+4 {I5} (2017Wa10)              
+252ES cQ $|DQ(|a)=50 (2017Wa10)                                                 
+252ES cQ $S(2n)=12070 syst {I110};  S(2p)=10230 {I5} (2017Wa10)                 
 252ES  XA256MD A DECAY                                                          
 252ES  L 0.0          (5-)              471.7 D   19                            
 252ESX L XREF=A                                                                 
@@ -672,7 +672,7 @@
 252FM  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252FM2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
 252FM  Q -3695     SY 7210   16 4986   8  7152.7  20   2017WA10                 
-252FM CQ $DQ-=130 (2017WA10)                                                    
+252FM cQ $|DQ(|b{+-})=130 (2017Wa10)                                            
 252FM cQ $S(2n)=13399 {I10}; S(2p)=8933 {I6} (2017Wa10)                         
 252FM CL BAND(A)$K=0+ GS BAND.                                                  
 252FM  XA256NO A DECAY                                                          
@@ -733,7 +733,7 @@
 252MD  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252MD2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
 252MD  Q -2360     SY 6530   SY 2730   SY 7790    SY   2017WA10                 
-252MD CQ $DQ-=130, DSN=130, DSP=130, DQA=140 (2017WA10)                         
+252MD cQ $|DQ(|b{+-})=130, |DS(n)=130, |DS(p)=130, |DQ(|a)=140 (2017Wa10)       
 252MD cQ $S(2n)=14260 (syst) {I330}; S(2p)=7290 (syst) {I160} (2017Wa10)        
 252MD cL E$Excited level energies are calculated from the |a energies measured  
 252MD2cL in {+256}Lr decay and Q(|a)({+256}Lr)|?8810, obtained by 2017Wa10      
@@ -742,7 +742,7 @@
 252MD2c  {+238}U({+19}F,5n) reaction (1965Do09), parent of {+252}Fm (7039-keV   
 252MD3c  |a from {+252}Fm) (1965Do09,1973Es01).                                 
 252MD c  Measured mass excess = 80467 keV {I89} (stat) {I22} (syst) using       
-252MD2c  multi-reflection TOF (2018It04).                                       
+252MD2c  multi-reflection tof (2018It04).                                       
 252MD  XA256LR A DECAY                                                          
 252MD  L 0.0                            2.3 M     8                             
 252MD2 L %EC LE 100                                                             
@@ -834,7 +834,7 @@
 252NO  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252NO2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
 252NO  Q -5866     SY 8049   SY 3384   21 8549    5    2017WA10                 
-252NO CQ $DQ-=238, DSN=115 (2017WA10)                                           
+252NO cQ $|DQ(|b{+-})=238, |DS(n)=115 (2017Wa10)                                
 252NO c  2001Ma74: A 26 d {i7}, E{-|a}=5.53 MeV {i4} transition has been        
 252NO2c  observed in Lr-No fraction in 24-GeV p on W at CERN. Assignment to     
 252NO3c  {+252}No or {+254}Lr isomer is suggested. Calculations for various     
@@ -844,14 +844,14 @@
 252NO cL E$From {+206}Pb({+48}Ca,2n|g).                                         
 252NO cL J$from band assignment.                                                
 252NO CL BAND(A)$GS BAND.                                                       
-252NO cL BAND(B)$Possible octupole band                                         
+252NO CL BAND(B)$Possible octupole band                                         
 252NO cG RI,E$From {+206}Pb({+48}Ca,2n|g).                                      
 252NO cG M(D)$From comparison of expected and observed transition intensities   
 252NO2cG in the band.                                                           
-252NO cL BAND(H)$|n7/2[624]~#|n9/2[734],|a=0 (2012Su22).                        
+252NO CL BAND(H)$|n7/2[624]~#|n9/2[734],|a=0 (2012Su22).                        
 252NO2cL Configuration=|p9/2[624]~#|p7/2[514] ruled out from consideration of   
 252NO3cL g{-K} value.                                                           
-252NO cL BAND(h)$|n7/2[624]~#|n9/2[734],|a=1 (2012Su22)                         
+252NO CL BAND(h)$|n7/2[624]~#|n9/2[734],|a=1 (2012Su22)                         
 252NO cG E(W)$Weak transitions.                                                 
 252NO  XA206PB(48CA,2NG)                                                        
 252NO  XB256RF A DECAY                                                          
@@ -929,7 +929,7 @@
 252NO  L 1254.6    15 (8-)              109 MS    3                         HM  
 252NOX L XREF=AC                                                                
 252NO2 L %IT AP 100                                                             
-252NO cL T$from (ce)(ER) correlation (2012Su22).                                
+252NO cL T$from (ce)(Er) correlation (2012Su22).                                
 252NO  G 107                                                                    
 252NOL G FL=1147.9                                                              
 252NOF G FLAG=W                                                                 
@@ -1066,17 +1066,17 @@
 252NO8c  recoil-fission tagging was used along with |a-decay tagging. The new   
 252NO9c  results coincide with the older, but increase the statistics by        
 252NOac  approximately 50%.                                                     
-252NO C  $Also from the same collaboration: 2006Le29.                           
-252NO c  $Others: 2020Ku23, 2005Be18, 2001Og08, 1993Am10, 1977Be09, 1967Ch01.   
+252NO c  ; Also from the same collaboration: 2006Le29.                          
+252NO c  $ Others: 2020Ku23, 2005Be18, 2001Og08, 1993Am10, 1977Be09, 1967Ch01.  
 252NO cL E$From a least-square fit to E|g data, assuming a 1 keV uncertainty    
 252NO2cL where none was available.                                              
 252NO cL J$From band assignment.                                                
-252NO cL BAND(A)$g.s. band.                                                     
-252NO cL BAND(B)$Possible octupole band.                                        
-252NO cL BAND(H)$|n7/2[624]~#|n9/2[734],|a=0 (2012Su22).                        
+252NO CL BAND(A)$g.s. band.                                                     
+252NO CL BAND(B)$Possible octupole band.                                        
+252NO CL BAND(H)$|n7/2[624]~#|n9/2[734],|a=0 (2012Su22).                        
 252NO2cL Configuration=|p9/2[624]~#|p7/2[514] ruled out from consideration of   
 252NO3cL g{-K} value                                                            
-252NO cL BAND(h)$|n7/2[624]~#|n9/2[734],|a=1 (2012Su22).                        
+252NO CL BAND(h)$|n7/2[624]~#|n9/2[734],|a=1 (2012Su22).                        
 252NO cG E$From 2012Su22, except where noted.                                   
 252NO cG RI,E(D)$From 2002He01.                                                 
 252NO cG M(C)$From comparison of expected and observed transition intensities   
@@ -1130,7 +1130,7 @@
 252NO  G 685                                                                    
 252NO  G 910                                                                    
 252NO  L 1254.3    16 8-                109 MS    3                         HM  
-252NO cL T$from (ce)(ER) correlation (2012Su22).                                
+252NO cL T$from (ce)(Er) correlation (2012Su22).                                
 252NO  G 710                                                                    
 252NO  L 1360.3    18 9-                                                    h   
 252NO  G 106                                                                    
@@ -1197,7 +1197,7 @@
 252NO    252NO IT DECAY (109 MS)       2007SU19,2008RO21         21NDS    202103
 252NO  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252NO2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
-252NO c  2007SU19$ {+252}No isotope produced in the reaction                    
+252NO c  2007Su19$ {+252}No isotope produced in the reaction                    
 252NO2c  {+206}Pb({+48}Ca,2n|g). E=173.6 MeV, 175.1 MeV and 177.0 MeV. The      
 252NO3c  experiment was performed at GSI using the velocity filter SHIP.        
 252NO4c  Products were implanted in Si strip detector. |g rays in               
@@ -1208,19 +1208,19 @@
 252NO c  2008Ro21$ {+252}No isotope produced in the reaction                    
 252NO2c  {+206}Pb({+48}Ca,2n|g), E= 217 MeV from the Argonne ATLAS accelerator  
 252NO3c  facility. The fragment mass analyzer transmitted A=252 recoils into a  
-252NO4c  DS Si-strip detector. |g rays were detected in prompt coincidence      
+252NO4c  Ds Si-strip detector. |g rays were detected in prompt coincidence      
 252NO5c  with isomeric electrons in two clover Ge detectors (4 crystals each).  
 252NO6c  Measured: |g, |a, |a-|g coinc.                                         
 252NO cG E$From 2007Su19. Values from 2008Ro21 agree except where noted.        
 252NO cL E$From a least-square fit to E|g data, assuming |D E{-|g} 1 keV.       
 252NO cL J$From the adopted levels.                                             
-252NO cL BAND(A)$g.s. band                                                      
-252NO cL BAND(B)$Possible octupole band                                         
+252NO CL BAND(A)$g.s. band                                                      
+252NO CL BAND(B)$Possible octupole band                                         
 252NO cG M$From 2007Su19, based on intensity balance.                           
 252NO  P 1254.4    16 (8-)              109 MS    5                             
 252NO  N                        1      AP                                       
-252NO CN BR$Cross section upper limits for SF decay and |a decay modes were <4  
-252NO2CN nb and <0.1 nb, respectively (2007Su19)                                
+252NO cN BR$Cross section upper limits for SF decay and |a decay modes were <4  
+252NO2cN nb and <0.1 nb, respectively (2007Su19)                                
 252NO  L 0            0+                2.46 S    2                         A   
 252NO cL T$from the adopted levels.                                             
 252NO cL %A,%SF$the results from 2007Su19 (%|a=71 {I 3}, %SF=29 {I2}) were not  
@@ -1279,9 +1279,9 @@
 252LR  H TYP=FUL$AUT=A.M. MATTERA, S. ZHU, A.B. HAYES, E.A. MCCUTCHAN$          
 252LR2 H CIT=NDS 172, 543 (2021)$CUT=1-Jan-2021$                                
 252LR  Q              7062   SY 1401   SY 9164    17   2017WA10                 
-252LR CQ $DSN=381, DSP=264 (2017WA10 )                                          
-252LR C  All level information from {+256}Db |a decay (2001He35, 2008Ne01)      
-252LR CL E$From Q(|a) differences; |DE(level) added quadratically.              
+252LR cQ $|DS(n)=381, |DS(p)=264 (2017Wa10 )                                    
+252LR c  All level information from {+256}Db |a decay (2001He35, 2008Ne01)      
+252LR cL E$From Q(|a) differences; |DE(level) added quadratically.              
 252LR  XA256DB A DECAY                                                          
 252LR  L 0.0                            0.33 S    +8-7                          
 252LRX L XREF=A                                                                 
@@ -1293,8 +1293,8 @@
 252LR5cL calculations of 2019Mo01 give T{-1/2}(|a)=5.50 s and the partial       
 252LR6cL half-life for Gamow-Teller |b decay T{-1/2}(|b{++})=1.98 s, hence %|a  
 252LR7cL |? 40, %|e+%|b{++} |? 60, %SF<2.                                       
-252LR CL T$weighted average of 0.27 s {I +18 -8} (2008Ne01) and 0.36 s {I +11   
-252LR2CL -7} (2001He35).                                                        
+252LR cL T$weighted average of 0.27 s {I +18 -8} (2008Ne01) and 0.36 s {I +11   
+252LR2cL -7} (2001He35).                                                        
 252LR  L 120       40                                                          ?
 252LRX L XREF=A                                                                 
 252LR  L 180       40                                                           
@@ -1325,23 +1325,23 @@
 252LR cL E$From Q(|a) differences; |DE(level) added quadratically.              
 252LR cA IA$From 2001He35.                                                      
 256DB  P 0.0                            1.6 S     +5-3           9340     30    
-256DB CP QP$from 2017Wa10.                                                      
+256DB cP QP$from 2017Wa10.                                                      
 256DB cP T$from 2017Si08 based on value from 2001He35.                          
 252LR  N                        0.70   11                                       
-252LR CN BR$ from 2017Si08, weighted average taken by 2008Ne01 of their result  
-252LR2CN (which is not stated in the paper but presumably 76 % {I11}), and %|a  
-252LR3CN =64 {I12} by 2001He35 (implied from measured %|e =36 {I12}).           
+252LR cN BR$from 2017Si08, weighted average taken by 2008Ne01 of their result   
+252LR2cN (which is not stated in the paper but presumably 76 % {i11}), and %|a  
+252LR3cN =64 {i12} by 2001He35 (implied from measured %|e=36 {i12}).            
 252LR  L 0.0                            0.33 S    +8-7                          
 252LR2 L %EC+%B+=60 CA$%A=40 CA$%SF<2 CA                                        
-252LR CL T$weighted average of 0.27 s {I +18 -8} (2008Ne01) and 0.36 s {I +11   
-252LR2CL -7} (2001He35).                                                        
-252LR CL %A,%EC+%B+,%SF$not measured for this nucleus. The probability for      
-252LR2CL spontaneous fission of {+252}Lr was studied by 1976Og02 through        
-252LR3CL {+203,205}Tl({+50}Ti,xn) reactions, and an upper limit of 2% was       
-252LR4CL estimated for its spontaneous fission decay. The theoretical           
-252LR5CL calculations of 2019Mo01 give T{-1/2}(|a)=5.50 s and the partial       
-252LR6CL half-life for Gamow-Teller |b decay T{-1/2}(|b{++})=1.98 s, hence %|a  
-252LR7CL |? 40, %|e+%|b{++} |? 60, %SF<2.                                       
+252LR cL T$weighted average of 0.27 s {I +18 -8} (2008Ne01) and 0.36 s {I +11   
+252LR2cL -7} (2001He35).                                                        
+252LR cL %A,%EC+%B+,%SF$not measured for this nucleus. The probability for      
+252LR2cL spontaneous fission of {+252}Lr was studied by 1976Og02 through        
+252LR3cL {+203,205}Tl({+50}Ti,xn) reactions, and an upper limit of 2% was       
+252LR4cL estimated for its spontaneous fission decay. The theoretical           
+252LR5cL calculations of 2019Mo01 give T{-1/2}{-1/2}(|a)=5.50 s and the partial 
+252LR6cL half-life for Gamow-Teller |b decay T{-1/2}{-1/2}(|b{++})=1.98 s,      
+252LR7cL hence %|a |?40, %|e+%|b{++}|?60, %SF<2.                                
 252LR  A 9190      5511      AP128     AP                                       
 252LR cA $For consinstency with AME16, the value was taken from 2008Ne01,       
 252LR2cA assuming that the transition E(|a) = 9190 keV {I 55} goes to the       
