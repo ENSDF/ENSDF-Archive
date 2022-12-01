@@ -9,29 +9,28 @@
  35  2c  number A=35 (Na,Mg,Al,Si,P,S,Cl,Ar,K,Ca). Detailed evaluated level     
  35  3c  properties and related information are presented, including adopted    
  35  4c  values of level and |g-ray energies, decay data (energies, intensities 
- 35  5c  and placement of radiations), and other spectroscopic data.            
- 35  6c  This work supersedes earlier full evaluations of A=35 published by     
- 35  7c  1990En08 (also 1998En04 update) and 1978En02.                          
+ 35  5c  and placement of radiations), and other spectroscopic data.  This work 
+ 35  6c  supersedes earlier full evaluations of A=35 published by 1990En08      
+ 35  7c  (also 1998En04 update) and 1978En02.                                   
  35  @c  No excited states are known in {+35}Na, {+35}Mg, {+35}Ca. No |g rays   
- 35  2c  are known in {+35}K. Experimental data for {+35}Al and {+35}Si         
- 35  3c  are limited and their radioactive decay schemes                        
- 35  4c  seem incomplete in view of large Q values and known excitations much   
- 35  5c  below than allowed by Q values. The {+35}S, {+35}Cl and {+35}Ar        
- 35  6c  nuclides remain as the most extensively studied from many different    
- 35  7c  reactions and decays.                                                  
+ 35  2c  are known in {+35}K. Experimental data for {+35}Al and {+35}Si are     
+ 35  3c  limited and their radioactive decay schemes seem incomplete in view of 
+ 35  4c  large Q values and known excitations much below than allowed by Q      
+ 35  5c  values. The {+35}S, {+35}Cl and {+35}Ar nuclides remain as the most    
+ 35  6c  extensively studied from many different reactions and decays.          
  35   c  CUT$Literature available in NSR database up to October 20, 2011 has    
  35  2c  been included.                                                         
  35   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  35  2c  is carried out through computer codes available at NNDC, BNL website:  
- 35  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 35  4c  states in |b{+-} and |e decays have generally been computed from       
- 35  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 35  6c  values are calculated using LOGFT code. All Q values have been adopted 
- 35  7c  from 2011AuZZ, an interim mass adjustment file. These values are       
- 35  8c  compared with those in the published AME-2003 (2003Au03). Static       
- 35  9c  magnetic dipole and quadruple moments have been adopted from 2011StZZ  
- 35  Ac  and 1989Ra17 when available. Nuclear charge radii have been adopted    
- 35  Bc  from the update of 2004An14 by I. Angeli, which are available on the   
+ 35  3c  www.nndc.bnl.gov. The direct feedings to excited states in |b{+-} and  
+ 35  4c  |e decays have generally been computed from I(|g+ce) intensity         
+ 35  5c  balances at each level; the associated log| {Ift} values are           
+ 35  6c  calculated using log| {Ift} code. All Q values have been adopted from  
+ 35  7c  2011AuZZ, an interim mass adjustment file. These values are compared   
+ 35  8c  with those in the published AME-2003 (2003Au03). Static magnetic       
+ 35  9c  dipole and quadruple moments have been adopted from 2011StZZ and       
+ 35  Ac  1989Ra17 when available. Nuclear charge radii have been adopted from   
+ 35  Bc  the update of 2004An14 by I. Angeli, which are available on the        
  35  Cc  website: http://cdfe.sinp.msu.ru. In cases where weighted averaging    
  35  Dc  procedures have been used and the number of independent measurements   
  35  Ec  is small (four or less), the assigned uncertainty is generally the     
@@ -43,63 +42,61 @@
  35  4c  current work. The evaluators thank Dr. M. Saha Sarkar (SINP, Kolkata)  
  35  5c  for a detailed review of this work and many useful comments.           
  35   c  FUND$Work supported by Office of Nuclear Physics, Office of Science,   
- 35  2c  US Department of Energy, and by Natural Sciences and Engineering       
- 35  3c  Research Council (NSERC) of Canada.                                    
+ 35  xc  US Department of Energy, and by Natural Sciences and Engineering       
+ 35  xc  Research Council (NSERC) of Canada.                                    
  35   C  CIT$NDS 112,2715 (2011)                                                
- 35   c  See the next page for tables containing:                               
- 35  2c  Mirror States (T=1/2) of {+35}Cl and {+35}Ar                           
- 35  3c  and Isospin Quadruplet States                                          
+ 35   c  See the next page for tables containing: Mirror States (T=1/2) of      
+ 35  2c  {+35}Cl and {+35}Ar and Isospin Quadruplet States                      
  35  #c  (T=3/2) in A=35.                                                       
  35  !t  ---------------------------------------------------------------------  
  35  +t  ----------------                                                       
  35  #t                          Mirror States (T=1/2) of {+35}Cl and {+35}Ar   
  35  #t  {    E({+35}Cl)  }  2J|p       {  E({+35}Ar)}     2J|p                 
- 35  +t  \         E({+35}Cl)    2J|p       E({+35}Ar)     2J|p                 
+ 35  +t           E({+35}Cl)    2J|p       E({+35}Ar)     2J|p                  
  35  #t     0          3+          0          3+                                
- 35  +t  \      { 3943.82  {I25}}   9+                                          
+ 35  +t        { 3943.82  {I25}}   9+                                           
  35  #t  { 1219.29  {I11}}   1+     { 1184.03  {I25}}     1+                    
- 35  +t  \      { 3967.50  {I23}}   1+      { 3884   {I10}}     1+              
+ 35  +t        { 3967.50  {I23}}   1+      { 3884   {I10}}     1+               
  35  #t  { 1763.04  {I7}}    5+     { 1750.7   {I3}}    (5)+                    
- 35  +t  \      { 4059.12  {I15}}   3-      { 4012   {I10}}    (1,3)-           
+ 35  +t        { 4059.12  {I15}}   3-      { 4012   {I10}}    (1,3)-            
  35  #t  { 2645.74  {I8}}    7+     { 2603.1   {I5}}    (3-7)+                  
- 35  +t  \    { 4111.98  {I24}}   3-                                            
+ 35  +t      { 4111.98  {I24}}   3-                                             
  35  #t  { 2693.75  {I8}}    3+     { 2638.0   {I3}}    (3,5)+                  
- 35  +t  \    { 4173.44  {I17}}   5-                                            
+ 35  +t      { 4173.44  {I17}}   5-                                             
  35  #t  { 3002.4   {I4}}    5+     { 2982.79  {I12}}   (3,5)+                  
- 35  +t  \    { 4177.88  {I15}}   3-      { 4142   {I10}}    (1,3)-             
+ 35  +t      { 4177.88  {I15}}   3-      { 4142   {I10}}    (1,3)-              
  35  #t  { 3162.80  {I8}}    7-     { 3196.9   {I4}}    (5,7)-                  
- 35  +t  \    { 4347.82  {I15}}   9-                                            
+ 35  +t      { 4347.82  {I15}}   9-                                             
  35  #t  { 3918.49  {I17}}   3+     {                     }                     
- 35  +t  \    { 4624.35  {I23}}  (3,5+)   { 4528.2  {I4}}    (1-5)+             
+ 35  +t      { 4624.35  {I23}}  (3,5+)   { 4528.2  {I4}}    (1-5)+              
  35  #t  ---------------------------------------------------------------------  
  35  +t  ----------------                                                       
  35  #t                      Isospin Quadruplet States (T=3/2) in A=35          
  35  #t  {    E({+35}S) }    2J|p         {  E({+35}Cl) }    2J|p               
- 35  +t  \       E({+35}Ar)     2J|p       E({+35}K)     2J|p                   
+ 35  +t         E({+35}Ar)     2J|p       E({+35}K)     2J|p                    
  35  #t     0          3+        { 5654.48 {I22}}    3+                         
- 35  +t  \      { 5572.66  {I15}}   3+        0          3+                     
+ 35  +t        { 5572.66  {I15}}   3+        0          3+                      
  35  #t  { 1572.378 {I19}}   1+        { 7178.6  {I3}}     1+                   
- 35  +t  \{                                                       }             
+ 35  +t  {                                                       }              
  35  #t  { 1991.28  {I5}}    7-        { 7548.2  {I3}}     7+                   
- 35  +t  \{                                                       }             
+ 35  +t  {                                                       }              
  35  #t  { 2347.789 {I18}}   3-        { 7837.1  {I3}}     3-                   
- 35  +t  \{                                                       }             
+ 35  +t  {                                                       }              
  35  #t  { 2717.00  {I3}}    5+        { 8209.1  {I4}}     5+                   
- 35  +t  \{                                                       }             
+ 35  +t  {                                                       }              
  35  #t  { 2938.64  {I3}}    3+        {                     }                  
- 35  +t  \{                                                       }             
+ 35  +t  {                                                       }              
  35  #t  { 3421.1   {I3}}    5+        {                     }                  
- 35  +t  \                                                                      
+ 35  +t                                                                         
  35  #t  { 3594.8   {I4}}    (1-7)+    {                     }                  
- 35  +t  \                                                                      
+ 35  +t                                                                         
  35  #t                                                                         
  35  #t  ---------------------------------------------------------------------  
  35  +t  ----------------                                                       
  35  #t                                                                         
- 35   c  Note:                                                                  
- 35  2c  the above two tables are updates of the corresponding tables in        
- 35  2c  the evaluation by 1998En04. The levels and J|p values are from         
- 35  3c  Adopted Levels in this evaluation for the relevant nuclides.           
+ 35   c  Note: the above two tables are updates of the corresponding tables in  
+ 35  2c  the evaluation by 1998En04. The levels and J|p values are from Adopted 
+ 35  3c  Levels in this evaluation for the relevant nuclides.                   
 
  35      REFERENCES                                              11NDS    201111
  35    R 1941KA01 JOUR PHRVA 60 537                                             
@@ -454,14 +451,14 @@
  35NA  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35NA2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35NA  Q 2.22E4    SY1.5E3   SY2.23E4  SY-2.02E4 SY    2012WA38                 
- 35NA CQ Note: Current evaluation has used the following Q record               
+ 35NA cQ $Note: Current evaluation has used the following Q record              
  35NA  Q  22200    SY 1520   SY 22290  SY -20529 SY    2011AUZZ                 
  35NA cQ $Estimated uncertainties: |DQ-=613, |DS(n)=300, |DS(p)=778,            
  35NA2cQ |DQ(|a)=836 (2011AuZZ)                                                 
  35NA cQ $Q(|b{+-}n)=21208 {I593}, S(2n)=2270 {I836} (2011AuZZ); from syst      
- 35NA CQ $Values in 2003Au03: Q-=22430 {I1030}, ^S(n)=1250 {I300}, ^S(p)=20830  
- 35NA2CQ {I1240}, Q(|a)=-19130 {I1120}, Q(|b{+-}n)=22700 {I970}, ^S(2n)=1450    
- 35NA3cQ {I361}; all from systematics                                           
+ 35NA cQ $Values in 2003Au03: Q(|b{+-})=22430 {i1030}, S(n)=1250 {i300},        
+ 35NA2cQ S(p)=20830 {i1240}, Q(|a)=-19130 {i1120}, Q(|b{+-}n)=22700 {i970},     
+ 35NA3cQ S(2n)=1450 {I361}; all from systematics                                
  35NA c  First isotope identification by 1983La12.                              
  35NA c  1983La12 (also 1984La03): {+35}Na produced and identified in Ir(p,X)   
  35NA2c  reaction at 10 GeV in the CERN-ISOLDE facility. A 4|pi-geometry liquid 
@@ -527,7 +524,7 @@
  35NA c  2013StZY: {+35}Na activity was produced in {+9}Be({+48}Ca,X) at        
  35NA2c  E({+48}Ca)=345 MeV/nucleon from the RIBF-RIKEN facility. Fragments     
  35NA3c  were separated using BigRIPS and ZeroDegree spectrometers on the       
- 35NA4c  basis of B|r-|DE-B|r and TOF measurements with position-sensitive      
+ 35NA4c  basis of B|r-|DE-B|r and tof measurements with position-sensitive      
  35NA5c  detectors. Separated ions of {+35}Na were implanted into CAITEN        
  35NA6c  segmented detector for recoils and |b detection. The |g radiation      
  35NA7c  was measured by DALI2 array of NaI(Tl) detectors and three Ge clover   
@@ -788,7 +785,7 @@
  35MG c  2013StZY: {+35}Mg activity was produced in {+9}Be({+48}Ca,X) at        
  35MG2c  E({+48}Ca)=345 MeV/nucleon from the RIBF-RIKEN facility. Fragments     
  35MG3c  were separated using BigRIPS and ZeroDegree spectrometers on the       
- 35MG4c  basis of B|r-|DE-B|r and TOF measurements with position-sensitive      
+ 35MG4c  basis of B|r-|DE-B|r and tof measurements with position-sensitive      
  35MG5c  detectors. Separated ions of {+35}Mg were implanted into CAITEN        
  35MG6c  segmented detector for recoils and |b detection. The |g radiation      
  35MG7c  was measured by DALI2 array of NaI(Tl) detectors and three Ge clover   
@@ -1203,19 +1200,20 @@
  35SI c  INST$Department of Physics and Astronomy, McMaster University,         
  35SI#c       Hamilton, Ontario L8S 4M1, Canada                                 
  35SI c  ABST$Spectrocopic data for levels and gamma rays in {+35}Si have been  
- 35SI2c  compiled and evaluated to include results of various reactions reported
- 35SI3c  in 2015St06, 2014St18, 2014Bu01 and 2012Im01. The Q values and particle
- 35SI4c  separation energies have been taken from 2012Wa38. In the previous NDS 
- 35SI5c  evaluation published by us (2011Ch48), data were available from only   
- 35SI6c  the decay of {+35}Al. Significant improvement has been made in the spin
- 35SI7c  and parity assignments to excited states based on L-transfers, and     
- 35SI8c  R-matrix analysis, as well as shell-model calculations.                
+ 35SI2c  compiled and evaluated to include results of various reactions         
+ 35SI3c  reported in 2015St06, 2014St18, 2014Bu01 and 2012Im01. The Q values    
+ 35SI4c  and particle separation energies have been taken from 2012Wa38. In the 
+ 35SI5c  previous Nuclear Data Sheets evaluation published by us (2011Ch48),    
+ 35SI6c  data were available from only the decay of {+35}Al. Significant        
+ 35SI7c  improvement has been made in the spin and parity assignments to        
+ 35SI8c  excited states based on L-transfers, and R-matrix analysis, as well as 
+ 35SIxc  shell-model calculations.                                              
  35SI c  CUT$Literature available up to May 31, 2015 has been consulted. Main   
  35SI2c  source of bibliographic information is the Nuclear Science References  
  35SI3c  (NSR) database (2011Pr03) available at www.nndc.bnl.gov webpage.       
  35SI C  CIT$ENSDF                                                              
  35SI c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 35SI2c  Science, U.S. Department of Energy                                     
+ 35SIxc  Science, U.S. Department of Energy                                     
 
  35SI    ADOPTED LEVELS, GAMMAS                                           201506
  35SI  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=ENSDF$CUT=31-MAY-2015$       
@@ -1256,7 +1254,7 @@
  35SI2c  near N=20.                                                             
  35SI cG E,RI$From {+35}Al |b{+-} decay, unless otherwise noted.                
  35SI cG E(A,B),RI(A)$From {+9}Be({+36}Si,{+35}Si|g)                            
- 35SI CG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
+ 35SI cG CC$From BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
  35SI cL E$From a least-squares fit to |g-ray energies if applicable. Values    
  35SI2cL without uncertainties are from {+35}Al |b{+-} decay, unless otherwise  
  35SI3cL noted.                                                                 
@@ -1383,7 +1381,7 @@
  35SI cB IB(D)$From 2005Ti11 only                                               
  35SI cB IB(B)$From 2001Nu01 only                                               
  35SI cG E,RI$ From 2001Nu01                                                    
- 35SI CG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
+ 35SI cG CC$From BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
  35SI cL E$From a least-squares fit to |g-ray energies if applicable.           
  35SI cL E(A)$From measured delayed neutron spectrum in 2005Ti11.               
  35SI cL J$From Adopted Levels                                                  
@@ -1612,12 +1610,13 @@
  35P   H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35P 2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35P   Q 3988.4    198380.4  2112190   15-12328  21    2012WA38                 
- 35P  CQ Note: Current evaluation has used the following Q record               
+ 35P  cQ $Note: Current evaluation has used the following Q record              
  35P   Q  3988.4   19 8380   2  12190  14-12329  20    2011AUZZ                 
  35P  cQ $ S(2n)=14663.1 {I22}, S(2p)=30910 {I70} (2003Au03,2011AuZZ)           
- 35P  CQ $Values in 2003Au03: Q-=3988.6 19, ^S(n)=8371 {I5}; others are the     
- 35P 2CQ same as in 2011AuZZ                                                    
- 35P  C  First isotope identification by 1971AR32 using 232TH(40AR,X) reaction  
+ 35P  cQ $Values in 2003Au03: Q(|b{+-})=3988.6 {I19}, S(n)=8371 {i5}; others    
+ 35P 2cQ are the same as in 2011AuZZ                                            
+ 35P  c  First isotope identification by 1971Ar32 using {+232}Th({+40}Ar,X)     
+ 35P xc  reaction                                                               
  35P  c  1971Gr53: {+35}P activity produced with the {+37}Cl(|g,2p) reaction,   
  35P 2c  measured E|g, T{-1/2} (45 s {I2}).                                     
  35P  c  1972Ap01: {+35}P |b{+-} decay, {+35}P activity produced by bombardment 
@@ -1782,11 +1781,11 @@
  35P  cL E(B)$ Weighted average from 1984Th08 and 1985Kh04.                     
  35P  cL J$ L+1/2 or L-1/2 choice from vector analyzing powers. J|p=0+ for      
  35P 2cL {+36}S target                                                          
- 35P  CL J(A),S(A)$ L-1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-3/2} proton     
- 35P 2CL transfer assumed in DWBA calculations                                  
- 35P  CL J(B),S(B)$ L+1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-5/2} proton     
- 35P 2CL transfer assumed in DWBA calculations                                  
- 35P  CL S(C)$ 1d{-5/2} proton transfer assumed in DWBA calculations            
+ 35P  cL J(A),S(A)$L-1/2 from analyzing power measurement; 1d{-3/2} proton      
+ 35P 2cL transfer assumed in DWBA calculations                                  
+ 35P  cL J(B),S(B)$L+1/2 from analyzing power measurement; 1d{-5/2} proton      
+ 35P 2cL transfer assumed in DWBA calculations                                  
+ 35P  cL S(C)$1d{-5/2} proton transfer assumed in DWBA calculations             
  35P  CL S$LABEL=C2S                                                            
  35P  cL S$ C{+2}S=N*|s(|q){+exp}/|s(|q){+DWBA}, where the N is a normalization 
  35P 2cL factor depending on the interaction between the reacting particles     
@@ -1824,15 +1823,15 @@
  35P  cG E,RI$ From 1986Du07, unless otherwise noted.                           
  35P  cG E(A)$ Unplaced |g ray in 1986Du07 and 1988DuZS. The placement is       
  35P 2cG from |g ray of the same energies observed in 2008Wi09 in               
- 35P 3CG 208PB(36S,XG)                                                          
+ 35P 3cG {+208}Pb({+36}S,X|g)                                                   
  35P  cG E(B)$ Placement from 1988DuZS. In 1988DuZT, this |g was placed from a  
  35P 2cG 6095.8 (there is a legibility problem in this report as the level may  
  35P 3cG be read as 6035.8, as seems to have been done in 1990En08 evaluation). 
  35P 4cG However, in view of in-beam results from 2008Wi09, 1994.8|g most likely
  35P 5cG deexcites a 4381 level, not a 6095 level                               
- 35P  cL $With three |g-rays unplaced, large Q-Value of 10.5 MeV, there could   
- 35P 2cL additional transitions to levels up to 5.6 MeV and the level scheme    
- 35P 3cL could be incomplete.                                                   
+ 35P  cL $With three |g-rays unplaced, large Q(|b{+-})Value of 10.5 MeV, there  
+ 35P 2cL could additional transitions to levels up to 5.6 MeV and the level     
+ 35P 3cL scheme could be incomplete.                                            
  35P  cL E$ From least-squares fit to E|g's                                     
  35P  cL J,T$ From Adopted Levels.                                              
  35SI  P 0            (7/2-)           0.78 S    12             10500     40    
@@ -2017,11 +2016,11 @@
  35S   H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35S 2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35S   Q 167.32    3 6985.84 4 11586.5 9 -8322.106     2012WA38                 
- 35S  CQ Note: Current evaluation has used the following Q record               
+ 35S  cQ $Note: Current evaluation has used the following Q record              
  35S   Q  167.33    3 6985.84 5 11586.5 8-8322.06 6    2011AuZZ                 
  35S  cQ $S(2n)=18402.96 {I4}, S(2p)=22909.8 {I7} (2011AuZZ)                    
- 35S  CQ $Values in 2003Au03: Q-=167.18 {I9}, SP=11578 {I5}, QA=-8322.27 {I11}  
- 35S 2CQ ^S(2n)=18403.00 {I10}, ^S(2p)=22932 {I16}                              
+ 35S  cQ $Values in 2003Au03: Q(|b{+-})=167.18 {i9}, S(p)=11578 {i5},           
+ 35S 2cQ Q(|a)=-8322.27 {i11} S(2n)=18403.00 {i10}, S(2p)=22932 {i16}           
  35S  c  First isotope identification by E. B. Andersen  using Cl(n,X) reaction.
  35S  d  Isotope identification: E. B. Andersen, Z. Phys. Chemie 32B (1936) 237.
  35S  cG E$ Values with |DE are primarily from (d,p|g), (d,|a|g) and (n,|g)     
@@ -2067,8 +2066,8 @@
  35S  DL $I0           3/2+                                                     
  35S X L XREF=ABCEFGHIJ                                                         
  35S 2 L %B-=100$                                                               
- 35S 2 L MOMM1=(+)1.00 4 (1954BU05,1989RA17,2011STZZ)                           
- 35S 2 L MOME2=+0.0471 9 (1990SU19,2011STZZ)                                    
+ 35S 2 L MOMM1=(+)1.00 4 (1954Bu05,1989Ra17,2011StZZ)                           
+ 35S 2 L MOME2=+0.0471 9 (1990Su19,2011StZZ)                                    
  35S  cL MOMM1$+1.00 {I4} or -1.07 {I4} from 1954Bu05 using Microwave absorption
  35S 2cL method, negative value is less likely from systematics of odd-A S      
  35S 3cL isotopes                                                               
@@ -2099,7 +2098,7 @@
  35S  DG $A1572.25   3  98.80   3                                               
  35S  DG $C1572.33   1  100    1                                                
  35S  DG $G1572        100                                                      
- 35S  CG $IF M1, BM1W=0.0025 5$IF E2, BE2W=3.8 7                                
+ 35S  cG $If M1, B(M1)(W.u.)=0.0025 {I5}; if E2, B(E2)(W.u.)=3.8 {I7}           
  35S  DG $I1575         100                                                     
  35S   L 1991.28    5 7/2-             1.02 NS   5                              
  35S  DL $A1994                                                                 
@@ -2169,7 +2168,7 @@
  35S  DG $C1144.591  20 100    11                                               
  35S  DG $G1145.7      5       LT                                               
  35S   G   2716.99 16 100      [M1,E2]                                          
- 35S  CG $IF M1, BM1W=0.014 5$IF E2, BE2W=7 3                                   
+ 35S  cG $If M1, B(M1)(W.u.)=0.014 {I5}; if E2, B(E2)(W.u.)=7 {I3}              
  35S  DG $C2716.99   16 55     9                                                
  35S  DG $G2718        100                                                      
  35S  DG $MR$ |d(M2/E1)>+0.5, BM2W>45 or |d(E3/M2)=+0.18 {I18}, BM2W=300 {I120} 
@@ -2184,7 +2183,7 @@
  35S  DL $H2938      10                                  0+2+4                  
  35S  DL $I2942.1    10(3/2,5/2)                                                
  35S X L XREF=ACEFGHI                                                           
- 35S  cL J$ L(pol d,p)=2;|g-feeding and allowed |b-decay to this level exclude  
+ 35S  cL J$ L(pol d,p)=2; |g-feeding and allowed |b-decay to this level exclude 
  35S 2cL 5/2+                                                                   
  35S   G   221.65     2      LT                                                 
  35S   G   590.85     2      LT                                                 
@@ -3032,7 +3031,7 @@
  35S 4c  Measured E|g, I|g. Deduced levels, branching ratios.                   
  35S  c  1985Ke08: Thermal neutron beam of 5x10{+12} cm{-1}s{-1} from the       
  35S 2c  McMaster University Reactor, captured on targets of natural {+32}S and 
- 35S 3c  {+34}S. 1 10% efficient Ge centered in a NaI(Tl) annulus, FWHM=        
+ 35S 3c  {+34}S. 1 {I10}% efficient Ge centered in a NaI(Tl) annulus, FWHM=     
  35S 4c  3.2-4.4 keV. Measured E|g, I|g. Deduced levels, Q.                     
  35S  c  1997Be42: Thermal neutron beam from the reactor BR1 of the             
  35S 2c  "Studiecentrum voor kernenergie" in Mol, Belgium. Target: enriched in  
@@ -3040,7 +3039,7 @@
  35S 4c  |g-rays. Measured E|g, I|g. Deduced capture cross section, levels,     
  35S 5c  spectroscopic factors.                                                 
  35S  c  2007ChZX: Compilation of E|g, I|g from neutron capture for nuclei of   
- 35S 2c  Z=1-92. 5 primary |g's and 13 secondary |g's reported for {+35}S.      
+ 35S 2c  Z=1-92. {I5} primary |g's and 13 secondary |g's reported for {+35}S.   
  35S  d  2007ChZX: H.D.Choi et al., IAEA-STI/PUB1263 (2007)                     
  35S  cG RI$ Normalized to photons per 100 neutron captures. Multiply 1/0.340 to
  35S 2cG obtain |g-ray cross section in mb (1985Ra15). In all papers,           
@@ -3249,7 +3248,7 @@
  35S 2c  Electron Linear  Accelerator (ORELA). Target: 94.33%-enriched {+34}S   
  35S 3c  with a 5.54% impurity of {+32}S. Neutron detected by a NE110           
  35S 4c  proton-recoil detector of 2-cm-thick and 7.5-cm-diam and |g-rays       
- 35S 5c  detected by two non-hydrogenous fluorocarbon scintillators (NE-226).   
+ 35S 5c  detected by two non-hydrogenous fluorocarbon scintillators (Ne-226).   
  35S 6c  Measured |s(E{-n}). Deduced levels, J|p, L, widths and spectroscopic   
  35S 7c  factors from the comparison of the R-matrix prediction of the cross    
  35S 8c  section with data.                                                     
@@ -3296,7 +3295,7 @@
  35S  cL $g|G{-n}=<1 eV; g|G{-n}|G{-|g}/|G=0.35 eV {I2}                         
  35S   L 7275.93   6  1/2                              0        298.70    3     
  35S  cL $g|G{-n}=9600 eV {I150}; |G{-|g}=2.82 eV {I67}                         
- 35S  CL $C2S=0.024                                                             
+ 35S  cL $C{+2}S=0.024                                                          
  35S   L 7279.1                                                 302             
  35S  cL $g|G{-n}|G{-|g}/|G=0.10 {I3}                                           
  35S   L 7289.8    8                                   [2]      313.0     8     
@@ -3306,7 +3305,7 @@
  35S  cL $g|G{-n}=2500 eV {I25}; |G{-|g}=0.23 eV {I8}                           
  35S   L 7331.00   5  1/2+                             0        355.41    2     
  35S  cL $g|G{-n}=4810 eV {I80}; |G{-|g}=0.30 eV {I30}                          
- 35S  CL $C2S=0.012                                                             
+ 35S  cL $C{+2}S=0.012                                                          
  35S   L 7338.18   20                                  [1]      362.8     2     
  35S  cL $g|G{-n}=230 eV {I10}; |G{-|g}=1.06 eV {I7}                            
  35S   L 7343.91   20                                  [2]      368.7     2     
@@ -3343,7 +3342,7 @@
  35S  dL $E{-n}=463.9 {I40} (2006MuZX)                                          
  35S   L 7442.14   5 1/2+                              0        469.85    2     
  35S  cL $g|G{-n}=1050 eV {I35}; |G{-|g}=0.37 eV {I8}                           
- 35S  CL $C2S=0.002                                                             
+ 35S  cL $C{+2}S=0.002                                                          
  35S   L 7462.2    6                                   [2]      490.5     6 A   
  35S  cL $g|G{-n}=50 eV {I10}; g|G{-n}|G{-|g}/|G=0.33 eV {I4}                   
  35S  dL $g|G{-n}=50 {I20} (2006MuZX)                                           
@@ -3377,7 +3376,7 @@
  35S  cL $g|G{-n}=860 eV {I60}; |G{-|g}=0.19 eV {I13}                           
  35S   L 7797.99   9 1/2+                              0        836.27    8     
  35S  cL $g|G{-n}=3600 eV {I160}; |G{-|g}=0.39 eV {I18}                         
- 35S  CL $C2S=0.005                                                             
+ 35S  cL $C{+2}S=0.005                                                          
  35S   L 7812.24   8 3/2+                              2        850.94    6     
  35S  cL $g|G{-n}=2650 eV {I110}; |G{-|g}=0.24 eV {I19}                         
  35S   L 7853.25   8 3/2-                              1        893.17    6     
@@ -3483,7 +3482,8 @@
  35S 2c  electro-static generator. Targets: prepared by evaporating natural     
  35S 3c  sulfur onto Formvar films (4.2% {+34}S, mainly {+32}S). Detectors:a    
  35S 4c  high-resolution, broad-range magnetic spectrograph for measuring proton
- 35S 5c  energies. Measured |s(E{-p}, |q), Q-value (6413 {I6}). Deduced levels. 
+ 35S 5c  energies. Measured |s(E{-p}, |q), Q(|b{+-})value (6413 {I6}). Deduced  
+ 35S xc  levels.                                                                
  35S  c  1966Sc09: E=9 and 12 MeV deuterons produced the Argonne tandem         
  35S 2c  accelerator at the Argonne National Laboratory. Target of PbS.         
  35S 3c  Detector: silicon surface-barrier detectors. Measured |s(E{-p},|q).    
@@ -3640,9 +3640,10 @@
  35S   G 1993        100                                                        
  35S  cG MR$+0.19 {I7} for J=5/2, -0.11 {I4} for J=7/2 (1970Bu18);              
  35S 2cG -0.11 {I4} for J|p=7/2- (1972Fr11);                                    
- 35S 3CG |d(M2/E1)=-0.43 {I3} for J=5/2-, BE1W=6.8E-8, BM2W=0.019 or            
- 35S 4CG |d(E3/M2)=+0.28 {I3}, BM2W=0.084, BE3W=10 (1972Va07).                  
- 35S  CG $BM2W=0.089 {I4}, BE3W=1.6 {I12} (1971Pr11)                            
+ 35S 3cG |d(M2/E1)=-0.43 {i3} for J=5/2-, B(E1)(W.u.)=6.8|*10{+-8},             
+ 35S 4cG B(M2)(W.u.)=0.019 or |d(E3/M2)=+0.28 {i3}, B(M2)(W.u.)=0.084,          
+ 35S xcG B(E3)(W.u.)=10 (1972Va07).                                             
+ 35S  cG $B(M2)(W.u.)=0.089 {i4}, B(E3)(W.u.)=1.6 {i12} (1971Pr11)              
  35S  cG $A{-2}=+0.35 {I4}, A{-4}=-0.39 {I4} (1972Fr11)                         
  35S   L 2348.2     43/2-              0.71 PS   15                             
  35S  cL E$weighted average from 1970Bu18, 1972Fr11 and 1975VaYG                
@@ -3654,7 +3655,8 @@
  35S   G 2350        73      1 E1+M2     -0.27   12                             
  35S  cG M,MR$from |g(|q) in 1972Va07                                           
  35S  cG $A{-2}=+0.33 {I2}, A{-4}=-0.05 {I2} (1972Fr11)                         
- 35S  CG $BE1W=4E-5 (1972Fr11);BE1W=2.4E-5, BM2W=3.9 (1972Va07)                 
+ 35S  cG $B(E1)(W.u.)=4|*10{+-5} (1972Fr11); B(E1)(W.u.)=2.4|*10{+-5},          
+ 35S xcG B(M2)(W.u.)=3.9 (1972Va07)                                             
  35S   L 2718.4     4(3/2,5/2,7/2)     69 FS     24                             
  35S  cL T$from 1972Fr11                                                        
  35S   G 370.5       5       LT                                                 
@@ -3662,8 +3664,8 @@
  35S   G 1145.7      5       LT                                                 
  35S   G 2718        100                                                        
  35S  cG $A{-2}=+0.47 {I6}, A{-4}=-0.08 {I7} (1972Fr11)                         
- 35S  CG MR$ |d(M2/E1)>+0.5, BM2W>45 or |d(E3/M2)=+0.18 {I18}, BM2W=300 {I120}  
- 35S 2cG (1972Fr11)                                                             
+ 35S  cG MR$|d(M2/E1)>+0.5, B(M2)(W.u.)>45 or |d(E3/M2)=+0.18 {i18},            
+ 35S 2cG B(M2)(W.u.)=300 {i120} (1972Fr11)                                      
  35S   L 2935.5     4(3/2,5/2)                                                  
  35S  cL E$weighted average from 1972Fr11 and 1975VaYG                          
  35S  cL J$from 1972Va07                                                        
@@ -3764,8 +3766,8 @@
  35S 8c  factors.                                                               
  35S  cL E$ From 1977Ab07                                                       
  35S  cL J$ L+1/2 or L-1/2 choice from vector analyzing powers                  
- 35S  CL J(A),S(A)$ L-1/2 FROM ANALYZING POWER MEASUREMENT                      
- 35S  CL J(B),S(B)$ L+1/2 FROM ANALYZING POWER MEASUREMENT                      
+ 35S  cL J(A),S(A)$L-1/2 from analyzing power measurement                       
+ 35S  cL J(B),S(B)$L+1/2 from analyzing power measurement                       
  35S  cL $ Spectroscopic factor C{+2}S: N*C{+2}S=|s(|q){+exp}/|s(|q){+DWBA},    
  35S 2cL where N is the normalization factor, N=1.53 in 1977Ab07.               
  35S  cL S$ For two sets of potentials in 1977Ab07, unless otherwise noted.     
@@ -6364,7 +6366,7 @@
  35CL c  1970Ko33: E=2.317, 2.223 and 2.336 MeV protons produced from the 4 MV  
  35CL2c  electrostatic accelerator of the Physical-Technical Institute of the   
  35CL3c  Ukrainian SSR Academy of Sciences. Target made by implanting {+34}S    
- 35CL4c  onto a tantalum backing. A 12 cm{+3} coaxial Ge(LI) detector. Measured 
+ 35CL4c  onto a tantalum backing. A 12 cm{+3} coaxial Ge(Li) detector. Measured 
  35CL5c  E|g, I|g, |g(|q). Deduced levels, J, branchings.                       
  35CL c  1971Wi13: E=1.020, 1.214, 1.267 and 1.510 protons produced at the      
  35CL2c  Ontario Cancer Institute. Targets of CdS. NaI(Tl) and Ge(Li) detectors 
@@ -6406,7 +6408,7 @@
  35CL4c  |g-X intrinsic Ge detector, FWHM=1.85 and 1.75 keV at 1.33 MeV.        
  35CL5c  Measured |s(E{-p}), E|g, I|g, |g(|q). Deduced levels, J|p, branchings, 
  35CL6c  mixing ratios.                                                         
- 35CL c  1988Co03: E=1.211 MeV proton produced from the Geel 7-MV CN-type Van   
+ 35CL c  1988Co03: E=1.211 MeV proton produced from the Geel 7-MV |eN-type Van  
  35CL2c  de Graaff. Targets of {+34}S. Ge(Li) detector. Measured |g|g-coin.     
  35CL3c  Deduced weighting function.                                            
  35CL c  1996Vo20: E=1.891, 1.900 and 2.070 MeV protons produced an             
@@ -6426,7 +6428,7 @@
  35CL3c  detector. Measured E|g, I|g. Deduced levels, transition strengths.     
  35CL c  2001Vo24: E=1.183-2.820 MeV protons produced from the 4-MeV            
  35CL2c  electrostatic Van de Graaff accelerator (NSC KhPEI). Enriched {+34}S   
- 35CL3c  target (100%). A 63 cm{+3} Ge(LI) detector and a 15-cm-diam by         
+ 35CL3c  target (100%). A 63 cm{+3} Ge(Li) detector and a 15-cm-diam by         
  35CL4c  10-cm-long NaI(Tl) detector. Measured |s(E{-p}), E|g, I|g. Deduced     
  35CL5c  levels, resonance strengths.                                           
  35CL c  2002Vo17: E=2.187 MeV proton produced from the the ESU-4 accelerator   
@@ -6461,7 +6463,7 @@
  35CL2cL delayed coincidence method.                                            
  35CL cL T$ Uncertainties in 1973Fa07 include 25% uncertainty from slowing-down 
  35CL2cL theory                                                                 
- 35CL cL S$LABEL=E{-p}                                                          
+ 35CL CL S$LABEL=E{-p}                                                          
  35CL cL $ Resonance strength |w|g=(2J+1)|G{-|g}|G{-p}/|G                       
  35CL cL $ All |w|g from 1976Me12 normalized to the value 21 eV {I3} at E{-p}=  
  35CL2cL 1212 keV from 1966En04                                                 
@@ -6477,22 +6479,22 @@
  35CL cL T$weighted average of 55 fs {I28} (1971Wi13), 121 fs {I14} (1972Hu11), 
  35CL2cL 104 fs {I29} (1973Fa07), 100 fs {I21} (1976Me12)                       
  35CL  G 1219.4      100                                                        
- 35CL CG $BM1W=0.12 {I2}, BE2W=295 {I40} (1973Fa07)                             
- 35CL CG $BM1W=0.101 {I11}, BE2W=2.3 {I3} (1972Hu11)                            
+ 35CL cG $B(M1)(W.u.)=0.12 {i2}, B(E2)(W.u.)=295 {i40} (1973Fa07)               
+ 35CL cG $B(M1)(W.u.)=0.101 {i11}, B(E2)(W.u.)=2.3 {i3} (1972Hu11)              
  35CL cG $A{-2}=-0.03 {I3}, A{-4}=-0.002 {I50} (1971Wi13)                       
  35CL cG $A{-2}=-0.01 {I2}, A{-4}=+0.005 {I24} (1967Ta08)                       
  35CL  L 1763.14   145/2+              0.35 PS   6                              
  35CL cL T$weighted average of 0.35 ps {I7} (1972Hu11), 0.28 ps {I12}           
  35CL2cL (1973Fa07), 0.37 ps {I6} (1976Me12)                                    
  35CL  G 543.7       0.2     LT                                                 
- 35CL CG $BE2W |<10 (1972Hu11)                                                  
+ 35CL cG $B(E2)(W.u.)|<10 (1972Hu11)                                            
  35CL  G 1763.1       100      M1+E2     0.42    17                             
  35CL cG M,MR$from 1967Ko20 and 1967Ko23                                        
  35CL cG $+2.8<|d<+4.0 (1971Wi13)                                               
  35CL cG $|G{-|g}(M1)=0.0012 eV, |G{-g}(E2)=0.00013 eV (1967Ko23)               
- 35CL CG $BM1W=1.5E-3 {I5}, BE2W=16 {I6} (1973Fa07)                             
- 35CL CG $BM1W=0.0012 {I3}, BE2W=13 {I2} (1972Hu11)                             
- 35CL CG $BM1W=0.0105, BE2W=1.5 (1967Ko20,1967Ko23)                             
+ 35CL cG $B(M1)(W.u.)=1.5|*10{+-3} {i5}, B(E2)(W.u.)=16 {i6} (1973Fa07)         
+ 35CL cG $B(M1)(W.u.)=0.0012 {i3}, B(E2)(W.u.)=13 {i2} (1972Hu11)               
+ 35CL cG $B(M1)(W.u.)=0.0105, B(E2)(W.u.)=1.5 (1967Ko20,1967Ko23)               
  35CL cG $A{-2}=-0.24 {I6}, A{-4}=-0.08 {I7} (1971Wi13)                         
  35CL cG $A{-2}=+0.25 {I3}, A{-4}=-0.49 {I8} (1970Ko33)                         
  35CL cG $A{-2}=+0.25 {I3}, A{-4}=-0.49 {I8} (1967Ko20,1967Ko23)                
@@ -6500,44 +6502,44 @@
  35CL cL J$3/2+,from 1967Ko20 and 1967Ko23, (5/2,7/2) from 1971Wi13             
  35CL cL T$weighted average of 177 fs {I45} (D), 139 fs {I21} (O)               
  35CL  G 882.5       9       1                                                  
- 35CL CG $BM1W=0.014 {I4}, BE2W=2.9 {I15} (1972Hu11)                            
+ 35CL cG $B(M1)(W.u.)=0.014 {i4}, B(E2)(W.u.)=2.9 {i15} (1972Hu11)              
  35CL  G 1426.2      2       LT                                                 
  35CL  G 2645.6      91      1                                                  
  35CL cG $|G{-|g}(M1)=0.012 eV, |G{-g}(E2)=0.0044 eV (1967Ko20)                 
- 35CL CG $BE2W=3.4 {I7} (1972Hu11)                                              
- 35CL CG $BM1W=0.031, BE2W=6.2 (1967Ko20,1967Ko23)                              
+ 35CL cG $B(E2)(W.u.)=3.4 {i7} (1972Hu11)                                       
+ 35CL cG $B(M1)(W.u.)=0.031, B(E2)(W.u.)=6.2 (1967Ko20,1967Ko23)                
  35CL cG $A{-2}=+0.124 {I17}, A{-4}=-0.230 {I24} (1967Ko20,1967Ko23)            
  35CL  L 2693.90   15 3/2+             14 FS     2                          X   
  35CL cL J$(3/2,5/2) from 1971Wi13                                              
  35CL cL T$weighted average of 15 fs {I2} (1972Hu11), 13 fs {I4} (1973Fa07),    
  35CL2cL 14 fs {I3} (1976Me12)                                                  
  35CL  G 933       7 12.9    10                                             Y   
- 35CL CG $BM1W=0.23 {I9}, BE2W=8 {I6} (1973Fa07)                                
- 35CL CG $BM1W=0.24 {I4}, BE2W=9 {I6} (1972Hu11)                                
+ 35CL cG $B(M1)(W.u.)=0.23 {i9}, B(E2)(W.u.)=8 {i6} (1973Fa07)                  
+ 35CL cG $B(M1)(W.u.)=0.24 {i4}, B(E2)(W.u.)=9 {i6} (1972Hu11)                  
  35CL cG $A{-2}=-0.05 {I38} (1971Wi13)                                          
  35CL  G 1475      7 7.6     10                                             Y   
  35CL cG RI$66 {I14} from 1963Ha32                                              
- 35CL CG $BM1W=0.020 {I8}, BE2W=14 {I7} (1972Hu11)                              
- 35CL CG $BM1W=0.018 {I9}, BE2W=13 {I9} (1973Fa07)                              
+ 35CL cG $B(M1)(W.u.)=0.020 {i8}, B(E2)(W.u.)=14 {i7} (1972Hu11)                
+ 35CL cG $B(M1)(W.u.)=0.018 {i9}, B(E2)(W.u.)=13 {i9} (1973Fa07)                
  35CL  G 2693.8      79.8    20                                                 
  35CL cG RI$34 {I9} from 1963Ha32                                               
  35CL cG $+0.1<|d<+0.26 or -35<|d<-7 for J=3/2, |d<-5 for J=5/2 (1971Wi13)      
- 35CL CG $BM1W=0.070 {I15}, BE2W=1.1 {I8} (1973Fa07)                            
- 35CL CG $BM1W=0.061 {I6}, BE2W=2.1 {I5} (1972Hu11)                             
+ 35CL cG $B(M1)(W.u.)=0.070 {i15}, B(E2)(W.u.)=1.1 {i8} (1973Fa07)              
+ 35CL cG $B(M1)(W.u.)=0.061 {i6}, B(E2)(W.u.)=2.1 {i5} (1972Hu11)               
  35CL cG $A{-2}=+0.20 {I10}, A{-4}=-0.16 {I11} (1971Wi13)                       
  35CL  L 3002.76   155/2+              13 FS     2                              
  35CL cL T$weighted average of 55 fs {I28} (1971Wi13), 15 fs {I2} (1972Hu11),   
  35CL2cL 10 fs {I3} (1973Fa07), 11 fs {I3} (1976Me12)                           
  35CL  G 1239.6      1       LE                                                 
- 35CL CG $BM1W |<0.008, BE2W |<19 (1972Hu11)                                    
+ 35CL cG $B(M1)(W.u.)|<0.008, B(E2)(W.u.)|<19 (1972Hu11)                        
  35CL  G 1783.3      3       LT                                                 
- 35CL CG $BE2W |<15 (1972Hu11)                                                  
+ 35CL cG $B(E2)(W.u.)|<15 (1972Hu11)                                            
  35CL  G 3006      7 100       M1+E2     0.22    1                          Y   
  35CL cG M,MR$from 1967Ko20 and 1967Ko23                                        
  35CL cG $|G{-|g}(M1)=0.0138 eV, |G{-g}(E2)=0.0007 eV (1967Ko20)                
- 35CL CG $BM1W=0.083 {I11}, BE2W=0.3 {I2} (1973Fa07)                            
- 35CL CG $BM1W=0.054 {I8}, BE2W=0.11 {I6} (1972Hu11)                            
- 35CL CG $BM1W=0.024, BE2W=0.036 (1967Ko20,1967Ko23)                            
+ 35CL cG $B(M1)(W.u.)=0.083 {i11}, B(E2)(W.u.)=0.3 {i2} (1973Fa07)              
+ 35CL cG $B(M1)(W.u.)=0.054 {i8}, B(E2)(W.u.)=0.11 {i6} (1972Hu11)              
+ 35CL cG $B(M1)(W.u.)=0.024, B(E2)(W.u.)=0.036 (1967Ko20,1967Ko23)              
  35CL cG $A{-2}=+0.45 {I18}, A{-4}=+0.05 {I19} (1971Wi13)                       
  35CL cG $A{-2}=-0.025 {I11}, A{-4}=-0.084 {I16} (1970Ko33)                     
  35CL cG $A{-2}=-0.025 {I11}, A{-4}=-0.084 {I16} (1967Ko20,1967Ko23)            
@@ -6546,19 +6548,20 @@
  35CL cL T$from 1971Ba23 (delayed coincidence), 97 ps {I28} from 1968Az02 (DSAM)
  35CL  G 160.3       1.7     2                                                  
  35CL cG RI$from 1971Pr11                                                       
- 35CL CG $BE1W=1.5E-4 {I3} (1971Pr11)                                           
- 35CL CG $BE1W |<6.3E-5, BM2W |<1.1E4 (1972Hu11)                                
+ 35CL cG $B(E1)(W.u.)=1.5|*10{+-4} {i3} (1971Pr11)                              
+ 35CL cG $B(E1)(W.u.)|<6.3|*10{+-5}, B(M2)(W.u.)|<1.1E4 (1972Hu11)              
  35CL  G 469.1       2       LT                                                 
  35CL cG RI$from 1963Ha32                                                       
  35CL  G 517.6     3 9       1                                                  
  35CL cG E$from 1971Wi13                                                        
- 35CL CG $BE1W=9E-6 {I2} (1971Pr11)                                             
- 35CL CG $BE1W=1.2E-5 {I3}, BM2W |<6.2 (1972Hu11)                               
+ 35CL cG $B(E1)(W.u.)=9|*10{+-6} {i2} (1971Pr11)                                
+ 35CL cG $B(E1)(W.u.)=1.2|*10{+-5} {i3}, B(M2)(W.u.)|<6.2 (1972Hu11)            
  35CL cG $A{-2}=+0.31 {I8}, A{-4}=-0.06 {I8} (1971Wi13)                         
  35CL  G 1399.9      0.30    4 E1+M2     +0.44   12                             
  35CL cG M,MR$from 1971Pr11                                                     
- 35CL CG $BE1W |<1.1E-8, BM2W |<0.026 (1972Hu11)                                
- 35CL CG $BE1W=1.4E-3 {I3}, BM2W=6.3E-3 {I37} (1971Pr11)                        
+ 35CL cG $B(E1)(W.u.)|<1.1|*10{+-8}, B(M2)(W.u.)|<0.026 (1972Hu11)              
+ 35CL cG $B(E1)(W.u.)=1.4|*10{+-3} {i3}, B(M2)(W.u.)=6.3|*10{+-3} {i37}         
+ 35CLxcG (1971Pr11)                                                             
  35CL  G 1943.6      0.2     LT                                                 
  35CL  G 3163      7 89      1 M2+E3     +0.26   4                          Y   
  35CL cG MR$weighted average from 1971Pr11,1967Ta08 and 1966Az01, +0.16 {I1}    
@@ -6567,13 +6570,13 @@
  35CL cG $pol=-0.75 {I20} (1967Wa22)                                            
  35CL cG $pol=1.27 {I10} (1966Wa09)                                             
  35CL cG $ 0.00<pol<0.384 (1966Az01)                                            
- 35CL CG $BM2W=0.19 {I2}, BE3W=2.4 {I5} (1972Hu11)                              
- 35CL CG $BE1W<2E-8 (1971Wi13)                                                  
- 35CL CG $BM2W=0.16, BE3W=2.3 (1971Wi13)                                        
- 35CL CG $BM2W=0.19 {I3}, BE3W=2.9 {I5} (1971Pr11)                              
- 35CL CG $BM2W=0.085 {I30}, BE3W=1.3 {I6} (1968Az02)                            
- 35CL CG $BM2W=0.075, BE3W=2.7 (1967Ta08)                                       
- 35CL CG $BE2W=0.076, BM3W=2.8 (1966Az01)                                       
+ 35CL cG $B(M2)(W.u.)=0.19 {i2}, B(E3)(W.u.)=2.4 {i5} (1972Hu11)                
+ 35CL cG $B(E1)(W.u.)<2|*10{+-8} (1971Wi13)                                     
+ 35CL cG $B(M2)(W.u.)=0.16, B(E3)(W.u.)=2.3 (1971Wi13)                          
+ 35CL cG $B(M2)(W.u.)=0.19 {i3}, B(E3)(W.u.)=2.9 {i5} (1971Pr11)                
+ 35CL cG $B(M2)(W.u.)=0.085 {i30}, B(E3)(W.u.)=1.3 {i6} (1968Az02)              
+ 35CL cG $B(M2)(W.u.)=0.075, B(E3)(W.u.)=2.7 (1967Ta08)                         
+ 35CL cG $B(E2)(W.u.)=0.076, B(M3)(W.u.)=2.8 (1966Az01)                         
  35CL cG $A{-2}=+0.40 {I8}, A{-4}=-0.23 {I8} (1971Wi13)                         
  35CL cG $A{-2}=+0.25 {I3}, A{-4}=+0.02 {I5} (1967Ta08)                         
  35CL cG $A{-2}=+0.55 {I3}, A{-4}=-0.008 {I38} (1966Az01)                       
@@ -6581,37 +6584,37 @@
  35CL cL T$from 1976Me12                                                        
  35CL  G 1272.8      3       LT                                                 
  35CL  G 2155.3      18      1                                                  
- 35CL CG $BM1W<0.003, BE2W<550 (1976Sp09)                                       
- 35CL CG $BM1W |<0.08, BE2W |<63 (1972Hu11)                                     
+ 35CL cG $B(M1)(W.u.)<0.003, B(E2)(W.u.)<550 (1976Sp09)                         
+ 35CL cG $B(M1)(W.u.)|<0.08, B(E2)(W.u.)|<63 (1972Hu11)                         
  35CL  G 2699.0      0.5     LT                                                 
- 35CL CG $BM1W<1.5E-3, BE2W<0.8 (1976Sp09)                                      
+ 35CL cG $B(M1)(W.u.)<1.5|*10{+-3}, B(E2)(W.u.)<0.8 (1976Sp09)                  
  35CL  G 3918.3      82      1 M1+E2     -0.21   2                              
  35CL cG M,MR$from 1976Sp09                                                     
  35CL cG MR$ or +20 {I8} (1976Sp09)                                             
- 35CL CG $BM1W=0.06 {I2}, BE2W=0.66 {I22} (1976Sp09)                            
- 35CL CG $BM1W |<0.06, BE2W |<15 (1972Hu11)                                     
+ 35CL cG $B(M1)(W.u.)=0.06 {i2}, B(E2)(W.u.)=0.66 {i22} (1976Sp09)              
+ 35CL cG $B(M1)(W.u.)|<0.06, B(E2)(W.u.)|<15 (1972Hu11)                         
  35CL cG $A{-2}=+0.07 {I2}, A{-4}=-0.01 {I3} (1976Sp09)                         
  35CL  L 3942.90   25 9/2+             173 FS    41                         X   
  35CL cL T$weighted average of 270 fs {I76} (1972Hu11), 100 fs {I43} (1973Fa07),
  35CL2cL 201 fs {I35} (1976Me12)                                                
  35CL  G 1297.2      8       2                                                  
- 35CL CG $BM1W=3.3E-3 {I30}, BE2W=6 {I4} (1973Fa07)                             
- 35CL CG $BM1W=0.0014 {I10}, BE2W=2.6 {I19} (1972Hu11)                          
+ 35CL cG $B(M1)(W.u.)=3.3|*10{+-3} {i30}, B(E2)(W.u.)=6 {i4} (1973Fa07)         
+ 35CL cG $B(M1)(W.u.)=0.0014 {i10}, B(E2)(W.u.)=2.6 {i19} (1972Hu11)            
  35CL  G 2179.7      92      2                                                  
- 35CL CG $BE2W=16 {I5} (1973Fa07)                                               
- 35CL CG $BE2W=5.7 {I18} (1972Hu11)                                             
+ 35CL cG $B(E2)(W.u.)=16 {i5} (1973Fa07)                                        
+ 35CL cG $B(E2)(W.u.)=5.7 {i18} (1972Hu11)                                      
  35CL  G 2723.4      6       LT                                                 
  35CL  G 3942.7      10      LT                                                 
  35CL  L 3967.31   25                  10 FS     3                              
  35CL cL T$weighted average of 9 fs {I3} (1972Hu11), 14 fs {I5} (1973Fa07)      
  35CL  G 1273.4      5       3                                                  
  35CL  G 2204.1      1       LE                                                 
- 35CL CG $BE2W |<1.8 (1972Hu11)                                                 
+ 35CL cG $B(E2)(W.u.)|<1.8 (1972Hu11)                                           
  35CL  G 2747.8      74      5                                                  
- 35CL CG $BM1W=0.084 {I28} (1972Hu11)                                           
- 35CL CG $BM1W=0.06 {I2} (1973Fa07)                                             
+ 35CL cG $B(M1)(W.u.)=0.084 {i28} (1972Hu11)                                    
+ 35CL cG $B(M1)(W.u.)=0.06 {i2} (1973Fa07)                                      
  35CL  G 3967.1      21      3                                                  
- 35CL CG $BM1W |<0.0078, BE2W |<1.9 (1972Hu11)                                  
+ 35CL cG $B(M1)(W.u.)|<0.0078, B(E2)(W.u.)|<1.9 (1972Hu11)                      
  35CL  L 3979.0     3                  14 FS     3                              
  35CL  G 1285.1      2.0     5                                                  
  35CL  G 1333.3      2       LT                                                 
@@ -6626,21 +6629,21 @@
  35CL  G 1365.3      1.2     4                                                  
  35CL  G 1413.5      1       LT                                                 
  35CL  G 2296      7 3.8     15                                             Y   
- 35CL CG $BE1W |<1E-4, BM2W |<90 (1972Hu11)                                     
+ 35CL cG $B(E1)(W.u.)|<1|*10{+-4}, B(M2)(W.u.)|<90 (1972Hu11)                   
  35CL  G 2838      7 96      2                                              Y   
  35CL cG RI$45 {I5} from 1971Wi13                                               
- 35CL CG $BE1W |<1.8E-3, BM2W |<1000 (1972Hu11)                                 
+ 35CL cG $B(E1)(W.u.)|<1.8|*10{+-3}, B(M2)(W.u.)|<1000 (1972Hu11)               
  35CL  G 4058      7 2       LT                                             Y   
  35CL cG RI$20 {I2} from 1971Wi13                                               
  35CL  L 4113.70   24 7/2+                                                      
  35CL  G 2350.5      47      3 M1+E2     -0.16   2                              
  35CL cG M,MR$from 1976Sp09                                                     
- 35CL CG $BM1W=0.016 {I4}, BE2W=0.28 {I10} (1976Sp09)                           
+ 35CL cG $B(M1)(W.u.)=0.016 {i4}, B(E2)(W.u.)=0.28 {i10} (1976Sp09)             
  35CL cG $A{-2}=+0.56 {I3}, A{-4}=+0.05 {I4} (1976Sp09)                         
  35CL  G 2894.2      10      LT                                                 
  35CL  G 4113.4      52      3 E2(+M3)   0.0     1                              
  35CL cG M,MR$from 1976Sp09                                                     
- 35CL CG $BE2W=0.8 {I2} (1976Sp09)                                              
+ 35CL cG $B(E2)(W.u.)=0.8 {i2} (1976Sp09)                                       
  35CL cG $A{-2}=+0.46 {I25}, A{-4}=-0.23 {I25} (1976Sp09)                       
  35CL  L 4173.45   19 5/2-             34 FS     6                              
  35CL2 L ISPIN=1/2                                                              
@@ -6653,43 +6656,43 @@
  35CL  G 2410.2      16      5                                                  
  35CL  G 2953.9      3       LE                                                 
  35CL cG RI$32 {I3} from 1971Wi13                                               
- 35CL CG $BE2W |<0.3 (1972Hu11)                                                 
+ 35CL cG $B(E2)(W.u.)|<0.3 (1972Hu11)                                           
  35CL  G 4173.2      58      10                                                 
- 35CL CG $BM1W |<0.0045, BE2W |<1 (1972Hu11)                                    
+ 35CL cG $B(M1)(W.u.)|<0.0045, B(E2)(W.u.)|<1 (1972Hu11)                        
  35CL cG $A{-2}=-0.01 {I3}, A{-4}=-0.006 {I40} (1967Ta08)                       
  35CL  L 4177.90   16 3/2-             24 FS     3                              
  35CL cL T$weighted average of 22 fs {I3} (1972Hu11), 29 fs {I8} (1973Fa07),    
  35CL2cL 33 fs {I7} (1976Me12)                                                  
  35CL  G 1175.1      0.5     LT                                                 
  35CL  G 1484.0      8       2                                                  
- 35CL CG $BE1W |<6.1E-4, BM2W |<1300 (1972Hu11)                                 
+ 35CL cG $B(E1)(W.u.)|<6.1|*10{+-4}, B(M2)(W.u.)|<1300 (1972Hu11)               
  35CL  G 1532.2      0.5     LT                                                 
  35CL  G 2414.7      1       LT                                                 
- 35CL CG $BE1W |<2E-5, BM2W |<15 (1972Hu11)                                     
+ 35CL cG $B(E1)(W.u.)|<2|*10{+-5}, B(M2)(W.u.)|<15 (1972Hu11)                   
  35CL  G 2958.4      31      5 E1+M2     +0.11   4                              
  35CL cG MR${I4} from 1967Wa22                                                  
- 35CL CG $BE1W=3.4E-4 {I8}, BM2W=2.1 {I16} (1972Hu11)                           
+ 35CL cG $B(E1)(W.u.)=3.4|*10{+-4} {i8}, B(M2)(W.u.)=2.1 {i16} (1972Hu11)       
  35CL  G 4177.6      61      5 E1+M2     +0.06   3                              
  35CL cG M,MR$from 1967Wa22                                                     
  35CL cG $pol=+0.12 {I31} (1967Wa22)                                            
- 35CL CG $BE1W=2.4E-4 {I5}, BM2W |<0.5 (1972Hu11)                               
+ 35CL cG $B(E1)(W.u.)=2.4|*10{+-4} {i5}, B(M2)(W.u.)|<0.5 (1972Hu11)            
  35CL  L 4347.8     3 9/2-             229 FS    42                             
  35CL cL J$from Adopted Levels                                                  
  35CL cL T$from 1976Me12                                                        
  35CL  G 1184.7      69      2                                                  
- 35CL CG $BM1W |<0.02, BE2W |<51 (1972Hu11)                                     
+ 35CL cG $B(M1)(W.u.)|<0.02, B(E2)(W.u.)|<51 (1972Hu11)                         
  35CL  G 1345.0      4       LT                                                 
  35CL  G 1653.9      4       LT                                                 
  35CL  G 1702.1      31      2 E1+M2     -0.018  12                             
  35CL cG M,MR$from 1976Sp09                                                     
  35CL cG $A{-2}=-0.34 {I3}, A{-4}=-0.00 {I4} (1976Sp09)                         
- 35CL CG $BE1W=2.0E-5 {I8}, BM2W<0.02 (1976Sp09)                                
- 35CL CG $BE1W |<1E-4, BM2W |<150 (1972Hu11)                                    
+ 35CL cG $B(E1)(W.u.)=2.0|*10{+-5} {i8}, B(M2)(W.u.)<0.02 (1976Sp09)            
+ 35CL cG $B(E1)(W.u.)|<1|*10{+-4}, B(M2)(W.u.)|<150 (1972Hu11)                  
  35CL  G 2584.6      3       LT                                                 
- 35CL CG $BM2W |<1.8, BE3W |<1500 (1972Hu11)                                    
+ 35CL cG $B(M2)(W.u.)|<1.8, B(E3)(W.u.)|<1500 (1972Hu11)                        
  35CL  G 3128.2      5       LT                                                 
  35CL  G 4347.5      5       LE                                                 
- 35CL CG $BE3W |<70 (1972Hu11)                                                  
+ 35CL cG $B(E3)(W.u.)|<70 (1972Hu11)                                            
  35CL  L 4382.0     8                                                          ?
  35CL cL E$from 1971Pr11                                                        
  35CL  G 1218.9      100                                                       ?
@@ -7025,10 +7028,10 @@
  35CL  G 3452.9      8.0     8                                                  
  35CL  G 4232.7      49      5 M1+E2     +0.28   25                             
  35CL cG MR$from 1977Ko35                                                       
- 35CL CG $BM1W=0.014, BE2W=0.23 (1977Ko35)                                      
+ 35CL cG $B(M1)(W.u.)=0.014, B(E2)(W.u.)=0.23 (1977Ko35)                        
  35CL  G 4392.9      14      2 E1(+M2)   +0.011  18                             
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BE1W=9E-5 (1977Ko35)                                                  
+ 35CL cG $B(E1)(W.u.)=9|*10{+-5} (1977Ko35)                                     
  35CL  G 4701.8      5       LT                                             A   
  35CL  G 4750.0       10     1                                                  
  35CL  G 5632.4      7       LT                                             A   
@@ -7079,11 +7082,11 @@
  35CL  G 3575.6      2       1                                                  
  35CL  G 4355.4      68      7 D(+Q)     +0.1    2                              
  35CL cG MR$from 1977Ko35                                                       
- 35CL CG $BM1W=0.01 (1977Ko35)                                                  
+ 35CL cG $B(M1)(W.u.)=0.01 (1977Ko35)                                           
  35CL  G 4872.7      3.0     15                                                 
  35CL  G 5755.1      20      2 E1+M2     +0.098  22                             
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BE1W=3.14E-5, BM2W=0.05 (1977Ko35)                                    
+ 35CL cG $B(E1)(W.u.)=3.14|*10{+-5}, B(M2)(W.u.)=0.05 (1977Ko35)                
  35CL  L 7548.2     37/2-              0.7 FS    LT             1212.5    4     
  35CL2 L ISPIN=3/2                                                              
  35CL cL J$3/2 from 1976Me12                                                    
@@ -7104,14 +7107,14 @@
  35CL  G 1893.6      1       LT                                                 
  35CL cG E,RI$from 2002Vo17                                                     
  35CL  G 1903.1      0.55    6                                              D   
- 35CL CG $BM1W=0.15 {I4} (1971Pr11)                                             
+ 35CL cG $B(M1)(W.u.)=0.15 {i4} (1971Pr11)                                      
  35CL  G 1962.1      0.2     LT                                                 
  35CL  G 2332.3      2.0     LT                                             A   
  35CL  G 2538.0      3       LT                                             A   
  35CL  G 2779.3      1.4     1                                              D   
- 35CL CG $BM1W=0.12 {I3} (1971Pr11)                                             
+ 35CL cG $B(M1)(W.u.)=0.12 {i3} (1971Pr11)                                      
  35CL  G 3166.0      0.37    13                                             D   
- 35CL CG $BM1W=0.021 {I9} (1971Pr11)                                            
+ 35CL cG $B(M1)(W.u.)=0.021 {i9} (1971Pr11)                                     
  35CL  G 3370.1      1       LT                                             A   
  35CL  G 3488.8      5       LT                                             A   
  35CL  G 4384.9      94      1  M1+E2    -0.07   2                          D   
@@ -7122,29 +7125,29 @@
  35CL cG $pol=0.76 {I6} (1966Wa09)                                              
  35CL cG $pol=+0.93 {I10} (1967Wa22)                                            
  35CL cG $ 0.021<pol<0.813 (1966Az01)                                           
- 35CL CG $BM1W=1.6, BE2W=1.4 {I5} (1967Wa22)                                    
- 35CL CG $BM1W=2.2 {I6}, BE2W=2.0 {I12} (1971Pr11)                              
- 35CL CG $BM1W=0.88 {I11} (1974Al04)                                            
- 35CL CG $BM1W=1.1 {I7} (1975Ke11)                                              
- 35CL CG $BM1W=1.4 (1977Ko35)                                                   
+ 35CL cG $B(M1)(W.u.)=1.6, B(E2)(W.u.)=1.4 {i5} (1967Wa22)                      
+ 35CL cG $B(M1)(W.u.)=2.2 {i6}, B(E2)(W.u.)=2.0 {i12} (1971Pr11)                
+ 35CL cG $B(M1)(W.u.)=0.88 {i11} (1974Al04)                                     
+ 35CL cG $B(M1)(W.u.)=1.1 {i7} (1975Ke11)                                       
+ 35CL cG $B(M1)(W.u.)=1.4 (1977Ko35)                                            
  35CL cG $A{-2}=+0.42 {I3}, A{-4}=0.00 {I3} (2001Vo24)                          
  35CL cG $A{-2}=+0.42 {I3}, A{-4}=0.00 {I3} (2002Vo17)                          
  35CL cG $A{-2}=+0.42 {I3}, A{-4}=-0.001 {I27} (1966Az01)                       
  35CL cG $A{-2}=+0.42 {I3}, A{-4}=+0.00 {I3} (1967Ta08)                         
  35CL  G 4545.1      2.0     1 E1(+M2)   +0.6    4                          D   
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BE1W=1.2E-3 {I3} (1971Pr11)                                           
- 35CL CG $BE1W=7E-4 (1977Ko35)                                                  
+ 35CL cG $B(E1)(W.u.)=1.2|*10{+-3} {i3} (1971Pr11)                              
+ 35CL cG $B(E1)(W.u.)=7|*10{+-4} (1977Ko35)                                     
  35CL  G 4853.9      1       LT                                             A   
  35CL  G 4902.2      0.68    7                                              D   
- 35CL CG $BE1W=3.2E-4 {I8} (1971Pr11)                                           
+ 35CL cG $B(E1)(W.u.)=3.2|*10{+-4} {i8} (1971Pr11)                              
  35CL  G 5784.5      0.33    4                                              D   
- 35CL CG $BE1W=0.9E-4 {I2} (1971Pr11)                                           
+ 35CL cG $B(E1)(W.u.)=0.9|*10{+-4} {i2} (1971Pr11)                              
  35CL  G 6328.2      0.5     LT                                             A   
  35CL  G 7547.3      0.27    3 M2(+E3)   +0.1    2                          D   
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BM2W=1.4 (1977Ko35)                                                   
- 35CL CG $BM2W=3.0 {I8} (1971Pr11)                                              
+ 35CL cG $B(M2)(W.u.)=1.4 (1977Ko35)                                            
+ 35CL cG $B(M2)(W.u.)=3.0 {i8} (1971Pr11)                                       
  35CL  L 7561.1     4(1/2,3/2)                                  1225.7    6     
  35CL cL $|w|g=1.5 eV {I5} (1972Hu10)                                           
  35CL cL $|w|g=1.1 eV (1973Fa07)                                                
@@ -7163,7 +7166,7 @@
  35CL cG $A{-2}=+0.01 {I2}, A{-4}=-0.03 {I3} (1976Me12)                         
  35CL  L 7600.8     35/2+              14 FS     LT             1266.5    8     
  35CL cL J$3/2 from 1977Ko34                                                    
- 35CL CL $|w|g=3.4 eV, |G{-|g} AP 0.57 eV (1971Wi13)                            
+ 35CL cL $|w|g=3.4 eV, |G{-|g}|?0.57 eV (1971Wi13)                              
  35CL cL $|w|g=3.2 eV {I10} (1972Hu10)                                          
  35CL cL $|w|g=2.9 eV (1973Fa07)                                                
  35CL cL $|w|g=2.8 eV {I9} (1976Me12)                                           
@@ -7184,7 +7187,8 @@
  35CL  G 4597.7      9       1 D+Q       +0.58   22                             
  35CL cG MR$weighted average of 0.50 {I22} from 1971Wi13 and +0.85 {I42}        
  35CL2cG from 1977Ko34                                                          
- 35CL CG $BM1W=2.8 {I5}, BE1W=7.8 {I14}, BM2W=44 {I30}, BE2W=1.2 {I8} (1971Wi13)
+ 35CL cG $B(M1)(W.u.)=2.8 {i5}, B(E1)(W.u.)=7.8 {i14}, B(M2)(W.u.)=44 {i30},    
+ 35CLxcG B(E2)(W.u.)=1.2 {i8} (1971Wi13)                                        
  35CL cG $A{-2}=+0.75 {I7}, A{-4}=-0.06 {I7} (1971Wi13)                         
  35CL cG $A{-2}=+0.53 {I21}, A{-4}=-0.04 {I25} (1976Me12)                       
  35CL cG $A{-2}=+0.42 {I3}, A{-4}=-0.10 {I3} (1977Ko34)                         
@@ -7200,8 +7204,8 @@
  35CL cG RI$from 1971Wi13, 2 {I1} from 1972Hu10                                 
  35CL cG M,MR$from 1971Wi13                                                     
  35CL cG $A{-2}=+0.10 {I7}, A{-4}=-0.10 {I8} (1971Wi13)                         
- 35CL CG $BM1W=3.0E-2 {I1}, BE1W=8.9 {I4}, BM2W=14 {I6}, BE2W=0.38 {I15}        
- 35CL2cG (1971Wi13)                                                             
+ 35CL cG $B(M1)(W.u.)=3.0|*10{+-2} {i1}, B(E1)(W.u.)=8.9 {i4}, B(M2)(W.u.)=14   
+ 35CL2cG {i6}, B(E2)(W.u.)=0.38 {i15} (1971Wi13)                                
  35CL cG MR$ +0.2 {I22} (1977Ko34)                                              
  35CL cG $-0.42<|d<-0.23 (1971Wi13)                                             
  35CL cG $A{-2}=+0.12 {I2}, A{-4}=-0.10 {I3} (1976Me12)                         
@@ -7212,8 +7216,8 @@
  35CL cG MR$weighted average from 1971Wi13 and 1976Me12. Others: +1.8 {I5}      
  35CL2cG (1977Ko34); -0.20<|d<-0.14 (1971Wi13)                                  
  35CL cG $A{-2}=-0.73 {I7}, A{-4}=+0.04 {I6} (1971Wi13)                         
- 35CL CG $BM1W=1.85E-2 {I3}, BE1W=5.5E-4 {I1}, BM2W=1.3 {I4}, BE2W=4E-2 {I1}    
- 35CL2cG (1971Wi13)                                                             
+ 35CL cG $B(M1)(W.u.)=1.85|*10{+-2} {i3}, B(E1)(W.u.)=5.5|*10{+-4} {i1},        
+ 35CL2cG B(M2)(W.u.)=1.3 {i4}, B(E2)(W.u.)=4|*10{+-2} {i1} (1971Wi13)           
  35CL cG $A{-2}=-0.62 {I5}, A{-4}=-0.06 {I5} (1976Me12)                         
  35CL cG $A{-2}=-0.56 {I3}, A{-4}=-0.05 {I2} (1977Ko34)                         
  35CL  L 7618.7     45/2                                        1284.9          
@@ -7337,13 +7341,13 @@
  35CL  G 2975.9      1.0     5                                                  
  35CL  G 3630.9      5       3                                                  
  35CL  G 3801.7      12.0    12 E1(+M2)  -0.16   17                             
- 35CL CG $BE1W=5E-4 (1977Ko35)                                                  
+ 35CL cG $B(E1)(W.u.)=5|*10{+-4} (1977Ko35)                                     
  35CL  G 4581.4      18      2 M1+E2     +0.18   8                              
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BM1W=0.014, BM2W=0.081 (1977Ko35)                                     
+ 35CL cG $B(M1)(W.u.)=0.014, B(M2)(W.u.)=0.081 (1977Ko35)                       
  35CL  G 5098.7      43      4 E1(+M2)   +0.1    30                             
  35CL cG M,MR$from 1977Ko35                                                     
- 35CL CG $BE1W=7E-4 (1977Ko35)                                                  
+ 35CL cG $B(E1)(W.u.)=7|*10{+-4} (1977Ko35)                                     
  35CL  G 5981.1      2       1                                                  
  35CL  G 6524.7      0.6     LT                                                 
  35CL  L 7748                                                   1418            
@@ -7413,7 +7417,7 @@
  35CL2 L ISPIN=3/2                                                              
  35CL cL T$from 1971Wi13                                                        
  35CL cL $|w|g=3.4 eV {I6} (1967Wa22)                                           
- 35CL cL $|w|g AP 7.5 eV, |G{-|g}=1.9 eV (1971Wi13)                             
+ 35CL cL $|w|g |? 7.5 eV, |G{-|g}=1.9 eV (1971Wi13)                             
  35CL cL $|w|g=11 eV (1972Hu10)                                                 
  35CL cL $|w|g=1.3 eV (1973Fa07)                                                
  35CL cL $|w|g=(4.8) eV (1976Me12)                                              
@@ -7428,7 +7432,7 @@
  35CL cG MR$-0.04 {I3} or +0.27 {I5} from 2001Vo24                              
  35CL cG $A{-2}=+0.17 {I1}, A{-4}=-0.01 {I2} (2001Vo24)                         
  35CL cG $pol=+0.66 {I18} (1967Wa22)                                            
- 35CL CG $BM1W=1.0, BE2W=0.7 {I6} (1967Wa22)                                    
+ 35CL cG $B(M1)(W.u.)=1.0, B(E2)(W.u.)=0.7 {i6} (1967Wa22)                      
  35CL  G 3663.3      3.0     15                                                 
  35CL cG $A{-2}=+0.17 {I1}, A{-4}=-0.005 {I13} (1967Ta08)                       
  35CL  G 3777.6      2       1                                                  
@@ -7441,13 +7445,13 @@
  35CL  G 6616.9      27      3 E1+M2     +0.06   3                              
  35CL cG M,MR$from 1967Wa22                                                     
  35CL cG $pol=+0.17 {I45} (1967Wa22)                                            
- 35CL CG $BE1W=5.5E-3, BM2W=1.0 {I5} (1967Wa22)                                 
+ 35CL cG $B(E1)(W.u.)=5.5|*10{+-3}, B(M2)(W.u.)=1.0 {i5} (1967Wa22)             
  35CL cG $A{-2}=-0.46 {I4}, A{-4}=+0.04 {I6} (1967Ta08)                         
  35CL  G 7836.1      27      3 E1+M2     +0.02   3                              
  35CL cG M$from 1967Wa22                                                        
  35CL cG MR$from 1967Wa22. Other: 0.00 {I3} from 2001Vo24                       
  35CL cG $pol=-1.1 {I8} (1967Wa22)                                              
- 35CL CG $BE1W=2.1E-3, BM2W=0.1 {I1} (1967Wa22)                                 
+ 35CL cG $B(E1)(W.u.)=2.1|*10{+-3}, B(M2)(W.u.)=0.1 {i1} (1967Wa22)             
  35CL cG $A{-2}=+0.41 {I3}, A{-4}=+0.012 {I40} (1967Ta08)                       
  35CL cG $A{-2}=+0.40 {I2}, A{-4}=+0.01 {I4} (2001Vo24)                         
  35CL  L 7839.7     5                                           1511.8    9     
@@ -7990,25 +7994,25 @@
  35CL  G 5378.6      25      3 M1+E2     +0.02   3                              
  35CL cG MR$from 2001Vo24. 0.11 {I1} from 1967Ko20,1967Ko23.                    
  35CL cG $|w|g=4 eV, |G{-|g}(M1)=0.0459 eV, |G{-g}(E2)=0.0009 eV (1967Ko20)     
- 35CL CG $BM1W=0.014, BE2W=0.036 (1967Ko20,1967Ko23)                            
+ 35CL cG $B(M1)(W.u.)=0.014, B(E2)(W.u.)=0.036 (1967Ko20,1967Ko23)              
  35CL cG $A{-2}=+0.60 {I7}, A{-4}=-0.02 {I7} (1967Ko20,1967Ko23)                
  35CL cG $A{-2}=+0.51 {I23}, A{-4}=-0.05 {I24} (2001Vo24)                       
  35CL  G 5687.4      1.0     5 M1+E2     -0.72   31                             
  35CL cG MR$from 1967Ko20,1967Ko23                                              
  35CL cG $|w|g=4 eV, |G{-|g}(M1)=0.039 eV, |G{-g}(E2)=0.0211 eV (1967Ko20)      
- 35CL CG $BM1W=0.011, BE2W=0.93 (1967Ko20,1967Ko23)                             
+ 35CL cG $B(M1)(W.u.)=0.011, B(E2)(W.u.)=0.93 (1967Ko20,1967Ko23)               
  35CL cG $A{-2}=+0.22 {I9}, A{-4}=-0.02 {I11} (1967Ko20,1967Ko23)               
  35CL  G 5735.6      5       3                                                  
  35CL  G 6618.0      34      4 M1+E2     +0.06   3                              
  35CL cG MR$from 2001Vo24. 0.12 {I10} from 1967Ko20,1967Ko23                    
  35CL cG $|w|g=4 eV, |G{-|g}(M1)=0.216 eV, |G{-g}(E2)=0.0044 eV (1967Ko23)      
- 35CL CG $BM1W=0.034, BE2W=0.013 (1967Ko20,1967Ko23)                            
+ 35CL cG $B(M1)(W.u.)=0.034, B(E2)(W.u.)=0.013 (1967Ko20,1967Ko23)              
  35CL cG $A{-2}=+0.79 {I15}, A{-4}=-0.08 {I15} (1967Ko20,1967Ko23)              
  35CL cG $A{-2}=+0.02 {I13}, A{-4}=-0.08 {I13} (2001Vo24)                       
  35CL  G 8380.7      3.0     15 M1+E2    1.65                                   
  35CL cG MR$from 1967Ko20,1967Ko23                                              
  35CL cG $|w|g=4 eV, |G{-|g}(M1)=0.0146  eV, |G{-g}(E2)=0.054 eV (1967Ko23)     
- 35CL CG $BM1W=0.0012, BE2W=0.044 (1967Ko20,1967Ko23)                           
+ 35CL cG $B(M1)(W.u.)=0.0012, B(E2)(W.u.)=0.044 (1967Ko20,1967Ko23)             
  35CL cG $A{-2}=-0.83 {I22}, A{-4}=+0.72 {I33} (1967Ko20,1967Ko23)              
  35CL  L 8387.8    5                                            2076.9    5     
  35CL cL $|w|g=0.4 eV {I2} (1976Sp08)                                           
@@ -8574,10 +8578,10 @@
  35CL cL E(A)$ From 1969Gr23                                                    
  35CL cL L$ From the comparison of the DWBA prediction of the angular           
  35CL2cL distribution with the experimental data from 1969Gr23 and 1970Mo01.    
- 35CL CL $Spectroscopic factor C{+2}S: N*C{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
- 35CL2CL where N is the normalization factor g=(2J{-f}+1)/(2J{-i}+1) (1966Ba54).
+ 35CL cL $Spectroscopic factor C{+2}s: n*c{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
+ 35CL2cL where n is the normalization factor g=(2J{-f}+1)/(2J{-i}+1) (1966Ba54).
  35CL3cL N=4.42 (1969Gr23,1970Mo01), 4.43 (1994Ve04)                            
- 35CL cL S$LABEL=C{+2}S                                                         
+ 35CL CL S$LABEL=C{+2}S                                                         
  35CL  L 0                                             2                        
  35CL cL $(d|s/d|w){-max}(mb/sr): 3.2 (1969Gr23), 5.2 (1970Mo01)                
  35CL cL S$0.72 in 1969Gr23, 1.3 in 1970Mo01 and 1.07 in 1994Ve04; for J|p=3/2+ 
@@ -8717,7 +8721,7 @@
  35CL tG $        |g({+35}Cl) from {+12}C({+28}Si,p|a|g)                        
  35CL tG $--------------------------------------------------------------------  
  35CL tG $E|g       I|g        Mult       |d      E{-i}       J|p      E{-f}    
- 35CL+tG \{       }  J|p                                                        
+ 35CL+tG \        J|p                                                           
  35CL tG $--------------------------------------------------------------------  
  35CL tG $1763     100       E2+M1              1763.1   5/2+    0.0      3/2+  
  35CL tG $882      8.7  6                       2645.1   7/2+    1763.1   5/2+  
@@ -8757,7 +8761,7 @@
  35CL tG $        |g({+35}Cl) from {+16}O({+24}Mg,p|a|g)                        
  35CL tG $----------------------------------------------------                  
  35CL tG $E|g          I|g         E{-i}       J|p      E{-f}                   
- 35CL+tG \{      } J|p                                                          
+ 35CL+tG \      J|p                                                             
  35CL tG $----------------------------------------------------                  
  35CL tG $1763.1 2    100       1763.09  5/2+    0.0      3/2+                  
  35CL tG $882.9  1    15.2 6    2645.67  7/2+    1763.09  5/2+                  
@@ -8775,7 +8779,7 @@
  35CL tG $        |g({+35}Cl) from {+24}Mg({+16}O,p|a|g)                        
  35CL tG $--------------------------------------------------------------------  
  35CL tG $E|g        I|g         Mult    |d       E{-i}      J|p      E{-f}     
- 35CL+tG \{       }  J|p                                                        
+ 35CL+tG \        J|p                                                           
  35CL tG $--------------------------------------------------------------------  
  35CL tG $1763.3 2  100   4    D+Q   +2.6 4    1763.29  5/2+    0.0      3/2+   
  35CL tG $882.9  5  11.1  3                    2645.9   7/2+    1763.29  5/2+   
@@ -8831,9 +8835,9 @@
  35CL cL T(Z)$Weighted average of 5.5 ps {I14} (1976Wa11) and 6.1 ps {I11}      
  35CL2cL (1991Ja11)                                                             
  35CL CL BAND(A)$ Band based on f{-7/2} orbital.                                
- 35CL2CL Band from 2007De14                                                     
+ 35CL2cL Band from 2007De14                                                     
  35CL CL BAND(B)$ Band based on 13/2+.                                          
- 35CL2CL Band from 2007De14                                                     
+ 35CL2cL Band from 2007De14                                                     
  35CL PN                                                                     7  
  35CL  L 0            3/2+                                                      
  35CL  L 1219.0    10                                                           
@@ -8850,7 +8854,7 @@
  35CL  G 882.9     1  9      1                                                  
  35CL cG $|D{-IPDCO}=+0.01 {I5}                                                 
  35CL cG $R{-ADO}=0.75 {I3}                                                     
- 35CL CG $A{-2}=+0.31 {I40} (1976Wa11)                                          
+ 35CL cG $A{-2}=+0.31 {i40} (1976Wa11)                                          
  35CL  G 2645.7    3  91     1  Q                                               
  35CL cG $|D{-IPDCO}=+0.08 {I5}                                                 
  35CL cG $R{-ADO}=1.35 {I4}                                                     
@@ -9005,15 +9009,16 @@
  35CL    35S B- DECAY (87.37 D)                                  11NDS    201111
  35CL  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35CL2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
- 35CL c  1983Ra04: Q-=166.74 keV {I26}                                          
- 35CL c  1985Ap01: Q-=167.29 keV {I3}                                           
- 35CL c  1985Oh06: Q-=167.4 keV {I1}                                            
+ 35CL c  1983Ra04: Q(|b{+-})=166.74 keV {I26}                                   
+ 35CL c  1985Ap01: Q(|b{+-})=167.29 keV {I3}                                    
+ 35CL c  1985Oh06: Q(|b{+-})=167.4 keV {I1}                                     
  35CL c  1985Al11: Upper limit for 17 keV neutrino: 0.4%                        
  35CL c  1985Oh06, 1992Hi06, 1993Ab11, 1993Be21: Deduced no 17 keV              
  35CL2c  neutrino emission evidence                                             
  35CL3c  1993Mo01: Deduced evidence against 17 keV neutrino                     
  35CL c  1994Bo33: Deduced spurious 17 keV neutrino signal origin.              
- 35CL c  1995Bo43: Q-=167.60 keV {I5}; upper limit for 17 keV neutrino: 0.18%   
+ 35CL c  1995Bo43: Q(|b{+-})=167.60 keV {I5}; upper limit for 17 keV neutrino:  
+ 35CLxc  0.18%                                                                  
  35CL c  1995Mo17: proposed 17 keV neutrino hypothesis exclusion.               
  35CL c  Others: 2008Al39, 2000Ho13, 1999Oh09, 1996Je06, 1994Gr04, 1994Ho35,    
  35CL2c  1994Mu26, 1993Gi08, 1993Gr07, 1992Ch27, 1989Ba04, 1989Ta08, 1988Ch45,  
@@ -9173,7 +9178,7 @@
  35CL  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35CL2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35CL c  1980Es01: {+36}K activity from {+36}Ar(p,n) with the 20 MeV proton beam
- 35CL2c  produced from the University of Jyvaskyla MC-20 cyclotron and the 19   
+ 35CL2c  produced from the University of Jyvaskyla |a(M)-20 cyclotron and the 19
  35CL3c  |mg/cm{+2} {+36}Ar target made by a sandwich technique. Delayed        
  35CL4c  particles detected with 14 |mm and 26 |mm fully depleted and 100 |mm   
  35CL5c  partially depleted Si(Au) surface barrier detectors. Measured          
@@ -9252,7 +9257,7 @@
  35CL cL J(C),S(C)$ From 1975Sc40, unless otherwise noted                       
  35CL cL E(D)$ From 1970Um01                                                    
  35CL cL S(E)$ Weighted average from 1964Ku12 and 1975Sc40                      
- 35CL cL S$LABEL=E{-|a} (lab)                                                   
+ 35CL CL S$LABEL=E{-|a} (lab)                                                   
  35CL cL $(2J+1)|G{-|a}|G{-p}/|G: from 1964Ku12 before E{-x}=9951, others from  
  35CL2cL 1971Mc23                                                               
  35CL  L 9127      9 5/2                                        2404      10A   
@@ -9420,7 +9425,7 @@
  35CL8c  deduced levels for other nuclei.                                       
  35CL c  Target {+31}P J|p=1/2+                                                 
  35CL cL $Spectroscopic factor S: g*S=|s(|q){+exp}/|s(|q){+DWBA},               
- 35CL2CL where g=(2J{-f}+1)/(2J{-i}+1)(1979Es05)                                
+ 35CL2cL where g=(2J{-f}+1)/(2J{-i}+1)(1979Es05)                                
  35CL cL L$ From the comparison of the DWBA prediction of the angular           
  35CL2cL distribution with the experimental data.                               
  35CL  L 0                                             2        1.00            
@@ -9609,7 +9614,7 @@
  35CL4c  keV using Recoil Distance Method (RDM).                                
  35CL c  1973An01: {+32}S(|a,p|g), E=5.5 and 8.6 MeV alpha beams of 100-200 nA  
  35CL2c  produced from either from the Oxford Vertical Van de Graaff (Injector),
- 35CL3c  or the Oxford EN Tandem. Targets of natural sulphur in AgS. Ge(Li)     
+ 35CL3c  or the Oxford E(n) Tandem. Targets of natural sulphur in AgS. Ge(Li)   
  35CL4c  detector. Measured E|g, I|g. Deduced half-life for the level of 3163   
  35CL5c  keV using the RDM.                                                     
  35CL c  1974Lo17: {+32}S(|a,p|g), E=11.0, 12.0 and 14.7 MeV alphas produced    
@@ -9641,59 +9646,59 @@
  35CL  L 0           3/2+                                                       
  35CL  L 1219.5     51/2+              146 FS    62                             
  35CL  G 1219.5    10 100                                                       
- 35CL CG $BM1W=0.083 {I38} (1969In04)                                           
- 35CL CG $BM1W=0.11 {I3}, BE2W=2.3 {I3} (1972Br33)                              
+ 35CL cG $B(M1)(W.u.)=0.083 {i38} (1969In04)                                    
+ 35CL cG $B(M1)(W.u.)=0.11 {i3}, B(E2)(W.u.)=2.3 {i3} (1972Br33)                
  35CL  L 1763.5     55/2+              0.38 PS   11                             
  35CL  G 544         0.5     LT                                             C   
  35CL  G 1763.1    10 100      M1+E2     -3.0    1                              
- 35CL CG $BM1W=0.0014 {I4}, BE2W=11.2 {I4} (1969In04)                           
+ 35CL cG $B(M1)(W.u.)=0.0014 {i4}, B(E2)(W.u.)=11.2 {i4} (1969In04)             
  35CL  L 2645.9     67/2+              208 FS    62                             
  35CL  G 882.4     10 10     2 M1+E2     -0.25   5                          D   
- 35CL CG $BM1W LE 0.033, BE2W LE 156 (1969In04)                                 
- 35CL CG $BM1W=0.012 {I5}, BE2W=3.4 {I20} (1972Br33)                            
+ 35CL cG $B(M1)(W.u.)|<0.033, B(E2)(W.u.)|<156 (1969In04)                       
+ 35CL cG $B(M1)(W.u.)=0.012 {i5}, B(E2)(W.u.)=3.4 {i20} (1972Br33)              
  35CL  G 1427        1       LT                                             C   
  35CL  G 2646.0    20 90     2                                                  
- 35CL CG $BE2W=2.6 {I8} (1969In04)                                              
- 35CL CG $BE2W=2.8 {I9} (1972Br33)                                              
+ 35CL cG $B(E2)(W.u.)=2.6 {i8} (1969In04)                                       
+ 35CL cG $B(E2)(W.u.)=2.8 {i9} (1972Br33)                                       
  35CL  L 2695.1     6(3/2,5/2)         49 FS     21                         G   
  35CL  G 930.5     15 14     2                                                  
- 35CL CG $BM1W=0.078 {I37}, BE2W=2.7 {I22} (1972Br33)                           
+ 35CL cG $B(M1)(W.u.)=0.078 {i37}, B(E2)(W.u.)=2.7 {i22} (1972Br33)             
  35CL  G 1476        9       2                                                  
- 35CL CG $BM1W=0.009 {I5}, BE2W=6 {I5} (1972Br33)                               
+ 35CL cG $B(M1)(W.u.)=0.009 {i5}, B(E2)(W.u.)=6 {i5} (1972Br33)                 
  35CL  G 2694.6      77      3 D+Q       -0.17   8                              
  35CL cG MR$for J=3/2; +0.26 {I5} for J=5/2 (1970Ho09)                          
- 35CL CG $BM1W=0.017 {I8}, BE2W=0.26 {I26} (1972Br33)                           
+ 35CL cG $B(M1)(W.u.)=0.017 {i8}, B(E2)(W.u.)=0.26 {i26} (1972Br33)             
  35CL  L 3003.2     65/2+              33 FS     6                          G   
  35CL  G 308         5       LT                                             C   
  35CL  G 357         1       LT                                             C   
  35CL  G 1240        2       LT                                             C   
  35CL  G 1784        2       LT                                             C   
  35CL  G 3003        100       M1+E2     -0.09   3                              
- 35CL CG $BM1W GE 0.02, BE2W GE 0.42 (1969In04)                                 
- 35CL CG $BM1W=0.024 {I4}, BE2W=0.08 {I6} (1972Br33)                            
+ 35CL cG $B(M1)(W.u.)|>0.02, B(E2)(W.u.)|>0.42 (1969In04)                       
+ 35CL cG $B(M1)(W.u.)=0.024 {i4}, B(E2)(W.u.)=0.08 {i6} (1972Br33)              
  35CL  L 3163.2     67/2-              34 PS     3                          X   
  35CL  G 160         0.5     LT                                             C   
  35CL  G 468         0.5     LT                                             C   
  35CL  G 517.4     15 10     3                                                  
- 35CL CG $BE1W LE 1E-5 (1969In04)                                               
+ 35CL cG $B(E1)(W.u.)|<1|*10{+-5} (1969In04)                                    
  35CL  G 1400        1       LT                                             C   
- 35CL CG $BE1W LE 2E-8 (1969In04)                                               
+ 35CL cG $B(E1)(W.u.)|<2|*10{+-8} (1969In04)                                    
  35CL  G 3162.6    15 90     3 M2+E3     +0.14   2                              
  35CL  L 3914.9     8                  15 FS     LT                         G   
  35CL  G 2695        16      4                                              F   
- 35CL CG $BE2W<6, assuming pure E2 (1972Br33)                                   
+ 35CL cG $B(E2)(W.u.)<6, assuming pure E2 (1972Br33)                            
  35CL  G 3915        84      4                                              F   
- 35CL CG $BM1W>0.02, assuming pure M1 (1972Br33)                                
+ 35CL cG $B(M1)(W.u.)>0.02, assuming pure M1 (1972Br33)                         
  35CL  L 3942.8    109/2+              229 FS    35                         G   
  35CL  G 1297.4    15 7.5    20 M1+E2    -3.0    1                              
  35CL cG RI$weighted average from 1970Ho09 and 1972Br33                         
- 35CL CG $BM1W=0.0014 {I8}, BE2W=2.6 {I18} (1972Br33)                           
+ 35CL cG $B(M1)(W.u.)=0.0014 {i8}, B(E2)(W.u.)=2.6 {i18} (1972Br33)             
  35CL  G 2179        92.5    20                                                 
  35CL cG RI$weighted average from 1970Ho09 and 1972Br33                         
- 35CL CG $BE2W=6.8 {I11} (1972Br33)                                             
+ 35CL cG $B(E2)(W.u.)=6.8 {i11} (1972Br33)                                      
  35CL  L 3967.9     8                  38 FS     LT                         G   
  35CL  G 2748        100                                                    F   
- 35CL CG $BM1W<0.0028 (1972Br33)                                                
+ 35CL cG $B(M1)(W.u.)<0.0028 (1972Br33)                                         
  35CL  G 3968        2       LT                                             F   
  35CL  L 4045      10                                                       I   
  35CL  L 4058.1     7                  21 FS     9                          G   
@@ -9715,7 +9720,7 @@
  35CL3cG +0.7 {I7} for J=5/2 (1973Al22)                                         
  35CL cG $pol=-0.005 {I40} (1974Lo17)                                           
  35CL cG $A{-2}=-0.95 {I3}, A{-4}=+0.08 {I3} (1974Lo17)                         
- 35CL CG $BM1W=4.0E-3 {I15}, BE2W=1.3 {I5} (1974Lo17)                           
+ 35CL cG $B(M1)(W.u.)=4.0|*10{+-3} {i15}, B(E2)(W.u.)=1.3 {i5} (1974Lo17)       
  35CL  G 1702.1    15 34     2 D+Q       0.00    3                              
  35CL cG RI$weighted average from 1970Ho09, 1972Br33 and 1974Lo17               
  35CL cG MR$from 1974Lo17                                                       
@@ -9724,7 +9729,8 @@
  35CL  L 4620.3    10 (3/2,5/2)        40 FS     17                         G   
  35CL  G 4620        100                                                        
  35CL cG MR$ -0.08 {I14} for J=3/2; +0.36 {I15} for J=5/2 (1970Ho09)            
- 35CL CG $BM1W=0.0049 {I25}, BE2W=0.11 {I10}, assuming J|p=5/2+ (1972Br33)      
+ 35CL cG $B(M1)(W.u.)=0.0049 {i25}, B(E2)(W.u.)=0.11 {i10}, assuming J|p=5/2+   
+ 35CLxcG (1972Br33)                                                             
  35CL  L 4770      15                                                       I   
  35CL  L 4884.2    11 7/2              194 FS    42                         G   
  35CL  G 2239        34      6                                              D   
@@ -9740,12 +9746,12 @@
  35CL cG RI,MR$from 1974Lo17                                                    
  35CL cG $pol=-0.40 {I14} (1974Lo17)                                            
  35CL cG $A{-2}=+0.19 {I11}, A{-4}=-0.01 {I13} (1974Lo17)                       
- 35CL CG $BM1W=5.0E-3 {I13}, BE2W=1.1 {I3} (1974Lo17)                           
+ 35CL cG $B(M1)(W.u.)=5.0|*10{+-3} {i13}, B(E2)(W.u.)=1.1 {i3} (1974Lo17)       
  35CL  G 2244      3 91      2 E2(+M3)   +0.02   9                              
  35CL cG RI$from 1974Lo17                                                       
  35CL cG MR$from 1973Al22                                                       
  35CL cG $A{-2}=+0.44 {I3}, A{-4}=-0.19 {I3} (1974Lo17)                         
- 35CL CG $BM1W=4.0E-3 {I15}, BE2W=14.5 {I11} (1974Lo17)                         
+ 35CL cG $B(M1)(W.u.)=4.0|*10{+-3} {i15}, B(E2)(W.u.)=14.5 {i11} (1974Lo17)     
  35CL  L 5535      20                                                       I   
  35CL  L 5600      20                                                       I   
  35CL  L 5650      20                                                       I   
@@ -9763,7 +9769,7 @@
  35CL cG $A{-2}=-0.22 {I1}, A{-4}=+0.005 {I15} (1974Lo17)                       
  35CL  G 1740         15     5                                                  
  35CL cG E,RI$from 1974Lo17                                                     
- 35CL CG $BM1W=8.5E-3 {I10}, BE2W=0.05 {I5} (1974Lo17)                          
+ 35CL cG $B(M1)(W.u.)=8.5|*10{+-3} {i10}, B(E2)(W.u.)=0.05 {i5} (1974Lo17)      
  35CL  L 6402      4                                                        I   
 
  35CL    33S(A,D)                      1975NA18,1977NA10         11NDS    201111
@@ -9831,8 +9837,8 @@
  35CL2cL (1967Ko19).                                                            
  35CL cL E$ From E{-x}=E{-cm}+Sp where S(p)=6370.82 {I5} (2011AuZZ) and E{-cm}  
  35CL2cL deduced from E{-p}(lab).                                               
- 35CL cL T$LABEL=|G{-p}                                                         
- 35CL cL S$LABEL=E{-p}(lab)(keV)                                                
+ 35CL CL T$LABEL=|G{-p}                                                         
+ 35CL CL S$LABEL=E{-p}(lab)(keV)                                                
  35CL cL E,T,S$ From 1977Ou01, unless otherwise noted; values from 1967Ko19     
  35CL2cL after E{-x}=9101 keV.                                                  
  35CL cL E(C),J(C)$ From 1971BrXT                                               
@@ -9989,7 +9995,7 @@
  35CL c  1969Da12: E=4.95 MeV deuteron beam of 2 |mA produced from the          
  35CL2c  University of Alberta 5.5-MeV Van de Graaff accelerator. A CdS target  
  35CL3c  enriched to 37% {+34}S evaporated onto a 0.05-cm gold backing. Neutron 
- 35CL4c  energy measured by time-of-flight (TOF), FWHM=1.0 nsec. Measured       
+ 35CL4c  energy measured by time-of-flight (tof), FWHM=1.0 nsec. Measured       
  35CL5c  |s(E{-n},|q). Deduced levels, J, L from the DWBA analysis.             
  35CL cL $Target {+34}S J|p=0+                                                  
  35CL cL J$ From Adopted Levels                                                 
@@ -10066,24 +10072,24 @@
  35CL  L 0           3/2+                                                       
  35CL  L 1219.0    101/2+              139 FS    56                         A   
  35CL  G 1219                                                                   
- 35CL CG $BM1W=0.085 {I34}, BE2W=3.6 {I14} (1989Ge09)                           
+ 35CL cG $B(M1)(W.u.)=0.085 {i34}, B(E2)(W.u.)=3.6 {i14} (1989Ge09)             
  35CL  L 1763.1     75/2+                                                   A   
  35CL  G 1762                                                                   
  35CL cG $A{-0}=+0.942 {I8}, A{-2}=-0.148 {I23} (1966Ni03)                      
  35CL  L 2645.6     87/2+              187 FS    62                         A   
  35CL  G 882                                                                    
- 35CL CG $BM1W=0.014 {I1}, BE2W=4.3 {I14} (1989Ge09)                            
+ 35CL cG $B(M1)(W.u.)=0.014 {i1}, B(E2)(W.u.)=4.3 {i14} (1989Ge09)              
  35CL  G 2646                                                                   
  35CL cG $A{-0}=+1.078 {I5}, A{-2}=+0.165 {I12} (1966Ni03)                      
- 35CL CG $BE2W=3.1 {I11} (1989Ge09)                                             
+ 35CL cG $B(E2)(W.u.)=3.1 {i11} (1989Ge09)                                      
  35CL  L 2693.6     83/2+              43 FS     6                              
  35CL  G 930                                                                    
- 35CL CG $BM1W=0.087 {I11}, BE2W=3.1 {I4} (1989Ge09)                            
+ 35CL cG $B(M1)(W.u.)=0.087 {i11}, B(E2)(W.u.)=3.1 {i4} (1989Ge09)              
  35CL  G 2694                                                                   
- 35CL CG $BM1W=0.020 {I3}, BE2W=0.3 {I1} (1989Ge09)                             
+ 35CL cG $B(M1)(W.u.)=0.020 {i3}, B(E2)(W.u.)=0.3 {i1} (1989Ge09)               
  35CL  L 3002.1    103/2+              50 FS     9                              
  35CL  G 3002                                                                   
- 35CL CG $BM1W=0.016 {I3}, BE2W=0.4 {I1} (1989Ge09)                             
+ 35CL cG $B(M1)(W.u.)=0.016 {i3}, B(E2)(W.u.)=0.4 {i1} (1989Ge09)               
  35CL  L 3163.2    10                                                           
  35CL  G 3163                                                               B   
 
@@ -10100,7 +10106,7 @@
  35CL8c  J|p, branchings, mixing ratios, half-lives using Doppler Shift         
  35CL9c  Attenuation Method (DSAM).                                             
  35CL c  1970Ta02: {+35}Cl(p,p'|g), E{-p}=4.24, 4.82, 5.08 and 5.11 MeV proton  
- 35CL2c  beams produced from the Universite Montreal EN tandem accelerator.     
+ 35CL2c  beams produced from the Universite Montreal E(n) tandem accelerator.   
  35CL3c  Targets of 16 |mg/cm{+2} AgCl evaporated onto 0.013 cm  gold foils,    
  35CL4c  99% in {+35}Cl. A 12.70-cm-diam by 15.24-cm-long NaI(Tl) and a 30      
  35CL5c  cm{+3} Ge(Li) detector for detecting |g-rays. Measured E|g, I|g,       
@@ -10125,7 +10131,7 @@
  35CL4c  10-cm by 10-cm. Measured E|g, |g(|q). Deduced levels, J|p, mixing      
  35CL5c  ratios, mainly for {+36}Ar and for the {+35}Cl level at E{-x}=1760.    
  35CL c  1969Ta13,1971Ta02: {+35}Cl(p,p), E{-p}=3.115 and 3.345 MeV protons     
- 35CL2c  produced from the Universite de Montreal Model EN tandem accelerator.  
+ 35CL2c  produced from the Universite de Montreal Model E(n) tandem accelerator.
  35CL3c  AgCl target (99% {+35}Cl) of 16 |mg/cm{+2} on gold backing. A          
  35CL4c  12.70-cm-diam by 15.24-cm-long NaI(Tl) for detecting |g-rays. Measured 
  35CL5c  E|g, I|g, |g(|q). Deduced levels, J|p and mixing ratio for the level of
@@ -10169,102 +10175,104 @@
  35CL  L 0           3/2+                                                   A   
  35CL  L 1219.4    1 1/2+              0.150 PS  35                             
  35CL cL T$weighted average of 0.19 ps {I10} (1969Du08), 0.146 ps {I35}         
- 35CL2cL (1972Br45) and 0.149 PS {I52} (1972Va06)                               
+ 35CL2cL (1972Br45) and 0.149 ps {I52} (1972Va06)                               
  35CL  G 1219.3      100                                                        
- 35CL CG $|G{-|g}=27.43E-4 eV (1969Du08)                                        
+ 35CL cG $|G{-|g}=27.43|*10{+-4} eV (1969Du08)                                  
  35CL cG $pol=0.99 {I3} (1969Ta13)                                              
  35CL cG $A{-2}=-0.025 {I29} for E{-p}=3.115 MeV; +0.007 {I8} for E{-p}=3.345   
  35CL2cG MeV (1969Ta13)                                                         
  35CL cG $A{-2}=+0.02 {I6}, A{-4}=+0.05 {I9} (1969Du08)                         
- 35CL CG $BM1W=0.073 if |d=0, BE2W=185.7 if |d=|@ (1969Du08)                    
- 35CL CG $BM1W=0.087 {I22}, BE2W=2.38 {I26} (1972Br45)                          
+ 35CL cG $B(M1)(W.u.)=0.073 if |d=0, B(E2)(W.u.)=185.7 if |d=|@ (1969Du08)      
+ 35CL cG $B(M1)(W.u.)=0.087 {i22}, B(E2)(W.u.)=2.38 {i26} (1972Br45)            
  35CL2cG MeV (1969Ta13)                                                         
  35CL  L 1763.2    1 5/2+              0.43 PS   20                             
  35CL cL T$unweighted average of 0.80 ps {I38} (1969Du08), 0.34 ps {I6}         
- 35CL2cL (1972Br45) and 0.142 PS {I52} (1972Va06)                               
+ 35CL2cL (1972Br45) and 0.142 ps {I52} (1972Va06)                               
  35CL  G 1763.3      100     2 M1+E2     -2.87   12                             
  35CL cG MR$weighted average of +3.0 {I5} (1966Er06), +2.64 {I12}               
  35CL2cG (1969Ta13,1971Ta02) and +2.99 {I9} (1972Br45). Others: |d<-0.4 or      
  35CL3cG |d> +0.4 (1969Du08)                                                    
- 35CL CG $|G{-|g}(E2)=6.97E-4 eV, |G{-|g}(M1)=0.77E-4 eV (1969Du08)             
+ 35CL cG $|G{-|g}(E2)=6.97|*10{+-4} eV, |G{-|g}(M1)=0.77|*10{+-4} eV (1969Du08) 
  35CL cG $pol=2.23 {I7} (1969Ta13)                                              
  35CL cG $A{-2}=-0.365 {I9}, A{-4}=+0.209 {I13} (1969Ta13)                      
  35CL cG $A{-2}=-0.02 {I2}, A{-4}=+0.07 {I2} (1969Du08)                         
- 35CL CG $BM1W=0.007;BE2W=12 (1966Er06)                                         
- 35CL CG $BM1W=0.0007, BE2W=7.46 (1969Du08)                                     
- 35CL CG $BM1W=10.4E-4 {I10}, BE2W=11.5 {I9} (1972Br45)                         
+ 35CL cG $B(M1)(W.u.)=0.007; B(E2)(W.u.)=12 (1966Er06)                          
+ 35CL cG $B(M1)(W.u.)=0.0007, B(E2)(W.u.)=7.46 (1969Du08)                       
+ 35CL cG $B(M1)(W.u.)=10.4|*10{+-4} {i10}, B(E2)(W.u.)=11.5 {i9} (1972Br45)     
  35CL  L 2645.7    2 7/2+              165 FS    35                             
  35CL cL T$unweighted average of 240 fs {I60} (1969Du08), 180 fs {I40}          
- 35CL2cL (1972Br45) and 128 PS {I35} (1972Va06). 1971Ca40 gives 58 fs {I15}.    
+ 35CL2cL (1972Br45) and 128 ps {I35} (1972Va06). 1971Ca40 gives 58 fs {I15}.    
  35CL  G 882.3     3 10      3 M1+E2     -0.21   5                              
  35CL cG MR$weighted average of -0.17 {I5} (1970Ta02) and -0.25 {I5} (1972Br45) 
- 35CL CG $|G{-|g}=2.99E-4 eV (1969Du08)                                         
- 35CL CG $BM1W=0.021 if |d=0, BE2W=101.6 if |d=|@ (1969Du08)                    
- 35CL CG $BM1W=1.17E-2 {I2}, BE2W=1.6 {I9} (1970Ta02)                           
- 35CL CG $BM1W=0.026 {I6}, BE2W=7.9 {I31} (1972Br45)                            
+ 35CL cG $|G{-|g}=2.99|*10{+-4} eV (1969Du08)                                   
+ 35CL cG $B(M1)(W.u.)=0.021 if |d=0, B(E2)(W.u.)=101.6 if |d=|@ (1969Du08)      
+ 35CL cG $B(M1)(W.u.)=1.17|*10{+-2} {i2}, B(E2)(W.u.)=1.6 {i9} (1970Ta02)       
+ 35CL cG $B(M1)(W.u.)=0.026 {i6}, B(E2)(W.u.)=7.9 {i31} (1972Br45)              
  35CL  G 1425        1       LT                                             C   
  35CL  G 2645.6      90      3 E2(+M3)   0                                  D   
- 35CL CG $|G{-|g}(E2)=16.95E-4 eV (1969Du08)                                    
- 35CL CG $A{-2}=+0.22 {I5}, A{-4}=-0.13 {I6} (1969Du08)                         
- 35CL CG $BE2W=2.38 (1969Du08)                                                  
- 35CL CG $BE2W=2.8 {I9} (1970Ta02)                                              
- 35CL CG $BE2W=3.2 {I8} (1972Br45)                                              
+ 35CL cG $|G{-|g}(E2)=16.95|*10{+-4} eV (1969Du08)                              
+ 35CL cG $A{-2}=+0.22 {i5}, a{-4}=-0.13 {i6} (1969Du08)                         
+ 35CL cG $B(E2)(W.u.)=2.38 (1969Du08)                                           
+ 35CL cG $B(E2)(W.u.)=2.8 {i9} (1970Ta02)                                       
+ 35CL cG $B(E2)(W.u.)=3.2 {i8} (1972Br45)                                       
  35CL  L 2693.5    1 3/2+              44 FS     11                             
  35CL cL T$weighted average of 44 fs {I11} (1969Du08) and 45 fs {I14}           
  35CL2cL (1972Va06). 1971Ca40 gives 8 fs {I5}.                                  
  35CL  G 931.3     3 14.7    20M1+E2     -0.09   3                          D   
- 35CL CG $|G{-|g}=14.86E-4 eV (1969Du08)                                        
- 35CL CG $BM1W=0.089 if |d=0, BE2W=385.3 if |d=|@ (1969Du08)                    
- 35CL CG $BM1W GE 0.19, BE2W GE 3.0 (1970Ta02)                                  
- 35CL CG $BM1W=0.088 {I30}, BE2W=390 {I130} (1972Br45)                          
+ 35CL cG $|G{-|g}=14.86|*10{+-4} eV (1969Du08)                                  
+ 35CL cG $B(M1)(W.u.)=0.089 if |d=0, B(E2)(W.u.)=385.3 if |d=|@ (1969Du08)      
+ 35CL cG $B(M1)(W.u.)|>0.19, B(E2)(W.u.)|>3.0 (1970Ta02)                        
+ 35CL cG $B(M1)(W.u.)=0.088 {i30}, B(E2)(W.u.)=390 {i130} (1972Br45)            
  35CL  G 1475      2 6.3     20M1+E2     +0.63   21                         D   
- 35CL CG $|G{-|g}=7.43E-4 eV (1969Du08)                                         
- 35CL CG $BM1W=0.012 if |d=0, BE2W=19.34 if |d=|@ (1969Du08)                    
- 35CL CG $BM1W GE 0.01, BE2W GE 4.8 (1970Ta02)                                  
- 35CL CG $BM1W=0.011 {I5}, BE2W=19 {I8} (1972Br45)                              
+ 35CL cG $|G{-|g}=7.43|*10{+-4} eV (1969Du08)                                   
+ 35CL cG $B(M1)(W.u.)=0.012 if |d=0, B(E2)(W.u.)=19.34 if |d=|@ (1969Du08)      
+ 35CL cG $B(M1)(W.u.)|>0.01, B(E2)(W.u.)|>4.8 (1970Ta02)                        
+ 35CL cG $B(M1)(W.u.)=0.011 {i5}, B(E2)(W.u.)=19 {i8} (1972Br45)                
  35CL  G 2694.6      79      2 M1+E2     -0.25   2                              
  35CL cG MR$weighted average of -0.26 {I2} (1970Ta02) and -0.17 {I8} (1972Br45) 
- 35CL CG $|G{-|g}=83.87E-4 eV (1969Du08)                                        
- 35CL CG $BM1W=0.021 if |d=0, BE2W=10.75 if |d=|@ (1969Du08)                    
- 35CL CG $BM1W GE 0.04, BE2W GE 1.2 {I9} (1970Ta02)                             
- 35CL CG $BM1W=0.020 {I5}, BE2W=0.30 {I21} (1972Br45)                           
+ 35CL cG $|G{-|g}=83.87|*10{+-4} eV (1969Du08)                                  
+ 35CL cG $B(M1)(W.u.)=0.021 if |d=0, B(E2)(W.u.)=10.75 if |d=|@ (1969Du08)      
+ 35CL cG $B(M1)(W.u.)|>0.04, B(E2)(W.u.)|>1.2 {i9} (1970Ta02)                   
+ 35CL cG $B(M1)(W.u.)=0.020 {i5}, B(E2)(W.u.)=0.30 {i21} (1972Br45)             
  35CL  L 3002.5    5  5/2+             18 FS     9                              
  35CL cL T$weighted average of 21 fs {I9} (1969Du08) and 12 fs {I14} (1972Va06) 
  35CL  G 1238         2      1                                              C   
  35CL  G 1783.1       3.2    10E2(+M3)   0                                  D   
- 35CL CG $|G{-|g}(E2)=6.37E-4 eV (1969Du08)                                     
- 35CL CG $BE2W=6.44 (1969Du08)                                                  
- 35CL CG $BE2W GE 6 (1970Ta09)                                                  
- 35CL CG $BE2W=7.3 {I37} (1972Br45)                                             
+ 35CL cG $|G{-|g}(E2)=6.37|*10{+-4} eV (1969Du08)                               
+ 35CL cG $B(E2)(W.u.)=6.44 (1969Du08)                                           
+ 35CL cG $B(E2)(W.u.)|>6 (1970Ta09)                                             
+ 35CL cG $B(E2)(W.u.)=7.3 {i37} (1972Br45)                                      
  35CL  G 3002.2       93     2 M1+E2     -0.08   2                              
  35CL cG MR$weighted average of -0.07 {I2} (1970Ta02) and -0.09 {I3} (1972Br45).
  35CL2cG Others: -20<|d<-0.3 or +0.2<|d<+5 (1969Du08); -0.02<|d<0.09 (1970Ta09) 
- 35CL CG $|G{-|g}(E2)=1.32E-4 eV, |G{-|g}(M1)=204.6E-4 eV (1969Du08)            
+ 35CL cG $|G{-|g}(E2)=1.32|*10{+-4} eV, |G{-|g}(M1)=204.6|*10{+-4} eV (1969Du08)
  35CL cG $ 0.37<pol<0.58 (1970Ta09)                                             
  35CL cG $A{-2}=-0.30 {I4}(1969Du08)                                            
- 35CL CG $BM1W=0.037, BE2W=0.099 (1969Du08)                                     
- 35CL CG $BM1W GE 0.02, BE2W GE 0.02 (1970Ta02)                                 
- 35CL CG $BM1W=0.041 {I17}, BE2W=0.14 {I8} (1972Br45)                           
+ 35CL cG $B(M1)(W.u.)=0.037, B(E2)(W.u.)=0.099 (1969Du08)                       
+ 35CL cG $B(M1)(W.u.)|>0.02, B(E2)(W.u.)|>0.02 (1970Ta02)                       
+ 35CL cG $B(M1)(W.u.)=0.041 {i17}, B(E2)(W.u.)=0.14 {i8} (1972Br45)             
  35CL  L 3162.6    1  7/2-             32 PS     4                              
  35CL cL T$from 1974Hu09                                                        
  35CL  G 517.0     8  10     2 E1(+M2)   0                                  F   
- 35CL CG $|G{-|g}=0.018E-4 eV (1969Du08)                                        
- 35CL CG $BE1W=1.8E-5 if |d=0, BM2W=301.7 if |d=|@ (1969Du08)                   
- 35CL CG $BE1W LE 1E-5 (1970Ta02)                                               
- 35CL CG $BE1W=2.8E-5 {I8} (1972Br45)                                           
+ 35CL cG $|G{-|g}=0.018|*10{+-4} eV (1969Du08)                                  
+ 35CL cG $B(E1)(W.u.)=1.8|*10{+-5} if |d=0, B(M2)(W.u.)=301.7 if |d=|@          
+ 35CLxcG (1969Du08)                                                             
+ 35CL cG $B(E1)(W.u.)|<1|*10{+-5} (1970Ta02)                                    
+ 35CL cG $B(E1)(W.u.)=2.8|*10{+-5} {i8} (1972Br45)                              
  35CL  G 1399        1       LT                                             C   
- 35CL CG $BE1W LE 5E-8 (1970Ta02)                                               
+ 35CL cG $B(E1)(W.u.)|<5|*10{+-8} (1970Ta02)                                    
  35CL  G 1942        1       LT                                             C   
  35CL  G 3162.5       90     2 M2+E3     +0.17   3                              
  35CL cG MR$unweighted average of +0.14 {I7} (1969Du08), +0.25 {I4} (1970Ta02)  
  35CL2cG and +0.15 {I2} (1972Br45). Other: -0.31<|d<-0.21 (1970Ta09)            
  35CL cG $ 0.09<pol<0.46 (1970Ta09)                                             
- 35CL CG $|G{-|g}(E3)=0.0023E-4 eV, |G{-|g}(M2)=0.090E-4 eV (1969Du08)          
+ 35CL cG $|G{-|g}(E3)=0.0023|*10{+-4} eV, |G{-|g}(M2)=0.090|*10{+-4} eV         
+ 35CLxcG (1969Du08)                                                             
  35CL cG $A{-2}=+0.48 {I21}, A{-4}=-0.13 {I73} (1969Du08)                       
- 35CL CG $BM2W=0.180, BE3W=2.66 (1969Du08)                                      
- 35CL CG $BM2W=0.19 {I3}, BE3W=6.5 {I20} (1970Ta02)                             
- 35CL CG $BM2W=0.21 {I3}, BE3W=3.2 {I12} (1972Br45)                             
- 35CL CG $BM2W=0.26 {I3}, BE3W=3.9 {I7} (1974Hu09)                              
+ 35CL cG $B(M2)(W.u.)=0.180, B(E3)(W.u.)=2.66 (1969Du08)                        
+ 35CL cG $B(M2)(W.u.)=0.19 {i3}, B(E3)(W.u.)=6.5 {i20} (1970Ta02)               
+ 35CL cG $B(M2)(W.u.)=0.21 {i3}, B(E3)(W.u.)=3.2 {i12} (1972Br45)               
+ 35CL cG $B(M2)(W.u.)=0.26 {i3}, B(E3)(W.u.)=3.9 {i7} (1974Hu09)                
  35CL  L 3930      30 3/2                                                   B   
 
  35CL    COULOMB EXCITATION            1969HA17,1977SC36         11NDS    201111
@@ -10293,22 +10301,22 @@
  35CL2cL (1977Sc36).                                                            
  35CL  G 1220                  M1+E2     +0.106  7                              
  35CL cG M,MR$from 1977Sc36                                                     
- 35CL CG $BM1W=0.108 {I32};BE2W=2.30 {I25} (1969Ha17)                           
- 35CL CG $BM1W=0.075 {I8};BE2W=2.14 {I21} (1977Sc36)                            
+ 35CL cG $B(M1)(W.u.)=0.108 {i32}; B(E2)(W.u.)=2.30 {i25} (1969Ha17)            
+ 35CL cG $B(M1)(W.u.)=0.075 {i8}; B(E2)(W.u.)=2.14 {i21} (1977Sc36)             
  35CL  L 1762        5/2+              0.41 PS   4                              
  35CL cL T$weighted average of 0.38 ps {I4} (1969Ha17) and 0.44 ps {I4}         
  35CL2cL (1977Sc36).                                                            
  35CL  G 1762                  M1+E2     -2.88   45                             
  35CL cG MR$Weighted average of -2.95 {I45} (1969Ha17) and -2.7 {I7} (1977Sc36) 
- 35CL CG $BM1W=11.2E-4 {I33};BE2W=11.1 {I9} (1969Ha17)                          
- 35CL CG $BM1W=11E-4 {I7};BE2W=9.98 {I44} (1977Sc36)                            
+ 35CL cG $B(M1)(W.u.)=11.2|*10{+-4} {i33}; B(E2)(W.u.)=11.1 {i9} (1969Ha17)     
+ 35CL cG $B(M1)(W.u.)=11|*10{+-4} {i7}; B(E2)(W.u.)=9.98 {i44} (1977Sc36)       
  35CL  L 2645        7/2+              0.18 PS   6                              
  35CL cL E,T$from 1977Sc36                                                      
  35CL  G 885                                                                    
  35CL cG E$from 1977Sc36                                                        
- 35CL CG $BM1W=1.29 {I34};BE2W=3.7 {I18} (1977Sc36)                             
+ 35CL cG $B(M1)(W.u.)=1.29 {i34}; B(E2)(W.u.)=3.7 {i18} (1977Sc36)              
  35CL  G 2645                                                                   
- 35CL CG $BE2W=2.5 {I6} (1977Sc36)                                              
+ 35CL cG $B(E2)(W.u.)=2.5 {i6} (1977Sc36)                                       
 
  35CL    36AR(N,D)                     1977PA29                  11NDS    201111
  35CL  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
@@ -10343,9 +10351,9 @@
  35CL cL $Target {+36}Ar J|p=0+                                                 
  35CL cL J,L$ From the comparison of the DWBA prediction of the angular         
  35CL2cL distribution with the experimental data.                               
- 35CL CL $Spectroscopic factor C{+2}S: N*C{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
- 35CL2CL where N is the normalization factor (1966Ba54), N=2.95 (1974Do12).     
- 35CL cL S$LABEL=C{+2}S                                                         
+ 35CL cL $Spectroscopic factor C{+2}s: n*c{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
+ 35CL2cL where n is the normalization factor (1966Ba54), N=2.95 (1974Do12).     
+ 35CL CL S$LABEL=C{+2}S                                                         
  35CL  L 0            3/2+                             2        2.2             
  35CL  L 1220      20 1/2+                             0        1.34            
  35CL  L 1763                                                   0.02      LT    
@@ -10376,13 +10384,13 @@
  35CL cL L$ From the comparison of the DWBA prediction of the angular           
  35CL2cL distribution with the experimental data.                               
  35CL cL J$ L+1/2 or L-1/2 choice from vector analyzing powers                  
- 35CL CL J(A),S(A)$ L-1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-3/2} neutron    
- 35CL2CL transfer assumed in DWBA calculations                                  
- 35CL CL J(B),S(B)$ L+1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-5/2} neutron    
- 35CL2CL transfer assumed in DWBA calculations                                  
- 35CL CL $Spectroscopic factor C{+2}S: N*C{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
- 35CL2CL where N is the normalization factor (1966Ba54), N=2.95 (1993Ma50).     
- 35CL cL S$LABEL=C{+2}S                                                         
+ 35CL cL J(A),S(A)$L-1/2 from analyzing power measurement; 1d{-3/2} neutron     
+ 35CL2cL transfer assumed in DWBA calculations                                  
+ 35CL cL J(B),S(B)$L+1/2 from analyzing power measurement; 1d{-5/2} neutron     
+ 35CL2cL transfer assumed in DWBA calculations                                  
+ 35CL cL $Spectroscopic factor C{+2}s: n*c{+2}S=|s(|q){+exp}/|s(|q){+DWBA},     
+ 35CL2cL where n is the normalization factor (1966Ba54), N=2.95 (1993Ma50).     
+ 35CL CL S$LABEL=C{+2}S                                                         
  35CL  L 0            3/2+                             2        1.72        A   
  35CL  L 1213      4  1/2+                             0        0.78        B   
  35CL  L 1785      50 (5/2+)                                    0.04            
@@ -10507,13 +10515,13 @@
  35AR  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35AR2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35AR  Q -11874.5  9 12740.4 8 5896.3  8 -6429.8 8     2012WA38                 
- 35AR CQ Note: Current evaluation has used the following Q record               
+ 35AR cQ $Note: Current evaluation has used the following Q record              
  35AR  Q  -11874.5 9  12741.3 8 5896.3 8 -6429.3 12    2011AUZZ                 
  35AR cQ $S(2n)=29805.7 {I9}, S(2p)=11039.5 {I8} (2011AuZZ,2003Au03)            
- 35AR CQ $ Values in 2003Au03: Q-=-11879 {I20}, QA=-6427.7 {I17}. SN and SP     
- 35AR2CQ are the same as in 2011AuZZ within 0.3 keV                             
- 35AR C  First isotope identification by King and Elliott using 32S(A,N)        
- 35AR2C  reaction.                                                              
+ 35AR cQ $Values in 2003Au03: Q(|b{+-})=-11879 {i20}, Q(|a)=-6427.7 {i17}. S(n) 
+ 35AR2cQ and S(p) are the same as in 2011AuZZ within 0.3 keV                    
+ 35AR c  First isotope identification by King and Elliott using {+32}S(|a,n)    
+ 35AR2c  reaction.                                                              
  35AR d  Isotope identification: L. D. P. King, D. R. Elliott, Phys. Rev. 58    
  35AR2d  (1940) 846.                                                            
  35AR cG E$ Values with |DE are from ({+24}Mg,|an|g), ({+16}O,|an|g) or         
@@ -10557,12 +10565,12 @@
  35AR  L 0            3/2+             1.7756 S  10                             
  35ARX L XREF=ABCDEFGHI                                                         
  35AR2 L %EC+%B+=100                                                            
- 35AR2 L MOMM1=+0.6322 2 (2002MA41,2011STZZ)                                    
- 35AR2 L MOME2=-0.084 15 (1996KL04,2011STZZ)                                    
+ 35AR2 L MOMM1=+0.6322 2 (2002Ma41,2011StZZ)                                    
+ 35AR2 L MOME2=-0.084 15 (1996Kl04,2011StZZ)                                    
  35AR cL MOMM1$ |b-NMR (2002Ma41). Others: +0.633 {I2} (1965Ca04), +0.633 {I7}  
  35AR2cL (1996Kl04). Measured using |b-NMR method. Also from 2011StZZ, 1989Ra17 
  35AR cL MOME2$from 1996Kl04 using |b-NMR method. Also from 2011StZZ.           
- 35AR CL J$ L(p,d)=L({+3}He,|a)=2; LOGFT=5.09 to 1/2+ level in {+35}Cl          
+ 35AR cL J$L(p,d)=L({+3}He,|a)=2; log| {Ift}=5.09 to 1/2+ level in {+35}Cl      
  35AR cL T$weighted average of 1.83 s {I3} (1956Ki29), 1.83 s {I2} (1959Al10),  
  35AR2cL 1.79 s {I1} (1960Ja12), 1.84 s {I10} (1960Wa04), 1.76 s {I3}           
  35AR3cL (1963Ne05), 1.770 s {I6} (1969Wi18), 1.787 s {I12} (1971Ge04),         
@@ -10599,7 +10607,7 @@
  35AR  G   593.7   2  16     3                                                  
  35AR  G   1446.2  2  100    8 D                                                
  35AR  G   3197.0  7  21     5 (M2)                                             
- 35AR cG M$ DJ=2, Q from |g-asymmetry, M2 from |DJ|p                            
+ 35AR cG M$ |DJ=2, Q from |g-asymmetry, M2 from |DJ|p                           
  35AR  L 3884      10 1/2+                                                      
  35ARX L XREF=H                                                                 
  35AR cL J$L({+3}He,|a)=0.                                                      
@@ -10608,7 +10616,7 @@
  35AR cL J$L({+3}He,|a)=1.                                                      
  35AR  L 4065.0     4 1/2+,3/2+,5/2+                                           ?
  35ARX L XREF=A                                                                 
- 35AR CL J$LOGFT=5.07 {I10} from 3/2+ parent                                    
+ 35AR cL J$log| {Ift}=5.07 {i10} from 3/2+ parent                               
  35AR  G   1426.8  4  100    17                                                 
  35AR  L 4110      10                                                           
  35ARX L XREF=H                                                                 
@@ -10622,7 +10630,7 @@
  35AR  G   1756.1  10  100   15                                                ?
  35AR  L 4528.2    4  1/2+,3/2+,5/2+                                            
  35ARX L XREF=AH                                                                
- 35AR CL J$LOGFT=5.39 {I25} from 3/2+ parent                                    
+ 35AR cL J$log| {Ift}=5.39 {i25} from 3/2+ parent                               
  35AR  G   4527.9  7  100    27                                                 
  35AR  L 4725.9     6 1/2+                                                      
  35ARX L XREF=AFH                                                               
@@ -10651,7 +10659,7 @@
  35AR  L 5572.66   15 3/2+                                                      
  35ARX L XREF=AEI                                                               
  35AR2 L ISPIN=3/2                                                              
- 35AR CL J$from LOGFT=3.31 {I5} from 3/2+ parent.                               
+ 35AR cL J$from log| {Ift}=3.31 {i5} from 3/2+ parent.                          
  35AR  G   1044.4  4  2.5    8                                                  
  35AR  G   1507.4  5  3.6    8                                                  
  35AR  G   2589.8  1  100    4                                                  
@@ -10703,7 +10711,7 @@
  35ARX L XREF=H                                                                 
  35AR  L 7504      10 1/2+,3/2+,5/2+                                            
  35ARX L XREF=AH                                                                
- 35AR CL J$from LOGFT=4.79 {I18} from 3/2+ parent.                              
+ 35AR cL J$from log| {Ift}=4.79 {i18} from 3/2+ parent.                         
  35AR  L 7840      20                                                           
  35ARX L XREF=H                                                                 
  35AR  L 8019      10                                                           
@@ -10720,7 +10728,7 @@
  35AR  G   2828.3  7    100  18                                                 
  35AR  L 8395      20 1/2+,3/2+,5/2+                                           ?
  35ARX L XREF=A                                                                 
- 35AR CL J$from LOGFT=4.57 {I19} from 3/2+ parent.                              
+ 35AR cL J$from log| {Ift}=4.57 {i19} from 3/2+ parent.                         
  35AR  L 9905.5    21 19/2-                                                 A   
  35ARX L XREF=D                                                                 
  35AR cL J$from measured asymmetry ratios in ({+16}O,|an|g)                     
@@ -10739,7 +10747,7 @@
  35AR3c  |mg/cm{+2} layers of Ag{-2}S on silver backings. Detector: an NE213    
  35AR4c  liquid scintillator for detecting neutrons a 10% efficient Ge(Li)      
  35AR5c  detector at 90 degree for detecting |g-rays. Measured time-of-flight   
- 35AR6c  (TOF), |s(E{-n},|q), E|g, n|g-coin. Deduced levels, J|p, L for levels  
+ 35AR6c  (tof), |s(E{-n},|q), E|g, n|g-coin. Deduced levels, J|p, L for levels  
  35AR7c  of 0, 1184.2, 1749.8, 2600.8 and 5537 keV.                             
  35AR cG E$ From level energy difference                                        
  35AR cL E,L$ From 1975Da14                                                     
@@ -10771,7 +10779,7 @@
  35AR5c  lithium-drifted silicon counter, FWHM=130 keV; a CsI(Tl)as a           
  35AR6c  monitor throughout the work. Measured |s(E{-d},|q). Deduced levels,    
  35AR7c  J|p, L, spectroscopic factors.                                         
- 35AR cL $ Target {+36}AR J|p=0+, giving final J|p=L+1/2 or L-1/2               
+ 35AR cL $ Target {+36}Ar J|p=0+, giving final J|p=L+1/2 or L-1/2               
  35AR cL E(A)$ Weighted average from 1968Jo04 and 1968Ko11                      
  35AR cL L(A)$ From both 1968Jo04 and 1968Ko11, unless otherwise noted          
  35AR cL E(B),L(B),S(B)$ From 1968Jo04, unless otherwise noted                  
@@ -10896,7 +10904,7 @@
  35AR2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35AR c  1997Tr05,1995Tr02: Secondary beam of {+36}Ca produced by fragmentation 
  35AR2c  of a 300 AMeV {+40}Ca beam on a 1 g/cm{+2} {+9}Be target at GSI        
- 35AR3c  Darmstadt. Fragments identified by |DE and time-of-flight (TOF) from a 
+ 35AR3c  Darmstadt. Fragments identified by |DE and time-of-flight (tof) from a 
  35AR4c  Multi Sampling Ionization Chamber (MUSIC) detector and two             
  35AR5c  scintillators. Measured |b-delayed Ep, Ip, E|g, I|g, |b|gp-coin.       
  35AR6c  Deduced levels for {+36}K.                                             
@@ -10906,7 +10914,7 @@
  35AR4c  degrader. {+36}Ca beam implanted into a 500 |mm silicon detector       
  35AR5c  between two silicon counters of the same thickness for detecting       
  35AR6c  |b-rays; two additional silicon counters of 500 |mm and 150 |mm        
- 35AR7c  providing |DE and time-of-flight (TOF); 3 large-volume (70%) germanium 
+ 35AR7c  providing |DE and time-of-flight (tof); 3 large-volume (70%) germanium 
  35AR8c  detectors for detecting |g-rays. Measured |b-delayed Ep, Ip, E|g.      
  35AR9c  Deduced levels for {+36}K.                                             
  35AR c  1995Ga16: {+36}Ca produced using a radioactive ion beam from ISOLDE    
@@ -10996,10 +11004,10 @@
  35AR  G 593       1  12     6                                                  
  35AR  G 1446.2    2  76     7 E1                                               
  35AR cG $R(|g(|q))=0.71 {I9}                                                   
- 35AR CG $BE1W=3E-5 (2005Ek01)                                                  
+ 35AR cG $B(E1)(W.u.)=3|*10{+-5} (2005Ek01)                                     
  35AR  G 3197.0    7  14     4 M2                                               
  35AR cG $R(|g(|q))=1.5 {I5}                                                    
- 35AR CG $BM2W=0.25 (2005Ek01)                                                  
+ 35AR cG $B(M2)(W.u.)=0.25 (2005Ek01)                                           
  35AR  L 4359.1     8 (9/2-)                                                    
  35AR  G 1162      1   11    3                                                  
  35AR  G  1756     1   27    4                                                 ?
@@ -11156,13 +11164,13 @@
  35K   H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35K 2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35K   Q -1.596E4  SY1.80E4  SY83.6    6 -6.53E3 5     2012WA38                 
- 35K  CQ Note: Current evaluation has used the following Q record               
+ 35K  cQ $Note: Current evaluation has used the following Q record              
  35K   Q  -15961   SY 17760  SY 84.5   6  -6530  50    2011AUZZ                 
  35K  cQ $Estimated uncertainties: |DQ{+-}=196, |DS(n)=298 (2011AuZZ)           
- 35K  CQ $ Q(ECP)=5978.2 5, ^S(2n)=34358 {I196} (syst), ^S(2p)=4747.6 {I7}      
- 35K 2CQ (2011AuZZ)                                                             
- 35K  CQ $ Values in 2003Au03: Q-=-15770 {I200} (syst), SN=17760 {I300} (syst), 
- 35K 2CQ 2003Au03), SP=81 {I20}, ^S(2n)=34070 {I200}, ^S(2p)=4743 {I20}         
+ 35K  cQ $Q(|ep)=5978.2 {I5}, S(2n)=34358 {i196} (syst), S(2p)=4747.6 {i7}      
+ 35K 2cQ (2011AuZZ)                                                             
+ 35K  cQ $Values in 2003Au03: Q(|b{+-})=-15770 {i200} (syst), S(n)=17760 {i300} 
+ 35K 2cQ (syst), 2003Au03), S(p)=81 {i20}, S(2n)=34070 {i200}, S(2p)=4743 {i20} 
  35K  c  First isotope identification by 1976Be08                               
  35K  c  1980Ew02: {+45}Sc(p,8n3p){+35}K at E{-p}=600 MeV from the              
  35K 2c  synchrocyclotron at the ISOLDE facility at CERN on a 13.6 g/cm{+2}     
@@ -11187,13 +11195,13 @@
  35K   XB40CA(3HE,8LI)                                                          
  35K   L 0           (3/2)+            178 MS    8                              
  35K 2 L %EC+%B+=100$ %ECP=0.37 15                                              
- 35K 2 L MOMM1= (+)0.392 7 (2006ME04,2011STZZ)                                  
+ 35K 2 L MOMM1= (+)0.392 7 (2006Me04,2011StZZ)                                  
  35K  cL MOMM1$ from |b-NMR spectroscopy (2006Me04). Other: 0.36 {I3}           
  35K 2cL (1998Sc19,|b-NMR spectroscopy). Positive sign from analogy with        
  35K 3cL mirror state of {+35}S g.s.                                            
  35K  cL           %|ep: from 1980Ew02.                                         
- 35K  CL J$ LOGFT=4.85 to 1/2+, 5.07 to 3/2+ and 4.91 to (5/2)+;                
- 35K 2CL probable mirror state of 35S GS with JPI=3/2+                          
+ 35K  cL J$log| {Ift}=4.85 to 1/2+, 5.07 to 3/2+ and 4.91 to (5/2)+;            
+ 35K 2cL probable mirror state of {+35}S g.s. with J|p=3/2+                     
  35K  cL T$from 1998Sc19. Other: 190 ms {I30} (1980Ew02).                       
  35K X L XREF=AB                                                                
  35K   L 1553      5                                                            
@@ -11256,7 +11264,7 @@
  35K 3cL if parent J|p=1/2+ for {+35}Ca                                         
  35CA  P 0            (1/2+)           25.7 MS   2              15961     SY    
  35CA cP J,T$ From {+35}Ca Adopted Levels                                       
- 35CA cP QP$ 15961 196 (syst,2011AuZZ). Other: 15770 {I200} (syst,2003Au03)     
+ 35CA cP QP$ 15961 {I196} (syst,2011AuZZ). Other: 15770 {I200} (syst,2003Au03)  
  35K   N 1.0                   1.0          1                                   
  35K   L 0             (3/2)+          178 MS    8                              
  35K  cL T$from 1998Sc19, extracted from decay curve.                           
@@ -11324,12 +11332,13 @@
  35CA  H TYP=FUL$AUT=JUN CHEN, JOHN CAMERON AND BALRAJ SINGH$                   
  35CA2 H CIT=NDS 112,2715 (2011)$CUT=20-Oct-2011$                               
  35CA  Q             1.71E4  SY1.3E3   SY-8.9E3  SY    2012WA38                 
- 35CA CQ Note: Current evaluation has used the following Q record               
+ 35CA cQ $Note: Current evaluation has used the following Q record              
  35CA  Q             17135   SY 1281   SY-8931   SY    2011AUZZ                 
  35CA cQ $ Estimated uncertainties: |DS(n)=|DS(p)=357, |DQ(|a)=284 (2011AuZZ)   
- 35CA CQ $ Q(ECP)=15876 196, ^S(2p)=406 196 (2011AuZZ); both from systematics   
- 35CA CQ $ Values in 2003Au03: SN=16620 {I360}, SP=1210 {I360}, QA=-9120 {I280},
- 35CA2CQ ^S(2p)=590 {I200}; all from systematics                                
+ 35CA cQ $Q(|ep)=15876 {I196}, S(2p)=406 {I196} (2011AuZZ); both from           
+ 35CAxcQ systematics                                                            
+ 35CA cQ $Values in 2003Au03: S(n)=16620 {i360}, S(p)=1210 {i360}, Q(|a)=-9120  
+ 35CA2cQ {i280}, S(2p)=590 {i200}; all from systematics                         
  35CA c  First isotope identification by 1985Ay01                               
  35CA c  1985Ay01: {+35}Ca produced by bombarding a 2 mg/cm{+2} natural calcium 
  35CA2c  target with 135 MeV {+3}He beam of 3-7 |mA from the 88 inch cyclotron  
@@ -11355,5 +11364,5 @@
  35CA cL T$from decay curve of |b-delayed protons in 1999Tr04. Other:           
  35CA2cL 50 ms {I30} from 1985Ay01.                                             
  35CA cL J$ probable mirror state of 1/2+ ground state of {+35}P.               
- 35CA CL $%ECP, %EC2P: from 1999TR04                                            
+ 35CA cL $%|ep, %|e2p: from 1999Tr04                                            
 
