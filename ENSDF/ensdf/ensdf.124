@@ -14,19 +14,18 @@
 124  4c  Inconsistencies and discrepancies are noted.                           
 124   c  CUT$All data available before April 2008 have been considered.         
 124   c  ACKN$The evaluators would like to thank National Nuclear Data Center   
-124  2c  for the support to the evaluation work. Thanks are also due to         
-124  3c  B. Singh (McMaster Univ., Canada) for a complete review of this work   
-124  4c  and useful suggestions and                                             
-124  5c  for his compilation of many experimental works into the                
-124  6c  Experimental Unevaluated Nuclear Data List (XUNDL) whose data are      
-124  7c  used for the present work.                                             
+124  2c  for the support to the evaluation work. Thanks are also due to B.      
+124  3c  Singh (McMaster Univ., Canada) for a complete review of this work and  
+124  4c  useful suggestions and for his compilation of many experimental works  
+124  5c  into the Experimental Unevaluated Nuclear Data List (XUNDL) whose data 
+124  6c  are used for the present work.                                         
 124   c  FUND$Research sponsored by Japan Atomic Energy Agency.                 
-124   c  COMM$The theoretical conversion coefficients for |g                    
-124  2c  rays given in this evaluation are from 2002Ba85 and have been          
-124  3c  interpolated using the computer code BRICC (Band Raman Internal        
-124  4c  Conversion Coefficients) (2005KiZT). The direct feeding to excited     
-124  5c  states in |b{+-} and |e decays have generally been computed by         
-124  6c  evaluators from intensity balancing at each level.                     
+124   c  COMM$The theoretical conversion coefficients for |g rays given in this 
+124  2c  evaluation are from 2002Ba85 and have been interpolated using the      
+124  3c  computer code BRICC (Band Raman Internal Conversion Coefficients)      
+124  4c  (2005KiZT). The direct feeding to excited states in |b{+-} and |e      
+124  5c  decays have generally been computed by evaluators from intensity       
+124  6c  balancing at each level.                                               
 124   C  CIT$NDS 109, 1655 (2008)                                               
 
 124      REFERENCES                                              08NDS    200807
@@ -367,7 +366,8 @@
 124RU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=20-JUL-2015$                    
 124RU  Q 10750     SY 5130   SY 19140  CA -13040 CA    2012WA38,1997MO25        
 124RU cQ $Estimated uncertainties (2012Wa38): 720 for Q(|b{+-}), 780 for S(n)   
-124RU CQ $Q- and SN from 2012Wa38; SP and QA from theory (1997Mo25)             
+124RU cQ $Q(|b{+-}) and S(n) from 2012Wa38; S(p) and Q(|a) from theory          
+124RUxcQ (1997Mo25)                                                             
 124RU cQ $S(2n)=8150 {I780}, Q(|b{+-}n)=7020 {I720}. S(2p)=35040                
 124RU2cQ (1997Mo25,theory)                                                      
 124RU c  2010Oh02: {+124}Ru nuclide identified in Be({+238}U,F) and             
@@ -466,12 +466,12 @@
 124PD c  AUTH$BALRAJ SINGH                                                      
 124PD c  INST$Department of Physics and Astronomy                               
 124PD#c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
-124PD c  ABST$Nuclear Structure information for {+124}Pd has been updated,      
-124PD2c  with the addition of excited state and gamma-ray data available from   
+124PD c  ABST$Nuclear Structure information for {+124}Pd has been updated, with 
+124PD2c  the addition of excited state and gamma-ray data available from        
 124PD3c  2013Wa28 and a micro-sec isomer from 2012Ka36. In the previous         
-124PD4c  evaluation published in NDS by 2008Ka21, information was available for 
-124PD5c  only the ground state of {+124}Pd. Also the Q values and separation    
-124PD6c  energies are now adopted from 2012Wa38                                 
+124PD4c  evaluation published in Nuclear Data Sheets by 2008Ka21, information   
+124PD5c  was available for only the ground state of {+124}Pd. Also the Q values 
+124PD6c  and separation energies are now adopted from 2012Wa38                  
 124PD c  CUT$All literature available up to January 15, 2014 has been           
 124PD2c  considered.                                                            
 124PD c  ACKN$                                                                  
@@ -483,16 +483,17 @@
 124PD  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124PD2 H CUT=1-Apr-2008$                                                        
 124PD  Q 7650      SY 6210   SY 16330  SY-10970  SY    2012WA38                 
-124PD CQ $Estimated uncertainties (2012Wa38): 390 for Q-, 360 for SN, 500 for   
-124PD2CQ SP and QA                                                              
-124PD CQ $^S(2n)=10080 300, ^S(2p)=30720 590, Q(B-N)=2920 300 (syst,2012Wa38)   
+124PD cQ $Estimated uncertainties (2012Wa38): 390 for Q(|b{+-}), 360 for S(n),  
+124PD2cQ 500 for S(p) and Q(|a)                                                 
+124PD cQ $S(2n)=10080 {I300}, S(2p)=30720 {I590}, Q(|b{+-}n)=2920 {I300}        
+124PDxcQ (syst,2012Wa38)                                                        
 124PD c  1997Be70: {+124}Pd produced and identified in {+9}Be({+238}U,F)        
 124PD2c  reaction at E({+238}U)=750 MeV/nucleon at GSI facility; identification 
-124PD3c  by |DE-B|r-TOF and trajectory.                                         
+124PD3c  by |DE-B|r-tof and trajectory.                                         
 124PD c  2006Mo07: {+124}Pd produced by fragmentation of {+136}Xe{++50,51}      
 124PD2c  (E=121.8 MeV/nucleon) on Be target using A1900 fragment separator at   
 124PD3c  NSCL-MSU facility. Particle identification was performed by energy     
-124PD4c  loss and TOF techniques. The secondary beam was implanted into |b-decay
+124PD4c  loss and tof techniques. The secondary beam was implanted into |b-decay
 124PD5c  arrangement consisting of Si(PIN) detectors and Si strip detectors     
 124PD6c  (DSSD) and single-sided Si strip detectors (SSSD). Implantation and    
 124PD7c  decay events were time stamped and correlated. Measured T{-1/2}        
@@ -519,7 +520,7 @@
 124PD  L 62.2+X    17                  20 US     GT                          M  
 124PD2 L %IT=100                                                                
 124PDX L XREF=A                                                                 
-124PD CL $%IT decay mode assumed to be 100% in view of only |g-decay            
+124PD cL $%IT decay mode assumed to be 100% in view of only |g-decay            
 124PD2cL observation                                                            
 124PD cL E$energy of 62.2 keV for the isomer stated in 2012Au07 seems too       
 124PD2cL low in view of first 2+ state in {+124}Pd at 590 keV. Absolute         
@@ -541,7 +542,7 @@
 124PD8c  isomer half-life. Details of the decay scheme are unknown              
 124PD  P 62.2+X    17                  20 US     GT                             
 124PD  N                        1                                               
-124PD CN BR$%IT decay mode assumed to be 100%                                   
+124PD cN BR$%IT decay mode assumed to be 100%                                   
 124PD  L 0+X                                                                    
 124PD  L 62.2+X    17                  20 US     GT                             
 124PD cL $Number of implanted fragments=3.8|*10{+4}                             
@@ -556,16 +557,16 @@
 
 124PD    9BE(133SN,XG)                 2013WA28                           201401
 124PD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-JAN-2014$                    
-124PD C  Includes 9BE(132SN,XG)                                                 
+124PD c  Includes {+9}Be({+132}Sn,X|g)                                          
 124PD c  2013Wa28: In-beam |g-ray spectroscopy from {+9}Be + {+132},{+133}Sn    
 124PD2c  interaction. {+132},{+133}Sn beams at 230 MeV were produced as cocktail
 124PD3c  beam in the fission of 345 MeV {+238}U beam by tungsten target followed
 124PD4c  by fragment separation using BigRIPS separator at RIBF-RIKEN facility, 
-124PD5c  by using |DE-E and TOF techniques. The cocktail beam of mainly         
+124PD5c  by using |DE-E and tof techniques. The cocktail beam of mainly         
 124PD6c  {+132},{+133}Sn at 230 MeV was incident on a secondary {+9}Be target   
 124PD7c  inducing reactions to produce excitations in                           
 124PD7c  {+120},{+122},{+124},{+126}Pd residues, identified through energy loss,
-124PD8c  TOF and magnetic rigidity using ZeroDegree spectrometer. Measured E|g, 
+124PD8c  tof and magnetic rigidity using ZeroDegree spectrometer. Measured E|g, 
 124PD9c  I|g, (particle)|g-coin using DALI2 array of 186 NaI(Tl) scintillation  
 124PDAc  detectors. Particles were detected by LaBr{-3}(Ce) scintillation       
 124PDBc  detectors                                                              
@@ -618,7 +619,7 @@
 124AG  XA124AG IT DECAY (1.46 US)                                               
 124AG PN                                                                     6  
 124AG  L 0+X          (3+)              191 MS   28                             
-124AG2 L %B-=100 $%B-N=1.3 9 (2006MO07)                                         
+124AG2 L %B-=100 $%B-N=1.3 9 (2006Mo07)                                         
 124AG cL $Theoretical T{-1/2}=111 ms, %|b{+-}n=1.26 (2003Mo09)                  
 124AGX L XREF=A                                                                 
 124AG cL $On the basis of half-life of low-spin activity, %|b{+-}n measured in  
@@ -668,17 +669,19 @@
 124AG c  INST$Department of Physics and Astronomy                               
 124AG#c       McMaster University, Hamilton, ON L8S 4M1, Canada                 
 124AG c  ABST$Identification of a high-spin ms isomer by 2005Ka45 and 2014Ba18, 
-124AG2c  and a micro-sec isomer by 2005WaZY, 2012Ka36 and 2013La11 together with
-124AG3c  a recent half-life measurement of g.s. by 2015Lo04 are presented here, 
-124AG4c  superseding previous data in ENSDF and 2008-NDS (2008Ka21), where      
-124AG5c  information was available for mainly the ground state of {+124}Ag      
-124AG c  CUT$All literature available up to August 20, 2015 has been considered.
+124AG2c  and a micro-sec isomer by 2005WaZY, 2012Ka36 and 2013La11 together     
+124AG3c  with a recent half-life measurement of g.s. by 2015Lo04 are presented  
+124AG4c  here, superseding previous data in ENSDF and 2008-Nuclear Data Sheets  
+124AG5c  (2008Ka21), where information was available for mainly the ground      
+124AGxc  state of {+124}Ag                                                      
+124AG c  CUT$All literature available up to August 20, 2015 has been            
+124AGxc  considered.                                                            
 124AG c  ACKN$                                                                  
 124AG C  CIT$ENSDF                                                              
 
 124AG    124AG IT DECAY (1.46 US)      2013LA11,2012KA36,2006TOZWENSDF    201508
 124AG  H TYP=FUL$AUT=BALRAJ SINGH$CUT=20-AUG-2015$CIT=ENSDF$                    
-124AG C  Reactions: 9BE(136XE,XG),(238U,FG)                                     
+124AG c  Reactions: {+9}Be({+136}Xe,X|g),({+238}U,F|g)                          
 124AG c  2013La11: E=750 MeV/nucleon {+136}Xe and {+238}U beams from GSI, SIS-18
 124AG2c  synchrotron. Targets: 1 and 4 g/cm{+2} Be. Detectors: FRS, ionization  
 124AG3c  chambers, multiwire chambers, scintillation detectors, RISING          
@@ -715,8 +718,8 @@
 124AG cL E$reverse ordering of the 75.5-155.6 |g cascade is also possible,      
 124AG2cL which will give a level at 75.5 keV instead of 155.6 keV               
 124AG  G 155.6     5  100    12 [E2]                    0.303               X   
-124AG CG $EG=155, IG=100 16 (2013La11)                                          
-124AG CG $EG=155.5 2, IG=100 20 (2006ToZW)                                      
+124AG cG $E|g=155, I|g=100 {I16} (2013La11)                                     
+124AG cG $E|g=155.5 {I2}, I|g=100 {I20} (2006ToZW)                              
 124AG  L 231.1+X   7   (1-)             1.47 US   20                         M3 
 124AG2 L %IT=100                                                                
 124AG cL J$from systematics and observed decay pattern (2013La11). However,     
@@ -726,7 +729,7 @@
 124AG2cL (2012Ka36), 1.3 |ms {I3} (2005WaZY)                                    
 124AG cL $Number of implanted fragments=5.7|*10{+4} (2012Ka36)                  
 124AG  G 75.5      5   32    7  (E1)                    0.363               X   
-124AG CG $EG=75, IG=74 38 (2013La11)                                            
+124AG cG $E|g=75, I|g=74 {I38} (2013La11)                                       
 124AG cG $|a(exp)=0.8 {I10} if mult(155|g)=E2, 0.4 {I8} if mult(155|g)=E2       
 124AGxcG (2013La11)                                                             
 
@@ -738,14 +741,14 @@
 124CD  XCCOULOMB EXCITATION                                                     
 124CD  XD125AG B-N DECAY                                                        
 124CD  Q 4.17E3    3 7359    4 1.444E4 3 -8846   4     2012WA38                 
-124CD CQ Note: Current evaluation has used the following Q record               
+124CD cQ $Note: Current evaluation has used the following Q record              
 124CD  Q 4170      407470    7014050   SY-8.99E3 14    2003AU03                 
 124CD cQ $ Uncertainty: 210 for S(p) (2003Au03)                                 
 124CD cL E         From a least-squares fit to E|g's assuming their             
 124CD2cL uncertainties to be 0.5 keV for decimal numbers and 1 keV for          
 124CD3cL integer numbers.                                                       
 124CD CL BAND(A)$ GS band                                                       
-124CD cL BAND(B)$ 5- band                                                       
+124CD CL BAND(B)$ 5- band                                                       
 124CD cL J         From band structure, unless otherwise noted                  
 124CD cG E,RI      From {+124}Ag |b{+-} decay                                   
 124CD PN                                                                     6  
@@ -1003,7 +1006,7 @@
 124CD cL E         From a least-squares fit to E|g's                            
 124CD2cL assuming |D(E|g)=1 keV for each |g ray.                                
 124CD CL BAND(A)$ GS band                                                       
-124CD cL BAND(B)$ 5- band                                                       
+124CD CL BAND(B)$ 5- band                                                       
 124CD  L 0.0         0+                                                     A   
 124CD  L 613.0     10(2+)                                                   A   
 124CD  G 613                                                                    
@@ -1029,7 +1032,7 @@
 124IN  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124IN2 H CUT=1-Apr-2008$                                                        
 124IN  Q 7.36E3    3 5.51E3  4 1.075E4 3 -7.64E3 3     2012WA38                 
-124IN CQ Note: Current evaluation has used the following Q record               
+124IN cQ $Note: Current evaluation has used the following Q record              
 124IN  Q 7360      505520    5010850   60-7650   90    2003AU03                 
 124IN  XA124CD B- DECAY                                                         
 124IN  XB124SN(T,3HE)                                                           
@@ -1053,7 +1056,7 @@
 124IN cL MOME2 $ from collinear fast-beam LASER spectroscopy                    
 124IN2cL (1989Ra17). 1987Eb02 gave measurement. Sternheimer correction was      
 124INxcL included. See also 2005St24 compilation.                               
-124IN4 L CONF=((P,G9/2)(N,D3/2)) (1979FO10)                                     
+124IN4 L CONF=((P,G9/2)(N,D3/2)) (1979Fo10)                                     
 124IN  L 36.53     4 (1,2)+                                                     
 124INX L XREF=A                                                                 
 124IN cL J         (M1) |g to (1)+; E1 |g from (2)-                             
@@ -1078,7 +1081,7 @@
 124IN2cL (1987Eb02,1989Ra17). 1987Eb02 gave measurement. Sternheimer correction 
 124IN3cL was included. Evaluation of hyperfine structure was made under         
 124INxcL assumption of J=8. See also 2005St24 compilation.                      
-124IN4 L CONF=((P,G9/2)(N,H11/2)) (1979FO10).                                   
+124IN4 L CONF=((P,G9/2)(N,H11/2)) (1979Fo10).                                   
 124IN  L 122       15                                                           
 124INX L XREF=B                                                                 
 124IN  L 179.88    4 (2)-                                                       
@@ -1177,7 +1180,7 @@
 124SN  XDCOULOMB EXCITATION                                                     
 124SN  XM128TE(D,6LI)                                                           
 124SN  Q -613.2    228489.2  2412093   20-6702   4     2012WA38                 
-124SN CQ Note: Current evaluation has used the following Q record               
+124SN cQ $Note: Current evaluation has used the following Q record              
 124SN  Q -616.5    218487.6  2612100   24-6688   19    2003AU03                 
 124SN tL $T{-1/2}(2|b{+-}(0|n+2|n)(0+ to 2{-1}+):                               
 124SN2tL    > 9.1|*10{+20} y (2008BaZZ)                                         
@@ -1214,7 +1217,7 @@
 124SN cL J(B)      From |g'(90|')/|g'(127|') and asymmetry in                   
 124SN2cL (pol |g,|g')                                                           
 124SN cL T         From DSA of |g's in (n,n'|g), unless otherwise noted         
-124SN cL T(H)      From |G{+2}\{-|g0}/|G{-|g} and branching ratios in (|g,|g')  
+124SN cL T(H)      From |G{+2}{-|g0}/|G{-|g} and branching ratios in (|g,|g')   
 124SN cG E         From weighted av from (n,n'|g) and {+124}In |b{+-} decay     
 124SN2cG (3.12 s), unless otherwise noted                                       
 124SN cG E(U)      From weighted av from (n,n'|g) and {+124}In |b{+-} decay     
@@ -1627,7 +1630,7 @@
 124SN  L    3490.18141-                0.0051 PS 5                          B   
 124SNX L XREF=KN                                                                
 124SN cL T         from (|g,|g'), other: 0.006 ps {I+4-3} in (n,n'|g)           
-124SN CL           BE1(G,G')=6.1E-05 7                                          
+124SN cL           B(E1)(|g,|g')=6.1|*10{+-5} {I7}                              
 124SN  G 3490.13   14100       E1                      1.52E-3              Y   
 124SNS G KC=6.47E-5 9$LC=7.42E-6 11$MC=1.440E-6 21$NC+=0.001447 21              
 124SNS G NC=2.72E-7 4$OC=2.39E-8 4$IPC=0.001447 21                              
@@ -1978,7 +1981,7 @@
 124SN  L     5842.6 71-                1.02 FS   8                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=6.4E-5 5                                           
+124SN cL           B(E1)(|g,|g')=6.4|*10{+-5} {I5}                              
 124SN  G 5842.5    7           E1                      0.00229              Z   
 124SNS G KC=3.30E-5 5$LC=3.77E-6 6$MC=7.31E-7 11$NC+=0.00225 4                  
 124SNS G NC=1.378E-7 20$OC=1.218E-8 17$IPC=0.00225 4                            
@@ -2015,7 +2018,7 @@
 124SN  L     6184.2 61-                0.94 FS   11                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=5.9E-5 7                                           
+124SN cL           B(E1)(|g,|g')=5.9|*10{+-5} {I7}                              
 124SN  G 6184.0    6           E1                                           Z   
 124SN  L     6236.7 71                 0.64 FS   6                          H   
 124SNX L XREF=N                                                                 
@@ -2028,12 +2031,12 @@
 124SN  L     6321.8 71-                0.70 FS   6                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=7.4E-5 7                                           
+124SN cL           B(E1)(|g,|g')=7.4|*10{+-5} {I7}                              
 124SN  G 6321.6    7           E1                                           Z   
 124SN  L     6369.3 71-                0.277 FS  16                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=18.2E-5 11                                         
+124SN cL           B(E1)(|g,|g')=18.2|*10{+-5} {I11}                            
 124SN  G 6369.1    7           E1                                           Z   
 124SN  L     6453.3 71                 1.30 FS   16                         H   
 124SNX L XREF=N                                                                 
@@ -2050,7 +2053,7 @@
 124SN  L     6524.2 51-                0.56 FS   6                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=8.3E-5 9                                           
+124SN cL           B(E1)(|g,|g')=8.3|*10{+-5} {I9}                              
 124SN  G 6524.0    5           E1                                           Z   
 124SN  L     6548.7 51                 0.65 FS   7                          H   
 124SNX L XREF=N                                                                 
@@ -2059,7 +2062,7 @@
 124SN  L     6561.0 71-                0.35 FS   3                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=13.1E-5 12                                         
+124SN cL           B(E1)(|g,|g')=13.1|*10{+-5} {I12}                            
 124SN  G 6560.8    7           E1                                           Z   
 124SN  L     6566.0 81                 0.85 FS   11                         H   
 124SNX L XREF=N                                                                 
@@ -2068,7 +2071,7 @@
 124SN  L     6584.3 61-                0.75 FS   8                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=6.0E-5 6                                           
+124SN cL           B(E1)(|g,|g')=6.0|*10{+-5} {I6}                              
 124SN  G 6584.1    6           E1                                           Z   
 124SN  L     6600.0 71                 1.4 FS    3                          H   
 124SNX L XREF=N                                                                 
@@ -2077,27 +2080,27 @@
 124SN  L     6635.8 61-                0.39 FS   3                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=11.4E-5 9                                          
+124SN cL           B(E1)(|g,|g')=11.4|*10{+-5} {I9}                             
 124SN  G 6635.6    6           E1                                           Z   
 124SN  L     6678.1 71-                0.42 FS   3                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=10.4E-5 9                                          
+124SN cL           B(E1)(|g,|g')=10.4|*10{+-5} {I9}                             
 124SN  G 6677.9    7           E1                                           Z   
 124SN  L     6683.5 81-                0.71 FS   9                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=6.1E-5 8                                           
+124SN cL           B(E1)(|g,|g')=6.1|*10{+-5} {I8}                              
 124SN  G 6683.3    8           E1                                           Z   
 124SN  L     6705.6 81-                0.97 FS   14                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.5E-5 6                                           
+124SN cL           B(E1)(|g,|g')=4.5|*10{+-5} {I6}                              
 124SN  G 6705.4    8           E1                                           Z   
 124SN  L     6713.8 71-                0.52 FS   5                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=8.3E-5 8                                           
+124SN cL           B(E1)(|g,|g')=8.3|*10{+-5} {I8}                              
 124SN  G 6713.6    7           E1                                           Z   
 124SN  L     6722.5 61                 0.66 FS   7                          H   
 124SNX L XREF=N                                                                 
@@ -2106,7 +2109,7 @@
 124SN  L     6764.4 81-                0.58 FS   7                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=7.2E-5 9                                           
+124SN cL           B(E1)(|g,|g')=7.2|*10{+-5} {I9}                              
 124SN  G 6764.2    8           E1                                           Z   
 124SN  L     6775.8 81                 0.84 FS   15                         H   
 124SNX L XREF=N                                                                 
@@ -2115,22 +2118,22 @@
 124SN  L     6790.8 81-                0.71 FS   8                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=5.8E-5 7                                           
+124SN cL           B(E1)(|g,|g')=5.8|*10{+-5} {I7}                              
 124SN  G 6790.6    8           E1                                           Z   
 124SN  L     6808.2 61(+)              1.08 FS   14                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BM1(G,G')=0.35 5                                             
+124SN cL           B(M1)(|g,|g')=0.35 {I5}                                      
 124SN  G 6808.0    6           (M1)                                         Z   
 124SN  L     6847.3 81-                0.90 FS   10                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.5E-5 5                                           
+124SN cL           B(E1)(|g,|g')=4.5|*10{+-5} {I5}                              
 124SN  G 6847.1    8           E1                                           Z   
 124SN  L     6902.3 81-                1.13 FS   14                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.5E-5 4                                           
+124SN cL           B(E1)(|g,|g')=3.5|*10{+-5} {I4}                              
 124SN  G 6902.1    8           E1                                           Z   
 124SN  L     6928.4 8(1)               1.4 FS    4                          H   
 124SNX L XREF=N                                                                 
@@ -2151,7 +2154,7 @@
 124SN  L     7032.7 71-                0.97 FS   11                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.9E-5 4                                           
+124SN cL           B(E1)(|g,|g')=3.9|*10{+-5} {I4}                              
 124SN  G 7032.5    7           E1                                           Z   
 124SN  L     7062.4 91                 2.6 FS    6                          H   
 124SNX L XREF=N                                                                 
@@ -2180,7 +2183,7 @@
 124SN  L     7295.7 71-                0.63 FS   5                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=5.3E-5 4                                           
+124SN cL           B(E1)(|g,|g')=5.3|*10{+-5} {I4}                              
 124SN  G 7295.5    7           E1                                           Z   
 124SN  L     7308.7 91                 1.7 FS    4                          H   
 124SNX L XREF=N                                                                 
@@ -2193,7 +2196,7 @@
 124SN  L     7337.7 71-                0.76 FS   11                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.3E-5 6                                           
+124SN cL           B(E1)(|g,|g')=4.3|*10{+-5} {I6}                              
 124SN  G 7337.5    7           E1                                           Z   
 124SN  L     7344.6 71                 1.06 FS   21                         H   
 124SNX L XREF=N                                                                 
@@ -2202,22 +2205,22 @@
 124SN  L     7394.7 41-                0.93 FS   15                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.5E-5 6                                           
+124SN cL           B(E1)(|g,|g')=3.5|*10{+-5} {I6}                              
 124SN  G 7394.5    4           E1                                           Z   
 124SN  L     7487.8 71-                0.72 FS   9                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.3E-5 6                                           
+124SN cL           B(E1)(|g,|g')=4.3|*10{+-5} {I6}                              
 124SN  G 7487.6    7           E1                                           Z   
 124SN  L     7536.7 71-                0.70 FS   11                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.4E-5 7                                           
+124SN cL           B(E1)(|g,|g')=4.4|*10{+-5} {I7}                              
 124SN  G 7536.5    7           E1                                           Z   
 124SN  L     7551.1 61-                0.83 FS   12                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.6E-5 5                                           
+124SN cL           B(E1)(|g,|g')=3.6|*10{+-5} {I5}                              
 124SN  G 7550.9    6           E1                                           Z   
 124SN  L     7567.1101                 1.33 FS   18                         H   
 124SNX L XREF=N                                                                 
@@ -2226,22 +2229,22 @@
 124SN  L     7576.1 71-                0.96 FS   12                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.1E-5 4                                           
+124SN cL           B(E1)(|g,|g')=3.1|*10{+-5} {I4}                              
 124SN  G 7575.9    7           E1                                           Z   
 124SN  L     7596.6101-                0.64 FS   6                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.7E-5 4                                           
+124SN cL           B(E1)(|g,|g')=4.7|*10{+-5} {I4}                              
 124SN  G 7596.4    10          E1                                           Z   
 124SN  L     7604.0 81-                0.59 FS   8                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=5.0E-5 7                                           
+124SN cL           B(E1)(|g,|g')=5.0|*10{+-5} {I7}                              
 124SN  G 7603.7    8           E1                                           Z   
 124SN  L     7642.9 81-                1.22 FS   24                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=2.4E-5 5                                           
+124SN cL           B(E1)(|g,|g')=2.4|*10{+-5} {I5}                              
 124SN  G 7642.6    8           E1                                           Z   
 124SN  L     7666.3 71                 1.9 FS    3                          H   
 124SNX L XREF=N                                                                 
@@ -2254,7 +2257,7 @@
 124SN  L     7684.2111-                0.92 FS   17                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.1E-5 6                                           
+124SN cL           B(E1)(|g,|g')=3.1|*10{+-5} {I6}                              
 124SN  G 7683.9    11          E1                                           Z   
 124SN  L     7691.5 71                 1.08 FS   18                         H   
 124SNX L XREF=N                                                                 
@@ -2267,12 +2270,12 @@
 124SN  L     7747.7 71-                0.76 FS   8                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.7E-5 4                                           
+124SN cL           B(E1)(|g,|g')=3.7|*10{+-5} {I4}                              
 124SN  G 7747.4    7           E1                                           Z   
 124SN  L     7759.4 41-                0.62 FS   6                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=4.5E-5 4                                           
+124SN cL           B(E1)(|g,|g')=4.5|*10{+-5} {I4}                              
 124SN  G 7759.1    4           E1                                           Z   
 124SN  L     7770.9 61                 1.09 FS   20                         H   
 124SNX L XREF=N                                                                 
@@ -2289,12 +2292,12 @@
 124SN  L     7815.6 51-                0.345 FS  25                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=7.9E-5 6                                           
+124SN cL           B(E1)(|g,|g')=7.9|*10{+-5} {I6}                              
 124SN  G 7815.3    5           E1                                           Z   
 124SN  L     7863.7 81-                0.90 FS   11                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=3.0E-5 4                                           
+124SN cL           B(E1)(|g,|g')=3.0|*10{+-5} {I4}                              
 124SN  G 7863.4    8           E1                                           Z   
 124SN  L     7872.4 61                 0.78 FS   12                         H   
 124SNX L XREF=N                                                                 
@@ -2303,7 +2306,7 @@
 124SN  L     7880.5 51-                0.39 FS   3                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=6.9E-5 5                                           
+124SN cL           B(E1)(|g,|g')=6.9|*10{+-5} {I5}                              
 124SN  G 7880.2    5           E1                                           Z   
 124SN  L     7905.4121                 1.6 FS    3                          H   
 124SNX L XREF=N                                                                 
@@ -2324,7 +2327,7 @@
 124SN  L     7999.2 91-                0.90 FS   12                         H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=2.8E-5 4                                           
+124SN cL           B(E1)(|g,|g')=2.8|*10{+-5} {I4}                              
 124SN  G 7998.9    9           E1                                           Z   
 124SN  L     8112.1161                 1.22 FS   18                         H   
 124SNX L XREF=N                                                                 
@@ -2357,7 +2360,7 @@
 124SN  L     8270.1 71(+)              0.81 FS   6                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BM1(G,G')=0.26 2                                             
+124SN cL           B(M1)(|g,|g')=0.26 {I2}                                      
 124SN  G 8269.8    7           (M1)                                         Z   
 124SN  L     8350.4131                 1.44 FS   19                         H   
 124SNX L XREF=N                                                                 
@@ -2366,7 +2369,7 @@
 124SN  L     8376.5111-                0.78 FS   7                          H   
 124SNX L XREF=N                                                                 
 124SN2 L FLAG=B                                                                 
-124SN CL           BE1(G,G')=2.9E-5 2                                           
+124SN cL           B(E1)(|g,|g')=2.9|*10{+-5} {I2}                              
 124SN  G 8376.2    11          E1                                           Z   
 124SN  L     8423.1 71                 0.92 FS   9                          H   
 124SNX L XREF=N                                                                 
@@ -2767,7 +2770,7 @@
 124SN cL E         Comparison of E(levels) with other reactions indicates       
 124SN2cL (t,p) values are higher by 6,7,8,12, and 10, for the 1138, 2109,       
 124SN3cL 2333, 2438, and 2612 peaks, respectively.                              
-124SN CL L(A)      JPI=4+ (see adopted levels).                                 
+124SN cL L(A)      J|p=4+ (see adopted levels).                                 
 124SN CL S         LABEL=SIGMA(30 DEG) MB/SR                                    
 124SN  L 0.0                                           0        0.238           
 124SN  L 1138      5                                   2        0.0058          
@@ -2809,23 +2812,23 @@
 124SN c  1998Go07: Nuclear resonance fluorescence(NRF) with 4.1, 7.5 and        
 124SN2c  10 MeV unpolarized bremsstrahlung and 12 MeV linearly polarized        
 124SN3c  bremsstrahlung; enriched target; measured |g, |g'(90|')/|g'(127|')     
-124SN4c  and, asymmetry; deduced |G{+2}\{-|g0}/|G{-|g}, J, |p, B(E1), B(M1)     
+124SN4c  and, asymmetry; deduced |G{+2}{-|g0}/|G{-|g}, J, |p, B(E1), B(M1)      
 124SN c  1994Go25: Nuclear resonance fluorescence with 4.1 MeV unpolarized,     
 124SN2c  10 MeV unpolarized and 12 MeV linearly polarized bremsstrahlung;       
 124SN3c  enriched target; measured |g, |g'(90|')/|g'(127|'), asymmetry;         
-124SN4c  deduced  |G{+2}\{-|g0}/|G{-|g}.                                        
+124SN4c  deduced  |G{+2}{-|g0}/|G{-|g}.                                         
 124SN c  1999Br12: Nuclear resonance fluorescence (NRF) with 4.3 MV Dynamitron; 
 124SN2c  enriched target > 96 %                                                 
 124SN c  2000Br05: Nuclear resonance fluorescence (NRF) with 4.3 MV Dynamitron; 
 124SN2c  Angular distribution, linear polarization.                             
-124SN CL $         BE1 AND BM1 VALUES OF LEVELS ABOVE 4.2 MEV WERE CALCULATED   
-124SN2CL BY ASSUMING WIDTHG0/WIDTHG=1.0 (1998Go07).                             
+124SN cL $B(E1) and B(M1) values of levels above 4.2 MeV were calculated        
+124SN2cL by assuming |G{-|g0}/|G{-|g}=1.0 (1998Go07).                           
 124SN cL E         From 1998Go07, unless otherwise indicated.                   
 124SN cL E(A)      From 2005Br05.                                               
 124SN cL J         From |g'(90|')/|g'(127|') and linear polarization, unless    
 124SN2cL otherwise indicated.                                                   
 124SN cL J(C)      From adopted levels.                                         
-124SN cL T         From |G{+2}\{-|g0}/|G{-|g} and branching ratios,             
+124SN cL T         From |G{+2}{-|g0}/|G{-|g} and branching ratios,              
 124SN2cL unless otherwise indicated. For levels above 3710 keV, half-lives were 
 124SN3cL obtained under the assumption of |G{-0}=|G as:                         
 124SN4cL T{-1/2} (in fs) = 0.4562 (1/|G in eV)                                  
@@ -2841,32 +2844,32 @@
 124SNxcG 1994Go25                                                               
 124SN  L 0.0         0+                                                     C   
 124SN  L     1131.8 42+                0.93 PS   13             0.49      7 A   
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g}                                   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g}                                    
 124SN2 L FLAG=C                                                                 
 124SN  G 1131.8    4            Q                                           A   
 124SN  L     2426.5 52+                0.72 PS   18             0.41      10A   
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g} and branching(2426|g)=0.65 {I5}   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g} and branching(2426|g)=0.65 {I5}    
 124SN2cL (see adopted gammas)                                                   
 124SN2 L FLAG=C                                                                 
-124SN cL           |G{+2}\{-|g0}/|G{-|g} from 1994Go25. 2005Br05 gives          
+124SN cL           |G{+2}{-|g0}/|G{-|g} from 1994Go25. 2005Br05 gives           
 124SN2cL 2.1 {I11} but it seems to be misprinted.                               
 124SN  G 2426.5     5          (Q)                                          A   
 124SN  L     3214.8 42+                0.044 PS  6              8.9       10A   
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g} and branching(3214|g)=0.85 {I7}   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g} and branching(3214|g)=0.85 {I7}    
 124SN2cL (see adopted gammas)                                                   
 124SN2 L FLAG=C                                                                 
 124SN  G 3214.8    4           Q                                            A   
 124SN  L     3490.1 31-                0.0051 PS 5              90        10A   
 124SN2 L BE1=6.1E-05 7                                                          
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g}                                   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g}                                    
 124SN  G 3490.1    3           E1                                           A   
 124SNF G FLAG=B                                                                 
 124SN  L     3697.4 51                 0.034 PS  6              11.3      17A   
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g} and branching(3697|g)=0.85 {I8}   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g} and branching(3697|g)=0.85 {I8}    
 124SN2cL (see adopted gammas)                                                   
 124SN  G 3697.4    5           D                                            A   
 124SN  L     3710.5 52+                0.054 PS  9              6.6       10A   
-124SN cL T         from |G{+2}\{-|g0}/|G{-|g} and branching(3697|g)=0.78 {I7}   
+124SN cL T         from |G{+2}{-|g0}/|G{-|g} and branching(3697|g)=0.78 {I7}    
 124SN2cL (see adopted gammas)                                                   
 124SN2 L FLAG=C                                                                 
 124SN  G 3710.5    5           (Q)                                          A   
@@ -3279,10 +3282,10 @@
 124SN  G 997.86    2 9.3     7 M1+E2     +3.2    +7-5                       B   
 124SN cG           A{-2}=+0.115 {I6}, A{-4}=-0.022 {I8}; |g-pol=0.76 {I6}       
 124SN cG MR        from 2005Ba02. 1990De50 gives +3.4 {|4}                      
-124SN CG           Branching ratio = 0.983 {I1} (2005BA02)                      
+124SN cG           Branching ratio =0.983 {i1} (2005Ba02)                       
 124SN  G 2129.82   140.25    2 (E2)                                         A   
 124SN cG           A{-2}=+0.23 {I4}, A{-4}=-0.04 {I5}                           
-124SN CG           Branching ratio = 0.017 {I1} (2005BA02)                      
+124SN cG           Branching ratio =0.017 {i1} (2005Ba02)                       
 124SN  L 2192.18    3(0+)              0.55 PS   GT                             
 124SN cL T         other: > 1.4 ps (2005Ba02)                                   
 124SN  G 1060.42   2 1.59    13                                                 
@@ -3327,10 +3330,10 @@
 124SN  G 558.81    120.094   10                                                 
 124SN cG           A{-2}=+0.09 {I6}, A{-4}=+0.11 {I9}                           
 124SN cG E,RI      from unplaced |g in 1990De50. Placement is from 2005Ba02.    
-124SN CG           Branching ratio = 0.22 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.22 {i1} (2005Ba02)                        
 124SN  G 1556.77   5 0.44    4                                                  
 124SN cG           A{-2}=0.00 {I2}, A{-4}=-0.00 {I3}; |g-pol=0.9 {I4}           
-124SN CG           Branching ratio = 0.78 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.78 {i1} (2005Ba02)                        
 124SN  L    2701.79 35-                                                         
 124SN  G 133.52    130.141   12D,D+Q                                            
 124SN cG           A{-2}=-0.11 {I6}, A{-4}=0.                                   
@@ -3341,16 +3344,16 @@
 124SN  G 573.89    120.107   11D+Q       -0.4    +4-8                           
 124SN cG E,RI      from unplaced |g in 1990De50. Placement is from 2005Ba02.    
 124SN cG M,MR      from 2005Ba02                                                
-124SN CG           Branching ratio = 0.09 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.09 {i1} (2005Ba02)                        
 124SN  G 601.4     2 0.065   8                                                  
 124SN cG           not reported in 2005Ba02                                     
 124SN  G 1571.43   2 1.48    12M1+E2     -0.27   4                          B   
 124SN cG           A{-2}=+0.038 {I12}, A{-4}=+0.006 {I17}; |g-pol=2.0 {I3}      
 124SN cG M         other: -0.25 {I8} or +6.4 {I+6-2} (2005Ba02)                 
-124SN CG           Branching ratio = 0.75 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.75 {i1} (2005Ba02)                        
 124SN  G 2703.31   8 0.33    4 (E2)                                         A   
 124SN cG           A{-2}=+0.20 {I2}, A{-4}=-0.05 {I5}                           
-124SN CG           Branching ratio = 0.16 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.16 {i1} (2005Ba02)                        
 124SN  L 2753.06    34-                                                         
 124SN  G 150.3     2 0.061   8 D(+Q)                                            
 124SN cG           A{-2}=-0.30 {I15}, A{-4}=+0.06 {I26}                         
@@ -3363,26 +3366,26 @@
 124SN  G 717.6     5           Q                                                
 124SN cG E         from 2005Ba02. uncertainty is not given. evaluator assumed   
 124SN2cG the uncertainty is 0.5 keV.                                            
-124SN CG M         FROM 2005BA02, MR=-0.02 10                                   
+124SN cG M         from 2005Ba02, |d=-0.02 {I10}                                
 124SN  L 2836.60    43+                0.28 PS   GT                             
 124SN cL T         other: > 0.6 ps (2005Ba02)                                   
 124SN  G 614.77    6 0.25    2 D+Q                                              
 124SN cG           A{-2}=-0.20 {I7}, A{-4}=+0.13 {I9}                           
 124SN cG MR        +0.4 {I2} or +1.9 {I10};                                     
 124SN2cG other: > 10 or -0.06 {I16} (2005Ba02)                                  
-124SN CG           Branching ratio = 0.20 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.20 {i1} (2005Ba02)                        
 124SN  G 706.98    4 0.97    8 M1+E2     +2.1    3                          B   
 124SN cG           A{-2}=+0.41 {I2}, A{-4}=+0.05 {I3}; |g-pol=0.7 {I2}          
 124SN cG MR        other: +0.60 {I+15-10} or +2.7 {I+10-7} (2005Ba02)           
-124SN CG           Branching ratio = 0.58 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.58 {i1} (2005Ba02)                        
 124SN  G 735.34    180.183   18D+Q       -0.94   10                             
 124SN cG           A{-2}=+0.27 {I4}, A{-4}=-0.10 {I6}                           
 124SN cG MR        other: -0.9 {I5} (2005Ba02)                                  
-124SN CG           Branching ratio = 0.05 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.05 {i1} (2005Ba02)                        
 124SN  G 1704.91   8 0.34    3 D+Q       +1.5    3                              
 124SN cG           A{-2}=+0.54 {I6}, A{-4}=+0.23 {I7}                           
 124SN cG MR        other: +2.7 {I7} (2005Ba02)                                  
-124SN CG           Branching ratio = 0.161 {I5} (2005BA02)                      
+124SN cG           Branching ratio =0.161 {i5} (2005Ba02)                       
 124SN  L    2855.14 56-                                                         
 124SN  G 650.51    4 0.59    5 M1(+E2)   +0.02   3                          B   
 124SN cG           A{-2}=-0.23 {I2}, A{-4}=-0.03 {I3}; |g-pol=0.54 {I13}        
@@ -3398,30 +3401,30 @@
 124SN cG E         from 2005Ba02. uncertainty is not given. evaluator assumed   
 124SN2cG the uncertainty is 0.5 keV.                                            
 124SN cG RI        from branching ratio to to 1747-keV |g in 2005Ba02.          
-124SN CG           Branching ratio = 0.059 {I4} (2005BA02)                      
+124SN cG           Branching ratio =0.059 {i4} (2005Ba02)                       
 124SN  G 686.2     2 0.100   11                                                 
 124SN cG           A{-2}=+0.21 {I12}, A{-4}=-0.16 {I17}                         
 124SN cG           the transition is from 2005Ba02. excitation function and     
 124SN2cG coincidence data supports the placement. 1990De50 reports              
 124SN3cG that the 686.2-keV transition is from the 4269.8-keV level.            
-124SN CG           Branching ratio = 0.096 {I4} (2005BA02)                      
+124SN cG           Branching ratio =0.096 {i4} (2005Ba02)                       
 124SN  G 749.05    100.21    2 D,D+Q                                            
 124SN cG           A{-2}=-0.14 {I6}, A{-4}=-0.17 {I8}; |g-pol=1.4 {I+6-4}       
 124SN cG           not reported in 2005Ba02                                     
 124SN  G 776.7     2 0.104   12Q                                                
 124SN cG MR        -0.08 {I+17-28} from 2005Ba02.                               
 124SN cG           A{-2}=+0.14 {I7}, A{-4}=-0.01 {I10}                          
-124SN CG           Branching ratio = 0.094 {I4} (2005BA02)                      
+124SN cG           Branching ratio =0.094 {i4} (2005Ba02)                       
 124SN  G 1746.95   5 0.91    8 M1+E2     +0.67   8                          B   
 124SN cG           A{-2}=+0.34 {I3}, A{-4}=+0.01 {I4}; |g-pol=1.4 {I+8-5}       
 124SN cG MR        +0.67 {I8} if J|p=2+, +2.6 {I4} if J|p=3+ in 1990De50.       
 124SN2cG 2005Ba02 gives +0.4 {I+9-1} or +1.0 {I+3-7}                            
-124SN CG           Branching ratio = 0.717 {I7} (2005BA02)                      
+124SN cG           Branching ratio =0.717 {i7} (2005Ba02)                       
 124SN  G 2878.6    5 0.043   4 Q                                                
 124SN cG E         from 2005Ba02. uncertainty is not given. evaluator assumed   
 124SN2cG the uncertainty is 0.5 keV.                                            
 124SN cG RI        from branching ratio to to 1747-keV |g in 2005Ba02.          
-124SN CG           Branching ratio = 0.034 {I3} (2005BA02)                      
+124SN cG           Branching ratio =0.034 {i3} (2005Ba02)                       
 124SN  L 2958.12    64+                0.9 PS    GT                             
 124SN cL T         from 2005Ba02                                                
 124SN  G 531.1     2 0.122   12(Q)                                              
@@ -3434,16 +3437,16 @@
 124SN cG RI        from branching ratio to 1826-keV |g in 2005Ba02 and          
 124SN2cG I|g in 1990De50.                                                       
 124SN cG M,MR      from 2005Ba02                                                
-124SN CG           Branching ratio = 0.24 {I4} (2005BA02)                       
+124SN cG           Branching ratio =0.24 {i4} (2005Ba02)                        
 124SN  G 856.55    130.22    2 (M1+E2)                                          
 124SN cG           A{-2}=-0.12 {I4}, A{-4}=-0.06 {I7}                           
 124SN cG MR        -1.0 {I4} or -6 {I+18-14}; -1.0 is 45% probable (1990De50)   
 124SN2cG other: > 20 or -0.9 {I6}                                               
-124SN CG           Branching ratio = 0.20 {I1} (2005BA02)                       
+124SN cG           Branching ratio =0.20 {i1} (2005Ba02)                        
 124SN  G 1826.38   7 0.47    4                                                  
 124SN cG           A{-2}=+0.34 {I3}, A{-4}=-0.05 {I4}                           
 124SN cG MR        -0.06 {I10} (M3/E2) (2005Ba02)                               
-124SN CG           Branching ratio = 0.56 {I3} (2005BA02)                       
+124SN cG           Branching ratio =0.56 {i3} (2005Ba02)                        
 124SN  L    2988.04 33-                0.55 PS   GT                             
 124SN  G 234.95    7 0.157   10D(+Q)     -0.07   11                             
 124SN cG           A{-2}=+0.04 {I4}, A{-4}=+0.07 {I6}                           
@@ -3748,8 +3751,8 @@
 124SN c  1966Ki04: E(d)=15 MeV, FWHM=40 keV (1966Ki04), parity indicated by     
 124SN2c  cross section ratio at 40|' and 60|'; others: 1961Co07, 1962Jo05,      
 124SN3c  1974Co06                                                               
-124SN CL J         FROM INTENSITY RATIO OF CROSS SECTIONS AT 40 DEG AND 60 DEG  
-124SN2CL (1966KI04)                                                             
+124SN cL J         From intensity ratio of cross sections at 40|' and 60|'      
+124SN2cL (1966Ki04)                                                             
 124SN  L 0.0                                                                    
 124SN  L 1130        +                                                          
 124SN  L 2130                                                                   
@@ -3825,7 +3828,7 @@
 124SN cL BE2       Average of 0.161 {I4} (1970St20) and 0.170 {I4} (1975Gr30).  
 124SN2cL Others: 0.22 {I4} (relative value to B(E2)(0+ to 2+, {+122}Sn)=0.26    
 124SN3cL {I5}) (1961An07), 0.18 {I2} (1968La26), 0.188 {I13} (1970Kl06)         
-124SN3 L G=-0.15 10 (1980HA19)                                                  
+124SN3 L G=-0.15 10 (1980Ha19)                                                  
 124SN  L 2102        4+                3.7 PS    4                          A   
 124SN cL           B(E2)(2+ to 4+)=0.032 {I4}                                   
 124SN cL BE2       From 1981Jo03, value renormalized to B(E2)(0+ to 2+)=0.166   
@@ -3877,7 +3880,7 @@
 124SB  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124SB2 H CUT=1-Apr-2008$                                                        
 124SB  Q 2904.3    166467.50 6 7094    3 -4.32E3 4     2012WA38                 
-124SB CQ Note: Current evaluation has used the following Q record               
+124SB cQ $Note: Current evaluation has used the following Q record              
 124SB  Q 2904.3    156467.50 6 7088.8  29-4310   40    2003AU03                 
 124SB  XA124SB IT DECAY (93 S)                                                  
 124SB  XB124SB IT DECAY (20.2 M)                                                
@@ -5331,7 +5334,7 @@
 124TE  XQCOULOMB EXCITATION                                                     
 124TE  XR127I(MU,XNG)                                                           
 124TE  Q -3159.6   199424.48 9 8589.5  16-1851.6 17    2012WA38                 
-124TE CQ Note: Current evaluation has used the following Q record               
+124TE cQ $Note: Current evaluation has used the following Q record              
 124TE  Q -3159.6   199423.97 178589.4  15-1844.4 24    2003AU03                 
 124TE cL E         From a least-squares fit to the adopted E|g's. Others are    
 124TE2cL average of reaction data                                               
@@ -5379,7 +5382,7 @@
 124TES G KC=0.00420 6$LC=0.000566 8$MC=0.0001132 16$NC+=2.45E-5 4               
 124TES G NC=2.22E-5 4$OC=2.33E-6 4                                              
 124TE cG M         from K/L ratio in {+124}I |e decay                           
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE  L 1248.5811 254+                1.4 PS    +14-5                          
 124TEX L XREF=ABCDEGIJKLMNOPR                                                   
 124TE cL J         L=0+2 in ({+3}He,d) from 7/2+;                               
@@ -5388,8 +5391,8 @@
 124TEB G BE2W=(97.529 4)                                                        
 124TES G KC=0.00351 5$LC=0.000467 7$MC=9.35E-5 13$NC+=2.03E-5 3                 
 124TES G NC=1.84E-5 3$OC=1.94E-6 3                                              
-124TE CG E         from 2000He14.                                               
-124TE CG M         GG(THETA) AND EKC IN 124SB B- DECAY                          
+124TE cG E         from 2000He14.                                               
+124TE cG M         |g|g(|q) and |a(K)exp in {+124}Sb |b{+-} decay               
 124TE  L 1325.5131 242+                1.04 PS   +21-14                         
 124TEX L XREF=ACDEFGIJKLMNOQR                                                   
 124TE2 L BE2=0.019 5                                                            
@@ -5400,13 +5403,13 @@
 124TEB G BM1W=0.0467 7                                                          
 124TES G KC=0.00271 4$LC=0.000352 5$MC=7.02E-5 10$NC+=1.529E-5 22               
 124TES G NC=1.382E-5 20$OC=1.471E-6 22                                          
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE  G 1325.504  4 16.1    5 E2                      8.27E-4                  
 124TEB G BE2W=0.49 +5-10                                                        
 124TES G KC=0.000693 10$LC=8.48E-5 12$MC=1.685E-5 24$NC+=3.16E-5 5              
 124TES G NC=3.33E-6 5$OC=3.62E-7 5$IPC=2.79E-5 4                                
-124TE CG E         from 2000He14.                                               
-124TE CG M         EKC IN (N,G) AND G(THETA) IN (N,N'G)                         
+124TE cG E         from 2000He14.                                               
+124TE cG M         |a(K)exp in (n,|g) and |g(|q) in (n,n'|g)                    
 124TE  L 1657.283  220+                0.55 PS   +14-7                          
 124TEX L XREF=ACDEFGJKLMNO                                                      
 124TE cL J         L=0 in (d,p) from 1/2+; |g|g(|q) in (n,|g) E=thermal         
@@ -5414,9 +5417,9 @@
 124TEB G BE2W=20 4                                                              
 124TES G KC=0.001115 16$LC=0.0001392 20$MC=2.77E-5 4$NC+=6.05E-6 9              
 124TES G NC=5.46E-6 8$OC=5.90E-7 9                                              
-124TE CG M         GG(THETA) AND EKC IN (N,G) E=THERMAL                         
+124TE cG M         |g|g(|q) and |a(K)exp in (n,|g) E=thermal                    
 124TE  G 1658.1    12          E0                               0.016     3     
-124TE CG M         FROM (N,G)                                                   
+124TE cG M         from (n,|g)                                                  
 124TE cG  $ q{-K}{+2}(E0/E2)=0.087 {I23}, X(E0/E2)=0.014 {I4},                  
 124TE2cG |r{+2}(E0)=0.012 {I3} (2005Ki02, evaluation)                           
 124TE  L 1746.958  116+                                                         
@@ -5430,7 +5433,7 @@
 124TEX L XREF=CDEFGIJKLMN                                                       
 124TE cL J         L=0 in (d,p) from 1/2+; |g|g(|q) in (n,|g) E=thermal         
 124TE  G 226.4                 E0                               0.070     11    
-124TE CG M         FROM (N,G)                                                   
+124TE cG M         from (n,|g)                                                  
 124TEF G FL=1657.283                                                            
 124TE  G 557.43    3 100.0   10E2                      0.00604                  
 124TEB G BE2W=3.5E+2 +7-10                                                      
@@ -5439,7 +5442,7 @@
 124TE cG M         from |g|g(|q) in (n,|g) E=thermal and                        
 124TE2cG J|p of relevant levels                                                 
 124TE  G 1883.3                E0                               0.317     11    
-124TE CG M         FROM (N,G) E=THERMAL                                         
+124TE cG M         from (n,|g) E=thermal                                        
 124TE  L 1957.902   84+                                                         
 124TEX L XREF=ACDEFGIJKLMNOR                                                    
 124TE cL J         L=4 in (p,p'); |g|g(|q) in {+124}Sb |b{+-} decay (60.20 d)   
@@ -5448,7 +5451,7 @@
 124TE  G 709.303   13100.0   7 M1+E2(+E0)-0.18   5     0.00402                  
 124TES G KC=0.00349 5$LC=0.000429 7$MC=8.53E-5 13$NC+=1.87E-5 3                 
 124TES G NC=1.689E-5 25$OC=1.85E-6 3                                            
-124TE CG           GG(THETA) AND CEK IN 124SB B- DECAY                          
+124TE cG           |g|g(|q) and ce(K) in {+124}Sb |b{+-} decay                  
 124TE cG RI        Average of |B- decay, |e decay, (n,|g) E=thermal             
 124TE2cG and (n,n'|g)                                                           
 124TE  G 1355.169  1178.5    19E2(+M3)   -0.32   +25-180.0011 4                 
@@ -5456,7 +5459,7 @@
 124TES G NC=4.5E-6 16$OC=4.9E-7 17$IPC=3.2E-5 4                                 
 124TE cG RI        Average of |B- decay, |e decay, (n,|g) E=thermal             
 124TE2cG and (n,n'|g)                                                           
-124TE CG           GG(THETA) AND EKC IN 124SB B- DECAY                          
+124TE cG           |g|g(|q) and |a(K)exp in {+124}Sb |b{+-} decay               
 124TE cG MR        from 1993Go10                                                
 124TE  L 2039.293   33+                0.55 PS   +14-7                          
 124TEX L XREF=A(*)C(*)D(*)EF(*)GI(*)J(*)K(*)L(*)M(*2032)N(*2037)O(*2037)R(*)    
@@ -5504,13 +5507,13 @@
 124TE  G 766.01    121.80    3 E0+E2,M1                0.0030 4                 
 124TES G KC=0.0026 4$LC=0.00033 3$MC=6.5E-5 6$NC+=1.43E-5 14                    
 124TES G NC=1.29E-5 13$OC=1.40E-6 15                                            
-124TE CG M         FROM EKC IN 124SB B- DECAY                                   
+124TE cG M         from |a(K)exp in {+124}Sb |b{+-} decay                       
 124TE  G 843.7     6  0.28   8                                                  
 124TE  G 1488.886  18100.0   6 M1(+E2)   +0.10   23    8.29E-416                
 124TEB G BM1W=(0.022 8)$BE2W=(0.1 +4-10)                                        
 124TES G KC=0.000659 14$LC=7.92E-5 16$MC=1.57E-5 3$NC+=7.51E-5 12               
 124TES G NC=3.11E-6 7$OC=3.42E-7 7$IPC=7.17E-5 11                               
-124TE CG M         FROM EKC IN 124SB B- DECAY AND (N,G) E=THERMAL               
+124TE cG M         from |a(K)exp in {+124}Sb |b{+-} decay and (n,|g) E=thermal  
 124TE  G 2091.19   10 29.4   3                                                  
 124TE cG           Reported in (n,|g) E=thermal only; not reported in           
 124TE2cG {+124}Sb |b{+-} decay (60.20 d), {+124}I |e decay and (n,n'|g)         
@@ -5530,7 +5533,7 @@
 124TE  G 856.84    6 9.2     9 M1,E2                   0.0023 3                 
 124TES G KC=0.00202 25$LC=0.00025 3$MC=5.0E-5 5$NC+=1.09E-5 12                  
 124TES G NC=9.9E-6 10$OC=1.07E-6 12                                             
-124TE CG           FROM EKC IN (N,G) E=THERMAL                                  
+124TE cG           From |a(K)exp in (n,|g) E=thermal                            
 124TE  G 1579.70   4 100.0   10M1+E2(+E0)-0.17   7     7.71E-4                  
 124TES G KC=0.000579 9$LC=6.95E-5 11$MC=1.379E-5 20$NC+=0.0001079 16            
 124TES G NC=2.73E-6 4$OC=3.00E-7 5$IPC=0.0001048 15                             
@@ -5580,21 +5583,21 @@
 124TEB G BE1W=(6.4E-5 23)$BM2W=(0.13 +26-13)                                    
 124TES G KC=0.000569 9$LC=6.78E-5 11$MC=1.343E-5 22$NC+=2.94E-6 5               
 124TES G NC=2.65E-6 5$OC=2.89E-7 5                                              
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE cG M,MR       From |g|g(|q) and |a(K)exp in {+124}Sb |b{+-}               
 124TE2cG decay (60.20 d)                                                        
 124TE  G 1045.125  4 3.87    4 E1(+M2)   -0.03   2     5.67E-410                
 124TEB G BE1W=(5.0E-5 18)$BM2W=(0.19 +26-19)                                    
 124TES G KC=0.000494 9$LC=5.87E-5 11$MC=1.163E-5 21$NC+=2.55E-6 5               
 124TES G NC=2.30E-6 4$OC=2.51E-7 5                                              
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE cG M,MR       From |g|g(|q) and |a(K)exp in {+124}Sb |b{+-}               
 124TE2cG decay (60.20 d)                                                        
 124TE  G 1690.971  4 100.0   3 E1+M2     +0.010  +3-4  6.15E-4                  
 124TEB G BE1W=0.00030 11$BM2W=0.05 4                                            
 124TES G KC=0.000213 3$LC=2.50E-5 4$MC=4.94E-6 7$NC+=0.000372 6                 
 124TES G NC=9.78E-7 14$OC=1.071E-7 15$IPC=0.000371 6                            
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE cG M         From |g|g(|q) and |a(K)exp in {+124}Sb |b{+-}                
 124TE2cG decay (60.20 d)                                                        
 124TE cG MR        from averaged A{-2} and A{-4} values of |g|g(|q)             
@@ -5715,7 +5718,7 @@
 124TE  L 2529.60   101+                                                         
 124TEX L XREF=EFGI(*2540)JLO(*2525)                                             
 124TE cL J         L=0 in (d,p) from 1/2+ and |g(|q) in (n,n'|g);               
-124TE2cL 1989GoZK gave 2 or 3 to the spin from |g(|q) but the A2 and A4         
+124TE2cL 1989GoZK gave 2 or 3 to the spin from |g(|q) but the A{-2} and A{-4}   
 124TE3cL values are consistent with |DJ=0 or 1 to 2+ state.                     
 124TE  G 1204.1    3  9      3                                                  
 124TE  G 1926.86   10100.0   20M1(+E2)   -0.14   10    6.97E-4                  
@@ -5837,7 +5840,7 @@
 124TES G KC=0.000303 5$LC=3.58E-5 6$MC=7.09E-6 10$NC+=0.0001314 19              
 124TES G NC=1.403E-6 20$OC=1.534E-7 22$IPC=0.0001298 19                         
 124TE cG M         from |g|g(|q) and |a(K)exp in {+124}Sb |b{+-} decay (60.20 d)
-124TE CG E         from 2000He14.                                               
+124TE cG E         from 2000He14.                                               
 124TE  G 1445.08   4 6.02    7 E1(+M2)   +0.10   9     0.000524                 
 124TES G KC=0.00029 4$LC=3.4E-5 4$MC=6.7E-6 8$NC+=0.000186 5                    
 124TES G NC=1.34E-6 16$OC=1.46E-7 18$IPC=0.000184 5                             
@@ -6028,8 +6031,8 @@
 124TE cG MR        from 1989GoZK                                                
 124TE  L 2865.262  183-                                                         
 124TEX L XREF=AEDK                                                              
-124TE cL J         |g's to 3- and 5-;Q |g to 5-; |g(|q) in (|a,2n|g) suggests 7,
-124TE2cL but conflicts |g transition to 3-                                      
+124TE cL J         |g's to 3- and 5-; Q |g to 5-; |g(|q) in (|a,2n|g) suggests  
+124TE2cL 7, but conflicts |g transition to 3-                                   
 124TE  G 530.231   15100.0   18Q                                                
 124TE cG M         from |g(|q) in (|a,2n|g)                                     
 124TE  G 571.41    22 45     3                                                  
@@ -6055,7 +6058,7 @@
 124TE cL           T{-1/2}=0.25 ps {I9} if J=1, T{-1/2}=0.23 ps {I8} if J=2     
 124TE2cL from (|g,|g')                                                          
 124TE  G 2884.2      100                                                        
-124TE CG E         FROM (G,G),(G,G')                                            
+124TE cG E         from (|g,|g),(|g,|g')                                        
 124TE  L 2886.05    33-                                                         
 124TEX L XREF=ACEGI(*2884.9)JKM(*2894)                                          
 124TE cL J         |g(|q) in (n,n'|g); E1+M2 |g to 2+                           
@@ -6083,7 +6086,7 @@
 124TE cL           T{-1/2}=0.25 ps {I9} if J=1, T{-1/2}=0.22 ps {I8} if J=2     
 124TE2cL from (|g,|g')                                                          
 124TE  G 2897.3      100                                                        
-124TE CG E         FROM (G,G),(G,G')                                            
+124TE cG E         from (|g,|g),(|g,|g')                                        
 124TE  L    2902.71 3(5)                                                        
 124TEX L XREF=DJKL                                                              
 124TE cL J         |g(|q) in (|a,2n|g)                                          
@@ -6521,7 +6524,7 @@
 124TE cL           T{-1/2}=0.30 ps {I14} if J=1, T{-1/2}=0.28 ps {I13} if J=2   
 124TE2cL from (|g,|g')                                                          
 124TE  G 3302.0      100                                                        
-124TE CG E         FROM (G,G),(G,G')                                            
+124TE cG E         from (|g,|g),(|g,|g')                                        
 124TE  L 3307.37    67                                                          
 124TEX L XREF=D                                                                 
 124TE cL J         |g(|q) in (|a,2n|g)                                          
@@ -6543,7 +6546,7 @@
 124TE cG M,MR      from |g(|q) in (|a,2n|g)                                     
 124TE  L 3336.51   132+,3+,4+                                                   
 124TEX L XREF=EI(3330)J                                                         
-124TE CL J         L=2 IN (D,P);|g to 2+ and 4+                                 
+124TE cL J         L=2 in (d,p); |g to 2+ and 4+                                
 124TE  G 2010.88   20 46     6                                                  
 124TE  G 2087.98   17 100    7                                                  
 124TE  L 3348.68   25 1,2+                                                      
@@ -6965,7 +6968,7 @@
 124TE  G 637.96    9                                                            
 124TE2 G FL=3350.958                                                            
 124TE cG E         The uncertainty of the weighted average |g energies was      
-124TE2CG too small, the evaluator assumed an uncertainty of 3 times of that.    
+124TE2cG too small, the evaluator assumed an uncertainty of 3 times of that.    
 124TE  G 697.826   5 100     4 Q                                                
 124TE cG M         from |g(|q) in (|a,2n|g)                                     
 124TE  L 3989.1     9 0+ TO 3+                                                  
@@ -7035,7 +7038,7 @@
 124TE2cL (|g,|g')                                                               
 124TE  G 3487.2    3  92     4                                                  
 124TE  G 4090.24   17 100    9                                                  
-124TE CG E,RI      FROM (N,G) E=THERMAL                                         
+124TE cG E,RI      from (n,|g) E=thermal                                        
 124TE  L 4099.2     4 0+ TO 3+                                                  
 124TEX L XREF=E                                                                 
 124TE cL J         |g to 2+ and |g from 0+,1+ capture state.                    
@@ -7948,7 +7951,7 @@
 124TE2c  The 2039 keV level has doublet structure according to 2000Do11.        
 124TE cL E         From a least-squares fit to E|g's                            
 124TE cL J         From adopted levels                                          
-124TE CL J(A)      Doublet                                                      
+124TE cL J(A)      Doublet                                                      
 124TE cE TI        From I|g imbalance                                           
 124TE cE $         %I|b{++}{-exp}=23.0 {I5} (2001ElZZ), 22.0 {I5} (2007Qa02)    
 124TE cG $         |a(K)exp values were calculated by using I|g of 1998Wa18     
@@ -8044,17 +8047,17 @@
 124TE  G 1355.20   9 0.583   23E2(+M3)   -0.32   +25-180.0011 4                 
 124TES G KC=0.0009 3$LC=0.00011 4$MC=2.3E-5 8$NC+=3.72E-5 19                    
 124TES G NC=4.5E-6 16$OC=4.9E-7 17$IPC=3.2E-5 4                                 
-124TE DG CC        M3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
+124TE DG CC        M3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
 124TE  L 2039.34    62+ AND 3+                                              A   
 124TE  E                         0.027  6  9.73  11             0.027      6    
 124TES E CK=0.8537$CL=0.1157$CM+=0.03064                                        
 124TE  G 713.75    8 1.24    3                                               C  
-124TE CG           Doublet                                                      
+124TE cG           Doublet                                                      
 124TE cG           |a(K)exp=0.014 {I3} (1971Zh01)                               
 124TE  G 790.76    8 0.412   17                                              C  
-124TE CG           Doublet                                                      
+124TE cG           Doublet                                                      
 124TE  G 1436.64   8 1.22    4                                                  
-124TE CG           Doublet                                                      
+124TE cG           Doublet                                                      
 124TE  L 2091.67    82+                                                         
 124TE  E                         0.203 5   8.81   4             0.203     5     
 124TES E CK=0.8534$CL=0.1159$CM+=0.03072                                        
@@ -8238,7 +8241,7 @@
 124TE    122SN(A,2NG)                  1998WA18,1991LE16         08NDS    200807
 124TE  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124TE2 H CUT=1-Apr-2008$                                                        
-124TE c  1998Wa18: {+122}Sn(|a,2n|g) enriched target 92.2%;E=18, 20.5, 22.5,    
+124TE c  1998Wa18: {+122}Sn(|a,2n|g) enriched target 92.2%; E=18, 20.5, 22.5,   
 124TE2c  26 MeV; Compton-suppression spectrometer and 40 cm{+3} intrinsic Ge    
 124TE3c  detector with FWHM=1.4 keV at 122 keV and FWHM=1.9 keV at 1.4 MeV for  
 124TE4c  excitation functions; E |? 23 MeV Compton-suppression spectrometer and 
@@ -8462,13 +8465,13 @@
 124TE  G 1355.164  1423.1    5 Q                                             C  
 124TE  L 2039.291  162+ AND 3+                                              A   
 124TE  G 713.736   1115.7    4                                                  
-124TE CG M,MR      1998WA18 GIVES M AND MR, BUT THIS TRANSITION IS A DOUBLET.   
+124TE cG M,MR      1998Wa18 gives M and |d, but this transition is a doublet.   
 124TE cG MR        +0.23 {I2}                                                   
 124TE  G 790.71    3 5.47    16                                                 
-124TE CG M,MR      1998WA18 GIVES M AND MR, BUT THIS TRANSITION IS A DOUBLET.   
+124TE cG M,MR      1998Wa18 gives M and |d, but this transition is a doublet.   
 124TE cG MR        -0.30 {I2} or -2.3 {I2}                                      
 124TE  G 1436.47   1414.6    4                                                  
-124TE CG M,MR      1998WA18 GIVES M AND MR, BUT THIS TRANSITION IS A DOUBLET.   
+124TE cG M,MR      1998Wa18 gives M and |d, but this transition is a doublet.   
 124TE cG MR        +0.52 {I2}                                                   
 124TE  G 2039.31   8 3.19    18                                              C  
 124TE  L 2225.004  224+                                                         
@@ -8507,7 +8510,7 @@
 124TE  G 636.58    5 2.59    17(D)                                           C  
 124TE  G 847.48    5 2.52    13                                              C  
 124TE  G 1345.939  1512.0    3 D                                             C  
-124TE CG M,MR      OTHER: D+Q MR=-1.0 9 (1991Le16)                              
+124TE cG M,MR      other: D+Q |d=-1.0 {I9} (1991Le16)                           
 124TE  L 2619.06   10(3)                                                        
 124TE  G 1370.48   102.59    23D                                             C  
 124TE  L   2664.354206                                                          
@@ -8669,7 +8672,7 @@
 124TE  L 3836.44   10(9)                                                        
 124TE  G 1172.02   9 5.1     7 (D)                                           C  
 124TE2 G FL=2664.41                                                             
-124TE CG           CONTAMINATED BY A TRANSITION IN ANOTHER NUCLEUS.             
+124TE cG           Contaminated by a transition in another nucleus.             
 124TE  L 3845.20   118                                                          
 124TE  G 812.38    101.64    14D                                             C  
 124TE  L 3850.52    511                                                         
@@ -8822,7 +8825,7 @@
 124TE c  2000Do11: enriched {+123}TeO{-2} target; measured Doppler-shifted E|g, 
 124TE2c  I|g and lifetime via Gamma Ray Induced Doppler broadening(GRID)        
 124TE3c  technique by using the two-axis flat-crystal spectrometer GAMS4.       
-124TE4c  deduced BE2. Compared with theory.                                     
+124TE4c  deduced B(E2). Compared with theory.                                   
 124TE c  1995Ge06,1995Ge02: enriched target (70.4%), Ge detectors FWHM=2.3 keV  
 124TE2c  at 1.3 MeV and                                                         
 124TE3c  1.9 keV at 602 keV, primary and secondary |g's, |g|g coin;             
@@ -8922,7 +8925,7 @@
 124TE cL E         Least-squares fits of E|g's based on the level scheme of     
 124TE2cL 1995Ge06                                                               
 124TE cL J         From adopted levels, unless otherwise noted.                 
-124TE2CL 2006Vo09 gives JPI values without any discussions.                     
+124TE2cL 2006Vo09 gives J|p values without any discussions.                     
 124TE cL T$ From Doppler broadening (GRID technique) (2000Do11),                
 124TE2cL unless otherwise indicated.                                            
 124TE3cL Value given corresponds to minimum |h{+2}; upper and lower limits are  
@@ -9113,8 +9116,8 @@
 124TE  L 1657.28    7 0+                0.55 PS  +14-7                          
 124TE cL T$ >0.14 ps, <0.62 ps (2000Do11)                                       
 124TE  G 1054.49   10 1.820  18E2                                               
-124TE CG RI$ uncertainty of 0% in table I of 2006Vo09 seems a misprint,         
-124TE2CG the compilers assign 1%, as for some other strong |g rays              
+124TE cG RI$uncertainty of 0% in table I of 2006Vo09 seems a misprint,          
+124TE2cG the compilers assign 1%, as for some other strong |g rays              
 124TE cG $|a(K)exp=0.00096 {I17}, |a(L)exp=0.00010 {I5}                         
 124TE  G 1658.2    20          E0                               0.00040   8 M   
 124TE cG E         from 1995Ge06                                                
@@ -10155,7 +10158,7 @@
 124TE  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124TE2 H CUT=1-Apr-2008$                                                        
 124TE  H TYP=MOD$AUT=E.A. McCutchan$DAT=5-OCT-2022$COM=provided E for           
-124TE 2H previously assigned SN+X level, now SN+0.26                            
+124TE 2H $previously assigned S(n)+x level, now S(n)+0.26                       
 124TE c  1991Ca13: filtered neutron beam, E(n)=2 and 24 keV with FWHM=1 keV     
 124TE c  1969Bu05: neutron capture was averaged over many neutron resonances    
 124TE2c  (E(n)|>100 eV) in order to average out Porter-Thomas fluctuations      
@@ -10405,7 +10408,7 @@
 124TE c  1995Ge06,1995Ge02: enriched target (90.7%), HPGe                       
 124TE c  1968Sc13: rotating source, rotating scatterer, {+124}Sb source, NaI(Tl)
 124TE cL E         From 1995Ge06                                                
-124TE cL T $Calculated from gW|G{-0}\{+2}/|G.                                   
+124TE cL T $Calculated from gW|G{-0}{+2}/|G.                                    
 124TE2cL Others: 1961Ak02, 1963Zi02, 1965Ak01                                   
 124TE cL J         From adopted levels.                                         
 124TE2cL Dipole transitions are more likely in case of strongly                 
@@ -10565,10 +10568,10 @@
 124TE  G 713.78    2 2.00    20M1+E2     -3.9    2                              
 124TE  G 790.73    3 0.66    7 D+Q       -4.3    3                              
 124TE  G 1436.56   3 0.64    6 D+Q       +3      +15-2                          
-124TE CG RI,MR     FROM 1990BE50                                                
+124TE cG RI,MR     from 1990Be50                                                
 124TE  L   2039.312252+                                                         
 124TE  G 1436.56   3 1.99    20D+Q       +0.13   4                              
-124TE CG MR        FROM 1990BE50                                                
+124TE cG MR        from 1990Be50                                                
 124TE  G 2039.36   6 1.13    11E2                                               
 124TE  L    2091.59 32+                                                         
 124TE  G 1488.88   3 2.13    21M1+E2     -0.12   2                              
@@ -10757,7 +10760,7 @@
 124TE2c  enriched target; |s(|q)                                                
 124TE cL J         From 1970Ch14                                                
 124TE CL S         LABEL=DS/DW (MB/SR)                                          
-124TE CL S         MEASUREMENT WAS DONE 90 DEG                                  
+124TE cL S         Measurement was done 90|'                                    
 124TE c  Other: 1966Ki04                                                        
 124TE  L 0.0         0+                                         20900           
 124TE  L 604       4 2+                                2        663             
@@ -10832,7 +10835,7 @@
 124TE  L 1325        2+                0.4 PS    2                              
 124TE cL E         From 1962Ga13                                                
 124TE cL T         from B(E2)                                                   
-124TE2 L BE2=0.019 5 (1962GA13)                                                 
+124TE2 L BE2=0.019 5 (1962Ga13)                                                 
 124TE  L 2300        3-                0.17 PS   6                              
 124TE2 L BE3=0.09 3                                                             
 124TE cL E         From 1979Sa05                                                
@@ -11070,7 +11073,7 @@
 124I   XB125TE(P,2NG)                                                           
 124I   XC(HI,XNG)                                                               
 124I   Q 295       3 7493    4 5482.5  19-1373   8     2012WA38                 
-124I  CQ Note: Current evaluation has used the following Q record               
+124I  cQ $Note: Current evaluation has used the following Q record              
 124I   Q 295       3 7493    4 5482.0  19-1365   8     2003AU03                 
 124I  cL E         From a least-squares fit to E|g's                            
 124I  cL J         From |g(|q) and multipolarity of |g's in (p,n|g) and         
@@ -11079,11 +11082,11 @@
 124I 2cL {+125}Te(p,2n|g), unless otherwise indicated                           
 124I  CL BAND(A)$  BAND 1 CONF=((P,H11/2)(N,H11/2))                             
 124I  CL BAND(B)$  BAND 2 CONF=((P,G7/2)(N,H11/2)), FAVORED (P,G7/2) COUPLED    
-124I 2CL FAVORED (N,H11/2)                                                      
+124I 2cL favored (n,h11/2)                                                      
 124I  CL BAND(C)$  BAND 3 CONF=((P,G7/2)(N,H11/2)), UNFAVORED (P,G7/2) COUPLED  
-124I 2CL FAVORED (N,H11/2)                                                      
+124I 2cL favored (n,h11/2)                                                      
 124I  CL BAND(D)$  BAND 4 CONF=((P,G7/2)(N,H11/2)), FAVORED (P,G7/2) COUPLED    
-124I 2CL UNFAVORED (N,H11/2)                                                    
+124I 2cL unfavored (n,h11/2)                                                    
 124I  CL BAND(E)$  BAND 5 CONF=((P,G9/2)(N,H11/2))                              
 124I  CL BAND(F)$  BAND 6 CONF=((P,G7/2)(N,H11/2)(P,11/2,+2))                   
 124I  CL BAND(G)$  BAND 7 CONF=((P,G7/2)(N,D3/2))                               
@@ -11657,7 +11660,7 @@
 124I B G BE1W=1.49E-5 15                                                        
 124I   L 123.04    6 (4-)              9.6 NS    10                             
 124I  cL J         1997DaZY gives 4- without any discussions. 1982Bu12 gave     
-124I 2cL 2- or 3- from |g(|q) data, but A{-2} value is consistent with DJ = 2.  
+124I 2cL 2- or 3- from |g(|q) data, but A{-2} value is consistent with |DJ = 2. 
 124I  cL T         from (152|g,168|g,174|g)(123|g)(t)                           
 124I   G 123.05    7 13.4    6 (M1,E2)                   0.63 22             C  
 124I   L 150.55    9 (+)                                                        
@@ -11863,11 +11866,11 @@
 124I  cL T         From |g|g(t) in 2003MoZQ.                                    
 124I  CL BAND(A)$  BAND 1 CONF=((P,H11/2)(N,H11/2))                             
 124I  CL BAND(B)$  BAND 2 CONF=((P,G7/2)(N,H11/2)), FAVORED (P,G7/2) COUPLED    
-124I 2CL FAVORED (N,H11/2)                                                      
+124I 2cL favored (n,h11/2)                                                      
 124I  CL BAND(C)$  BAND 3 CONF=((P,G7/2)(N,H11/2)), UNFAVORED (P,G7/2) COUPLED  
-124I 2CL FAVORED (N,H11/2)                                                      
+124I 2cL favored (n,h11/2)                                                      
 124I  CL BAND(D)$  BAND 4 CONF=((P,G7/2)(N,H11/2)), FAVORED (P,G7/2) COUPLED    
-124I 2CL UNFAVORED (N,H11/2)                                                    
+124I 2cL unfavored (n,h11/2)                                                    
 124I  CL BAND(E)$  BAND 5 CONF=((P,G9/2)(N,H11/2))                              
 124I  CL BAND(F)$  BAND 6 CONF=((P,G7/2)(N,H11/2)(P,11/2,+2))                   
 124I  CL BAND(G)$  BAND 7 CONF=((P,G7/2)(N,D3/2))                               
@@ -12059,11 +12062,11 @@
 124XE  XE124XE(G,G')                                                            
 124XE  XF82SE(48CA,6NG)                                                         
 124XE  Q -5930     9 10484   107006    4 -718    4     2012WA38                 
-124XE CQ Note: Current evaluation has used the following Q record               
+124XE cQ $Note: Current evaluation has used the following Q record              
 124XE  Q -5929     9 10483   107006    4 -680    10    2003AU03                 
-124XE CQ Q-        Other: 5902(2001Ko07), small HPGe detector,experimental      
-124XE2CQ response function compared with the response function calculated       
-124XE3CQ by EGS4.                                                               
+124XE cQ Q-        Other: 5902(2001Ko07), small HPGe detector,experimental      
+124XE2cQ response function compared with the response function calculated       
+124XE3cQ by egs4.                                                               
 124XE c  Isotope shift was measured in 1981Bo07                                 
 124XE tL $T{-1/2}(2|b{++}(0|n))(0+ to 0+):                                      
 124XE2tL   > 3.5|*10{+17} y (68 % confidence level) (1990Ba22)                  
@@ -12089,21 +12092,21 @@
 124XE cL J         From Multipolarity of depopulation gammas                    
 124XE2cL and band assignment, unless otherwise indicated                        
 124XE cL J(B)      From |g|g(|q) in (|g,|g')                                    
-124XE cL BAND(G)$ The g.s. band                                                 
+124XE CL BAND(G)$ The g.s. band                                                 
 124XE CL BAND(F)$ Band based on 12+.                                            
 124XE2cL Continuation of g.s. band                                              
 124XE CL BAND(A)$ Band based on 5-, |a=1                                        
 124XE CL BAND(a)$ Band based on 8-, |a=0                                        
 124XE CL BAND(E)$ Band based on 12+                                             
-124XE cL BAND(M)$ Band based on 9-.                                             
+124XE CL BAND(M)$ Band based on 9-.                                             
 124XE CL BAND(H)$ Band based on 7-, |a=1                                        
 124XE CL BAND(h)$ Band based on 6-, |a=0                                        
 124XE CL BAND(J)$ Quasi |g-band, |a=1                                           
 124XE CL BAND(j)$ Quasi |g-band, |a=0                                           
-124XE cL BAND(Z)$ Band based on 12+, |a=0.                                      
-124XE cL BAND(z)$ Band based on 13+, |a=1.                                      
-124XE cL BAND(C)$ Band based on 14+                                             
-124XE cL BAND(c)$ KPI=4+                                                        
+124XE CL BAND(Z)$ Band based on 12+, |a=0.                                      
+124XE CL BAND(z)$ Band based on 13+, |a=1.                                      
+124XE CL BAND(C)$ Band based on 14+                                             
+124XE CL BAND(c)$ KPI=4+                                                        
 124XE CL BAND(L)$ KPI=0+ band                                                   
 124XE cG E         Average of {+124}Cs |e decay and (HI,xn|g) or from           
 124XE2cG {+82}Se({+48}Ca,6n|g)                                                  
@@ -12316,10 +12319,10 @@
 124XEX L XREF=AD                                                                
 124XE cL J         log| {Ift}=6.01 from 1+, |g's to 2+ and 4+                   
 124XE  G 1326.44   1014.3    14                                                 
-124XE CG           NOT OBSERVED IN (HI,XNG)                                     
+124XE cG           Not observed in (HI,xn|g)                                    
 124XE  G 1358.63   9 46      4                                               C  
 124XE  G 1851.53   10100     9                                               C  
-124XE CG           NOT OBSERVED IN (HI,XNG)                                     
+124XE cG           Not observed in (HI,xn|g)                                    
 124XE  L 2222.78   16(4,5)                                                      
 124XEX L XREF=A                                                                 
 124XE cL J         |g's to 4+ and 3+                                            
@@ -12482,7 +12485,7 @@
 124XE  G 1509.8    3 100     10                                                 
 124XE2 G FL=1247.63                                                             
 124XE cG E         The uncertainty maybe was too small,                         
-124XE2CG the evaluator assumed an uncertainty of 3 times of that.               
+124XE2cG the evaluator assumed an uncertainty of 3 times of that.               
 124XE  G 2759.13   10100     10                                                 
 124XE2 G FL=0.0                                                                 
 124XE  L 2768.68   187+                                                         
@@ -13780,20 +13783,20 @@
 124XE cL E(X)$ Extension of quasi-gamma band                                    
 124XE cL E(Y)$ Fork structure of band based on 12(+)                            
 124XE cL J$ From adopted levels                                                 
-124XE cL BAND(G)$ The g.s. band                                                 
+124XE CL BAND(G)$ The g.s. band                                                 
 124XE CL BAND(F)$ Band based on 12+.                                            
 124XE2cL Continuation of g.s. band                                              
 124XE CL BAND(A)$ Band based on 5-, |a=1                                        
 124XE CL BAND(a)$ Band based on 8-, |a=0                                        
 124XE CL BAND(E)$ Band based on 12+                                             
-124XE cL BAND(M)$ Band based on 9-.                                             
+124XE CL BAND(M)$ Band based on 9-.                                             
 124XE CL BAND(H)$ Band based on 7-, |a=1                                        
 124XE CL BAND(h)$ Band based on 6-, |a=0                                        
 124XE CL BAND(J)$ Quasi |g-band, |a=1                                           
 124XE CL BAND(j)$ Quasi |g-band, |a=0                                           
-124XE cL BAND(Z)$ Band based on 12+, |a=0.                                      
-124XE cL BAND(z)$ Band based on 13+, |a=1.                                      
-124XE cL BAND(C)$ Band based on 14+                                             
+124XE CL BAND(Z)$ Band based on 12+, |a=0.                                      
+124XE CL BAND(z)$ Band based on 13+, |a=1.                                      
+124XE CL BAND(C)$ Band based on 14+                                             
 124XE cG $ The DCO ratios correspond to gates on |DJ=2, quadrupole transitions  
 124XE2cG and expected DCO=1.0 for |DJ=2, quadrupole and 0.55 for |DJ=1, dipole  
 124XE3cG transitions.                                                           
@@ -14324,17 +14327,17 @@
 124XE    122TE(3HE,N)                  1979AL14                  08NDS    200807
 124XE  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124XE2 H CUT=1-Apr-2008$                                                        
-124XE c  1979Al14: E({+3}He)=25.4 MeV, pulse |G=1 ns; TOF,                      
+124XE c  1979Al14: E({+3}He)=25.4 MeV, pulse |G=1 ns; tof,                      
 124XE2c  |q=0|'-22|'; enriched target 95.42%; DWBA analysis; deduced            
 124XE3c  J|p, L                                                                 
-124XE CL J         FROM ADOPTED LEVELS                                          
+124XE cL J         From adopted levels                                          
 124XE CL S         LABEL=SIGMA (0 DEG) (MB/SR)                                  
 124XE  L 0.0         0+                                0        334             
 124XE  L 1650      400+                                0        122             
 124XE  L 2310      60(0+)                              0+2      67              
-124XE CL           SIGMA=41 (14 DEG) IF JP=2+                                   
+124XE cL           |s=41 (14|') if jp=2+                                        
 124XE  L 3.04E+3   10                                  (0)+2                    
-124XE CL           SIGMA LT 43 IF JP=0+, 45 (14 DEG) IF JP=2+                   
+124XE cL           |s<43 if jp=0+, 45 (14|') if jp=2+                           
 
 124XE    124XE(G,G')                   2006VO04                  08NDS    200807
 124XE  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
@@ -14431,7 +14434,7 @@
 124XE c  2006Mu04: Xe beam on {+58}Ni, E=555, 556, 553, 563, 571 and 579 MeV;   
 124XE2c  measured |g, B(E2) and B(E3)                                           
 124XE c  2006Ch26: {+124}Xe beam on movable {+93}Nb target, E=54.9 MeV/u;       
-124XE2c  measured |g, lifetime with TOF                                         
+124XE2c  measured |g, lifetime with tof                                         
 124XE c  1975Go18: ({+16}O,{+16}O') E=36, 42 MeV, semi, measured {+16}O'-|g coin
 124XE PN                                                                     6  
 124XE  L 0.0         0+                                                         
@@ -14466,10 +14469,11 @@
 124XE c  1984Ga21,1983Ha38,1982GaZH: {+122}Te(|a,2n|g), {+114}Cd({+13}C,3n|g),  
 124XE2c  {+108}Pd({+19}F,p2n|g); measured |g, |g|g coin, |g(|q), excitation     
 124XE3c  functions, ce, T{-1/2}                                                 
-124XE C  2004SA47: 110PD(18O,4NG), E=80 MEV, EUROBALL, 1.1 MG/CM**2 THICK SELF- 
-124XE2C  SUPPORTING PD FOIL; MEASURED EG, IG, GG, LIFETIMES.                    
-124XE3C  LIFETIMES WERE MEASURED BY DIFFERENTIAL DECAY CURVE METHOD (DDCM).     
-124XE C  1998SA25: 123TE(A,3NG), E=40 MEV; MEASURED G, ANGULAR DISTRIBUTION.    
+124XE c  2004Sa47: {+110}Pd({+18}O,4n|g), E=80 MeV, euroball, 1.1 mg/cm{+2}     
+124XE2c  thick self- supporting Pd foil; measured E|g, I|g, |g|g, lifetimes.    
+124XE3c  Lifetimes were measured by differential decay curve method (ddcm).     
+124XE c  1998Sa25: {+123}Te(|a,3n|g), E=40 MeV; measured |g, angular            
+124XExc  distribution.                                                          
 124XE c  1998Go03: {+110}Pd({+18}O,4n|g), E=66 MeV,                             
 124XE2c  1.2 mg/cm{+2} self supporting {+110}Pd foil;                           
 124XE3c  measured lifetimes using the recoil-distance Doppler-shift technique   
@@ -14583,7 +14587,7 @@
 124XE CL BAND(J)$ Quasi |g-band, |a=1                                           
 124XE CL BAND(j)$ Quasi |g-band, |a=0                                           
 124XE CL BAND(L)$ KPI=0+ band                                                   
-124XE cL BAND(Z)$(12) dipole band.                                              
+124XE CL BAND(Z)$(12) dipole band.                                              
 124XE cL T         From lifetime by recoil distance measurement (2004Sa47),     
 124XE2cL unless otherwise indicated.                                            
 124XE cG E         From the average of the data of 2001We13, 1997ScZU, 1984Ga21,
@@ -14602,7 +14606,7 @@
 124XE2cG by |g angular correlation information.                                 
 124XE cG M(B)      Mult. assigned by evaluators based on                        
 124XE2cG the |DJ and |d values from 1997ScZU. D for |DJ=1, |d=0; Q for |DJ=2;   
-124XE3cG D+Q for |DJ=1,|d|=0 or |DJ=0;D(+Q) for |DJ=1,|d not given.             
+124XE3cG D+Q for |DJ=1,|d|=0 or |DJ=0; D(+Q) for |DJ=1,|d not given.            
 124XE4cG And the |DJ and |d                                                     
 124XE5cG were determined by measuring |g angular correlation informations,      
 124XE6cG but the |g angular informations were not given.                        
@@ -14618,7 +14622,7 @@
 124XE  G 353.90    9 100       E2                       0.0249                  
 124XES G KC=0.0207 7$LC=0.00334 10$MC=0.00068 2$NC+=0.00017 1                   
 124XE  L     846.50102+                  12.3 PS 21                         j   
-124XE CL T         OTHER: 6.9 PS 14 (1982GAZH).                                 
+124XE cL T         other: 6.9 ps {I14} (1982GaZH).                              
 124XE  G 492.48    12100     10M1+E2     +8      +8-2                           
 124XES G CC=0.0094$KC=0.00795 3$LC=0.00116$MC=0.00024                           
 124XE cG MR        from 2001We13.                                               
@@ -14634,11 +14638,11 @@
 124XES G CC=0.00793$KC=0.00666 20$LC=0.00095 3                                  
 124XE cG           |a(K)exp=0.0071 {I2}                                         
 124XE  L    1247.61113+                  6.2 PS  7                          J   
-124XE CL T         OTHER: 6.2 PS 14 (1982GAZH).                                 
+124XE cL T         other: 6.2 ps {I14} (1982GaZH).                              
 124XE  G 368.85    1513      2 D(+Q)                                        B   
 124XE cG MR$+0.21 {I3} or +3.85 {I+57-45}(2001We13).                            
 124XE2cG |d listed as +0.21 {I19} in table 4 of 2001We13 is a misprint.         
-124XE2cG See also 123TE(3HE,2NG):XUNDL-2.                                       
+124XE2cG See also {+123}Te({+3}He,2n|g):XUNDL-2.                                
 124XE  G 401.05    1561      6 M1+E2     +0.32   5      0.0192 1                
 124XES G KC=0.0166 1$LC=0.00215$MC=0.00043$NC+=0.00011                          
 124XE cG MR$others:+16 {I+16-8} or +7.8 {I+79-26} (2001We13), 0.14 {I+43-3}     
@@ -14652,7 +14656,7 @@
 124XE  G 422.4     3 10      4                                                  
 124XE  G 915.1     3 100     12                                                 
 124XE  L    1437.89124+                  2.1 PS  7                          j   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH).                      
+124XE cL T$from recoil distance Doppler shift (1982GaZH).                       
 124XE  G 559.10    1744      4 M1+E2     +2.3    +8-4                           
 124XES G CC=0.00699 13$KC=0.00591 12$LC=0.00081 1                               
 124XE cG MR        from 2001We13. Others:                                       
@@ -14675,7 +14679,7 @@
 124XE  G    1274.6 3 46      8                                                  
 124XE  G    1628.6 3 100     16                                                 
 124XE  L    1836.85125+                  3.99 PS 17                         J   
-124XE CL T         OTHER: 3.1 PS 4 (1982GAZH).                                  
+124XE cL T         other: 3.1 ps {I4} (1982GaZH).                               
 124XE  G     288.5 3 2       1                                                  
 124XE  G 399.00    1514      2 M1+E2     +5.2    +26-13 0.0173 1                
 124XES G KC=0.0145 1$LC=0.00224$MC=0.00046$NC+=0.00011                          
@@ -14692,13 +14696,13 @@
 124XE  L    1873.3216(4+)                                                   C   
 124XE  G     435.5 3 32      9                                                  
 124XE  G     625.8 3 86      11D+Q                                              
-124XE CG M,MR        0.24 {I+7-7} OR 3.4 {I+10-9} (2001WE13).                   
+124XE cG M,MR      0.24 {I+7-7} or 3.4 {I+10-9} (2001We13).                     
 124XE  G     994.4 3 52      9 D+Q       -0.18   +19-21                         
-124XE CG M,MR        FROM 2001WE13.                                             
+124XE cG M,MR      from 2001We13.                                               
 124XE  G    1026.9 3 100     12                                                 
 124XE  L    1897.93243(-)                                                       
 124XE  G    1544.0 3 100       D+Q       +0.05   +3-3                           
-124XE CG M,MR        FROM 2001WE13.                                             
+124XE cG M,MR      from 2001We13.                                               
 124XE  L    1994.2423                                                           
 124XE  G    1147.7 3                                                            
 124XE  G    1640.3 3                                                            
@@ -14707,7 +14711,7 @@
 124XE  G    1135.8 3 27      6                                                  
 124XE  G    1660.6 3 100     13Q                                                
 124XE  L    2143.65156+                  4.2 PS                             j   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH). DT NOT GIVEN.        
+124XE cL T$from recoil distance Doppler shift (1982GaZH). |DT{-1/2} not given.  
 124XE  G 595.5     3 23      3 M1+E2     -0.54   +12-18                         
 124XES G CC=0.00700 14$KC=0.0060 2$LC=0.00076 1                                 
 124XE cG           |a(K)exp=0.0037 {I7}                                         
@@ -14724,7 +14728,7 @@
 124XE  G    1343.9 3 100     14                                                 
 124XE  L    2226.20175(-)                                                   A   
 124XE  G 1347.35   21100       D(+Q)     +0.02   +10-6                          
-124XE CG M,MR        FROM 2001WE13.                                             
+124XE cG M,MR      from 2001We13.                                               
 124XE  L     2279.2 4                                                           
 124XE  G    1400.4 3 100                                                        
 124XE  L     2281.5 4                                                           
@@ -14747,7 +14751,7 @@
 124XE  L     2380.8 45                                                          
 124XE  G 942.9     3 100       D+Q                                              
 124XE cG E         from 2001We13 and assumed an uncertainty of 0.3 keV          
-124XE CG M,MR       FROM 2001WE13; MR=+0.08 +3-6 OR 11 +21-3                    
+124XE cG M,MR      from 2001We13; |d=+0.08 {I+3-6} or 11 {I+21-3}               
 124XE cG           |a(K)exp=0.0014 {I3} for |g942.8+|g942.9.                    
 124XE  L     2508.8 4(5,6)                                                      
 124XE  G    1630.0 3 100                                                        
@@ -14756,11 +14760,11 @@
 124XE  G     658.4 3                                                            
 124XE  G     695.0 3                                                            
 124XE  G     983.3 3           M1+E2     -0.76   +18-22                         
-124XE CG M,MR        FROM 2001WE13 AND LARGE MIXING RATIO.                      
+124XE cG M,MR      from 2001We13 and large mixing ratio.                        
 124XE  L     2536.4 4                                                           
 124XE  G    1288.8 3 100                                                        
 124XE  L    2574.59167+                  3.5 PS                             J   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH). DT NOT GIVEN.        
+124XE cL T$from recoil distance Doppler shift (1982GaZH). |DT{-1/2} not given.  
 124XE  G     431.0 3 5       LT                                                 
 124XE cG E         from 2001We13 and assumed an uncertainty of 0.3 keV          
 124XE  G 737.70    15100     11E2                                               
@@ -14774,7 +14778,7 @@
 124XE  L     2625.4 4                                                           
 124XE  G     788.5 3 100                                                        
 124XE  L    2625.46167-                  68 PS   7                          A   
-124XE CL T         OTHER: 103 PS 10 (1982GAZH).                                 
+124XE cL T         other: 103 ps {I10} (1982GaZH).                              
 124XE  G 399.25    214       LT                                                 
 124XE  G 1077.15   12100     10E1                                               
 124XES G CC=0.00060$KC=0.00052 2                                                
@@ -14788,14 +14792,14 @@
 124XE  G     421.4 3 16      6                                                  
 124XE  G     424.8 3 36      8                                                  
 124XE  G     810.6 3 73      13D+Q                                              
-124XE CG M         FROM 2001WE13; MR=-11 +10-7 OR LT -10.5                      
+124XE cG M         from 2001We13; |d=-11 {I+10-7} or <-10.5                     
 124XE  G    1099.1 3 100     15D+Q       -0.21   +19-21                         
-124XE CG M,MR        FROM 2001WE13.                                             
+124XE cG M,MR      from 2001We13.                                               
 124XE  L    2675.69167(-)                1.0 PS  6                          H   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH).                      
+124XE cL T$from recoil distance Doppler shift (1982GaZH).                       
 124XE  G     449.3 3 7       3                                                  
 124XE  G 1127.38   15100     11(E1)                                             
-124XE CG M         D+Q FROM G(THETA) IN 2001WE13; MR=-0.08 +3-6                 
+124XE cG M         D+Q from |g(|q) in 2001We13; |d=-0.08 {I+3-6}                
 124XES G CC=0.00055$KC=0.00048 2                                                
 124XE cG           |a(K)exp=0.0005 {I2}                                         
 124XE  L    2682.5024                                                           
@@ -14815,7 +14819,7 @@
 124XE  L     2778.8 4                                                           
 124XE  G    1230.5 3 100                                                        
 124XE  L    2809.54188-                  0.75 NS 4                          a   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH).                      
+124XE cL T$from recoil distance Doppler shift (1982GaZH).                       
 124XE  G 184.15    15100     10M1+E2     -2.52   12     0.206  1                
 124XEF G FL=2625.46                                                             
 124XES G KC=0.162 1$LC=0.0345 3$MC=0.00717 6$NC+=0.00174 1                      
@@ -14829,7 +14833,7 @@
 124XE  G    1032.3 3                                                            
 124XE  L     2900.0 46                                                          
 124XE  G    1063.1 3 100       D(+Q)     -0.02   +6-10                          
-124XE CG M,MR        FROM 2001WE13.                                             
+124XE cG M,MR      from 2001We13.                                               
 124XE  L    2912.06238+                                                     j   
 124XE  G 768.40    17100       E2                                               
 124XES G CC=0.00298$KC=0.00253 8$LC=0.00034 1                                   
@@ -14858,7 +14862,7 @@
 124XE  L     3110.0 4                                                           
 124XE  G     462.5 3 100                                                        
 124XE  L    3111.75189-                   21 PS  4                          A   
-124XE CL T$ FROM RECOIL DISTANCE DOPPLER SHIFT (1982GAZH).                      
+124XE cL T$from recoil distance Doppler shift (1982GaZH).                       
 124XE  G 302.18    15100     10M1+E2     -0.81   11     0.0406 1                
 124XES G KC=0.0344 1$LC=0.00498 9$MC=0.00101 2$NC+=0.00025 1                    
 124XE cG MR$from 2001We13. Others: -2.1(1997ScZU), -1.1 {I+7-11}                
@@ -14872,10 +14876,10 @@
 124XE  G     484.1 3                                                            
 124XE  G     557.4 3                                                            
 124XE  L    3147.66179(-)                 3.6 PS 5                          H   
-124XE CL T         OTHER: 3.5 PS 7 (1982GAZH).                                  
+124XE cL T         other: 3.5 ps {I7} (1982GaZH).                               
 124XE  G 471.97    1730      3 E2                                           B   
 124XE cG M         from |g(|q) and RUL                                          
-124XE CG           M=D+Q FROM G(THETA) IN 1998SA25; MR=-0.15 +30-65.            
+124XE cG           M=D+Q from |g(|q) in 1998Sa25; |d=-0.15 {I+30-65}.           
 124XE  G 816.73    153100    10(E1)                                             
 124XES G CC=0.00102$KC=0.00088 3$LC=0.00011                                     
 124XE cG M         from |a(K)exp in 1984Ga21,                                   
@@ -14920,7 +14924,7 @@
 124XE  L    3787.092211(-)                                                  A   
 124XE  G 675.33    17100       Q                                            B   
 124XE  L    3822.461911(-)               2.20 PS 6                          H   
-124XE CL T         OTHER: 0.8 PS 6 (1982GAZH).                                  
+124XE cL T         other: 0.8 ps {I6} (1982GaZH).                               
 124XE  G 651.20    179       1 D                                            B   
 124XE  G 674.77    17100     10(E2)                                             
 124XES G CC=0.00410$KC=0.00347 11$LC=0.00047 2                                  
@@ -14958,7 +14962,7 @@
 124XE  G 786.95    21100       Q                                            B   
 124XE2 G FLAG=C                                                                 
 124XE  L    4598.242513(-)               1.12 PS 6                          H   
-124XE CL T         OTHER: 1.7 PS 10 (1982GAZH).                                 
+124XE cL T         other: 1.7 ps {I10} (1982GaZH).                              
 124XE  G  177.2    3 1         D(+Q)                                        B   
 124XE2 G FLAG=C                                                                 
 124XE  G 775.75    21100       (E2)                                             
@@ -15003,7 +15007,7 @@
 124XE  G  1074.3   3 91        (D(+Q))                                      B   
 124XE2 G FLAG=C                                                                 
 124XE  L     5433.4 315(-)               1.40 PS 8                          H   
-124XE CL T         OTHER: 2.9 PS 8 (1982GAZH).                                  
+124XE cL T         other: 2.9 ps {I8} (1982GaZH).                               
 124XE  G  251.4    3 3.0       D(+Q)                                        B   
 124XE2 G FLAG=C                                                                 
 124XE  G 835.15    21100       (E2)                                             
@@ -15264,7 +15268,7 @@
 124CS  XA124BA EC DECAY                                                         
 124CS  XC(HI,XNG)                                                               
 124CS  Q -2642     158759    153772    13-403    18    2012WA38                 
-124CS CQ Note: Current evaluation has used the following Q record               
+124CS cQ $Note: Current evaluation has used the following Q record              
 124CS  Q -2642     158759    153772    13-367    20    2003AU03                 
 124CS cL E         From a least-squares fit to adopted E|g's                    
 124CS cG E$From {+124}Ba |e decay and (HI,xn|g), unless otherwise indicated.    
@@ -15548,7 +15552,7 @@
 124CSB G BE3W AP 4.9E-4                                                         
 124CSS G KC=1.179 17$LC=0.889 13$MC=0.198 3$NC+=0.0448 7                        
 124CSS G NC=0.0401 6$OC=0.00463 7$PC=3.39E-5 5                                  
-124CS DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990NE01)             
+124CS DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
 124CS cG E         from {+124}Cs IT decay                                       
 124CS  L     464.93141,2                                                        
 124CSX L XREF=A                                                                 
@@ -16969,7 +16973,7 @@
 124CS  G 161.7                 (E3)                    2.27                     
 124CSS G KC=1.160 17$LC=0.868 13$MC=0.193 3$NC+=0.0437 7                        
 124CSS G NC=0.0392 6$OC=0.00452 7$PC=3.34E-5 5                                  
-124CS DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990NE01)             
+124CS DG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
 124CS cG           From Fig.1 in 2001Gi09                                       
 124CS  L     479.1014(5)+                                                   a   
 124CS  G      37.6  1   18.0 9                                                  
@@ -17233,9 +17237,9 @@
 124BA  XC125CE ECP DECAY                                                        
 124BA  XD64NI(64NI,4NG)                                                         
 124BA  Q -8.83E3   6 11506   185335    18658     18    2012WA38                 
-124BA CQ Note: Current evaluation has used the following Q record               
-124BA  Q -8.83E3   6 11506   175335    17658     17    2003AU03                 
-124BA cQ $         Q-{-exp}=8930 {I110} (1998Ko66).                             
+124BA cQ $Note: Current evaluation has used the following Q record              
+124BA2cQ -8.83E3   6 {I11506}   175335    17658     17    2003Au03              
+124BA cQ $         Q(|b{+-}){-exp}=8930 {I110} (1998Ko66).                      
 124BA cL E         From a least-squares fit to adopted gammas                   
 124BA cL $ Nomenclature for quasiparticle orbitals:                             
 124BA cL $ Neutrons: 1/2[411] from s{-1/2}, d{-3/2} orbitals; 5/2[402]          
@@ -17267,32 +17271,32 @@
 124BA cL E(a)$ Level related to band #1 in figure 1 of 2006Al15 or              
 124BA2cL to band with configuration=efEF                                        
 124BA CL BAND(O)$ GS Band.                                                      
-124BA cL BAND(G)$ |g Band.                                                      
-124BA cL BAND(A)$ 0-qp to ef to efEF, |a=0                                      
+124BA CL BAND(G)$ |g Band.                                                      
+124BA CL BAND(A)$ 0-qp to ef to efEF, |a=0                                      
 124BA2cL Configuration=ef after first crossing at ~h|w=0.37 MeV, and            
 124BA3cL efEF above second crossing at ~h|w=0.49 MeV.                           
-124BA cL BAND(B)$ 0-qp to EF to EFef, |a=0                                      
+124BA CL BAND(B)$ 0-qp to EF to EFef, |a=0                                      
 124BA2cL Configuration=EF after first crossing at ~h|w=0.41 MeV, and            
 124BA3cL EFef above second crossing at ~h|w=0.44 MeV.                           
-124BA cL BAND(d)$ eb to ebEF, |a=1                                              
+124BA CL BAND(d)$ eb to ebEF, |a=1                                              
 124BA2cL Configuration=ebEF after crossing at ~h|w=0.46 MeV.                    
-124BA cL BAND(D)$ ea to eaGH to eaGHEF, |a=0                                    
+124BA CL BAND(D)$ ea to eaGH to eaGHEF, |a=0                                    
 124BA2cL Configuration=eaGH after first crossing at ~h|w=0.44 MeV, and          
 124BA3cL eaGHEF above second crossing at ~h|w=0.59 MeV.                         
-124BA cL BAND(f)$ eb' to eb'EF, |a=1                                            
+124BA CL BAND(f)$ eb' to eb'EF, |a=1                                            
 124BA2cL Configuration=eb'EF after crossing at ~h|w=0.44 MeV.                   
-124BA cL BAND(F)$ ea' to ea'EF,  |a=0                                           
+124BA CL BAND(F)$ ea' to ea'EF,  |a=0                                           
 124BA2cL Configuration=ea'EF after crossing at ~h|w=0.44 MeV.                   
-124BA cL BAND(I)$ efGH, |a=1.                                                   
-124BA cL BAND(J)$ efFH, |a=0.                                                   
-124BA cL BAND(L)$ eb'EA' to eb'EA'GH, |a=1                                      
+124BA CL BAND(I)$ efGH, |a=1.                                                   
+124BA CL BAND(J)$ efFH, |a=0.                                                   
+124BA CL BAND(L)$ eb'EA' to eb'EA'GH, |a=1                                      
 124BA2cL Configuration=eb'E|a'GH after crossing at ~h|w=0.52 MeV.               
-124BA cL BAND(l)$ eb'FA' to eb'FA'GH,  |a=0                                     
+124BA CL BAND(l)$ eb'FA' to eb'FA'GH,  |a=0                                     
 124BA2cL Configuration=eb'FA'GH after crossing at ~h|w=0.52 MeV.                
-124BA cL BAND(K)$ Band based on (25), |a=1.                                     
+124BA CL BAND(K)$ Band based on (25), |a=1.                                     
 124BA2cL Possible configuration=|ph{-11/2}{+2}~#|n(h{-11/2}{+5}i{-13/2});       
 124BA3cL Decay to ef band suggests |ph{-11/2}{+2}~#|nh{-11/2}{+6}               
-124BA cL BAND(N)$ Band based on (30), |a=0.                                     
+124BA CL BAND(N)$ Band based on (30), |a=0.                                     
 124BA2cL Possibly a six-quasiparticle configuration                             
 124BA cL J $ From DCO and angular correlation ratios in {+64}Ni({+64}Ni,4n|g),  
 124BA2cL unless otherwise noted                                                 
@@ -17340,7 +17344,7 @@
 124BA  G 668       5  100    AP                                                ?
 124BA cG           See {+124}La |e decay                                        
 124BA  G 898                   E0                                              ?
-124BA cG  $ q{-K}{+2}(E0/E2)=1.4 {I7}, X(E0/E2)=0.09 {I5},                      
+124BA cG $ q{-K}{+2}(E0/E2)=1.4 {I7}, X(E0/E2)=0.09 {I5},                       
 124BA2cG (2005Ki02, evaluation)                                                 
 124BA  L     1071.3100+                                                         
 124BAX L XREF=A                                                                 
@@ -17752,7 +17756,7 @@
 124BA  L 8262.5     7 (22-)                                                 D   
 124BAX L XREF=D                                                                 
 124BA  G 1034.4    3  100    50 Q                                               
-124BA2 G DCO=0.91                                                               
+124BA cG $DCO=0.91                                                              
 124BA  L 8369.2    14 (22+)                                                 l   
 124BAX L XREF=D                                                                 
 124BA  G 1006.3    6            Q                                               
@@ -18062,13 +18066,13 @@
 124BA  L      898.0100+                                                        ?
 124BA  G 668       5  1.5    AP                                                ?
 124BA cG           I{-|g}(668)/I{-|g}(643)<0.006 deduced by 1997As05 showed     
-124BA2CG this gamma-ray should not exist.                                       
+124BA2cG this gamma-ray should not exist.                                       
 124BA  G 898                   E0                               0.0094    13   ?
 124BA cG TI        calculated by Ice(E0)=Ice(K)(E0)|*1.13 to include the        
 124BA2cG contribution from L1 and higher shells                                 
 124BA  L     1071.1110+                                                         
-124BA CL           A2(841G) (230G)(THETA)=0.33 7                                
-124BA2CL           A4(841G) (230G)(THETA)=0.85 12 (1997As05)                    
+124BA cL           A{-2}(841|g) (230|g)(|q)=0.33 {I7}                           
+124BA2cL A{-4}(841|g) (230|g)(|q)=0.85 {I12} (1997As05)                         
 124BA  G 841.4                                                              A   
 124BA  L     1162.2 5(3+)                                                       
 124BA  G 932.5     4 5.5     5                                                  
@@ -18100,8 +18104,8 @@
 124BA  L     1353.310(2+)                                                       
 124BA  G     1353.3                                                         A   
 124BA  L     1356.7110+                                                         
-124BA CL           A2(1127G) (230G)(THETA)=0.32 15,                             
-124BA2CL           A4(1127G) (230G)(THETA)=1.23 28 (1997As05)                   
+124BA cL           A{-2}(1127|g) (230|g)(|q)=0.32 {I15},                        
+124BA2cL A{-4}(1127|g) (230|g)(|q)=1.23 {I28} (1997As05)                        
 124BA  G 1127                                                               A   
 124BA  L     1672.1 4(5+)                                                       
 124BA  G 1020.9    3  4.9    6 M1,E2                   0.0021 4                 
@@ -18293,32 +18297,32 @@
 124BA cL E(a)$ Level related to band #1 in figure 1 of 2006Al15 or              
 124BA2cL to band with configuration=efEF                                        
 124BA CL BAND(O)$ GS Band.                                                      
-124BA cL BAND(G)$ |g Band.                                                      
-124BA cL BAND(A)$ 0-qp to ef to efEF, |a=0                                      
+124BA CL BAND(G)$ |g Band.                                                      
+124BA CL BAND(A)$ 0-qp to ef to efEF, |a=0                                      
 124BA2cL Configuration=ef after first crossing at ~h|w=0.37 MeV, and            
 124BA3cL efEF above second crossing at ~h|w=0.49 MeV.                           
-124BA cL BAND(B)$ 0-qp to ^EF to EFef, |a=0                                     
+124BA CL BAND(B)$ 0-qp to ^EF to EFef, |a=0                                     
 124BA2cL Configuration=EF after first crossing at ~h|w=0.41 MeV, and            
 124BA3cL EFef above second crossing at ~h|w=0.44 MeV.                           
-124BA cL BAND(d)$ eb to ebEF, |a=1                                              
+124BA CL BAND(d)$ eb to ebEF, |a=1                                              
 124BA2cL Configuration=ebEF after crossing at ~h|w=0.46 MeV.                    
-124BA cL BAND(D)$ ea to eaGH to ea^GHEF, |a=0                                   
+124BA CL BAND(D)$ ea to eaGH to ea^GHEF, |a=0                                   
 124BA2cL Configuration=eaGH after first crossing at ~h|w=0.44 MeV, and          
 124BA3cL eaGHEF above second crossing at ~h|w=0.59 MeV.                         
-124BA cL BAND(f)$ eb' to eb'EF, |a=1                                            
+124BA CL BAND(f)$ eb' to eb'EF, |a=1                                            
 124BA2cL Configuration=eb'EF after crossing at ~h|w=0.44 MeV.                   
-124BA cL BAND(F)$ ea' to ea'EF,  |a=0                                           
+124BA CL BAND(F)$ ea' to ea'EF,  |a=0                                           
 124BA2cL Configuration=ea'EF after crossing at ~h|w=0.44 MeV.                   
-124BA cL BAND(I)$ efGH, |a=1.                                                   
-124BA cL BAND(J)$ efFH, |a=0.                                                   
-124BA cL BAND(L)$ eb'EA' to eb'EA'GH, |a=1                                      
+124BA CL BAND(I)$ efGH, |a=1.                                                   
+124BA CL BAND(J)$ efFH, |a=0.                                                   
+124BA CL BAND(L)$ eb'EA' to eb'EA'GH, |a=1                                      
 124BA2cL Configuration=eb'E|a'GH after crossing at ~h|w=0.52 MeV.               
-124BA cL BAND(l)$ eb'^FA' to eb'FA'GH,  |a=0                                    
+124BA CL BAND(l)$ eb'^FA' to eb'FA'GH,  |a=0                                    
 124BA2cL Configuration=eb'FA'GH after crossing at ~h|w=0.52 MeV.                
-124BA cL BAND(K)$ Band based on (25), |a=1.                                     
+124BA CL BAND(K)$ Band based on (25), |a=1.                                     
 124BA2cL Possible configuration=|ph{-11/2}{+2}~#|n(h{-11/2}{+5}i{-13/2});       
 124BA3cL Decay to ef band suggests |ph{-11/2}{+2}~#|nh{-11/2}{+6}               
-124BA cL BAND(N)$ Band based on (30), |a=0.                                     
+124BA CL BAND(N)$ Band based on (30), |a=0.                                     
 124BA2cL Possibly a six-quasiparticle configuration                             
 124BA cL J $ From DCO and angular correlation ratios, except for lower          
 124BA2cL energy states than 2266 keV which are from adopted levels.             
@@ -18903,7 +18907,7 @@
 124BA2cG relative to I(229.8|g)=100                                             
 124BA cG E(M)      Only reported by 1988Ma49 as |g's originating from 2646- and 
 124BA2cG 3096-keV levels in their decay scheme                                  
-124BA CG E(N)      FROM 2005MA84. INTENSITY IS NOT GIVEN.                       
+124BA cG E(N)      From 2005Ma84. Intensity is not given.                       
 124BA cG M,MR      From |g(|q) (1989Ko19, 1988Ma49, 1990Pi11) and DCO data      
 124BA2cG (1990Pi11), unless otherwise noted. These data are included in the     
 124BA3cG comment column, note, however, that the signs of A{-2} given by        
@@ -19106,14 +19110,14 @@
 124BA cG           A{-2}=+0.54 {I6}, A{-4}=+0.19 {I9} in {+110}Cd({+16}O,3n|g)  
 124BA2cG (1989Ko19); DCO=0.96 {I15} in {+110}Cd({+16}O,2n|g) (1990Pi11)         
 124BA  L 1721.7     8(3-)                                                       
-124BA CL J         FROM NEGATIVE POLARIZATION OF 312 KEV G FROM (4-) LEVEL AT   
-124BA2CL 2034 KEV AND G TO 2+ LEVEL AT 230 KEV.                                 
+124BA cL J         from negative polarization of 312 keV |g from (4-) level at  
+124BA2cL 2034 keV and |g to 2+ level at 230 keV.                                
 124BA  G 1071                                                                  ?
-124BA CG           FROM 2005MB05. INTENSITY IS NOT GIVEN.                       
+124BA cG           From 2005Mb05. Intensity is not given.                       
 124BA  G 1492      1                                                        N   
-124BA CG           OBSERVED IN COINCIDENCE WITH 345 KEV AND (326 KEV OR         
-124BA2CG 312 KEV) G. INTENSITY IS NOT GIVEN. UNCERTAINTY OF ENERGY IS GIVEN     
-124BA3CG BY EVALUATOR.                                                          
+124BA cG           Observed in coincidence with 345 keV and (326 keV or         
+124BA2cG 312 keV) |g. Intensity is not given. Uncertainty of energy is given    
+124BA3cG by evaluator.                                                          
 124BA  L    1858.1415(6)+                                                   H   
 124BA  G 533.4     1 1.9       Q                                                
 124BA cG           A{-2}=+0.35 {I15} in {+110}Cd({+18}O,4n|g) (1988Ma49);       
@@ -19128,7 +19132,7 @@
 124BA3cG DCO=0.89 {I12} in {+110}Cd({+16}O,2n|g) (1990Pi11)                     
 124BA  L    1912.76195-                                                     C   
 124BA  G 191                                                                   ?
-124BA CG           FROM 2005MB05. INTENSITY IS NOT GIVEN.                       
+124BA cG           From 2005Mb05. Intensity is not given.                       
 124BA  G 684.6     4 0.6       D                                                
 124BA cG           A{-2}=-0.08 {I6} in {+110}Cd({+18}O,4n|g) (1988Ma49);        
 124BA2cG DCO=0.89 {I18} in {+110}Cd({+16}O,2n|g) (1990Pi11)                     
@@ -19146,8 +19150,8 @@
 124BAxcG (1990Pi11)                                                             
 124BA  L 2033.55   19(4-)                                                   D   
 124BA  G 312       1                                                        N   
-124BA CG           OBSERVED IN COINCIDENCE WITH 345 KEV AND 326 KEV G.          
-124BA2CG INTENSITY IS NOT GIVEN. UNCERTAINTY OF ENERGY IS GIVEN BY EVALUATOR.   
+124BA cG           Observed in coincidence with 345 keV and 326 keV |g.         
+124BA2cG Intensity is not given. Uncertainty of energy is given by evaluator.   
 124BA  G 1381.6    3 0.8       D                                                
 124BA cG           A{-2}=+0.31 {I20} in {+110}Cd({+18}O,4n|g) (1988Ma49);       
 124BA2cG A{-2}=+0.35 {I9}, A{-4}=+0.09 {I13} in {+110}Cd({+16}O,3n|g)           
@@ -19490,7 +19494,7 @@
 124LA  XA124CE EC DECAY                                                         
 124LA  XB(HI,XNG)                                                               
 124LA  Q -5.3E3    SY9.68E3  SY1.89E3  6 1.21E3  6     2012WA38                 
-124LA CQ Note: Current evaluation has used the following Q record               
+124LA cQ $Note: Current evaluation has used the following Q record              
 124LA  Q -5.44E3   SY9.62E3  SY1.89E3  6 1.21E3  6     2003AU03                 
 124LA cQ $ Uncertainties: 300 for Q(|b{+-}), 200 for S(n)                       
 124LA cL E         From a least-squares fit to adopted E|g's                    
@@ -20514,7 +20518,7 @@
 124CE  XB125ND ECP DECAY                                                        
 124CE  XC(HI,XNG)                                                               
 124CE  Q -1.18E4   SY1.27E4  SY3.6E3   SY1.5E3   SY    2012WA38                 
-124CE CQ Note: Current evaluation has used the following Q record               
+124CE cQ $Note: Current evaluation has used the following Q record              
 124CE  Q -1.169E4  SY1.272E4 SY3.41E3  SY1.64E3  SY    2003AU03                 
 124CE cQ $ Uncertainties: 670 for Q(|b{+-}), 420 for S(n)                       
 124CE2cQ 360 for S(p), 420 for Q(|a) (2003Au03)                                 
@@ -20543,11 +20547,11 @@
 124CE2cL At higher spins possible alignment of |nEF and/or |peh                 
 124CE CL BAND(C)$ K|p=3-; |p3/2[541]~#|p3/2[422].                               
 124CE2cL At higher spins possible alignment of |nEF and/or |pfg                 
-124CE CL J$ THESE ARE THOSE REPORTED BY 2004SM02 AND BASED ON THE LISTED G      
-124CE2CL MULTIPOLARITIES AND THE USUAL CONSIDERATIONS OF BAND STRUCTURE.        
-124CE CG M$ THESE ARE THOSE REPORTED BY 2004SM02. THESE ARE BASED ON DCO        
-124CE2CG DATA AND BAND STRUCTURE CONSIDERATIONS. WHEN THE LIFE TIME IS GIVEN,   
-124CE3CG DCO AND RUL ARE USED.                                                  
+124CE cL J$These are those reported by 2004Sm02 and based on the listed |g      
+124CE2cL multipolarities and the usual considerations of band structure.        
+124CE cG M$These are those reported by 2004Sm02. These are based on DCO         
+124CE2cG data and band structure considerations. When the life time is given,   
+124CE3cG DCO and RUL are used.                                                  
 124CE cG E(A)$Level-energy difference=650.3                                     
 124CE PN                                                                     6  
 124CE  L 0.0          0+               6 S       2                          A   
@@ -20762,13 +20766,13 @@
 124CE2cL At higher spins possible alignment of |nEF and/or |peh                 
 124CE CL BAND(C)$ K|p=3-; |p3/2[541]~#|p3/2[422].                               
 124CE2cL At higher spins possible alignment of |nEF and/or |pfg                 
-124CE CL J$ THESE ARE THOSE REPORTED BY 2004SM02 AND BASED ON THE LISTED G      
-124CE2CL MULTIPOLARITIES AND THE USUAL CONSIDERATIONS OF BAND STRUCTURE.        
+124CE cL J$These are those reported by 2004Sm02 and based on the listed |g      
+124CE2cL multipolarities and the usual considerations of band structure.        
 124CE cL T(D)      From DSA of E|g (1995Ma96)                                   
-124CE CG M$ THESE ARE THOSE REPORTED BY 2004SM02. THESE ARE BASED ON ANGULAR    
-124CE2CG INTENSITY RATIOS AND BAND STRUCTURE CONSIDERATIONS.                    
-124CE3CG WHEN THE LIFE TIME IS GIVEN, ANGULAR INTENSITY RATIOS AND RUL ARE      
-124CE4CG USED.                                                                  
+124CE cG M$These are those reported by 2004Sm02. These are based on angular     
+124CE2cG intensity ratios and band structure considerations.                    
+124CE3cG When the life time is given, angular intensity ratios and RUL are      
+124CE4cG used.                                                                  
 124CE cG $ R: angular intensity ratio at angles near 90|' and 40|'; 1.3 for     
 124CE2cG |DJ=2, Q and 0.7 for |DJ=1, D                                          
 124CE PN                                                                     5  
@@ -20894,7 +20898,7 @@
 124PR  H TYP=FUL$AUT=J. KATAKURA, Z.D. WU$CIT=NDS 109, 1655 (2008)$             
 124PR2 H CUT=1-Apr-2008$                                                        
 124PR  Q -8.6E3    SY1.09E4  SY2.E2    SY2.1E3   SY    2012WA38                 
-124PR CQ Note: Current evaluation has used the following Q record               
+124PR cQ $Note: Current evaluation has used the following Q record              
 124PR  Q -8.64E3   SY1.087E4 SY2.5E2   SY2.13E3  SY    2003AU03                 
 124PR cQ $ Uncertainties: 840 for Q(|b{+-}), 840 for S(n)                       
 124PR2cQ 670 for S(p), 780 for Q(|a) (2003Au03)                                 
