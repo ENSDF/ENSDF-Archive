@@ -4,11 +4,11 @@
 194   C  TITL$NUCLEAR DATA SHEETS FOR A=194                                     
 194   c  AUTH$Jun Chen{+1} and Balraj Singh{+2}                                 
 194   c  INST${+1}National Superconducting Cyclotron Laboratory                 
-194  2c       Michigan State University,                                        
-194  3c       East Lansing, Michigan 48824, USA.                                
+194  #c       Michigan State University,                                        
+194  #c       East Lansing, Michigan 48824, USA.                                
 194  #c       {+2}Department of Physics and Astronomy,                          
-194  2c       McMaster University,                                              
-194  3c       Hamilton, Ontario L8S 4M1, Canada.                                
+194  #c       McMaster University,                                              
+194  #c       Hamilton, Ontario L8S 4M1, Canada.                                
 194   c  ABST$Experimental nuclear structure and decay data are evaluated for   
 194  2c  all of 14 known nuclides of mass 194 (Ta, W, Re, Os, Ir, Pt, Au, Hg,   
 194  3c  Tl, Pb, Bi, Po, At, Rn). Detailed evaluated spectroscopic information  
@@ -16,47 +16,48 @@
 194  5c  all the available data, recommended values are provided for energies,  
 194  6c  spins and parities and half-lives of levels, together with energies,   
 194  7c  branching ratios and multipolarities of gamma radiations from the      
-194  8c  levels, and characteristics of beta and alpha radiations in radioactive
-194  7c  decays. No excited states have yet been identified in {+194}Ta,        
-194  8c  {+194}W, and {+194}Rn. Only limited spectroscopic data are available   
-194  9c  for {+194}Re, with a 45-|ms isomer identified, but its absolute energy 
-194  Ac  yet to be determined. Only two levels at unknown absolute energies are 
-194  Bc  reported for {+194}At, both of which are isomeric but neither can be   
-194  Cc  unambiguously identified as the ground state. Data are scarce for      
-194  Dc  {+194}Os, {+194}Bi and {+194}Po, while {+194}Pt, {+194}Au,             
-194  Ec  {+194}Hg, {+194}Tl and {+194}Pb are well studied through decays and    
-194  Fc  reactions. For {+194}Ir, although a major (n,|g),E=thermal study and   
-194  Gc  two particle-transfer studies provide large amounts of spectral data,  
-194  Hc  still several problematic issues are found in the assignment of        
-194  Ic  multipolarities for the secondary gamma transitions in the (n,|g) study
-194  Jc  by 2008Ba25, 1998Ba85 and 1998Ba42, all from the same group. Some      
-194  Kc  issues have been resolved by the evaluators, but we suggest that       
-194  Lc  further experimental work is needed on {+194}Ir structure to resolve   
-194  Mc  standing issues, and verify the conclusions made by 2008Ba25.          
-194  Nc  Our attempt to contact the prime authors of the 2008Ba25 paper was     
-194  Oc  not successful. The present work supersedes all the earlier evaluations
-194  Pc  of A=194 nuclides by 2006Si17, 1996Br26, 1989Si01 and 1972Au11.        
+194  8c  levels, and characteristics of beta and alpha radiations in            
+194  7c  radioactive decays. No excited states have yet been identified in      
+194  8c  {+194}Ta, {+194}W, and {+194}Rn. Only limited spectroscopic data are   
+194  9c  available for {+194}Re, with a 45-|ms isomer identified, but its       
+194  Ac  absolute energy yet to be determined. Only two levels at unknown       
+194  Bc  absolute energies are reported for {+194}At, both of which are         
+194  Cc  isomeric but neither can be unambiguously identified as the ground     
+194  Dc  state. Data are scarce for {+194}Os, {+194}Bi and {+194}Po, while      
+194  Ec  {+194}Pt, {+194}Au, {+194}Hg, {+194}Tl and {+194}Pb are well studied   
+194  Fc  through decays and reactions. For {+194}Ir, although a major           
+194  Gc  (n,|g),E=thermal study and two particle-transfer studies provide large 
+194  Hc  amounts of spectral data, still several problematic issues are found   
+194  Ic  in the assignment of multipolarities for the secondary gamma           
+194  Jc  transitions in the (n,|g) study by 2008Ba25, 1998Ba85 and 1998Ba42,    
+194  Kc  all from the same group. Some issues have been resolved by the         
+194  Lc  evaluators, but we suggest that further experimental work is needed on 
+194  Mc  {+194}Ir structure to resolve standing issues, and verify the          
+194  Nc  conclusions made by 2008Ba25.  Our attempt to contact the prime        
+194  Oc  authors of the 2008Ba25 paper was not successful. The present work     
+194  Pc  supersedes all the earlier evaluations of A=194 nuclides by 2006Si17,  
+194  xc  1996Br26, 1989Si01 and 1972Au11.                                       
 194   c  CUT$Literature available up to September 3, 2021 has been consulted,   
 194  2c  with the help of the primary bibliographic source, the NSR database    
 194  3c  (2011Pr03) available at Brookhaven National Laboratory web page:       
 194  4c  www.nndc.bnl.gov/nsr/                                                  
 194   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
-194  2c  is carried out through a suite of computer codes available at IAEA-NDS 
-194  3c  web page. The direct feedings to excited states in |b{+-} and |e       
-194  4c  decays have generally been computed from I(|g+ce) intensity balances   
-194  5c  at each level; the associated log| {Ift} values are calculated using   
-194  6c  the LOGFT code. Theoretical total conversion coefficients are          
-194  7c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
-194  8c  an implicit uncertainty of 1.4% when not stated. Q values and particle 
-194  9c  separation energies have been adopted from 2021Wa16 (AME2020). Static  
-194  Ac  magnetic dipole moments are taken from 2019StZV (long-lived states)    
-194  BC  and 2020StZV (short-lived states) evaluations, and static electric     
-194  Cc  quadrupole moments from 2016St14 evaluation, when available in these   
-194  Dc  publications. Nuclear rms charge radii have been adopted from 2013An02 
-194  Ec  evaluation. In cases where weighted averaging procedures have been     
-194  Fc  used, the assigned uncertainty in the result is generally not lower    
-194  Gc  than the lowest uncertainty amongst the data points used in the        
-194  Hc  procedure                                                              
+194  2c  is carried out through a suite of computer codes available at          
+194  3c  IAEA-Nuclear Data Sheets web page. The direct feedings to excited      
+194  4c  states in |b{+-} and |e decays have generally been computed from       
+194  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
+194  6c  values are calculated using the log| {Ift} code. Theoretical total     
+194  7c  conversion coefficients are calculated using the BrIcc code (2008Ki07) 
+194  8c  for frozen-orbit option with an implicit uncertainty of 1.4% when not  
+194  9c  stated. Q values and particle separation energies have been adopted    
+194  Ac  from 2021Wa16 (AME2020). Static magnetic dipole moments are taken from 
+194  Bc  2019StZV (long-lived states) and 2020StZV (short-lived states)         
+194  Cc  evaluations, and static electric quadrupole moments from 2016St14      
+194  Dc  evaluation, when available in these publications. Nuclear rms charge   
+194  Ec  radii have been adopted from 2013An02 evaluation. In cases where       
+194  Fc  weighted averaging procedures have been used, the assigned uncertainty 
+194  Gc  in the result is generally not lower than the lowest uncertainty       
+194  Hc  amongst the data points used in the procedure                          
 194   c  ACKN$All the previous evaluations published by 2006Si17, 1996Br26,     
 194  2c  1989Si01 and 1972Au11, and the compilations in the XUNDL database were 
 194  3c  a useful resource for the present work. The evaluators are grateful to 
@@ -64,7 +65,7 @@
 194  5c  personnel for general help in carrying out this work.                  
 194   C  CIT$NDS 177, 1 (2021)                                                  
 194   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
-194  2c  Science, U.S. Department of Energy.                                    
+194  xc  Science, U.S. Department of Energy.                                    
 
 194TA    ADOPTED LEVELS                                          21NDS    202109
 194TA  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 177, 1 (2021)$           
@@ -357,10 +358,10 @@
 194OS2cL when not stated                                                        
 194OS cL J(b)$Expected to be high-spin (J=10-12), if each level is              
 194OS2cL fed directly in |b{+-} decay of {+194}Re, (11-) isomer                 
-194OS cL BAND(A)$g.s. band                                                      
-194OS cL BAND(B)$Possible band based on (2+)                                    
-194OS cL BAND(C)$Excited 0+ band                                                
-194OS cL BAND(D)$Possible band based on (3+)                                    
+194OS CL BAND(A)$g.s. band                                                      
+194OS CL BAND(B)$Possible band based on (2+)                                    
+194OS CL BAND(C)$Excited 0+ band                                                
+194OS CL BAND(D)$Possible band based on (3+)                                    
 194OS cL SEQ(E)$|g cascade                                                      
 194OS  XA194RE B- DECAY:MIXED                                                   
 194OS  XB192OS(T,P)                                                             
@@ -517,7 +518,7 @@
 194OS2cL (1978Fl02). Only L=0 states give distinctive unambiguous angular       
 194OS3cL distribution and for other states, other L values are                  
 194OS4cL also possible other than the quoted one (1978Fl02).                    
-194OS cL S$LABEL=d|s/d|W(|mb/sr)                                                
+194OS CL S$LABEL=d|s/d|W(|mb/sr)                                                
 194OS cL S$At 30|' (1978Fl02)                                                   
 194OS  L    0                                           0        264            
 194OS  L  218      5                                   (2)       15             
@@ -584,7 +585,7 @@
 194OSBc  this work will be forthcoming sometime within a year or so.            
 194OS cG E$From 2001Wh01                                                        
 194OS cL E,J$As given in 2001Wh01                                               
-194OS cL BAND(A)$g.s. band                                                      
+194OS CL BAND(A)$g.s. band                                                      
 194OS  L         0   0+                                                     A   
 194OS  L       218   (2+)                                                   A   
 194OS  G       218                                                              
@@ -722,10 +723,10 @@
 194OS2cL present experiment. When considered in Adopted Levels, assignments     
 194OS3cL are placed in parentheses where applicable, if there is no other strong
 194OS4cL supporting experimental evidence.                                      
-194OS cL BAND(A)$g.s. band                                                      
-194OS cL BAND(B)$Possible band based on 2+                                      
-194OS cL BAND(C)$Excited 0+ band                                                
-194OS cL BAND(D)$Possible band based on (3+)                                    
+194OS CL BAND(A)$g.s. band                                                      
+194OS CL BAND(B)$Possible band based on 2+                                      
+194OS CL BAND(C)$Excited 0+ band                                                
+194OS CL BAND(D)$Possible band based on (3+)                                    
 194OS PN                                                                     5  
 194OS  L  0           0+                                                    A   
 194OS  L  218      1  2+                302 PS   50                         A   
@@ -844,16 +845,16 @@
 194IR4cL primary |g rays only have J|<3 (capture state has J|p=1+,2+). The      
 194IR5cL L-transfer in (d,p) is from 3/2+, {+193}Ir target. See individual      
 194IR6cL levels for detailed arguments.                                         
-194IR cL BAND(B)$K|p=1-, g.s. band.                                             
-194IR cL BAND(C)$K|p=1-, based on 138.7 level.                                  
-194IR cL BAND(D)$K|p=1-, based on 161.0 level.                                  
-194IR cL BAND(A)$K|p=0-, based on 43.1 level.                                   
-194IR cL BAND(E)$K|p=0-, based on 143.6 level.                                  
-194IR cL BAND(F)$K|p=0-, based on 245.5 level.                                  
-194IR cL BAND(H)$K|p=2-, based on 391.0 level.                                  
-194IR cL BAND(I)$K|p=3-, based on 148.9 level.                                  
-194IR cL BAND(J)$K|p=2+, based on 518.6 level.                                  
-194IR cL BAND(L)$K|p=4+, based on 147.1 level.                                  
+194IR CL BAND(B)$K|p=1-, g.s. band.                                             
+194IR CL BAND(C)$K|p=1-, based on 138.7 level.                                  
+194IR CL BAND(D)$K|p=1-, based on 161.0 level.                                  
+194IR CL BAND(A)$K|p=0-, based on 43.1 level.                                   
+194IR CL BAND(E)$K|p=0-, based on 143.6 level.                                  
+194IR CL BAND(F)$K|p=0-, based on 245.5 level.                                  
+194IR CL BAND(H)$K|p=2-, based on 391.0 level.                                  
+194IR CL BAND(I)$K|p=3-, based on 148.9 level.                                  
+194IR CL BAND(J)$K|p=2+, based on 518.6 level.                                  
+194IR CL BAND(L)$K|p=4+, based on 147.1 level.                                  
 194IR  XD194OS B- DECAY (6.0 Y)                                                 
 194IR  XB194IR IT DECAY (31.85 MS)                                              
 194IR  XA193IR(N,G) E=TH                                                        
@@ -2897,12 +2898,12 @@
 194IR5c  1998Ba85 and 1998Ba42 (for transitions up to 500 keV) and 1987CoZW (for
 194IR6c  transitions above 797 keV).                                            
 194IR c  1998Ba85, 1998Ba42, 1987CoZW: measurements of primary |g rays from     
-194IR2c  thermal neutron capture were performed at the SAPHIR reactor of PSI    
+194IR2c  thermal neutron capture were performed at the SAPHIR reactor of |Y     
 194IR3c  with a pair spectrometer (E|g=4640-6100 keV). Measurement of secondary 
 194IR4c  |g rays were performed at Grenoble with the gamma spectrometers GAMS1, 
 194IR5c  2 and 3 (E|g=37-1530 keV). Conversion electrons were measured with     
 194IR6c  Grenoble conversion electron spectrometer BILL. Measurements of delayed
-194IR7c  |g rays were performed at the Gatchina VVRM reactor with HPGe-GE(Li)   
+194IR7c  |g rays were performed at the Gatchina VVRM reactor with HPGe-|>(Li)   
 194IR8c  and Si(Li) detectors. Measured E|g, I|g, |g|g (prompt and delayed),    
 194IR9c  E(ce), I(ce). Deduced levels, J, |p, |g-ray conversion coefficients,   
 194IRac  multipolarities. Comparisons with IBFFM model calculations. 1998Ba85   
@@ -2966,23 +2967,23 @@
 194IR3cL comments.                                                              
 194IR cL E(N)$Level and gamma placements from 2008Ba25.                         
 194IR cL E(W)$Level defined by primary gamma ray only.                          
-194IR cL E(S)$Level listed by 1998Ba85 under confidence category 'A', implying  
+194IR cL E(S)$Level listed by 1998Ba85 under confidence category '|a', implying 
 194IR2cL that the level is certain.                                             
 194IR cL E(T)$Level listed by 1998Ba85 under confidence category 'B', implying  
-194IR2cL that the level is less secure than those listed under category 'A'.    
+194IR2cL that the level is less secure than those listed under category '|a'.   
 194IR cL E(U)$Level defined mainly on the basis of |g|g coin results, listed by 
 194IR2cL 1998Ba85 under confidence category 'C', probably implying that the     
 194IR3cL level is tentative.                                                    
-194IR cL BAND(B)$K|p=1-, g.s. band.                                             
-194IR cL BAND(C)$K|p=1-, based on 138.7 level.                                  
-194IR cL BAND(D)$K|p=1-, based on 161.0 level.                                  
-194IR cL BAND(A)$K|p=0-, based on 43.1 level.                                   
-194IR cL BAND(E)$K|p=0-, based on 143.6 level.                                  
-194IR cL BAND(F)$K|p=0-, based on 245.5 level.                                  
-194IR cL BAND(H)$K|p=2-, based on 391.0 level.                                  
-194IR cL BAND(I)$K|p=3-, based on 148.9 level.                                  
-194IR cL BAND(J)$K|p=2+, based on 518.6 level.                                  
-194IR cL BAND(L)$K|p=4+, based on 147.1 level.                                  
+194IR CL BAND(B)$K|p=1-, g.s. band.                                             
+194IR CL BAND(C)$K|p=1-, based on 138.7 level.                                  
+194IR CL BAND(D)$K|p=1-, based on 161.0 level.                                  
+194IR CL BAND(A)$K|p=0-, based on 43.1 level.                                   
+194IR CL BAND(E)$K|p=0-, based on 143.6 level.                                  
+194IR CL BAND(F)$K|p=0-, based on 245.5 level.                                  
+194IR CL BAND(H)$K|p=2-, based on 391.0 level.                                  
+194IR CL BAND(I)$K|p=3-, based on 148.9 level.                                  
+194IR CL BAND(J)$K|p=2+, based on 518.6 level.                                  
+194IR CL BAND(L)$K|p=4+, based on 147.1 level.                                  
 194IR  N 0.396                                                                  
 194IR cN NR$For secondary transitions, multiply by 0.396 to get intensities per 
 194IR2cN 100 neutron captures. This factor has been deduced from                
@@ -3095,7 +3096,7 @@
 194IR2 G EKC=1.2 4                                                              
 194IRS G  KC=1.2 5$LC=1.56 18$MC=0.40 5                                         
 194IRS G  NC=0.096 12$OC=0.0149 17$PC=1.4E-4 6                                  
-194IR cG $Ice(K)=1.2 4.                                                         
+194IR cG $Ice(K)=1.2 {I4}.                                                      
 194IR  G 113.630   18 0.7    3                                                  
 194IR  G 114.121   11 1.22   24 E1                     0.285   4                
 194IR2 G EKC LT 0.33                                                            
@@ -3158,7 +3159,7 @@
 194IR  G 136.146   15 1.5    3  M1                     2.54    4                
 194IRS G  KC=2.091 29$LC=0.342 5$MC=0.0789 11                                   
 194IRS G  NC=0.01939 27$OC=0.00343 5$PC=0.000259 4                              
-194IR cG $Ice(K)=20.6 19 for 136.146+136.100.                                   
+194IR cG $Ice(K)=20.6 {I19} for 136.146+136.100.                                
 194IR  G 136.203   10 1.14   19 M1+E2    1.1     +5-3  1.89   20                
 194IR2 G EKC=1.2 3                                                              
 194IRS G  KC=1.18 28$LC=0.54 6$MC=0.135 18                                      
@@ -3488,7 +3489,7 @@
 194IR2 G EKC=0.15 4                                                             
 194IRS G  KC=0.15 4$LC=0.0524 15$MC=0.01290 23                                  
 194IRS G  NC=0.00314 6$OC=0.000510 17$PC=1.7E-5 5                               
-194IR cG $Ice(K)=0.23 6.                                                        
+194IR cG $Ice(K)=0.23 {I6}.                                                     
 194IR  G 254.868   10 1.33   16 M1                     0.439   6                
 194IR2 G EKC=0.34 5                                                             
 194IRS G  KC=0.363 5$LC=0.0587 8$MC=0.01351 19                                  
@@ -4002,7 +4003,7 @@
 194IR2 G EKC=0.089 11                                                           
 194IRS G  KC=0.0798 11$LC=0.01273 18$MC=0.00293 4                               
 194IRS G  NC=0.000719 10$OC=0.0001275 18$PC=9.68E-6 14                          
-194IR cG $Ice(K)=0.28 3.                                                        
+194IR cG $Ice(K)=0.28 {I3}.                                                     
 194IR  G 447.68    6  2.5    3  M1+E2    1.0     +7-4  0.064  16                
 194IR2 G EKC=0.052 14                                                           
 194IRS G  KC=0.051 14$LC=0.0096 15$MC=0.00225 33                                
@@ -4836,7 +4837,7 @@
 194IR2cG E2 is inconsistent with |DJ|p.                                         
 194IR cG $L1:L2:L3:M1:M2:M3:N1:N2+N3=100 {I2}:10.3 {I3}:2.17 {I10}:22.9         
 194IR2cG {I7}:2.48 {I7}: 0.27 {I2}:5.54 {I16}:0.68 {I3}.                        
-194IR cG $Ice(L1)=321 20.                                                       
+194IR cG $Ice(L1)=321 {I20}.                                                    
 194IR  L 82.334    1  1-                                                    A   
 194IRF L FLAG=S                                                                 
 194IR  G 39.217    1  7.5    5  M1                     16.66  23                
@@ -5001,7 +5002,7 @@
 194IR2 G EL1C=1.56 26                                                           
 194IRS G  KC=9.94 14$LC=1.666 23$MC=0.384 5                                     
 194IRS G  NC=0.0944 13$OC=0.01671 23$PC=0.001258 18                             
-194IR cG $Ice(L1)=3.82 25.                                                      
+194IR cG $Ice(L1)=3.82 {I25}.                                                   
 194IR  G 117.880   2  18.6   5  M1                     3.82    5             C  
 194IR2 G EKC=3.49 19                                                            
 194IRS G  KC=3.15 4$LC=0.517 7$MC=0.1192 17                                     
@@ -5081,7 +5082,7 @@
 194IRS G  NC=0.00896 13$OC=0.001396 20$PC=1.813E-5 25                           
 194IR cG $K:L1:L2:L3:M2:M3:N2+N3::100 {I10}:11 {I3}:61 {I7}:40 {I5}:9.9         
 194IR2cG {I21}:6.7 {I11}:5.9 {I13}.                                             
-194IR cG $Ice(K)=1.62 16.                                                       
+194IR cG $Ice(K)=1.62 {I16}.                                                    
 194IR  L 245.110   1  (3)-                                                  A   
 194IRF L FLAG=S                                                                 
 194IR cL J$3- in 2008Ba25.                                                      
@@ -5742,7 +5743,7 @@
 194IR2 G EKC=0.11 3                                                             
 194IRS G  KC=0.111 35$LC=0.0353 20$MC=0.00864 35                                
 194IRS G  NC=0.00210 9$OC=0.000344 22$PC=1.3E-5 4                               
-194IR cG $Ice(K)=0.15 2.                                                        
+194IR cG $Ice(K)=0.15 {I2}.                                                     
 194IR  G 305.687   7  2.33   12 [E3]                   0.432   6            p   
 194IR2 G EKC=0.18 2                                                             
 194IRS G  KC=0.1585 22$LC=0.2051 29$MC=0.0535 7                                 
@@ -5842,17 +5843,17 @@
 194IR2 G EKC=1.09 12                                                            
 194IRS G  KC=0.941 13$LC=0.1534 21$MC=0.0353 5                                  
 194IRS G  NC=0.00869 12$OC=0.001539 22$PC=0.0001160 16                          
-194IR cG $Ice(K)=2.35 24.                                                       
+194IR cG $Ice(K)=2.35 {I24}.                                                    
 194IR  G 211.133   4  2.51   15 M1+E2    0.5     +3-5  0.65    9                
 194IR2 G EKC=0.53 8                                                             
 194IRS G  KC=0.52 9$LC=0.1004 19$MC=0.0236 8                                    
 194IRS G  NC=0.00578 19$OC=0.000998 15$PC=6.3E-5 12                             
-194IR cG $Ice(K)=1.32 17.                                                       
+194IR cG $Ice(K)=1.32 {I17}.                                                    
 194IR  G 235.493   5  3.44   16 M1                     0.545   8                
 194IR2 G EKC=0.41 4                                                             
 194IRS G  KC=0.451 6$LC=0.0731 10$MC=0.01683 24                                 
 194IRS G  NC=0.00414 6$OC=0.000733 10$PC=5.53E-5 8                              
-194IR cG $Ice(K)=1.39 12.                                                       
+194IR cG $Ice(K)=1.39 {I12}.                                                    
 194IR  G 304.982   15 1.61   19 M1                     0.269   4                
 194IR2 G EKC=0.20 3                                                             
 194IRS G  KC=0.2223 31$LC=0.0359 5$MC=0.00825 12                                
@@ -6016,7 +6017,7 @@
 194IR2 G EKC=0.35 2                                                             
 194IRS G  KC=0.388 5$LC=0.0629 9$MC=0.01448 20                                  
 194IRS G  NC=0.00356 5$OC=0.000631 9$PC=4.76E-5 7                               
-194IR cG $Ice(K)=3.63 22.                                                       
+194IR cG $Ice(K)=3.63 {I22}.                                                    
 194IR  G 255.743   9  1.60   16 M1+E2    1.7     +7-4  0.227  32            p   
 194IR2 G EKC=0.16 3                                                             
 194IRS G  KC=0.159 31$LC=0.0511 13$MC=0.01251 22                                
@@ -6033,7 +6034,7 @@
 194IR2 G EKC=0.14 3                                                             
 194IRS G  KC=0.1298 18$LC=0.02083 29$MC=0.00479 7                               
 194IRS G  NC=0.001177 16$OC=0.0002087 29$PC=1.582E-5 22                         
-194IR cG $Ice(K)=0.27 6.                                                        
+194IR cG $Ice(K)=0.27 {I6}.                                                     
 194IR  L 519.788   2  3-                                                    N   
 194IR cL J$3-,4- in 2008Ba25.                                                   
 194IR  G 142.778   7  0.70   9  M1                     2.215  31            p   
@@ -7611,7 +7612,7 @@
 194IR cL J$From angular distributions |s(|q) and analyzing powers Ay(|q)        
 194IR2cL (2008Ba25).                                                            
 194IR cL L$As implied by spin-parity quoted by 2002WiZU                         
-194IR cL S$LABEL=G{-LJ}                                                         
+194IR CL S$LABEL=G{-LJ}                                                         
 194IR cL S$G{-LJ}=spectroscopic strength of L transfer. Quoted value is for the 
 194IR2cL first L and J quoted and other values are given under comments where   
 194IR3cL available.                                                             
@@ -7910,11 +7911,11 @@
 194PT6cL The exception to this is J|p=3- well defined L=3 transitions (at 2154, 
 194PT7cL 2246, 2543) in (pol p,p')                                              
 194PT cL J(K)$From (|g,|g')                                                     
-194PT cL BAND(A)$g.s. band                                                      
-194PT cL BAND(B)$|g-vibrational band                                            
-194PT cL BAND(C)$Negative parity band, odd spin                                 
-194PT cL BAND(D)$Negative parity band, even spin                                
-194PT cL BAND(F)$Yrast oblate structure based on i{-13/2}{+-2}                  
+194PT CL BAND(A)$g.s. band                                                      
+194PT CL BAND(B)$|g-vibrational band                                            
+194PT CL BAND(C)$Negative parity band, odd spin                                 
+194PT CL BAND(D)$Negative parity band, even spin                                
+194PT CL BAND(F)$Yrast oblate structure based on i{-13/2}{+-2}                  
 194PT  XA194IR B- DECAY (19.18 H)                                               
 194PT  XB194IR B- DECAY (171 D)                                                 
 194PT  XC194AU EC DECAY (38.02 H)                                               
@@ -9884,7 +9885,7 @@
 194PT c  |g|g(|q): 1971Kr01, 1969Ha43                                           
 194PT c  |g(ce)(|q): 1971Do12, deduced E0/E2 mixing ratio for 293|g             
 194PT c  |g|g(lin pol): 1969Ha43                                                
-194PT c  $Total energy deposit of 2565 {I60} calculated by RADLIST is           
+194PT c  $ Total energy deposit of 2565 {I60} calculated by RADLIST is          
 194PT2c  in a good agreement with Q=2548.2 {I21} (2021Wa16), indicating         
 194PT3c  completeness of the decay scheme.                                      
 194PT cE TI$From I(|g+ce) intensity balance at each level.                      
@@ -9937,7 +9938,7 @@
 194PT4cN 1956Th11) where I(|b{++})(total)=I(|b{++})(328)+I(|b{++})(g.s.) with   
 194PT5cN I(|b{++}) to other levels negligible due to very large |e/|b{++} ratios
 194PT6cN (>100) and small total I(|e+|b{++}), |e/|b{++}(328)=42.1 {I5} and      
-194PT7cN |e/|b{++}(g.s.)=18.8 {I2} calculated using the LOGFT code with         
+194PT7cN |e/|b{++}(g.s.)=18.8 {I2} calculated using the log| {Ift} code with    
 194PT8cN Q=2548.2 {I21} (2021Wa16), and I(|e+|b{++})(328)=46.3 {I12} (relative  
 194PT9cN to I|g(328)=100.0 {I10}) deduced from I(|g+ce) balance at 328 level.   
 194PTAcN The |e/|b{++} ratios, although calculated for allowed transitions, are 
@@ -9988,7 +9989,7 @@
 194PT cE TI$see comments for I|g normalization. I(|e+|b{++})(g.s.)=36.2 {I41}   
 194PT2cE (relative to I|g(328)=100.0 {I10}) is deduced based on                 
 194PT3cE I(|b{++})(total)/I|g(328|g)=0.029 {I2} (1992Si02, 1956Th11),           
-194PT4cE calculated |e/|b{++} ratios for g.s. and 328 level by LOGFT,           
+194PT4cE calculated |e/|b{++} ratios for g.s. and 328 level by log| {Ift},      
 194PT5cE relative I(|e+|b{++})(328 level) from |g+ce intensity balance.         
 194PT dE $I|b{++}(total)/I|g(328|g)=0.029 {I2} in 1992Si02 is averaged value    
 194PT2dE deduced from their measured I(|g{+|+})/I|g(482|g)=2.94 {I10} and       
@@ -12336,7 +12337,7 @@
 194PT2cG (1996TeZW), and 1500.573 {I21} (2015Do06)                              
 194PT cG RI$unweighted average of 0.054 {I3} (1996TeZW) and 0.0421 {I5}         
 194PT2cG (2015Do06). Other: 0.63 {I3} (1971Vi15) is discrepant, and it is       
-194PT3cG most likely that it should read as 0.06 3 instead of 0.63 3.           
+194PT3cG most likely that it should read as 0.06 {I3} instead of 0.63 {I3}.     
 194PT cG M$|a(K)exp=0.0041 {I12} deduced from Ice(K)=0.0040 {I10} (1971Vi15)    
 194PT2cG and I|g=0.048 {I6} here, gives M1,E2, but |DJ|p=2+ requires E2.        
 194PT  G 1689.845  14 0.212  3 (M1(+E2)) 0.4     LT    0.0036212             C  
@@ -12725,9 +12726,9 @@
 194PT2cL suggest that the 12+ level of the structure based on |ni{-13/2}{+-2}   
 194PT3cL lies only 12.7 keV above the 2438.5, 10+ level i.e. at 2451.2 keV.     
 194PT cL J$As given in 2005Jo11 based on band assignments.                      
-194PT cL BAND(A)$g.s band                                                       
-194PT cL BAND(B)$Octupole band                                                  
-194PT cL BAND(C)$Yrast (oblate) |ni{-13/2}{+-2} structure                       
+194PT CL BAND(A)$g.s band                                                       
+194PT CL BAND(B)$Octupole band                                                  
+194PT CL BAND(C)$Yrast (oblate) |ni{-13/2}{+-2} structure                       
 194PT PN                                                                     5  
 194PT  L 0.0           0+                                                   A   
 194PT  L 328.5      3  2+                                                   A   
@@ -12863,7 +12864,7 @@
 194PT2cL 328.5 level (2003Li02).                                                
 194PT cL E$From a least-squares fit to |g-ray energies                          
 194PT cL J$Spin from |g|g(|q) in 2003Li02                                       
-194PT cL S$LABEL=|s (eV b)                                                      
+194PT CL S$LABEL=|s (eV b)                                                      
 194PT cL S$Elastic scattering cross section                                     
 194PT PN                                                                     6  
 194PT  L 0.0          0+                                                        
@@ -13624,7 +13625,7 @@
 194PT2cL comments. Uncertainty in cross sections is |?18% (1981Be20).           
 194PT cL $Spectroscopic factor C{+2}S is defined by                             
 194PT2cL d|s/d|W(exp)=2.29|*C{+2}S|*d|s/d|W(DWBA) (1981Be20)                    
-194PT cL S$LABEL=C{+2}S                                                         
+194PT CL S$LABEL=C{+2}S                                                         
 194PT cL S$The following orbitals are considered, unless stated otherwise under 
 194PT2cL comments: p3/2 for L=1, f5/2 for L=3 and i13/2 for L=6                 
 194PT cL L$Above 2400 keV excitation energy, L-transfers are considered         
@@ -13864,7 +13865,7 @@
 194PT4cL 1979De25 at 7|' are also given under comments                          
 194PT cL E$From 2010Il03, unless otherwise noted. Values from 1979De25 are      
 194PT2cL given under comments.                                                  
-194PT cL S$LABEL=Enhancement factor                                             
+194PT CL S$LABEL=Enhancement factor                                             
 194PT cL S$The enhancement factors from 1979De25 are based on the following     
 194PT2cL configurations for the neutron pair: p{-3/2} for L=0, (p{-3/2},f{-7/2})
 194PT3cL for L=2, (i{-13/2},f{-7/2}) for L=3, (f{-5/2},p{-3/2}) for L=4,        
@@ -14250,7 +14251,7 @@
 194PT cL E(A)$Precise value not determined by authors due to                    
 194PT2cL poor calibration. The value given here is from authors' (p,d) data     
 194PT cL E(B)$Doublet                                                           
-194PT cL S$LABEL=Relative |s (5|')                                              
+194PT CL S$LABEL=Relative |s (5|')                                              
 194PT  L    0                                                    100            
 194PT  L  328                                                    123        A   
 194PT  L  622                                                     33        A   
@@ -14389,7 +14390,7 @@
 194PT cB E$2251 {I2} from |b spectrum using a magnetic spectrometer (1976Ra33). 
 194PT2cB Other: 2236 {I10} (1954Jo20)                                           
 194PT cB IB$89 from |b{+-} spectra (1965Ma10). Other: 1954Jo20                  
-194PT cB $|b(|q,T) measurements (1970Br09,1970BrZW)                             
+194PT cB $|b(|q,t) measurements (1970Br09,1970BrZW)                             
 194PT  L 328.475    7 2+                 41.7 PS 17                             
 194PT cL T$other: |g|g(t) gives T{-1/2}=35.0 ps {I35} (1972Be53)                
 194PT cL $g-factor=+0.35 {I3} (1975Ka42, using T{-1/2}=35 ps {I3}), +0.28 {I3}  
@@ -14407,7 +14408,7 @@
 194PT cB E$1921 {I2} from |b spectrum using a magnetic spectrometer (1976Ra33). 
 194PT2cB Other: 1920 {I10} (1965Ma10)                                           
 194PT cB IB$from |b|g and |b(ce)-coin, I|b=5.1 {I6} (1965Ma10). Other: 1954Jo20 
-194PT cB $|b(|q,T) (1970Si17,1970Br09,1970BrZW) give L=1 as the                 
+194PT cB $|b(|q,t) (1970Si17,1970Br09,1970BrZW) give L=1 as the                 
 194PT2cB main component for 1920|b to the 328 level. The contribution from L=2  
 194PT3cB is <8% (1970Si17), <4% (1970Br09)                                      
 194PT  G 328.467   10 100    1 E2                      0.0755                C  
@@ -14962,9 +14963,9 @@
 194PT2c  this experiment will be presented elsewhere, but no further paper seems
 194PT3c  to have appeared as of September 2021.                                 
 194PT cL E$From E|g data, assuming 1 keV uncertainty for each |g ray            
-194PT cL BAND(A)$Yrast cascade                                                  
-194PT cL BAND(B)$Band based on 5-                                               
-194PT cL BAND(C)$|g cascade based on 12+                                        
+194PT CL BAND(A)$Yrast cascade                                                  
+194PT CL BAND(B)$Band based on 5-                                               
+194PT CL BAND(C)$|g cascade based on 12+                                        
 194PT  L 0.0           0+                                                   A   
 194PT  L 328.0     10  2+                                                   A   
 194PT  G 328                                                                    
@@ -15037,7 +15038,7 @@
 194AU2d  2019De15, 2018Ch40, 2018Sz01, 2018Ta07, 2017Da20, 2017Di06, 2016He03,  
 194AU3d  2016Ka36, 2016Ma39, 2016Mo07, 2015Ba20, 2015Ju02, 2015Ta23, 2015Ud05,  
 194AU4d  2014Ma44, 2014Sk01, 2013Al01, 2013As08, 2013Sk01, 2012Ku33, 2011Be43,  
-194AU5d  2011Sv02, 2011Ti12, 2010De19, 2009Sk02, 2008ER03, 2007Pe02, 2007Sh15,  
+194AU5d  2011Sv02, 2011Ti12, 2010De19, 2009Sk02, 2008Er03, 2007Pe02, 2007Sh15,  
 194AU6d  2006Di01, 2006He24, 2006Ad01, 2005Si14, 2004Ma14, 1995Mu13,            
 194AU7d  1993Zh05, 1992Pa23, 1992Uw01, 1992Bh01, 1989Yo01, 1988Uw01, 1988Si10,  
 194AU8d  1987Ba61, 1984Jh01, 1984An12, 1984Ab05, 1983Ot01, 1980Ut01, 1980Go18,  
@@ -15429,7 +15430,7 @@
 194AU  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 177, 1 (2021)$           
 194AU2 H CUT=3-Sep-2021$                                                        
 194AU c  1977Pa20: isomers were produced via {+195}Pt(p,2n|g) with 12-20 MeV    
-194AU2c  protons from the internal slow-pulsing system of the 90-cm MC-20       
+194AU2c  protons from the internal slow-pulsing system of the 90-cm |a(M)-20    
 194AU3c  cyclotron at University of Jyvaskyla on a target 11 mg/cm{+2} 97.3%    
 194AU4c  enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe          
 194AU5c  detectors; conversion electrons were detected with a cooled silicon    
@@ -15495,7 +15496,7 @@
 194AU  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 177, 1 (2021)$           
 194AU2 H CUT=3-Sep-2021$                                                        
 194AU c  1977Pa20: isomers were produced via {+195}Pt(p,2n|g) with 12-20 MeV    
-194AU2c  protons from the internal slow-pulsing system of the 90-cm MC-20       
+194AU2c  protons from the internal slow-pulsing system of the 90-cm |a(M)-20    
 194AU3c  cyclotron at University of Jyvaskyla on a target 11 mg/cm{+2} 97.3%    
 194AU4c  enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe          
 194AU5c  detectors; conversion electrons were detected with a cooled silicon    
@@ -15997,9 +15998,9 @@
 194AU  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 177, 1 (2021)$           
 194AU2 H CUT=3-Sep-2021$                                                        
 194AU c  Includes {+194}Pt(d,2n|g) from 1975Ya14                                
-194AU c  1977Pa20: E=12-20 MeV proton beams were produced from the 90-cm MC-20  
-194AU2c  cyclotron at University of Jyvaskyla. Target was 11 mg/cm{+2} 97.3%    
-194AU3c  enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe          
+194AU c  1977Pa20: E=12-20 MeV proton beams were produced from the 90-cm        
+194AU2c  |a(M)-20 cyclotron at University of Jyvaskyla. Target was 11 mg/cm{+2} 
+194AU3c  97.3% enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe    
 194AU4c  detectors. Measured E|g, I|g, |g|g-coin, |g(|q), |g(t). Deduced levels,
 194AU5c  T{-1/2}. 1977Pa20 also measured conversion electrons from decays of    
 194AU6c  {+194}Au isomers using a cooled silicon surface-barrier detector and   
@@ -16091,9 +16092,9 @@
 194AU  H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 177, 1 (2021)$           
 194AU2 H CUT=3-Sep-2021$                                                        
 194AU c  Also includes {+194}Pt(d,2n|g) from 1975Ya14.                          
-194AU c  1977Pa20: E=12-20 MeV proton beams were produced from the 90-cm MC-20  
-194AU2c  cyclotron at University of Jyvaskyla. Target was 11 mg/cm{+2} 97.3%    
-194AU3c  enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe          
+194AU c  1977Pa20: E=12-20 MeV proton beams were produced from the 90-cm        
+194AU2c  |a(M)-20 cyclotron at University of Jyvaskyla. Target was 11 mg/cm{+2} 
+194AU3c  97.3% enriched {+195}Pt. |g rays were detected with Ge(Li) and HPGe    
 194AU4c  detectors. Measured E|g, I|g, |g|g-coin, |g(|q), |g(t). Deduced levels,
 194AU5c  T{-1/2}. 1977Pa20 also measured conversion electrons from decays of    
 194AU6c  {+194}Au isomers using a cooled silicon surface-barrier detector and   
@@ -16301,39 +16302,39 @@
 194HG cL $F: |n1/2[521], |a=-1/2                                                
 194HG cL $A{-p}: |p/2[550], |a=-1/2                                             
 194HG cL $B{-p}: |p/2[550], |a=+1/2                                             
-194HG cL BAND(H)$g.s. band.                                                     
-194HG cL BAND(J)$AB band,|a=0.                                                  
+194HG CL BAND(H)$g.s. band.                                                     
+194HG CL BAND(J)$AB band,|a=0.                                                  
 194HG2cL Crossing frequency from g.s. band to AB band=0.206 MeV (1986Hu02)      
-194HG cL BAND(M)$AE band,|a=1.                                                  
-194HG cL BAND(P)$AF band,|a=0.                                                  
-194HG cL BAND(K)$ABCD band,|a=0.                                                
+194HG CL BAND(M)$AE band,|a=1.                                                  
+194HG CL BAND(P)$AF band,|a=0.                                                  
+194HG CL BAND(K)$ABCD band,|a=0.                                                
 194HG2cL Average g factor=0.25 {I2} (1998We23,1999We04,2014StZZ transient field 
 194HG3cL method).                                                               
 194HG4cL Crossing frequency from AB band to ABCD band=0.348 MeV (1986Hu02)      
-194HG cL BAND(N)$ABCE band,|a=1.                                                
+194HG CL BAND(N)$ABCE band,|a=1.                                                
 194HG2cL Average g factor=0.26 {I3} (1998We23,1999We04,2014StZZ transient       
 194HG3cL field method).                                                         
 194HG2cL Crossing frequency from AE band to ABCE band=0.239 MeV (1986Hu02)      
-194HG cL BAND(Q)$ABCF band,|a=0.                                                
+194HG CL BAND(Q)$ABCF band,|a=0.                                                
 194HG2cL Average g factor=0.27 {I2} (1998We23,1999We04,2014StZZ transient       
 194HG3cL field method).                                                         
 194HG2cL Crossing frequency from AF band to ABCF band=0.221 MeV (1986Hu02)      
-194HG cL BAND(L)$ABCDA{-p}B{-p} band,|a=0.                                      
+194HG CL BAND(L)$ABCDA{-p}B{-p} band,|a=0.                                      
 194HG2cL Crossing frequency from ABCD band to ABCDA{-p}B{-p} band<0.36 MeV      
 194HG3cL (1986Hu02)                                                             
-194HG cL BAND(R)$ABEF band,|a=0.                                                
+194HG CL BAND(R)$ABEF band,|a=0.                                                
 194HG2cL Crossing frequency from AB band to ABEF band |? 0.52 MeV (1986Hu02)    
-194HG cL BAND(T)$|ni{-13/2}{+2}~#|ph{-11/2}{+2}.                                
+194HG CL BAND(T)$|ni{-13/2}{+2}~#|ph{-11/2}{+2}.                                
 194HG2cL Tentative assignment                                                   
-194HG cL BAND(U)$Dipole band.                                                   
+194HG CL BAND(U)$Dipole band.                                                   
 194HG2cL Tentative assignment (1996Fo01).                                       
 194HG3cL Possible configuration=|ph{-9/2}{++2}~#|ph{-11/2}{+-2}~#|ni{-13/2}{+6} 
 194HG4cL (1996Fo01). The first member of the band could also be 9564, (31-)     
-194HG cL BAND(V)$Dipole band.                                                   
+194HG CL BAND(V)$Dipole band.                                                   
 194HG2cL Tentative assignment (1996Fo01).                                       
 194HG3cL Possible configuration=|ph{-9/2}{+2}~#|ph{-11/2}{+-2}~#|ni{-13/2}{+4}  
 194HG4cL (1996Fo01)                                                             
-194HG cL BAND(X)$SD-1 band.                                                     
+194HG CL BAND(X)$SD-1 band.                                                     
 194HG2cL SD-1 band from 1990Ri05, 1990Be11, 1990St12, 1994Ce04, 1994Hu05,       
 194HG3cL 1996Kr13, 1996Kh04, 1997Ha49, 1997Ka34, 1997Ku03, 1997Mo12,            
 194HG4cL 1998Ma71, 1999We04, 2000La31, 2001De42.                                
@@ -16345,7 +16346,7 @@
 194HGAcL transition in the normal g.s. band (1990Be11).                         
 194HGBcL Average g factor=+0.36 {I10} (1999We04,1998Ma71,2014StZZ) by transient 
 194HGCcL field method.                                                          
-194HG cL BAND(Y)$SD-2 band.                                                     
+194HG CL BAND(Y)$SD-2 band.                                                     
 194HG2cL SD-2 band from 1990Ri05, 1990Be11, 1994Ce04, 1994Hu05, 1996Kr13,       
 194HG3cL 1997Mo12, 1997Ku03, 1998Ma71, 1999We04, 2001De42.                      
 194HG4cL Population of this band is estimated as 2% of the 4+ to 2+             
@@ -16354,7 +16355,7 @@
 194HG7cL (1997Ku03), 17.6 {i30} (1994Hu05).                                     
 194HG8cL Average g factor=+0.41 {I20} (1999We04,1998Ma71,2014StZZ) by transient 
 194HG9cL field method.                                                          
-194HG cL BAND(Z)$SD-3 band.                                                     
+194HG CL BAND(Z)$SD-3 band.                                                     
 194HG2cL SD-3 band from 1990Ri05, 1990Be11, 1994Ce04, 1996Kr13, 1997Mo12,       
 194HG3cL 1997Ku03, 1998Ma71, 1999We04, 2001De42.                                
 194HG4cL Q(intrinsic)=18.8 {I25} (2001De42), 17.5 {I8} (1997Mo12), 15.1 {I36}   
@@ -17272,10 +17273,10 @@
 194HG7c  |e-decay branching ratios, log| {Ift}, conversion coefficients, |g-ray 
 194HG8c  multipolarities.                                                       
 194HG c  Others: 1970To14, 1968Pe13, 1960Ju01, 1976WeZM                         
-194HG c  Due to a large gap (>3 MeV) between Q-value=5246 {I14} and the highest 
-194HG2c  observed level of 2052, the decay scheme is considered incomplete and  
-194HG3c  the branching ratios and Log {Ift} values are considered as            
-194HG4c  approximated values.                                                   
+194HG c  Due to a large gap (>3 MeV) between Q(|b{+-})value=5246 {I14} and the  
+194HG2c  highest observed level of 2052, the decay scheme is considered         
+194HG3c  incomplete and the branching ratios and Log {Ift} values are           
+194HG4c  considered as approximated values.                                     
 194HG cE $E(|b{++})=4.4 MeV {I3}, reported by 1976WeZM probably                 
 194HG2cE corresponds to a |b{++} transition to g.s.                             
 194HG cE TI$From |g+ce intensity balance at each level                          
@@ -17389,16 +17390,16 @@
 194HG4c  GRIFFIN spectrometer. |g rays were detected with the GRIFFIN array     
 194HG5c  consisting of 15 HPGe clover detectors and 7 cylindrical LaBr{-3}(Ce)  
 194HG6c  crystals; conversion electrons were detected with a set of 5 in-vacuum 
-194HG7c  LN{-2}-cooled lithium-drifted silicon detectors (PACES) and a fast     
+194HG7c  L(n){-2}-cooled lithium-drifted silicon detectors (PACES) and a fast   
 194HG8c  1-mm-thin plastic Zero Degree Scintillator (ZDS). Measured E|g, I|g,   
 194HG9c  |g|g-coin, |g|g(t). Deduced levels, T{-1/2}, transition strengths.     
 194HGAc  Comparisons with available data and theoretical calculations.          
 194HG c  Others: 1968Pe13, 1970To14, 1967Na14, 1966Pe06, 1960Ju01, 1974St04,    
 194HG2c  1976WeZM                                                               
-194HG c  Due to a large gap (|?3 MeV) between Q-value=5246 {I14} and the highest
-194HG2c  observed level of 2464, the decay scheme is considered incomplete and  
-194HG3c  the branching ratios and log| {Ift} values are considered as           
-194HG4c  approximated values.                                                   
+194HG c  Due to a large gap (|?3 MeV) between Q(|b{+-})value=5246 {I14} and the 
+194HG2c  highest observed level of 2464, the decay scheme is considered         
+194HG3c  incomplete and the branching ratios and log| {Ift} values are          
+194HG4c  considered as approximated values.                                     
 194HG cE TI$From |g+ce intensity balance at each level.                         
 194HG cG $Unplaced |g rays are from 33-min (g.s.) or from 32.8-min isomer       
 194HG2cG (1972Am03)                                                             
@@ -17591,7 +17592,7 @@
 194HGS G  KC=0.22 7$LC=0.0981 18$MC=0.0247 4                                    
 194HGS G  NC=0.00616 9$OC=0.001069 22$PC=2.9E-5 9                               
 194HG2 G %IG=6.6 8                                                              
-194HG cG E,RI$other: 228.4 {I10}, with I|g=7.3 {I37} (1968Pe13). 1972AM03       
+194HG cG E,RI$other: 228.4 {I10}, with I|g=7.3 {I37} (1968Pe13). 1972Am03       
 194HG2cG place this |g from a 1292 level which is discarded by evaluators.      
 194HG3cG See comments for 219.0|g                                               
 194HG cG M,MR$|a(K)exp=0.31, K/L=1.8, K/(M+N)=8 (1972Am03)                      
@@ -17798,7 +17799,7 @@
 194HG7cL (DCO) data. For SD-1 band, connecting transitions (1996Kh04) confirm   
 194HG8cL the given assignments                                                  
 194HG cL T$For SD bands, values are from DSAM method (1994Hu05,1994Ce04)        
-194HG cL BAND(X)$SD-1 band.                                                     
+194HG CL BAND(X)$SD-1 band.                                                     
 194HG2cL Band from 1996Kr13, 1994Ce04, 1990Ri05, 1990Be11, 1990St12,            
 194HG3cL 1994Hu05, 1996Kh04, 1997Ha49, 1997Ka34, 1997Ku03, 1997Mo12,            
 194HG4cL 1998Ma71, 1999We04, 2000La31, 2001De42.                                
@@ -17809,7 +17810,7 @@
 194HG9cL (1997Ku03). Population of this band is estimated as 7% of the 4+ to 2+ 
 194HGAcL transition in the normal g.s. band (1990Be11).                         
 194HGBcL Average g factor=+0.36 {I10} (1999We04).                               
-194HG cL BAND(Y)$SD-2 band.                                                     
+194HG CL BAND(Y)$SD-2 band.                                                     
 194HG2cL Band from 1996Kr13, 1994Ce04, 1990Ri05, 1990Be11, 1997Mo12,            
 194HG3cL 1997Ku03, 1994Hu05, 1998Ma71, 1999We04, 2001De42.                      
 194HG4cL Population of this band is estimated as 2% of the 4+ to 2+             
@@ -17817,7 +17818,7 @@
 194HG6cL Q(intrinsic)=19.0 {I20} (2001De42), 17.6 {I6} (1997Mo12), 16.5 {I31}   
 194HG7cL (1997Ku03), 17.6 {i30} (1994Hu05). Average g factor=+0.41 {I20}        
 194HG8cL (1999We04).                                                            
-194HG cL BAND(Z)$SD-3 band.                                                     
+194HG CL BAND(Z)$SD-3 band.                                                     
 194HG2cL Band from 1996Kr13, 1994Ce04, 1990Ri05, 1990Be11, 1997Mo12,            
 194HG3cL 1997Ku03, 1998Ma71, 1999We04, 2001De42.                                
 194HG4cL Q(intrinsic)=18.8 {I25} (2001De42), 17.5 {I8} (1997Mo12), 15.1 {I36}   
@@ -18358,29 +18359,29 @@
 194HG3cL considered in the Adopted Levels, assignments are placed under         
 194HG4cL parentheses by evaluators, where no other firm experimental arguments  
 194HG5cL are available. See the Adopted Levels.                                 
-194HG cL BAND(H)$g.s. band.                                                     
-194HG cL BAND(J)$AB band, |a=0.                                                 
+194HG CL BAND(H)$g.s. band.                                                     
+194HG CL BAND(J)$AB band, |a=0.                                                 
 194HG2cL Crossing frequency from g.s. band to AB band=0.206 MeV (1986Hu02)      
-194HG cL BAND(M)$AE band, |a=1.                                                 
-194HG cL BAND(P)$AF band, |a=0.                                                 
-194HG cL BAND(K)$ABCD band, |a=0.                                               
+194HG CL BAND(M)$AE band, |a=1.                                                 
+194HG CL BAND(P)$AF band, |a=0.                                                 
+194HG CL BAND(K)$ABCD band, |a=0.                                               
 194HG2cL Average g factor=0.25 {I2} (1998We23,1999We04,2014StZZ, transient field
 194HG3cL method). Crossing frequency from AB band to ABCD band=0.348 MeV        
 194HG4cL (1986Hu02)                                                             
-194HG cL BAND(N)$ABCE band, |a=1.                                               
+194HG CL BAND(N)$ABCE band, |a=1.                                               
 194HG2cL Average g factor=0.26 {I3} (1998We23,1999We04,2014StZZ, transient      
 194HG3cL field method). Crossing frequency from AE band to ABCE band=0.239 MeV  
 194HG4cL (1986Hu02)                                                             
-194HG cL BAND(Q)$ABCF band, |a=0.                                               
+194HG CL BAND(Q)$ABCF band, |a=0.                                               
 194HG2cL Average g factor=0.27 {I2} (1998We23,1999We04,2014StZZ, transient      
 194HG3cL field method). Crossing frequency from AF band to ABCF band=0.221 MeV  
 194HG4cL (1986Hu02)                                                             
-194HG cL BAND(L)$ABCDA{-p}B{-p} band, |a=0.                                     
+194HG CL BAND(L)$ABCDA{-p}B{-p} band, |a=0.                                     
 194HG2cL Crossing frequency from ABCD band to ABCDA{-p}B{-p} band<0.36 MeV      
 194HG3cL (1986Hu02)                                                             
-194HG cL BAND(R)$ABEF band, |a=0.                                               
+194HG CL BAND(R)$ABEF band, |a=0.                                               
 194HG2cL Crossing frequency from AB band to ABEF band |?0.52 MeV (1986Hu02)     
-194HG cL BAND(T)$|ni{-13/2}{+2}~#|ph{-11/2}{+2}.                                
+194HG CL BAND(T)$|ni{-13/2}{+2}~#|ph{-11/2}{+2}.                                
 194HG2cL Tentative assignment                                                   
 194HG PN                                                                     5  
 194HG  G 145.9     4  1.7    7                                                  
@@ -18773,8 +18774,8 @@
 194HG2cL missed the 52-keV transition from the 12+ level                        
 194HG cL J$As proposed by 1975Li16 and 1974Pr13 based on their |g(|q) data and  
 194HG2cL band assignments, unless otherwise stated.                             
-194HG cL BAND(A)$g.s. band                                                      
-194HG cL BAND(B)$Band based on 8+.                                              
+194HG CL BAND(A)$g.s. band                                                      
+194HG CL BAND(B)$Band based on 8+.                                              
 194HG2cL Extension of the g.s. band                                             
 194HG cL SEQ(C)$|g cascade based on 5-                                          
 194HG cL SEQ(D)$|g cascade based on 8(-)                                        
@@ -19003,32 +19004,32 @@
 194TL cL $e: 9/2[550],|a=-1/2, |ph{-9/2} orbital                                
 194TL cL $f: 9/2[550],|a=+1/2, |ph{-9/2} orbital                                
 194TL cL $g: 1/2[550],|a=-1/2, |ph{-11/2} orbital                               
-194TL cL BAND(A)$Band 1 based on 8-.                                            
+194TL CL BAND(A)$Band 1 based on 8-.                                            
 194TL2cL Configuration=e/f~#A, e/f~#ABC above the crossing near ~h|w=0.31 MeV.  
 194TL3cL This band is a possible chiral partner of band 4 (2014Ma55)            
-194TL cL BAND(B)$Band 2 based on 12+.                                           
+194TL CL BAND(B)$Band 2 based on 12+.                                           
 194TL2cL Configuration=e/f~#ABF, e/f~#ABCDF above the crossing near             
 194TL3cL ~h|w=0.33 MeV (2014Ma55)                                               
-194TL cL BAND(C)$Band 3 based on 16-.                                           
+194TL CL BAND(C)$Band 3 based on 16-.                                           
 194TL2cL Configuration=e/f~#ABC (2014Ma55)                                      
-194TL cL BAND(D)$Band 4 based on 11-.                                           
+194TL CL BAND(D)$Band 4 based on 11-.                                           
 194TL2cL Configuration=e/f~#ABC. This band is a possible chiral partner of      
 194TL3cL band 1 (2014Ma55)                                                      
-194TL cL BAND(E)$Band 5 based on 14(+).                                         
+194TL CL BAND(E)$Band 5 based on 14(+).                                         
 194TL2cL Configuration=e/f~#ABE (2014Ma55)                                      
-194TL cL BAND(K)$SD-1 band.                                                     
+194TL CL BAND(K)$SD-1 band.                                                     
 194TL2cL Population intensity=1.5% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(k)$SD-2 band.                                                     
+194TL CL BAND(k)$SD-2 band.                                                     
 194TL2cL Population intensity=1.0% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-1 and SD-2 bands are signature partners                             
-194TL cL BAND(M)$SD-3 band.                                                     
+194TL CL BAND(M)$SD-3 band.                                                     
 194TL2cL Population intensity=0.9% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(m)$SD-4 band.                                                     
+194TL CL BAND(m)$SD-4 band.                                                     
 194TL2cL Population intensity=0.6% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-3 and SD-4 bands are signature partners                             
-194TL cL BAND(N)$SD-5 band.                                                     
+194TL CL BAND(N)$SD-5 band.                                                     
 194TL2cL Population intensity=0.6% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(n)$SD-6 band.                                                     
+194TL CL BAND(n)$SD-6 band.                                                     
 194TL2cL Population intensity=0.8% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-5 and SD-6 bands are signature partners                             
 194TL PN                                                                     6  
@@ -20354,8 +20355,8 @@
 194TL2c  1960An03. Only the 204|g was reported in earlier studies (1982Hi04,    
 194TL3c  1978AtZZ, 1960Ju01)                                                    
 194TL c  Total decay energy deposit of 2778 {I67} (calculated by RADLIST) is in 
-194TL2c  a good  agreement with Q-value=2730 {I22} (2021Wa16), indicating the   
-194TL3c  completeness of this decay scheme.                                     
+194TL2c  a good  agreement with Q(|b{+-})value=2730 {I22} (2021Wa16),           
+194TL3c  indicating the completeness of this decay scheme.                      
 194TL cE TI$From |g+ce intensity balance at each level, unless otherwise noted. 
 194TL cG E,RI$From 1987El09                                                     
 194TL cG E(A),RI(A)$Energy and intensity from |g|g only (1987El09)              
@@ -20945,18 +20946,18 @@
 194TL cL $e: 9/2[550],|a=-1/2, |ph{-9/2} orbital                                
 194TL cL $f: 9/2[550],|a=+1/2, |ph{-9/2} orbital                                
 194TL cL $g: 1/2[550],|a=-1/2, |ph{-11/2} orbital                               
-194TL cL BAND(A)$Band #1 based on (8-)                                          
+194TL CL BAND(A)$Band #1 based on (8-)                                          
 194TL2cL Configuration=e/f~#A, e/f~#ABC above the crossing near ~h|w=0.31 MeV.  
 194TL3cL This band is a possible chiral partner of band 4 (2014Ma55)            
-194TL cL BAND(B)$Band #2 based on (12+)                                         
+194TL CL BAND(B)$Band #2 based on (12+)                                         
 194TL2cL Configuration=e/f~#ABF, e/f~#ABCDF above the crossing near             
 194TL3cL ~h|w=0.33 MeV (2014Ma55)                                               
-194TL cL BAND(C)$Band #3 based on (16-)                                         
+194TL CL BAND(C)$Band #3 based on (16-)                                         
 194TL2cL Configuration=e/f~#ABC (2014Ma55)                                      
-194TL cL BAND(D)$Band #4 based on (11-)                                         
+194TL CL BAND(D)$Band #4 based on (11-)                                         
 194TL2cL Configuration=e/f~#ABC. This band is a possible chiral partner of      
 194TL3cL band 1 (2014Ma55)                                                      
-194TL cL BAND(E)$Band #5 based on (14+).                                        
+194TL CL BAND(E)$Band #5 based on (14+).                                        
 194TL2cL Configuration=e/f~#ABE (2014Ma55)                                      
 194TL PN                                                                     5  
 194TL  G  197.1    2   36    4                                                 ?
@@ -21594,19 +21595,19 @@
 194TL cL J(O)$(10) is also possible (1991Az03)                                  
 194TL cL J(P)$(9) is also possible (1991Az03)                                   
 194TL cL J(Q)$(10) is also possible (1991Az03)                                  
-194TL cL BAND(K)$SD-1 band.                                                     
+194TL CL BAND(K)$SD-1 band.                                                     
 194TL2cL Population intensity=1.5% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(k)$SD-2 band.                                                     
+194TL CL BAND(k)$SD-2 band.                                                     
 194TL2cL Population intensity=1.0% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-1 and SD-2 bands are signature partners                             
-194TL cL BAND(M)$SD-3 band.                                                     
+194TL CL BAND(M)$SD-3 band.                                                     
 194TL2cL Population intensity=0.9% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(m)$SD-4 band.                                                     
+194TL CL BAND(m)$SD-4 band.                                                     
 194TL2cL Population intensity=0.6% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-3 and SD-4 bands are signature partners                             
-194TL cL BAND(N)$SD-5 band.                                                     
+194TL CL BAND(N)$SD-5 band.                                                     
 194TL2cL Population intensity=0.6% of total {+194}Tl yield (1991Az03).          
-194TL cL BAND(n)$SD-6 band.                                                     
+194TL CL BAND(n)$SD-6 band.                                                     
 194TL2cL Population intensity=0.8% of total {+194}Tl yield (1991Az03).          
 194TL3cL SD-5 and SD-6 bands are signature partners                             
 194TL  L    X         J AP (12)                                             K   
@@ -21808,8 +21809,9 @@
 194TL3cG when gated by |DJ=2, quadrupole; 0.61 for |DJ=2, quadrupole when gated 
 194TL4cG on |DJ=1, dipole                                                       
 194TL cG E(p)$The transition placed from a different level in the Adopted       
-194TL2cG dataset, due to reordering of the |g cascades for bands B2 and B3 in   
-194TL3cG 2012Pa16. The ordering is adopted from ({+18}O,5n|g) work of 2014Ma55  
+194TL2cG dataset, due to reordering of the |g cascades for bands |b{-2} and     
+194TL3cG |b{-3} in 2012Pa16. The ordering is adopted from ({+18}O,5n|g) work of 
+194TLxcG 2014Ma55                                                               
 194TL cG M$From 2012Pa16 based on their DCO and polarization data, unless       
 194TL2cG otherwise stated. When only the DCO data are available, evaluators     
 194TL3cG assign (M1) or (M1+E2) for |DJ=1 transitions, and Q for |DJ=2          
@@ -21820,24 +21822,24 @@
 194TL3cL uncertainties are relative. Absolute uncertainty for each energy       
 194TL4cL level is 14 keV, the same as for the 260-keV level.                    
 194TL cL E(p)$Level energy is different in the Adopted dataset, due to the      
-194TL2cL reordering of the |g cascades for bands B2 and B3 in 2012Pa16. The     
-194TL3cL ordering of the two cascades is adopted from ({+18}O,5n|g) work of     
+194TL2cL reordering of the |g cascades for bands |b{-2} and |b{-3} in 2012Pa16. 
+194TL3cL The ordering of the two cascades is adopted from ({+18}O,5n|g) work of 
 194TL4cL 2014Ma55 in the Adopted Levels, Gammas dataset                         
 194TL cL J$As assigned by 2012Pa16 based on multipolarity and |DJ assignments   
 194TL2cL from their DCO and linear polarization data. All assignments are the   
 194TL3cL same in the Adopted Levels, except that these are in parentheses as    
 194TL4cL the J|p assignment for the lowest state at 0+x is still not firmly     
 194TL5cL assigned.                                                              
-194TL cL BAND(A)$|ph{-9/2}~#|ni{-13/2},|a=0                                     
-194TL cL BAND(a)$|ph{-9/2}~#|ni{-13/2},|a=1                                     
-194TL cL BAND(B)$Possible 4-qp band based on 18(-).                             
+194TL CL BAND(A)$|ph{-9/2}~#|ni{-13/2},|a=0                                     
+194TL CL BAND(a)$|ph{-9/2}~#|ni{-13/2},|a=1                                     
+194TL CL BAND(B)$Possible 4-qp band based on 18(-).                             
 194TL2cL Tentative configuration from systematics=                              
 194TL3cL |ph{-9/2}~#|ni{-13/2}~#|pi{-13/2}{+2}.                                 
 194TL4cL The |g cascade 429-377-328-207-163 in 2012Pa16 is ordered as           
 194TL5cL 454-396-430-328-377-207-279-162-79 in 2014Ma55, which is also          
 194TL6cL given in the Adopted dataset. The Adopted Levels corresponding to      
 194TL7cL this band are 2780, 2859, 3022, 3301, 3508, 3884, 4212, 4642.          
-194TL cL BAND(C)$Possible magnetic rotational (shears) band.                    
+194TL CL BAND(C)$Possible magnetic rotational (shears) band.                    
 194TL2cL Configuration=|ph{-9/2}{+2}s{-1/2}{+-1}~#|ni{-13/2}{+-2}p{-3/2}.       
 194TL3cL The |g cascade 381-216-322 in 2012Pa16 is ordered as                   
 194TL4cL 362-381-240-322-137-216 in 2014Ma55, which is also                     
@@ -22036,32 +22038,32 @@
 194PB5cL involved above the Z=82 gap. Example:                                  
 194PB6cL |ni{-13/2}{+-2}~#|p(h{-9/2}{++2}){-8+} is labeled as AB8. See details  
 194PB7cL on page 17 of 2009Ku03 paper.                                          
-194PB cL BAND(M)$Band based on (14+)                                            
-194PB cL BAND(N)$Band based on (12+)                                            
-194PB cL BAND(A)$Magnetic-rotational band-1 based on (15+)                      
+194PB CL BAND(M)$Band based on (14+)                                            
+194PB CL BAND(N)$Band based on (12+)                                            
+194PB CL BAND(A)$Magnetic-rotational band-1 based on (15+)                      
 194PB2cL Configuration=AE11 and ABCE11 above the band crossing                  
-194PB cL BAND(B)$Band based on (22+).                                           
+194PB CL BAND(B)$Band based on (22+).                                           
 194PB2cL This short band decays into band-1                                     
-194PB cL BAND(C)$Band based on (23+).                                           
+194PB CL BAND(C)$Band based on (23+).                                           
 194PB2cL This short band decays into band-1                                     
-194PB cL BAND(D)$Magnetic-rotational band-2 based on (15+).                     
+194PB CL BAND(D)$Magnetic-rotational band-2 based on (15+).                     
 194PB2cL Configuration=AB8 and ABCD8 above the band crossing                    
-194PB cL BAND(K)$Magnetic-rotational band-3.                                    
+194PB CL BAND(K)$Magnetic-rotational band-3.                                    
 194PB2cL Configuration=AF11 and ABCF11 above the band crossing                  
-194PB cL BAND(F)$Magnetic-rotational band-4 based on (17-).                     
+194PB CL BAND(F)$Magnetic-rotational band-4 based on (17-).                     
 194PB2cL Configuration=AB11 and ABCD11 above the band crossing                  
-194PB cL BAND(G)$Band based on (20-).                                           
+194PB CL BAND(G)$Band based on (20-).                                           
 194PB2cL This short band decays into band-4                                     
-194PB cL BAND(O)$Band based on (14-)                                            
-194PB cL BAND(H)$Magnetic-rotational band-5 based on (20-).                     
+194PB CL BAND(O)$Band based on (14-)                                            
+194PB CL BAND(H)$Magnetic-rotational band-5 based on (20-).                     
 194PB2cL Configuration=ABEF11 and ABCDEF11 above the band crossing              
-194PB cL BAND(I)$Magnetic-rotational band-6 based on (14-).                     
+194PB CL BAND(I)$Magnetic-rotational band-6 based on (14-).                     
 194PB2cL Configuration=AE8                                                      
-194PB cL BAND(P)$Band based on (9)-                                             
-194PB cL BAND(J)$Magnetic-rotational band-7 based on (21-).                     
+194PB CL BAND(P)$Band based on (9)-                                             
+194PB CL BAND(J)$Magnetic-rotational band-7 based on (21-).                     
 194PB2cL This band may be continuation of band-6.                               
 194PB2cL Configuration=ABCE8                                                    
-194PB cL BAND(X)$SD-1 band.                                                     
+194PB CL BAND(X)$SD-1 band.                                                     
 194PB2cL Band from 1997Ha24, 1996Br07, 1995Ga10, 1990Br10,                      
 194PB3cL 1990Hu10, 1993Wi02, 1993Ko08, 1993Ha20, 1994Hu10, 1994Kr18, 1995De26,  
 194PB4cL 1996Lo12, 1997Ha44, 1997Kr03, 1998Va18, 1999Lu04, 2000Mc01).           
@@ -22072,9 +22074,9 @@
 194PB9cL 0.9 {I3} in {+164}Dy({+34}S,4n|g); 0.8 {I2} in {+162}Dy({+36}S,4n|g).  
 194PBAcL From smooth extrapolation to J=0, the bandhead is estimated at 4640.7  
 194PBBcL {I4} (1997Ha24).                                                       
-194PB cL BAND(Y)$SD-2 band.                                                     
+194PB CL BAND(Y)$SD-2 band.                                                     
 194PB2cL Band from 1994Hu10. Percent population |?0.05 (5% of SD-1 band)        
-194PB cL BAND(Z)$SD-3 band (?).                                                 
+194PB CL BAND(Z)$SD-3 band (?).                                                 
 194PB2cL Tentative (possibly a signature partner of SD-2 band) band             
 194PB3cL from 1994Hu10 with percent population |?0.06 (6% of SD-1 band)         
 194PB  XA194BI EC DECAY (95 S)                                                  
@@ -23243,7 +23245,7 @@
 194PB  G  849.1    3  100    7  (Q)                                             
 194PBF G FL=4700.7                                                              
 194PB cG E$from ({+16}O,6n|g). Others: 848.0 {I3} ({+30}Si,4n|g), 849.1 from    
-194PB2cG ({+48}Ca,4n|g), 848.7 from ({+40}A4,4n|g)                              
+194PB2cG ({+48}Ca,4n|g), 848.7 from ({+40}A{-4},4n|g)                           
 194PB cG RI$from ({+48}Ca,4n|g). Others: 100 {I19} from ({+30}Si,4n|g) and 100  
 194PB2cG {I13} from ({+16}O,6n|g)                                               
 194PB cG M$from |g(|q) in ({+16}O,6n|g) and {+30}Si,4n|g)                       
@@ -24367,9 +24369,9 @@
 194PB2c  and J|p=(6+,7+). Since the isotope was produced in                     
 194PB3c  (HI,xn) reactions, the population of the {+194}Bi g.s. (J|p=(3+)) was  
 194PB4c  very weak.                                                             
-194PB c  The decay scheme is incomplete due to a large gap between the Q-value  
-194PB2c  and the highest excited levels seen in this decay. No I(|e+|b{++}) and 
-194PB3c  log| {Ift} values are deduced.                                         
+194PB c  The decay scheme is incomplete due to a large gap between the          
+194PB2c  Q(|b{+-})value and the highest excited levels seen in this decay. No   
+194PB3c  I(|e+|b{++}) and log| {Ift} values are deduced.                        
 194PB cG $1987Va09 present a composite decay scheme for the {+194}Bi isomers.   
 194PB2cG The evaluators have attempted to separate the decay schemes assuming   
 194PB3cG that the three isomers populate levels with different range of spins,  
@@ -24419,7 +24421,7 @@
 194PB  G  930.6    4            E0                                              
 194PB cG E,M$from ce data (1987Va09). A comparison of |g and ce spectra shows   
 194PB2cG the existence of an E0 transition, which is assigned as a ground       
-194PB3cG transition by 1987Va09 also based on coincidence relation with PB K x  
+194PB3cG transition by 1987Va09 also based on coincidence relation with Pb K x  
 194PB4cG rays and not coincidence with 965|g.                                   
 194PB cG $I(|g+ce)=0.02, deduced from transition intensity balance at           
 194PB2cG 931 level.                                                             
@@ -24581,14 +24583,14 @@
 194PB2cL (1991Fa05)                                                             
 194PB cL J$Proposed by 1991Fa05 based on |g|g(|q), |g-decay patterns, and band  
 194PB2cL assignments.                                                           
-194PB cL BAND(A)$Band based on 16-                                              
+194PB CL BAND(A)$Band based on 16-                                              
 194PB cL SEQ(B)$Sequence based on 17+                                           
 194PB cL SEQ(C)$Sequence based on g.s.                                          
-194PB cL BAND(D)$Floating |DJ=1 band.                                           
+194PB CL BAND(D)$Floating |DJ=1 band.                                           
 194PB2cL This band is |DJ=1 band #1 in 2009Ku03, connected to the lower levels  
 194PB3cL in the level scheme. See {+168}Er({+30}Si,4n|g) dataset from 2009Ku03  
 194PB4cL or the Adopted dataset for details                                     
-194PB cL BAND(E)$Band based on 14+                                              
+194PB CL BAND(E)$Band based on 14+                                              
 194PB cL SEQ(F)$Sequence based on 17+                                           
 194PB cL SEQ(G)$Sequence based on 15-                                           
 194PB PN                                                                     5  
@@ -24856,9 +24858,9 @@
 194PB cL J$Proposed by 1993Me12 based on band assignments and |g-decay patterns.
 194PB cL SEQ(A)$Sequence based on 8-  .                                         
 194PB cL SEQ(B)$Sequence based on g.s.                                          
-194PB cL BAND(C)$Band based on 16-                                              
-194PB cL BAND(D)$Band based on J=(12,13)                                        
-194PB cL BAND(E)$Band based on 16+                                              
+194PB CL BAND(C)$Band based on 16-                                              
+194PB CL BAND(D)$Band based on J=(12,13)                                        
+194PB CL BAND(E)$Band based on 16+                                              
 194PB cL SEQ(F)$Sequence based on 15-                                           
 194PB  L 0.0          0+                                                    B   
 194PB  L 965.1     3  2+                                                    B   
@@ -25077,15 +25079,15 @@
 194PB cL J$Proposed by 1994Po08, based on |g(|q), |g|g(DCO) and band            
 194PB2cL assignments, unless otherwise noted.                                   
 194PB cL E(Y),J(Y)$Proposed in 1991Fa05                                         
-194PB cL BAND(A)$|DJ=1 band based on J=16. Configuration=((|p 9/2[505])(|p      
+194PB CL BAND(A)$|DJ=1 band based on J=16. Configuration=((|p 9/2[505])(|p      
 194PB2cL 13/2[606])(|n i{-13/2}){+2}) (1994Po08).                               
-194PB cL BAND(B)$Band based on 11-. Configuration=((|p 9/2[505])(|p 13/2[606])) 
+194PB CL BAND(B)$Band based on 11-. Configuration=((|p 9/2[505])(|p 13/2[606])) 
 194PB2cL (1994Po08) for 11-level.                                               
-194PB cL BAND(C)$|DJ=1 band based on J=(12). Configuration=((|p 9/2[505])(|p    
+194PB CL BAND(C)$|DJ=1 band based on J=(12). Configuration=((|p 9/2[505])(|p    
 194PB2cL 13/2[606])(|n f{-5/2})(|n i{-13/2})) (1994Po08).                       
-194PB cL BAND(D)$|DJ=1 band based on J=(17). Configuration=((|p 9/2[505])(|p    
+194PB CL BAND(D)$|DJ=1 band based on J=(17). Configuration=((|p 9/2[505])(|p    
 194PB2cL 13/2[606])(|n f{-5/2})(|n i{-13/2}){+3}) (1994Po08).                   
-194PB cL BAND(E)$|DJ=1 band based on 8+. Configuration=((|p 9/2[505])(|p        
+194PB CL BAND(E)$|DJ=1 band based on 8+. Configuration=((|p 9/2[505])(|p        
 194PB2cL 7/2[514])) (1994Po08).                                                 
 194PB cL SEQ(F)$Sequence based on 0+. Configuration=(|p 9/2[505]{+2})           
 194PB2cL (1994Po08). J|p=4+ member is missing probably due to mixing with 1540, 
@@ -25336,29 +25338,29 @@
 194PB6cL is labeled as AB8. See details on page 17 of 2009Ku03 paper.           
 194PB cL E$From a least-squares fit to |g-ray energies                          
 194PB cL J$From Adopted Levels                                                  
-194PB cL BAND(M)$Band based on (14+)                                            
-194PB cL BAND(N)$Band based on (12+)                                            
-194PB cL BAND(A)$ Magnetic-rotational band-1 based on (15+)                     
+194PB CL BAND(M)$Band based on (14+)                                            
+194PB CL BAND(N)$Band based on (12+)                                            
+194PB CL BAND(A)$ Magnetic-rotational band-1 based on (15+)                     
 194PB2cL Configuration=AE11 and ABCE11 above the band crossing                  
-194PB cL BAND(B)$ Band based on (22+)                                           
+194PB CL BAND(B)$ Band based on (22+)                                           
 194PB2cL This short band decays into band-1                                     
-194PB cL BAND(C)$ Band based on (23+)                                           
+194PB CL BAND(C)$ Band based on (23+)                                           
 194PB2cL This short band decays into band-1                                     
-194PB cL BAND(D)$ Magnetic-rotational band-2 based on (15+).                    
+194PB CL BAND(D)$ Magnetic-rotational band-2 based on (15+).                    
 194PB2cL Configuration=AB8 and ABCD8 above the band crossing                    
-194PB cL BAND(K)$ Magnetic-rotational band-3.                                   
+194PB CL BAND(K)$ Magnetic-rotational band-3.                                   
 194PB2cL Configuration=AF11 and ABCF11 above the band crossing                  
-194PB cL BAND(F)$ Magnetic-rotational band-4 based on (17-)                     
+194PB CL BAND(F)$ Magnetic-rotational band-4 based on (17-)                     
 194PB2cL Configuration=AB11 and ABCD11 above the band crossing                  
-194PB cL BAND(G)$ Band based on (20-).                                          
+194PB CL BAND(G)$ Band based on (20-).                                          
 194PB2cL This short band decays into band-4                                     
-194PB cL BAND(O)$Band based on (14-)                                            
-194PB cL BAND(H)$ Magnetic-rotational band-5 based on (20-)                     
+194PB CL BAND(O)$Band based on (14-)                                            
+194PB CL BAND(H)$ Magnetic-rotational band-5 based on (20-)                     
 194PB2cL Configuration=ABEF11 and ABCDEF11 above the band crossing              
-194PB cL BAND(I)$ Magnetic-rotational band-6 based on (14-)                     
+194PB CL BAND(I)$ Magnetic-rotational band-6 based on (14-)                     
 194PB2cL Configuration=AE8                                                      
-194PB cL BAND(P)$Band based on (9)-                                             
-194PB cL BAND(J)$ Magnetic-rotational band-7 based on (21-).                    
+194PB CL BAND(P)$Band based on (9)-                                             
+194PB CL BAND(J)$ Magnetic-rotational band-7 based on (21-).                    
 194PB2cL This band may be continuation of band-6.                               
 194PB2cL Configuration=ABCE8                                                    
 194PB PN                                                                     5  
@@ -25426,7 +25428,7 @@
 194PB cG $M1 in 2009Ku03                                                        
 194PB  L 2932.5     7 (11)-            138 NS    7                           M  
 194PB2 L G=+1.03 2 (2004Vy01)                                                   
-194PB2 L MOME2=3.6 4 (2007IO03)                                                 
+194PB2 L MOME2=3.6 4 (2007Io03)                                                 
 194PB cL T$weighted average of 139 ns {I7} from |g|g(t) in 2005Dr11 and 133 ns  
 194PB2cL {I15} from |g|g(t) in 2004Vy01                                         
 194PB cL $Measured g factor (2004Vy01) is smaller than the calculated value of  
@@ -26437,23 +26439,23 @@
 194PB3cL given.                                                                 
 194PB cL J$As proposed by 2002Ka01, based on |g(|q), |g-decay patterns, and band
 194PB2cL assignments.                                                           
-194PB cL BAND(M)$Band based on 8+                                               
-194PB cL BAND(L)$Band based on 12+                                              
+194PB CL BAND(M)$Band based on 8+                                               
+194PB CL BAND(L)$Band based on 12+                                              
 194PB cL SEQ(N)$|DJ=1 sequence based on 11-. Configuration=((|p 9/2[505])(|p    
 194PB2cL 13/2[606])) (1986Pa18) for (11)- level. 1986Va03 suggest               
 194PB3cL configuration=((|p 1/2[404]{+-2})(|p 9/2[514])(|p 13/2[606])).         
-194PB cL BAND(O)$Magnetic-dipole rotational band based on 16-.                  
-194PB cL BAND(P)$Magnetic-dipole rotational band based on 12+.                  
-194PB cL BAND(R)$Magnetic-dipole rotational band based on 21+.                  
-194PB cL BAND(S)$Magnetic-dipole rotational band based on 16+.                  
-194PB cL BAND(T)$Dipole band based on 10-.                                      
-194PB cL BAND(U)$Dipole band based on 20+.                                      
-194PB cL BAND(V)$Dipole band.                                                   
-194PB cL BAND(W)$Floating dipole band.                                          
+194PB CL BAND(O)$Magnetic-dipole rotational band based on 16-.                  
+194PB CL BAND(P)$Magnetic-dipole rotational band based on 12+.                  
+194PB CL BAND(R)$Magnetic-dipole rotational band based on 21+.                  
+194PB CL BAND(S)$Magnetic-dipole rotational band based on 16+.                  
+194PB CL BAND(T)$Dipole band based on 10-.                                      
+194PB CL BAND(U)$Dipole band based on 20+.                                      
+194PB CL BAND(V)$Dipole band.                                                   
+194PB CL BAND(W)$Floating dipole band.                                          
 194PB2cL This band is |DJ=1 band #7 in 2009Ku03, connected to the lower levels  
 194PB3cL in the level scheme. See {+168}Er({+30}Si,4n|g) dataset from 2009Ku03  
 194PB4cL or the Adopted dataset for details                                     
-194PB cL BAND(X)$Floating dipole band.                                          
+194PB CL BAND(X)$Floating dipole band.                                          
 194PB2cL This band is |DJ=1 band #5 in 2009Ku03, connected to the lower levels  
 194PB3cL in the level scheme. See {+168}Er({+30}Si,4n|g) dataset from 2009Ku03  
 194PB4cL or the Adopted dataset for details                                     
@@ -27134,7 +27136,7 @@
 194PB cL T(G)$From DSAM in 1998Cl06, a 20% systematic uncertainty due to ion    
 194PB2cL slowing-down theory, as stated by 1998Cl06, is included in quadrature  
 194PB3cL by the evaluators.                                                     
-194PB cL BAND(A)$SD-1 band.                                                     
+194PB CL BAND(A)$SD-1 band.                                                     
 194PB2cL Band from 1997Ha24, 1996Br07, 1995Ga10, 1990Br10,                      
 194PB3cL 1990Hu10, 1993Wi02, 1993Ko08, 1993Ha20, 1994Hu10, 1994Kr18, 1995De26,  
 194PB4cL 1996Lo12, 1997Ha44, 1997Kr03, 1998Va18, 1999Lu04, 2000Mc01).           
@@ -27145,9 +27147,9 @@
 194PB9cL 0.9 {I3} in {+164}Dy({+34}S,4n|g); 0.8 {I2} in {+162}Dy({+36}S,4n|g).  
 194PBAcL From smooth extrapolation to J=0, the bandhead is estimated at 4640.7  
 194PBBcL {I4} (1997Ha24).                                                       
-194PB cL BAND(B)$SD-2 band.                                                     
+194PB CL BAND(B)$SD-2 band.                                                     
 194PB2cL Band from 1994Hu10. Percent population |?0.05 (5% of SD-1 band)        
-194PB cL BAND(C)$SD-3 band (?).                                                 
+194PB CL BAND(C)$SD-3 band (?).                                                 
 194PB2cL Tentative (possibly a signature partner of SD-2 band) band from        
 194PB3cL 1994Hu10, with percent population |?0.06 (6% of SD-1 band)             
 194PB PN                                                                     5  
@@ -27573,17 +27575,17 @@
 194BI4cL as the excitation energy increases, typical of reactions populating    
 194BI5cL yrast level structures.                                                
 194BI cL $Band assignments are from {+159}Tb({+40}Ar,5n|g) (2020He17)           
-194BI cL BAND(B)$Band based on (10+).                                           
+194BI CL BAND(B)$Band based on (10+).                                           
 194BI2cL Strongly coupled rotational band with proposed                         
 194BI3cL configuration=|pi{-13/2}~#|ni{-13/2}{+-1} (2020He17)                   
-194BI cL BAND(C)$|DJ=1, dipole band based on (11-).                             
+194BI CL BAND(C)$|DJ=1, dipole band based on (11-).                             
 194BI2cL Strongly coupled rotational band with proposed                         
 194BI3cL Configuration=|ph{-9/2}~#|ni{-13/2}{+-1} (2020He17)                    
-194BI cL BAND(A)$|DJ=1, dipole band based on (16+).                             
+194BI CL BAND(A)$|DJ=1, dipole band based on (16+).                             
 194BI2cL Possible magnetic-dipole (shears) rotational band.                     
 194BI3cL Proposed configurations: |p(h{-9/2}{+2}i{-13/2})~#|n{++} or            
 194BI4cL |ph{-9/2}~#|ni{-13/2}{+-2}~#|n{+-}, 4=qp band.                         
-194BI cL BAND(D)$|DJ=1, dipole band based on J|?(16).                           
+194BI CL BAND(D)$|DJ=1, dipole band based on J|?(16).                           
 194BI2cL This band is interpreted as a strongly coupled rotational band, with   
 194BI2cL the spin assignment for the bandhead based on a proposed configuration 
 194BI3cL of |pi{-13/2}~#|ni{-13/2}{+-2}~#|np{-3/2}, based on comparison         
@@ -27597,7 +27599,7 @@
 194BIBcL (shears) structure. Note that spins in this dataset are taken from     
 194BICcL Fig. 1 and discussion in text in 2020He17. These are higher by one     
 194BIDcL unit in authors' Table 1.                                              
-194BI cL BAND(E)$|DJ=1, dipole band.                                            
+194BI CL BAND(E)$|DJ=1, dipole band.                                            
 194BI2cL 2020He17 suggest the lowest energy level as an isomer from absence     
 194BI3cL of transitions from the lower-lying structures in the |g|g-coin        
 194BI4cL spectra. The identification of this band is based on observation       
@@ -28054,9 +28056,9 @@
 194BI8c  a pack of six Si strip detectors (BOX) at the back to detect escaping  
 194BI9c  |a particles, and three time-of-flight detectors in front of PSSDs.    
 194BIAc  Measured position and time correlations between evaporation residues   
-194BIBc  (ER) and |a events, E|a, half-lives of ground states and isomers of    
+194BIBc  (Er) and |a events, E|a, half-lives of ground states and isomers of    
 194BICc  {+202}Fr and {+198}At, Er-|a-|a correlations. Comparison with previous 
-194BIDc  experimental results. (ER)|a|a correlated events were assigned to      
+194BIDc  experimental results. (Er)|a|a correlated events were assigned to      
 194BIEc  {+202}Fr -> {+198}At -> {+194}Bi decay chain                           
 194BI c  Others:                                                                
 194BI c  2012Fo09: measured E|a, T{-1/2}                                        
@@ -28193,7 +28195,7 @@
 194BIAc  Measured position and time correlations between evaporation residues   
 194BIBc  (Er) and |a events, E|a, half-lives of ground states and isomers of    
 194BICc  {+202}Fr and {+198}At, Er-|a-|a correlations. Comparison with previous 
-194BIDc  experimental results. (ER)|a|a correlated events were assigned to      
+194BIDc  experimental results. (Er)|a|a correlated events were assigned to      
 194BIEc  {+202}Fr -> {+198}At -> {+194}Bi decay chain                           
 194BI c  Others:                                                                
 194BI c  1998Bo14: measured |a-decay branching ratios.                          
@@ -28315,17 +28317,17 @@
 194BI9cL 161-keV level should be considered.                                    
 194BI cL J$As proposed by 2020He17, based on measured |g|g(|q)(DCO) and         
 194BI2cL |g|g(lin pol), band assignments, and |g-decay patterns.                
-194BI cL BAND(B)$Band based on (10+).                                           
+194BI CL BAND(B)$Band based on (10+).                                           
 194BI2cL Strongly coupled rotational band with proposed                         
 194BI3cL configuration=|pi{-13/2}~#|ni{-13/2}{+-1} (2020He17)                   
-194BI cL BAND(C)$|DJ=1, dipole band based on (11-).                             
+194BI CL BAND(C)$|DJ=1, dipole band based on (11-).                             
 194BI2cL Strongly coupled rotational band with proposed                         
 194BI3cL Configuration=|ph{-9/2}~#|ni{-13/2}{+-1} (2020He17)                    
-194BI cL BAND(A)$|DJ=1, dipole band based on (16+).                             
+194BI CL BAND(A)$|DJ=1, dipole band based on (16+).                             
 194BI2cL Possible magnetic-dipole (shears) rotational band.                     
 194BI3cL Proposed configurations: |p(h{-9/2}{+2}i{-13/2})~#|n{++} or            
 194BI4cL |ph{-9/2}~#|ni{-13/2}{+-2}~#|n{+-}, 4=qp band.                         
-194BI cL BAND(D)$|DJ=1, dipole band based on J|?(16).                           
+194BI CL BAND(D)$|DJ=1, dipole band based on J|?(16).                           
 194BI2cL This band is interpreted as a strongly coupled rotational band, with   
 194BI2cL the spin assignment for the bandhead based on a proposed configuration 
 194BI3cL of |pi{-13/2}~#|ni{-13/2}{+-2}~#|np{-3/2}, based on comparison         
@@ -28339,7 +28341,7 @@
 194BIBcL (shears) structure. Note that spins in this dataset are taken from     
 194BICcL Fig. 1 and discussion in text in 2020He17. These are higher by one     
 194BIDcL unit in authors' Table 1.                                              
-194BI cL BAND(E)$|DJ=1, dipole band.                                            
+194BI CL BAND(E)$|DJ=1, dipole band.                                            
 194BI2cL 2020He17 suggest the lowest energy level as an isomer from absence     
 194BI3cL of transitions from the lower-lying structures in the |g|g-coin        
 194BI4cL spectra. The identification of this band is based on observation       
@@ -28718,8 +28720,8 @@
 194PO2cL Doppler-shift (RDDS) measurements in {+170}Yb({+28}Si,4n|g) dataset,   
 194PO3cL with analysis by differential-decay curve method (DDCM) using          
 194PO4cL {+114}Cd({+83}Kr,3n|g) reaction (2006Gr16,2008Gr04) .                  
-194PO cL BAND(A)$g.s. band                                                      
-194PO cL BAND(B)$Band based on (2+)                                             
+194PO CL BAND(A)$g.s. band                                                      
+194PO CL BAND(B)$Band based on (2+)                                             
 194PO cL SEQ(C)$Sequence based on (7-)                                          
 194PO  XA194PO IT DECAY (12.9 US)                                               
 194PO  XB198RN A DECAY (65 MS)                                                  
@@ -28828,7 +28830,7 @@
 194PO2 L %IT=100                                                                
 194PO cL $Possible configuration: |ph{-9/2}~#i{-3/2} (2016An10)                 
 194PO cL J$248.0|g (M2) to (8+)                                                 
-194PO cL T$from ER-|g-|a correlations by gating with "OR" condition on          
+194PO cL T$from Er-|g-|a correlations by gating with "OR" condition on          
 194PO2cL 319, 366, 373 and 545 keV |g transitions (2016An10). Other: 15 |ms {I2}
 194PO3cL (1999He32,2001Ju09, (recoil)(458.6)|g(t), but 458|g is not placed by   
 194PO4cL 2016An10)                                                              
@@ -28892,9 +28894,9 @@
 194PO4c  {+141}Pr({+63}Cu,2n) channel                                           
 194PO c  2014Ka23: {+198}Rn from |a decay of {+202}Ra using SHIP facility at    
 194PO2c  GSI. Measured position and time correlations between evaporation       
-194PO3c  residues (ER) and |a events, E|a, half-lives of ground state           
-194PO4c  and {+198}Rn, ER-|a-|a correlations. Comparison with previous          
-194PO5c  experimental results. A total of 16 (ER)|a|a correlated events were    
+194PO3c  residues (Er) and |a events, E|a, half-lives of ground state           
+194PO4c  and {+198}Rn, Er-|a-|a correlations. Comparison with previous          
+194PO5c  experimental results. A total of 16 (Er)|a|a correlated events were    
 194PO6c  assigned to {+202}Ra -> {+198}Rn -> {+194}Po -> {+190}Pb decay chain   
 194PO cA IA$Per 100 |a decays.                                                  
 194PO cA HF$r{-0}({+194}Po)=1.551 fm {I10} is deduced, assuming HF(7196|a)=1.0. 
@@ -28924,33 +28926,33 @@
 194PO2c  incident on a 372 |mg/cm{+2} thick {+141}PrF{-3} target.               
 194PO4c  The {+194}Po produced by the fusion-evaporation reaction was separated 
 194PO5c  from the primary beam and other products by the SHIP velocity filter.  
-194PO6c  After separation, the evaporation residues (ER) were implanted into a  
+194PO6c  After separation, the evaporation residues (Er) were implanted into a  
 194PO7c  position-sensitive silicon detector (PSSD). Time-position correlation  
 194PO8c  was used to search for the nuclei of interest and reduce background.   
 194PO9c  Two time intervals were used to measure particle-|g correlations; |<5|m
 194POac  and |>26 |ms. Detector system consisted of 300 |mm thick PSSD with 16  
 194POBc  strips, six silicon detectors divided into 28 segments, placed         
 194PO3c  upstream of the PSSD to form an open box (BOX) to detect escaping      
-194PO4c  particles. Three TOF detectors were used in coincidence or             
+194PO4c  particles. Three tof detectors were used in coincidence or             
 194PO5c  anti-coincidence mode to distinguish implantations of incoming ion or  
 194PO8c  decays in the detector. A four-crystal germanium clover detector was   
 194PO9c  placed behind the PSSD to detect |g-rays and x-rays.                   
-194POAc  Measured: E|g, I|g, ER-|g-coin, |g|g coin with correlation             
-194POBc  chain: ER-|g-|a, ER-(|g-ce)-|a, and (ER-|g-|g)-|a correlations         
+194POAc  Measured: E|g, I|g, Er-|g-coin, |g|g coin with correlation             
+194POBc  chain: Er-|g-|a, Er-(|g-ce)-|a, and (Er-|g-|g)-|a correlations         
 194PO cG $Note that there is non-physical negative transition intensity balance 
 194PO2cG at the 1692, 2065, and 2281 levels, implying an incomplete decay       
 194PO3cG scheme for the isomer, especially for the decays of the two highest    
 194PO4cG levels at 2281 and 2313 keV, due to apparent large negative            
 194PO5cG transition intensity imbalance at the 2281 level. It is possible       
 194PO6cG that the decay of the 2313 level is poorly known.                      
-194PO cG E,RI$From ER-|g-|a correlations (2016An10). Authors also give          
+194PO cG E,RI$From Er-|g-|a correlations (2016An10). Authors also give          
 194PO2cG relative I(|g+ce) values by assuming multipolarities. These            
 194PO3cG values are listed under comments                                       
 194PO cG M$From Adopted Gammas, except as noted                                 
 194PO cL E$From a least-squares fit to E|g data.                                
 194PO cL J$As given in 2016An10                                                 
-194PO cL BAND(A)$g.s. band                                                      
-194PO cL BAND(B)$Band based on 2+                                               
+194PO CL BAND(A)$g.s. band                                                      
+194PO CL BAND(B)$Band based on 2+                                               
 194PO  P 2313.6     3 (10-)            12.9 US   5                              
 194PO cP E$From Adopted Levels                                                  
 194PO  N 0.87      1  0.87   1  1.0                                             
@@ -29002,7 +29004,7 @@
 194PO  G 453          7      2  (E2)                   0.0408                  S
 194PO2 G %IG=6.1 17                                                             
 194PO cG $Relative I(|g+ce)=7 {I2} (2016An10)                                   
-194PO cG TI$from (ER-|g-ce)-|a correlations                                     
+194PO cG TI$from (Er-|g-ce)-|a correlations                                     
 194PO  G 524.9     1 6       1  [M1]                   0.1120                   
 194PO2 G %IG=5.2 9                                                              
 194PO cG $Relative I(|g+ce)=6 {I1} (2016An10)                                   
@@ -29045,7 +29047,7 @@
 194PO  L 2313.4     3 (10-)            12.9 US   5                           M  
 194PO cL $Possible configuration: |ph{-9/2}~#i{-3/2} (2016An10)                 
 194PO cL J$from (M2) 248|g to (8+) 2066 keV level                               
-194PO cL T$from ER-|g-|a correlations by gating with "OR" condition on          
+194PO cL T$from Er-|g-|a correlations by gating with "OR" condition on          
 194PO2cL 319, 366, 373 and 545 keV |g transitions                               
 194PO  G 32.2                                                     33      5    S
 194PO cG E$unobserved |g-ray but 2016An10 indicate that the 33|g could populate 
@@ -29115,8 +29117,8 @@
 194PO cL T$From recoil-decay tagging technique in recoil-distance               
 194PO2cL Doppler-shift (RDDS) measurements. Analysis by differential-decay      
 194PO3cL curve method (DDCM) (2006Gr16,2008Gr04)                                
-194PO cL BAND(A)$g.s. band                                                      
-194PO cL BAND(B)$Band based on 2+                                               
+194PO CL BAND(A)$g.s. band                                                      
+194PO CL BAND(B)$Band based on 2+                                               
 194PO cL SEQ(C)$|g sequence based on 7-                                         
 194PO PN                                                                     5  
 194PO  G  359.2    5   6     2                                                  
