@@ -9,67 +9,66 @@
  33  2c  number A=33 (Ne,Na,Mg,Al,Si,P,S,Cl,Ar,K). Detailed evaluated level     
  33  3c  properties and related information are presented, including adopted    
  33  4c  values of level and |g-ray energies, decay data (energies, intensities 
- 33  5c  and placement of radiations), and other spectroscopic data.            
- 33  6c  This work supersedes earlier full evaluations of A=33 published by     
- 33  7c  1990En08 (also 1998En04 update) and 1978En02.                          
+ 33  5c  and placement of radiations), and other spectroscopic data.  This work 
+ 33  6c  supersedes earlier full evaluations of A=33 published by 1990En08      
+ 33  7c  (also 1998En04 update) and 1978En02.                                   
  33  @c  Experimental studies for the identification of the {+33}Ne and {+33}K  
- 33  2c  nuclides have not met with success as yet. Values of S(n) and S(p) from
- 33  3c  systematics for {+33}Ne and {+33}K, respectively suggest that these    
- 33  4c  nuclei are likely to be unstable to particle emission.                 
- 33  5c  The radioactive decay schemes of {+33}Na and {+33}Al                   
- 33  6c  seem incomplete in view of large Q values and known excitations much   
- 33  7c  below than allowed by the Q values. The {+33}S and {+33}Cl nuclides    
- 33  8c  remain as the most extensively studied from many different reactions   
- 33  9c  and decays.                                                            
+ 33  2c  nuclides have not met with success as yet. Values of S(n) and S(p)     
+ 33  3c  from systematics for {+33}Ne and {+33}K, respectively suggest that     
+ 33  4c  these nuclei are likely to be unstable to particle emission.  The      
+ 33  5c  radioactive decay schemes of {+33}Na and {+33}Al seem incomplete in    
+ 33  6c  view of large Q values and known excitations much below than allowed   
+ 33  7c  by the Q values. The {+33}S and {+33}Cl nuclides remain as the most    
+ 33  8c  extensively studied from many different reactions and decays.          
  33   c  CUT$Literature available up to March 31, 2011 has been included.       
  33   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  33  2c  is carried out through computer codes available at NNDC, BNL website:  
- 33  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 33  4c  states in |b{+-} and |e decays have generally been computed from       
- 33  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 33  6c  values are calculated using LOGFT code. All Q values have been adopted 
- 33  7c  from 2009AuZZ. These values in general are very close to those in      
- 33  8c  2003Au03. In cases where weighted averaging                            
- 33  9c  procedures have been used and the number of independent measurements   
- 33  Ac  is small (four or less), the assigned uncertainty is generally the     
- 33  Bc  higher of the two values: the one given by the averaging procedure and 
- 33  Cc  the lowest uncertainty quoted in a datum used in the procedure.        
- 33   c  ACKN$We thank Maria Borge (IEM, CSIC, Madrid) for consultation         
- 33  2c  and many useful comments on {+33}Ar(|b{++}p) decay dataset.            
- 33  3c  All the previous evaluations of A=33 nuclides by Late Professor        
- 33  4c  Peter Endt (1990En08 (also 1998En04 update), 1978En02, 1973EnVA,       
- 33  5c  1967En05, 1962En05, 1957En01, 1954En19) provided an invaluable         
- 33  6c  resource for the current work. We are grateful to Rick Firestone (LBNL)
- 33  7c  for a detailed review of this work and for many useful comments.       
+ 33  3c  www.nndc.bnl.gov. The direct feedings to excited states in |b{+-} and  
+ 33  4c  |e decays have generally been computed from I(|g+ce) intensity         
+ 33  5c  balances at each level; the associated log| {Ift} values are           
+ 33  6c  calculated using log| {Ift} code. All Q values have been adopted from  
+ 33  7c  2009AuZZ. These values in general are very close to those in 2003Au03. 
+ 33  8c  In cases where weighted averaging procedures have been used and the    
+ 33  9c  number of independent measurements is small (four or less), the        
+ 33  Ac  assigned uncertainty is generally the higher of the two values: the    
+ 33  Bc  one given by the averaging procedure and the lowest uncertainty quoted 
+ 33  Cc  in a datum used in the procedure.                                      
+ 33   c  ACKN$We thank Maria Borge (IEM, CSIC, Madrid) for consultation and     
+ 33  2c  many useful comments on {+33}Ar(|b{++}p) decay dataset.  All the       
+ 33  3c  previous evaluations of A=33 nuclides by Late Professor Peter Endt     
+ 33  4c  (1990En08 (also 1998En04 update), 1978En02, 1973EnVA, 1967En05,        
+ 33  5c  1962En05, 1957En01, 1954En19) provided an invaluable resource for the  
+ 33  6c  current work. We are grateful to Rick Firestone (LBNL) for a detailed  
+ 33  7c  review of this work and for many useful comments.                      
  33   c  FUND$Work supported by Office of Nuclear Physics, Office of Science,   
- 33  2c  US Department of Energy, and by Natural Sciences and Engineering       
- 33  3c  Research Council (NSERC) of Canada.                                    
+ 33  xc  US Department of Energy, and by Natural Sciences and Engineering       
+ 33  xc  Research Council (NSERC) of Canada.                                    
  33   C  CIT$NDS 112, 1393 (2011)                                               
  33  #t  ---------------------------------------------------------------------  
  33  +t  ----------------                                                       
  33  #t                          Mirror States (T=1/2) of {+33}S and {+33}Cl    
  33  #t                                                                         
  33  #t  {   E({+33}S) }  J|p    {  E({+33}Cl)}   J|p                           
- 33  +t  \         E({+33}S)    J|p             E({+33}Cl)   J|p                
+ 33  +t           E({+33}S)    J|p             E({+33}Cl)   J|p                 
  33  #t                                                                         
  33  #t     0      3/2+     0      3/2+                                         
- 33  +t  \       { 3934.67   }3/2+           { 3971.24   }3/2+                  
+ 33  +t         { 3934.67   }3/2+           { 3971.24   }3/2+                   
  33  #t  {  840.939 } 1/2+   { 810.57  } 1/2+                                   
- 33  +t  \       { 4055.35   }1/2+           { 4099.4   }(1/2+,3/2,5/2+)        
+ 33  +t         { 4055.35   }1/2+           { 4099.4   }(1/2+,3/2,5/2+)         
  33  #t  { 1967.15  } 5/2+   { 1986.3  } 5/2+                                   
- 33  +t  \       { 4144.29  }(3/2+,5/2)      { 3979.30   }5/2-                  
+ 33  +t         { 4144.29  }(3/2+,5/2)      { 3979.30   }5/2-                   
  33  #t  { 2313.37  } 3/2+   { 2351.93 } 3/2+                                   
- 33  +t  \       { 4210.82   }3/2-           { 4117.5    }3/2-                  
+ 33  +t         { 4210.82   }3/2-           { 4117.5    }3/2-                   
  33  #t  { 2867.639 } 5/2+   { 2839.0  } 5/2+                                   
- 33  +t  \       { 4375.4    }1/2+           { 4438.99   }1/2+                  
+ 33  +t         { 4375.4    }1/2+           { 4438.99   }1/2+                   
  33  #t  { 2934.76  } 7/2-   { 2685.4  }(5/2,7/2)-                              
- 33  +t  \  { 4423.74  }(1/2+,3/2)      { 4464.2    }3/2+                       
+ 33  +t    { 4423.74  }(1/2+,3/2)      { 4464.2    }3/2+                        
  33  #t  { 2969.51  } 7/2+   { 2975.4  } 7/2+                                   
- 33  +t  \       { 4747.3   }(1/2,3/2,5/2+)  { 4746.2    }5/2+                  
+ 33  +t         { 4747.3   }(1/2,3/2,5/2+)  { 4746.2    }5/2+                   
  33  #t  { 3220.684 } 3/2-   { 2846.3  } 3/2-                                   
- 33  +t  \       { 4917.86   }1/2-           { 4517      }1/2-                  
+ 33  +t         { 4917.86   }1/2-           { 4517      }1/2-                   
  33  #t  { 3831.6   } 5/2+   { 3816.3  } 5/2+                                   
- 33  +t  \       { 4941.8   }(5/2,7/2)-      { 4775.4    }7/2-                  
+ 33  +t         { 4941.8   }(5/2,7/2)-      { 4775.4    }7/2-                   
  33  #t  ---------------------------------------------------------------------  
  33  +t  ----------------                                                       
  33  #t                                                                         
@@ -85,27 +84,27 @@
  33  #t                      Isospin Quadruplet States (T=3/2) in A=33          
  33  #t                                                                         
  33  #t  {    E({+33}P)  }   J|p       {  E({+33}S) }    J|p                    
- 33  +t  \       E({+33}Cl)     J|p          E({+33}Ar)      J|p                
+ 33  +t         E({+33}Cl)     J|p          E({+33}Ar)      J|p                 
  33  #t                                                                         
  33  #t       0       1/2+      { 5479.79 }  1/2+                               
- 33  +t  \      { 5548.5   }  1/2+            0       1/2+                      
+ 33  +t        { 5548.5   }  1/2+            0       1/2+                       
  33  #t    { 1431.6   }  3/2+      { 6904    }  3/2+                            
- 33  +t  \      { 6850     }  3/2+         { 1359     } (3/2+)                  
+ 33  +t        { 6850     }  3/2+         { 1359     } (3/2+)                   
  33  #t    { 1847.6   }  5/2+      { 7338    }  5/2+                            
- 33  +t  \      { 7390     }  5/2+         { 1798     } (5/2+)                  
+ 33  +t        { 7390     }  5/2+         { 1798     } (5/2+)                   
  33  #t    { 2538.3   }  3/2+      { 8107    }                                  
- 33  +t  \            { 8066     } (1/2,3/2)+    { 2439    }  (3/2+)            
+ 33  +t              { 8066     } (1/2,3/2)+    { 2439    }  (3/2+)             
  33  #t  {                                         }                            
- 33  +t  \   { 8176    }  (1/2,3/2)+                                            
+ 33  +t     { 8176    }  (1/2,3/2)+                                             
  33  #t    { 3275.3   }  3/2+                                                   
- 33  +t  \{                                                 }                   
- 33  +t  \  { 3154   }  (3/2+)                                                  
+ 33  +t  {                                                 }                    
+ 33  +t    { 3154   }  (3/2+)                                                   
  33  #t    { 3490.3   }  5/2+      { 8782.34 }                                  
- 33  +t  \                                    { 3361    }  (5/2+)               
+ 33  +t                                      { 3361    }  (5/2+)                
  33  #t                         { 8796.94 }  5/2+                               
- 33  +t  \                                                                      
+ 33  +t                                                                         
  33  #t    { 4048     }  5/2+      { 9435.93 }  5/2+                            
- 33  +t  \                              { 3819     } (5/2+)                     
+ 33  +t                                { 3819     } (5/2+)                      
  33  #t                                                                         
  33  #t  ---------------------------------------------------------------------  
  33  +t  ----------------                                                       
@@ -449,7 +448,7 @@
  33NE  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33NE2 H CUT=31-Mar-2011$                                                       
  33NE  Q 2.20E4    SY-9.E2   SY                        2012WA38                 
- 33NE CQ Note: Current evaluation has used the following Q record               
+ 33NE cQ $Note: Current evaluation has used the following Q record              
  33NE  Q  21110    SY  -650  SY 27710  CA -24490 CA    2009AUZZ,1997MO25        
  33NE cQ $Q(|b{+-}) and S(n) from 2009AuZZ, 2003Au03;                           
  33NE2cQ S(p) and Q(|a) from 1997Mo25                                           
@@ -486,7 +485,7 @@
  33NE2d  2004Ge02, 2002Ka73, 1991Pa19, 1991Pa21, 1990Gu02                       
  33NE  L  0                              180 NS  LT                            ?
  33NE2 L %N=?                                                                   
- 33NE CL $ Calculated %N=0.02, %2N=75 (1997Mo25)                                
+ 33NE cL $Calculated %n=0.02, %2N=75 (1997Mo25)                                 
  33NE cL T$ estimated from time-of-flight in 2007Ba71.                          
  33NE2cL T{-1/2}(|b decay)=11.8 ms (calculated,1997Mo25), 1 ms (syst,2003Au02)  
  33NE cL $ J|p(g.s.)=3/2- (syst,1997Mo25); 7/2- (syst,2003Au02)                 
@@ -495,14 +494,14 @@
  33NA  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33NA2 H CUT=31-Mar-2011$                                                       
  33NA  Q 1.90E4    SY2.9E3   SY2.03E4  SY-1.81E4 SY    2012WA38                 
- 33NA CQ Note: Current evaluation has used the following Q record               
+ 33NA cQ $Note: Current evaluation has used the following Q record              
  33NA  Q 1.994E4   88 2.25E3 94 19680  SY -17830 SY    2009AUZZ                 
  33NA cQ Q-$ 18683 {I331} from measured (also evaluated) mass excess of         
  33NA2cQ 23630 {I330} (2007Ju03) for {+33}Na and measured (also evaluated)      
  33NA3cQ mass excess of 4947 {I22} (2006Ga04,2006Lu09) for {+33}Mg. 2003Au03    
  33NA4cQ gives 20000 {I880}                                                     
  33NA cQ $ Uncertainty: |DS(p)=1190, |DQ(|a)=1050 (2009AuZZ,2003Au03)           
- 33NA CQ $ Q(B-N)=17770 880 (2009AuZZ,2003Au03)                                 
+ 33NA cQ $Q(|b{+-}n)=17770 {I880} (2009AuZZ,2003Au03)                           
  33NA c  1972Kl04: first identification and production                          
  33NA2c  of {+32}Na nuclide in U(p,X) reaction at E=24 GeV, CERN-ISOLDE         
  33NA3c  facility. Measured isotopic half-life. Later publications              
@@ -523,7 +522,7 @@
  33NA5c  has not been identified.                                               
  33NA c  This nuclide is of possible relevance to "island of inversion"         
  33NA2c  near N=20.                                                             
- 33NA cG E$From 9BE(38SI,33NAG)                                                 
+ 33NA cG E$From {+9}Be({+38}Si,{+33}Na|g)                                       
  33NA cL E$ From E|g data                                                       
  33NA cL E(A)$ Possible member of K|P=(3/2+) rotational band                    
  33NA2cL as predicted in shell model calculations (2011GaZZ)                    
@@ -532,9 +531,9 @@
  33NA  XA12C(34NA,33NAG)                                                        
  33NA  XB9BE(38SI,33NAG)                                                        
  33NA  L 0             (3/2+)          8.0 MS    4                          A   
- 33NA2 L %B-=100$ %B-N=47 6 (2002RA16)$ %B-2N=13 3 (2002RA16)                   
+ 33NA2 L %B-=100$ %B-N=47 6 (2002Ra16)$ %B-2N=13 3 (2002Ra16)                   
  33NAX L XREF=AB                                                                
- 33NA CL $ Others: %B-N=52 20, %B-2N=12 5 (1984Gu19)                            
+ 33NA cL $Others: %|b{+-}n=52 {I20}, %|b{+-}2n=12 {I5} (1984Gu19)               
  33NA cL T$ average value as adopted by 2002Ra16 from their measurements:       
  33NA2cL 7.9 ms {I4} (|b timing), 8.0 ms {I7} (neutron timing) and 8.1 ms {I4}  
  33NA3cL (|g timing). Others: 20 ms {I15} (1972Kl04), 8.2 ms {I4} (1984Gu19),   
@@ -578,7 +577,7 @@
  33NA2d  Phys Rev C (March 11, 2011)                                            
  33NA cL J$From a Monte-Carlo Shell-Model calculations using the SPDF-M         
  33NA2cL effective interaction.                                                 
- 33NA cL BAND(A)$ K|p=3/2+ band.                                                
+ 33NA CL BAND(A)$ K|p=3/2+ band.                                                
  33NA2cL Rotational band predicted by shell model calculations.                 
  33NA  L 0           (3/2+)                                                 A   
  33NA  L 429       5 (5/2+)                                                 A   
@@ -621,7 +620,7 @@
  33MG  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33MG2 H CUT=31-Mar-2011$                                                       
  33MG  Q 1.343E4   8 2280    5 2.114E4 12-1.586E410    2012WA38                 
- 33MG CQ Note: Current evaluation has used the following Q record               
+ 33MG cQ $Note: Current evaluation has used the following Q record              
  33MG  Q 13477     76 2212   292.141E4 36-1.554E327    2009AUZZ                 
  33MG cQ Q-$13420 {I80} from 2003Au03. 13477 {I73} from Mass excess({+33}Mg)=   
  33MG2cQ 4947 {I22} (2006Ga04) and Mass excess({+33}Al)=-8530 {I70} (2003Au03)  
@@ -674,7 +673,7 @@
  33MG2 L MOMM1=-0.7456 5 (2007Yo06)                                             
  33MGX L XREF=ABCDE                                                             
  33MG cL $Other %|b{+-}n=17 {I5} (1984La03)                                     
- 33MG cL MOMM1$ from g factor=-0.4971 4 (2007Yo06), hyperfine structure         
+ 33MG cL MOMM1$ from g factor=-0.4971 {I4} (2007Yo06), hyperfine structure      
  33MG2cL and NMR measurements                                                   
  33MG cL J$spin from hyperfine and NMR measurements of 2007Yo06. Parity is from 
  33MG2cL measured negative |b-asymmetry in NMR experiment (2010Yo08).           
@@ -768,7 +767,7 @@
  33MG cL J$From Adopted Levels                                                  
  33MG cL E(A)$Decays to {+32}Mg by neutron emission                             
  33NA  P  0.0         (3/2+)            8.0 MS   4              19.94E3   88    
- 33NA CP QP$ from 2009AuZZ. Other: 20.00E+3 88 (2003Au03)                       
+ 33NA cP QP$from 2009AuZZ. Other: 20000 {I880} (2003Au03)                       
  33NA cP T$from timing of |b, delayed neutrons and |g rays (2001Nu02).          
  33NA2cP Other: 8.4 ms {I4} (1984Gu19)                                          
  33NA cP J$ From systematics of odd-Na nuclides (2002Ra16), 3/2+ is favored.    
@@ -946,19 +945,20 @@
  33AL  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33AL2 H CUT=31-Mar-2011$                                                       
  33AL  Q 1.205E4   8 5.44E3  8 1.493E4 8 -1.357E48     2012WA38                 
- 33AL CQ Note: Current evaluation has used the following Q record               
+ 33AL cQ $Note: Current evaluation has used the following Q record              
  33AL  Q 11963     74 5.54E3 11 14907  75 -13624 74    2009AUZZ                 
  33AL cQ Q-,SN,QA$from 2003Au03 and 2009AuZZ                                    
  33AL cQ SP$14860 {I70} from 2003Au03                                           
- 33AL CQ $ Q(B-N)=7480 {I70} (2003AU03, 2009AuZZ)                               
+ 33AL cQ $Q(|b{+-}n)=7480 {i70} (2003Au03, 2009AuZZ)                            
  33AL c  Identification: 1971Ar32: {+232}Th({+40}Ar,X) E=290 MeV, measured      
  33AL2c  fragment isotopic yield.                                               
  33AL c  Later studies of production and decay studies of {+33}Al:              
  33AL2c  1979We10, 1986Vi09, 1987Gi05, 1991Zh24, 1991Or01, 1995ReZZ, 1997Ta22,  
  33AL3c  2002Mo29, 2006Ro34                                                     
- 33AL C  1986Wo07: 48CA(36S,33AL)51V: E=198 MEV. Measured particle spectra      
- 33AL2C  with a magnetic spectrometer. Deduced mass excess. Peaks also seen     
- 33AL3C  at 1600, 2700, 3590, 4310 and 5270. These belong to 33AL and/or 51V    
+ 33AL c  1986Wo07: {+48}Ca({+36}S,{+33}Al){+51}V: E=198 MeV. Measured particle  
+ 33AL2c  spectra with a magnetic spectrometer. Deduced mass excess. Peaks also  
+ 33AL3c  seen at 1600, 2700, 3590, 4310 and 5270. These belong to {+33}Al       
+ 33ALxc  and/or {+51}V                                                          
  33AL c  1999Ai02: Cross section measurement in Si({+33}Al,X) E=38-80 MeV/      
  33AL2c  nucleon at NSCL facility. Deduced strong absorption radius             
  33AL c  2006Hi18: Spin-polarized {+33}Al beam produced by fragmentation of a   
@@ -981,7 +981,7 @@
  33AL cL J$ From allowed |b transitions in {+33}Mg decay. The evaluators        
  33AL2cL consider the level scheme as incomplete, thus all assignments are      
  33AL3cL given under parentheses                                                
- 33AL CL E(A)$ Level decays by neutrons to 32AL                                 
+ 33AL cL E(A)$Level decays by neutrons to {+32}Al                               
  33AL  XA33MG B- DECAY (90.5 MS)                                                
  33AL  XB34MG B-N DECAY (20 MS)                                                 
  33AL  XCHE(33AL,33ALG)                                                         
@@ -989,9 +989,9 @@
  33AL PN                                                                     6  
  33AL  L 0             (5/2)+            41.7 MS 2                              
  33ALX L XREF=ABCD                                                              
- 33AL2 L %B-=100$%B-N=8.5 7 (1995REZZ)                                          
- 33AL2 L MOMM1=4.088 5 (2006HI18)                                               
- 33AL2 L MOME2 AP 0.13 (2009NA41)                                               
+ 33AL2 L %B-=100$%B-N=8.5 7 (1995ReZZ)                                          
+ 33AL2 L MOMM1=4.088 5 (2006Hi18)                                               
+ 33AL2 L MOME2 AP 0.13 (2009Na41)                                               
  33AL cL MOMM1$ from g factor=1.635 {I2} measured in 2006Hi18 using |b-NMR      
  33AL2cL method                                                                 
  33AL cL J$ shell-model predictions (2006AnZW) and agreement of measured g      
@@ -1011,50 +1011,50 @@
  33AL  G 1618         100                                                       
  33AL  L 1838.2     8 (3/2-,5/2-)                                               
  33ALX L XREF=AC                                                                
- 33AL CL J$ LOGFT=5.7 from 3/2- parent; G to (5/2)+                             
+ 33AL cL J$log| {Ift}=5.7 from 3/2- parent; |g to (5/2)+                        
  33AL  G 1838         100                                                       
  33AL  L 2365.1    10 (3/2-,5/2-)                                               
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.6 from 3/2- parent; G to (5/2)+                             
+ 33AL cL J$log| {Ift}=5.6 from 3/2- parent; |g to (5/2)+                        
  33AL  G 2365         100                                                       
  33AL  L 3264.5     9                                                           
  33ALX L XREF=A                                                                 
  33AL  G 1647         100                                                       
  33AL  L 3714.2     8 (3/2-,5/2-)                                               
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.0 from 3/2- parent; G to (5/2)+                             
+ 33AL cL J$log| {Ift}=5.0 from 3/2- parent; |g to (5/2)+                        
  33AL  G 2096         100    22                                                 
  33AL  G 3714         89     22                                                 
  33AL  L 4310.3     9 (1/2,3/2-,5/2-)                                           
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=4.9 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=4.9 from 3/2- parent                                      
  33AL  G 596          100    20                                                 
  33AL  G 1046         80     20                                                 
  33AL  G 2692         80     40                                                 
  33AL  L 4730.4    8 (3/2-,5/2-)                                                
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=4.7 from 3/2- parent; G to (5/2)+                             
+ 33AL cL J$log| {Ift}=4.7 from 3/2- parent; |g to (5/2)+                        
  33AL  G 1466         33     11                                                 
  33AL  G 2892         33     11                                                 
  33AL  G 4730         100    33                                                 
  33AL  L 5930        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.3 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=5.3 from 3/2- parent                                      
  33AL  L 5980        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.1 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=5.1 from 3/2- parent                                      
  33AL  L 6820        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.5 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=5.5 from 3/2- parent                                      
  33AL  L 7250        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.1 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=5.1 from 3/2- parent                                      
  33AL  L 7470        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=5.2 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=5.2 from 3/2- parent                                      
  33AL  L 8870        (1/2-,3/2-,5/2-)                                       A   
  33ALX L XREF=A                                                                 
- 33AL CL J$ LOGFT=4.3 from 3/2- parent                                          
+ 33AL cL J$log| {Ift}=4.3 from 3/2- parent                                      
 
  33AL    33MG B- DECAY (90.5 MS)       2008TR07,2006ANZW         11NDS    201105
  33AL  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
@@ -1085,7 +1085,7 @@
  33AL cL E(A)$ From 2006AnZW, this level decays by neutrons to {+32}Al          
  33AL cL J$ From Adopted Levels                                                 
  33MG  P 0             3/2-            90.5 MS   16             13477     76    
- 33MG CP QP$ From 2009AuZZ. Other: 13420 80 (2003Au03)                          
+ 33MG cP QP$From 2009AuZZ. Other: 13420 {I80} (2003Au03)                        
  33MG cP T$ From 2002Mo29. Others: 93 ms {I11} (2006AnZW),                      
  33MG2cP 90 ms {I20} (1984La03), 89 ms {I1} (2008Tr07)                          
  33MG cP J$ From Adopted Levels for {+33}Mg. Note that 2008Tr07 assign          
@@ -1104,11 +1104,11 @@
  33AL PN                                                                     4  
  33AL  L    0           (5/2)+                                                  
  33AL  B             37      8             5.2                                  
- 33AL CB IB,LOGFT$ feeding to the GS is based on |g-ray efficiency and total    
- 33AL2CB |b-decaying implants. LOGFT=5.2 is small for first-forbidden decay.    
- 33AL3CB Low log| {Ift} value may either be due to {+33}Mg nuclide being near   
- 33AL4CB N=20 closed shell or due to incomplete decay scheme and unobserved     
- 33AL5CB weak |g transitions from possible higher energy levels                 
+ 33AL cB IB,LOGFT$feeding to the g.s. is based on |g-ray efficiency and total   
+ 33AL2cB |b-decaying implants. log| {Ift}=5.2 is small for first-forbidden      
+ 33AL3cB decay. Low log| {Ift} value may either be due to {+33}Mg nuclide being 
+ 33AL4cB near N=20 closed shell or due to incomplete decay scheme and unobserved
+ 33AL5cB weak |g transitions from possible higher energy levels                 
  33ALS B EAV=6463 38                                                            
  33AL  L 1617.9     7  (1/2+:9/2+)                                              
  33AL  G 1618         16     2                                                  
@@ -1144,9 +1144,9 @@
  33AL cB IB$18 {I2} in 2006AnZW                                                 
  33AL  G 1466         3      1                                                  
  33AL  G 2892         3      1                                                  
- 33AL CG E$ 2897 (2006ANZW)                                                     
+ 33AL cG E$2897 (2006AnZW)                                                      
  33AL  G 4730         10     3                                                  
- 33AL CG E$ 4735 (2006ANZW)                                                     
+ 33AL cG E$4735 (2006AnZW)                                                      
  33AL  L 5930         (1/2-,3/2-,5/2-)                                      A   
  33AL  B               1.9   2             5.3                                  
  33ALS B EAV=3535 38                                                            
@@ -1206,7 +1206,7 @@
  33AL8c  for atomic charge selection. The |g rays measured with an array of     
  33AL9c  NaI(Tl) detectors surrounding the target. The |g-ray peaks             
  33ALAc  reported at 747.5 {I10} and 1838.6 {I17}                               
- 33AL cL E(A)$ Level proposed by the evaluators based on a 730 50 level         
+ 33AL cL E(A)$ Level proposed by the evaluators based on a 730 {I50} level      
  33AL2cL in 2002Mi44 from Si({+33}Al,{+33}Al'|g) reaction and an 1838 level     
  33AL3cL in |b decay                                                            
  33AL  L   0                                                                    
@@ -1219,11 +1219,11 @@
  33SI  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33SI2 H CUT=31-Mar-2011$                                                       
  33SI  Q 5823.0    134508.0  8 16705   13-12336  12    2012WA38                 
- 33SI CQ Note: Current evaluation has used the following Q record               
+ 33SI cQ $Note: Current evaluation has used the following Q record              
  33SI  Q 5845      16 4483   16 16720  87 -12315 19    2009AUZZ                 
  33SI cQ Q-,SN,SP$from 2003Au03 and 2009AuZZ                                    
  33SI cQ QA$-12299 {I21} from 2003Au03                                          
- 33SI CQ $ Q(B-N)=-4259 {I16} (2003AU03, 2009AuZZ)                              
+ 33SI cQ $Q(|b{+-}n)=-4259 {i16} (2003Au03, 2009AuZZ)                           
  33SI c  Identification: 1971Ar32: {+232}Th({+40}Ar,X) E=290 MeV, measured      
  33SI2c  fragment isotopic yield.                                               
  33SI c  Later studies of production and decay studies of {+33}Si:              
@@ -1255,7 +1255,7 @@
  33SI  L 0           3/2+              6.11 S    21                             
  33SIX L XREF=ABCDEFGHI                                                         
  33SI2 L %B-=100                                                                
- 33SI2 L MOMM1=1.21 3 (1992SH31,1992MA52,2005ST24)                              
+ 33SI2 L MOMM1=1.21 3 (1992Sh31,1992Ma52,2005St24)                              
  33SI cL MOMM1$ from g factor=0.803 {I21} (preliminary value from NMR of nuclei 
  33SI2cL polarized by optical pumping with |b-asymmetry detection) (1992Sh31,   
  33SI3cL (1992Sh31,1992Ma52; also 1992MaZS,1992Sh23,1992ShZL).                  
@@ -2169,7 +2169,7 @@
  33P 3c  Ta{-2}O{-5} target, enriched to 99% in {+18}O. The target was then     
  33P 4c  transferred to a remotely located counting station. Measured E|g, I|g. 
  33P 5c  Deduced levels. Detectors: a 7.6 cm diameter by 5.1 cm                 
- 33P 6c  deep NE 102 detector and a 60 cm{+3} Ge(Li) detector.                  
+ 33P 6c  deep Ne 102 detector and a 60 cm{+3} Ge(Li) detector.                  
  33P  c  2002Mo29: {+33}Mg and {+33}Al produced by projectile fragmentation of  
  33P 2c  140 MeV/nucleon {+40}Ar{+18+} in a 1455 mg/cm{+2} {+9}Be target using  
  33P 3c  new Coupled Cyclotron Facility at NSCL. A double-sided silicon strip   
@@ -2188,8 +2188,8 @@
  33SI cP QP$From 2017Wa10                                                       
  33SI cP T,J$From {+33}Si Adopted Levels.                                       
  33P   N                       1                                                
- 33P  cN NR$In March 2011 update (and in 2011Ch49, NDS publication), gamma      
- 33P 2cN normalization factor of 0.051 {I5} was used from                       
+ 33P  cN NR$In March 2011 update (and in 2011Ch49, Nuclear Data Sheets          
+ 33P 2cN publication), gamma normalization factor of 0.051 {I5} was used from   
  33P 3cN 2002Mo29, who stated that the absolute intensity of the 1847.5 |g-ray  
  33P 4cN as 5.1% {I5} in equilibrium with {+33}Al decay. But this normalization 
  33P 5cN factor is now rejected as there are no details available as to how     
@@ -2928,11 +2928,11 @@
  33S   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33S 2 H CUT=31-Mar-2011$                                                       
  33S   Q -5582.5   4 8642      9569.95 4 -7116         2012WA38                 
- 33S  CQ Note: Current evaluation has used the following Q record               
+ 33S  cQ $Note: Current evaluation has used the following Q record              
  33S   Q -5582.59  448641.638 2 9569.95 4-7115.74      2009AuZZ,2003Au03        
- 33S  CQ $SN=-8641.6380 {I22} and QA=-7115.7415 {I23}, deduced from the masses  
- 33S 2CQ in 2009AuZZ.                                                           
- 33S  CQ $ Q(B-N)=-21328 {I7} (2003AU03,2009AuZZ)                               
+ 33S  cQ $S(n)=-8641.6380 {i22} and Q(|a)=-7115.7415 {i23}, deduced from the    
+ 33S 2cQ masses in 2009AuZZ.                                                    
+ 33S  cQ $Q(|b{+-}n)=-21328 {i7} (2003Au03,2009AuZZ)                            
  33S   XA33P B- DECAY (25.35 D)                                                 
  33S   XB33CL EC DECAY (2.511 S)                                                
  33S   XQ2H(32S,PG)                                                             
@@ -2984,7 +2984,7 @@
  33S CcL E|g>4 MeV, M2 and E3 are considered to be possible.                    
  33S  cL J(A)$ From the analysis of the resonance data in (|a,n).               
  33S  cL J(B)$ R-matrix analysis in (n,|g) (resonance)                          
- 33S  cL T$LABEL=T{-1/2} or |G                                                  
+ 33S  CL T$LABEL=T{-1/2} or |G                                                  
  33S  cL T$ From (|a,n|g) and/or (d,p|g) using DSAM (Doppler shift attenuation  
  33S 2cL method). Weighted averages taken when values from both are available.  
  33S 3cL Level widths given are the sum of the neutron widths and gamma widths  
@@ -3027,8 +3027,8 @@
  33S  t           ------------------------------------------------------------- 
  33S  t                                                                         
  33S   L 0.0         3/2+               STABLE                                  
- 33S 2 L MOMM1=+0.6438212 14 (1973LU06,1989RA17,2005ST24)                       
- 33S 2 L MOME2=-0.084 8 (1986EL09,1989RA17,2005ST24)                            
+ 33S 2 L MOMM1=+0.6438212 14 (1973Lu06,1989Ra17,2005St24)                       
+ 33S 2 L MOME2=-0.084 8 (1986El09,1989Ra17,2005St24)                            
  33S 2 L ISPIN=1/2                                                              
  33S X L XREF=ABCDEFGHIJKLMNO                                                   
  33S  cL J$ spin from microwave absorption (1948To13,1952Es07) and              
@@ -3256,10 +3256,10 @@
  33S  DG $1519        100     LT                                 in B           
  33S  DG $1518.7    20 30     12                                 in H           
  33S  DG $1520        32      7                                  in K           
- 33S  CG $ BM1W=0.034 14 IF M1, BE2W=62 24 IF E2                                
+ 33S  cG $B(M1)(W.u.)=0.034 {I14} if M1, B(E2)(W.u.)=62 {I24} if E2             
  33S   G 1864.4      13      4   [M1+E2]                                        
  33S  DG $1860        13      4                                  in K           
- 33S  CG $ BM1W=0.0078 34 IF M1, BE2W=9.2 40 IF E2                              
+ 33S  cG $B(M1)(W.u.)=0.0078 {I34} if M1, B(E2)(W.u.)=9.2 {I40} if E2           
  33S   G 2990.5      14      LT                                                ?
  33S  DG $2992        8       LT                                 in E           
  33S  DG $2990        19      LE                                 in K           
@@ -3284,18 +3284,18 @@
  33S  DG $1068        13      LT                                 in E           
  33S  DG $1067.1    3 11      7                                  in H           
  33S  DG $1070        10      1                                  in K           
- 33S  CG $ BM1W=0.042 14 IF M1, BE2W=154 50 IF E2                               
+ 33S  cG $B(M1)(W.u.)=0.042 {I14} if M1, B(E2)(W.u.)=154 {I50} if E2            
  33S   G   1621.4  3 7       4   [M1+E2]                                        
  33S  DG $1619                                                   in D           
  33S  DG $1621        20      LT                                 in E           
  33S  DG $1621.4    3 7       4                                  in H           
  33S  DG $1630        8       5                                  in K           
- 33S  CG $ BM1W=0.008 6 IF M1, BE2W=14 10 IF E2                                 
+ 33S  cG $B(M1)(W.u.)=0.008 {I6} if M1, B(E2)(W.u.)=14 {I10} if E2              
  33S   G   1967.6  3 20      3    [M1+E2]                                       
  33S  DG $1967                                                   in F           
  33S  DG $1967.6    3 21      18                                 in H           
  33S  DG $1970        20      3                                  in K           
- 33S  CG $ BM1W=0.014 5 IF M1, BE2W=14 5 IF E2                                  
+ 33S  cG $B(M1)(W.u.)=0.014 {I5} if M1, B(E2)(W.u.)=14 {I5} if E2               
  33S   G   3093.7  3 27      3    [M1+E2]                                       
  33S  cG MR$ -1.7<|d<-0.0 (1975Bu15)                                            
  33S  DG $3094        100     LT                                 in B           
@@ -3360,7 +3360,7 @@
  33S  DG $4055.0    5 100                                        in E           
  33S  DG $4049                                                   in F           
  33S  DG $4055.21   15 100    14                                 in H           
- 33S  CG $ BM1W=0.020 14 IF M1, BE2W=5 3 IF E2                                  
+ 33S  cG $B(M1)(W.u.)=0.020 {I14} if M1, B(E2)(W.u.)=5 {I3} if E2               
  33S   L 4095.09   177/2+               31 FS    8                              
  33S X L XREF=EJKL                                                              
  33S  cL J$ |g(|q) in (|a,n|g); and RUL                                         
@@ -3374,7 +3374,7 @@
  33S  DG $1160        3.4     LT                                 in E           
  33S   G 1227.4      8.0     23  [M1+E2]                                        
  33S  DG $1228        8.0     23                                 in E           
- 33S  CG $ BM1W=0.020 10 IF M1, BE2W=54 24 IF E2                                
+ 33S  cG $B(M1)(W.u.)=0.020 {I10} if M1, B(E2)(W.u.)=54 {I24} if E2             
  33S   G 1781.6      34      LT                                                ?
  33S  DG $1781        34      LT                                 in E           
  33S   G   2127.7  2 100.0   11 (M1+E2)  +0.19   2                              
@@ -3459,7 +3459,7 @@
  33S  DG $4375        28      LT                                 in B           
  33S  DG $4375.0    3 100                 -5.1    10             in E           
  33S  DG $4377                                                   in F           
- 33S  CG $ BM1W=0.011 5 IF M1, BE2W=2.4 10 IF E2                                
+ 33S  cG $B(M1)(W.u.)=0.011 {I5} if M1, B(E2)(W.u.)=2.4 {I10} if E2             
  33S   L 4423.73    5(1/2+,3/2)         19 FS    10                             
  33S X L XREF=BDEFHJKL                                                          
  33S  cL J$ |g(|q) in (|a,n|g) and (d,p|g)                                      
@@ -3513,12 +3513,12 @@
  33S   G 3906.1      11      33  [M1+E2]                                        
  33S  DG $3909        11      3                                  in E           
  33S  DG $3905        80      LT                                 in B           
- 33S  CG $ BM1W>0.005 IF M1, BE2W>1.4 IF E2                                     
+ 33S  cG $B(M1)(W.u.)>0.005 if M1, B(E2)(W.u.)>1.4 if E2                        
  33S   G   4748    1 100     3  [M1+E2]                                         
  33S  DG $4746        100     27                                 in B           
  33S  DG $4748      1 90      3                                  in E           
  33S  DG $4747                                                   in F           
- 33S  CG $ BM1W>0.026 IF M1, BE2W>4.8 IF E2                                     
+ 33S  cG $B(M1)(W.u.)>0.026 if M1, B(E2)(W.u.)>4.8 if E2                        
  33S   L 4795.2    15(11/2-)                                                    
  33S X L XREF=C                                                                 
  33S  cL J$ DCO in ({+18}O,X|g)                                                 
@@ -3537,7 +3537,7 @@
  33S  cL J$ L(d,p)=L({+3}He,|a)=1; circular polarization in (n,|g) (E=thermal)  
  33S   G 707.07    16 1.0    1   [M1+E2]                                        
  33S  DG $707.07    16 1.0    1                                  in H           
- 33S  CG $ BM1W=0.0062 22 IF M1, BE2W=50 18 IF E2                               
+ 33S  cG $B(M1)(W.u.)=0.0062 {I22} if M1, B(E2)(W.u.)=50 {I18} if E2            
  33S   G 862.55    19 1.0    2 (E1)                                             
  33S  DG $862.55    19 1.0    2                                  in H           
  33S B G BE1W=0.00010 4                                                         
@@ -3548,7 +3548,7 @@
  33S  DG $1697        100                                        in E           
  33S  DG $1698        100     50                                 in G           
  33S  DG $1697.21   8  100    7                                  in H           
- 33S  CG $ BM1W=0.044 16 IF M1, BE2W=62 22 IF E2                                
+ 33S  cG $B(M1)(W.u.)=0.044 {I16} if M1, B(E2)(W.u.)=62 {I22} if E2             
  33S   G 4076.2    7  3.1    9  E1                                              
  33S  DG $4076.2    7  3.1    9                                  in H           
  33S B G BE1W=3.0E-6 14                                                         
@@ -3561,7 +3561,7 @@
  33S  cL J$ L(d,p)=3                                                            
  33S   G 2007.0      100        [M1+E2]                                         
  33S  DG $2006        100                                        in E           
- 33S  CG $ BM1W=0.10 4 IF M1, BE2W=102 42 IF E2                                 
+ 33S  cG $B(M1)(W.u.)=0.10 {I4} if M1, B(E2)(W.u.)=102 {I42} if E2              
  33S   L 5178      4  (5/2-,7/2-)                                               
  33S X L XREF=JLN                                                               
  33S  cL J$ L({+3}He,|a)=(3); L(p,d)=(3,4)                                      
@@ -4034,7 +4034,7 @@
  33S  DG $BE1W=6E-5 (1974Ke18)                                   in G           
  33S B G BE1W=6E-5                                                              
  33S   L 8684.1     4 (1/2,3/2,5/2-)                                            
- 33S  CL $WIDTHN<(2.0 EV 4)/(2J+1), WIDTHG=0.076 EV {I5}                        
+ 33S  cL $|G{-n}<(2.0 eV {I4})/(2J+1), |G{-|g}=0.076 eV {i5}                    
  33S X L XREF=GI                                                                
  33S  cL J$ |g to 1/2-                                                          
  33S   G 2973.1      13      3                                                  
@@ -4052,7 +4052,7 @@
  33S   G 8682.9      13      2                                                  
  33S  DG $8683        13      2                                  in G           
  33S   L 8686.997  15 3/2+,5/2+                                                 
- 33S  CL $WIDTHN<2/(2J+1) EV, WIDTHG=0.050 EV {I5}                              
+ 33S  cL $|G{-n}<2/(2J+1) eV, |G{-|g}=0.050 eV {i5}                             
  33S X L XREF=IJ                                                                
  33S  cL J$ L(d,p)=2                                                            
  33S   L 8729      105/2-,7/2-                                                  
@@ -4073,13 +4073,13 @@
  33S  DG $|G{-|g}=0.66 eV {I15} (1992Ki23)                       in G           
  33S   G 5525.1                                                                 
  33S  DG $5525                                                   in G           
- 33S  DG $|G{-|g}=1.17 eV {I12} (1988KI02), 1.36 eV {I15} (1992Ki23)            
+ 33S  DG $|G{-|g}=1.17 eV {I12} (1988Ki02), 1.36 eV {I15} (1992Ki23)            
  33S   G 7904.3                                                                 
  33S  DG $7905                                                   in G           
- 33S  DG $|G{-|g}=0.87 eV {I13} (1988KI02), 1.01 eV {I15} (1992Ki23)            
+ 33S  DG $|G{-|g}=0.87 eV {I13} (1988Ki02), 1.01 eV {I15} (1992Ki23)            
  33S   G 8745.1                                                                 
  33S  DG $8745                                                   in G           
- 33S  DG $|G{-|g}=0.85 eV {I11} (1988KI02), 0.99 eV {I15} (1992Ki23)            
+ 33S  DG $|G{-|g}=0.85 eV {I11} (1988Ki02), 0.99 eV {I15} (1992Ki23)            
  33S   L 8750.39   2  3/2-             558 EV    5                          B   
  33S X L XREF=I                                                                 
  33S   L 8754.4     6                                                           
@@ -4094,14 +4094,14 @@
  33S  DG $8753         70     7                                  in G           
  33S   L 8782.34   7                                                            
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<6/(2J+1) EV, WIDTHG=0.27 EV {I2}                               
+ 33S  cL $|G{-n}<6/(2J+1) eV, |G{-|g}=0.27 eV {i2}                              
  33S   L 8796.94   2  5/2+             4.3 EV    2                              
  33S X L XREF=IM                                                                
  33S 2 L ISPIN=3/2                                                              
  33S  cL J$ L(pol d,t)=2 and L+1/2 from analyzing powers                        
  33S   L 8809.06   7                                                            
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<8/(2J+1) EV, WIDTHG=0.89 EV 5                                  
+ 33S  cL $|G{-n}<8/(2J+1) eV, |G{-|g}=0.89 eV {I5}                              
  33S   L 8838.89   4  1/2-             3.120 KEV 12                             
  33S X L XREF=IJ                                                                
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) and L(d,p)=1                
@@ -4118,10 +4118,10 @@
  33S  DG $6535                                                   in G           
  33S   G 8006.2                                                                 
  33S  DG $8005                                                   in G           
- 33S  DG $|G{-|g}=0.25 eV {I5} (1988KI02), 0.35 eV {I4} (1992Ki03)              
+ 33S  DG $|G{-|g}=0.25 eV {I5} (1988Ki02), 0.35 eV {I4} (1992Ki03)              
  33S   G 8846.9                                                                 
  33S  DG $8845                                                   in G           
- 33S  DG $|G{-|g}=0.64 eV {I22} (1988KI02),0.22 eV {I4} (1992Ki03)              
+ 33S  DG $|G{-|g}=0.64 eV {I22} (1988Ki02),0.22 eV {I4} (1992Ki03)              
  33S   L 8873      105/2-,7/2-                                                  
  33S X L XREF=J                                                                 
  33S  cL J$ L(d,p)=3                                                            
@@ -4139,10 +4139,10 @@
  33S X L XREF=JI                                                                
  33S   L 8944.43   5                                                            
  33S X L XREF=JI                                                                
- 33S  CL $WIDTHN=(8 EV 2)/(2J+1), WIDTHG=2.13 EV 17                             
+ 33S  cL $|G{-n}=(8 eV {I2})/(2J+1), |G{-|g}=2.13 eV {I17}                      
  33S   L 8953.14   5                                                            
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(11.2 EV 24)/(2J+1), WIDTHG=1.76 EV 15                         
+ 33S  cL $|G{-n}=(11.2 eV {I24})/(2J+1), |G{-|g}=1.76 eV {I15}                  
  33S   L 8975      105/2-,7/2-                                                  
  33S X L XREF=J                                                                 
  33S  cL J$ L(d,p)=3                                                            
@@ -4155,21 +4155,21 @@
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) and L(d,p)=0                
  33S   L 9009.8    12                                                           
  33S X L XREF=DI                                                                
- 33S  CL $WIDTHN=(37.6 EV 32)/(2J+1), WIDTHG=0.91 EV 12                         
+ 33S  cL $|G{-n}=(37.6 eV {I32})/(2J+1), |G{-|g}=0.91 eV {I12}                  
  33S   G 680.0                                                                  
  33S  DG $676                                                    in D           
  33S   L 9011.1     8                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<22/(2J+1) EV, WIDTHG=0.65 EV 10                                
+ 33S  cL $|G{-n}<22/(2J+1) eV, |G{-|g}=0.65 eV {I10}                            
  33S   L 9030.75   7 3/2+,5/2+                                                  
  33S X L XREF=JI                                                                
- 33S  CL $WIDTHN<(27.2 EV 20)/(2J+1), WIDTHG=1.93 EV 15                         
+ 33S  cL $|G{-n}<(27.2 eV {I20})/(2J+1), |G{-|g}=1.93 eV {I15}                  
  33S  cL J$ L(d,p)=2                                                            
  33S   L 9041.70   7  3/2-             75.0 EV   14                         B   
  33S X L XREF=I                                                                 
  33S   L 9054.42   5                                                            
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<24/(2J+1) EV, WIDTHG=0.46 EV 10                                
+ 33S  cL $|G{-n}<24/(2J+1) eV, |G{-|g}=0.46 eV {I10}                            
  33S   L 9087.5900 8  3/2+             55.2 EV   13                         B   
  33S X L XREF=I                                                                 
  33S   L 9090.59   8  5/2+             84 EV     1                          B   
@@ -4179,15 +4179,15 @@
  33S   L 9139.66   9 3/2+,5/2+                                                  
  33S X L XREF=JI                                                                
  33S  cL J$ L(d,p)=2                                                            
- 33S  CL $WIDTHN<(53.2 EV 38)/(2J+1), WIDTHG=2.79 EV 25                         
+ 33S  cL $|G{-n}<(53.2 eV {I38})/(2J+1), |G{-|g}=2.79 eV {I25}                  
  33S   L 9158.72   10                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(57.4 EV 22)/(2J+1), WIDTHG=2.48 EV 25                         
+ 33S  cL $|G{-n}=(57.4 eV {I22})/(2J+1), |G{-|g}=2.48 eV {I25}                  
  33S   L 9175      10                                                           
  33S X L XREF=J                                                                 
  33S   L 9200.5    11                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(40.8 EV 44)/(2J+1), WIDTHG=1.72 EV 25                         
+ 33S  cL $|G{-n}=(40.8 eV {I44})/(2J+1), |G{-|g}=1.72 eV {I25}                  
  33S   L 9210.24   11 3/2-             163 EV    6                              
  33S X L XREF=I                                                                 
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=1                   
@@ -4201,7 +4201,7 @@
  33S  cL J$ L(d,p)=3                                                            
  33S   L 9268.07   13                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(37.0 EV 92)/(2J+1), WIDTHG=0.7 EV 2                           
+ 33S  cL $|G{-n}=(37.0 eV {I92})/(2J+1), |G{-|g}=0.7 eV {I2}                    
  33S   L 9271.53   13 5/2+             504 EV    4                          B   
  33S X L XREF=I                                                                 
  33S   L 9280      105/2-,7/2-                                                  
@@ -4215,7 +4215,7 @@
  33S  cL J$ Breit-Wigner analysis in (n,|g) (resonance)                         
  33S   L 9308.40   10                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<44/(2J+1) EV, WIDTHG=0.86 EV 25                                
+ 33S  cL $|G{-n}<44/(2J+1) eV, |G{-|g}=0.86 eV {I25}                            
  33S   L 9316.43   14 1/2+             11.28 KEV 9                              
  33S X L XREF=JI                                                                
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) and L(d,p)=0                
@@ -4228,7 +4228,7 @@
  33S  cL J$ L(d,p)=3                                                            
  33S   L 9357.9     7                                                           
  33S X L XREF=DI                                                                
- 33S  CL $WIDTHN<48/(2J+1) EV, WIDTHG=0.4 EV 2                                  
+ 33S  cL $|G{-n}<48/(2J+1) eV, |G{-|g}=0.4 eV {I2}                              
  33S   G 1028.1                                                                 
  33S  DG $1028                                                   in D           
  33S   G 9356.5                                                                 
@@ -4238,7 +4238,7 @@
  33S  cL J$ R-matrix analysis in (n,|g) (resonance)                             
  33S   L 9394.68   17 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(342 EV 72)/(2J+1), WIDTHG=1.5 EV 2                            
+ 33S  cL $|G{-n}=(342 eV {I72})/(2J+1), |G{-|g}=1.5 eV {I2}                     
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9397.22   17 3/2-             1.48 KEV  3                          B   
  33S X L XREF=I                                                                 
@@ -4253,23 +4253,23 @@
  33S  cL J$ L(pol d,t)=2 and L+1/2 from analyzing powers                        
  33S   L 9450.45   15 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(486 EV 18)/(2J+1), WIDTHG=5.5 EV 4                            
+ 33S  cL $|G{-n}=(486 eV {I18})/(2J+1), |G{-|g}=5.5 eV {I4}                     
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9460      101/2-,3/2-                                                  
  33S X L XREF=J                                                                 
  33S  cL J$ L(d,p)=1                                                            
  33S   L 9481.62   19                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(102 EV 8)/(2J+1), WIDTHG=3.9 EV 4                             
+ 33S  cL $|G{-n}=(102 eV {I8})/(2J+1), |G{-|g}=3.9 eV {I4}                      
  33S   L 9484.51   19                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(100 EV 8)/(2J+1), WIDTHG=3.4 EV 5                             
+ 33S  cL $|G{-n}=(100 eV {I8})/(2J+1), |G{-|g}=3.4 eV {I5}                      
  33S   L 9499.81   20 (7/2)-                                                    
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(474 EV 12)/(2J+1), WIDTHG=17 EV 1                             
+ 33S  cL $|G{-n}=(474 eV {I12})/(2J+1), |G{-|g}=17 eV {I1}                      
  33S   L 9515.91   20                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(248 EV 12)/(2J+1), WIDTHG=1.4 EV 3                            
+ 33S  cL $|G{-n}=(248 eV {I12})/(2J+1), |G{-|g}=1.4 eV {I3}                     
  33S   L 9524.3    5                   4.9 KEV   4                              
  33S X L XREF=I                                                                 
  33S  cL T$ from 2000Ab40                                                       
@@ -4290,10 +4290,10 @@
  33S   L 9619.59   24 (3/2)-           1.60 KEV  6                              
  33S X L XREF=I                                                                 
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=1                   
- 33S  CL $WIDTHN=(3216 EV 116)/(2J+1), WIDTHG=0.34 EV 34                        
+ 33S  cL $|G{-n}=(3216 eV {I116})/(2J+1), |G{-|g}=0.34 eV {I34}                 
  33S   L 9655.26   25 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(418 EV 52)/(2J+1), WIDTHG=4.9 EV 6                            
+ 33S  cL $|G{-n}=(418 eV {I52})/(2J+1), |G{-|g}=4.9 eV {I6}                     
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9657.10   25 1/2+             1.56 KEV  8                              
  33S X L XREF=I                                                                 
@@ -4309,24 +4309,24 @@
  33S X L XREF=I                                                                 
  33S   L 9671.16   30                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN<74/(2J+1) EV, WIDTHG=2.6 EV 10                                 
+ 33S  cL $|G{-n}<74/(2J+1) eV, |G{-|g}=2.6 eV {I10}                             
  33S   L 9674.94   26 1/2+             279 EV    21                         B   
  33S X L XREF=I                                                                 
  33S   L 9676.97   26                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(62 EV 40)/(2J+1)                                              
+ 33S  cL $|G{-n}=(62 eV {I40})/(2J+1)                                           
  33S   L 9693.65   27 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(604 EV 54)/(2J+1), WIDTHG=4 EV 1                              
+ 33S  cL $|G{-n}=(604 eV {I54})/(2J+1), |G{-|g}=4 eV {I1}                       
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9696.36   27                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(132 EV 56)/(2J+1)                                             
+ 33S  cL $|G{-n}=(132 eV {I56})/(2J+1)                                          
  33S   L 9700.63   27 3/2-             439 EV    14                         B   
  33S X L XREF=DI                                                                
  33S   L 9715.46   27                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(64 EV 28)/(2J+1)                                              
+ 33S  cL $|G{-n}=(64 eV {I28})/(2J+1)                                           
  33S   L 9722.93   28 3/2-             810 EV    30                             
  33S X L XREF=I                                                                 
  33S  cL J$ R-matrix analysis in (n,|g) (resonance)                             
@@ -4334,7 +4334,7 @@
  33S X L XREF=I                                                                 
  33S   L 9757.34   293/2+,5/2+                                                  
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(318 EV 44)/(2J+1)                                             
+ 33S  cL $|G{-n}=(318 eV {I44})/(2J+1)                                          
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=2                   
  33S   L 9767.52   29 1/2+             1.23 KEV  11                         B   
  33S X L XREF=I                                                                 
@@ -4342,7 +4342,7 @@
  33S X L XREF=DI                                                                
  33S   L 9780.22   305/2-,7/2-                                                  
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(741 EV 52)/(2J+1)                                             
+ 33S  cL $|G{-n}=(741 eV {I52})/(2J+1)                                          
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9808.82   30 3/2-             342 EV    12                         B   
  33S X L XREF=DI                                                                
@@ -4350,15 +4350,15 @@
  33S X L XREF=I                                                                 
  33S   L 9845.65   32 (7/2-)                                                    
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(21.8 KEV 5)/(2J+1)                                            
+ 33S  cL $|G{-n}=(21.8 keV {I5})/(2J+1)                                         
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9847.59   32 (3/2-)                                                    
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(4.81 KEV 38)/(2J+1)                                           
+ 33S  cL $|G{-n}=(4.81 keV {I38})/(2J+1)                                        
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=1                   
  33S   L 9858.93   33 (5/2-)                                                    
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(2.75 KEV 11)/(2J+1)                                           
+ 33S  cL $|G{-n}=(2.75 keV {I11})/(2J+1)                                        
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 9878.42   33 3/2-             3.17 KEV  9                          B   
  33S X L XREF=DI                                                                
@@ -4372,7 +4372,7 @@
  33S X L XREF=DI                                                                
  33S   L 9952.48   36                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(345 EV 94)/(2J+1)                                             
+ 33S  cL $|G{-n}=(345 eV {I94})/(2J+1)                                          
  33S   L 9960.72   37 7/2-             1.27 KEV  3                          B   
  33S X L XREF=DI                                                                
  33S   L 9977.98   37 5/2+             0.11 KEV  4                          B   
@@ -4410,7 +4410,7 @@
  33S  DG $10051                                                  in D           
  33S   L 10053.21  40 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(1.513 KEV 66)/(2J+1)                                          
+ 33S  cL $|G{-n}=(1.513 keV {I66})/(2J+1)                                       
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 10070.66  41                                                           
  33S X L XREF=I                                                                 
@@ -4426,18 +4426,18 @@
  33S X L XREF=I                                                                 
  33S   L 10129.21  44                                                           
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(1.055 KEV 146)/(2J+1)                                         
+ 33S  cL $|G{-n}=(1.055 keV {I146})/(2J+1)                                      
  33S   L 10132.41  44 5/2              1.24 KEV  4                          A   
  33S X L XREF=DI                                                                
  33S   L 10142                                                                  
  33S X L XREF=D                                                                 
  33S   L 10157.71  45 5/2-,7/2-                                                 
  33S X L XREF=I                                                                 
- 33S  CL $WIDTHN=(1.205 KEV 194)/(2J+1)                                         
+ 33S  cL $|G{-n}=(1.205 keV {I194})/(2J+1)                                      
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=3                   
  33S   L 10164.69  45 (5/2+)                                                    
  33S X L XREF=DI                                                                
- 33S  CL $WIDTHN=(5.80 KEV 26)/(2J+1)                                           
+ 33S  cL $|G{-n}=(5.80 keV {I26})/(2J+1)                                        
  33S  cL J$ R-matrix analysis in (n,|g) (resonance) where L=2                   
  33S   L 10180.39  46 3/2              4.6 KEV   4                          A   
  33S X L XREF=DI                                                                
@@ -4757,14 +4757,15 @@
  33S 4c  Deduced levels, J|p, mixing ratios for levels at 2.868, 4.050, 4.096   
  33S 5c  and 4.868 MeV.                                                         
  33S  c  1973Bu10: E{-|a}=7.7 MeV alpha beam on a target of 800 |mg/cm{+2}      
- 33S 2c  {+30}Si layer. A Ge(Li)-NaI(Tl) escape-suppressed spectrometer for 33S 
- 33S 3c  |g(|q) measurement. Deduced levels at 2.935 and 2.971 MeV. Description 
- 33S 4c  for a three Ge(Li) Compton polarimeter and its applications.           
+ 33S 2c  {+30}Si layer. A Ge(Li)-NaI(Tl) escape-suppressed spectrometer for     
+ 33S 3c  {+33}S |g(|q) measurement. Deduced levels at 2.935 and 2.971 MeV.      
+ 33S 4c  Description for a three Ge(Li) Compton polarimeter and its             
+ 33S xc  applications.                                                          
  33S  c  Others: 1969Ka18, 1997He11.                                            
  33S  cG E,RI$ Primarily from 1972Hi06, 1973Ca20 and 1975Bu15. Weighted average 
  33S 2cG is taken when more than one value are available, unless otherwise      
  33S 3cG noted.                                                                 
- 33S  cG $ BELW and BMLW are from authors' values.                              
+ 33S  cG $ B(EL)(W.u.) and B(ML)(W.u.) are from authors' values.                
  33S  cL T$ From DSAM, 25% uncertainty from stopping                            
  33S 2cL power quoted by 1973Ca20 has been added in quadrature by the           
  33S 3cL evaluators where applicable. The values of mean lifetime listed by     
@@ -4777,15 +4778,15 @@
  33S  PN                                                                     7  
  33S   L 0           3/2+                                                   G   
  33S   L 840.92     91/2+              1.21 PS   23                             
- 33S  cL T$weighted average of 1.25 PS {I25} and 1.14 PS {I23} in               
- 33S 2cL 1969Br28, 1.15 PS {I24} in 1969Ra29 and 1.18 {I31} 1973Ca20.           
- 33S 3cL Mean lifetime |t=1.66 PS {I34} (1969Ra29), 1.70 PS {I14} (1973Ca20)    
+ 33S  cL T$weighted average of 1.25 ps {I25} and 1.14 ps {I23} in               
+ 33S 2cL 1969Br28, 1.15 ps {I24} in 1969Ra29 and 1.18 {I31} 1973Ca20.           
+ 33S 3cL Mean lifetime |t=1.66 ps {I34} (1969Ra29), 1.70 ps {I14} (1973Ca20)    
  33S   G 840.1     3 100       M1+E2     +0.18   5                              
  33S  cG M,MR$from 1973Ca20                                                     
  33S  cG $|G|g=0.380 meV (1969Br28)                                             
- 33S  CG $BM1W=3.1E-2$BE2W=6.0 (1969Ra29)                                       
- 33S  CG $BM1W=1.4E-2 (1970Ka08)                                                
- 33S  CG $BM1W=3.1E-2 {I5}$BE2W= 5.8 {I11} (1972Hi06)                           
+ 33S  cG $B(M1)(W.u.)=3.1|*10{+-2}; B(E2)(W.u.)=6.0 (1969Ra29)                  
+ 33S  cG $B(M1)(W.u.)=1.4|*10{+-2} (1970Ka08)                                   
+ 33S  cG $B(M1)(W.u.)=3.1|*10{+-2} {i5}; B(E2)(W.u.)=5.8 {i11} (1972Hi06)       
  33S B G BM1W=0.026 4$BE2W=5.9 16 (1975Bu15)                                    
  33S   L 1966.54    75/2+              94 FS     14                             
  33S  cL T$weighted average of 87 fs {I26} in 1969Br28, 126 fs {I15} in         
@@ -4795,7 +4796,7 @@
  33S   G 1125.4    2 7       1  E2                                              
  33S  cG RI$ Others: <1.5 (1969Ra29); <5 (1972Hi06)                             
  33S  cG M$from 1972Hi06                                                        
- 33S  CG $BE2W<2.6 (1972Hi06)                                                   
+ 33S  cG $B(E2)(W.u.)<2.6 (1972Hi06)                                            
  33S   G 1966.4    1 93      1 M1+E2     -0.55   13                             
  33S  cG RI$ Others: 100 (1969Ra29,1970Ka08,1972Hi06,1973Ca20)                  
  33S  cG M$from 1969Ra29,1970Ka08,1972Hi06,1973Ca20 and 1975Bu15                
@@ -4803,10 +4804,10 @@
  33S 2cG 1972To04, -0.67 {I13} in 1972Hi06 and -0.56 {I18} in 1973Ca20.         
  33S 3cG Other: -0.93 {I3} in 1975Bu15                                          
  33S  cG $|G|g=5.264 meV (1969Br28)                                             
- 33S  CG $BM1W=1.4E-2$BE2W=9.3 (1969Ra29)                                       
- 33S  CG $BM1W=2.9E-2$E2=18 (1970Ka08)                                          
- 33S  CG $BM1W=2.3E-2 {I5}$BE2W=8.0 {I35} (1972Hi06)                            
- 33S  CG $BM1W=0.0098 {I13}$BE2W=10.0 {I13} (1975Bu15)                          
+ 33S  cG $B(M1)(W.u.)=1.4|*10{+-2}; B(E2)(W.u.)=9.3 (1969Ra29)                  
+ 33S  cG $B(M1)(W.u.)=2.9|*10{+-2}; E2=18 (1970Ka08)                            
+ 33S  cG $B(M1)(W.u.)=2.3|*10{+-2} {i5}; B(E2)(W.u.)=8.0 {i35} (1972Hi06)       
+ 33S  cG $B(M1)(W.u.)=0.0098 {i13}; B(E2)(W.u.)=10.0 {i13} (1975Bu15)           
  33S  cG $A{-2}/A{-0}=-0.91 {I14}, A{-4}/A{-0}=+0.15 {I19} (1970Cu05)           
  33S  cG $A{-2}=-1.05 {I6}, A{-4}=+0.12 {I3} (1973Ca20)                         
  33S  cG $A{-2}=-0.860 {I5}, A{-4}=+0.066 {I6} (1975Bu15)                       
@@ -4818,7 +4819,7 @@
  33S   G 346.1       4       LT M1                                              
  33S  cG M$ from 1972Hi06                                                       
  33S  cG RI$ Other: <6 (1969Ra29)                                               
- 33S  CG $BM1W<0.14 (1972Hi06)                                                  
+ 33S  cG $B(M1)(W.u.)<0.14 (1972Hi06)                                           
  33S   G 1471.6    1 71      2 M1+E2     -0.12   103                            
  33S  cG RI$weighted average of 66 {I5} in 1969Ra29, 70 {I3} in 1972To04,       
  33S 2cG 72 {I2} in 1972Hi06 and 70 {I4} in 1973Ca20                            
@@ -4828,11 +4829,11 @@
  33S 3cG -1.34 {I26} (1970Cu05), -1.3 {I3} (1972To04),                          
  33S 4cG -1.4<|d<-0.10 or +0.7<|d<+10.4 (1972Hi06), -1.3 {I3} (1973Ca20)        
  33S  cG $|G|g=1.294 meV (1969Br28)                                             
- 33S  CG $BM1W=2.9E-2$BE2W=11.9 (1969Ra29)                                      
- 33S  CG $BM1W=3.0E-2 {I15}$BE2W<60 (1972Hi06)                                  
- 33S  CG $BM1W=0.035 {I10}$BE2W<3.6 or                                          
- 33S  CG $BM1W=0.013 {I5}$BE2W=42 {I14} (1973Ca20)                              
- 33S  CG $BM1W=0.031 {I+11-7}$BE2W=7 {I+4-2} (1975Bu15)                         
+ 33S  cG $B(M1)(W.u.)=2.9|*10{+-2}; B(E2)(W.u.)=11.9 (1969Ra29)                 
+ 33S  cG $B(M1)(W.u.)=3.0|*10{+-2} {i15}; B(E2)(W.u.)<60 (1972Hi06)             
+ 33S  cG $B(M1)(W.u.)=0.035 {i10}; B(E2)(W.u.)<3.6 or                           
+ 33S  cG $B(M1)(W.u.)=0.013 {i5}; B(E2)(W.u.)=42 {i14} (1973Ca20)               
+ 33S  cG $B(M1)(W.u.)=0.031 {I+11-7}; B(E2)(W.u.)=7 {I+4-2} (1975Bu15)          
  33S  cG $A{-2}/A{-0}=-0.63 {I10}(1970Cu05)                                     
  33S  cG $A{-2}=-0.61 {I4} (1973Ca20)                                           
  33S  cG $A{-2}=-0.48 {I2}, A{-4}=-0.03 {I3} (1975Bu15)                         
@@ -4844,13 +4845,13 @@
  33S 2cG -0.28 {I8} in 1973Ca20. Others: -5.5<|d<-0.45 (1970Cu05), |d<-12 or    
  33S 3cG |d>20 (1972Hi06),|d=-38 {I+16-80} (1975Bu15)                           
  33S  cG $|G|g=2.403 meV (1969Br28)                                             
- 33S  CG $BM1W=4.9E-3$BE2W=3.7 (1969Ra29)                                       
- 33S  CG $BM1W=6.2E-3 (1970Ka08)                                                
- 33S  CG $BM1W=4.2E-3 {I8}$BE2W=0.23 {I13} or                                   
- 33S 2CG $BM1W<3E-5$BE2W=3.4 {I6} (1972Hi06)                                    
- 33S  CG $BM1W=0.0036 {I10}$BE2W=0.2 {I1} or                                    
- 33S  CG $BM1W<0.03$BE2W=3 {I1} (1973Ca20)                                      
- 33S  CG $BM1W=3E-6 {I+7-2}$BE2W=2.9 {I+10-6} (1975Bu15)                        
+ 33S  cG $B(M1)(W.u.)=4.9|*10{+-3}; B(E2)(W.u.)=3.7 (1969Ra29)                  
+ 33S  cG $B(M1)(W.u.)=6.2|*10{+-3} (1970Ka08)                                   
+ 33S  cG $B(M1)(W.u.)=4.2|*10{+-3} {i8}; B(E2)(W.u.)=0.23 {i13} or              
+ 33S 2cG ; B(M1)(W.u.)<3|*10{+-5}; B(E2)(W.u.)=3.4 {i6} (1972Hi06)              
+ 33S  cG $B(M1)(W.u.)=0.0036 {i10}; B(E2)(W.u.)=0.2 {i1} or                     
+ 33S  cG $B(M1)(W.u.)<0.03; B(E2)(W.u.)=3 {i1} (1973Ca20)                       
+ 33S  cG $B(M1)(W.u.)=3|*10{+-6} {I+7-2}; B(E2)(W.u.)=2.9 {I+10-6} (1975Bu15)   
  33S  cG $A{-2}/A{-0}=-0.55 {I29} (1970Cu05), |d<-11.4 (1973Ca20)               
  33S  cG $A{-2}=-0.02 {I3} (1973Ca20)                                           
  33S  cG $A{-2}=-0.023 {I14}, A{-4}=+0.002 {I15} (1975Bu15)                     
@@ -4862,12 +4863,12 @@
  33S   G 899.7       10      LT M1                                              
  33S  cG M$from 1972Hi06                                                        
  33S  cG RI$Other: <3 (1969Ra29)                                                
- 33S  CG $BM1W<7.8E-2 (1972Hi06)                                                
+ 33S  cG $B(M1)(W.u.)<7.8|*10{+-2} (1972Hi06)                                   
  33S   G 2025.9      6       LT E2                                              
  33S  cG M$from 1972Hi06                                                        
  33S  cG RI$Other: <3 (1969Ra29)                                                
- 33S  CG $BM1W<7.8E-2 (1972Hi06)                                                
- 33S  CG $BE2W<6.8 (1972Hi06)                                                   
+ 33S  cG $B(M1)(W.u.)<7.8|*10{+-2} (1972Hi06)                                   
+ 33S  cG $B(E2)(W.u.)<6.8 (1972Hi06)                                            
  33S   G 2866.4    1 100       M1+E2     +0.12   4                              
  33S  cG M$from 1972Hi06, 1973Ca20, 1973Bu05 and 1975Bu15                       
  33S  cG MR$weighted average of +0.17 {I5} in 1972To04 and +0.09 {I4} in        
@@ -4877,23 +4878,24 @@
  33S 5cG (1972To04); |d=+0.09 {I+4-23} or -4.6 {I8} (J=5/2) (1972Hi06);         
  33S 6cG |d=-0.47 {I13} or -5.7 {I+3.5-8.6} for J=3/2 (1973Ca20);               
  33S  cG $|G|g=19.934 meV (1969Br28)                                            
- 33S  CG $BM1W>0.1 (1970Ka08)                                                   
- 33S  CG $BM1W=8E-2 {I7}$BE2W<0.8 or                                            
- 33S 2CG $BM1W=0.4 {I3}$BE2W=39 {I32} (1972Hi06)                                
- 33S  CG $BM1W=0.039 {I16}$BE2W=0.16 {I15} for J=5/2;                           
- 33S  CG $BM1W=0.033 {I13}$BE2W=3.6 {I22} or                                    
- 33S  CG $BM1W<0.011$BE2W=19 {I6} for J=3/2 (1973Ca2)                           
- 33S  CG $BM1W=0.039  {I+30-11}$BE2W=0.27  {I+30-14} (1975Bu15)                 
- 33S  CG $BM1W=0.039  {I+16-12}$BE2W=0.4  {I+4-2} for J=5/2 (1973Bu05)          
+ 33S  cG $B(M1)(W.u.)>0.1 (1970Ka08)                                            
+ 33S  cG $B(M1)(W.u.)=8|*10{+-2} {i7}; B(E2)(W.u.)<0.8 or                       
+ 33S 2cG ; B(M1)(W.u.)=0.4 {i3}; B(E2)(W.u.)=39 {i32} (1972Hi06)                
+ 33S  cG $B(M1)(W.u.)=0.039 {i16}; B(E2)(W.u.)=0.16 {i15} for J=5/2;            
+ 33S  cG $B(M1)(W.u.)=0.033 {i13}; B(E2)(W.u.)=3.6 {i22} or                     
+ 33S  cG $B(M1)(W.u.)<0.011; B(E2)(W.u.)=19 {i6} for J=3/2 (1973Ca2)            
+ 33S  cG $B(M1)(W.u.)=0.039 {I+30-11}; B(E2)(W.u.)=0.27 {I+30-14} (1975Bu15)    
+ 33S  cG $B(M1)(W.u.)=0.039 {I+16-12}; B(E2)(W.u.)=0.4 {I+4-2} for J=5/2        
+ 33S xcG (1973Bu05)                                                             
  33S  cG $A{-2}=-0.19 {I5}, A{-4}=+0.02 {I5} (1973Ca20)                         
  33S  cG $A{-2}=-0.09 {I1}, A{-4}=+0.00 {I1} (1973Bu05)                         
  33S  cG $A{-2}=-0.127 {I9}, A{-4}=+0.006 {I11} (1975Bu15)                      
  33S   L 2934.01    87/2-              28.2 PS   14                             
  33S  cL E$weighted average from 1969Br20, 1972Hi06, 1973Ca20 and 1975Bu15      
- 33S  cL T$weighted average of 26 PS {I8} in 1969Br20, 28.1 PS {I14} in         
- 33S 2cL 1970Ra24, 25 PS {I6} in 1970Ka08 and 30 PS {I3} in 1971Br23.           
- 33S 3cL Mean lifetime 38 PS {I11} (1969Br20), 36 PS {I8} (1970Ka08),           
- 33S 4cL 44 PS {I4} (1971Br23)                                                  
+ 33S  cL T$weighted average of 26 ps {I8} in 1969Br20, 28.1 ps {I14} in         
+ 33S 2cL 1970Ra24, 25 ps {I6} in 1970Ka08 and 30 ps {I3} in 1971Br23.           
+ 33S 3cL Mean lifetime 38 ps {I11} (1969Br20), 36 ps {I8} (1970Ka08),           
+ 33S 4cL 44 ps {I4} (1971Br23)                                                  
  33S   G 621.7       2       LT                                                 
  33S  cG M$from 1972Hi06                                                        
  33S  cG RI$from 1969Ra29                                                       
@@ -4901,9 +4903,9 @@
  33S  cG M$from 1973Ca20                                                        
  33S  cG MR$weighted average of -0.03 {I7} in 1973Ca20 and -0.002 {I12} in      
  33S 2cG 1975Bu15. Other: |d=-0.01 {I+3-16} (1972Hi06)                          
- 33S  cG $5E-8<BE1W<1E-4 (1969Ra29)                                             
- 33S  CG $BE1W=1.5E-5 (1970Ka08)                                                
- 33S  CG $BE1W=1.4E-5 {I2}$BM2W<0.07 (1973Ca20)                                 
+ 33S  cG $5|*10{+-8}<B(E1)(W.u.)<1|*10{+-4} (1969Ra29)                          
+ 33S  cG $B(E1)(W.u.)=1.5|*10{+-5} (1970Ka08)                                   
+ 33S  cG $B(E1)(W.u.)=1.4|*10{+-5} {i2}; B(M2)(W.u.)<0.07 (1973Ca20)            
  33S  cG $A{-2}=-0.41 {I3}, A{-4}=+0.01 {I3} (1973Ca20)                         
  33S  cG $A{-2}=-0.349 {I7}, A{-4}=+0.011 {I7} (1973Bu10)                       
  33S  cG $A{-2}=-0.313 {I6}, A{-4}=-0.021 {I7} (1975Bu15)                       
@@ -4914,8 +4916,8 @@
  33S  cG MR$weighted average of -0.07 {I7} in 1972To04, -0.15 {I4} in           
  33S 2cG 1972Hi06, -0.18 {I12} in 1973Ca20 and -0.15 {I2} in 1975Bu15.          
  33S 3cG Others:|d=-5.3 {I18} (1972To04)                                        
- 33S  CG $1E-3<BM2W<2.5$ 0.7<BE3W<2E3 (1969Ra29)                                
- 33S  CG $BM2W=0.019 {I2} (1973Ca20)                                            
+ 33S  cG $1|*10{+-3}<B(M2)(W.u.)<2.5; 0.7<B(E3)(W.u.)<2E3 (1969Ra29)            
+ 33S  cG $B(M2)(W.u.)=0.019 {i2} (1973Ca20)                                     
  33S  cG $A{-2}=+0.30 {I5}, A{-4}=-0.56 {I6} (1973Ca20)                         
  33S  cG $A{-2}=+0.318 {I11}, A{-4}=-0.416 {I12} (1975Bu15)                     
  33S   L 2968.88    87/2+              59 FS     8                              
@@ -4930,8 +4932,8 @@
  33S  cG M$from 1972Hi06 and 1973Ca20.                                          
  33S  cG MR$weighted average of -0.04 {I8} in 1972Hi06, -0.04 {I21} in          
  33S 2cG 1973Ca20 and -0.003 {I16} in 1975Bu15.                                 
- 33S  CG $BM1W=3.7E-2 {I11}$BE2W<3.5 (1972Hi06)                                 
- 33S  CG $BM1W=0.034 {I11}$BE2W<5.7 (1973Ca20)                                  
+ 33S  cG $B(M1)(W.u.)=3.7|*10{+-2} {i11}; B(E2)(W.u.)<3.5 (1972Hi06)            
+ 33S  cG $B(M1)(W.u.)=0.034 {i11}; B(E2)(W.u.)<5.7 (1973Ca20)                   
  33S  cG $A{-2}=-0.30 {I9}, A{-4}=+0.16 {I11} (1973Ca20)                        
  33S  cG $A{-2}=-0.31 {I3}, A{-4}=-0.04 {I3} (1975Bu15)                         
  33S   G 2128.4      15      LT                                                 
@@ -4943,14 +4945,14 @@
  33S  cG MR$weighted average of -0.00 {I3} in 1972Hi06, -0.00 {I7} in           
  33S 2cG 1973Ca20 and -0.01 {I1} in 1975Bu15.                                   
  33S  cG $|G|g=7.311 meV (1969Br28)                                             
- 33S  CG $BE2W=5.9 {I14} (1972Hi06)                                             
- 33S  CG $BE2W=5.4 {I14} (1973Ca20)                                             
- 33S  CG $BE2W=5.4 {I+18-11} (1975Bu15)                                         
+ 33S  cG $B(E2)(W.u.)=5.9 {i14} (1972Hi06)                                      
+ 33S  cG $B(E2)(W.u.)=5.4 {i14} (1973Ca20)                                      
+ 33S  cG $B(E2)(W.u.)=5.4 {I+18-11} (1975Bu15)                                  
  33S  cG $A{-2}=+0.39 {I3}, A{-4}=-0.24 {I3} (1973Ca20)                         
  33S  cG $A{-2}=+0.46 {I1}, A{-4}=-0.29 {I1} (1973Bu10)                         
  33S  cG $A{-2}=+0.444 {I8}, A{-4}=-0.296 {I9} (1975Bu15)                       
  33S   L 3220.00    83/2-              33 FS     12                             
- 33S  cL T$Mean lifetime |g=48 FS {I13} (1973Ca20)                              
+ 33S  cL T$Mean lifetime |g=48 fs {I13} (1973Ca20)                              
  33S   G 250.3       3       LT                                                 
  33S  cG RI$Other: <2 (1969Ra29)                                                
  33S   G 284         2       LT                                                 
@@ -4965,7 +4967,7 @@
  33S  cG RI$weighted average of 62 {I5} in 1969Ra29, 62 {I2} in 1972Hi06 and    
  33S 2cG 63 {I5} in 1973Ca20                                                    
  33S  cG M$from 1969Ra29                                                        
- 33S  CG $BM2W>6.5E-4 (1969Ra29)                                                
+ 33S  cG $B(M2)(W.u.)>6.5|*10{+-4} (1969Ra29)                                   
  33S  cG MR$+0.02 {I+36-9} (1975Bu15)                                           
  33S  cG $A{-2}=-0.30 {I3}, A{-4}=-0.03 {I3} (1975Bu15)                         
  33S   G 3219.9    1 37      2 E1+M2     -0.00   9                              
@@ -4973,7 +4975,7 @@
  33S 2cG 37 {I5} in 1973Ca20                                                    
  33S  cG M$from 1969Ra29                                                        
  33S  cG MR$from 1975Bu15                                                       
- 33S  CG $BM2W>1.7E-4 (1969Ra29)                                                
+ 33S  cG $B(M2)(W.u.)>1.7|*10{+-4} (1969Ra29)                                   
  33S  cG $A{-2}=+0.21 {I4}, A{-4}=+0.01 {I4} (1975Bu15)                         
  33S   L 3831.0     43/2+,5/2+         30 FS     8                              
  33S  cL T$Mean lifetime |t=44 fs {I4} (1973Ca20)                               
@@ -4989,10 +4991,10 @@
  33S 2cG 1975Bu15, for J|p=5/2+. Others: -0.13<|d<+8.14 (J=3/2+),               
  33S 3cG -0.03 {I11} (J=7/2+) in 1973Ca20; +10 {I3} for J|p=5/2+, +0.0<|d<+5.7  
  33S 4cG for J|p=3/2+ in 1975Bu15.                                              
- 33S  CG $BM1W=0.011  {I3}$BE2W=0.5 {I4} (J=5/2) or                             
- 33S  CG $BM1W=0.013  {I4}$BE2W<0.09 (J=7/2) (1973Ca20)                         
+ 33S  cG $B(M1)(W.u.)=0.011 {i3}; B(E2)(W.u.)=0.5 {i4} (J=5/2) or               
+ 33S  cG $B(M1)(W.u.)=0.013 {i4}; B(E2)(W.u.)<0.09 (J=7/2) (1973Ca20)           
  33S  cG $A{-2}=+0.39 {I3}, A{-4}=-0.10 {I4} or                                 
- 33S 2cG $A{-2}=+0.40 {I8}, A{-4}=-0.09 {I9}(1973Ca20)                          
+ 33S 2cG $ A{-2}=+0.40 {I8}, A{-4}=-0.09 {I9}(1973Ca20)                         
  33S  cG $A{-2}=+0.25 {I3}, A{-4}=+0.05 {I3} (1975Bu15)                         
  33S   L 3934.80   193/2+              24 FS     7                              
  33S  cL T$Mean lifetime |t=35 fs {I5} (1973Ca20)                               
@@ -5007,8 +5009,8 @@
  33S  cG RI$weighted average of 30 {I10} in 1972Hi06 and 22 {I6} in 1973Ca20    
  33S  cG M$from 1973Ca20                                                        
  33S  cG MR$-0.23 {I17} or +0.21 {I9} for J|p=5/2+ (1973Ca20)                   
- 33S  CG $BM1W=0.011 {I3}$BE2W<0.4 (J=3/2);                                     
- 33S  CG $BM1W=0.011 {I3}$BE2W<0.2 (J=5/2) (1973Ca20)                           
+ 33S  cG $B(M1)(W.u.)=0.011 {i3}; B(E2)(W.u.)<0.4 (J=3/2);                      
+ 33S  cG $B(M1)(W.u.)=0.011 {i3}; B(E2)(W.u.)<0.2 (J=5/2) (1973Ca20)            
  33S  cG $A{-2}=+0.00 {I5}, A{-4}=+0.05 {I7} (1973Ca20)                         
  33S   L 4048.10   9 9/2+              211 FS    53                             
  33S  cL T$Mean lifetime |t=305 fs {I7} (1973Ca20)                              
@@ -5020,7 +5022,7 @@
  33S  cG MR$weighted average of -0.27 {I8} in 1972Hi06 and -0.34 {I4} in        
  33S 2cG 1975Bu15 (J|p=9/2+). Others: +0.45<|d<+3.1 (J|p=5/2+) (1972Hi06)       
  33S  cG $A{-2}=-0.92 {I4}, A{-4}=+0.01 {I6} (1975Bu15)                         
- 33S  CG $BM1W=0.007 {I2}$BE2W=3.0 {I18} (1975Bu15)                             
+ 33S  cG $B(M1)(W.u.)=0.007 {i2}; B(E2)(W.u.)=3.0 {i18} (1975Bu15)              
  33S   G 1113        3       1                                                  
  33S  cG RI$Others: <2 (1972Hi06); 3 (1975Bu15)                                 
  33S   G 1181        2       LT                                                 
@@ -5032,12 +5034,12 @@
  33S 2cG 1975Bu15 and -0.08 {I9} in 1973Ca20 (J|p=9/2+). Others: +1.5 {I3}      
  33S 3cG (J|p=5/2+), +1.9 {I+11-7} (J|p=7/2+) (1972Hi06); +2.2 {I+9-6}          
  33S 4cG for J=5/2+ (1973Ca20); +2.2 {I8} for J|p=5/2+ (1973Bu05)               
- 33S  CG $BM1W=0.018 {I11}$BE2W=8 {I2} (J=5/2+) and                             
- 33S  CG $BE2W=9.5 {I24} (J=9/2+) (1973Ca20)                                    
- 33S  CG $BE2W=9 {I2} (1975Bu15)                                                
+ 33S  cG $B(M1)(W.u.)=0.018 {i11}; B(E2)(W.u.)=8 {i2} (J=5/2+) and              
+ 33S  cG $B(E2)(W.u.)=9.5 {i24} (J=9/2+) (1973Ca20)                             
+ 33S  cG $B(E2)(W.u.)=9 {i2} (1975Bu15)                                         
  33S  cG $A{-2}=+0.34 {I6}, A{-4}=-0.29 {I6} (J|p=5/2+) or                      
- 33S 2cG $A{-2}=+0.36 {I7}, A{-4}=-0.41 {I8} (J|p=9/2+) (1973Ca20)              
- 33S  CG $BE2W=9 {I3} (1973Bu05)                                                
+ 33S 2cG $ A{-2}=+0.36 {I7}, A{-4}=-0.41 {I8} (J|p=9/2+) (1973Ca20)             
+ 33S  cG $B(E2)(W.u.)=9 {i3} (1973Bu05)                                         
  33S  cG $A{-2}=+0.32 {I3}, A{-4}=-0.22 {I3} (J|p=9/2+) (1973Bu05)              
  33S  cG $A{-2}=+0.32 {I4}, A{-4}=-0.22 {I4} (1975Bu15)                         
  33S   G 3207        6       LT                                                 
@@ -5063,8 +5065,8 @@
  33S  cG MR$weighted average of +0.19 {I2} in 1973Bu05 and +0.19 {I7} in        
  33S 2cG 1975Bu15 (J|p=7/2+). Others: -0.32 {I3} for J|p=5/2+, -0.16 {I4} and   
  33S 3cG -2.5 {I5} for J=3/2 (1973Bu05)                                         
- 33S  CG $BM1W=0.07 {I2}$BE2W=2.5 {I11} (1973Bu05)                              
- 33S  CG $BE2W=2.1 {I8} (1975Bu15)                                              
+ 33S  cG $B(M1)(W.u.)=0.07 {i2}; B(E2)(W.u.)=2.5 {i11} (1973Bu05)               
+ 33S  cG $B(E2)(W.u.)=2.1 {i8} (1975Bu15)                                       
  33S  cG $A{-2}=+0.03 {I1}, A{-4}=+0.03 {I1} (J|p=7/2+) (1973Bu05)              
  33S  cG $A{-2}=+0.033 {I11}, A{-4}=+0.030 {I12} (1975Bu15)                     
  33S   G 3254        3       LT                                                 
@@ -5088,7 +5090,7 @@
  33S 4cG J=5/2, -0.55 {I19} and -4.0 {I+15-55} for J|p=3/2+ (1973Ca20);         
  33S 5cG -0.05 {I5} for J=5/2, -1.2 {I+6-17} for J|p=3/2+ (1975Bu15)            
  33S  cG $A{-2}=-0.45 {I5}, A{-4}=-0.13 {I6} or                                 
- 33S 2cG $A{-2}=-0.27 {I5}, A{-4}=-0.02 {I5} (1973Ca20)                         
+ 33S 2cG $ A{-2}=-0.27 {I5}, A{-4}=-0.02 {I5} (1973Ca20)                        
  33S  cG $A{-2}=-0.43 {I2}, A{-4}=+0.06 {I2} (1975Bu15)                         
  33S   L 4210.55   193/2-              32 FS     8                              
  33S  cL T$Mean lifetime |t=46 fs {I4} (1973Ca20)                               
@@ -5137,10 +5139,10 @@
  33S 2cG 1975Bu15 (J=11/2). Others: +1.00 {I34} (J=7/2-) (1973Ca20);            
  33S 3cG -0.00 (J|p=7/2-), -1.28 {I9} for J|p=11/2- (1973Bu05)                  
  33S  cG M$from 1973Bu05                                                        
- 33S  CG $BE2W=13.4 {I34} (J=11/2);                                             
- 33S  CG $BM1W=0.0061 {I26}$BE2W=7 {I3} (J=7/2-) (1973Ca20)                     
+ 33S  cG $B(E2)(W.u.)=13.4 {i34} (J=11/2);                                      
+ 33S  cG $B(M1)(W.u.)=0.0061 {i26}; B(E2)(W.u.)=7 {i3} (J=7/2-) (1973Ca20)      
  33S  cG $A{-2}=+0.49 {I4}, A{-4}=-0.24 {I4}(1973Ca20)                          
- 33S  CG $BE2W=15 {I4} (J|p=11/2-) (1973Bu05)                                   
+ 33S  cG $B(E2)(W.u.)=15 {i4} (J|p=11/2-) (1973Bu05)                            
  33S  cG $A{-2}=+0.41 {I2}, A{-4}=-0.27 {I2} (J|p=11/2-) (1973Bu05)             
  33S  cG $A{-2}=+0.41 {I2}, A{-4}=-0.27 {I2} (1975Bu15)                         
  33S   L 4917.1    10                  90 FS     30                             
@@ -5164,7 +5166,7 @@
  33S 4c  protons analyzed in the MIT multiple-gap spectrograph,FWHM=30 keV.     
  33S 5c  Measured |s(E{-p},|q), Q. Deduced levels, L, J|p from the DWBA analysis
  33S 6c  of the data.                                                           
- 33S  c  1971Kn04: {+31}P({+3}He,p|g) E=12,13 MeV produced from the EN and MP   
+ 33S  c  1971Kn04: {+31}P({+3}He,p|g) E=12,13 MeV produced from the E(n) and MP 
  33S 2c  tandem Van de Graaff accelerators of the Max-Planck-Institut in        
  33S 3c  Heidelberg and the FN tandem at the Argonne National Laboratory.       
  33S 4c  Target: a 45 |mg/cm{+2} Zn{-3}P{-2} on a 10 |mg/cm{+2} carbon backing  
@@ -5284,7 +5286,7 @@
  33S 8c  {+35}S and {+37}S.                                                     
  33S  c  1985Ke08: Thermal neutron beam of 5x10{+12} cm{-1}s{-1} from the       
  33S 2c  McMaster University Reactor, captured on targets of natural {+32}S and 
- 33S 3c  {+34}S. 1 10% efficient Ge centered in a NaI(Tl) annulus, FWHM=        
+ 33S 3c  {+34}S. 1 {I10}% efficient Ge centered in a NaI(Tl) annulus, FWHM=     
  33S 4c  3.2-4.4 keV. Measured E|g, I|g. Deduced levels, Q.                     
  33S  c  Others:                                                                
  33S  c  1952Ki32: Thermal neutron captures on phosphorus, sulfur, potassium and
@@ -5319,7 +5321,7 @@
  33S 2c  University Reactor. Captured on targets of natural {+32}S and {+34}S.  
  33S 3c  Detectors: a 6 cm{+3} Ge(Li) detector and a 7.6-cm-diam by             
  33S 4c  7.6-cm-long NaI(Tl) scintillator. Measured E|g, I|g,                   
- 33S 5c  |g|g(|q). Deduced levels, branchings, Q-values.                        
+ 33S 5c  |g|g(|q). Deduced levels, branchings, Q(|b{+-})values.                 
  33S  c  1967Ka03: Thermal neutron beam from a 2.5 MW VVRS-type thermal reactor,
  33S 2c  with a flux of about 3x10{+6} n/cm{+2} per second on natural sulphur   
  33S 3c  target. Detectors: a 5.1-cm by 5.1-cm NaI(Tl) crystal. Measured        
@@ -5691,14 +5693,14 @@
  33S  c  Other: 1961An09                                                        
  33S   L 0                                                                      
  33S   L 840                           1.17 PS   12                             
- 33S  cL T$mean lifetime |t=1.69 PS {I18} (1977Sc36)                            
+ 33S  cL T$mean lifetime |t=1.69 ps {I18} (1977Sc36)                            
  33S   L 1966                          55 FS     42                             
- 33S  cL T$mean lifetime |t=80 FS {I60} (1977Sc36)                              
+ 33S  cL T$mean lifetime |t=80 fs {I60} (1977Sc36)                              
 
  33S     33P B- DECAY (25.35 D)        1984PO09                  11NDS    201105
  33S   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33S 2 H CUT=31-Mar-2011$                                                       
- 33S  c  1984Po09: Measured decay Q-value. Other: 2004Si04.                     
+ 33S  c  1984Po09: Measured decay Q(|b{+-})value. Other: 2004Si04.              
  33S  c  Half-life measurements:                                                
  33S 2c  1972La14, 1972La14, 1954Ni06, 1952Je12, 1952westermark:                
  33S 3c  Phys Rev 88, 573; 1951Sheline: Phys Rev 83, 919                        
@@ -5737,7 +5739,7 @@
  33S  cL J$ From Adopted Levels.                                                
  33S   N 0.0044     7          1.0       1.0                                    
  33S  PN                                                                     3  
- 33S  CN NR$From summed |g intensity to GS=1.42 19                              
+ 33S  cN NR$From summed |g intensity to g.s.=1.42 {I19}                         
  33CL  P 0           3/2+              2.511 S   3              5582.59   44    
  33CL cP QP$from 2009AuZZ. Other: 5582.6 {I4} (2003Au03)                        
  33S   L 0           3/2+                                                       
@@ -5807,7 +5809,7 @@
  33S 5c  656-keV |g-rays. Measured E|g. Deduced T{-1/2} using Doppler Shift     
  33S 6c  Attenuation Method (DSAM).                                             
  33S  c  1975He25 (also 1974He09,1977He12): E({+32}S)=38 MeV beam of 300nA      
- 33S 2c  produced from the Utrecht EN tandem accelerator. Targets: 200          
+ 33S 2c  produced from the Utrecht E(n) tandem accelerator. Targets: 200        
  33S 4c  |mg/cm{+2} TiD on 0.3 mm backings. Detectors: a annular Si counter with
  33S 5c  FWHM=100 keV for protons and a 25% Ge(Li) detector. Measured E|g.      
  33S 6c  Deduced T{-1/2} using Doppler Shift Attenuation Method (DSAM).         
@@ -5843,10 +5845,10 @@
  33S   L 1967.6     7 5/2+                                                      
  33S   G 1126.5    10 0.63   3 (E2)                                             
  33S   G 1967.6    10 99.4   42 M1+E2                                           
- 33S  CG $R(DCO)=1.51 {I25}                                                     
+ 33S  cG $R(DCO)=1.51 {i25}                                                     
  33S   L 2935.9     8 7/2-                                                      
  33S   G 968.4     10 51.0   23 E1+M2                                           
- 33S  CG $R(DCO)=0.84 {I14}                                                     
+ 33S  cG $R(DCO)=0.84 {i14}                                                     
  33S   G 2935.6    10 49.0   27 (M2+E3)                                         
  33S   L 3538.4    13                                                           
  33S   G 602.5     10                                                           
@@ -5866,7 +5868,7 @@
  33S 2 H CUT=31-Mar-2011$                                                       
  33S  c  1975Sa05: {+29}Si(|a,n). E{-|a}=3.5-5.5 MeV alpha beam produced from   
  33S 2c  the Lowell Technological Institute 5.5 MeV Van de Graaff accelerator.  
- 33S 3c  Target: a thin silicon dioxide (92% {+29}Si). Detectors: NE-213 liquid 
+ 33S 3c  Target: a thin silicon dioxide (92% {+29}Si). Detectors: |=-213 liquid 
  33S 4c  scintillators for neutron and |g-ray detection,FWHM=10 keV. Measured   
  33S 5c  |s(E{-|a},|q). Deduced 42 levels (E{-x}=10-12 MeV),J|p from a          
  33S 6c  single-level or coherent two-level analysis of the resonance data.     
@@ -5882,7 +5884,7 @@
  33S 2c  produced from the 5.5 MeV Van de Graaff accelerator of the Southern    
  33S 3c  Universities Nuclear Institute. Target: 30 |mg/cm{+2} SiO{-2} (95.3%   
  33S 4c  {+29}Si) evaporated onto tantalum and copper backings. Detectors:      
- 33S 5c  NE-213 liquid scintillators. Measured |s(E{-|a},|q). Deduced 14 levels 
+ 33S 5c  |=-213 liquid scintillators. Measured |s(E{-|a},|q). Deduced 14 levels 
  33S 6c  (E{-x}=9.7-11.3 MeV),J|p from the comparison of the data with the      
  33S 7c  theoretical angular distribution.                                      
  33S  c  1978Ok02: {+29}Si(|a,|g),(|a,|a). E{-|a}=1.962-4.287 MeV alpha beam    
@@ -6177,7 +6179,7 @@
  33S  cG E(B),RI(B)$ From 1970Lu15, unless otherwise noted                      
  33S  cG E(C),RI(C)$ From 1974Ke18, unless otherwise noted                      
  33S  cG RI$ Normalized to photons per 100 neutron captures.                    
- 33S  cG $ BELW and BMLW are from authors' values.                              
+ 33S  cG $ B(EL)(W.u.) and B(ML)(W.u.) are from authors' values.                
  33S  cL E$Levels from resonance deduced by E=resonance energy+Sn, with Sn=     
  33S 2cL 8641.6380 {I22} (2009AuZZ)                                             
  33S  cL E(A)$ From secondary |g-ray from E{-R}=30 keV (1967Be36)               
@@ -6259,32 +6261,32 @@
  33S   G 3750      30 5      2                                              B   
  33S   G 4454        6.0     15 M1                                          C   
  33S  cG M$from 1974Ke18                                                        
- 33S  cG $BM1W=0.016 (1974Ke18)                                                 
+ 33S  cG $B(M1)(W.u.)=0.016 (1974Ke18)                                          
  33S   G 5450      30 8       3 M1                                          B   
  33S  cG RI$Others: 8 {I1} (1967Be36); 27 {I3} (1974Ke18)                       
  33S  cG M$from 1974Ke18                                                        
- 33S  cG $BE1W=0.04 (1974Ke18)                                                  
+ 33S  cG $B(E1)(W.u.)=0.04 (1974Ke18)                                           
  33S   G 5800      30 4      2                                              B   
  33S   G 6360      30 10     2 E1                                           B   
  33S  cG RI$Others: 10 {I3} (1967Be36); 4 {I1} (1974Ke18)                       
  33S  cG M$from 1974Ke18                                                        
  33S  cG $|G{-g}=50 meV (1967Be36)                                              
- 33S  cG $BE1W=1E-4 (1974Ke18)                                                  
+ 33S  cG $B(E1)(W.u.)=1|*10{+-4} (1974Ke18)                                     
  33S   G 6700      30 10      3                                             B   
  33S  cG RI$Others: 6 {I2} (1967Be36); 4 {I1} (1974Ke18)                        
  33S  cG M$from 1974Ke18                                                        
  33S  cG $|G{-g}=30 meV (1967Be36)                                              
- 33S  cG $BE1W=1E-4 (1974Ke18)                                                  
+ 33S  cG $B(E1)(W.u.)=1|*10{+-4} (1974Ke18)                                     
  33S   G 7800      20 50     5 E1                                           A   
  33S  cG RI$from 1970Lu15. Others: 60 {I4} (1967Be36); 48 {I3} (1974Ke18)       
  33S  cG M$from 1974Ke18                                                        
  33S  cG $|G{-g}=300 meV (1967Be36)                                             
- 33S  cG $BE1W=7E-4 (1974Ke18)                                                  
+ 33S  cG $B(E1)(W.u.)=7|*10{+-4} (1974Ke18)                                     
  33S   G 8670        3       1 E1                                           C   
  33S  cG RI$from 1970Lu15. Others: 8 {I2} (1967Be36); 5.0 {I15} (1974Ke18)      
  33S  cG M$from 1974Ke18                                                        
  33S  cG $|G{-g}=40 meV (1967Be36)                                              
- 33S  cG $BE1W=6E-5 (1974Ke18)                                                  
+ 33S  cG $B(E1)(W.u.)=6|*10{+-5} (1974Ke18)                                     
  33S   L 8682.7     6                                                           
  33S  cL E$E{-R}=43 keV (1974Ke18)                                              
  33S   G 2972        8       2                                              C   
@@ -6308,13 +6310,13 @@
  33S  cG $|G{-|g}=0.66 eV {I15} (1992Ki23)                                      
  33S   G 5525                                                                   
  33S  cG E$from 1988Ki02 and 1992Ki23                                           
- 33S  cG $|G{-|g}=1.17 eV {I12} (1988KI02), 1.36 eV {I15} (1992Ki23)            
+ 33S  cG $|G{-|g}=1.17 eV {I12} (1988Ki02), 1.36 eV {I15} (1992Ki23)            
  33S   G 7905                                                                   
  33S  cG E$from 1988Ki02 and 1992Ki23                                           
- 33S  cG $|G{-|g}=0.87 eV {I13} (1988KI02), 1.01 eV {I15} (1992Ki23)            
+ 33S  cG $|G{-|g}=0.87 eV {I13} (1988Ki02), 1.01 eV {I15} (1992Ki23)            
  33S   G 8745                                                                   
  33S  cG E$from 1988Ki02 and 1992Ki23                                           
- 33S  cG $|G{-|g}=0.85 eV {I11} (1988KI02), 0.99 eV {I15} (1992Ki23)            
+ 33S  cG $|G{-|g}=0.85 eV {I11} (1988Ki02), 0.99 eV {I15} (1992Ki23)            
  33S   L 8754.9     7                                                           
  33S  cL E$E{-R}=111 keV (1967Be36). |DE{-R}=5 keV deduced by the evaluators    
  33S 2cL from E{-R} and the 15 ns timing resolution of the timing system        
@@ -6337,10 +6339,10 @@
  33S  cG E$from 1988Ki02,11992Ki03                                              
  33S   G 8005                                                                   
  33S  cG E$from 1988Ki02,1992Ki03                                               
- 33S  cG $|G{-|g}=0.25 eV {I5} (1988KI02), 0.35 eV {I4} (1992Ki03)              
+ 33S  cG $|G{-|g}=0.25 eV {I5} (1988Ki02), 0.35 eV {I4} (1992Ki03)              
  33S   G 8845                                                                   
  33S  cG E$from 1988Ki02,1992Ki03                                               
- 33S  cG $|G{-|g}=0.64 eV {I22} (1988KI02),0.22 eV {I4} (1992Ki03)              
+ 33S  cG $|G{-|g}=0.64 eV {I22} (1988Ki02),0.22 eV {I4} (1992Ki03)              
 
  33S     32S(N,G),(N,N):RESONANCES     1982JU02,1980HA04,2006MUZX11NDS    201105
  33S   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
@@ -6655,19 +6657,19 @@
  33S  cL $g|G{-n}=2785 eV {I268}                                                
  33S   L 10910                                                                  
  33S  cL E$from 2000Ab40                                                        
- 33S  cL $G=21.1 keV {I12} (2000Ab40)                                           
+ 33S  cL $g=21.1 keV {I12} (2000Ab40)                                           
  33S   L 11750                                                                  
  33S  cL E$from 2000Ab40                                                        
- 33S  cL $G=9.9 keV {I7} (2000Ab40)                                             
+ 33S  cL $g=9.9 keV {I7} (2000Ab40)                                             
  33S   L 12760                                                                  
  33S  cL E$from 2000Ab40                                                        
- 33S  cL $G=25.5 keV {I15} (2000Ab40)                                           
+ 33S  cL $g=25.5 keV {I15} (2000Ab40)                                           
  33S   L 14410                                                                  
  33S  cL E$from 2000Ab40                                                        
- 33S  cL $G=25.7 keV {I20} (2000Ab40)                                           
+ 33S  cL $g=25.7 keV {I20} (2000Ab40)                                           
  33S   L 17360                                                                  
  33S  cL E$from 2000Ab40                                                        
- 33S  cL $G=58 keV {I13} (2000Ab40)                                             
+ 33S  cL $g=58 keV {I13} (2000Ab40)                                             
 
  33S     32S(D,P),(POL D,P)            1958EN51,1975LI09,1976BO1811NDS    201105
  33S   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
@@ -6676,12 +6678,12 @@
  33S 2c  electro-static generator. Targets: prepared by evaporating natural     
  33S 3c  sulfur onto Formvar films. Detectors: a high-resolution, broad-range   
  33S 4c  magnetic spectrograph for measuring proton energies. Measured          
- 33S 5c  |s(E{-p},|q),Q-value (6413 {I6}). Deduced levels.                      
+ 33S 5c  |s(E{-p},|q),Q(|b{+-})value (6413 {I6}). Deduced levels.               
  33S  c  1975Li09: E{-d}=12 MeV. Target: 100|mg/cm{+2} natural PbS prepared by  
  33S 2c  evaporation onto thin carbon foils. Detector: a single high-resolution 
  33S 3c  lithium-drifted silicon detector. Total resolution FWHM=14 keV.        
  33S 4c  Measured |s(E{-p},|q). Deduced levels, J|p, L, spectroscopic factors.  
- 33S  c  1976Bo18: E{-d}=12 MeV deuteron beam produced from the 6 MV EN Tandem  
+ 33S  c  1976Bo18: E{-d}=12 MeV deuteron beam produced from the 6 MV E(n) Tandem
  33S 2c  Van de Graaff of the Max-Planck-Institut Heidelberg. Target: a         
  33S 3c  self-supporting CdS foil of about 100 |mg/cm{+2}. Protons recorded in  
  33S 4c  Buechner type magnetic spectrograph with Ilford L4(50 |mm) emulsions,  
@@ -6692,7 +6694,7 @@
  33S  c  1949Da16: E{-d}=3.22 MeV deuteron produced from the Yale University    
  33S 2c  cyclotron. Targets: H{-2}S gas. Proton energies determined by          
  33S 3c  absorption method. Measured |s(E{-p}), p-|g coin. Deduced levels,      
- 33S 4c  Q-value.                                                               
+ 33S 4c  Q(|b{+-})value.                                                        
  33S  c  1966Sc09: E{-d}=9 and 12 MeV deuteron produced from the Argonne        
  33S 2c  tandem accelerator. Targets: PbS. Detectors: Si surface barrier        
  33S 3c  detectors. Measured |s(E{-p},|q). Deduced J|p,                         
@@ -6724,8 +6726,8 @@
  33S  c  1990Pi05: E{-d}=12.3 MeV deuteron on Sulphur target. Protons analyzed  
  33S 2c  by a multi-angle magnetic spectrograph and recorded by 700 mm          
  33S 3c  nuclear emulsion plates. Measured |s(E{-p},|q). Deduced levels of      
- 33S 4c  3220 and 5710 keV from measured Q-values. Deduced levels mainly for    
- 33S 5c  other nuclei.                                                          
+ 33S 4c  3220 and 5710 keV from measured Q(|b{+-})values. Deduced levels mainly 
+ 33S 5c  for other nuclei.                                                      
  33S  c  1998He19: E{-d}=1.0-2.7 MeV. Targets: a thin CdS and a thick ZnS.      
  33S 2c  Measured |s(E{-p},E{-d}).                                              
  33S  c  2008La07: E{-d}=1.975-2.600 MeV. Targets: TiS{-2} evaporated onto a    
@@ -6740,7 +6742,7 @@
  33S 3c  analyzing power <iT{-11}>.                                             
  33S  c  Others: 1941Smith: Phys Rev 59, 942; 1951St19;                         
  33S 2c  1953-Holt: Phys Rev 89, 665 and Proc Phys Soc (London) A66, 258;       
- 33S 3c  1953Black: Phys Rev 90, 381A; 1960Ma48, 1958Te13; 1958Ch39;            
+ 33S 3c  1953Black: Phys Rev 90, 381|a; 1960Ma48, 1958Te13; 1958Ch39;           
  33S 4c  1960Ma32                                                               
  33S  cL $ J|p=0+ for {+32}S target                                             
  33S  cL E$ From 1958En51, unless otherwise noted                               
@@ -7015,7 +7017,7 @@
  33S  c  Others:                                                                
  33S  c  1969Va28: E{-d}=5.00 MeV beam of 40-70 nA produced from the Utrecht    
  33S 2c  2x6 MV tandem Van de Graaff facility. Targets: 530 |mg/cm{+2} and 73   
- 33S 3c  |mg/cm{+2} onto carbon foils. Detectors: two 2 mm thick SI surface     
+ 33S 3c  |mg/cm{+2} onto carbon foils. Detectors: two 2 mm thick Si surface     
  33S 4c  barrier detectors and a 26 cm{+3} Ge(Li) (FWHM=4.5 keV at E|g= 1MeV).  
  33S 5c  Measured E|g,I|g. Deduced levels, branching, mixing ratios, T{-1/2}    
  33S 6c  using Doppler Shift Attenuation Method (DSAM).                         
@@ -7037,8 +7039,8 @@
  33S  PN                                                                     7  
  33S   L 0           3/2+                                                   A   
  33S   L 840.0      51/2+              0.79 PS   35                         A   
- 33S  cL T$weighted average of T=1.20 PS {I54} in 1969Va28 and 0.62 PS {I35}    
- 33S 2cL in 1970Cu01. Other: mean lifetime |t=0.9 PS {+I5-I4} in 1970Cu01       
+ 33S  cL T$weighted average of T=1.20 ps {I54} in 1969Va28 and 0.62 ps {I35}    
+ 33S 2cL in 1970Cu01. Other: mean lifetime |t=0.9 ps {+I5-I4} in 1970Cu01       
  33S   G 840         100       M1+E2     +0.03                              A   
  33S  cG MR$from 1966Be15                                                       
  33S  cG $A{-2}=-0.06 {I10},A{-4}=+0.2 {I1} (1966Be15)                          
@@ -7072,10 +7074,10 @@
  33S 2cG 67 {I2} (1977So07)                                                     
  33S  cG M$from 1966Od01                                                        
  33S  cG MR$from 1966Od01 for J|p=5/2+. Others: |d=-0.6 {I+8-23}, |d>+0.3,      
- 33S 2cG |d<-6. (1977So07); -0.73<|d<+8.14;-1.33<|d<-0.13 (1966Be15)            
+ 33S 2cG |d<-6. (1977So07); -0.73<|d<+8.14; -1.33<|d<-0.13 (1966Be15)           
  33S  cG $A{-2}=-0.19 {I2} (1977So07)                                           
  33S  cG $A{-2}=-0.90 {I11},A{-4}=+0.21 {I10} (1966Be15)                        
- 33S  cG $A{-2}=+0.25 {I14},A{-4}=-0.27 {I14} for J|p=5/2+;A{-2}=+0.41 {I9}     
+ 33S  cG $A{-2}=+0.25 {I14},A{-4}=-0.27 {I14} for J|p=5/2+; A{-2}=+0.41 {I9}    
  33S 2cG for J|p=3/2+ (1966Od01)                                                
  33S  cG $A{-2}=-0.49 {I17}, A{-4}=-0.36 {I31} (1975VaYG)                       
  33S   G 2310        35      2 M1+E2     -1.3    6                              
@@ -7085,7 +7087,7 @@
  33S  cG MR$from 1966Od01 for J|p=5/2+. Others: |d=-0.38 {I25}; |d>+11,         
  33S 2cG |d<-3.(1977So07)                                                       
  33S  cG $A{-2}=+0.01 {I12},A{-4}=+0.30 {I12} (1966Be15)                        
- 33S  cG $A{-2}=-0.40 {I10},A{-4}=-0.44 {I16} for J|p=5/2+;A{-2}=-0.27 {I9}     
+ 33S  cG $A{-2}=-0.40 {I10},A{-4}=-0.44 {I16} for J|p=5/2+; A{-2}=-0.27 {I9}    
  33S 2cG for J|p=3/2+ (1966Od01)                                                
  33S  cG $A{-2}=-0.14 {I9}, A{-4}=-0.14 {I16} (1975VaYG)                        
  33S  cG $A{-2}=-0.03 {I3} (1977So07)                                           
@@ -7103,7 +7105,7 @@
  33S  cG $A{-2}=-0.06 {I4} (1966Be15)                                           
  33S   L 2940.2     57/2-              5 PS      GT                             
  33S  cL J$from |g(|q) (1966Be15,1966Od01 and 1977So07)                         
- 33S  cL T$from 1969Va28. T>1 PS (1970Cu01)                                     
+ 33S  cL T$from 1969Va28. T>1 ps (1970Cu01)                                     
  33S   G 630         4       LE                                             B   
  33S   G 970         52      2 E1+M2     -0.08   9                              
  33S  cG RI$weighted average of 51 {I2} (1966Be15), 50 {I5} (1966Od01) and      
@@ -7120,7 +7122,7 @@
  33S 2cG 41 {I5} (1977So07)                                                     
  33S  cG M$from 1966Od01                                                        
  33S  cG MR$from 1966Od01. Others: |d=-0.09 {I27}, |d<-2.1 (1966Be15);          
- 33S 2cG |d=-1.64 {I45} (1966Od01);|d=-0.19 {I14} (1977So07)                    
+ 33S 2cG |d=-1.64 {I45} (1966Od01); |d=-0.19 {I14} (1977So07)                   
  33S  cG MR$0.24 {I9} for J|p=7/2- (1975VaYG)                                   
  33S  cG $A{-2}=+0.21 {I5} (1977So07)                                           
  33S  cG $A{-2}=+0.16 {I7},A{-4}=-0.04 {I8} (1966Be15)                          
@@ -7243,7 +7245,7 @@
  33S   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33S 2 H CUT=31-Mar-2011$                                                       
  33S  c  1976We21: E({+13}C)=36 MeV 50-300 nA beam from the University of Texas 
- 33S 2c  EN tandem. Target: Li{-2}S evaporated onto a carbon backing, about     
+ 33S 2c  E(n) tandem. Target: Li{-2}S evaporated onto a carbon backing, about   
  33S 3c  |mg/cm{+2} thick natural {+32}S. Detectors: four silicon surface       
  33S 4c  barrier detectors and a |DE-E silicon telescope. Measured |s(|q).      
  33S 5c  Deduced J|p, spectroscopic factors for the 0.841 MeV level             
@@ -7273,7 +7275,8 @@
  33S   G 840                                                                    
  33S   L 1960.1    10                                                           
  33S   G 1960        97      LT                                                 
- 33S  cG $A2=-0.42 {I4},A4=-0.03 {I6} or A2=-0.49 {I1},A4=-0.04 {I3} (1964Va12) 
+ 33S  cG $A{-2}=-0.42 {I4},A{-4}=-0.03 {I6} or A{-2}=-0.49 {I1},A{-4}=-0.04     
+ 33S xcG {I3} (1964Va12)                                                        
  33S   L 2310                                                                   
  33S   L 2870                                                                   
  33S   L 2940                                                                   
@@ -7360,10 +7363,10 @@
  33S 5c  spectroscopic factors from DWBA analysis of the data.                  
  33S  cL E$ From 1988Kh04                                                       
  33S  cL J$ L+1/2 or L-1/2 choice from vector analyzing powers                  
- 33S  CL J(A),S(A)$ L-1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-3/2} neutron    
- 33S 2CL transfer assumed in DWBA calculations                                  
- 33S  CL J(B),S(B)$ L+1/2 FROM ANALYZING POWER MEASUREMENT; 1d{-5/2} neutron    
- 33S 2CL transfer assumed in DWBA calculations                                  
+ 33S  cL J(A),S(A)$L-1/2 from analyzing power measurement; 1d{-3/2} neutron     
+ 33S 2cL transfer assumed in DWBA calculations                                  
+ 33S  cL J(B),S(B)$L+1/2 from analyzing power measurement; 1d{-5/2} neutron     
+ 33S 2cL transfer assumed in DWBA calculations                                  
  33S  CL S$LABEL=C2S                                                            
  33S  cL S$ Spectroscopic factor C{+2}S: NgC{+2}S=|s(|q){-exp}/|s(|q){-DWBA},   
  33S 2cL where N is the normalization factor and g=(2J{-f}+1)/(2J{-i}+1)        
@@ -7491,7 +7494,7 @@
  33S 8c  Typical energy resolution (FWHM): 180 keV for {+3}He. Measured         
  33S 9c  |s(E({+3}He),|q). Deduced levels, L.                                   
  33S  c  Other: 1976Na18                                                        
- 33S  cL E$From 1971VI02                                                        
+ 33S  cL E$From 1971Vi02                                                        
  33S  cL L$Extracted from  the comparison of |s(|q) distributions with the      
  33S 2cL DWBA predictions.                                                      
  33S   L 0                                             0+2+4                    
@@ -7523,9 +7526,9 @@
  33CL  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33CL2 H CUT=31-Mar-2011$                                                       
  33CL  Q -11619.0  6 15740.0 7 2276.8  4 -6475.8 7     2012WA38                 
- 33CL CQ Note: Current evaluation has used the following Q record               
+ 33CL cQ $Note: Current evaluation has used the following Q record              
  33CL  Q -11619.0  6 15745   7 2276.7  5 -6475.6 8     2009AUZZ,2003Au03        
- 33CL CQ $ Q(B-N)=-26874.2 {I18} (2003AU03, 2009AuZZ)                           
+ 33CL cQ $Q(|b{+-}n)=-26874.2 {i18} (2003Au03, 2009AuZZ)                        
  33CL c  {+33}Cl first identified and produced in {+32}S(d,n) reaction at 8 MeV 
  33CL2c  bombarding energy (1940Ho01)                                           
  33CL  XA33AR EC DECAY (173.0 MS)                                               
@@ -7556,14 +7559,14 @@
  33CL3cL 1/2- or 3/2- when L=1, 3/2+ or 5/2+ when L=2, 5/2- or 7/2- when L=3;   
  33CL4cL target J|p=3/2+ for {+35}Cl in (p,t) reactions, giving {+33}Cl J|p=3/2+
  33CL5cL when L=0, (1/2:7/2)+ when L=2 for strong levels.                       
- 33CL cL T$LABEL=T{-1/2} or |G                                                  
+ 33CL CL T$LABEL=T{-1/2} or |G                                                  
  33CL cL T$ Half-lives are primarily from (p,|g) using DSAM (Doppler shift      
  33CL2cL attenuation method). The widths are from (p,|g) and (p,p)              
  33CL PN                                                                     6  
  33CL  L 0           3/2+              2.511 S   4                              
  33CLX L XREF=ABCDEFGH                                                          
  33CL2 L %EC+%B+=100$                                                           
- 33CL2 L MOMM1=+0.7549 3 (2004MA98)                                             
+ 33CL2 L MOMM1=+0.7549 3 (2004Ma98)                                             
  33CL cL MOMM1$ |b-NMR method. Other: +0.7523 {I16}                             
  33CL2cL (1987Ro03,1986Ro20,1989Ra17,2005St24)                                  
  33CL cL J$from L-1/2 and L({+3}He,d)=L(d,n)=2                                  
@@ -7683,7 +7686,7 @@
  33CLB G BM1W=3.3E-3 18$BE2W<1                                                  
  33CL  L 3979.30   195/2-                                                       
  33CLX L XREF=C                                                                 
- 33CL CL J$ |g(|q), |g|g(|q); RUL                                               
+ 33CL cL J$|g(|q), |g|g(|q); RUL                                                
  33CL DL $E=3979.2 2 in (p,|g)                                                  
  33CL  G 1003.9      0.33    22                                                 
  33CL DG $E|g=1005 (I|g=0.3 2) in (p,|g)                                        
@@ -7717,7 +7720,7 @@
  33CLX L XREF=AC                                                                
  33CL DL $E=4113 2 in (|b{+}),4112.3 2 in (p,|g)                                
  33CL cL J$from |g(|q) and |g|g(|q) in (p,|g); log| {Ift}=5.626 {I8} from 1/2+  
- 33CL CL $|G from EC                                                            
+ 33CL cL $|G from |e                                                            
  33CL  G 1265.9      2                                                         ?
  33CL DG $E|g=1267, I|g=(1) in (p,|g)                                           
  33CL  G 1760.2      2                                                         ?
@@ -7750,7 +7753,7 @@
  33CL DL $E=4441 2 in (|b{++}),4439.0 2 in (p,|g),4450 30 in (3He,d)            
  33CL cL J$ log| {Ift}=4.800 {I7} from 1/2+ parent; 1/2 from (p,p) as           
  33CL2cL given in 1978En02 evaluation from Meyer (priv comm)                    
- 33CL CL $|G from |e and (p,|g)                                                 
+ 33CL cL $|G from |e and (p,|g)                                                 
  33CL  G 1592.7      1.4     5                                                  
  33CL DG $E|g=1592 (I|g=1.2 4) in (p,|g)                                        
  33CL  G 2086.9      8.0     11                                                 
@@ -8237,11 +8240,11 @@
  33CL3c  sulfur on 282(60) |mg/cm{+2} gold foil and a 141(10) |mg/cm{+2}        
  33CL4c  CdS on 323(30) |mg/cm{+2} gold foil. Detectors: an array of 16 Au-Si   
  33CL5c  surface barrier detectors on the focal plane, FWHM=31 keV. Measured    
- 33CL6c  |s(E{-d},|q). Deduced Q-value. Deduced levels, L for the levels of     
- 33CL7c  0,810,1978,2351,2686,2848,2980 and 4119 keV.                           
+ 33CL6c  |s(E{-d},|q). Deduced Q(|b{+-})value. Deduced levels, L for the levels 
+ 33CL7c  of 0,810,1978,2351,2686,2848,2980 and 4119 keV.                        
  33CL c  1975In03: E=10.4 MeV beam produced from the 5.5 MV Van de Graaff       
  33CL2c  accelerator of the Laboratori Nazionali di Legnaro (Padua).            
- 33CL3c  Targets: PbS enriched to 25.54% in 33S, evaporated onto thin carbon    
+ 33CL3c  Targets: PbS enriched to 25.54% in {+33}S, evaporated onto thin carbon 
  33CL4c  backings. Detectors: surface barrier detectors telescopes, overall     
  33CL5c  FWHM=60 keV. Measured |s(E{-d},|q). Deduced levels, J|p, L,            
  33CL6c  spectroscopic factors for the levels of 0,810,2.358,2.686 and 2.860    
@@ -8258,8 +8261,8 @@
  33CL4c  surface-barrier detector and a thick one, FWHM=80 keV. Measured        
  33CL5c  |s(E{-d},|q). Deduced levels, J|p, L, spectroscopic factors for the    
  33CL6c  levels of 0,810,2690 and 2860 keV.                                     
- 33CL c  1971Sn01: Measured E|g. Deduced {+34}CL levels. Deduced 810.51 {I16}   
- 33CL2c  {+33}CL level and 840.91 {I5} {+33}S level.                            
+ 33CL c  1971Sn01: Measured E|g. Deduced {+34}|eL levels. Deduced 810.51 {I16}  
+ 33CL2c  {+33}|eL level and 840.91 {I5} {+33}S level.                           
  33CL c  1994Ve04: E=25 MeV beam produced from the Orsay MP Tandem Van de       
  33CL2c  Graaff accelerator. Targets: a ZnS target with natural sulfur,         
  33CL3c  evaporated onto a carbon foil. Detectors: a 50-cm long, three-layer    
@@ -8273,7 +8276,7 @@
  33CL3cL (1966Ba54). 1966Gr26 used N=4.4.                                       
  33CL cL E(A)$From 1970Mo08                                                     
  33CL cL E(B)$From 1972Ko02                                                     
- 33CL cL S$LABEL=C{+2}S                                                         
+ 33CL CL S$LABEL=C{+2}S                                                         
  33CL cL S,L$Extracted from  the comparison of |s(|q) distributions with the    
  33CL2cL DWBA predictions. When two values are given, first corresponds to      
  33CL3cL L-1/2 and the second to L+1/2 transfer                                 
@@ -8323,7 +8326,7 @@
  33CL2cL 0.054 and 0.050 for two sets of optical parameters for L+1/2 (1972Ko02)
  33CL  L 6580      30                                  (3,4)                B   
  33CL cL S$0.059 and 0.061 for two sets of optical parameters for L-1/2, L=3;   
- 33CL2cL 0.034 for L+1/2, L=3; $0.032 and 0.024                                 
+ 33CL2cL 0.034 for L+1/2, L=3; $ 0.032 and 0.024                                
  33CL2cL for two sets of optical parameters                                     
  33CL3cL for L+1/2, L=4 (1972Ko02).                                             
  33CL  L 7230      40                                  3        0.073,.041  B   
@@ -8339,13 +8342,13 @@
  33CL2 H CUT=31-Mar-2011$                                                       
  33CL c  1993Sc16: neutron-deficient argon isotopes produced  in spallation     
  33CL2c  reactions of 600 MeV protons with a CaO-target and subsequently        
- 33CL3C  separated at ISOLDE-2. {+33}Ar production rate: 2E4/s. Detectors: a    
+ 33CL3c  separated at ISOLDE-2. {+33}Ar production rate: 2E4/s. Detectors: a    
  33CL4c  silicon surface barrier detector (>150|mg thick,50mm{+2} active area), 
  33CL5c  FWHM=8 {I1} keV at 3 MeV. Measured |b{++}p coincidence,|s(E{-p}),I{-p}.
  33CL6c  Deduced levels, widths.                                                
  33CL c  1987Bo21: neutron-deficient argon isotopes produced  in spallation     
  33CL2c  reactions of 600 MeV protons with a CaO-target and subsequently        
- 33CL3C  separated at ISOLDE-2. {+33}Ar production rate: 2E4/s. Detectors: two  
+ 33CL3c  separated at ISOLDE-2. {+33}Ar production rate: 2E4/s. Detectors: two  
  33CL4c  silicon surface barrier detector (500|mg thick,300mm{+2} active area), 
  33CL5c  FWHM=25 {I1} keV at 5 MeV. Measured |b{++}p coincidence,|s(E{-p}),     
  33CL6c  I{-p}. Deduced levels, E|g,I|g,I|b.                                    
@@ -8360,7 +8363,7 @@
  33CL c  Others:                                                                
  33CL c  1996Ho24: neutron-deficient argon isotopes produced  in spallation     
  33CL2c  reactions of 1 GeV protons with a CaO-target and subsequently          
- 33CL3C  separated at ISOLDE PSB Facility. {+33}Ar production rate: 1000 ions/s.
+ 33CL3c  separated at ISOLDE psb Facility. {+33}Ar production rate: 1000 ions/s.
  33CL4c  Detectors: a silicon |DE-E telescope, a gas-Si combination telescope,  
  33CL5c  an annular Si for charged particles, a 70% germanium detector for      
  33CL6c  |g-rays. Measured |b{++}p coincidence,|s(E{-p}),I{-p}. Deduced         
@@ -8388,7 +8391,7 @@
  33CL cL J$ From Adopted Levels, unless otherwise noted.                        
  33CL cL J(A)$ From log| {Ift} value from 1/2+ parent state, which is typical of
  33CL2cL allowed |b-decay transition                                            
- 33CL cL T$LABEL=|G                                                             
+ 33CL CL T$LABEL=|G                                                             
  33CL cL T$ From 1993Sc16, unless otherwise noted                               
  33CL  N      1.0                 1.0     1.0                                   
  33CL PN                                                                     4  
@@ -8862,7 +8865,7 @@
  33CL4c  a 60 cm{+3} Ge(Li) and a 80 cm{+3} Ge(Li). Measured E|g,I|g,|g(|q),    
  33CL5c  |s(E{-p},E{-|g},|q). Measured lifetime using                           
  33CL6c  Doppler-Shift-Attenuation Method. Deduced Q=2276.5 keV {I5}. Deduced   
- 33CL7c  levels, resonance strengths, |g-branchings, T, J|p,mixing ratios.      
+ 33CL7c  levels, resonance strengths, |g-branchings, t, J|p,mixing ratios.      
  33CL c  Others:                                                                
  33CL c  1958Va22, 1959Su55: E{-p}=300-830 keV proton beam. Proton energies     
  33CL2c  determined by measuring the magnetic field of the analyzing magnet     
@@ -8895,8 +8898,8 @@
  33CL4c  counter. Measured T for the levels of 810 and 1985 KeV using Doppler   
  33CL5c  Shift Attenuation Method. Deduced mixing ratio and transition rate for 
  33CL6c  the transition from the 1985 KeV level.                                
- 33CL C  1972Es02: E{-p}=3.36-5.41 MeV from the 5.5 MeV Van de Graaff           
- 33CL2C  accelerator at Trombay. Target: a water-cooled target of about 300     
+ 33CL c  1972Es02: E{-p}=3.36-5.41 MeV from the 5.5 MeV Van de Graaff           
+ 33CL2c  accelerator at Trombay. Target: a water-cooled target of about 300     
  33CL3c  |mg/cm{+2} natural Sb{-2}S{-3}(95% {+32}S) on a thick gold baking.     
  33CL4c  Detectors: a 10-cm-diam 2.5-cm-thick plastic scintillator as a |b      
  33CL5c  detector and a 30-cm{+3} Ge(Li) detector detecting |g-ray. Measured    
@@ -8908,14 +8911,14 @@
  33CL2c  CdS and ZnS. Detector: a 80 cm{+3} Ge(Li). Measured gamma yield.       
  33CL3c  Deduced level energies, branching ratio and resonance strength for the 
  33CL4c  levels of 2839 and 2846 keV.                                           
- 33CL C  1974Ab06: E{-p} AP 3370 keV from the 5.5 MeV Van de Graaff accelerator 
+ 33CL c  1974Ab06: E{-p}|?3370 keV from the 5.5 MeV Van de Graaff accelerator   
  33CL2c  of the Laboratori Nazionali di Legnaro. Overall resolution of          
  33CL3c  7.7(4) keV at E{-p}=3376 keV. Target: a 50|mg/cm{+2}                   
  33CL4c  natural Sb{-2}S{-3} (95% {+32}S) on thick Au backing. Detector:        
  33CL5c  a Ge(Li) detector, 4.8 keV resolution at E{-|g}=1772 keV. Measured     
  33CL6c  E|g. Deduced mixing ratios and |G|g for the transitions from the level 
  33CL7c  of 5544 keV                                                            
- 33CL C  1975Ke11: E{-p} AP 588 keV from the 2.5 MV Van de Graaff accelerator at
+ 33CL c  1975Ke11: E{-p}|?588 keV from the 2.5 mv Van de Graaff accelerator at  
  33CL2c  the Helsinki University. Target: a 150 |mg/cm{+2} ZnS on a tantalum    
  33CL3c  backing. Detector: a 120 cm{+3} Ge(Li) (FWHM=2.9 keV at 2.8 MeV).      
  33CL4c  Measured gamma yield. Deduced level energy and resonance strength for  
@@ -8949,7 +8952,7 @@
  33CL cG E(B)$From level-energy difference (1976Al01)                           
  33CL cG E,RI,M,MR$From 1976Al01, unless indicated otherwise.                   
  33CL cG $Transition rates from 1976Al01, unless indicated otherwise.           
- 33CL cG $ BELW and BMLW are from authors' values.                              
+ 33CL cG $ B(EL)(W.u.) and B(ML)(W.u.) are from authors' values.                
  33CL cL E$From E{-c.m.}+S(p) where S(p)=2276.7 {I5} from 2009AuZZ and          
  33CL2cL E{-c.m.} deduced from E{-p}(lab) (1976Al01), unless otherwise noted.   
  33CL cL J$ From |g(|q) or/and |g|g(|q) in 1976Al01, unless indicated otherwise.
@@ -8958,8 +8961,8 @@
  33CL2cL different way in literature, the evaluators deduced the values using   
  33CL3cL formula.                                                               
  33CL cL $S{-p|g} from 1976Al01, unless indicated otherwise.                    
- 33CL cL T$LABEL=T or |G                                                        
- 33CL cL S$LABEL=E{-p}(lab) (keV)                                               
+ 33CL CL T$LABEL=T or |G                                                        
+ 33CL CL S$LABEL=E{-p}(lab) (keV)                                               
  33CL cL E(A),T(D)$From 1972Es02                                                
  33CL cL E(E)$ From 1961Hi12                                                    
  33CL cL J(G)$ From Adopted Levels                                              
@@ -8973,11 +8976,11 @@
  33CL cL E$from E|g (1976Al01)                                                  
  33CL cL J$from Adopted Levels                                                  
  33CL cL T$from DSAM (1972Bi19)                                                 
- 33CL cL $|G{-|g}=3.7E-4 eV {I6} (1976Al01)                                     
+ 33CL cL $|G{-|g}=3.7|*10{+-4} eV {I6} (1976Al01)                               
  33CL cL $C{+2}S=0.28 {I5} (1992Il01)                                           
  33CL  G 810.7     3 100                                                        
  33CL cG $A{-2}=+0.03 {I3} (1958Va22)                                           
- 33CL CG $BM1W<0.034$BE2W<208 (1976Al01)                                        
+ 33CL cG $B(M1)(W.u.)<0.034; B(E2)(W.u.)<208 (1976Al01)                         
  33CL  L 1986.4     3 5/2+             53 FS     11                             
  33CL cL E$from E|g (1976Al01)                                                  
  33CL cL J$|g|g(|q)(3978-2000-0): A{-2}=+0.12 {I7} and A{-4}=-0.01 {I6}         
@@ -8992,11 +8995,11 @@
  33CL2cG (1968Li07)                                                             
  33CL3cG Others: A{-2}=+0.35 {I4},A{-4}=-0.06 {I3} (E{-p}=1588 keV, 1976Al01);  
  33CL4cG A{-2}=+0.49 {I16},A{-4}=+0.29 {I17} (E{-p}=2577 keV, 1976Al01)         
- 33CL CG $BM1W=0.042 {I8}$BE2W=8.8 {I31},weighted average (1976Al01 and         
- 33CL2CG 1972Bi19)                                                              
- 33CL CG MR$Weighted average of +0.53 {I6} (1976Al01) and +0.36 {I15} (1972Bi19)
- 33CL2CG Others: +4 {I1}, giving                                                
- 33CL3CG BM1W=4E-3 {I2} and BE2W=65 {I17} (1976Al01);                           
+ 33CL cG $B(M1)(W.u.)=0.042 {i8}; B(E2)(W.u.)=8.8 {i31},weighted average        
+ 33CL2cG (1976Al01 and 1972Bi19)                                                
+ 33CL cG MR$Weighted average of +0.53 {i6} (1976Al01) and +0.36 {i15} (1972Bi19)
+ 33CL2cG Others: +4 {i1}, giving                                                
+ 33CL3cG B(M1)(W.u.)=4|*10{+-3} {i2} and B(E2)(W.u.)=65 {i17} (1976Al01);       
  33CL DG $|d=+0.36 {I15}, giving                                                
  33CL2DG BM1W=0.0382 {I78} and BE2W=5.1 {I39} (1972Bi19)                        
  33CL3DG $|d=+0.53 {I6},giving                                                  
@@ -9004,23 +9007,24 @@
  33CL  L 2351.81   25 3/2+             69 FS     21                             
  33CL cL E$from E|g (1976Al01)                                                  
  33CL cL $|G{-|g}=0.007 eV {I2} (1976Al01)                                      
- 33CL CL $S{-p|g}=7.0E-34 eV (1992Il01)                                         
+ 33CL cL $S{-p|g}=7.0|*10{+-34} eV (1992Il01)                                   
  33CL cL $C{+2}S<0.66 (1992Il01)                                                
  33CL  G 1541.1       74     2 M1+E2     +0.44   4                          B   
  33CL cG $A{-2}=+0.19 {I5},A{-4}=+0.05 {I4} (1976Al01)                          
- 33CL CG $BM1W=0.058 {I17}$BE2W=19 {I6} (1976Al01)                              
+ 33CL cG $B(M1)(W.u.)=0.058 {i17}; B(E2)(W.u.)=19 {i6} (1976Al01)               
  33CL  G 2351.8    3  26     2 M1+E2     -1.3    4                              
  33CL cG $A{-2}=-0.43 {I3},A{-4}=-0.02 {I3} (1976Al01)                          
- 33CL CG $BM1W=2.5E-3 {I12}$BE2W=3.1 {I11} (1976Al01)                           
+ 33CL cG $B(M1)(W.u.)=2.5|*10{+-3} {i12}; B(E2)(W.u.)=3.1 {i11} (1976Al01)      
  33CL  L 2685.5     3 7/2-,(5/2-)                               421.8     6     
- 33CL CL $S{-p|g}=9E-5 eV {I4}. Other: 7.4E-5 eV {I16} (1992Il01)               
- 33CL cL $E{-p} deduced from level energy and Q-value (1976Al01)                
- 33CL CL $|G{-|g}=4E-6 eV {I6} (1976Al01)                                       
+ 33CL cL $S{-p|g}=9|*10{+-5} eV {i4}. Other: 7.4|*10{+-5} eV {i16} (1992Il01)   
+ 33CL cL $E{-p} deduced from level energy and Q(|b{+-})value (1976Al01)         
+ 33CL cL $|G{-|g}=4|*10{+-6} eV {i6} (1976Al01)                                 
  33CL cL $C{+2}S<3.8 (1992Il01)                                                 
  33CL  G 699.2        69     11 E1+M2    -0.0    6                          B   
  33CL cG RI$weighted average from 1976Al01 and 1992Il01                         
- 33CL CG $BE1W=4.4E-5 {I22} if J=7/2- (1976Al01)                                
- 33CL CG MR$Other: |d=+0.0 {I6}, BE1W=6E-5 {I3} if J=5/2- (1976Al01)            
+ 33CL cG $B(E1)(W.u.)=4.4|*10{+-5} {i22} if J=7/2- (1976Al01)                   
+ 33CL cG MR$Other: |d=+0.0 {i6}, B(E1)(W.u.)=6|*10{+-5} {i3} if J=5/2-          
+ 33CLxcG (1976Al01)                                                             
  33CL  G 1875         10     LE                                             B   
  33CL  G 2685.5    4  31     6                                                  
  33CL cG RI$weighted average from 1976Al01 and 1992Il01                         
@@ -9032,7 +9036,7 @@
  33CL  G 2028.3       1.0    4                                                  
  33CL  G 2839.0    3  99.0   4 M1+E2     -0.10   2                              
  33CL cG $A{-2}=-0.68 {I2} (1958Va22)                                           
- 33CL CG $BM1W=0.29 {I8}, BE2W=1.4 {I7} (1976Al01)                              
+ 33CL cG $B(M1)(W.u.)=0.29 {i8}, B(E2)(W.u.)=1.4 {i7} (1976Al01)                
  33CL cG $A{-2}=-0.51 {I4}, A{-4}=+0.02 {I4} (1976Al01)                         
  33CL cG MR$Other: |d=+0.014 {I8} (1958Va22); -0.09 {I3} 1959Su55               
  33CL  L 2846.33   25 3/2              0.7 FS    LE             587.9     6     
@@ -9044,7 +9048,7 @@
  33CL cL $|G{-|g}=0.07 eV {I2} (1976Al01)                                       
  33CL cL $C{+2}S=0.77 {I13} (1992Il01)                                          
  33CL  G 2035      15 53     4 D                                                
- 33CL CG E$from 1958Va22. E|g AP 2035 keV from level-energy difference.         
+ 33CL cG E$from 1958Va22. E|g|?2035 keV from level-energy difference.           
  33CL cG RI$weighted average from 1958Va22, 1976Al01 and 1992Il01.              
  33CL cG M$from 1958Va22                                                        
  33CL cG $A{-2}=-0.61 {I3} (1958Va22)                                           
@@ -9053,32 +9057,32 @@
  33CL cG M$from 1958Va22                                                        
  33CL cG $A{-2}=0.77 {I4} (1958Va22)                                            
  33CL  L 2975.4    3  7/2+             60 FS     14             720.7     6     
- 33CL cL $E{-p} deduced from level energy and Q-value (1976Al01)                
- 33CL CL $S{-p|g}=1.4E-4 eV {I6}                                                
- 33CL CL $|G{-|g}=7.7E-3 eV {I18} (1976Al01)                                    
+ 33CL cL $E{-p} deduced from level energy and Q(|b{+-})value (1976Al01)         
+ 33CL cL $S{-p|g}=1.4|*10{+-4} eV {i6}                                          
+ 33CL cL $|G{-|g}=7.7|*10{+-3} eV {i18} (1976Al01)                              
  33CL  G 988.9        15     4 M1+E2     +0.31   3                          B   
- 33CL CG $BM1W=0.055 {I2}$BE2W=21 {I8} (1976Al01)                               
+ 33CL cG $B(M1)(W.u.)=0.055 {i2}; B(E2)(W.u.)=21 {i8} (1976Al01)                
  33CL  G 2975.4    3  85     4 E2+M3     -0.09   9                              
  33CL cG $A{-2}=+0.23 {I10},A{-4}=-0.11 {I10} (1976Al01)                        
- 33CL CG $BE2W=3.6 {I8} (1976Al01)                                              
+ 33CL cG $B(E2)(W.u.)=3.6 {i8} (1976Al01)                                       
  33CL  L 3816.3     3 5/2+                                      1587.8    11    
  33CL cL E$from E|g (1976Al01)                                                  
  33CL cL $S{-p|g}=0.053 eV {I7} (1976Al01); 0.054 eV {I12} (1992Il01)           
- 33CL cL $|G{-|g}>8.8E-3 eV (1976Al01)                                          
+ 33CL cL $|G{-|g}>8.8|*10{+-3} eV (1976Al01)                                    
  33CL  G 841          8      1                                              B   
  33CL  G 977          12     2 M1+E2     +0.47   16                         B   
  33CL cG $A{-2}=+0.70 {I5}, A{-4}=+0.02 {I4} (1976Al01)                         
- 33CL CG $BM1W>0.046$BE2W>42 (1976Al01)                                         
+ 33CL cG $B(M1)(W.u.)>0.046; B(E2)(W.u.)>42 (1976Al01)                          
  33CL  G 1464         43     3 M1+E2     +0.17   4                          B   
  33CL cG $A{-2}=+0.01 {I11}, A{-4}=-0.03 {I8} (1976Al01)                        
- 33CL CG $BM1W>0.6$BE2W>3.3 (1976Al01)                                          
+ 33CL cG $B(M1)(W.u.)>0.6; B(E2)(W.u.)>3.3 (1976Al01)                           
  33CL  G 1830         21     3 M1+E2     -0.22   3                          B   
  33CL cG $A{-2}=+0.18 {I2}, A{-4}=+0.03 {I4} (1976Al01)                         
- 33CL CG $BM1W>0.014$BE2W>0.9 (1976Al01)                                        
+ 33CL cG $B(M1)(W.u.)>0.014; B(E2)(W.u.)>0.9 (1976Al01)                         
  33CL  G 3005         3      1                                              B   
  33CL  G 3816.1    3  13     2 M1+E2     -2.5    3                              
  33CL cG $A{-2}=-0.58 {I5}, A{-4}=-0.49 {I5} (1976Al01)                         
- 33CL CG $BM1W>1.4E-4$BE2W>0.23 (1976Al01)                                      
+ 33CL cG $B(M1)(W.u.)>1.4|*10{+-4}; B(E2)(W.u.)>0.23 (1976Al01)                 
  33CL  L 3971.24   19 3/2+             0.3 KEV   LE             1748.4    10    
  33CL cL E$weighted average from 1976Al01, 1992Il01 and 2006Tr10                
  33CL cL J$|g(|q): A{-2}=-0.255 {I30}, A{-4}=+0.006 {I30} (1968Li07);           
@@ -9099,25 +9103,25 @@
  33CL  G 3161         18     2 M1+E2     -0.00   2                          B   
  33CL cG E$E|g=3190 keV {I50}, I|g=9 {I2} (1968Li07)                            
  33CL cG RI$from 2006Tr10. Others: 40 {I4} (1976Al01); 39 {I8} (1992Il01)       
- 33CL CG $BM1W=0.014 {I4} (1976Al01)                                            
+ 33CL cG $B(M1)(W.u.)=0.014 {i4} (1976Al01)                                     
  33CL cG MR$Others: |d=-1.73 {I7}, giving                                       
- 33CL2CG BM1W=3.4E-3 {I9} and BE2W=4.1 {I9} (1976Al01);                         
+ 33CL2cG B(M1)(W.u.)=3.4|*10{+-3} {i9} and B(E2)(W.u.)=4.1 {i9} (1976Al01);     
  33CL3cG |d=+2.3 {I2} giving                                                    
- 33CL4CG BM1W=0.19E-2, BE2W=40,|G|g(M1)=0.13E-2 eV, |G|g(E2)=0.68E-2 eV         
- 33CL5CG (1968Li07);                                                            
- 33CL6CG |d=-0.11 {I3} giving BM1W=1.15E-2, BE2W<1.2,                           
- 33CL7CG |G|g(M1)=0.79E-2 eV, |G|g(E2)<0.02E-2 eV (1968Li07)                    
+ 33CL4cG B(M1)(W.u.)=0.19|*10{+-2}, B(E2)(W.u.)=40,|G|g(M1)=0.13|*10{+-2} eV,   
+ 33CL5cG |G|g(E2)=0.68|*10{+-2} eV (1968Li07);                                  
+ 33CL6cG |d=-0.11 {i3} giving B(M1)(W.u.)=1.15|*10{+-2}, B(E2)(W.u.)<1.2,       
+ 33CL7cG |G|g(M1)=0.79|*10{+-2} eV, |G|g(E2)<0.02|*10{+-2} eV (1968Li07)        
  33CL cG $A{-2}=-0.49 {I3}, A{-4}=+0.09 {I3} (1976Al01)                         
  33CL  G 3970.9    2  50     3 M1+E2     +0.8    5                              
  33CL cG E$from 2006Tr10. Other: E|g=4000 keV {I50}, I|g=85 {I3} (1968Li07)     
  33CL cG RI$from 2006Tr10. Others: 31 {I4} (1976Al01); 26 {I6} (1992Il01)       
  33CL cG $A{-2}=+0.84 {I8}, A{-4}=+0.05 {I5} (1976Al01)                         
- 33CL CG $BM1W=3.3E-3 {I18}, BE2W<1 (1976Al01)                                  
+ 33CL cG $B(M1)(W.u.)=3.3|*10{+-3} {i18}, B(E2)(W.u.)<1 (1976Al01)              
  33CL cG MR$others:+0.50 {I4} giving                                            
- 33CL2CG BM1W=4.56E-2,BE2W=2.89, |G|g(M1)=6.12E-2 eV, |G|g(E2)=1.53E-2 eV;      
- 33CL3cG +5.0 {I8} giving                                                       
- 33CL4CG BM1W=0.23E-2,BE2W=13.8, |G|g(M1)=0.31E-2 eV, |G|g(E2)=7.34E-2 eV       
- 33CL5cG (1968Li07)                                                             
+ 33CL2cG B(M1)(W.u.)=4.56|*10{+-2},B(E2)(W.u.)=2.89, |G|g(M1)=6.12|*10{+-2} eV, 
+ 33CL3cG |G|g(E2)=1.53|*10{+-2} eV; +5.0 {I8} giving                            
+ 33CL4cG B(M1)(W.u.)=0.23|*10{+-2},B(E2)(W.u.)=13.8, |G|g(M1)=0.31|*10{+-2} eV, 
+ 33CL5cG |G|g(E2)=7.34|*10{+-2} eV (1968Li07)                                   
  33CL  L 3979.31   19 5/2-                                      1757.2    9     
  33CL cL E$weighted average from 1976Al01 and 2006Tr10                          
  33CL cL $S{-p|g}=0.38 eV {I4} (1976Al01)                                       
@@ -9126,28 +9130,28 @@
  33CL cG RI$Other: 4.7 {I8} (1992Il01)                                          
  33CL cG M$M1+E2 in 1976Al01                                                    
  33CL cG $A{-2}=-0.75 {I8},A{-4}=+0.04 {I9} (1976Al01)                          
- 33CL CG $BM1W>0.047,BE2W>6 (1976Al01)                                          
+ 33CL cG $B(M1)(W.u.)>0.047,B(E2)(W.u.)>6 (1976Al01)                            
  33CL cG MR$Other: |d=-1.3 {I4}, giving                                         
- 33CL2CG BM1W>0.018, BE2W>90 (1976Al01)                                         
+ 33CL2cG B(M1)(W.u.)>0.018, B(E2)(W.u.)>90 (1976Al01)                           
  33CL cG RI$Other: 4.7 {I8}, energetically not resolved from transition to      
  33CL2cG state at E{-x}=2839 keV (1992Il01)                                     
  33CL  G 1142         1.2    3 E1+M2     -0.03   15                         B   
  33CL cG $A{-2}=+0.40 {I15},A{-4}=-0.04 {I13} (1976Al01)                        
- 33CL CG $BE1W>7.2E-3 (1976Al01)                                                
+ 33CL cG $B(E1)(W.u.)>7.2|*10{+-3} (1976Al01)                                   
  33CL  G 1295.1       2.3    4 M1+E2     -7      2                          B   
  33CL cG RI$Other: 2.3 {I5} (1992Il01)                                          
  33CL cG $A{-2}=-0.49 {I6},A{-4}=+0.04 {I6} (1976Al01)                          
  33CL cG MR$obtained when J|p(Ex=2685)=7/2-, also |d=+0.25 {I6} giving          
- 33CL2CG BM1W>0.03, BE2W>4 (1976Al01)                                           
+ 33CL2cG B(M1)(W.u.)>0.03, B(E2)(W.u.)>4 (1976Al01)                             
  33CL cG MR$Other: |d=-0.9 {I3} if J|p(Ex=2685)=5/2-, giving                    
- 33CL2CG BM1W>0.017, BE2W>36 (1976Al01)                                         
+ 33CL2cG B(M1)(W.u.)>0.017, B(E2)(W.u.)>36 (1976Al01)                           
  33CL  G 1994         3.5    5                                              B   
  33CL cG RI$Other: 5.0 {I8} (1992Il01)                                          
  33CL  G 3978.8    2  90.5   10 E1+M2    +0.01   2                              
  33CL cG E$from 2006Tr10                                                        
  33CL cG RI$Other: 88 {I13} (1992Il01)                                          
  33CL cG $A{-2}=-0.42 {I2}, A{-4}=+0.03 {I2} (1976Al01)                         
- 33CL CG $BE1W>9E-4 (1976Al01)                                                  
+ 33CL cG $B(E1)(W.u.)>9|*10{+-4} (1976Al01)                                     
  33CL  L 4099.5     6(1/2+,3/2,5/2+)                            1879.7    11    
  33CL cL $S{-p|g}=0.019 eV {I8}                                                 
  33CL  G 1253         4      1                                              B   
@@ -9165,13 +9169,13 @@
  33CL  G 3280      50 50     5 M1+E2     -0.10   5                              
  33CL cG E$from 1968Li07. E|g=3303 keV from level energy difference.            
  33CL cG RI,M$from 1968Li07                                                     
- 33CL CG $|G|g(M1)=2.75E-2 eV, |G|g(E2)<0.06E-2 eV;                             
- 33CL2CG BM1W=3.6E-2, BE2W<0.3 for J|p=3/2+;                                    
- 33CL3CG BE1W=1.1E-3, BM2W<10 for J|p=3/2- (1968Li07)                           
+ 33CL cG $|G|g(M1)=2.75|*10{+-2} eV, |G|g(E2)<0.06|*10{+-2} eV;                 
+ 33CL2cG B(M1)(W.u.)=3.6|*10{+-2}, B(E2)(W.u.)<0.3 for J|p=3/2+;                
+ 33CL3cG B(E1)(W.u.)=1.1|*10{+-3}, B(M2)(W.u.)<10 for J|p=3/2- (1968Li07)       
  33CL cG MR$from 1968Li07. Others:+2.2 {I2} giving                              
- 33CL2CG |G|g(M1)=0.47E-2 eV, |G|g(E2)=2.28E-2 eV;                              
- 33CL3CG BM1W=6.3E-3, BE2W=11 for J|p=3/2+;                                     
- 33CL4CG BE1W=1.9E-4, BM2W=380 for J|p=3/2- (1968Li07)                          
+ 33CL2cG |G|g(M1)=0.47|*10{+-2} eV, |G|g(E2)=2.28|*10{+-2} eV;                  
+ 33CL3cG B(M1)(W.u.)=6.3|*10{+-3}, B(E2)(W.u.)=11 for J|p=3/2+;                 
+ 33CL4cG B(E1)(W.u.)=1.9|*10{+-4}, B(M2)(W.u.)=380 for J|p=3/2- (1968Li07)      
  33CL cG MR$-0.14 {I3} from 1975VaYG                                            
  33CL  G 4112.0    2  50     5                                                  
  33CL cG E$from 2006Tr10.                                                       
@@ -9182,13 +9186,13 @@
  33CL cL $S{-p|g}=0.19 eV {I7} (1976Al01); 0.18 eV {I8} (1992Il01)              
  33CL  G 1271         1.0    5 D                                            B   
  33CL cG M$M1 in 1976Al01                                                       
- 33CL CG $BM1W=0.11 {I7} (1976Al01)                                             
+ 33CL cG $B(M1)(W.u.)=0.11 {i7} (1976Al01)                                      
  33CL  G 3307         70     4 E1                                           B   
  33CL cG RI$weighted average from 1976Al01 and 1992Il01                         
- 33CL CG $BE1W=8E-4 {I3} (1976Al01)                                             
+ 33CL cG $B(E1)(W.u.)=8|*10{+-4} {i3} (1976Al01)                                
  33CL  G 4117         29     4 E1                                           B   
  33CL cG RI$weighted average from 1976Al01 and 1992Il01                         
- 33CL CG $BE1W=2.9E-4 {I11} (1976Al01)                                          
+ 33CL cG $B(E1)(W.u.)=2.9|*10{+-4} {i11} (1976Al01)                             
  33CL  L 4438.99   19                  2 KEV     1              2229.4    13    
  33CL cL E$average from 1968Li07,1976Al01 and 2006Tr10                          
  33CL cL $S{-p|g}=0.30 eV {I4}; 0.5 eV {I2}(1968Li07)                           
@@ -9220,15 +9224,15 @@
  33CL  G 1929         9      2 Q                                            B   
  33CL cG M$E2 in 1976Al01                                                       
  33CL cG $A{-2}=+0.14 {I10}, A{-4}=-0.11 {I11} (1976Al01)                       
- 33CL CG $BE2W=8 {I2} (1976Al01)                                                
+ 33CL cG $B(E2)(W.u.)=8 {i2} (1976Al01)                                         
  33CL  G 1936         53     5 E1+M2     -0.02   2                          B   
  33CL cG $A{-2}=-0.39 {I3}, A{-4}=+0.06 {I5} (1976Al01)                         
- 33CL CG $BE1W=1.2E-3 {I3}, BM2W<2.3 (1976Al01)                                 
+ 33CL cG $B(E1)(W.u.)=1.2|*10{+-3} {i3}, B(M2)(W.u.)<2.3 (1976Al01)             
  33CL  G 2090         38     5 M1+E2     -0.32   4                          B   
  33CL cG $A{-2}=+0.09 {I3},A{-4}=+0.06 {I5} (1976Al01)                          
- 33CL CG MR$obtained when J|p(Ex=2685)=7/2-, giving BM1W=0.024 {I6},            
- 33CL2CG BE2W=2.1 {I7}; |d=+0.21 {I4} if J|p(Ex=2685)=5/2-, giving              
- 33CL3CG BM1W=0.025 {I6},BE2W=1.0 {I4} (1976Al01)                               
+ 33CL cG MR$obtained when J|p(Ex=2685)=7/2-, giving B(M1)(W.u.)=0.024 {i6},     
+ 33CL2cG B(E2)(W.u.)=2.1 {i7}; |d=+0.21 {i4} if J|p(Ex=2685)=5/2-, giving       
+ 33CL3cG B(M1)(W.u.)=0.025 {i6},B(E2)(W.u.)=1.0 {i4} (1976Al01)                 
  33CL  G 2789         1      LE                                             B   
  33CL  L 5548.6     5 1/2+             2 KEV     LE                         G   
  33CL cL E$from 2006Tr10                                                        
@@ -9238,13 +9242,13 @@
  33CL  G 4737.6    4 88      3  M1                                              
  33CL cG E,RI$from 2006Tr10                                                     
  33CL cG M$from 1972Es02                                                        
- 33CL CG $BM1W=0.015 {I4}$|G(M1)=0.34 eV {I9} (1972Es02)                        
+ 33CL cG $B(M1)(W.u.)=0.015 {i4}; |G(M1)=0.34 eV {i9} (1972Es02)                
  33CL cG $|G|g=0.685 eV {I70}(1974Ab06)                                         
  33CL  G 5548      2 12      3                                                  
  33CL cG E,RI$from 2006Tr10                                                     
  33CL cG M$from 1972Es02                                                        
  33CL cG $1974Ab06 gives E|g=5558 keV {I3},I|g=7.7 {I16}                        
- 33CL CG $BM1W<0.014$BE2W<1.8$|G(M1)<0.05 eV (1972Es02)                         
+ 33CL cG $B(M1)(W.u.)<0.014; B(E2)(W.u.)<1.8; |G(M1)<0.05 eV (1972Es02)         
  33CL cG RI$from 1974Ab06                                                       
  33CL cG $|G|g=0.058 eV {I10}(1974Ab06)                                         
  33CL  L 5694      9                                                        A   
@@ -9315,7 +9319,7 @@
  33CL3c  the Physico-technical Institute, Academy of Sciences,                  
  33CL4c  Ukrainian SSR. Targets: prepared by thermal evaporation of zinc sulfide
  33CL5c  of natural composition onto a thin carbon backing, target thickness    
- 33CL6C  AP 3 keV for E{-p}=2.5 MeV. Measured P(E{-p},|q). Deduced resonance    
+ 33CL6c  |?3 keV for E{-p}=2.5 MeV. Measured p(E{-p},|q). Deduced resonance     
  33CL7c  energies, J|p, L, |G from the multi-channel R-Matrix analysis.         
  33CL c  1976Ik03: 3.00-3.80 MeV polarized proton beam produced from TUNL Lamb- 
  33CL2c  shift polarized-ion source (FWHM<1 keV, intensity of 3 |mA). Targets:  
@@ -9331,9 +9335,9 @@
  33CL5c  mass access (T=3/2) = -15455.6 keV {I8}.                               
  33CL cL E$From E{-c.m.}+S(p) where S(p)=2276.7 {I5} from 2009AuZZ and          
  33CL2cL E{-c.m.} deduced from E{-p}(lab) (1973Ab05), unless otherwise noted.   
- 33CL cL T$LABEL=|G                                                             
- 33CL cL S$LABEL=E{-p}(lab) (KEV)                                               
- 33CL CL $WIDTH are from 1973AB05, unless otherwise indicated.                  
+ 33CL CL T$LABEL=|G                                                             
+ 33CL CL S$LABEL=E{-p}(lab) (KEV)                                               
+ 33CL cL $|G are from 1973Ab05, unless otherwise indicated.                     
  33CL cL E(A)$From 1958Ol16, unless otherwise noted.                            
  33CL cL J(A),L(A),T(A)$Extracted from the best fit to |s(E{-p}) by the single- 
  33CL2cL level approximation of the  dispersion theory (1958Ol16), unless       
@@ -9366,21 +9370,21 @@
  33CL  L 5448      1  1/2+             31 KEV    2     0        3271      1 A   
  33CL cL E$weighted average from 1958Ol16 and 1970Ab15                          
  33CL cL T$weighted average from 1958Ol16,1970Ab15 and 1976Ik03.                
- 33CL CL $WIDTHP=30 keV {I1} (1970Ab15).                                        
+ 33CL cL $|G{-p}=30 keV {i1} (1970Ab15).                                        
  33CL  L 5548      1  1/2+             105 EV    9     0        3374.7    8     
  33CL cL $E{-p} from 2002Py01. Other: 3375 keV {I3} (1974Fi02)                  
  33CL2cL The E{-p}=3370 keV (E{-x}=5544 keV) (1970Ab15) in the evaluation of    
- 33CL3CL 1998En04 is erroneous and it is replaced by this new value, which is   
+ 33CL3cL 1998En04 is erroneous and it is replaced by this new value, which is   
  33CL4cL confirmed by E{-p}=3375 keV {I3} (E{-x}=5549 keV {I3})(1974Fi02) and   
  33CL5cL E{-x}=5548.5 keV {I4} in the (p,|g) reaction (2006Tr10).               
  33CL cL J,L$from the best fit to |S(E{-p}) by the R-Matrix differential        
  33CL2cL cross-section (1970Ab15,1974Fi02,2002Py01)                             
- 33CL cL T$weighted average from 1970Ab15, 1974Fi02, 1976Ik03, 1992WI13.        
- 33CL CL $WIDTHP=100 EV {I25} (1970Ab15), 98 EV {I9} (1992Wi13).                
+ 33CL cL T$weighted average from 1970Ab15, 1974Fi02, 1976Ik03, 1992Wi13.        
+ 33CL cL $|G{-p}=100 eV {i25} (1970Ab15), 98 eV {i9} (1992Wi13).                
  33CL  L 5551      1 7/2-              0.7 KEV   1                              
  33CL cL E$weighted average from 1958Ol16 and 1970Ab15                          
  33CL cL T$weighted average from 1958Ol16,1970Ab15 and 1976Ik03                 
- 33CL CL $WIDTHP=200 EV {I50} (1970Ab15).                                       
+ 33CL cL $|G{-p}=200 eV {i50} (1970Ab15).                                       
  33CL  L 5650      10 3/2-             100 KEV   10    1        3480      10A   
  33CL cL T$weighted average of 100 keV {I15} (1958Ol16) and 100 keV {I10}       
  33CL2cL (1976Ik03)                                                             
@@ -9395,84 +9399,84 @@
  33CL cL E,J,T,L$from the best fit to |S(E{-p}) by the R-Matrix differential    
  33CL2cL cross-section (1974Fi02).                                              
  33CL  L 6203      3  3/2+             5 KEV     1     2        4049      3     
- 33CL CL $WIDTHP=3.7 keV (1973Ab05)                                             
+ 33CL cL $|G{-p}=3.7 keV (1973Ab05)                                             
  33CL cL E,T$weighted average from 1974Fi02 and 1973Ab05                        
  33CL cL J,L$from the best fit to |S(E{-p}) by the R-Matrix differential        
  33CL2cL cross-section (1974Fi02).                                              
  33CL cL J$1973Ab05 gives 5/2+ also from the R-Matrix analysis. J=3/2+ in       
  33CL2dL 1974Fi02 gives a better fit to the data.                               
  33CL  L 6247      5  (3/2-)           6.5 KEV   15    (1)      4095      5 B   
- 33CL CL $WIDTHP=5 {I1} keV (1973Ab05)                                          
+ 33CL cL $|G{-p}=5 {i1} keV (1973Ab05)                                          
  33CL  L 6255      5  (1/2+,7/2+)      6 KEV     3     (0,4)    4104      5     
- 33CL CL $WIDTHP=3.5 keV {I7} in 1973Ab05                                       
+ 33CL cL $|G{-p}=3.5 keV {i7} in 1973Ab05                                       
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL T$from R-Matrix analysis (1974Fi02).Other: |G=6 keV (1973Ab05)         
  33CL cL J,L$from R-Matrix analysis: J=(1/2+), L=(0) from 1974Fi02;             
  33CL2cL J=(7/2+), L=4 from 1973Ab05.                                           
  33CL  L 6290      3  7/2-             3.0 KEV   5     3        4140      3     
- 33CL CL $WIDTHP=4 keV (1973Ab05)                                               
+ 33CL cL $|G{-p}=4 keV (1973Ab05)                                               
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL T$from R-Matrix analysis (1974Fi02). Other: |G=5 keV (1973Ab05)        
  33CL cL J,L$from R-Matrix analysis (1973Ab05 and 1974Fi02)                     
  33CL  L 6392      5  3/2-             60 KEV    20    1        4245      5     
- 33CL CL $WIDTHP=62 keV (1973Ab05)                                              
+ 33CL cL $|G{-p}=62 keV (1973Ab05)                                              
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL T$from R-Matrix analysis (1974Fi02).Other: |G=70 keV (1973Ab05)        
  33CL cL J,L$from R-Matrix analysis (1973Ab05 and 1974Fi02)                     
  33CL  L 6625      3  5/2+             5 KEV     2     2        4486      3     
- 33CL CL $WIDTHP=4 keV (1973Ab05)                                               
+ 33CL cL $|G{-p}=4 keV (1973Ab05)                                               
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL T$from R-Matrix analysis (1974Fi02).Other: |G=8 keV (1973Ab05)         
  33CL cL J,L$from R-Matrix analysis (1973Ab05)                                  
  33CL  L 6629      5  (5/2-)           25 KEV          3        4490      5 B   
  33CL  L 6697      3  5/2+             4 KEV     1     2        4561      3     
- 33CL CL $WIDTHP=5.3 keV (1973Ab05)                                             
+ 33CL cL $|G{-p}=5.3 keV (1973Ab05)                                             
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL T$from R-Matrix analysis (1974Fi02).Other: |G=6 keV (1973Ab05)         
  33CL cL J,L$from R-Matrix analysis (1973Ab05 and 1974Fi02)                     
  33CL  L 6850      2  3/2+             0.36 KEV  15             4717            
- 33CL CL $WIDTHP=100 EV {I15} (1992Wi13)                                        
+ 33CL cL $|G{-p}=100 eV {i15} (1992Wi13)                                        
  33CL cL E$from 1992Wi13                                                        
  33CL cL J,T$from R-Matrix analysis (1992Wi13)                                  
  33CL  L 6854      3  (3/2+,5/2+)      30 KEV    10    2        4721      3     
- 33CL CL $WIDTHP=26.7 keV (1973Ab05)                                            
+ 33CL cL $|G{-p}=26.7 keV (1973Ab05)                                            
  33CL cL E$weighted average from 1973Ab05 and 1974Fi02                          
  33CL cL J$from R-Matrix analysis, 5/2+ from 1973Ab05 and 3/2+ from 1974Fi02.   
  33CL cL T$from 1974Fi02.Other: |G=28 keV (1973Ab05)                            
  33CL cL L$from from R-Matrix analysis (1973Ab05 and 1974Fi02)                  
  33CL  L 6920      3  5/2-             20 KEV          3        4790      3 B   
- 33CL CL $WIDTHP=3.6 KEV {I5} (1973Ab05)                                        
+ 33CL cL $|G{-p}=3.6 keV {i5} (1973Ab05)                                        
  33CL  L 6983      3  3/2+             10 KEV          2        4855      3 B   
- 33CL CL $WIDTHP=7 KEV (1973Ab05)                                               
+ 33CL cL $|G{-p}=7 keV (1973Ab05)                                               
  33CL  L 6993      3  5/2-             7 KEV           3        4865      3 B   
- 33CL CL $WIDTHP=2.2 KEV (1973Ab05)                                             
+ 33CL cL $|G{-p}=2.2 keV (1973Ab05)                                             
  33CL  L 7094      3  5/2+             18 KEV          2        4969      3 B   
- 33CL CL $WIDTHP=14.9 KEV (1973Ab05)                                            
+ 33CL cL $|G{-p}=14.9 keV (1973Ab05)                                            
  33CL  L 7177      8  3/2-             13 KEV          1        5055      8 B   
- 33CL CL $WIDTHP=2 KEV (1973Ab05)                                               
+ 33CL cL $|G{-p}=2 keV (1973Ab05)                                               
  33CL  L 7210      4  5/2+             2.6 KEV   5     2        5089      4 B   
- 33CL CL $WIDTHP=1.7 keV {I5} (1973Ab05)                                        
+ 33CL cL $|G{-p}=1.7 keV {i5} (1973Ab05)                                        
  33CL  L 7264      6  3/2+             30 KEV          2        5145      6 B   
- 33CL CL $WIDTHP=26 keV (1973Ab05)                                              
+ 33CL cL $|G{-p}=26 keV (1973Ab05)                                              
  33CL  L 7275      4  3/2-             20 KEV          1        5156      4 B   
- 33CL CL $WIDTHP=14.9 keV (1973Ab05)                                            
+ 33CL cL $|G{-p}=14.9 keV (1973Ab05)                                            
  33CL  L 7301      3  9/2+             4 KEV           4        5183      3     
- 33CL CL $WIDTHP=1.5 keV {I2} (1973Ab05)                                        
+ 33CL cL $|G{-p}=1.5 keV {i2} (1973Ab05)                                        
  33CL  L 7323      5  7/2-             3 KEV           3        5205      5 B   
- 33CL CL $WIDTHP=0.2 keV (1973Ab05)                                             
+ 33CL cL $|G{-p}=0.2 keV (1973Ab05)                                             
  33CL  L 7390      2  5/2+             108 EV    7              5275      2     
- 33CL CL $WIDTHP=96 EV {I2} (1992Wi13)                                          
+ 33CL cL $|G{-p}=96 eV {i2} (1992Wi13)                                          
  33CL cL E$weighted average from 1980Wa28 and 1992Wi13                          
  33CL cL J$from R-Matrix analysis (1980Wa28 and 1992Wi13)                       
- 33CL cL T$from 1992Wi13. Other: 50 EV (1980Wa28)                               
+ 33CL cL T$from 1992Wi13. Other: 50 eV (1980Wa28)                               
  33CL  L 7399      3  5/2+             11 KEV          2        5284      3 B   
- 33CL CL $WIDTHP=10.4 keV (1973Ab05)                                            
+ 33CL cL $|G{-p}=10.4 keV (1973Ab05)                                            
  33CL  L 7449      4  3/2-             35 KEV          1        5335      4     
- 33CL CL $WIDTHP=19 keV {I4} (1973Ab05)                                         
+ 33CL cL $|G{-p}=19 keV {i4} (1973Ab05)                                         
  33CL  L 7471      3  7/2+             1.5 KEV         4        5358      3 B   
- 33CL CL $WIDTHP=1.3 keV (1973Ab05)                                             
+ 33CL cL $|G{-p}=1.3 keV (1973Ab05)                                             
  33CL  L 7482      4  1/2+             13 KEV          0        5369      4 B   
- 33CL CL $WIDTHP=12.6 keV (1973Ab05)                                            
+ 33CL cL $|G{-p}=12.6 keV (1973Ab05)                                            
 
  33CL    32S(D,N)                      1972EL03                  11NDS    201105
  33CL  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
@@ -9513,7 +9517,7 @@
  33CL c  1977Az01: measured half-life of {+33}Cl g.s. produced from             
  33CL2c  {+32}S(d,n)                                                            
  33CL c  Other: 1960Ma32                                                        
- 33CL cL S$LABEL=C{+2}S                                                         
+ 33CL CL S$LABEL=C{+2}S                                                         
  33CL cL $ J|p=0+ for {+32}S target                                             
  33CL cL $ Spectroscopic factor C{+2}S:NgC{+2}S=|s(|q){-exp}/|s(|q){-DWBA},     
  33CL2cL where N is the normalization factor and g=(2J{-f}+1)/(2J{-i}+1) for    
@@ -9522,7 +9526,7 @@
  33CL2cL DWBA predictions.                                                      
  33CL  L 0                             2.507 S   8     2        0.59            
  33CL cL T$from the activity measurement of {+33}Cl produced in                 
- 33CL2cL {+32}S(d,n) (1977AZ01)                                                 
+ 33CL2cL {+32}S(d,n) (1977Az01)                                                 
  33CL cL S$ from 1988Eg03 for L-1/2 transfer. Other: 0.87 (1972El03)            
  33CL  L 812       4                                   0        0.17            
  33CL cL E,L$from 1972El03                                                      
@@ -9584,11 +9588,12 @@
  33AR  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33AR2 H CUT=31-Mar-2011$                                                       
  33AR  Q -1.643E4  SY15255.3 183338.6  7 -8.65E3 5     2012WA38                 
- 33AR CQ Note: Current evaluation has used the following Q record               
+ 33AR cQ $Note: Current evaluation has used the following Q record              
  33AR  Q  -16150   SY15255.3 18 3343   7 -8650   50    2009AUZZ,2003AU03        
- 33AR CQ $ |D(Q-)=200 (SYST,2003AU03,2009AUZZ). Q(ECP)=9342.3 4 (2009AUZZ,      
- 33AR2CQ 2003AU03). S(2N)=36820 210 (SYST), S(2P)=4917.7 16 (2009AUZZ,2003AU03) 
- 33AR CQ $ Q(B-N)=-37870 {I500} (SYST,2003AU03,2009AuZZ)                        
+ 33AR cQ $|D(Q(|b{+-}))=200 (syst,2003Au03,2009AuZZ). Q(|ep)=9342.3 {I4}        
+ 33AR2cQ (2009AuZZ, 2003Au03). S(2n)=36820 {I210} (syst), S(2p)=4917.7 {I16}    
+ 33ARxcQ (2009AuZZ,2003Au03)                                                    
+ 33AR cQ $Q(|b{+-}n)=-37870 {i500} (syst,2003Au03,2009AuZZ)                     
  33AR c  Identification and production of {+33}Ar: 1966Po12 and 1964Re08:       
  33AR2c  {+32}S({+3}He,2n) reaction at 31.8 MeV, delayed protons; 1966Ha22 and  
  33AR3c  1965Ha08: {+33}Cl(p,X). Later studies of {+33}Ar decay: 2002Fy01,      
@@ -9610,20 +9615,20 @@
  33AR2d  astrophysical reaction rates), 2001Il02 (review), 1995He18 (theory),   
  33AR c  Structure calculations: 2006Te01, 2004Ge02, 1983Ka32, 1978Gu10         
  33AR cL E$From least-squares fit to E|g data                                   
- 33AR CL J$ As proposed by 2004Cl02 based on their identification as analog     
- 33AR2CL states of {+33}P, the parentheses are by the evaluators.               
+ 33AR cL J$As proposed by 2004Cl02 based on their identification as analog      
+ 33AR2cL states of {+33}p, the parentheses are by the evaluators.               
  33AR  XA1H(34AR,33ARG),                                                        
  33AR  XB36AR(3HE,6HE)                                                          
  33AR PN                                                                     6  
  33AR  L 0            1/2+             173.0 MS  20                             
- 33AR2 L %EC+%B+=100$ %ECP=38.7 10 (1987BO21)                                   
- 33AR2 L MOMM1=-0.723 6 (1996KL04,2005ST24)                                     
+ 33AR2 L %EC+%B+=100$ %ECP=38.7 10 (1987Bo21)                                   
+ 33AR2 L MOMM1=-0.723 6 (1996Kl04,2005St24)                                     
  33AR cL $ Nuclear rms charge radius=3.343 fm {I8} (2004An14 evaluation)        
  33AR cL MOMM1$ Collinear fast beam laser spectroscopy and |b-NMR (1996Kl04).   
  33ARX L XREF=B                                                                 
- 33AR CL J$ L({+1}H({+34}Ar,d))=0; superallowed character (LOGFT=3.9 2) of      
- 33AR2CL |b transition to 1/2+,                                                 
- 33AR2CL 5544 level in 33CL                                                     
+ 33AR cL J$L({+1}H({+34}Ar,d))=0; superallowed character (log| {Ift}=3.9 {I2})  
+ 33AR2cL of |b transition to 1/2+,                                              
+ 33AR2cL 5544 level in {+33}Cl                                                  
  33AR cL T$ from timing of delayed proton spectra (1971Ha05). Others:           
  33AR2cL 178 ms {I10} (1966Ha22,1965Ha08), 178 ms {I5} (1966Po12),              
  33AR3cL 182 ms {I5} (1964Re08)                                                 
@@ -9682,7 +9687,7 @@
  33ARAc  ground state of {+33}Ar                                                
  33AR c  All data are from 2004Cl02, unless otherwise stated                    
  33AR cL E$From least-squares fit to E|g data                                   
- 33AR CL J$ As proposed by 2004Cl02 based on their identification as analog     
+ 33AR cL J$As proposed by 2004Cl02 based on their identification as analog      
  33AR2cL states of {+33}P                                                       
  33AR cL S$ For one neutron knockout reaction                                   
  33AR CL S$LABEL=C2S                                                            
@@ -9690,7 +9695,7 @@
  33AR  L 0            1/2+                                0     1.10      9     
  33AR cL L$ from |s(|q) in 2010Le03, 2011Le01                                   
  33AR cL S$ from 2011Le01 for CH89 potential parameter. Others: 0.85 {I6}       
- 33AR2cL for JLM+HF parameters (2011Le01), 0.38 7 (2004Ga15) in                 
+ 33AR2cL for JLM+HF parameters (2011Le01), 0.38 {I7} (2004Ga15) in              
  33AR3cL {+9}Be({+34}Ar,{+33}Ar|g). Comparison with large-basis shell-model     
  33AR4cL calculations give reduction factors of 0.84 {I8} for CH89 and 0.65 {I7}
  33AR5cL for JLM+HF potential parameters (2010Le03)                             
@@ -9731,8 +9736,8 @@
  33AR  H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33AR2 H CUT=31-Mar-2011$                                                       
  33AR c  1974Na07: E=70 MeV. Magnetic spectrograph, FWHM=150 keV.               
- 33AR CL J$ As proposed by 1974Na07 based on their identification as analog     
- 33AR2CL states of 33P                                                          
+ 33AR cL J$As proposed by 1974Na07 based on their identification as analog      
+ 33AR2cL states of {+33}P                                                       
  33AR  L 0              1/2+                                                    
  33AR cL $ d|s/d|W=0.13 |mb/sr {I2}                                             
  33AR  L 1340      20   3/2+                                                    
@@ -9742,7 +9747,7 @@
  33K   H TYP=FUL$AUT=JUN CHEN AND BALRAJ SINGH$CIT=NDS 112, 1393 (2011)$        
  33K 2 H CUT=31-Mar-2011$                                                       
  33K   Q             2.21E4  SY-1.95E3 SY-9.2E3  SY    2012WA38                 
- 33K  CQ Note: Current evaluation has used the following Q record               
+ 33K  cQ $Note: Current evaluation has used the following Q record              
  33K   Q             21730   SY-1670   SY-8810   SY    2009AUZZ,2003AU03        
  33K  cQ $ |DS(n)=540, |DS(p)=200, |DQ(|a)=280 (2009AuZZ,2003Au03)              
  33K  cQ $ Q(|ep)=12800 {I200}, S(2p)=750 {I200} (syst,2009AuZZ,2003Au03).      
