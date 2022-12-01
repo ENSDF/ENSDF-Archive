@@ -10,28 +10,27 @@
 243   c  INST$National Nuclear Data Center                                      
 243  #c       Brookhaven National Laboratory                                    
 243  #c       Upton, New York 11973-5000, USA                                   
-243   c  ABST$Available information pertaining to the nuclear structure of      
-243  2c  all nuclei with mass numbers A=243 is presented. Various decay and     
-243  3c  reaction data are evaluated and compared. Adopted data, levels,        
-243  4c  spin, parity and configuration assignments are given. When there are   
+243   c  ABST$Available information pertaining to the nuclear structure of all  
+243  2c  nuclei with mass numbers A=243 is presented. Various decay and         
+243  3c  reaction data are evaluated and compared. Adopted data, levels, spin,  
+243  4c  parity and configuration assignments are given. When there are         
 243  5c  insufficient data, expected values from systematics of nuclear         
 243  6c  properties or/and theoretical calculations are quoted. Unexpected or   
 243  7c  discrepant experimental results are also noted. A summary and          
 243  8c  compilation of the discovery of various isotopes in this mass region   
-243  9C  is given in                                                            
-243  ac  2013Fr02 ({+243}Np, {+243}Pu, {+243}Am, {+243}Cm, {+243}Bk,            
-243  bc  and {+243}Cf), 2011Me01 ({+243}Es), and 2013Th02 ({+243}Fm).           
-243   c  This work supersedes the 2004 evaluation by Y.A. Akovali               
+243  9c  is given in 2013Fr02 ({+243}Np, {+243}Pu, {+243}Am, {+243}Cm,          
+243  bc  {+243}Bk, and {+243}Cf), 2011Me01 ({+243}Es), and 2013Th02 ({+243}Fm). 
+243   c  COMM$This work supersedes the 2004 evaluation by Y.A. Akovali          
 243  2c  (2004Ak21).                                                            
 243   C  CIT$NDS 121, 695 (2014)                                                
 243   c  CUT$30-September 2013.                                                 
-243   c  ACKN$The use of data from the XUNDL database has greatly helped        
-243  2c  to optimize the evaluation time. The evaluators thank J.K Tuli         
-243  3c  and M.J. Martin for useful discussions. The careful and thorough       
-243  3c  review from the referee is also greatly appreciated.                   
-243   c  FUND$ Research sponsored by Office of Nuclear Physics, Office of       
-243  2c  Science, US Department of Energy, under contract DE-AC02-98CH10946     
-243  3c  (E.M.), DE-AC05-00OR22725 (C.N.).                                      
+243   c  ACKN$The use of data from the XUNDL database has greatly helped to     
+243  2c  optimize the evaluation time. The evaluators thank J.K Tuli and M.J.   
+243  3c  Martin for useful discussions. The careful and thorough review from    
+243  3c  the referee is also greatly appreciated.                               
+243   c  FUND$Research sponsored by Office of Nuclear Physics, Office of        
+243  xc  Science, US Department of Energy, under contract DE-AC02-98CH10946     
+243  xc  (E.M.), |DE-AC05-00OR22725 (C.N.).                                     
 
 243      REFERENCES                                              14NDS    201408
 243    R 1950RE55 JOUR PHRVA 80 467                                             
@@ -329,12 +328,12 @@
 243NP  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243NP2 H CUT=30-Sep-2013$                                                       
 243NP  Q 2121      SY 5613   SY 6033   SY 4114    SY   2012WA38                 
-243NP CQ $DQ-=32; DSN=203; DSP=203; DQA=198 (2012WA38)                          
-243NP CQ $S(2N)=10528 SY {I78};  S(2P)=14391 SY {I402} (2012WA38)               
+243NP cQ $|DQ(|b{+-})=32; |DS(n)=203; |DS(p)=203; |DQ(|a)=198 (2012Wa38)        
+243NP cQ $S(2n)=10528 syst {i78}; S(2p)=14391 syst {i402} (2012Wa38)            
 243NP c                                                                         
-243NP CL E$From 244PU(POL T,A) reaction.                                        
-243NP CL J$Proposed spin from analyzing power and L-values in                   
-243NP2CL 244PU(POL T,A) reaction (1979Fl02), except where noted.                
+243NP cL E$From {+244}Pu(pol t,|a) reaction.                                    
+243NP cL J$Proposed spin from analyzing power and L-values in                   
+243NP2cL {+244}Pu(pol t,|a) reaction (1979Fl02), except where noted.            
 243NP  XA244PU(POL T,A)                                                         
 243NP  L 0.0          (5/2)            1.85 M    15                             
 243NPX L XREF=A                                                                 
@@ -392,33 +391,33 @@
 243NP    244PU(POL T,A)                1979FL02                  14NDS    201408
 243NP  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243NP2 H CUT=30-Sep-2013$                                                       
-243NP C  1979FL02: E(pol t)=17 MEV.                                             
-243NP2C  Measurements at THETA=15 DEG, 20 DEG, 30 DEG, 40 DEG, 50 DEG, 60 DEG.  
-243NP3C  Enriched Pu oxide target with 102 UG/CM2. Energy resolution AP 15 keV. 
-243NP4C  Energy calibration using known levels in 205TL                         
+243NP c  1979Fl02: E(pol t)=17 MeV.                                             
+243NP2c  Measurements at |q=15|', 20|', 30|', 40|', 50|', 60|'.                 
+243NP3c  Enriched Pu oxide target with 102 |mg/cm{+2}. Energy resolution|?15    
+243NP4c  keV. Energy calibration using known levels in {+205}Tl                 
 243NP c  Q(t,|a)=12405 {I10} was measured by 1979Fl02.                          
-243NP C  Mass excess=-59923 KEV 10 was deduced by 1981FLZW.                     
-243NP CL E$Level energies are relative to the highest energy ALPHA group in     
-243NP2CL the 244PU(T,A) reaction; this peak was assumed by 1979Fl02 to          
-243NP3CL correspond to the ground state of 243NP.                               
-243NP CL J$Deduced by 1979Fl02 from angular distribution of analyzing power.    
-243NP2CL Strong configurations from Nilsson Model conform with experimental     
-243NP3CL observations                                                           
+243NP c  Mass excess=-59923 keV {I10} was deduced by 1981FlZW.                  
+243NP cL E$Level energies are relative to the highest energy |a group in        
+243NP2cL the {+244}Pu(t,|a) reaction; this peak was assumed by 1979Fl02 to      
+243NP3cL correspond to the ground state of {+243}Np.                            
+243NP cL J$Deduced by 1979Fl02 from angular distribution of analyzing power.    
+243NP2cL Strong configurations from Nilsson Model conform with experimental     
+243NP3cL observations                                                           
 243NP cL S$S=d|s/d|W(exp)/N|s{-(DWBA)}; N=23 was used (1979Fl02).               
-243NP2CL See 1979Fl02 for cross sections measured at THETA=50 DEG               
+243NP2cL See 1979Fl02 for cross sections measured at |q=50|'                    
 243NP  L 0.0                                                                    
-243NP CL $J=L-1/2 (1979Fl02).                                                   
-243NP CL J$possibly 5/2- or 9/2- member of the 5/2[523] band (1979Fl02). Fit    
-243NP2CL for JPI=3/2+ is best, but due to the poor statistics associated with   
-243NP3CL the weak nature of the state, other J=L-1/2 possibilities were         
-243NP4CL considered; the 5/2[523] orbital is favored by systematics             
+243NP cL $J=L-1/2 (1979Fl02).                                                   
+243NP cL J$possibly 5/2- or 9/2- member of the 5/2[523] band (1979Fl02). Fit    
+243NP2cL for J|p=3/2+ is best, but due to the poor statistics associated with   
+243NP3cL the weak nature of the state, other J=L-1/2 possibilities were         
+243NP4cL considered; the 5/2[523] orbital is favored by systematics             
 243NP  L 76           1/2+,3/2-                                  0.34,0.10      
-243NP CL J$possibly 1/2+ bandhead of the 1/2[400] orbital, or 3/2- member of    
-243NP2CL the 1/2[530] band; another candidate for the 1/2+, 1/2[400] state is   
-243NP3CL the 295-KEV level (1979Fl02).                                          
+243NP cL J$possibly 1/2+ bandhead of the 1/2[400] orbital, or 3/2- member of    
+243NP2cL the 1/2[530] band; another candidate for the 1/2+, 1/2[400] state is   
+243NP3cL the 295-keV level (1979Fl02).                                          
 243NP  L 105          3/2-,1/2+                                  0.07,0.22      
 243NP  L 175          7/2-,9/2+                                  0.04,0.04      
-243NP CL J$Could be the 7/2- member of the 1/2[530] band.                       
+243NP cL J$Could be the 7/2- member of the 1/2[530] band.                       
 243NP  L 251          5/2+                                       0.08           
 243NP  L 295          3/2-,1/2+                                  0.11,0.38      
 243NP cL J$See 76-keV level                                                     
@@ -430,14 +429,14 @@
 243NP  L 580          (9/2+)                                     0.009          
 243NP  L 675          (11/2-)                                    0.08           
 243NP  L 710                                                                    
-243NP CL J$L+1/2                                                                
+243NP cL J$L+1/2                                                                
 243NP  L 772                                                                    
-243NP CL J$L-1/2                                                                
+243NP cL J$L-1/2                                                                
 243NP  L 808                                                                    
 243NP  L 853                                                                    
-243NP CL J$L-1/2                                                                
+243NP cL J$L-1/2                                                                
 243NP  L 1044                                                                   
-243NP CL J$L+1/2                                                                
+243NP cL J$L+1/2                                                                
 243NP  L 1128                                                                   
 243NP  L 1173                                                                   
 243NP  L 1268                                                                   
@@ -448,9 +447,9 @@
 243PU  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243PU2 H CUT=30-Sep-2013$                                                       
 243PU  Q 580       3  5034   3  6.95E+320 4757    3    2012WA38                 
-243PU CQ $S(2N)=11344 3;  S(2P)=13019 SY {I298} (2012WA38)                      
+243PU cQ $S(2n)=11344 {I3}; S(2p)=13019 syst {i298} (2012Wa38)                  
 243PU c                                                                         
-243PU C  Theoretical and Systematic studies:                                    
+243PU c  Theoretical and Systematic studies:                                    
 243PU c                                                                         
 243PU c  2012Ni16: T{-1/2} for |a decay for transitions from ground             
 243PU2c  state to favored rotational bands using Multicluster Channel Model     
@@ -475,54 +474,54 @@
 243PU2c  cluster model features of reflection asymmetric states                 
 243PU c  2005Re16: Spontaneous fission half-lives                               
 243PU c  2002Si26: Summary of fission isomers                                   
-243PU C  1971Ko31: Nonrotational-state energies using the                       
-243PU2C  Woods-Saxon potential.                                                 
-243PU C  1997MO25: T1/2 for ground-state alpha decay,                           
-243PU2C  pairing gaps and separation energies for neutrons and protons          
-243PU C  1995MO29: Ground-state deformation.                                    
-243PU C  1983GA20,1995MO29: Ground-state mass                                   
-243PU C  1972WE09,1990BH02: Spontaneously fissioning shape isomer               
-243PU C  1982KU09: Statistical properties of levels were studied. Calculated    
-243PU2C  level spacings in the first and second deformed potential well         
+243PU c  1971Ko31: Nonrotational-state energies using the                       
+243PU2c  Woods-Saxon potential.                                                 
+243PU c  1997Mo25: T{-1/2} for ground-state alpha decay,                        
+243PU2c  pairing gaps and separation energies for neutrons and protons          
+243PU c  1995Mo29: Ground-state deformation.                                    
+243PU c  1983Ga20,1995Mo29: Ground-state mass                                   
+243PU c  1972We09,1990Bh02: Spontaneously fissioning shape isomer               
+243PU c  1982Ku09: Statistical properties of levels were studied. Calculated    
+243PU2c  level spacings in the first and second deformed potential well         
 243PU c                                                                         
 243PU c  Other experimental studies:                                            
 243PU c                                                                         
 243PU c  2006Ma01: Thermal neutron cross section of {+242}Pu(n,|g)              
 243PU c  2005LeZS: Reaction cross section of {+242}Pu(n,|g)                     
-243PU C  1987GR13: 249CF(136XE,x): Production cross-sections                    
-243PU C  1970Ot02: 242PU(N,F) E(N)=500,620,730,990,1230 KEV: fission-fragment   
-243PU2C  angular distribution was measured by ; data were analyzed with         
-243PU3C  single-particle and with statistical model of the intermediate         
-243PU4C  transition nucleus.                                                    
-243PU C  1970Br32: 242PU(D,PF), 242PU(T,DF): Measured fission-fragment angular  
-243PU2C  correlations and deduced and fission probabilities                     
+243PU c  1987Gr13: {+249}Cf({+136}Xe,x): Production cross-sections              
+243PU c  1970Ot02: {+242}Pu(n,F) E(n)=500,620,730,990,1230 keV: fission-fragment
+243PU2c  angular distribution was measured by; data were analyzed with          
+243PU3c  single-particle and with statistical model of the intermediate         
+243PU4c  transition nucleus.                                                    
+243PU c  1970Br32: {+242}Pu(d,pF), {+242}Pu(t,dF): Measured fission-fragment    
+243PU2c  angular correlations and deduced and fission probabilities             
 243PU c                                                                         
-243PU CG E,RI$From 242PU(N,G), 247CM A DECAY, 242PU(D,PG) and                   
-243PU2CG 244PU(208PB,209PB G) data.                                             
-243PU CG M$From 247CM A DECAY. Multipolarities in square brackets are           
-243PU2CG from level scheme.                                                     
-243PU CG RI(M)$Branching of this doubly-placed gamma has not been determined    
-243PU2CG experimentally.                                                        
-243PU CL E$From least square fit of adopted GAMMA energies and                  
-243PU2CL levels observed in (D,P), (D,T) reactions except as noted.             
-243PU CL E$In addition to the 46-ns isomer, 1974Br05 suggests the existence of  
-243PU2CL a longer-lived isomer. From systematics they predict T AP 10 US. A     
-243PU3CL spontaneously fissioning isomer with half-life in the 10-US range was  
-243PU4CL searched for, but not observed, by 1976Br38 through 244PU(N,2N)        
-243PU5CL E(N)=14 MEV reaction.                                                  
-243PU CL J$Assignments derived from (D,P), (D,T) reactions are based on ratios  
-243PU2CL of cross sections measured at 90 DEG and 150 DEG; on ratios of (D,P)   
-243PU3CL to (D,T) cross sections; on comparison of relative cross sections      
-243PU4CL with those expected "signatures" for various band members; and on      
-243PU5CL systematics of NILSSON orbital. JPI assignments from other reactions   
-243PU6CL are indicated in the comments and in the # footnote                    
+243PU cG E,RI$From {+242}Pu(n,|g), {+247}Cm |a decay, {+242}Pu(d,p|g) and       
+243PU2cG {+244}Pu({+208}Pb,{+209}Pb |g) data.                                   
+243PU cG M$From {+247}Cm |a decay. Multipolarities in square brackets are       
+243PU2cG from level scheme.                                                     
+243PU cG RI(M)$Branching of this doubly-placed gamma has not been determined    
+243PU2cG experimentally.                                                        
+243PU cL E$From least square fit of adopted |g energies and                     
+243PU2cL levels observed in (d,p), (d,t) reactions except as noted.             
+243PU cL E$In addition to the 46-ns isomer, 1974Br05 suggests the existence of  
+243PU2cL a longer-lived isomer. From systematics they predict T{-1/2}|?10 |ms. A
+243PU3cL spontaneously fissioning isomer with half-life in the 10-|ms range was 
+243PU4cL searched for, but not observed, by 1976Br38 through {+244}Pu(n,2n)     
+243PU5cL E(n)=14 MeV reaction.                                                  
+243PU cL J$Assignments derived from (d,p), (d,t) reactions are based on ratios  
+243PU2cL of cross sections measured at 90|' and 150|'; on ratios of (d,p)       
+243PU3cL to (d,t) cross sections; on comparison of relative cross sections      
+243PU4cL with those expected "signatures" for various band members; and on      
+243PU5cL systematics of Nilsson orbital. J|p assignments from other reactions   
+243PU6cL are indicated in the comments and in the # footnote                    
 243PU cL J(N)$From band member assignments in {+244}Pu({+208}Pb,{+209}Pb|g)     
 243PU CL BAND(A)$7/2[624] BAND.                                                 
-243PU2CL A=6.2.                                                                 
+243PU2cL A=6.2.                                                                 
 243PU CL BAND(B)$5/2[622] BAND.                                                 
-243PU2CL A=6.6                                                                  
+243PU2cL A=6.6                                                                  
 243PU CL BAND(C)$1/2[631] BAND.                                                 
-243PU2CL A=7.2                                                                  
+243PU2cL A=7.2                                                                  
 243PU CL BAND(D)$9/2[734] BAND.                                                 
 243PU CL BAND(E)$1/2[620] BAND.                                                 
 243PU CL BAND(F)$7/2[613] BAND.                                                 
@@ -539,40 +538,40 @@
 243PU  XF242PU(N,G):PRIMARY G'S                                                 
 243PU  XG242PU(N,G):SECONDARY G'S                                               
 243PU DG CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
-243PU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-243PU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+243PU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+243PU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 243PU  L 0.0          7/2+              4.956 H   3                         A   
 243PUX L XREF=ABCDEFG                                                           
 243PU2 L %B-=100                                                                
-243PU CL T$weighted average of 4.955 H 3 (1968Di09) and 4.958 H 5 (1969Ho10).   
-243PU2CL Other measurements: 1951Su55, 1951Th20, 1953En08, 1977Dr07.            
-243PU CL J$LOGFT AP 6.1 to 5/2-. 402G from 9/2- is E1                           
-243PU CL $Intrinsic MOME2 was estimated by 1985Ge08 as 11.6 5 from relative     
-243PU2CL isotope shift, deduced from their measured isotope shifts for          
-243PU3CL neighboring even Pu isotopes.                                          
+243PU cL T$weighted average of 4.955 h {I3} (1968Di09) and 4.958 h {I5}         
+243PU2cL (1969Ho10). Other measurements: 1951Su55, 1951Th20, 1953En08, 1977Dr07.
+243PU cL J$log| {Ift}|?6.1 to 5/2-. 402|g from 9/2- is E1                       
+243PU cL $Intrinsic Q was estimated by 1985Ge08 as 11.6 {I5} from relative      
+243PU2cL isotope shift, deduced from their measured isotope shifts for          
+243PU3cL neighboring even Pu isotopes.                                          
 243PU  L 58.13     22 9/2+                                                  A   
 243PUX L XREF=ACDG                                                              
-243PU CL J$(D,T) reaction data; energy fit to the band.                         
+243PU cL J$(d,t) reaction data; energy fit to the band.                         
 243PU  G 58.1                                                                  S
-243PU CG E$G transition has not been observed. EG is from level energy          
-243PU2CG difference.                                                            
+243PU cG E$|g transition has not been observed. E|g is from level energy        
+243PU2cG difference.                                                            
 243PU  L 124.8      7 11/2+                                                 A   
 243PUX L XREF=ACD                                                               
-243PU CL J$(D,T) reaction data; energy fit to the band.                         
+243PU cL J$(d,t) reaction data; energy fit to the band.                         
 243PU  G 125         100       [E2]                    5.81                     
 243PUS G  KC=0.1664 24$LC=4.09 6$MC=1.146 16                                    
 243PUS G  NC=0.315 5$OC=0.0743 11$PC=0.01191 17$QC=5.28E-5 8                    
 243PU  L 207.1     11 13/2+                                                 A   
 243PUX L XREF=CD                                                                
-243PU CL J$(D,T) reaction data; 149.0G to the 9/2+ 7/2[624] band; energy fit    
-243PU2CL to the band.                                                           
+243PU cL J$(d,t) reaction data; 149.0|g to the 9/2+ 7/2[624] band; energy fit   
+243PU2cL to the band.                                                           
 243PU  G 149.0       100       [E2]                    2.75                     
 243PUS G  KC=0.197 3$LC=1.85 3$MC=0.518 8                                       
 243PUS G  NC=0.1423 20$OC=0.0336 5$PC=0.00542 8$QC=2.98E-5 5                    
 243PU  L 287.46    19 5/2+                                                  B   
 243PUX L XREF=ABDEG                                                             
-243PU CL J$287.4G to 7/2+ state is M1; 96.2G from (1/2+) state;                 
-243PU2CL energy fit to the band                                                 
+243PU cL J$287.4|g to 7/2+ state is M1; 96.2|g from (1/2+) state;               
+243PU2cL energy fit to the band                                                 
 243PU  G 229.3     2  1.8    4 [E2]                    0.518                    
 243PUS G  KC=0.1223 18$LC=0.288 5$MC=0.0797 12                                  
 243PUS G  NC=0.0219 4$OC=0.00519 8$PC=0.000856 13$QC=8.66E-6 13                 
@@ -585,9 +584,9 @@
 243PU  G 174         100                                                        
 243PU  L 333.21    24 7/2+                                                  B   
 243PUX L XREF=ADG                                                               
-243PU CL J$feeds 7/2+, 9/2+ levels, fed from 3/2+ state; ALPHA hindrance        
-243PU2CL factor in 247CM decay. (D,T) reaction data is in agreement with the    
-243PU3CL assignment.                                                            
+243PU cL J$feeds 7/2+, 9/2+ levels, fed from 3/2+ state; |a hindrance           
+243PU2cL factor in {+247}Cm decay. (d,t) reaction data is in agreement with the 
+243PU3cL assignment.                                                            
 243PU  G 275.1     2  100    19[M1]                    1.517                    
 243PUS G  KC=1.200 17$LC=0.239 4$MC=0.0580 9                                    
 243PUS G  NC=0.01577 23$OC=0.00392 6$PC=0.000746 11$QC=4.87E-5 7                
@@ -596,8 +595,8 @@
 243PUS G  NC=0.00927 16$OC=0.00231 4$PC=0.000439 8$QC=2.86E-5 5                 
 243PU  L 383.64    25 (1/2+)            0.33 US   3                         C   
 243PUX L XREF=DEFG                                                              
-243PU CL J$fed by primary G in (N,G); (D,P) and (D,T) reaction data.            
-243PU CL T$from d,G(T) in 242PU(D,PG) reaction (1975Ya03).                      
+243PU cL J$fed by primary |g in (n,|g); (d,p) and (d,t) reaction data.          
+243PU cL T$from d,|g(t) in {+242}Pu(d,p|g) reaction (1975Ya03).                 
 243PU  G 96.2      2 100       [E2]                    18.9   4                 
 243PUS G  LC=13.72 24$MC=3.84 7                                                 
 243PUS G  NC=1.056 18$OC=0.249 5$PC=0.0396 7$QC=0.0001353 22                    
@@ -606,10 +605,10 @@
 243PUX L XREF=D                                                                 
 243PU  L 392.1      3 (3/2+)                                                C   
 243PUX L XREF=FG                                                                
-243PU CL J$fed by primary G in (N,G); (D,P) and (D,T) reaction data.            
+243PU cL J$fed by primary |g in (n,|g); (d,p) and (d,t) reaction data.          
 243PU  L 402.6     3  9/2-                                                  D   
 243PUX L XREF=AG                                                                
-243PU CL J$fed by favored ALPHA (HF=1.7) from 9/2- 247CM.                       
+243PU cL J$fed by favored |a (HF=1.7) from 9/2- {+247}Cm.                       
 243PU  G 278.0     8  4.7    10[E1]                    0.0488 8                 
 243PUS G  KC=0.0385 6$LC=0.00777 12$MC=0.00188 3                                
 243PUS G  NC=0.000509 8$OC=0.0001242 20$PC=2.23E-5 4$QC=1.143E-6 18             
@@ -632,7 +631,7 @@
 243PU  L 455       5  11/2-                                                 D   
 243PUX L XREF=A                                                                 
 243PU cL E$From E|a and Q|a in {+247}Cm |a decay                                
-243PU CL J$energy fit to the band.                                              
+243PU cL J$energy fit to the band.                                              
 243PU  L 466.7     15 (11/2+)                                               B   
 243PUX L XREF=D                                                                 
 243PU  L 518.9     16 19/2+                                                 A   
@@ -647,8 +646,8 @@
 243PUX L XREF=D                                                                 
 243PU  L 625.7      3 (1/2+)                                                E   
 243PUX L XREF=DG                                                                
-243PU CL J$intensity ratio of gammas to 1/2+[631] band. This level was          
-243PU2CL obscured in (D,P) and (D,T) reactions by the 9/2+, 7/2[613] state.     
+243PU cL J$intensity ratio of gammas to 1/2+[631] band. This level was          
+243PU2cL obscured in (d,p) and (d,t) reactions by the 9/2+, 7/2[613] state.     
 243PU  G 233.9     6  5.0    16                                                 
 243PU  G 242.0     2  100    19                                                 
 243PU  L 626       2  (9/2+)                                                F   
@@ -660,24 +659,24 @@
 243PUL G FL=404.0                                                               
 243PU  L 653.8     4  (3/2+)                                                E   
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); GAMMA to 3/2+ level; (D,P) and (D,T)      
-243PU2CL reaction data.                                                         
+243PU cL J$fed by primary |g in (n,|g); |g to 3/2+ level; (d,p) and (d,t)       
+243PU2cL reaction data.                                                         
 243PU  G 261.7     3 100                                                        
 243PU  L 677.2     5  (5/2+)                                                E   
 243PUX L XREF=DFG                                                               
-243PU CL J$(D,P) and (D,T) reaction data; fed by primary G in (N,G); probably   
-243PU2CL decays to 7/2+ and (3/2+) states.                                      
+243PU cL J$(d,p) and (d,t) reaction data; fed by primary |g in (n,|g); probably 
+243PU2cL decays to 7/2+ and (3/2+) states.                                      
 243PU  G 284.4     3  100    40                                                ?
 243PU  G 343.9     2  130    LT                                                ?
 243PUF G FLAG=M                                                                 
 243PU  L 704.0      3 (3/2-)                                                G   
 243PUX L XREF=DFG                                                               
-243PU CL J$strong primary (N,G) feeding and GAMMA decay to the 5/2+,5/2[522]    
-243PU2CL state suggest JPI=1/2+,3/2+-. Nonobservation of GAMMA transition to    
-243PU3CL any other state and weak population in (D,P) and (D,T) reactions       
-243PU4CL imply that it might be a collective state built on the 5/2[622]        
-243PU5CL state. 1976Ca25 propose that it is perhaps an octupole-vibrational     
-243PU6CL state.                                                                 
+243PU cL J$strong primary (n,|g) feeding and |g decay to the 5/2+,5/2[522]      
+243PU2cL state suggest J|p=1/2+,3/2|+. Nonobservation of |g transition to       
+243PU3cL any other state and weak population in (d,p) and (d,t) reactions       
+243PU4cL imply that it might be a collective state built on the 5/2[622]        
+243PU5cL state. 1976Ca25 propose that it is perhaps an octupole-vibrational     
+243PU6cL state.                                                                 
 243PU  G 416.5     2 100                                                        
 243PU  L 734.1     20                                                           
 243PUX L XREF=D                                                                 
@@ -689,23 +688,23 @@
 243PU  G 264.9       100                                                        
 243PU  L 790.7      3 (3/2-)                                                H   
 243PUX L XREF=DFG                                                               
-243PU CL J$(D,P) and (D,T) reaction data. (N,G) data is consistent with the     
-243PU2CL assignment.                                                            
+243PU cL J$(d,p) and (d,t) reaction data. (n,|g) data is consistent with the    
+243PU2cL assignment.                                                            
 243PU  G 343.9     2  139    LT                                                 
 243PUF G FLAG=M                                                                 
 243PU  G 407.1     3  100    12                                                 
 243PU  L 809.5     3  1/2+,3/2                                                  
 243PUX L XREF=FG                                                                
-243PU CL J$fed by strong primary G in (N,G).                                    
+243PU cL J$fed by strong primary |g in (n,|g).                                  
 243PU  G 426.0     6  29     LE                                                 
 243PUF G FLAG=M                                                                 
 243PU  G 522.1     3  100    LE                                                 
 243PUF G FLAG=M                                                                 
 243PU  L 813.76    17 3/2+                                                  I   
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); feeds 7/2+, 5/2+ states. Level is         
-243PU2CL tentatively assigned to 3/2+,3/2[622] state from data in (D,P) and     
-243PU3CL (D,T) reactions.                                                       
+243PU cL J$fed by primary |g in (n,|g); feeds 7/2+, 5/2+ states. Level is       
+243PU2cL tentatively assigned to 3/2+,3/2[622] state from data in (d,p) and     
+243PU3cL (d,t) reactions.                                                       
 243PU  G 159.2     13 27     11                                                 
 243PU  G 480.6     3  31     4                                                  
 243PU  G 526.2     3  100    11                                                 
@@ -714,16 +713,16 @@
 243PUX L XREF=D                                                                 
 243PU  L 845.5      4 (5/2+)                                                I   
 243PUX L XREF=DG                                                                
-243PU CL J$(D,P) and (D,T) reaction data. GAMMA decays are consistent with the  
-243PU2CL assignment.                                                            
+243PU cL J$(d,p) and (d,t) reaction data. |g decays are consistent with the     
+243PU2cL assignment.                                                            
 243PU  G 558.0     3  100    11                                                 
 243PU  G 787.5     8  34     17                                                 
 243PU  G 844.3     8  26     LE                                                ?
 243PUF G FLAG=M                                                                 
-243PU CG $Large MR should be expected, since M1 transition is K forbidden.      
+243PU cG $Large |d should be expected, since M1 transition is K forbidden.      
 243PU  L 873.7     10 (1/2-)                                                H   
 243PUX L XREF=DG                                                                
-243PU CL J$(D,P) reaction data.                                                 
+243PU cL J$(d,p) reaction data.                                                 
 243PU  G 219.9     3 100                                                       ?
 243PU  L 884       3                                                            
 243PUX L XREF=D                                                                 
@@ -731,8 +730,8 @@
 243PUX L XREF=D                                                                 
 243PU  L 905.7      4 (1/2-)                                                K   
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); decays to (1/2+), (3/2+) levels; (D,T)    
-243PU2CL reaction data.                                                         
+243PU cL J$fed by primary |g in (n,|g); decays to (1/2+), (3/2+) levels; (d,t)  
+243PU2cL reaction data.                                                         
 243PU  G 513.6     3  100    12                                                 
 243PU  G 522.1     3  34     LE                                                 
 243PUF G FLAG=M                                                                 
@@ -744,18 +743,18 @@
 243PU  G 286.2       100                                                        
 243PU  L 948.1      3 (3/2-)                                                K   
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); decays to (1/2+), (3/2+), (5/2+) levels;  
-243PU2CL (D,T) reaction data.                                                   
+243PU cL J$fed by primary |g in (n,|g); decays to (1/2+), (3/2+), (5/2+) levels;
+243PU2cL (d,t) reaction data.                                                   
 243PU  G 501.2     3  59     7                                                  
 243PU  G 555.7     5  51     17                                                 
 243PU  G 564.7     4  100    11                                                 
 243PU  L 954       2  (9/2+)                                                I   
 243PUX L XREF=D                                                                 
-243PU CL J$(D,P) reaction data.                                                 
+243PU cL J$(d,p) reaction data.                                                 
 243PU  L 981.0     4  (5/2+)                                                L   
 243PUX L XREF=DG                                                                
-243PU CL J$(D,P) and (D,T) reaction data; GAMMA decays are consistent with the  
-243PU2CL assignment.                                                            
+243PU cL J$(d,p) and (d,t) reaction data; |g decays are consistent with the     
+243PU2cL assignment.                                                            
 243PU  G 533.9     4  80     16                                                 
 243PU  G 589.1     3  100    12                                                 
 243PU  G 648.8     8  43     LE                                                ?
@@ -763,8 +762,8 @@
 243PU  G 693.5     7  32     12                                                 
 243PU  L 1044      2  (11/2+)                                                   
 243PUX L XREF=D                                                                 
-243PU CL J$11/2+, 9/2[615] assignment was tentatively suggested from (d,p),     
-243PU2CL (d,t) data.                                                            
+243PU cL J$11/2+, 9/2[615] assignment was tentatively suggested from (d,p),     
+243PU2cL (d,t) data.                                                            
 243PU  L 1080      2  (9/2+)                                                L   
 243PUX L XREF=D                                                                 
 243PU  L 1091.3    21 27/2+                                                 A   
@@ -775,8 +774,8 @@
 243PUX L XREF=D                                                                 
 243PU  L 1130.2     3 (1/2+,3/2)                                                
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); GAMMA decays to (1/2+), (3/2+-), (5/2+)   
-243PU2CL levels.                                                                
+243PU cL J$fed by primary |g in (n,|g); |g decays to (1/2+), (3/2|+), (5/2+)    
+243PU2cL levels.                                                                
 243PU  G 426.0     6  38     LE                                                 
 243PUF G FLAG=M                                                                 
 243PU  G 683.4     4  53     LE                                                 
@@ -787,7 +786,7 @@
 243PUX L XREF=D                                                                 
 243PU  L 1176.5    3  3/2+,5/2+                                                 
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by primary G in (N,G); gammas to 7/2+ and 5/2+ states.           
+243PU cL J$fed by primary |g in (n,|g); gammas to 7/2+ and 5/2+ states.         
 243PU  G 385.7     3  13.5   23                                                 
 243PU  G 551.7     5  6.7    18                                                ?
 243PUL G FL=625.7                                                               
@@ -800,7 +799,7 @@
 243PUX L XREF=D                                                                 
 243PU  L 1213      2  (5/2-)                                                    
 243PUX L XREF=DG                                                                
-243PU CL J$5/2-,5/2[503] assignment is tentatively proposed by 1976Ca25.        
+243PU cL J$5/2-,5/2[503] assignment is tentatively proposed by 1976Ca25.        
 243PU  G 879.8     10 75     35                                                ?
 243PU  G 925.3     10 100    50                                                ?
 243PU  L 1233      3                                                            
@@ -819,7 +818,7 @@
 243PUX L XREF=D                                                                 
 243PU  L 1301.7     5 1/2,3/2                                                   
 243PUX L XREF=FG                                                                
-243PU CL J$fed by strong primary G in (N,G); GAMMA decays to (1/2+) level.      
+243PU cL J$fed by strong primary |g in (n,|g); |g decays to (1/2+) level.       
 243PU  G 648.8     8  37     LE                                                ?
 243PUF G FLAG=M                                                                 
 243PU  G 676.0     3  100    10                                                 
@@ -833,13 +832,13 @@
 243PUX L XREF=D                                                                 
 243PU  L 1367.9     6 1/2,3/2                                                   
 243PUX L XREF=FG                                                                
-243PU CL J$fed by primary G in(N,G); GAMMA decays to (3/2+), (3/2-) levels.     
+243PU cL J$fed by primary |g in(n,|g); |g decays to (3/2+), (3/2-) levels.      
 243PU  G 663.9     6  100    16                                                 
 243PU  G 714.7     11 31     16                                                ?
 243PU  G 976.0     12 84     42                                                 
 243PU  L 1387.4    4  3/2+                                                      
 243PUX L XREF=DFG                                                               
-243PU CL J$fed by strong primary G in (N,G); GAMMA decays to 7/2+ level.        
+243PU cL J$fed by strong primary |g in (n,|g); |g decays to 7/2+ level.         
 243PU  G 439.4     3  93     14                                                 
 243PU  G 683.4     4  107    LE                                                 
 243PUF G FLAG=M                                                                 
@@ -848,14 +847,14 @@
 243PUX L XREF=D                                                                 
 243PU  L 1420.5    6  (3/2+)                                                    
 243PUX L XREF=D(1419)FG                                                         
-243PU CL J$fed by strong primary G in (N,G); probable GAMMA decay to 7/2+ level.
+243PU cL J$fed by strong primary |g in (n,|g); probable |g decay to 7/2+ level. 
 243PU  G 716.9     5  61     13                                                ?
 243PU  G 1028.4    10 39     AP                                                ?
 243PU  G 1087.1    8  100    52                                                ?
 243PU  L 1434.7     4 1/2+,3/2                                                  
 243PUX L XREF=FG                                                                
-243PU CL J$fed by strong primary G in (N,G); gammas to 5/2+, 3/2+ and 3/2-      
-243PU2CL levels. JPI=3/2- is suggested by 1976Ca25.                             
+243PU cL J$fed by strong primary |g in (n,|g); gammas to 5/2+, 3/2+ and 3/2-    
+243PU2cL levels. J|p=3/2- is suggested by 1976Ca25.                             
 243PU  G 625.2     2  100    11                                                ?
 243PU  G 644.2     4  38     9                                                  
 243PU  G 757.5     4  44     8                                                  
@@ -871,10 +870,10 @@
 243PUX L XREF=D                                                                 
 243PU  L 1491.2    8  1/2-,3/2-                                                 
 243PUX L XREF=DF                                                                
-243PU CL J$fed by strong primary G in (N,G).                                    
+243PU cL J$fed by strong primary |g in (n,|g).                                  
 243PU  L 1516.6    8  (3/2-)                                                    
 243PUX L XREF=FG                                                                
-243PU CL J$fed by strong primary G in (N,G); possibly feeds (5/2+) level.       
+243PU cL J$fed by strong primary |g in (n,|g); possibly feeds (5/2+) level.     
 243PU  G 838.7     5 100                                                       ?
 243PU  L 1627.6    25 33/2+                                                 A   
 243PUX L XREF=C                                                                 
@@ -884,18 +883,18 @@
 243PU  L 1.7E+3    3                    46 NS     13                            
 243PU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 243PU2 L %SF=100                                                                
-243PU CL $No other decay observed. Delayed gammas from this isomer were         
-243PU2CL searched for by 1974Br05 following 242PU(N,FG) reaction. No gammas     
-243PU3CL were found from the isomer.                                            
-243PU CL $Assignment: 242PU(D,P) (1969La14,1970Vi05).                           
-243PU CL E$recommended by 1980Bj02.                                             
-243PU CL $1972We09 deduced E(level)=1.8 MEV from 242PU(N,F) cross sections      
-243PU2CL measured by 1971Au06; E(level)=3.2 +0.6-0.2 MEV and E(level)=3.6 MEV   
-243PU3CL were deduced by 1969Ja01 and by 1971Be12, respectively, from average   
-243PU4CL level spacings observed in their 242PU(N,F) data. Theoretical          
-243PU5CL calculations: E(level)=2.08 MEV (1972We09), 2.45 MEV (1990Bh02)        
-243PU CL T$from unweighted average of measured values of: 33 NS (1970Po01:      
-243PU2CL reevaluated measurement of 1969La14) and 58 NS 11 (1970Vi05).          
+243PU cL $No other decay observed. Delayed gammas from this isomer were         
+243PU2cL searched for by 1974Br05 following {+242}Pu(n,F|g) reaction. No gammas 
+243PU3cL were found from the isomer.                                            
+243PU cL $Assignment: {+242}Pu(d,p) (1969La14,1970Vi05).                        
+243PU cL E$recommended by 1980Bj02.                                             
+243PU cL $1972We09 deduced E(level)=1.8 MeV from {+242}Pu(n,F) cross sections   
+243PU2cL measured by 1971Au06; E(level)=3.2 +0.6-0.2 MeV and E(level)=3.6 MeV   
+243PU3cL were deduced by 1969Ja01 and by 1971Be12, respectively, from average   
+243PU4cL level spacings observed in their {+242}Pu(n,F) data. Theoretical       
+243PU5cL calculations: E(level)=2.08 MeV (1972We09), 2.45 MeV (1990Bh02)        
+243PU cL T$from unweighted average of measured values of: 33 ns (1970Po01:      
+243PU2cL reevaluated measurement of 1969La14) and 58 ns {I11} (1970Vi05).       
 243PU DL $1980Bj02=S.Bjornholm and J.E.Lynn, Rev.Mod.Phys. 52, 725 (80)         
 243PU  L 1824       3 35/2+                                                 A   
 243PUX L XREF=C                                                                 
@@ -980,16 +979,17 @@
 243PU    243NP B- DECAY                1987MO29                  14NDS    201408
 243PU  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243PU2 H CUT=30-Sep-2013$                                                       
-243PU C  The 243NP B- decay scheme has not been studied in detail. Only one     
-243PU2C  GAMMA was observed by 1987Mo29.                                        
+243PU c  The {+243}Np |b{+-} decay scheme has not been studied in detail. Only  
+243PU2c  one |g was observed by 1987Mo29.                                       
 243PU c  1987Mo29: {+243}Np produced by 835 MeV {+136}Xe beam on |?800          
 243PU2c  |mg/cm{+2} {+244}Pu at UNILAC accelerator at GSI followed by chemical  
 243PU3c  separation. Half-life determined from observed gamma.                  
 243PU4c  The intensities of the |b branches                                     
-243PU3C  to the 243PU GS and to the 288-KEV level were estimated by 1987Mo29    
-243PU4C  by assuming their LOGFT values to be the same as those for analogous   
-243PU5C  BETA transitions from 241NP decay. From this assumption, the absolute  
-243PU6C  photon intensity was deduced as RI(287.7G) AP 0.15%, if it is M1.      
+243PU3c  to the {+243}Pu g.s. and to the 288-keV level were estimated by        
+243PU4c  1987Mo29 by assuming their log| {Ift} values to be the same as those   
+243PU5c  for analogous |b transitions from {+241}Np decay. From this            
+243PU6c  assumption, the absolute photon intensity was deduced as               
+243PUxc  I|g(287.7|g)|?0.15%, if it is M1.                                      
 243PU cL J$From Adopted Levels                                                  
 243NP  P 0.0          (5/2)            1.85 M    15             2121      SY    
 243PU  N                        1.0                                             
@@ -998,7 +998,7 @@
 243PU  L 287.7     1  5/2+                                                      
 243PU  B                                                                       ?
 243PU  G 287.7     1 0.15    1                                                  
-243PU CG E$measured by 1987Mo29.                                                
+243PU cG E$measured by 1987Mo29.                                                
 243PU cG RI$deduced by 1987Mo29 by assuming |b branch to 287 level to have      
 243PU2cG log {Ift} analogous to transition in {+241}Np                          
 
@@ -1015,8 +1015,8 @@
 243PU2cA 2 keV, as recommended by 1991Ry01, because of a change in calibration  
 243PU3cA energy.                                                                
 243PU cA IA$From 1971Fi01.                                                      
-243PU CA HF$R0(243PU)=1.4959 9, average of r{-0}({+242}Pu)=1.4954 {I10} and     
-243PU2CA r{-0}({+244}Pu)=1.4963 {I8}, is used in calculations.                  
+243PU cA HF$r{-0}({+243}Pu)=1.4959 {I9}, average of r{-0}({+242}Pu)=1.4954      
+243PU2cA {i10} and r{-0}({+244}Pu)=1.4963 {i8}, is used in calculations.        
 243PU cG E$From 1971Fi01, unless noted otherwise.                               
 243PU cG RI$From 1971Fi01. I|g's per 100 |a decays.                             
 243PU cG $Relative intensities of 402.4, 346.0, 278.0 |g's do not agree with    
@@ -1034,8 +1034,8 @@
 243PU7tG             120.5 {I4}      |? 0.3       K|b{-2}'| x ray               
 243PU8tG                                                                        
 243PU DG CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
-243PU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-243PU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+243PU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+243PU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 243PU cL E$From Adopted Levels, except as noted                                 
 243PU cL J$From Adopted Levels                                                  
 247CM  P 0.0          9/2-              1.56E+7 Y 5              5354     3     
@@ -1097,17 +1097,18 @@
 243PU2c  Brookhaven high flux beam reactor. Singles and coincidence gammas were 
 243PU3c  detected with Ge(Li) detectors (15-40 cm{+3} volume). Typical          
 243PU4c  FWHM= 2.2 keV at 1.33 MeV |g. Pileup reduced with a 1.5 mm Pb absorber 
-243PU CG E         Measurements of 1976Ca25                                     
-243PU CG RI        From 1976Ca25, given as per 1000 neutron captures.           
-243PU2CG Relative intensities were normalized by the evaluator                  
-243PU2CG such that RI(381G) from 243PU B- decay= 0.58 6 per 100 243PU decays.   
-243PU CG RI(I)     Intensity may contain a small amount of contaminant          
-243PUxCG (1976Ca25).                                                            
-243PU CG RI(J)     Up to 25% of the intensity may be due to contaminant         
-243PUxCG (1976Ca25)                                                             
-243PU CG E(Q)      Questionable GAMMA for which contaminant origin cannot be    
-243PU2CG completely ruled out (1976Ca25).                                       
-243PU CG RI(B,P,K) Broad peak; RI is for total peak.                            
+243PU cG E         Measurements of 1976Ca25                                     
+243PU cG RI        From 1976Ca25, given as per 1000 neutron captures.           
+243PU2cG Relative intensities were normalized by the evaluator                  
+243PU2cG such that I|g(381|g) from {+243}Pu |b{+-} decay=0.58 {I6} per 100      
+243PUxcG {+243}Pu decays.                                                       
+243PU cG RI(I)     Intensity may contain a small amount of contaminant          
+243PUxcG (1976Ca25).                                                            
+243PU cG RI(J)     Up to 25% of the intensity may be due to contaminant         
+243PUxcG (1976Ca25)                                                             
+243PU cG E(Q)      Questionable |g for which contaminant origin cannot be       
+243PU2cG completely ruled out (1976Ca25).                                       
+243PU cG RI(B,P,K) Broad peak; I|g is for total peak.                           
 243PU cL E$From least squares fit to E|g data.                                  
 243PU cL J$From Adopted Levels                                                  
 243PU  N 0.083     9                                                            
@@ -1145,7 +1146,7 @@
 243PU  G 871.4     5 2.7     11                                             Q  ?
 243PU  G 874.1     4 4.5     5                                                  
 243PU  G 887.3     6 9.0     22                                                 
-243PU CG           Partially resolved from 889.1G.                              
+243PU cG           Partially resolved from 889.1|g.                             
 243PU  G 894.6     102.4     8                                              P   
 243PU  G 902.8     4 8.4     9                                                  
 243PU  G 913.3     3 6.2     6                                                  
@@ -1170,7 +1171,7 @@
 243PU  L 58.13     229/2+                                                       
 243PU  G 58.1                                                                  S
 243PU cG E$|g was not observed in (n,|g); E|g is from adopted level             
-243PU2CG energies.                                                              
+243PU2cG energies.                                                              
 243PU  L 124.8      7 11/2+                                                     
 243PU  G 125                                                                   S
 243PU cG E$|g was not observed in (n,|g); E|g is from ({+208}Pb,{+209}Pb |g).   
@@ -1182,16 +1183,17 @@
 243PU  G 333.0     10 7      3                                              J   
 243PU  L 383.64    25(1/2+)                                                     
 243PU  G 96.2      2                                                           S
-243PU CG E         from (D,PG). This gamma was not seen in (N,G).               
+243PU cG E         from (d,p|g). This gamma was not seen in (n,|g).             
 243PU  L 392.1      3(3/2+)                                                     
 243PU  L 402.6     3  9/2-                                                      
 243PU  G 278.0     8  0.76   19                                                S
-243PU CG E         from 247CM A DECAY; this GAMMA was not seen in (N,G).        
-243PU CG RI        from I(278G)/I(402G)=3.4 7/72 6, as measured in 247CM A DECAY
+243PU cG E         from {+247}Cm |a decay; this |g was not seen in (n,|g).      
+243PU cG RI        from I(278|g)/I(402|g)=3.4 {I7}/72 {I6}, as measured in      
+243PUxcG {+247}Cm |a decay                                                      
 243PU  G 344.5     5  0.3    AP                                                 
-243PU CG E         GAMMA was obscured by 343.9G; energy is from level scheme.   
-243PU CG RI        from I(402G)/I(345G)=72 6/ AP 1.3, as measured in 247CM      
-243PU2CG A DECAY.                                                               
+243PU cG E         |g was obscured by 343.9|g; energy is from level scheme.     
+243PU cG RI        from I(402|g)/I(345|g)=72 {I6}/|?1.3, as measured in {+247}Cm
+243PU2cG |a decay.                                                              
 243PU  G 402.6     3 16.1    18                                                 
 243PU  L 446.8      3(5/2+)                                                     
 243PU  L 625.7      3(1/2+)                                                     
@@ -1245,12 +1247,12 @@
 243PU  G 730.1     7 1.2     4                                                  
 243PU  G 844.3     8 2.2     4                                              *  ?
 243PU  G 889.1     6 22.3    30                                                 
-243PU CG           Partially resolved from the 887.3-KEV GAMMA.                 
+243PU cG           Partially resolved from the 887.3-keV |g.                    
 243PU  G 1176.5    5 11.6    24                                                 
 243PU  L 1213      2 (5/2-)                                                     
 243PU  G 879.8     101.5     7                                              Q  ?
 243PU  G 925.3     102.0     10                                                ?
-243PU CG           Partially resolved from the 930.9-KEV GAMMA.                 
+243PU cG           Partially resolved from the 930.9-keV |g.                    
 243PU  L 1301.7     5 1/2,3/2                                                   
 243PU  G 648.8     8 1.9     5                                              *  ?
 243PUF G FLAG=P                                                                 
@@ -1264,11 +1266,11 @@
 243PU  G 439.4     3 2.7     4                                                  
 243PU  G 683.4     4 3.1     4                                              *   
 243PU  G 1053.8    102.9     11                                                 
-243PU CG           Partially resolved from the 1055.9-KEV GAMMA.                
+243PU cG           Partially resolved from the 1055.9-keV |g.                   
 243PU  L 1420.5    6 (3/2+)                                                     
 243PU  G 716.9     5 1.9     4                                                 ?
 243PU  G 1028.4    101.2     18                                             Q  ?
-243PU CG           Partially resolved from the 1030.9-KEV GAMMA.                
+243PU cG           Partially resolved from the 1030.9-keV |g.                   
 243PU  G 1087.1    8 3.1     16                                             Q  ?
 243PU  L 1434.6     4 1/2+,3/2                                                  
 243PU  G 625.2     2 5.5     6                                              Q  ?
@@ -1278,25 +1280,26 @@
 243PU  G 1042.1    5 4.0     6                                                  
 243PU  L 1516.6    10  (3/2-)                                                   
 243PU  G 838.7     5 2.1     10                                                ?
-243PU CG           Partially resolved from the 841.3-KEV GAMMA.                 
+243PU cG           Partially resolved from the 841.3-keV |g.                    
 
 243PU    242PU(N,G):PRIMARY G'S        1976CA25                  14NDS    201408
 243PU  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243PU2 H CUT=30-Sep-2013$                                                       
-243PU C  E(N)=2.66 EV                                                           
+243PU c  E(n)=2.66 eV                                                           
 243PU c  1976Ca25: 288 mg {+242}Pu target bombarded with 2.66 eV neutrons from  
 243PU2c  Brookhaven high flux beam reactor. Gammas were detected with Ge(Li)    
 243PU3c  detectors (15-40 cm{+3} volume). Typical FWHM= 2.2 keV at 1.33 MeV |g. 
 243PU4c  Pileup reduced with a 1.5 mm Pb absorber                               
-243PU CG E         Measurement of 1976Ca25. Uncertainties are about 2-3         
-243PU2CG KEV on absolute energy scale and 0.8 KEV on relative energies, except  
-243PU3CG for 3599, 3614, 3733, and 4225 G's (relative uncertainties are 1.0,    
-243PU4CG 1.0, 1.5, and 1.0 KEV, respectively).                                  
-243PU CG RI        From 1976Ca25, given as per 10000 neutron captures.          
-243PU2CG Relative intensities were normalized by the evaluator                  
-243PU2CG such that RI(381G) from 243PU B- decay= 0.58 6 per 100 243PU decays.   
-243PU CL E         The 4641.9G was assumed to feed the level at 392.3 KEV.      
-243PU CL J         Adopted values.                                              
+243PU cG E         Measurement of 1976Ca25. Uncertainties are about 2-3         
+243PU2cG keV on absolute energy scale and 0.8 keV on relative energies, except  
+243PU3cG for 3599, 3614, 3733, and 4225 |g's (relative uncertainties are 1.0,   
+243PU4cG 1.0, 1.5, and 1.0 keV, respectively).                                  
+243PU cG RI        From 1976Ca25, given as per 10000 neutron captures.          
+243PU2cG Relative intensities were normalized by the evaluator                  
+243PU2cG such that I|g(381|g) from {+243}Pu |b{+-} decay=0.58 {I6} per 100      
+243PUxcG {+243}Pu decays.                                                       
+243PU cL E         The 4641.9|g was assumed to feed the level at 392.3 keV.     
+243PU cL J         Adopted values.                                              
 243PU  N 0.0083    9                                                            
 243PU cN NR$Intensities normalized to I|g(381|g) from {+243}Pu                  
 243PU2cN decay =0.58 {I6} per 100 |b- decays.                                   
@@ -1326,7 +1329,7 @@
 243PU  G 3517.4       46.5   70                                                 
 243PU  G 3543.0       50.4   76                                                 
 243PU  G 3599         47     AP                                                 
-243PU CG           Peak was broad (1976Ca25).                                   
+243PU cG           Peak was broad (1976Ca25).                                   
 243PU  G 3614         39     8                                                  
 243PU  G 3646.8       42.3   64                                                 
 243PU  G 3666.4       13.0   20                                                 
@@ -1348,8 +1351,8 @@
 243PU    242PU(D,P), 244PU(D,T)        1976CA25,1972BR46,1965BR2214NDS    201408
 243PU  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243PU2 H CUT=30-Sep-2013$                                                       
-243PU C  Q(d,p)=2807 8 (1972Br46).                                              
-243PU C  Q(d,t)=234 5 (1976Ca25).                                               
+243PU c  Q(d,p)=2807 {I8} (1972Br46).                                           
+243PU c  Q(d,t)=234 {I5} (1976Ca25).                                            
 243PU c  1976Ca25: 12 MeV deuteron beam from Argonne FN Tandem Van de Graaff    
 243PU2c  accelerator bombarded {+242}Pu (|?90 |mg/cm{+2}) and {+244}Pu          
 243PU3c  (|?35 |mg/cm{+2}) targets. The proton and deuteron spectra             
@@ -1359,12 +1362,12 @@
 243PU c  For earlier data, see: 1965Br22, 1967Er02 and 1972Br46.                
 243PU cL E$Measurements of 1976Ca25. See also 1965Br22 and 1972Br46.            
 243PU cL J$Assignments of 1976Ca25, 1972Br46 and 1965Br22 are based on          
-243PU2CL ratios of cross sections at 90 DEG and 150 DEG; on ratios of (D,P) to  
-243PU3CL (D,T) cross sections (the ratio can distinguish between particle and   
-243PU4CL hole states as well as collective states); on comparison of relative   
-243PU5CL cross sections with those expected 'signatures' for various band       
-243PU6CL members; on information  obtained from (N,G) data; and on systematics  
-243PU7CL of NILSSON orbitals.                                                   
+243PU2cL ratios of cross sections at 90|' and 150|'; on ratios of (d,p) to      
+243PU3cL (d,t) cross sections (the ratio can distinguish between particle and   
+243PU4cL hole states as well as collective states); on comparison of relative   
+243PU5cL cross sections with those expected 'signatures' for various band       
+243PU6cL members; on information obtained from (n,|g) data; and on systematics  
+243PU7cL of Nilsson orbitals.                                                   
 243PU CL BAND(A)   7/2[624] band member.                                        
 243PU CL BAND(B)   5/2[622] band member.                                        
 243PU CL BAND(C)   1/2[631] band member.                                        
@@ -1372,18 +1375,18 @@
 243PU CL BAND(E)   1/2[620] band member.                                        
 243PU CL BAND(F)   7/2[613] band member.                                        
 243PU CL BAND(G)   1/2[761] band member.                                        
-243PU2CL This band is labeled by 1976Ca25 as the 1/2[750] band, since the       
-243PU3CL single-particle wavefunction is calculated to have more LAMBDA=0 than  
-243PU4CL LAMBDA=1 base vector.                                                  
-243PU5CL We use here the label 1/2[761], in accordance with the conventional    
-243PU6CL labeling of NILSSON states in the order of their energies.             
+243PU2cL This band is labeled by 1976Ca25 as the 1/2[750] band, since the       
+243PU3cL single-particle wavefunction is calculated to have more |l=0 than      
+243PU4cL |l=1 base vector.                                                      
+243PU5cL We use here the label 1/2[761], in accordance with the conventional    
+243PU6cL labeling of Nilsson states in the order of their energies.             
 243PU CL BAND(H)   3/2[622] band member.                                        
 243PU CL BAND(I)   1/2[501] band member.                                        
 243PU CL BAND(J)   3/2[631] band member.                                        
 243PU CL BAND(K)   9/2[615] band member?                                        
 243PU CL BAND(L)   5/2[503] band member?                                        
 243PU CL BAND(V)   K=3/2 octupole-vibrational band member,                      
-243PU2CL built either on the 7/2[624] or the 5/2[622] state.                    
+243PU2cL built either on the 7/2[624] or the 5/2[622] state.                    
 243PU  L 0.0          7/2+                                                  A   
 243PU  L 55.6      15 9/2+                                                  A   
 243PU  L 123.7     15 11/2+                                                 A   
@@ -1391,19 +1394,19 @@
 243PU  L 287.7     15  5/2+                                                 B   
 243PU  L 330.9     15  7/2+                                                 B   
 243PU  L 388       3 1/2+ AND 3/2+                                          C   
-243PU CL           E(1/2+)=383.6, E(3/2+)=392.3 from (N,G) work.                
+243PU cL           E(1/2+)=383.6, E(3/2+)=392.3 from (n,|g) work.               
 243PU  L 388       3  9/2+                                                  B   
-243PU CL           Peak assumed triplet.                                        
+243PU cL           Peak assumed triplet.                                        
 243PU  L 450.1     15  7/2+                                                 C   
 243PU  L 466.7     15 11/2+                                                 B   
 243PU  L 536.6     15 13/2+                                                 B   
 243PU  L 564.5     15 9/2+                                                  C   
 243PU  L 595.3     15(15/2-)                                                D   
 243PU  L 625.6        1/2+                                                  E   
-243PU CL E         from (N,G) work.                                             
+243PU cL E         from (n,|g) work.                                            
 243PU  L 626       2 (9/2+)                                                 F   
-243PU CL           1/2+,1/2[620] and 9/2+,7/2[613] states                       
-243PU2CL were unresolved.                                                       
+243PU cL           1/2+,1/2[620] and 9/2+,7/2[613] states                       
+243PU2cL were unresolved.                                                       
 243PU  L 651       2  3/2+                                                  E   
 243PU  L 676.3     15 5/2+                                                  E   
 243PU  L 704.5     15                                                       V   
@@ -1469,19 +1472,19 @@
 243PU    244PU(208PB,209PBG)           2003WIZY                  14NDS    201408
 243PU  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243PU2 H CUT=30-Sep-2013$                                                       
-243PU C  2003WIZY: The decay scheme given as constructed by 2003WIZY from the   
-243PU2C  work of 1999WI11. Two bands, built on the 7/2+ band head and the 9/2+  
-243PU3C  member of the 7/2[624] NILSSON state, were constructed by adding on    
-243PU4C  the previously known lower members of the 7/2[624] band.               
-243PU5C  Deduced aligned angular momentum for the band indicated the alignment  
-243PU2C  of a pair of i13/2 protons due to the CORIOLIS force.                  
+243PU c  2003WiZY: The decay scheme given as constructed by 2003WiZY from the   
+243PU2c  work of 1999Wi11. Two bands, built on the 7/2+ band head and the 9/2+  
+243PU3c  member of the 7/2[624] Nilsson state, were constructed by adding on    
+243PU4c  the previously known lower members of the 7/2[624] band.               
+243PU5c  Deduced aligned angular momentum for the band indicated the alignment  
+243PU2c  of a pair of i13/2 protons due to the Coriolis force.                  
 243PU c  1999Wi11: 1300 MeV beam of {+208}Pb ions from ATLAS accelerator        
 243PU2c  bombarded |? 0.3 mg {+244}Pu. Gammas detected with Gammasphere array   
 243PU3c  consisting of 101 Compton-suppressed Ge Spectrometers.                 
-243PU C  See 1999WI11, 1999CL07 and 2000WIZX for discussions.                   
-243PU CG E         From 2003WIZY. Gamma intensities have not been               
-243PU2CG quantitatively analyzed (2003WIZY).                                    
-243PU CG E(S)      Gamma was not observed. EG is from level scheme.             
+243PU c  See 1999Wi11, 1999Cl07 and 2000WiZX for discussions.                   
+243PU cG E         From 2003WiZY. Gamma intensities have not been               
+243PU2cG quantitatively analyzed (2003WiZY).                                    
+243PU cG E(S)      Gamma was not observed. E|g is from level scheme.            
 243PU cL E$From least squares fit to E|g data.                                  
 243PU cL J$From band assignments                                                
 243PU CL BAND(A)   J=K, J+2, J+4.... members of the 7/2[624] BAND               
@@ -1544,7 +1547,7 @@
 243AM  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243AM2 H CUT=30-Sep-2013$                                                       
 243AM  Q -7.5      17 6364.9 14 4831.2 16 5438.8  10   2012WA38                 
-243AM CQ $S(2N)=11902.5 14;  S(2P)=1.166E+4 7 (2012WA38)                        
+243AM cQ $S(2n)=11902.5 {I14}; S(2p)=11660 {I70} (2012Wa38)                     
 243AM c                                                                         
 243AM c  Theoretical and Systematic studies:                                    
 243AM c                                                                         
@@ -1558,7 +1561,7 @@
 243AM c  2012Sa05: Partial T{-1/2}, |a-branching ratio to individual residual   
 243AM2c  states using CPPMDN (Coulomb and proximity potential model for         
 243AM3c  deformed nuclei).                                                      
-243AM c  2012Ta10: Partial T{-1/2}, Q-values, branching ratios using a          
+243AM c  2012Ta10: Partial T{-1/2}, Q(|b{+-})values, branching ratios using a   
 243AM2c  semi-empirical with the one-parameter model dependence on cluster      
 243AM3c  radius                                                                 
 243AM c  2011He12: Compilation of T{-1/2}, J|p, and energy for long lived       
@@ -1577,8 +1580,8 @@
 243AM c  2001YaZU,1992Gr16,1990Bh02,1987Gu03,1984Ku05,1984Oh09,1981Re06,        
 243AM2c  1980Ku14,1980Bj02,1976Ga11,1974Ba73,1974Ga41,1973Br04,1972We09:        
 243AM3c  Fission-barrier parameters                                             
-243AM C  2000CAZU: Cross-sections for 242AM(n,GAMMA) and 242AM(n,F) for         
-243AM2C  E(n)<20 MEV                                                            
+243AM c  2000CaZU: Cross-sections for {+242}Am(n,|g) and {+242}Am(n,f) for      
+243AM2c  E(n)<20 MeV                                                            
 243AM c  1985Po12: Studied decay by heavy-ion emission and partial half-life    
 243AM2c  for this mode                                                          
 243AM c  1994Pi12,1984Ni04: Ternary fission with light particle emission        
@@ -1587,12 +1590,12 @@
 243AM c  1980Ka41: Hindrance factors for unhindered alpha transitions           
 243AM c  1980Bo10: Studied effects of nuclear deformation on the electron       
 243AM2c  states and conversion coefficients                                     
-243AM C  1977Ra15:  MOME2 values.                                               
-243AM C  1974Ba18, 1973Ra06, 1972El21: MOMM1 values                             
+243AM c  1977Ra15: Q values.                                                    
+243AM c  1974Ba18, 1973Ra06, 1972El21: |m values                                
 243AM c  1976Ch22, 1971Ko31: Single-particle level energies                     
 243AM c  1971Vo13: Penetration matrix element for the 84-keV E1 transition      
 243AM c  1970Bo27: The M1 transition probabilities in the ground-state band     
-243AM C  Other Experimental studies:                                            
+243AM c  Other Experimental studies:                                            
 243AM c  2008PaZR: {+242}Am(n,f): Preliminary measurement on a 47 |mg target    
 243AM2c  using the Los Alamos Science Center, DANCE detector array (Detector    
 243AM3c  for Advanced Neutron Capture Experiments). Fission tagging detector    
@@ -1604,41 +1607,41 @@
 243AM3c  for {+242m}Am(n,|g) and the fission chamber measurements for           
 243AM4c  {+242m}Am(n,f). Measurements were performed at the High Flux Reactor   
 243AM5c  of Laue Langevin Institut in Grenoble, France                          
-243AM C  2003An18: The cross-sections for 242AM(n,GAMMA), E=5-100 KEV were      
-243AM2C  analyzed.                                                              
-243AM C  2001Fi15,1999BO08: The cross-section for 242AM(thermal n,GAMMA) was    
-243AM2C  measured. See also 1972Ih01 for measured effective cross-sections.     
-243AM C  1997Li27,1996Li22: The hyperfine and nuclear quadrupole interactions   
-243AM2C  were studied by optical spectral hole-burning technique.               
-243AM C  1993Oh03: The excitation function and mass yields for proton induced   
-243AM2C  fission with E(p)=10 - 16 MEV incident energy were measured, and       
-243AM3C  asymmetric fission-barrier height was deduced                          
-243AM C  1986Al04: 243AM(GAMMA,F); E(GAMMA)=11.5 MEV: induced fission yields    
-243AM2C  were measured; neutron and fission widths were deduced                 
-243AM C  1981Wa05: Delayed neutron yields in 242AM(n,fission) were measured     
-243AM C  1981Be15: Neutron-induced fission cross sections relative to 235U      
-243AM2C  were measured with E(n)=0.2 - 30 MEV neutrons.                         
-243AM C  1978AL33: 243AM(GAMMA,F); E(GAMMA)=100-1000 MEV: cross sections were   
-243AM2C  measured and fissionability deduced                                    
+243AM c  2003An18: The cross-sections for {+242}Am(n,|g), E=5-100 keV were      
+243AM2c  analyzed.                                                              
+243AM c  2001Fi15,1999Bo08: The cross-section for {+242}Am(thermal n,|g) was    
+243AM2c  measured. See also 1972Ih01 for measured effective cross-sections.     
+243AM c  1997Li27,1996Li22: The hyperfine and nuclear quadrupole interactions   
+243AM2c  were studied by optical spectral hole-burning technique.               
+243AM c  1993Oh03: The excitation function and mass yields for proton induced   
+243AM2c  fission with E(p)=10 - 16 MeV incident energy were measured, and       
+243AM3c  asymmetric fission-barrier height was deduced                          
+243AM c  1986Al04: {+243}Am(|g,f); E(|g)=11.5 MeV: induced fission yields       
+243AM2c  were measured; neutron and fission widths were deduced                 
+243AM c  1981Wa05: Delayed neutron yields in {+242}Am(n,fission) were measured  
+243AM c  1981Be15: Neutron-induced fission cross sections relative to {+235}U   
+243AM2c  were measured with E(n)=0.2 - 30 MeV neutrons.                         
+243AM c  1978Al33: {+243}Am(|g,f); E(|g)=100-1000 MeV: cross sections were      
+243AM2c  measured and fissionability deduced                                    
 243AM D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
-243AM CG E,RI$From 243PU B- decay, unless otherwise noted.                      
-243AM CG M$From 243PU B- and 247BK A DECAYS.                                    
-243AM CL E$From least square fit of adopted GAMMA energies and levels observed  
-243AM2CL in COULOMB excitation and (3HE,D), (A,T) reactions.                    
-243AM CL J$Assignments derived from (3HE,D), (A,T) reactions are based on       
-243AM2CL comparison of experimental and theoretical spectroscopic factors, and  
-243AM3CL on (A,T)/(3HE,D) cross-section ratios which were used to obtain        
-243AM4CL information on the L values.                                           
+243AM cG E,RI$From {+243}Pu |b{+-} decay, unless otherwise noted.               
+243AM cG M$From {+243}Pu |b{+-} and {+247}Bk |a decays.                         
+243AM cL E$From least square fit of adopted |g energies and levels observed     
+243AM2cL in Coulomb excitation and ({+3}He,d), (|a,t) reactions.                
+243AM cL J$Assignments derived from ({+3}He,d), (|a,t) reactions are based on   
+243AM2cL comparison of experimental and theoretical spectroscopic factors, and  
+243AM3cL on (|a,t)/({+3}He,d) cross-section ratios which were used to obtain    
+243AM4cL information on the L values.                                           
 243AM CL BAND(A)$5/2[523] BAND MEMBER. A=6.0.                                   
 243AM CL BAND(B)$5/2[642] BAND MEMBER.                                          
-243AM2CL ABNORMAL VALUE OF BAND PARAMETER,                                      
-243AM3CL A=3.9, suggests strong CORIOLIS coupling. See 1969Fr01 for calculated  
-243AM4CL level energies including CORIOLIS interactions among the 5/2[642],     
-243AM5CL 7/2[633], and 9/2[624] orbits.                                         
+243AM2cL Abnormal value of band parameter,                                      
+243AM3cL A=3.9, suggests strong Coriolis coupling. See 1969Fr01 for calculated  
+243AM4cL level energies including Coriolis interactions among the 5/2[642],     
+243AM5cL 7/2[633], and 9/2[624] orbits.                                         
 243AM CL BAND(D)$3/2[521] BAND MEMBER. A=6.7.                                   
 243AM CL BAND(E)$7/2[633] BAND MEMBER. A=7.4.                                   
-243AM2CL See 1969Fr01 for discussion on                                         
-243AM3CL CORIOLIS coupling with the 5/2[622] and 9/2[624] bands.                
+243AM2cL See 1969Fr01 for discussion on                                         
+243AM3cL Coriolis coupling with the 5/2[622] and 9/2[624] bands.                
 243AM  XA247BK A DECAY                                                          
 243AM  XB243PU B- DECAY                                                         
 243AM  XCCOULOMB EXCITATION                                                     
@@ -1647,35 +1650,36 @@
 243AM  L 0.0          5/2-              7364 Y    22                        A   
 243AMX L XREF=ABCDE                                                             
 243AM2 L %A=100$%SF=3.7E-9 9$MOME2=+2.86 3$MOMM1=+1.503 14                      
-243AM CL J$spin measured from study of hyperfine structure of atomic spectral   
-243AM2CL lines (1954CO19); parity is from Nilsson orbital assignment which is   
-243AM3CL from agreement of measured MOMM1 with the calculated value.            
-243AM CL $MOMM1(243AM)=+1.503 14 was obtained by 1990Iz01 from                  
-243AM2CL MOMM1(241AM)/MOMM1(243AM)=1.052 7 and MOMM1(241AM)=+1.58 1             
-243AM3CL (1990Iz01); hyperfine structure and isotope shift measurements by      
-243AM4CL LASER spectroscopy. Compiled by 2011STZZ. Others: +1.61 4 (1966AR04,   
-243AM5CL 1956MA31)                                                              
-243AM CL $MOME2(243AM)=+2.86 3 from MOME2(241AM)/MOME2(243AM)=1.10 2 and        
-243AM2CL MOME2(241AM)=+3.14 5, measured by 1990Iz01. Compiled by 2011STZZ.      
-243AM3CL Others: +4.2 13 (1956MA31)                                             
-243AM CL T$T1/2= 7357 Y 23  was determined from relative activity method using  
-243AM2CL a value of T1/2(241AM)=432.2 Y 7 by 2007AG02. Using the adopted        
-243AM3CL T1/2(241AM)=432.6 Y 6 from 2005MA88, evaluators have recalculated      
-243AM4CL T1/2(243AM)=7364 Y 22. Others: 7370 Y 40 (1968BR22), 7380 Y 17         
-243AM5CL (1974Po17) , 7360 Y 42 (1980Ag05, 1986Ag01).                           
-243AM6CL Earlier measurements: 1953Di27,                                        
-243AM7CL 1954As05, 1957Bu49, 1958Wa69, 1959Ba22, 1960Be10.                      
-243AM CL $T(SF)=2.0E+14 Y 5 (1966Gv01). Other measurement: 3.3E+13 Y 3          
-243AM2CL (1966Al23). Measurement of 1966Gv01 was recommended by 1989Ho24.       
-243AM CL $For a compilation and T1/2(SF) systematics, see 1997RO12.             
-243AM CL $%A/%SF=2.66E+10 50 was measured by 2002SA53. This ratio yields        
-243AM2CL %SF=3.8E-9 7 which agrees well with the adopted branching of           
-243AM3CL %SF=3.7E-9 9, obtained from T1/2(total)=7364 Y 22 and                  
-243AM4CL T1/2(SF)=2.0E+14 Y 5.                                                  
+243AM cL J$spin measured from study of hyperfine structure of atomic spectral   
+243AM2cL lines (1954Co19); parity is from Nilsson orbital assignment which is   
+243AM3cL from agreement of measured |m with the calculated value.               
+243AM cL $|m({+243}Am)=+1.503 {I14} was obtained by 1990Iz01 from               
+243AM2cL |m({+241}Am)/|m({+243}Am)=1.052 {I7} and |m({+241}Am)=+1.58 {I1}       
+243AM3cL (1990Iz01); hyperfine structure and isotope shift measurements by      
+243AM4cL LASER spectroscopy. Compiled by 2011StZZ. Others: +1.61 {I4} (1966Ar04,
+243AM5cL 1956Ma31)                                                              
+243AM cL $Q({+243}Am)=+2.86 {I3} from Q({+241}Am)/Q({+243}Am)=1.10 {I2} and     
+243AM2cL Q({+241}Am)=+3.14 {I5}, measured by 1990Iz01. Compiled by 2011StZZ.    
+243AM3cL Others: +4.2 {I13} (1956Ma31)                                          
+243AM cL T$T{-1/2}=7357 y {I23} was determined from relative activity method    
+243AM2cL using a value of T{-1/2}({+241}Am)=432.2 y {I7} by 2007Ag02. Using the 
+243AM3cL adopted T{-1/2}({+241}Am)=432.6 y {I6} from 2005Ma88, evaluators have  
+243AM4cL recalculated T{-1/2}({+243}Am)=7364 y {I22}. Others: 7370 y {I40}      
+243AM5cL (1968Br22), 7380 y {I17} (1974Po17), 7360 y {I42} (1980Ag05, 1986Ag01).
+243AM6cL Earlier measurements: 1953Di27,                                        
+243AM7cL 1954As05, 1957Bu49, 1958Wa69, 1959Ba22, 1960Be10.                      
+243AM cL $T{-1/2}(SF)=2.0|*10{+14} y {I5} (1966Gv01). Other measurement:        
+243AM2cL 3.3|*10{+13} y {I3} (1966Al23). Measurement of 1966Gv01 was            
+243AMxcL recommended by 1989Ho24.                                               
+243AM cL $For a compilation and T{-1/2}(SF) systematics, see 1997Ro12.          
+243AM cL $%|a/%SF=2.66|*10{+10} {I50} was measured by 2002Sa53. This ratio      
+243AM2cL yields %SF=3.8|*10{+-9} {I7} which agrees well with the adopted        
+243AM3cL branching of %SF=3.7|*10{+-9} {I9}, obtained from T{-1/2}(total)=7364  
+243AM4cL y {I22} and T{-1/2}(SF)=2.0|*10{+14} y {I5}.                           
 243AM  L 42.20     22 7/2-              40 PS     AP                        A   
 243AMX L XREF=ABC                                                               
-243AM CL J$42.2G is M1+E2; energy fit to the band                               
-243AM CL T$from BE2=6.89 10 in Coulomb Excitation and MR AP 0.28                
+243AM cL J$42.2|g is M1+E2; energy fit to the band                              
+243AM cL T$from B(E2)=6.89 {I10} in Coulomb Excitation and |d|?0.28             
 243AM  G 42.2      5  100       M1+E2     0.28   AP     149   AP                
 243AMS G LC AP 110$MC AP 28.9$NC AP 7.9                                         
 243AMS G OC AP 1.94$PC AP 0.336$QC AP 0.0116                                    
@@ -1683,15 +1687,16 @@
 243AM  L 84.00     16 5/2+              2.34 NS   7                         B   
 243AMX L XREF=ABD                                                               
 243AM2 L MOME2=4.1 12$MOMM1=+2.9 2                                              
-243AM CL $MOMM1 value by MOSSBAUER spectroscopy (1986Sa10). Compiled by         
-243AM2CL 2011STZZ                                                               
-243AM CL $MOME2 value by MOSSBAUER spectroscopy (1989Ra17). Compiled by         
-243AM2CL 2011STZZ                                                               
-243AM CL J$84.0G to 5/2- is E1                                                  
+243AM cL $|m value by Mossbauer spectroscopy (1986Sa10). Compiled by            
+243AM2cL 2011StZZ                                                               
+243AM cL $Q value by Mossbauer spectroscopy (1989Ra17). Compiled by             
+243AM2cL 2011StZZ                                                               
+243AM cL J$84.0|g to 5/2- is E1                                                 
 243AM cL T$From delayed |b{+-} -84 keV |g coincidence measurement (1969Fr01)    
 243AM2cL in {+243}Pu |b-decay.                                                  
-243AM CL $The resonance of the 84.0G was observed, and from the measured        
-243AM2CL isomeric shift, DAVRSQ/AVRSQ=-9E-4 3 was calculated by 1969Ka17.       
+243AM cL $The resonance of the 84.0|g was observed, and from the measured       
+243AM2cL isomeric shift, |D<r{+2}>/<r{+2}>=-9|*10{+-4} {I3} was calculated by   
+243AMxcL 1969Ka17.                                                              
 243AM  G 41.8      2  3.3    3  [E1]                    1.33  3                 
 243AMS G LC=0.991 19$MC=0.252 5$NC=0.0675 13                                    
 243AMS G OC=0.0157 3$PC=0.00231 5$                                              
@@ -1704,8 +1709,8 @@
 243AMB G BE1W=9.7E-5 3                                                          
 243AM  L 96.4      4  9/2-                                                  A   
 243AMX L XREF=BD                                                                
-243AM CL J$level is COULOMB excited; GAMMA's to 5/2-, 7/2- states; energy fit   
-243AM2CL to the band; (3HE,D), (A,T) reaction data.                             
+243AM cL J$level is Coulomb excited; |g's to 5/2-, 7/2- states; energy fit      
+243AM2cL to the band; ({+3}He,d), (|a,t) reaction data.                         
 243AM  G 54        1  100    LE [M1+E2]                 1.8E2 15                
 243AMS G LC=1.3E2 11$MC=4.E1 3$NC=10 9                                          
 243AMS G OC=2.4 20$PC=0.4 3$QC=0.0037 22                                        
@@ -1714,7 +1719,7 @@
 243AMS G OC=0.274 7$PC=0.0438 11$QC=0.000152 4                                  
 243AM  L 109.22    17 7/2+                                                  B   
 243AMX L XREF=AB                                                                
-243AM CL J$GAMMA's to 5/2-, 7/2- states; ALAGA rule                             
+243AM cL J$|g's to 5/2-, 7/2- states; Alaga rule                                
 243AM  G 25.2      3                                                           S
 243AM cG E$|g not observed. E|g is from level scheme in {+243}Pu |b{+-} decay   
 243AM  G 67        1  100    50 [E1]                    0.386 17                
@@ -1727,7 +1732,7 @@
 243AMS G QC=8.52E-6 13                                                          
 243AM  L 143.39    24 (9/2+)                                                B   
 243AMX L XREF=ABD                                                               
-243AM CL J$GAMMA's to 7/2+- states; (3HE,D) and (A,T) reaction data.            
+243AM cL J$|g's to 7/2|+ states; ({+3}He,d) and (|a,t) reaction data.           
 243AM  G 34        AP                                                           
 243AM  G 101.3                                                                  
 243AM cG E$|g was obscured by K|a{-2} x-ray in the {+243}Pu |b- decay. Energy   
@@ -1735,20 +1740,20 @@
 243AM3cG observed IK|a{-2} x-ray/ IK|a{1-} x-ray to be 101 |g intensity         
 243AM  L 162.3     10 11/2-                                                 A   
 243AMX L XREF=C                                                                 
-243AM CL J$Level is COULOMB excited; energy fit to the band.                    
+243AM cL J$Level is Coulomb excited; energy fit to the band.                    
 243AM  L 189.4     6  (11/2+)                                               B   
 243AMX L XREF=AB                                                                
-243AM CL J$band member                                                          
+243AM cL J$band member                                                          
 243AM  L 238       1  13/2-                                                 A   
 243AMX L XREF=C                                                                 
-243AM CL J$level is COULOMB excited; energy fit to the band.                    
+243AM cL J$level is Coulomb excited; energy fit to the band.                    
 243AM  L 244       2  (13/2+)                                               B   
 243AMX L XREF=D                                                                 
-243AM CL J$(3HE,D) and (A,T) reaction data.                                     
+243AM cL J$({+3}He,d) and (|a,t) reaction data.                                 
 243AM  L 265       10  3/2-                                                 D   
 243AMX L XREF=AD                                                                
-243AM CL J$(M1+E2) GAMMA to 5/2- level; (3HE,D) and (A,T) reaction data;        
-243AM2CL ALPHA hindrance factor=1.14 in 3/2- 247BK  decay.                      
+243AM cL J$(M1+E2) |g to 5/2- level; ({+3}He,d) and (|a,t) reaction data;       
+243AM2cL |a hindrance factor=1.14 in 3/2- {+247}Bk decay.                       
 243AM  G 265       10 100       (M1+E2)                 1.1   8                 
 243AMS G KC=0.8 7$LC=0.23 7$MC=0.060 15$NC=0.016 4                              
 243AMS G OC=0.0041 11$PC=0.00074 23$                                            
@@ -1756,10 +1761,10 @@
 243AM cG E,RI$From {+247}Bk |a decay                                            
 243AM  L 300       2  (5/2-)                                                D   
 243AMX L XREF=AD                                                                
-243AM CL J$(3HE,D) and (A,T) reaction data                                      
+243AM cL J$({+3}He,d) and (|a,t) reaction data                                  
 243AM  L 345       1  (7/2-)                                                D   
 243AMX L XREF=AD                                                                
-243AM CL J$(3HE,D) and (A,T) reaction data                                      
+243AM cL J$({+3}He,d) and (|a,t) reaction data                                  
 243AM  L 383       2                                                            
 243AMX L XREF=D                                                                 
 243AM  L 407.1     5                                                            
@@ -1771,8 +1776,8 @@
 243AMX L XREF=D                                                                 
 243AM  L 465.64    18 7/2+                                                  E   
 243AMX L XREF=BD(?)                                                             
-243AM CL J$381.7G to 5/2+ state is M1; 356.4G to 7/2+ is (M1+E2); 322.2G to     
-243AM2CL (9/2+) level.                                                          
+243AM cL J$381.7|g to 5/2+ state is M1; 356.4|g to 7/2+ is (M1+E2); 322.2|g to  
+243AM2cL (9/2+) level.                                                          
 243AM  G 322.3     2  4.8    4  [M1]                    1.071                   
 243AMS G KC=0.845 12$LC=0.1699 24$MC=0.0414 6$NC=0.01131 16                     
 243AMS G OC=0.00285 4$PC=0.000544 8$QC=3.45E-5 5                                
@@ -1786,10 +1791,10 @@
 243AM  G 465.7     5  0.04   LE                                                 
 243AM  L 466       5  (11/2-)                                               D   
 243AMX L XREF=D                                                                 
-243AM CL J$(3HE,D) reaction data.                                               
+243AM cL J$({+3}He,d) reaction data.                                            
 243AM  L 532.4     3  (9/2+)                                                E   
 243AMX L XREF=BD                                                                
-243AM CL J$GAMMA's to 5/2+, (11/2+) states; (3HE,D) and (A,T) reaction data.    
+243AM cL J$|g's to 5/2+, (11/2+) states; ({+3}He,d) and (|a,t) reaction data.   
 243AM  G 343.0     5  11     AP                                                 
 243AM  G 388.9     3  37     7                                                  
 243AM  G 423.2     3  100    11                                             *   
@@ -1798,15 +1803,15 @@
 243AMX L XREF=D                                                                 
 243AM  L 704       2  (13/2+)                                               E   
 243AMX L XREF=D                                                                 
-243AM CL J$(3HE,D) and (A,T) reaction data.                                     
+243AM cL J$({+3}He,d) and (|a,t) reaction data.                                 
 243AM  L 724       4                                                            
 243AMX L XREF=D                                                                 
 243AM  L 933       4                                                            
 243AMX L XREF=D                                                                 
 243AM  L 977       3 (9/2-)                                                     
 243AMX L XREF=D                                                                 
-243AM CL J$9/2-,7/2[514] configuration is suggested by 1970El07 from            
-243AM2CL (3HE,D) and (A,T) reaction data.                                       
+243AM cL J$9/2-,7/2[514] configuration is suggested by 1970El07 from            
+243AM2cL ({+3}He,d) and (|a,t) reaction data.                                   
 243AM  L 1053      3                                                            
 243AMX L XREF=D                                                                 
 243AM  L 1123      3                                                            
@@ -1817,27 +1822,27 @@
 243AMX L XREF=D                                                                 
 243AM  L 2.3E+3    2                    5.5 US    5                             
 243AM2 L %SF LE 100                                                             
-243AM CL E$recommended by 1980Bj02.                                             
-243AM CL $Second minimum of the fission barrier was calculated: E=1.80 MEV      
-243AM2CL (1972We09), 2.10 MEV 20 (1973Br04), 2.0 MEV (1987Gu03), 1.80 MEV       
-243AM3CL (1990Bh02).                                                            
-243AM CL T$weighted average of: 6.5 US 10 (1970Po01), 5.2 US 5 (1972Wo07), and  
-243AM2CL 6 US 3 (1973Na35). Other: 1973Br04.                                    
-243AM CL $Only SF decay was observed. Search by 1976Be55 for conversion         
-243AM2CL electrons of 267-KEV GAMMA transition from the 3/2- state in 243AM to  
-243AM3CL the ground state yielded negative results.                             
-243AM CL $Assignment: 243AM(D,PN) excit (1970Po01,1971Br39); 244PU(P,2N) excit  
-243AM2CL (1972Wo07); 242PU(T,2N) excit (1972Br35).                              
-243AM CL $From comparison of their experimental and calculated excitation       
-243AM2CL function for 243AM(G,G') reaction, 1971Ga39 deduced that this shape    
-243AM3CL isomer was populated predominantly from levels lying above the         
-243AM4CL fission barrier.                                                       
-243AM CL $Cross-sections for populating the isomer via 243AM(n,n') reaction     
-243AM2CL were measured by 1971Ga35.                                             
-243AM CL $See 1980Bj02 for an extensive review of spontaneously fissioning      
-243AM2CL isomers. See also 1977VAYN. Experimental searches for ALPHA and GAMMA  
-243AM3CL decays from spontaneously fissioning isomers were reviewed by          
-243AM4CL 1992Ma34.                                                              
+243AM cL E$recommended by 1980Bj02.                                             
+243AM cL $Second minimum of the fission barrier was calculated: E=1.80 MeV      
+243AM2cL (1972We09), 2.10 MeV {I20} (1973Br04), 2.0 MeV (1987Gu03), 1.80 MeV    
+243AM3cL (1990Bh02).                                                            
+243AM cL T$weighted average of: 6.5 |ms {I10} (1970Po01), 5.2 |ms {I5}          
+243AM2cL (1972Wo07), and 6 |ms {I3} (1973Na35). Other: 1973Br04.                
+243AM cL $Only SF decay was observed. Search by 1976Be55 for conversion         
+243AM2cL electrons of 267-keV |g transition from the 3/2- state in {+243}Am to  
+243AM3cL the ground state yielded negative results.                             
+243AM cL $Assignment: {+243}Am(d,pn) excit (1970Po01,1971Br39); {+244}Pu(p,2n)  
+243AM2cL excit (1972Wo07); {+242}Pu(t,2n) excit (1972Br35).                     
+243AM cL $From comparison of their experimental and calculated excitation       
+243AM2cL function for {+243}Am(|g,|g') reaction, 1971Ga39 deduced that this     
+243AM3cL shape isomer was populated predominantly from levels lying above the   
+243AM4cL fission barrier.                                                       
+243AM cL $Cross-sections for populating the isomer via {+243}Am(n,n') reaction  
+243AM2cL were measured by 1971Ga35.                                             
+243AM cL $See 1980Bj02 for an extensive review of spontaneously fissioning      
+243AM2cL isomers. See also 1977VaYN. Experimental searches for |a and |g        
+243AM3cL decays from spontaneously fissioning isomers were reviewed by          
+243AM4cL 1992Ma34.                                                              
 
 243AM    243PU B- DECAY                1969FR01,1969HO10         14NDS    201408
 243AM  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
@@ -1864,71 +1869,76 @@
 243AM D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
 243AM cB IB$I|b's have been deduced from intensity balance at each level,       
 243AM2cB except where noted otherwise.                                          
-243AM CG E$From 1969Fr01 and 1969Ho10. Other measurements: 1953En08, 1956St48.  
+243AM cG E$From 1969Fr01 and 1969Ho10. Other measurements: 1953En08, 1956St48.  
 243AM cG E(F),RI(F)$From 1969Fr01                                               
 243AM cG E(H),RI(H)$From 1969Ho10.                                              
 243AM cG E(A),RI(A)$Weighted average from 1969Fr01 and 1969Ho10                 
-243AM CG M$Deduced from CE measurements of 1969Ho10. Multipolarities in square  
-243AM2CG brackets are from the level scheme; they were not determined           
-243AM3CG experimentally.                                                        
-243AM TG           GG coincidences:                                             
-243AM2TG                 (84G)(XK,322.2,356.4,381.7,388.9,423.2 G's) (1969Fr01),
-243AM3TG                 (84G)(CE 356.5,381.6 G's) (1969Ho10).                  
-243AM4TG                                                                        
-243AM TG           X-RAYS:                                                      
-243AM2TG                  I(XK) relative to I(84G)=100                          
-243AM3TG                  --------------------------------                      
-243AM4TG      E(x ray)       1969Fr01        1969Ho10                           
-243AM5TG     ---------     ----------      ----------                           
-243AM6TG      102.0 2        0.65 6          0.64 6           XKA2+101.3G       
-243AM7TG      106.4 2        0.90 9          0.82 8           XKA1              
-243AM8TG      119.8 3        0.38 5          0.30 3           XKB1P             
-243AM9TG      123.9 3        0.12 2          0.11 2           XKB2P             
-243AMaTG                                                                        
-243AMbTG                                                                        
-243AM CL J$From adopted levels.                                                 
+243AM cG M$Deduced from ce measurements of 1969Ho10. Multipolarities in square  
+243AM2cG brackets are from the level scheme; they were not determined           
+243AM3cG experimentally.                                                        
+243AM tG           |g|g coincidences:                                           
+243AM2tG                 (84|g)(K| x ray,322.2,356.4,381.7,388.9,423.2 |g's) (19
+243AM+tG 69Fr01),                                                               
+243AM3tG                 (84|g)(ce 356.5,381.6 |g's) (1969Ho10).                
+243AM4tG                                                                        
+243AM tG           x-rays:                                                      
+243AM2tG                  I(K| x ray) relative to I(84|g)=100                   
+243AM3tG                  --------------------------------                      
+243AM4tG      E(x ray)       1969Fr01        1969Ho10                           
+243AM5tG     ---------     ----------      ----------                           
+243AM6tG      102.0 {I2}        0.65 {I6}          0.64 {I6}           K|a{-2}| 
+243AM+tG x ray+101.3|g                                                          
+243AM7tG      106.4 {I2}        0.90 {I9}          0.82 {I8}           K|a{-1}| 
+243AM+tG  x ray                                                                 
+243AM8tG      119.8 {I3}        0.38 {I5}          0.30 {I3}           K|b{-1}'|
+243AM+tG  x ray                                                                 
+243AM9tG      123.9 {I3}        0.12 {I2}          0.11 {I2}           K|b{-2}'|
+243AM+tG  x ray                                                                 
+243AMatG                                                                        
+243AMbtG                                                                        
+243AM cL J$From adopted levels.                                                 
 243PU  P 0.0          7/2+              4.956 H   3              579      3     
 243AM  N 0.23      AP 1.0       1.0       1.0                                   
 243AM cN NR$From |S(I|g+c.e.)(to {+243}Am g.s.)|? 40. I|b to ground state is    
 243AM2cN estimated as |? 60, from subtraction of coincidence spectrum           
-243AM3CN (|b-85|g coin.) and total |b spectrum in the Kurie plots of {+243}Pu   
-243AM4CN |b spectra (1953En08).                                                 
+243AM3cN (|b-85|g coin.) and total |b spectrum in the Kurie plots of {+243}Pu   
+243AM4cN |b spectra (1953En08).                                                 
 243AM PN                                                                     2  
 243AM  L 0.0          5/2-              7364 Y    22                            
 243AM cL T$From Adopted levels                                                  
 243AM  B 580       1060      AP          6.1     AP                             
 243AMS B EAV=171.7 10                                                           
-243AM CB E$Measured energies: E(B)=566 (1953En08), E(B)=578 10 (1969Ho10),      
-243AM2CB E(B)=580 10 (1977Dr07).                                                
-243AM CB IB$I|b{+-} AP 60% was measured by 1969Ho10 and 1953En08 for their 578  
-243AM2CB {I10} and 566 |b groups.  Non-observation of coincidences between the  
-243AM3CB 566-keV |b's and L x-rays led to 1953En08 to conclude that the decay   
-243AM4CB was entirely to the ground state.  1969Ho10 postulate that their 578   
-243AM5CB {I10} |b group involves the ground state and 42-keV level and divide   
-243AM6CB their |b intensities into 49% and 9%, respectively.  As 1969Ho10       
-243AM7CB provide no details on this separation, the evaluators adopt the        
-243AM8CB measurement of 1953En08.                                               
+243AM cB E$Measured energies: E(|b)=566 (1953En08), E(|b)=578 {I10} (1969Ho10), 
+243AM2cB E(|b)=580 {I10} (1977Dr07).                                            
+243AM cB IB$I|b{+-}|?60% was measured by 1969Ho10 and 1953En08 for their 578    
+243AM2cB {i10} and 566 |b groups. Non-observation of coincidences between the   
+243AM3cB 566-keV |b's and L x-rays led to 1953En08 to conclude that the decay   
+243AM4cB was entirely to the ground state. 1969Ho10 postulate that their 578    
+243AM5cB {i10} |b group involves the ground state and 42-keV level and divide   
+243AM6cB their |b intensities into 49% and 9%, respectively. As 1969Ho10        
+243AM7cB provide no details on this separation, the evaluators adopt the        
+243AM8cB measurement of 1953En08.                                               
 243AM  L 42.21     22 7/2-                                                      
 243AM  B             8.9     AP          6.8     AP                             
 243AMS B EAV=157.73 99                                                          
 243AM  G 42.2      5  0.35   AP M1+E2     0.28   AP     149   AP 12       AP    
 243AML G FL=0.0                                                                 
 243AMS G LC AP 110$MC AP 28.9$NC AP 7.9$OC AP 1.94$PC AP 0.336$QC AP 0.0116     
-243AM CG $CC(L12)/CC(L3)=3.3 (1969Ho10); EL12C GT 9 from                        
-243AM2CG ICE(L12)/RI(42.2G+41.9G)                                               
-243AM CG RI$from ICE(L) AP 39 (1969Ho10) and LC from BrICC (2008KI07)=110 for   
-243AM2CG M1+8% E2.                                                              
+243AM cG $|a(L12)/|a(L3)=3.3 (1969Ho10); |a(L12)exp>9 from                      
+243AM2cG Ice(L12)/I|g(42.2|g+41.9|g)                                            
+243AM cG RI$from (Ice(L)|?39 (1969Ho10) and |a(L) from BrICC (2008Ki07)=110 for 
+243AM2cG M1+8% E2.                                                              
 243AM  L 84.00     15 5/2+              2.34 NS   7                             
 243AM cL T$From delayed |b{+-} -84 keV |g coincidence measurement (1969Fr01)    
 243AM  B 490       1021      AP          6.3     AP                             
 243AMS B EAV=144.08 98                                                          
-243AM CB IB$I(B- to 84-KEV level)+I(B- to 109-KEV level) AP 26, deduced from    
-243AM2CB level scheme. ALAGA rule has been used by the evaluator to estimate    
-243AM3CB BETA intensities to each of these levels.                              
-243AM CB $Measured energies and intensities: E(B)=468, IB=40% (scin,1953En08),  
-243AM2CB E(B)=485 10, IB AP 40% (semi,1969Ho10); the observed BETA was          
-243AM3CB assigned to a group of BETAS feeding the levels between 84 KEV and     
-243AM4CB 143 KEV.                                                               
+243AM cB IB$I(|b{+-} to 84-keV level)+I(|b{+-} to 109-keV level)|?26, deduced   
+243AM2cB from level scheme. Alaga rule has been used by the evaluator to        
+243AM3cB estimate |b intensities to each of these levels.                       
+243AM cB $Measured energies and intensities: E(|b)=468, I|b=40% (scin,1953En08),
+243AM2cB E(|b)=485 {I10}, I|b|?40% (semi,1969Ho10); the observed |b was         
+243AM3cB assigned to a group of |b's feeding the levels between 84 keV and      
+243AM4cB 143 keV.                                                               
 243AM  G 41.8      2  3.3    3  [E1]                    1.33  3  1.77     AP    
 243AMF G FLAG=F                                                                 
 243AMS G LC=0.991 19$MC=0.252 5$NC=0.0675 13$OC=0.0157 3$PC=0.00231 5$          
@@ -1937,10 +1947,10 @@
 243AML G FL=0.0                                                                 
 243AMS G LC=0.1605 25$MC=0.0397 6$NC=0.01072 17$OC=0.00257 4$PC=0.000422 7$     
 243AMS G QC=1.494E-5 23                                                         
-243AM CG $Absolute photon intensity of 84G was determined by 1969Ho10 and       
-243AM2CG 1971Fi01: RI(84G)=27.6% (1969Ho10), 23% 2 (1971Fi01).                  
-243AM CG $EL12C=0.12 2; L12/L3=3 (1969Ho10). See 1970Gr36 and 1971Vo13 for      
-243AM2CG calculations of penetration matrix elements.                           
+243AM cG $Absolute photon intensity of 84|g was determined by 1969Ho10 and      
+243AM2cG 1971Fi01: I|g(84|g)=27.6% (1969Ho10), 23% {I2} (1971Fi01).             
+243AM cG $|a(L12)exp=0.12 {I2}; L12/L3=3 (1969Ho10). See 1970Gr36 and 1971Vo13  
+243AM2cG for calculations of penetration matrix elements.                       
 243AM  L 96.4      4  9/2-                                                      
 243AM  B             1.3     AP          7.5     AP                             
 243AMS B EAV=140.06 98                                                          
@@ -1948,21 +1958,21 @@
 243AMF G FLAG=H                                                                 
 243AMX G L/T=0.72 20$M/T=0.20 17$N/T=0.08 8                                     
 243AMS G LC AP 64$MC AP 17.1$NC AP 4.7$OC AP 1.14$PC AP 0.193$QC AP 0.0051      
-243AM CG CC$for an analogous 9/2- to 7/2- transition of 5/2[523] band in        
-243AM2CG 237NP, MR=0.46 4 was determined.                                       
-243AM CG $EG=54.2 5 from level scheme.                                          
+243AM cG CC$for an analogous 9/2- to 7/2- transition of 5/2[523] band in        
+243AM2cG {+237}Np, |d=0.46 {I4} was determined.                                 
+243AM cG $E|g=54.2 {I5} from level scheme.                                      
 243AM  G 96.4      4  0.06   1  (E2)                    20.4  5  0.30     AP    
 243AML G FL=0.0                                                                 
 243AMF G FLAG=F                                                                 
 243AMS G LC=14.8 4$MC=4.15 10$NC=1.15 3$OC=0.274 7$PC=0.0438 11$QC=0.000152 4   
-243AM CG $EL12C LE 17 from ICE(L12)/RI(96.4) (1969HO10)                         
+243AM cG $|a(L12)exp|<17 from Ice(L12)/I|g(96.4) (1969Ho10)                     
 243AM  L 109.21    16 7/2+                                                      
 243AM  B             5       AP          6.9     AP                             
 243AMS B EAV=135.91 97                                                          
-243AM CB IB$From I(B- to 84-KEV level)+I(B- to 109-KEV level) AP 26, with I(B-  
-243AM2CB to 84-KEV level) AP 21 deduced from level scheme                       
+243AM cB IB$From I(|b{+-} to 84-keV level)+I(|b{+-} to 109-keV level)|?26, with 
+243AM2cB I(|b{+-} to 84-keV level)|?21 deduced from level scheme                
 243AM  G 25.2      3                                             8        AP   S
-243AM CG $GAMMA not observed. EG is from level scheme.                          
+243AM cG $|g not observed. E|g is from level scheme.                            
 243AM cG TI$The 25 |g is required by an intensity balance at the 109 level.     
 243AM2cG With I|b{+-} |? 5 and with I(|g+ce)(34 |g) taken |? 4, an intensity    
 243AM3cG balance gives I(|g+ce)(25|g) |? 8                                      
@@ -1980,23 +1990,24 @@
 243AMS B EAV=125.00 96                                                          
 243AM  G 34        AP                                            3.5      GT    
 243AM cG E$From 1969Ho01                                                        
-243AM CG TI$The authors (1969HO01) report ICE(L3) only. ICE(L3) value given in  
-243AM2CG Table 2 (1969HO10) is a typo and should be 0.05 2. The expected        
-243AM3CG multipolarity is M1+E2. ICE/ICE(L3)=3 for a pure M1 and 267 for pure   
-243AM4CG E2. The authors adopt a value of approximately 3 which makes the TI    
-243AM5CG value a lower limit assuming the M1 multipolarity.                     
+243AM cG TI$The authors (1969Ho01) report Ice(L3) only. Ice(L3) value given in  
+243AM2cG Table 2 (1969Ho10) is a typo and should be 0.05 {I2}. The expected     
+243AM3cG multipolarity is M1+E2. Ice/Ice(L3)=3 for a pure M1 and 267 for pure   
+243AM4cG E2. The authors adopt a value of approximately 3 which makes the       
+243AM5cG I(|g+ce) value a lower limit assuming the M1 multipolarity.            
 243AM  G 101.3        0.17   8  [E1]                    0.1315   0.04     AP   ?
 243AMS G LC=0.0987 14$MC=0.0244 4$NC=0.00658 10$OC=0.001589 23$PC=0.000266 4$   
 243AMS G QC=1.002E-5 14                                                         
-243AM CG $GAMMA was obscured by XKA2; energy is from level scheme.              
-243AM CG RI$Relative to RI(84G). Obtained from the observed I(XKA2)/I(XKA1)     
-243AM2CG =0.78 {I10}. This observed value was in excess of the reported value   
-243AM3CG of 0.57 in 1959WA11. Authors (1969HO10) report the excess of 0.21      
-243AM4CG relative to I(XKA1) was from the gamma intensity.                      
+243AM cG $|g was obscured by K|a{-2}| x ray; energy is from level scheme.       
+243AM cG RI$Relative to I|g(84|g). Obtained from the observed I(K|a{-2}| x      
+243AM2cG ray)/I(K|a{-1}| x ray) =0.78 {i10}. This observed value was in excess  
+243AM3cG of the reported value of 0.57 in 1959Wa11. Authors (1969Ho10) report   
+243AM4cG the excess of 0.21 relative to I(K|a{-1}| x ray) was from the gamma    
+243AMxcG intensity.                                                             
 243AM  L 189.2     11 (11/2+)                                                  ?
 243AM  G 45.8                                                    0.0028   AP   S
-243AM CG $Transition was not observed; EG from level scheme. I(|g+ce)           
-243AM2CG intensity of AP 0.0028 from intensity balance at the 189-KEV level.    
+243AM cG $Transition was not observed; E|g from level scheme. I(|g+ce)          
+243AM2cG intensity of |?0.0028 from intensity balance at the 189-keV level.     
 243AM  L 407.2     5                                                            
 243AM  B             0.002   AP          8.9     AP                             
 243AMS B EAV=45.69 86                                                           
@@ -2006,7 +2017,7 @@
 243AM2cG sample and an additional cycle of plutonium chemistry by 1969Ho10      
 243AM3cG verified that the 407.1 |g is associated with the decay of {+243}Pu    
 243AM cG TI$From 1969Ho10; authors assume a M1 transition with |a=0.564 from    
-243AM2cG BrICC (2008KI07)                                                       
+243AM2cG BrICC (2008Ki07)                                                       
 243AM  L 465.64    18 7/2+                                                      
 243AM  B             1.26    AP          5.5     AP                             
 243AMS B EAV=29.53 82                                                           
@@ -2018,12 +2029,12 @@
 243AMF G FLAG=A                                                                 
 243AMS G KC=0.641 9$LC=0.1286 19$MC=0.0313 5$NC=0.00856 12$OC=0.00215 3$        
 243AMS G PC=0.000412 6$QC=2.61E-5 4                                             
-243AM CG $EKC=0.6 1 from ICE(K)/RI(356.4) (1969Ho10).                           
+243AM cG $|a(K)exp=0.6 {I1} from Ice(K)/I|g(356.4) (1969Ho10).                  
 243AM  G 381.6     2  2.50   10 M1                      0.674    0.96     AP    
 243AMF G FLAG=H                                                                 
 243AMS G KC=0.532 8$LC=0.1066 15$MC=0.0259 4$NC=0.00709 10$OC=0.00178 3$        
 243AMS G PC=0.000341 5$QC=2.16E-5 3                                             
-243AM CG $EKC=0.6 1, ELC LE 0.15 from ICE(K)/RI(381.7) (1969Ho10).              
+243AM cG $|a(K)exp=0.6 {I1}, |a(L)exp|<0.15 from Ice(K)/I|g(381.7) (1969Ho10).  
 243AM  G 423.2     2                                                        *  ?
 243AM  G 465.7     5  0.001  LE [E1]                   0.01710   0.00023  LE    
 243AMF G FLAG=H                                                                 
@@ -2053,7 +2064,7 @@
 243AM2 H CUT=30-Sep-2013$                                                       
 243AM c  1958Ch38: {+243}Cm prepared by successive neutron captures in {+241}Am 
 243AM2c  using the NRX reactor followed by chemical separation.                 
-243AM3c  T{-1/2}=1.0 x10{+4} years {I1} for EC of {+243}Cm determined from      
+243AM3c  T{-1/2}=1.0 x10{+4} years {I1} for |e of {+243}Cm determined from      
 243AM4c  relative activity intensities and mass ratios in Cm and                
 243AM5c  activity in {+243}Am                                                   
 243CM  P 0.0          5/2+              29.1 Y    1              7.5      17    
@@ -2077,16 +2088,16 @@
 243AM4c  proportional counter, NaI detector and alpha pulser analyser.          
 243AM cA E$From 1969Fr01. Evaluators have increased energies by 1 keV, as       
 243AM2cA recommended by 1991Ry01, because of a change in calibration energy.    
-243AM CA IA$From 1969Fr01. Other measurement: 1956Ch77.                         
-243AM CA HF$R0(243AM)=1.490 4, average of r{-0}({+242}Pu)=1.4954 {I10} and      
-243AM2CA r{-0}({+244}Cm)=1.4851 {I24}, is used in calculations.                 
-243AM CG $I(K X-RAYS) AP 20 (1956Ch77).                                         
-243AM CG E$From 1956Ch77, except where noted                                    
-243AM CG RI$From 1956Ch77, except where noted.                                  
-243AM2CG Photon intensity per 100 ALPHA decays.                                 
+243AM cA IA$From 1969Fr01. Other measurement: 1956Ch77.                         
+243AM cA HF$r{-0}({+243}Am)=1.490 {I4}, average of r{-0}({+242}Pu)=1.4954 {i10} 
+243AM2cA and r{-0}({+244}Cm)=1.4851 {i24}, is used in calculations.             
+243AM cG $I(K x-rays)|?20 (1956Ch77).                                           
+243AM cG E$From 1956Ch77, except where noted                                    
+243AM cG RI$From 1956Ch77, except where noted.                                  
+243AM2cG Photon intensity per 100 |a decays.                                    
 243AM DG CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
-243AM CL E$From E|a and Q|a({+247}Bk) and least-square fit to E|g.              
-243AM CL T,J$From Adopted Levels.                                               
+243AM cL E$From E|a and Q|a({+247}Bk) and least-square fit to E|g.              
+243AM cL T,J$From Adopted Levels.                                               
 247BK  P 0.0           3/2-             1380 Y    250            5890     5     
 243AM  N 1.0                    1.0                                             
 243AM PN                                                                     2  
@@ -2099,13 +2110,14 @@
 243AM  G 41.8      2  1.3    AP[E1]                    1.33   3                S
 243AMS G  LC=0.991 19$MC=0.252 5                                                
 243AMS G  NC=0.0675 13$OC=0.0157 3$PC=0.00231 5$QC=6.32E-5 11                   
-243AM CG E$transition was not observed in 247BK A DECAY; EG is from 243PU B-    
-243AM2CG DECAY.                                                                 
-243AM CG RI$from RI(41.8G)/RI(84G)=3.3 3/100, measured in 243PU B- DECAY.       
+243AM cG E$transition was not observed in {+247}Bk |a decay; E|g is from        
+243AM2cG {+243}Pu |b{+-} decay.                                                 
+243AM cG RI$from I|g(41.8|g)/I|g(84|g)=3.3 {I3}/100, measured in {+243}Pu       
+243AMxcG |b{+-} decay.                                                          
 243AM  G 84        3  40     APE1                      0.214  22                
 243AMS G  LC=0.160 17$MC=0.040 4                                                
 243AMS G  NC=0.0107 11$OC=0.0026 3$PC=0.00042 4$QC=1.49E-5 13                   
-243AM CG M$from 243PU B- decay                                                  
+243AM cG M$from {+243}Pu |b{+-} decay                                           
 243AM  L 108       7  7/2+                                                      
 243AM  A 5688      5 13      1    31   7                                        
 243AM  L 143       7  (9/2+)                                                    
@@ -2117,7 +2129,7 @@
 243AM  G 265       10 30     AP(M1+E2)                 1.1    8                 
 243AMS G  KC=0.8 7$LC=0.23 7$MC=0.060 15                                        
 243AMS G  NC=0.016 4$OC=0.0041 11$PC=0.00074 23$QC=3.E-5 3                      
-243AM CG M$EKC AP 0.7 from XK/RI.                                               
+243AM cG M$|a(K)exp|?0.7 from K| x ray/I|g.                                     
 243AM  L 298       7  (5/2-)                                                    
 243AM  A 5501      5 7       1   4.7   12                                       
 243AM  L 344       7  (7/2-)                                                    
@@ -2129,7 +2141,7 @@
 243AM c  1970El07: {+242}Pu bombarded with 30 MeV {+3}He and |a-particle        
 243AM2c  beams from the Emperor tandem Van de Graaff of the University of       
 243AM3c  Rochester. The scattered deuterons and tritons were analyzed with an   
-243AM4c  ENGE split-pole magnetic spectrograph and recorded on photographic     
+243AM4c  Enge split-pole magnetic spectrograph and recorded on photographic     
 243AM5c  plates. The data were taken at |q=60|' for ({+3}He,d) and              
 243AM6c  |q=45|' for (|a,t) reaction.                                           
 243AM7c  The energy resolution for the ({+3}He,d) spectrum was 18 keV and       
@@ -2143,14 +2155,14 @@
 243AM2cL for pure and for Coriolis mixed configurations.                        
 243AM cL E$Average energy of ({+3}He,d) and (|a,t) spectra                      
 243AM CL BAND(A)   5/2[523] BAND MEMBER. THE 7/2- MEMBER AT 42 KEV WAS NOT SEEN.
-243AM2CL From the measured and calculated spectroscopic factors, 1970El07       
-243AM3CL concluded that the interactions between the 5/2[523] band and the      
-243AM4CL 3/2[521], 7/2[514] bands are weak.                                     
+243AM2cL From the measured and calculated spectroscopic factors, 1970El07       
+243AM3cL concluded that the interactions between the 5/2[523] band and the      
+243AM4cL 3/2[521], 7/2[514] bands are weak.                                     
 243AM CL BAND(B)   5/2[642] BAND MEMBER. THE 5/2+, 7/2+ AND 11/2+ MEMBERS AT    
-243AM2CL 84, 109 and 189 KEV, respectively, were not observed.                  
-243AM3CL The measured and calculated spectroscopic factors indicate existence   
-243AM4CL of strong CORIOLIS coupling between the 5/2[642] and 7/2[633] orbitals,
-243AM5CL and between the 5/2[642] orbital and the expected 9/2[624] orbital.    
+243AM2cL 84, 109 and 189 keV, respectively, were not observed.                  
+243AM3cL The measured and calculated spectroscopic factors indicate existence   
+243AM4cL of strong Coriolis coupling between the 5/2[642] and 7/2[633] orbitals,
+243AM5cL and between the 5/2[642] orbital and the expected 9/2[624] orbital.    
 243AM CL BAND(D)   3/2[521] BAND MEMBER.                                        
 243AM CL BAND(E)   7/2[633] BAND MEMBER.                                        
 243AM CL BAND(F)   7/2[514] BAND MEMBER?                                        
@@ -2169,7 +2181,7 @@
 243AM  L 423       5                                                            
 243AM  L 445       3                                                            
 243AM  L 466       5 7/2+                                                   E  ?
-243AM CL E         465.7 3 is adopted from 243PU B- DECAY.                      
+243AM cL E         465.7 {I3} is adopted from {+243}Pu |b{+-} decay.            
 243AM  L 466       5 (11/2-)                                                D   
 243AM  L 539       5 9/2+                                                   E   
 243AM  L 586       5                                                            
@@ -2186,22 +2198,22 @@
 243AM  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243AM2 H CUT=30-Sep-2013$                                                       
 243AM c  1981Be54: {+243}Am were bombarded with 17 MeV {+4}He ions              
-243AM2c  from the Oak Ridge EN Tandem Van de Graaff.  Elastically and           
+243AM2c  from the Oak Ridge E(n) Tandem Van de Graaff.  Elastically and         
 243AM3c  inelastically scattered |a's were detected with a split-pole magnetic  
 243AM4c  spectrometer. Cross sections at |q=150|' were measured, and excitation 
-243AM5C  probabilities relative to the elastic scattering peak were determined  
-243AM CL E$The energies of 7/2- and 9/2- states are from Adopted Levels,        
-243AM2CL others were measured by 1981Be54.                                      
-243AM CL J$From Adopted Levels.                                                 
+243AM5c  probabilities relative to the elastic scattering peak were determined  
+243AM cL E$The energies of 7/2- and 9/2- states are from Adopted Levels,        
+243AM2cL others were measured by 1981Be54.                                      
+243AM cL J$From Adopted Levels.                                                 
 243AM  L 0.0          5/2-                                                      
-243AM CL $MOME2=4.29 3 based on intrinsic quadrupole moment of 12.02 9 deduced  
-243AM2CL for the 42.4- and 96.4-KEV levels (1981Be54).                          
+243AM cL $Q=4.29 {I3} based on intrinsic quadrupole moment of 12.02 {I9} deduced
+243AM2cL for the 42.4- and 96.4-keV levels (1981Be54).                          
 243AM  L 42.20     227/2-                                                       
 243AM2 L BE2=6.89 10                                                            
-243AM CL $Intrinsic quadrupole moment=12.06 (1981Be54).                         
+243AM cL $Intrinsic quadrupole moment=12.06 (1981Be54).                         
 243AM  L 96.4      4 9/2-                                                       
 243AM2 L BE2=2.38 4                                                             
-243AM CL $Intrinsic quadrupole moment=11.98 (1981Be54).                         
+243AM cL $Intrinsic quadrupole moment=11.98 (1981Be54).                         
 243AM  L 162.3     10 11/2-                                                     
 243AM  L 238       1  13/2-                                                     
 
@@ -2209,7 +2221,7 @@
 243CM  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243CM2 H CUT=30-Sep-2013$                                                       
 243CM  Q -1508     5  5693.0 10 5575.1 10 6168.8  10   2012WA38                 
-243CM CQ $S(2N)=12662.4 {I16}; S(2P)=10351.1 {I10} (2012WA38)                   
+243CM cQ $S(2n)=12662.4 {i16}; S(2p)=10351.1 {i10} (2012Wa38)                   
 243CM c                                                                         
 243CM c  First identification: 1950Re55 using {+241}Am(n,|g){+242m}Am, |b       
 243CM2c  decay to {+242}Cm and then subsequent {+242}Cm(n,|g) followed by       
@@ -2302,8 +2314,8 @@
 243CM  L 0.0          5/2+              29.1 Y    1                         A   
 243CMX L XREF=ABC                                                               
 243CM2 L %EC=0.29 3$%A=99.71 3$%SF=5.3E-9 9                                     
-243CM CL $MOMM1=0.40 8 (from 1973Ab03 with the uncertainty recommended by       
-243CM2CL 2011STZZ)                                                              
+243CM cL $|m=0.40 {I8} (from 1973Ab03 with the uncertainty recommended by       
+243CM2cL 2011StZZ)                                                              
 243CM cL J$spin was measured by 1973Ab03 (electron paramagnetic resonance).     
 243CM2cL Orbital assignments are from measured |m values and (d,t) data         
 243CM cL T$recommended by 1989Ho24 from weighted average of the revised values  
@@ -2509,7 +2521,7 @@
 243CM cL J(E)$1/2[501] band member                                              
 243CM cL J(F)$Possible 3/2[631] band member                                     
 243CM cL J(H)$Possible 5/2[503] band member                                     
-243CM cL S$LABEL=d|s/d|W (|mb/sr)                                               
+243CM CL S$LABEL=d|s/d|W (|mb/sr)                                               
 243CM  L 0.0          5/2+                                       65       11A   
 243CM  L 42        2  7/2+                                       4        2 A   
 243CM  L 87        2  1/2+                                                  B   
@@ -2552,8 +2564,8 @@
 243BK  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243BK2 H CUT=30-Sep-2013$                                                       
 243BK  Q -2300     SY 7115   SY 3403   4  6874    4    2012WA38                 
-243BK CQ $DQ-=114; DSN=200 (2012WA38)                                           
-243BK C  S(2N)=13485 SY {I200}; S(2P)=8823 {I4} (2012WA38)                      
+243BK cQ $|DQ(|b{+-})=114; |DS(n)=200 (2012Wa38)                                
+243BK c  S(2n)=13485 syst {i200}; S(2p)=8823 {i4} (2012Wa38)                    
 243BK c                                                                         
 243BK c  First identification: 1950Th52 in |a particle bombardment of           
 243BK2c  Americium, chemical separation.                                        
@@ -2603,7 +2615,7 @@
 243BK CL BAND(A)$7/2[633] BAND. A=5.7 FOR B=0.0.                                
 243BK  XA247ES A DECAY (4.55 M)                                                 
 243BK  L 0.0          (3/2-)            4.6 H     2                             
-243BK2 L %EC+%B+ AP 99.85 (1953HU60,1956CH77) $%A AP 0.15                       
+243BK2 L %EC+%B+ AP 99.85 (1953Hu60,1956Ch77) $%A AP 0.15                       
 243BK cL T$from 1950Th52. Others: 4.5 h {I1} (1953Hu60), 4.5 h {I3}             
 243BK2cL (1956Ch77); note that  both are unpublished reports.                   
 243BK cL J$analogy with {+245}Bk suggests 3/2-,3/2[521] assignment; see also    
@@ -2680,8 +2692,8 @@
 243CF  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243CF2 H CUT=30-Sep-2013$                                                       
 243CF  Q -3757     SY 6467   SY 4033   SY 7418    SY   2012WA38                 
-243CF CQ $DQ-=236; DSN=115; DSP=230; DQA=100 (2012WA38)                         
-243CF CQ $S(2N)=14478 SY {I201}; S(2P)=7290 SY {I114} (2012WA38)                
+243CF cQ $|DQ(|b{+-})=236; |DS(n)=115; |DS(p)=230; |DQ(|a)=100 (2012Wa38)       
+243CF cQ $S(2n)=14478 syst {i201}; S(2p)=7290 syst {i114} (2012Wa38)            
 243CF c                                                                         
 243CF c  First identification: 1967Fi04 using {+242}Cm,{+244}Cm({+3}He,xn)      
 243CF2c  followed by chemical separation and 1967Si08 using                     
@@ -2823,9 +2835,9 @@
 243CF    247FM A DECAY (5.1 S)         2006HE27                  14NDS    201408
 243CF  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243CF2 H CUT=30-Sep-2013$                                                       
-243CF C  {+247}Fm-%|a decay: from %IT=12 {I2} measured in 2006He27 based on     
-243CF2C  number of correlations between |a({+251m}No)-|a({+247m}Fm) and         
-243CF3C  |a({+251m}No)-|a({+247}Fm).                                            
+243CF c  {+247}Fm-%|a decay: from %IT=12 {i2} measured in 2006He27 based on     
+243CF2c  number of correlations between |a({+251m}No)-|a({+247m}Fm) and         
+243CF3c  |a({+251m}No)-|a({+247}Fm).                                            
 243CF c  2006He27: {+247}Fm activity from |a decay chain of {+255}Rf produced   
 243CF2c  in {+207}Pb({+50}Ti,2n), E({+50}Ti)=4.85 MeV/nucleon and |a decay of   
 243CF3c  {+251}No produced in {+206}Pb({+48}Ca,3n), E({+48}Ca)=4.8              
@@ -2861,8 +2873,8 @@
 243ES  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243ES2 H CUT=30-Sep-2013$                                                       
 243ES  Q -4616     SY 8124   SY 1928   SY 8072    10   2012WA38                 
-243ES CQ $DQ-=299; DSN=329; DSP=207 (2012WA38)                                  
-243ES CQ $S(2N)=15258 SY {I306}; S(2P)=5863 SY {I288} (2012WA38)                
+243ES cQ $|DQ(|b{+-})=299; |DS(n)=329; |DS(p)=207 (2012Wa38)                    
+243ES cQ $S(2n)=15258 syst {i306}; S(2p)=5863 syst {i288} (2012Wa38)            
 243ES c                                                                         
 243ES c  First identification: 1973Es02 using {+233}U({+15}N,5n) with           
 243ES2c  excitation function.                                                   
@@ -2889,7 +2901,7 @@
 243ES  XB247MD A DECAY (0.25 S)                                                 
 243ES  L 0.0+X        (7/2+)            21 S      2                             
 243ESX L XREF=A                                                                 
-243ES2 L %A=61 6$%EC+%B+=39 6$%SF<1 (2010AN08)                                  
+243ES2 L %A=61 6$%EC+%B+=39 6$%SF<1 (2010An08)                                  
 243ES cL %A$from the ratio of correlated {+247}Md-{+243}Es parent-daughter |a   
 243ES2cL decays and uncorrelated {+247}Md |a decays (2010An08). Other:          
 243ES3cL estimation of %|a>30 and %|e<70 by 1973Es02 from intensities of |a's   
@@ -2927,9 +2939,9 @@
 243ES2 H CUT=30-Sep-2013$                                                       
 243ES c  2010An08,2005He27: {+247}Md activity produced in the                   
 243ES2c  {+209}Bi({+40}Ar,2n) reaction with                                     
-243ES3c  E({+40}Ar)=187 MeV. Evaporation residues (ER) separated with the       
+243ES3c  E({+40}Ar)=187 MeV. Evaporation residues (Er) separated with the       
 243ES4c  velocity filter SHIP and implanted into a position sensitive Si strip  
-243ES5c  detector.  Measured E|a, I|a, ER-|a(t), ER-SF(t), E|g, I|g using an    
+243ES5c  detector.  Measured E|a, I|a, Er-|a(t), Er-SF(t), E|g, I|g using an    
 243ES6c  array of position sensitive Si detectors and an HPGe detector. Earlier 
 243ES7c  preliminary results given in 2006An13, 2004He23.                       
 243ES D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
@@ -2942,7 +2954,7 @@
 247MD  P 0.0          (7/2-)            1.2 S     1              8764     10    
 247MD cP           %|a: from 2010An08.  %SF is given as <0.1% in their Table 1, 
 247MD2cP but <1% in  their Figure 4.                                            
-247MD cP T$from evaporation residue (ER)-8416|a(t) correlations.                
+247MD cP T$from evaporation residue (Er)-8416|a(t) correlations.                
 247MD2cP Note that there is some                                                
 247MD3cP inconsistency in 2010An08, with T{-1/2}=1.2 s {I1} quoted in the text  
 247MD4cP and Table 1, however, T{-1/2}=1.3 s {I1} is given in Figure 2 and      
@@ -2952,7 +2964,7 @@
 243ES cA E$tentative assignment based on measured T{-1/2}|?1.3 s, in agreement  
 243ES2cA with {+247}Md ground state T{-1/2}.                                    
 243ES  L 0.0+X        (7/2+)            23 S      2                             
-243ES2 L %A=61 6$%EC+%B+=39 6$%SF<1 (2010AN08)                                  
+243ES2 L %A=61 6$%EC+%B+=39 6$%SF<1 (2010An08)                                  
 243ES cL %A$from the ratio of correlated {+247}Md-{+243}Es parent-daughter |a   
 243ES2cL decays and uncorrelated {+247}Md |a decays (2010An08). Other:          
 243ES3cL estimation of %|a>30 and %|e<70 by 1973Es02 from intensities of |a's   
@@ -2982,18 +2994,18 @@
 243ES  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243ES2 H CUT=30-Sep-2013$                                                       
 243ES c  {+247}Md activity produced in the {+209}Bi({+40}Ar,2n) reaction with   
-243ES2c  E({+40}Ar)=187 MeV. Evaporation residues (ER) separated with the       
+243ES2c  E({+40}Ar)=187 MeV. Evaporation residues (Er) separated with the       
 243ES3c  velocity filter SHIP and implanted into a position sensitive Si strip  
-243ES4c  detector.  Measured E|a, I|a, ce, ER-|a, ER-|a|g, |a|g coincidences,   
-243ES5c  ER-|a(t), ER-SF(t), E|g, I|g using an array of position sensitive Si   
+243ES4c  detector.  Measured E|a, I|a, ce, Er-|a, Er-|a|g, |a|g coincidences,   
+243ES5c  Er-|a(t), Er-SF(t), E|g, I|g using an array of position sensitive Si   
 243ES6c  detectors and an HPGe detector. Subset of results given in 2006An13.   
 243ES cA HF$r{-0}({+243}Es)=1.487 {I20} is used to calculate the hindrance      
 243ES2cA factor. This r{-0} is the same value used for the 1.2-second {+247}Md  
 243ES3cA |a decay.                                                              
 247MD  P 0.0+X        (1/2-)            0.25 S    4              8764     10    
 247MD cP           %|a: from 2010An08.                                          
-247MD cP T$from evaporation residue (ER)-|a(t) in 2010An08.                     
-247MD2cP Other: 0.27 s {I7} from ER-SF(t) in 2010An08.                          
+247MD cP T$from evaporation residue (Er)-|a(t) in 2010An08.                     
+247MD2cP Other: 0.27 s {I7} from Er-SF(t) in 2010An08.                          
 243ES  N                        0.79   5                                        
 243ES  A 8660      2017      5                                                  
 243ES cA E$tentative assignment based on measured T{-1/2}|?0.28 s, in agreement 
@@ -3011,9 +3023,9 @@
 243FM  H TYP=FUL$AUT=C.D. Nesaraja, E.A. McCutchan$CIT=NDS 121, 695 (2014)$     
 243FM2 H CUT=30-Sep-2013$                                                       
 243FM  Q              7107   SY 2726   SY 8.69E+3 5    2012WA38                 
-243FM CQ $DSN=455; DSP=334 (2012WA38).                                          
-243FM CQ $S(2N)=15905 SY {I368}; S(2P)=4541 SY {I272}; Q(ECP)=2688 SY {I216}    
-243FM2CQ (2012WA38)                                                             
+243FM cQ $|DS(n)=455; |DS(p)=334 (2012Wa38).                                    
+243FM cQ $S(2n)=15905 syst {i368}; S(2p)=4541 syst {i272}; Q(|ep)=2688 syst     
+243FM2cQ {i216} (2012Wa38)                                                      
 243FM c                                                                         
 243FM c  1981Mu12: first identification using {+206}Pb({+40}Ar,3n) with         
 243FM2c  E({+40}Ar)=194 MeV. Assignment of 8546-MeV |a activity to {+243}Fm     
@@ -3021,10 +3033,10 @@
 243FM4c  chosen to maximize for 3n channel, and that the observed |a activity   
 243FM5c  could not be assigned to any other nucleus.                            
 243FM c  2008Kh10: {+206}Pb({+40}Ar,3n) with E({+40}Ar)=180-204 MeV.            
-243FM2c  Evaporation residues (ER) separated with the velocity filter SHIP and  
+243FM2c  Evaporation residues (Er) separated with the velocity filter SHIP and  
 243FM3c  implanted into a position-sensitive Si detector.  Fm isotopes          
-243FM4c  identified through TOF and ER-|a and ER-SF correlations. Measured      
-243FM5c  E|a, I|a, ER-|a(t), ER-SF(t) using 7 position-sensitive Si detectors   
+243FM4c  identified through tof and Er-|a and Er-SF correlations. Measured      
+243FM5c  E|a, I|a, Er-|a(t), Er-SF(t) using 7 position-sensitive Si detectors   
 243FM6c  (implantation detector and 6 additional Si detectors mounted in the    
 243FM7c  backward hemisphere); deduced T{-1/2} and branching.  |g-rays          
 243FM8c  measured with an HPGe clover detector; no isomers were identified.     
@@ -3048,11 +3060,11 @@
 243FM c  1973Ta30: partial half-life for T{-1/2}(|e decay) calculated from |b   
 243FM2c  gross theory.                                                          
 243FM  L 0.0          (7/2-)            231 MS    9                             
-243FM2 L %A=91 3$%SF=9 1$%EC+%B+ LT 10 (2008KH10)                               
-243FM cL T$from evaporation residue (ER)-|a(t) in 2008Kh10 with 1400            
+243FM2 L %A=91 3$%SF=9 1$%EC+%B+ LT 10 (2008Kh10)                               
+243FM cL T$from evaporation residue (Er)-|a(t) in 2008Kh10 with 1400            
 243FM2cL measured correlations. Other:                                          
-243FM3cL 221 ms {I12} from ER-SF(t) (2008Kh10); 180 ms {I+80-40} (1981Mu12)     
-243FM4cL from 10 ER-|a correlations.                                            
+243FM3cL 221 ms {I12} from Er-SF(t) (2008Kh10); 180 ms {I+80-40} (1981Mu12)     
+243FM4cL from 10 Er-|a correlations.                                            
 243FM cL J$analogy with {+237}Pu and {+235}U suggest J|p=7/2- of the 7/2[743]   
 243FM2cL Nilsson state. The 1/2[631] state is 0.0765 keV above the 7/2[743]     
 243FM3cL state in {+235}U, 145.5 keV in {+237}Pu, |?152 keV in {+239}Cm, and    
