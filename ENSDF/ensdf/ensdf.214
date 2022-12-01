@@ -8,22 +8,21 @@
 214  #c       Upton, New York 11973, USA                                        
 214   c  ABST$Experimental nuclear structure and decay data are evaluated for   
 214  2c  all of 12 known nuclides of mass 214 (Hg, Tl, Pb, Bi, Po, At, Rn, Fr,  
-214  3c  Ra, Ac, Th, Pa). For each nuclide, detailed evaluated                  
-214  4c  spectroscopic information is presented in each reaction and decay, and 
-214  5c  the best values combining all available data are recommended for level 
+214  3c  Ra, Ac, Th, Pa). For each nuclide, detailed evaluated spectroscopic    
+214  4c  information is presented in each reaction and decay, and the best      
+214  5c  values combining all available data are recommended for level          
 214  6c  properties, |g and |b radiations, and other spectroscopic properties   
-214  7c  in the Adopted Levels and Gammas.                                      
-214  8c  The present evaluation supersedes the earlier one on A=214             
-214  6c  by S. -C. Wu (2009Wu02), published in {BNuclear Data Sheets}           
-214  7c  110, 681 (2009).                                                       
+214  7c  in the Adopted Levels and Gammas.  The present evaluation supersedes   
+214  8c  the earlier one on A=214 by S. -C. Wu (2009Wu02), published in         
+214  6c  {BNuclear Data Sheets} 110, 681 (2009).                                
 214   c  CUT$All data received prior to May 1, 2021 have been considered in     
-214  2c  adopting the properties given in this evaluation.                      
-214  3c  Main bibliographic source was the NSR database (2014Pr09) at Brookhaven
-214  4c  laboratory webpage: www.nndc.bnl.gov/nsr/                              
-214   c  COMM$Theoretical total conversion coefficients are                     
-214  2c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
-214  3c  an implicit uncertainty of 1.4% when not stated. Q values and particle-
-214  4c  separation energies have been adopted from 2021Wa16 (AME-2020).        
+214  2c  adopting the properties given in this evaluation.  Main bibliographic  
+214  3c  source was the NSR database (2014Pr09) at Brookhaven laboratory        
+214  4c  webpage: www.nndc.bnl.gov/nsr/                                         
+214   c  COMM$Theoretical total conversion coefficients are calculated using    
+214  2c  the BrIcc code (2008Ki07) for frozen-orbit option with an implicit     
+214  3c  uncertainty of 1.4% when not stated. Q values and particle- separation 
+214  4c  energies have been adopted from 2021Wa16 (AME-2020).                   
 214   c  ACKN$First of all, the author's appreciation is given to all the       
 214  2c  evaluators of earlier evaluations that have provided invaluable        
 214  3c  resources for this work. The authors are thankful to the reviewer for  
@@ -34,8 +33,7 @@
 214  8c  articles to facilitate the evaluation process.                         
 214   C  CIT$NDS 175, 1 (2021)                                                  
 214   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
-214  xc  Science, U.S. Department of Energy under contract                      
-214  xc  DE-AC02-98CH10946.                                                     
+214  xc  Science, U.S. Department of Energy under contract DE-AC02-98CH10946.   
 
 214HG    ADOPTED LEVELS                                          21NDS    202106
 214HG  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
@@ -56,7 +54,7 @@
 214HG  L 0            0+                                                        
 214HG2 L %B-=100$%B-N=?                                                         
 214HG cL $Only the |b{+-} and |b{+-}-delayed neutron decays are expected.       
-214HG CL $Calculated %B-N=10 (2019Mo01)                                         
+214HG cL $Calculated %|b{+-}n=10 (2019Mo01)                                     
 214HG cL T$Experimental lower limit: 300 ns based on the minimum                
 214HG2cL time-of-flight through FRS (2006Ca30); Actual halflife is expected to  
 214HG3cL be much longer based on                                                
@@ -103,8 +101,8 @@
 214PB2cL transitions with the assumption that the isomer is predominantly a     
 214PB3cL fully aligned pair of neutrons with a ({Ig{-9/2}}){+2} configuration   
 214PB4cL (2012Go19).                                                            
-214PB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1, MR=1.00 FOR     
-214PB2CG E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                        
+214PB cG MR$If no value given it was assumed |d=1.00 for E2/M1, |d=1.00 for     
+214PB2cG E3/M2 and |d=0.10 for the other multipolarities                        
 214PB cG E$From {+9}Be({+238}U,X|g).                                            
 214PB D  CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
 214PB  XA218PO A DECAY (3.097 M)                                                
@@ -208,7 +206,7 @@
 214BI  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214BI2 H CUT=1-May-2021$                                                        
 214BI  Q 3269      11 4040   12 5286   13 5621    3    2021WA16                 
-214BI cQ $S(2n)=9225 {I11};  S(2p)=14230 (syst) {I200} (2021WA16 )              
+214BI cQ $S(2n)=9225 {I11};  S(2p)=14230 (syst) {I200} (2021Wa16 )              
 214BI c  {+214}Bi (RaC) was first identified as a descendent of {+226}Ra decay  
 214BI2c  chain, by Rutherford and Barnes (1904Ru04) in a study of radiations    
 214BI3c  from radium ({+226}Ra), as reviewed in article 2013Fr04.               
@@ -647,7 +645,7 @@
 214PO2cG {+208}Pb({+16}O,X|g).                                                  
 214PO cL E$From least square fit to E|g's by evaluator. 1.0-keV uncertainty     
 214PO2cL assumed when not reported.                                             
-214PO cL BAND(A)$Yrast cascade                                                  
+214PO CL BAND(A)$Yrast cascade                                                  
 214PO D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 214PO  XA218RN A DECAY                                                          
 214PO  XB214BI B- DECAY                                                         
@@ -1669,8 +1667,8 @@
 214POS G PC=8.50E-6 12                                                          
 214PO cG E$weighted average of 268.57 {I20} (1982Ak03), 269.0 {I7} (1989Si17)   
 214PO2cG and 268.60 {I6} (1993Di09,1994Mo06).                                   
-214PO CG RI$weighted average of 0.031 {I8} (1982Ak03), 0.06 {I2} (1989Si17),    
-214PO2CG 0.035 {I4} (1994Mo06) and 0.059 {I28} (2000Sa32).                      
+214PO cG RI$weighted average of 0.031 {i8} (1982Ak03), 0.06 {i2} (1989Si17),    
+214PO2cG 0.035 {i4} (1994Mo06) and 0.059 {i28} (2000Sa32).                      
 214PO  G 528.30    8  0.016  6                                               C  
 214POF G FLAG=S                                                                 
 214PO cG E$weighted average of 528.42 {I24} (1982Ak03), 528 {I1} (1989Si17)     
@@ -4171,14 +4169,14 @@
 214RN2 H CUT=1-May-2021$                                                        
 214RN c  2019Pa45: {+218}Ra was the decay product of {+222}Th produced in       
 214RN2c  reaction {+208}Pb({+18}O,4n) with a beam at 95 MeV; evaporation        
-214RN3c  residues (ER) were separated in-flight by the RITU gas-filled          
+214RN3c  residues (Er) were separated in-flight by the RITU gas-filled          
 214RN4c  separator and implanted into one of the two double-sided               
 214RN5c  silicon-strip detectors (DSSD) at the focal plane; charged particles   
 214RN6c  emitted from the implants were detected by an array of p-i-n-diode     
 214RN7c  detectors; x- and |g-rays from the implants were detected by three     
 214RN8c  clover HPGe detectors surrounding the DSSDs. E|a and T{-1/2} were      
-214RN9c  measured by ER-|a-|a time and position correlations.                   
-214RN c  $Other measurements: 1970Va13, 1970To07 and 1986Ki13.                  
+214RN9c  measured by Er-|a-|a time and position correlations.                   
+214RN c  $ Other measurements: 1970Va13, 1970To07 and 1986Ki13.                 
 214RN cA HF$r{-0}({+214}Rn)=1.5631 {I19} is calculated from HF(8383|a)=1.0.     
 214RN D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 218RA  P 0.0          0+                25.91 US  14             8540     3     
@@ -4226,10 +4224,10 @@
 214RN cL E$From a least squares fit to adopted E|g's by evaluators, unless      
 214RN2cL otherwise noted.                                                       
 214RN cL J$From assignments in 1987Dr08.                                        
-214RN CL J(A)$CONF=(|p h{-9/2}){++4}(|n g{-9/2}){++2}                           
-214RN CL J(B)$CONF=(|p h{-9/2}){++4}(|n g{-9/2})(|n i{-11/2})                   
-214RN CL J(D)$CONF=(|p h{-9/2}){++3}(|p i{-13/2})(|n g{-9/2}){++2}              
-214RN CL J(E)$CONF=(|p h{-9/2}){++4}(|n i{-11/2})(|n j{-15/2})                  
+214RN cL J(A)$Configuration=({+}|p h{-9/2}){++4}(|n g{-9/2}){++2}               
+214RN cL J(B)$Configuration=({+}|p h{-9/2}){++4}(|n g{-9/2})(|n i{-11/2})       
+214RN cL J(D)$Configuration=({+}|p h{-9/2}){++3}(|p i{-13/2})(|n g{-9/2}){++2}  
+214RN cL J(E)$Configuration=({+}|p h{-9/2}){++4}(|n i{-11/2})(|n j{-15/2})      
 214RN D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 214RN PN                                                                     5  
 214RN  G 29.7         1.8    3                                                  
@@ -4311,7 +4309,7 @@
 214RN2 L %IT=95.7 10$%A=4.3 10                                                  
 214RN cL T$unweighted average of 7.3 ns {I15} (1981Go06); 9 ns {I1} (1983Lo01)  
 214RN2cL and 3.3 ns {I2} (1987Dr08).                                            
-214RN cL $%IT,%A$from I|a=I(10630 from 8+)/I(9040 from g.s.)=0.043              
+214RN cL $%IT,%|a$ from I|a=I(10630 from 8+)/I(9040 from g.s.)=0.043            
 214RN2cL {I7} assuming I(IT from 8+)=I(|a from g.s.) with additional %15        
 214RN3cL uncertainty due to side feeding to states below 8+ (1981Go06); other:  
 214RN4cL %|a|<14% from partial T{-1/2}|a(8+ to 0+)|?100 ns and T{-1/2}|a(8+ to  
@@ -4626,7 +4624,7 @@
 214FRS G LC=25 8$MC=6.0 21$NC=1.6 5$OC=0.35 11$PC=0.055 14$QC=0.00281 8         
 214FR  L 638       5  (11+)             103 NS    4                         R   
 214FRX L XREF=B                                                                 
-214FR2 L MOME2=0.82 22 (1995NE06) $MOMM1=5.62 7 (1994BY01)                      
+214FR2 L MOME2=0.82 22 (1995Ne06) $MOMM1=5.62 7 (1994By01)                      
 214FR cL MOMM1$from {Ig}=0.511 {I6} of TDPAD measurement (1994By01).            
 214FR cL MOME2$LEMS measurement (1995Ne06).                                     
 214FR cL J$M2 to (9-)                                                           
@@ -4684,7 +4682,7 @@
 214FR  G 998.0     3  100       (D)                                             
 214FR  L 1661      5  (14-)             11 NS     2                         P   
 214FRX L XREF=B                                                                 
-214FR2 L MOMM1=8.5 4 (1994BY01)                                                 
+214FR2 L MOMM1=8.5 4 (1994By01)                                                 
 214FR cL MOMM1$from {Ig}=0.61 {I3} of TDPAD measurement; combined value with    
 214FR2cL {Ig}(1732,(15-)) (1994By01).                                           
 214FR cL J$M1 to (13-); M2 to (12+); E3 to (11+)                                
@@ -4836,7 +4834,7 @@
 214FR  G 891.2     5  24     LE                        0.003775                ?
 214FR  L 4316.5+X  3  (27-)             8.0 NS    2                         S   
 214FRX L XREF=B                                                                 
-214FR2 L MOMM1=+19.7 8 (1994BY01)                                               
+214FR2 L MOMM1=+19.7 8 (1994By01)                                               
 214FR cL MOMM1$from {Ig}=0.73 {I3} of TDPAD measurement (1994By01).             
 214FR cL J$E2 to (25-); E3 to (24+)                                             
 214FR  G 87.3      3  50     30 E2                      16.6  4                 
@@ -4958,7 +4956,7 @@
 214FRS G PC=0.000200 31$QC=1.02E-5 32                                           
 214FR  L 6475+Y       (33+)             108 NS    7                             
 214FRX L XREF=B                                                                 
-214FR2 L MOME2=2.2 5 (1995NE06) $MOMM1=+22 3 (1994BY01)                         
+214FR2 L MOME2=2.2 5 (1995Ne06) $MOMM1=+22 3 (1994By01)                         
 214FR cL MOMM1$from {Ig}=0.68 {I1} of TDPAD measurement (1994By01).             
 214FR cL MOME2$LEMS measurement (1995Ne06).                                     
 214FR cL J$Proposed configuration= ((|p h{-9/2}){++3}(|p i{-13/2})(|n           
@@ -5022,18 +5020,18 @@
 214FR2 H CUT=1-May-2021$                                                        
 214FR c  2017Su18: {+218}Ac was the decay product of {+222}Pa produced in       
 214FR2c  reactions {+187}Re({+40}Ar,|a3n) with pulsed beams at 188 MeV;         
-214FR3c  evaporation residues (ER) were separated in-flight by the recoil       
+214FR3c  evaporation residues (Er) were separated in-flight by the recoil       
 214FR4c  separator SHANS and implanted to a double-sided strip Si detector      
 214FR5c  (DSSSD). |a decay of {+218}Ac was studied by                           
-214FR6c  ER-(|a{-1})-(|a{-2})-(|a{-3}) chains using time and position           
+214FR6c  Er-(|a{-1})-(|a{-2})-(|a{-3}) chains using time and position           
 214FR7c  correlations.                                                          
 214FR c  2019Mi08: {+218}Ac was the decay product of {+222}Pa produced in       
 214FR2c  reactions {+181}Ta({+48}Ca,3n){+226}Np or                              
 214FR3c  {+181}Ta({+48}Ca,3n){+222}Pa with pulsed beams at 212, 217 and 226     
-214FR4c  MeV; evaporation residues (ER) were separated in-flight by the         
+214FR4c  MeV; evaporation residues (Er) were separated in-flight by the         
 214FR5c  velocity filter SHIP and investigated using the COMPASS decay          
 214FR6c  spectroscopy station with digital electronics at the focal plane. |a   
-214FR7c  decay of {+218}Ac was studied by ER-(|a{-1})-(|a{-2})-(|a{-3}) chains  
+214FR7c  decay of {+218}Ac was studied by Er-(|a{-1})-(|a{-2})-(|a{-3}) chains  
 214FR8c  using time and position correlations.                                  
 214FR cA HF$r{-0}({+214}Fr)=1.566 {I14}, unweighted average of                  
 214FR2cA r{-0}({+212}Rn)=1.5433 {I36},  r{-0}({+214}Rn)=1.5655 {I13},           
@@ -5061,7 +5059,7 @@
 214FR6c  T{-1/2}, g-factors.                                                    
 214FR c  1993De26: {+206}Pb({+11}B,3n|g), E({+11}B)=64-80 MeV,                  
 214FR2c  {+208}Pb({+11}B,5n|g), E({+11}B)=64-80 MeV; pulsed beam,               
-214FR3c  Compton-suppressed Ge detectors, BGO filter array, LN{-2} cooled       
+214FR3c  Compton-suppressed Ge detectors, BGO filter array, L(n){-2} cooled     
 214FR4c  Si(Li) detector; measured E|g, I|g, I(ce), |g|g, |g(t), |g|g(t),       
 214FR5c  |g(|q). {+214}Fr deduced levels, J|p, T{-1/2}.                         
 214FR c  Others: 1968Va18, 1968To10, 1970To18.                                  
@@ -5082,13 +5080,14 @@
 214FR2cL noted.                                                                 
 214FR cL J$As proposed by 1994By01 based on |g multipolarities and on           
 214FR2cL comparison with shell-model calculations.                              
-214FR CL J(B)$CONF=((P,h9/2,+5)(N,g9/2)).                                       
-214FR CL J(R)$CONF=((P,h9/2,+4)(P,i13/2)(N,g9/2)).                              
-214FR CL J(O)$CONF=((P,h9/2,+4)(P,f7/2)(N,g9/2)).                               
-214FR CL J(P)$CONF=((P,h9/2,+4)(P,i13/2)(N,j15/2)).                             
-214FR CL J(G)$CONF=((P,h9/2,+5)(N,j15/2))                                       
-214FR CL J(K)$CONF=((P,h9/2,+3)(P,i13/2)(P,f7/2)(N,g9/2))                       
-214FR CL J(S)$CONF=((P,h9/2,+3)(P,i13/2,+2)(N,g9/2))                            
+214FR cL J(B)$Configuration=((|p h{-9/2}){++5}(|n g{-9/2})).                    
+214FR cL J(R)$Configuration=((|p h{-9/2}){++4}(|p i{-13/2})(|n g{-9/2})).       
+214FR cL J(O)$Configuration=((|p h{-9/2}){++4}(|p f{-7/2})(|n g{-9/2})).        
+214FR cL J(P)$Configuration=((|p h{-9/2}){++4}(|p i{-13/2})(|n j{-15/2})).      
+214FR cL J(G)$Configuration=((|p h{-9/2}){++5}(|n j{-15/2}))                    
+214FR cL J(K)$Configuration=((|p h{-9/2}){++3}(|p i{-13/2})(|p f{-7/2})(|n      
+214FRxcL g{-9/2}))                                                              
+214FR cL J(S)$Configuration=((|p h{-9/2}){++3}(|p i{-13/2}){++2}(|n g{-9/2}))   
 214FR D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 214FR PN                                                                     5  
 214FR  G 159.0        22     LE                                                 
@@ -6003,7 +6002,7 @@
 214RA  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214RA2 H CUT=1-May-2021$                                                        
 214RA c  2006Ku26:  {+214m}Ra was produced in {+170}Er({+48}Ca,4n) reaction     
-214RA2c  with a beam at 4.25 and 4.30 MeV/A; evaporation residues (ER) were     
+214RA2c  with a beam at 4.25 and 4.30 MeV/A; evaporation residues (Er) were     
 214RA3c  separated in-flight by the velocity filter SHIP and implanted into     
 214RA4c  16-strip PIPS silicon detectors at the focal plane. |g rays from the   
 214RA5c  decay were detected by a clover detector with four HPGe crystals.      
@@ -6076,7 +6075,7 @@
 214RA4c  superconducting solenoidal electron spectrometer, Si(Li) detector;     
 214RA5c  measured E|g, I|g, |g(|q), |g|g(t), X|g(t), I(ce)(t), I|g(E,t),        
 214RA6c  I|g(|q,H,t). {+214}Ra deduced levels, J|p, T{-1/2}, g-factors, B(|l),  
-214RA7c  ICC.                                                                   
+214RA7c  |a.                                                                    
 214RA c  Others: 2004He25,1986AdZV,1979Ho06,1974Ya09,1971MaXH,1971MaXI.         
 214RA cG E,RI$From 1992St09.                                                    
 214RA cG M$Deduced from ce and |g(|q) data (1992St09).                          
@@ -6085,13 +6084,14 @@
 214RA cL J$Deduced from |g multipolarities and decay pattern by 1992St09        
 214RA2cL unless otherwise noted.                                                
 214RA cL T$From pulsed beam-|g(t), |g|g(t) (1992St09) unless otherwise noted.   
-214RA CL J(A)$CONF=(|p h{-9/2}){++6}                                            
-214RA CL J(B)$CONF=(|p h{-9/2}){++5}(|p f{-7/2})                                
-214RA CL J(D)$CONF=(|p h{-9/2}){++5}(|p i{-13/2})                               
-214RA CL J(E)$CONF=(|p h{-9/2}){++4}(|p f{-7/2}){++2})                          
-214RA CL J(F)$CONF=(|p h{-9/2}){++4}(|p f{-7/2})(|p i{-13/2})                   
-214RA CL J(G)$CONF=(|p h{-9/2}){++4}(|p i{-13/2}){++2}                          
-214RA CL J(J)$POSSIBLE CONF==(|p h{-9/2}){++3} (|pf{-7/2}){++2}(|p i{-13/2})    
+214RA cL J(A)$Configuration=({+}|p h{-9/2}){++6}                                
+214RA cL J(B)$Configuration=({+}|p h{-9/2}){++5}(|p f{-7/2})                    
+214RA cL J(D)$Configuration=({+}|p h{-9/2}){++5}(|p i{-13/2})                   
+214RA cL J(E)$Configuration=({+}|p h{-9/2}){++4}(|p f{-7/2}){++2})              
+214RA cL J(F)$Configuration=({+}|p h{-9/2}){++4}(|p f{-7/2})(|p i{-13/2})       
+214RA cL J(G)$Configuration=({+}|p h{-9/2}){++4}(|p i{-13/2}){++2}              
+214RA cL J(J)$Possible configuration==(|p h{-9/2}){++3} (|pf{-7/2}){++2}(|p     
+214RAxcL i{-13/2})                                                              
 214RA D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 214RA PN                                                                     5  
 214RA  L 0.0          0+                                                    A   
@@ -6471,7 +6471,7 @@
 214AC  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214AC2 H CUT=1-May-2021$                                                        
 214AC  Q -4262     17 7779   18 1201   17 7351.9  25   2021WA16                 
-214AC cQ $S(2n)=1.701E+4 {I3}; S(2p)=4629 {I16}; Q(|ep)=2699 {I14} (2021Wa16)   
+214AC cQ $S(2n)=17010 {I3}; S(2p)=4629 {I16}; Q(|ep)=2699 {I14} (2021Wa16)      
 214AC  XA218PA A DECAY (107 US)                                                 
 214AC  XB218PA A DECAY (0.13 MS)                                                
 214AC  L 0.0          5(+)              8.2 S     2                             
@@ -6507,12 +6507,12 @@
 214AC  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214AC2 H CUT=1-May-2021$                                                        
 214AC c  2020Zh01: {+218g}Pa was produced in {+182}W({+40}Ar,1p3n) reaction     
-214AC2c  with a beam at 190 MeV at HIRFL, China; evaporation residues (ER)      
+214AC2c  with a beam at 190 MeV at HIRFL, China; evaporation residues (Er)      
 214AC3c  were separated in-flight by the SHANS gas-filled separator and         
 214AC4c  implanted into PSSD silicon detectors at the focal plane. |g rays      
 214AC5c  from the decay were detected by a clover detector with four HPGe       
 214AC6c  crystals and two single crystal HPGe detectors. E|a, I|a and T{-1/2}   
-214AC7c  were measured by ER-|a- and ER-|a-|g time and position correlations.   
+214AC7c  were measured by Er-|a- and Er-|a-|g time and position correlations.   
 214AC8c  Measured E|a and I|a were assessed in comparison with those in         
 214AC9c  1979Sc09 and 2000He17.                                                 
 214AC c  Others: 1979Sc09 and 2000He17.                                         
@@ -6549,12 +6549,12 @@
 214AC  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214AC2 H CUT=1-May-2021$                                                        
 214AC c  2020Zh01: {+218m}Pa was produced in {+182}W({+40}Ar,1p3n) reaction     
-214AC2c  with a beam at 190 MeV at HIRFL, China; evaporation residues (ER)      
+214AC2c  with a beam at 190 MeV at HIRFL, China; evaporation residues (Er)      
 214AC3c  were separated in-flight by the SHANS gas-filled separator and         
 214AC4c  implanted into PSSD silicon detectors at the focal plane. |g rays      
 214AC5c  from the decay were detected by a clover detector with four HPGe       
 214AC6c  crystals and two single crystal HPGe detectors. E|a, I|a and T{-1/2}   
-214AC7c  were measured by ER-|a-|a time and position correlations.              
+214AC7c  were measured by Er-|a-|a time and position correlations.              
 214AC cA E$From 2020Zh01.                                                       
 214AC cL E,J$From the Adopted Levels.                                           
 214AC cA HF$Using r{-0}({+214}Ac)=1.510 {I23} from unweighted average of        
@@ -6570,9 +6570,9 @@
 214AC  L 0.0          5(+)              8.2 S     2                             
 214AC cL T$from the Adopted Levels.                                             
 214AC  A 9691      1590      GT423     LT                                       
-214AC cA E$from 2020Zh01, based on ER-|a1-|a2 correlation with |a2 as {+214}Ac  
+214AC cA E$from 2020Zh01, based on Er-|a1-|a2 correlation with |a2 as {+214}Ac  
 214AC2cA decay. The probability of being random is less than 3x10{+-27}.        
-214AC cA IA$estimated by evaluators from 9 ER-|a1 correlation events and 1      
+214AC cA IA$estimated by evaluators from 9 Er-|a1 correlation events and 1      
 214AC2cA |a-|g event observed in 2020Zh01.                                      
 214AC  L 91.8      4  (4+)                                                      
 214AC  G 92.2                                                                   
@@ -6580,7 +6580,7 @@
 214AC  A 9596      2110      LT863.3   GT                                       
 214AC cA E$from 2020Zh01, tentatively assigned based on |a-|g correlation with  
 214AC2cA probability of being random less than 2x10{+-3}.                       
-214AC cA IA$estimated by evaluators from 9 ER-|a1 correlation events and 1      
+214AC cA IA$estimated by evaluators from 9 Er-|a1 correlation events and 1      
 214AC2cA |a-|g event observed in 2020Zh01.                                      
 
 214TH    ADOPTED LEVELS, GAMMAS                                  21NDS    202106
@@ -6594,7 +6594,7 @@
 214TH2c  evaporation residual separation.                                       
 214TH c  2005Li17: {+9}Be({+238}U,X) E=1 GeV/nucleon, fragment separator        
 214TH c  Mass measurement: 2006MaZY                                             
-214TH CG E,RI,M$From 164DY(54CR,4NG) (2007Kh22).                                
+214TH cG E,RI,M$From {+164}Dy({+54}Cr,4n|g) (2007Kh22).                         
 214TH cL SEQ(A)$Yrast cascade                                                   
 214TH  XA218U A DECAY (0.51 MS)                                                 
 214TH  XB218U A DECAY (0.56 MS)                                                 
@@ -6618,8 +6618,8 @@
 214TH  L 2181.0    27 (8+)              1.21 US   12                        AM  
 214THX L XREF=C                                                                 
 214TH2 L %IT=100                                                                
-214TH cL T$weighted average of 1.18 |ms {I13} from implant-|a|g(t) (2021ZH24)   
-214TH2cL and 1.24 |ms {I12} from ER-|g(t) (2007Kh22)                            
+214TH cL T$weighted average of 1.18 |ms {I13} from implant-|a|g(t) (2021Zh24)   
+214TH2cL and 1.24 |ms {I12} from Er-|g(t) (2007Kh22)                            
 214TH cL $Possible configuration=|p[1h{-9/2}~#2f{-7/2}]                         
 214TH  G 89        2  100       (E2)                    19.5  23                
 214THB G BE2W=0.053 10                                                          
@@ -6628,10 +6628,10 @@
 214TH  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214TH2 H CUT=1-May-2021$                                                        
 214TH c  2005Le42,2007Le14: {+218}U was produced in {+182}W({+40}Ar,4n)         
-214TH2c  reaction with a beam at 186 MeV; evaporation residues (ER) were        
+214TH2c  reaction with a beam at 186 MeV; evaporation residues (Er) were        
 214TH3c  separated in-flight by the RITU gas-filled separator and implanted     
 214TH4c  into PAD or DSSD silicon detectors at the focal plane. E|a and         
-214TH5c  T{-1/2} were measured by ER-|a-|a time and position correlations.      
+214TH5c  T{-1/2} were measured by Er-|a-|a time and position correlations.      
 214TH cA HF$r{-0}({+214}Th)=1.512 {I17} is calculated from HF(8612|a)=1.0.      
 218U   P 0.0          0+                0.51 MS  +17-10          8775     9     
 218U  cP QP$from 2021Wa16.                                                      
@@ -6646,10 +6646,10 @@
 214TH  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214TH2 H CUT=1-May-2021$                                                        
 214TH c  2005Le42,2007Le14: {+218m}U was produced in {+182}W({+40}Ar,4n)        
-214TH2c  reaction with a beam at 186 MeV; evaporation residues (ER) were        
+214TH2c  reaction with a beam at 186 MeV; evaporation residues (Er) were        
 214TH3c  separated in-flight by the RITU gas-filled separator and implanted     
 214TH4c  into the PAD or DSSD silicon detectors at the focal plane. E|a and     
-214TH5c  T{-1/2} were measured by ER-|a-|a time and position correlations.      
+214TH5c  T{-1/2} were measured by Er-|a-|a time and position correlations.      
 214TH cA HF$Using r{-0}({+214}Th)=1.512 {I17} calculated from HF(8612|a)=1.0.   
 218U   P 2105         (8+)              0.56 MS  +26-14          8775     9     
 218U  cP QP$from 2021Wa16.                                                      
@@ -6675,11 +6675,11 @@
 214TH2 H CUT=1-May-2021$                                                        
 214TH c  Includes {+176}Hf({+40Ar,2n|g}) by 2021Zh24                            
 214TH c  2007Kh22: {+214}Th was produced in {+164}Dy({+54}Cr,4n) with a pulsed  
-214TH2c  beam at 246 MeV; evaporation residues (ER) were separated in-flight    
+214TH2c  beam at 246 MeV; evaporation residues (Er) were separated in-flight    
 214TH3c  by the velocity filter SHIP and implanted in 16 strip Si detectors at  
 214TH4c  the focal plane; |g rays from the decay were detected by a clover      
 214TH5c  detector with four HPGe crystals. Isomeric decay of {+214m}Th were     
-214TH6c  established by ER-|g-|a correlations. Measured E|g and I|g.            
+214TH6c  established by Er-|g-|a correlations. Measured E|g and I|g.            
 214TH c  2021Zh24: E{+40}Ar)=183, 190 MeV; evaporation residues separated       
 214TH2c  using the SHANS gas-filled recoil separator and implanted into         
 214TH3c  three position-sensitive silicon strip detectors (PSSDs).              
@@ -6698,8 +6698,8 @@
 214TH  G 639       1  104    12 (E2)                                            
 214TH  L 2181      3  8+                1.21 US   12                        AM  
 214TH2 L %IT=100                                                                
-214TH cL T$weighted average of 1.18 |ms {I13} from implant-|a|g(t) (2021ZH24)   
-214TH2cL and 1.24 |ms {I12} from ER-|g(t) (2007Kh22)                            
+214TH cL T$weighted average of 1.18 |ms {I13} from implant-|a|g(t) (2021Zh24)   
+214TH2cL and 1.24 |ms {I12} from Er-|g(t) (2007Kh22)                            
 214TH cL $Configuration=|p[1h{-9/2}~#2f{-7/2}]                                  
 214TH  G 89        2  4.9    16 (E2)                    19.5  23 106      35    
 
@@ -6707,12 +6707,12 @@
 214PA  H TYP=FUL$AUT=Shaofei Zhu and E. A. McCutchan$CIT=NDS 175, 1 (2021)$     
 214PA2 H CUT=1-May-2021$                                                        
 214PA  Q              8.27E+310 0      AP 8.27E+3 5    2021WA16                 
-214PA cQ $S(2n)=1.828E+4 {I12}, S(2p)=2.42E+3 {I8}; Q(|ep)=6.03E+3 {I8}         
+214PA cQ $S(2n)=18280 {I12}, S(2p)=2420 {I8}; Q(|ep)=6030 {I8}                  
 214PA2cQ (2021Wa16)                                                             
 214PA c  1995Ni05: Produced in {+170}Er({+51}V,7n) with a pulsed beam at        
-214PA2c  5.2-5.6 MeV/A; evaporation residues (ER) were separated in-flight by   
+214PA2c  5.2-5.6 MeV/A; evaporation residues (Er) were separated in-flight by   
 214PA3c  the velocity filter SHIP and implanted in PIPS detectors at the focal  
-214PA4c  plane. {+214}Pa was identified by ER-(|a)-(|a) time and position       
+214PA4c  plane. {+214}Pa was identified by Er-(|a)-(|a) time and position       
 214PA5c  correlations.                                                          
 214PA  L 0.0                            17 MS     3                             
 214PA2 L %A=100                                                                 
@@ -6731,10 +6731,10 @@
 214U  cQ QA$Deduced from E|a=8533 keV {I18} (2021Zh22)                          
 214U  c  2021Zh22: {+214}U was produced in {+182}W({+36}Ar,4n) with a beam at   
 214U 2c  184 MeV bombarding a {+182}W target with a thickness of 300-350        
-214U 3c  |mg/cm{+2}; evaporation residues (ER) were separated in-flight by the  
+214U 3c  |mg/cm{+2}; evaporation residues (Er) were separated in-flight by the  
 214U 4c  the gas-filled recoil separator SHANS and implanted in three 16-strip  
 214U 5c  position-sensitive silicon detectors (PSSDs) mounted side-by-side at   
-214U 6c  the focal plane. {+214}U was identified by ER-(|a)-(|a) time and       
+214U 6c  the focal plane. {+214}U was identified by Er-(|a)-(|a) time and       
 214U 7c  position correlations.                                                 
 214U   L 0.0          0+                0.52 MS  +95-21                         
 214U 2 L %A=100                                                                 
