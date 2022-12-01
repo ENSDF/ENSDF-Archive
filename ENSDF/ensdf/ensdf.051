@@ -15,28 +15,28 @@
  51  3c  various decay and reaction studies before March 2016. The experimental 
  51  4c  data for all known nuclei with mass number A=51 (Cl, Ar, K, Ca, Sc,    
  51  5c  Ti, V, Cr, Mn, Fe, Co, Ni) have been revised, updated, and             
- 51  6c  incorporated into the ENSDF data file. The data sets of levels,        
- 51  7c  gammas for {+51}Ca, {+51}Sc, {+51}Ti, {+51}Mn, and {+51}Fe are         
- 51  8c  expanded. The experimental methods, references, J|p arguments,         
- 51  9c  and necessary comments are given in the text.                          
- 51  ac  In addition, Q values have been updated based on 2012Wa38.             
+ 51  6c  incorporated into the ENSDF data file. The data sets of levels, gammas 
+ 51  7c  for {+51}Ca, {+51}Sc, {+51}Ti, {+51}Mn, and {+51}Fe are expanded. The  
+ 51  8c  experimental methods, references, J|p arguments, and necessary         
+ 51  9c  comments are given in the text.  In addition, Q values have been       
+ 51  ac  updated based on 2012Wa38.                                             
  51   c  CUT$All data available before March 1, 2016 have been considered.      
  51   C  CIT$NDS 144, 1 (2017)                                                  
- 51   c  The statistical analysis of |g-ray data has been carried out using     
- 51  2c  the Avetools code, and the deduced level schemes using GTOL code. The  
- 51  3c  direct feedings to excited states in |b{+-} and |e decays have         
- 51  4c  generally been computed from I(|g+ce) intensity balances at each       
+ 51   c  COMM$The statistical analysis of |g-ray data has been carried out      
+ 51  2c  using the Avetools code, and the deduced level schemes using GTOL      
+ 51  3c  code. The direct feedings to excited states in |b{+-} and |e decays    
+ 51  4c  have generally been computed from I(|g+ce) intensity balances at each  
  51  5c  level; the associated log| {Ift} values have been calculated using the 
- 51  6c  LOGFT code. The total internal conversion coefficients given here for  
- 51  7c  the assigned multipolarities and mixing ratios are                     
- 51  8c  theoretical values calculated using the BRICC code.                    
+ 51  6c  log| {Ift} code. The total internal conversion coefficients given here 
+ 51  7c  for the assigned multipolarities and mixing ratios are theoretical     
+ 51  8c  values calculated using the BRICC code.                                
  51   c  FUND$Supported by the China Institute of Atomic Energy, China          
 
  51CL    ADOPTED LEVELS                                          17NDS    201709
  51CL  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51CL2 H CUT=1-Mar-2016$                                                        
  51CL c  1990Le03: {+64}Ni({+48}Ca,X), E=44 MeV/nucleon; measured fragment      
- 51CL2c  spectra vs Z; magnetic spectrometer, TOF, |DE-E Method.                
+ 51CL2c  spectra vs Z; magnetic spectrometer, tof, |DE-E Method.                
  51CL3c  But no data were given.                                                
  51CL  Q 20980     SY1.52E3  SY          -17840  SY    2017WA10                 
  51CL cQ $Estimated uncertainties (2017Wa10): |DQ(|b{+-})=920, |DS(n)=920,      
@@ -616,15 +616,15 @@
  51SC  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51SC2 H CUT=1-Mar-2016$                                                        
  51SC cL           For shell-model calculations, see 1986Ku01, 2005Br18         
- 51SC C  {UOther Reactions}:                                                    
- 51SC C  51V(E,PI+) (1988SH35): E=200 MeV; measured PI+ spectra,                
- 51SC2C  SIGMA(E(PI),THETA(PI))                                                 
+ 51SC c  {UOther Reactions}:                                                    
+ 51SC c  {+51}V(e,|p{++}) (1988Sh35): E=200 MeV; measured |p+ spectra,          
+ 51SC2c  |s(E(|p),|q(|p))                                                       
  51SC  XA51CA B- DECAY                                                          
  51SC  XB48CA(A,P)                                                              
  51SC  XC48CA(48CA,XG)                                                          
  51SC  XF48CA(238U,XG)                                                          
  51SC  XG208PB(48CA,XG)                                                         
- 51SC CL SEQ(X)$ Strongly populated |g-ray sequence.                            
+ 51SC cL SEQ(X)$Strongly populated |g-ray sequence.                             
  51SC cL E         For states connected by gammas, E(level)'s are from          
  51SC2cL a least-squares fit to E|g.                                            
  51SC cL J(C)      From |s(|q) DWBA analysis for                                
@@ -862,7 +862,7 @@
  51SC c  Includes {+238}U({+48}Ca,X|g) E=330 MeV                                
  51SC c  E=210 MeV. Measured E|g using the Gammasphere array in deep-inelastic  
  51SC2c  heavy ion reactions.                                                   
- 51SC CL SEQ(A)$ Strongly populated |g-ray sequence.                            
+ 51SC cL SEQ(A)$Strongly populated |g-ray sequence.                             
  51SC cL J(B)      From shell model calculations.                               
  51SC cL J         From adopted levels, except as noted.                        
  51SC cL E$Uncertainty unstated by authors.                                     
@@ -960,7 +960,7 @@
  51TI  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51TI2 H CUT=1-Mar-2016$                                                        
  51TI  Q 2471.0     66372.5  5 12475   15-9813.3 23    2017WA10                 
- 51TI C  {UOther Reactions}:                                                    
+ 51TI c  {UOther Reactions}:                                                    
  51TI c  {+51}V(n,p): measured |s for this reaction, see 1983MeZR, 1983Kh05,    
  51TI2c  1982Wa15, 1982Ko16, 1979Va16.                                          
  51TI  XA51SC B- DECAY                                                          
@@ -1410,7 +1410,7 @@
  51TI2 H CUT=1-Mar-2016$                                                        
  51TI c  1964Ba39: E=6 MeV, FWHM=15 keV, multi-gap heavy particle spectrograph; 
  51TI2c  measured |s(|q); DWBA analysis.                                        
- 51TI C  1968DE04: E=8, 10 MEV, measured SIGMA(THETA).                          
+ 51TI c  1968De04: E=8, 10 MeV, measured |s(|q).                                
  51TI c  1968Wi02: reanalyzed results of 1964Ba39.                              
  51TI c  1968Gl04: E=10 MeV; measured |s(|q).                                   
  51TI c  1972Ko41: E=10 MeV, FWHM=35-70 keV, polarized beam; measured           
@@ -1527,7 +1527,7 @@
  51TI  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51TI2 H CUT=1-Mar-2016$                                                        
  51TI c  E=171 MeV. Measured {+2}He spectrum at 0|'. FWHM=110,125 keV.          
- 51TI2c  Deduced minimum L-transfers and B(GT) strengths                        
+ 51TI2c  Deduced minimum L-transfers and B(>) strengths                         
  51TI c  J|p({+51}V g.s.)=7/2-                                                  
  51TI cL L$Minimum transfer of angular momentum                                 
  51TI CL S$LABEL=^B(^GT)                                                        
@@ -1564,7 +1564,7 @@
  51TI    9BE(46AR,4NG)                 2009NI17                  17NDS    201709
  51TI  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51TI2 H CUT=1-Mar-2016$                                                        
- 51TI c  DICT$9BE(46AR,4NG)={+9}Be({+46}Ar,4n|g)                                
+ 51TI c  DICT$ {+9}Be({+46}Ar,4n|g)={+9}Be({+46}Ar,4n|g)                        
  51TI c  2009Ni17: {+46}Ar beam produced by fragmentation of                    
  51TI2c  E=63 MeV/nucleon primary beam of {+48}Ca on a {+9}Be target. Isotope   
  51TI3c  separation following fragmentation achieved with an Aluminium energy   
@@ -1575,7 +1575,7 @@
  51TI8c  ({+46}Ar)|g coin with the GRAPE system, consisting of 18 HPGe          
  51TI9c  detectors.  Two PPAC counters were used for Doppler correction.        
  51TIAc  Comparison with shell-model calculations.                              
- 51TI CL SEQ(A)$ |g cascade                                                     
+ 51TI cL SEQ(A)$|g cascade                                                      
  51TI cL J$From Adopted Levels,except as noted                                  
  51TI  G 674.6     6                                                            
  51TI  L 0.0          3/2-                                                  A   
@@ -1600,24 +1600,24 @@
  51V   H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51V 2 H CUT=1-Mar-2016$                                                        
  51V   Q -752.45   2111051.158  8061.2 4 -10292.2 20   2017WA10                 
- 51V  C  {UOther Reactions}:                                                    
- 51V  C  51V(P,P) (1976KR13): E=9.5-10 MeV; measured |s(E; E|a,|q); deduced     
- 51V 2C  |G(|a)=2300 eV {I400} from an autocorrelation analysis.                
+ 51V  c  {UOther Reactions}:                                                    
+ 51V  c  {+51}V(p,p) (1976Kr13): E=9.5-10 MeV; measured |s(E; E|a,|q); deduced  
+ 51V 2c  |G(|a)=2300 eV {i400} from an autocorrelation analysis.                
  51V  c  {+51}V(|g,X): (|g,|g), (|g,n), (|g,pn), (|g,2n), (|g,|a).              
  51V  c  1970Ar08: E=12-30 MeV; measured |s(E,|q=150|'), deduced giant dipole   
  51V 2c  resonance |G: E1=19.3 MeV, |G=3 MeV, |G(|g)=0.80 MeV, |G(n)=0.80 MeV.  
  51V  c  1990An13: E=20, 24 MeV; measured |G|a/|G{-n}=1.8|*10{+-2} for E|g=20   
  51V 2c  MeV, |G|a/|G{-n}=2.5|*10{+-2} for E|g=24 MeV.                          
- 51V  C  50V(PI+,KAPPA+):                                                       
+ 51V  c  {+50}V(|p{++},K{++}):                                                  
  51V  c  1989Ch32: E not given; measured |s(E(|k+)).                            
  51V  c  1989Ha07: E=1050 MeV/C; (|l)-hypernuclear spectra calculated by using  
  51V 2c  shell model and DWIA.                                                  
- 51V  C  51V(POL T,T), (T,T'):                                                  
+ 51V  c  {+51}V(pol t,t), (t,t'):                                               
  51V  c  For optical-model analysis of |s(|q) and |a(|q), see 1984Fi01 (E=11    
  51V 2c  MeV) and 1987En06 (E=33 MeV).                                          
  51V  c  For possible giant multipole resonance effects, see 1984Sl04 (E=10     
  51V 2c  MeV) and 1986ZyZZ (E=33 MeV).                                          
- 51V  C  51V(3HE,3HE), (3HE,DP):                                                
+ 51V  c  {+51}V({+3}He,{+3}He), ({+3}He,dp):                                    
  51V  c  For cross section measurements, see 1981Bi16 (E=27.2 MeV).             
  51V  c  For discussion of elastic and inelastic breakup of {+3}He particle,    
  51V 2c  see 1980Ud01 (E=90 MeV), 1980Sh17 (E=90 MeV), 1980Ma07 (E=90 MeV),     
@@ -1632,9 +1632,9 @@
  51V 3cL {+50}Ti({+3}He,d),({+3}He,dp);                                         
  51V  cL $Analog states between {+51}V and {+51}Ti were discussed               
  51V 2cL (1972Mo43,1973Ro40,1973Pr18,1973Sn01,1974To10).                        
- 51V  CL E$Only levels with G information and IAR are given for unbound states  
- 51V 2CL and resonance levels. For additional resonances, see 50TI(P,G),        
- 51V 3CL 50TI(P,P'),(P,P'G),(P,N) IAR                                           
+ 51V  cL E$Only levels with |g information and IAR are given for unbound states 
+ 51V 2cL and resonance levels. For additional resonances, see {+50}Ti(p,|g),    
+ 51V 3cL {+50}Ti(p,p'),(p,p'|g),(p,n) IAR                                       
  51V  cL E$For bound states connected by gammas, E(level)'s are from adopted    
  51V 2cL |g radiations, using least-squares fit to data. E|g's are from         
  51V 3cL {+51}Cr |e decay for the first excited state, and from {+51}V(n,n'|g)  
@@ -3625,8 +3625,9 @@
  51V cc  Becquerel.                                                             
  51V  cG $I(K x-ray)=22.8% {I3} (1991BaZS), 23.2% {I3} (1994Ko34), 22.6% {I7}   
  51V 2cG (2010Mo01)                                                             
- 51V  CG $Measured V XK intensity ratios: XKA2/XKA1=0.5026 13,                  
- 51V 2CG XKB1/XKA1=0.1104 22; XKB/XKA=0.1166 9 (2007Ya02).                      
+ 51V  cG $Measured V K| x ray intensity ratios: K|a{-2}| x ray/K|a{-1}| x       
+ 51V 2cG ray=0.5026 {I13}, K|b{-1} x ray/K|a{-1}| x ray=0.1104 {I22}; K|b| x    
+ 51V xcG ray/K|a| x ray=0.1166 {I9} (2007Ya02).                                 
  51V  cL E$From E|g                                                             
  51V  cL J$From adopted levels.                                                 
  51V  cE IE$From intensity imbalance                                            
@@ -3658,7 +3659,7 @@
  51V 2cG (1963MeZZ), 10.20 {I63} (1965Dh01), 9.75 {I20} (average of 2 values,   
  51V 3cG 1965Le24), 10.2 {I10} (1970Ri11), 9.85 {I9} (1980Sc07), 10.30 {I19}    
  51V 4cG (1984Fi10), 9.86 {I8} (1991Ba11), 9.96 {I9} (1994Ko34), 9.91 {I1}      
- 51V 5cG (2005Ya01), 9.87 {I3} (2010Mo01). Others: AP 2 (1940Wa02), 3           
+ 51V 5cG (2005Ya01), 9.87 {I3} (2010Mo01). Others: |? 2 (1940Wa02), 3           
  51V 6cG (1945Br02), 8 (1952Ly17), 21 (1952Ma49), 9.8 (1955Bi29), 9 {I1}        
  51V 7cG (omitted as outlier, 1955Co56), 10.1 {I3} (1980Sc07).                  
  51V   E                       9.930   105.8631  7              9.930     10    
@@ -3852,16 +3853,16 @@
  51V 4 L FLAG=A                                                                 
  51V   L SP+2496     1/2-                              1        4.1             
  51V 2 L FLAG=B                                                                 
- 51V  CL WIDTH     From 1973Pr18.                                               
+ 51V  cL WIDTH     From 1973Pr18.                                               
  51V   L SP+2792     7/2-                                                       
  51V 2 L FLAG=L                                                                 
  51V   L SP+3528     5/2-                              3        3.9       10    
- 51V  CL WIDTH     From 1971Pr14.                                               
+ 51V  cL WIDTH     From 1971Pr14.                                               
  51V 2 L WIDTHP0=3.78 KEV 11$ WIDTHP'=0.12 KEV 9$                               
  51V 3 L FLAG=CM                                                                
  51V  cL E         may correspond to 3588 in 1974No12.                          
  51V   L SP+3546    53/2-                              1        4.1       10    
- 51V  CL WIDTH     From 1972Mo43.                                               
+ 51V  cL WIDTH     From 1972Mo43.                                               
  51V 2 L WIDTHP0=0.34 KEV 30$ WIDTHP'=3.8 KEV 13$                               
  51V 3 L FLAG=DM                                                                
  51V  cL E         may correspond to 3620 in 1969Co07.                          
@@ -5636,7 +5637,7 @@
  51CR    ADOPTED LEVELS, GAMMAS                                  17NDS    201709
  51CR  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51CR2 H CUT=1-Mar-2016$                                                        
- 51CR C  {UOther Reactions}:                                                    
+ 51CR c  {UOther Reactions}:                                                    
  51CR c  {+48}Ti(|a,n):                                                         
  51CR2c  1989PeZY: E=9,11,13 MeV, measured |s(|q) |q=0|'-150|' in               
  51CR3c  25|' steps.                                                            
@@ -5695,7 +5696,7 @@
  51CR4cL with J|p=(3/2-). If L=1 for 3770.2, then |g-CP in (n,|g) gives J=3/2.  
  51CR CL BAND(A)   KPI=1/2- BAND.                                               
  51CR2cL Members of band: 1/2- to 11/2-.                                        
- 51CR3cL Band parameter: A=77.34 B=-0.49 (1985Av04,1980Ka10,1980Ah04).          
+ 51CR3cL Band parameter: A=77.34 b=-0.49 (1985Av04,1980Ka10,1980Ah04).          
  51CR CL BAND(C)   KPI=3/2- BAND.                                               
  51CR2cL Members of band: 3/2- to 9/2-.                                         
  51CR3cL Band parameter: A=16.28, B=0.91 (1985Av04).                            
@@ -8477,7 +8478,7 @@
  51MN  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51MN2 H CUT=1-Mar-2016$                                                        
  51MN  Q -8041     9  13687.63  5270.8 3  -8662.2 5    2017WA10                 
- 51MN C  {UOther Reactions}:                                                    
+ 51MN c  {UOther Reactions}:                                                    
  51MN c  {+51}V(|p{++},|p{+-}) (1987Zu03): E=292 MeV; measured d|s/d|W(|q=5{+o})
  51MN2c  =0.77 {I16} |mb/sr with T=5/2 (double isobaric state),                 
  51MN3c  d|s/d|W(g.s.)(|q=5|')|<0.043 |mb/sr                                    
@@ -8546,7 +8547,7 @@
  51MN cL T$from |g(t) measurement in {+51}Mn |e decay (1970Er01, and quoted by  
  51MN2cL 1973Fe12). Other: 46.5 min {I2} (1966Gl02).                            
  51MN cL $|m=3.5683 {I13} ({+55}Mn standard,Atomic Beam Magnetic Resonance      
- 51MN2cL (AB), 1971Jo10,1989Ra17,2014StZZ) Other: |m=+3.577 4 (COLLAPS,         
+ 51MN2cL (AB), 1971Jo10,1989Ra17,2014StZZ) Other: |m=+3.577 {I4} (COLLAPS,      
  51MN3cL {+55}Mn standard,2015Ba49)                                             
  51MN cL $Q=0.42 {I7} ({+55}Mn standard, AB, 1971Jo10,1989Ra17, 2014StZZ)       
  51MN  L 237.3     2  7/2-              14.1 PS   23                        x   
@@ -9132,7 +9133,7 @@
  51MN  L 6309.1    4  3/2-                                                      
  51MNX L XREF=CI                                                                
  51MN cL $IAS of 3/2- 1899 in {+51}Cr                                           
- 51MN cL |G{-|g}=0.055eV 17 in (p,|g)                                           
+ 51MN cL $|G{-|g}=0.055eV 17 in (p,|g)                                          
  51MN  G 2303.2    5  3.6       (M1)                                           ?
  51MN  G 2377.3    3  5.0       M1+E2                                          ?
  51MN  G 2415.9    4  2.5       (M1)                                            
@@ -14521,14 +14522,14 @@
  51CO  XB12C(50FE,51COG)                                                        
  51CO  L 0            7/2-             68.8 MS   19                             
  51COX L XREF=AB$                                                               
- 51CO2 L %EC+%B+=100$ %ECP<3.8 (2007DO17)                                       
+ 51CO2 L %EC+%B+=100$ %ECP<3.8 (2007Do17)                                       
  51CO cL %ECP$No delayed protons were detected. The                             
  51CO2cL total proton branching ratio is from time spectrum of events with      
  51CO2cL energy >900 keV in the charged-particle spectrum.                      
  51CO3cL Thus {+51}Co decays mostly by |b{++}+|e decay to {+51}Fe (2007Do17).   
  51CO cL T$By time correlation of implantation events due to {+51}Co and        
  51CO2cL subsequent emission of protons and |g rays (2007Do17).                 
- 51CO3cL Other: >200 ns (TOF, 1987Po04)                                         
+ 51CO3cL Other: >200 ns (tof, 1987Po04)                                         
  51CO cL J$from analysis of cross section                                       
  51CO2cL data and parallel momentum distribution (2012Mc01)                     
  51CO cL $|S{+inc}{-exp}({+12}C)=0.53 mb {I13},                                 
@@ -14561,7 +14562,7 @@
  51CO2 H CUT=1-Mar-2016$                                                        
  51CO c  2007Do17: Fragmentation reaction used to produce {+51}Co isotope       
  51CO2c  at SISSE/LISE3 facility in GANIL. Primary beam: {+58}Ni{+26+} at       
- 51CO3c  74.5 MeV/nucleon; target=natural Ni. Fragment separator=ALPHA-LISE3.   
+ 51CO3c  74.5 MeV/nucleon; target=natural Ni. Fragment separator=|a-LISE3.      
  51CO4c  Fragment identification by energy loss, residual energy and            
  51CO5c  time-of-flight measurements using two micro-channel plate (MCP)        
  51CO6c  detectors and Si detectors. Double-sided silicon-strip detectors       
@@ -14573,10 +14574,10 @@
  51CO c  1987Po04: Ni({+58}Ni,x),E=55 MeV/nucleon; measured residual nuclei     
  51CO2c  mass spectra. Magnetic separation, tof, |DE-E methods.                 
  51CO  L 0            7/2-             68.8 MS   19                             
- 51CO2 L %ECP<3.8 (2007DO17)                                                    
+ 51CO2 L %ECP<3.8 (2007Do17)                                                    
  51CO cL T$By time correlation of implantation events due to {+51}Co and        
  51CO2cL subsequent emission of protons and |g rays (2007Do17).                 
- 51CO3cL Other: >200 ns (TOF, 1987Po04)                                         
+ 51CO3cL Other: >200 ns (tof, 1987Po04)                                         
  51CO cL %ECP$No delayed protons were detected. The                             
  51CO2cL total proton branching ratio is from time spectrum of events with      
  51CO2cL energy >900 keV in the charged-particle spectrum.                      
@@ -14591,7 +14592,7 @@
  51NI cQ $Estimated uncertainties (2017Wa10): |DS(n)=710,                       
  51NI2cQ |DS(p)=640, |DQ(|a)=710                                                
  51NI  L 0             (7/2-)          23.8 MS   2                              
- 51NI2 L %EC+%B+=100$ %ECP=87.2 8 (2007DO17)$ %EC2P=0.5 2 (2012Au08)$ %ECA? $   
+ 51NI2 L %EC+%B+=100$ %ECP=87.2 8 (2007Do17)$ %EC2P=0.5 2 (2012Au08)$ %ECA? $   
  51NIX L XREF=A$                                                                
  51NI cL %ECP$Total proton branching ratio is from time spectrum of events with 
  51NI2cL energy >900 keV in the charged-particle spectrum. Possible small       
@@ -14601,7 +14602,7 @@
  51NI3cL agreement with calculation by 1991De26.                                
  51NI cL T$By time correlation of implantation events due to                    
  51NI2cL {+51}Ni and subsequent emission of protons and |g rays (2007Do17).     
- 51NI3cL Other: >200 ns (TOF, 1987Po04)                                         
+ 51NI3cL Other: >200 ns (tof, 1987Po04)                                         
  51NI cL J$7/2- from systematics in 2017Au03. Theoretical                       
  51NI2cL calculations in 1997Mo25 suggest 3/2-.                                 
 
@@ -14617,7 +14618,7 @@
  51NI7c  extract evidence for delayed two-proton decay of {+51}Ni               
  51NI c  2007Do17: Fragmentation reaction used to produce {+51}Ni isotope       
  51NI2c  at SISSE/LISE3 facility in GANIL. Primary beam: {+58}Ni{+26+} at       
- 51NI3c  74.5 MeV/nucleon, natural Ni. Fragment separator=ALPHA-LISE3. Fragment 
+ 51NI3c  74.5 MeV/nucleon, natural Ni. Fragment separator=|a-LISE3. Fragment    
  51NI4c  identification by energy loss, residual energy and time-of-flight      
  51NI5c  measurements using two micro-channel plate (MCP) detectors and Si      
  51NI6c  detectors. Double-sided silicon-strip detectors (DSSSD) and a thick    
@@ -14627,7 +14628,7 @@
  51NI c  1987Po04: Ni({+58}Ni,x),E=55 MeV/nucleon; measured residual nuclei     
  51NI2c  mass spectra. Magnetic separation, tof, |DE-E methods .                
  51NI  L 0                             23.8 MS   2                              
- 51NI2 L %ECP=87.2 8 (2007DO17)$%EC2P=0.5 2 (2012Au08)                          
+ 51NI2 L %ECP=87.2 8 (2007Do17)$%EC2P=0.5 2 (2012Au08)                          
  51NI cL %ECP$Total proton branching ratio is from time spectrum of events with 
  51NI2cL energy >900 keV in the charged-particle spectrum. Possible small       
  51NI3cL contributions from delayed-|a and delayed-2p decays are ignored.       
@@ -14636,7 +14637,7 @@
  51NI3cL agreement with calculation by 1991De26.                                
  51NI cL T$By time correlation of implantation events due to                    
  51NI2cL {+51}Ni and subsequent emission of protons and |g rays (2007Do17).     
- 51NI3cL Other: >200 ns (TOF, 1987Po04)                                         
+ 51NI3cL Other: >200 ns (tof, 1987Po04)                                         
  51NI cL J$7/2- from systematics in 2017Au03. Theoretical                       
  51NI2cL calculations in 1997Mo25 suggest 3/2-.                                 
 
