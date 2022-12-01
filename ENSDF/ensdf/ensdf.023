@@ -12,20 +12,20 @@
  23   c  INST$Department of Physics,                                            
  23  #c       Visva-Bharati University                                          
  23  #c       Santiniketan - 731 235, West Bengal, India                        
- 23   c  ABST$Evaluated spectroscopic data and level schemes from               
- 23  2c  radioactive decay and nuclear reaction studies are presented for       
- 23  3c  {+23}N, {+23}O, {+23}F, {+23}Ne, {+23}Na, {+23}Mg, {+23}Al, and        
- 23  4c  {+23}Si. This evaluation for A=23 supersedes the earlier one by        
- 23  5c  R. B. Firestone (2007Fi02).                                            
+ 23   c  ABST$Evaluated spectroscopic data and level schemes from radioactive   
+ 23  2c  decay and nuclear reaction studies are presented for {+23}N, {+23}O,   
+ 23  3c  {+23}F, {+23}Ne, {+23}Na, {+23}Mg, {+23}Al, and {+23}Si. This          
+ 23  4c  evaluation for A=23 supersedes the earlier one by R. B. Firestone      
+ 23  5c  (2007Fi02).                                                            
  23  @c  Highlights of this evaluation are the following:                       
  23  @c  The recommended absolute |g-ray emission probability (%P|g) in the     
  23  2c  {+23}Ne |b- decay was reported with 3.0% systematic uncertainty in     
  23  3c  1986BrZQ. In 2007Fi02, the P|g for the most intense |g ray was         
- 23  4c  recommended with 4% uncertainty. These uncertainties are               
- 23  5c  comparable with the total excited state |b feeding uncertainty of 33   
- 23  6c  {I1}, resulting from 100 - 67 {I1} (g.s. |b feeding) in {+23}Na        
- 23  7c  (1963Ca06). In this evaluation, notes are added for relative and       
- 23  8c  absolute |g-ray emission probabilities.                                
+ 23  4c  recommended with 4% uncertainty. These uncertainties are comparable    
+ 23  5c  with the total excited state |b feeding uncertainty of 33 {I1},        
+ 23  6c  resulting from 100 - 67 {I1} (g.s. |b feeding) in {+23}Na (1963Ca06).  
+ 23  7c  In this evaluation, notes are added for relative and absolute |g-ray   
+ 23  8c  emission probabilities.                                                
  23  @c  From new measurements 2020Kw01 constrain the spin of the 7788 keV      
  23  2c  level, the dominant resonance state for the {+22}Na(p,|g){+22}Mg       
  23  3c  reaction rate at stellar temperature, in {+23}Mg to (3/2+,5/2+).       
@@ -33,10 +33,8 @@
  23  @c  The {+23}Al |e decay scheme appears to be incomplete. Some of the      
  23  2c  latest reported data on the {+23}Al |e decay study in the literature   
  23  3c  need verification.                                                     
- 23   c                                                                         
  23   c  CUT$All data received by June 1, 2020 have been evaluated. During this 
  23  2c  evaluation, the NSR database (2014Pr09) was used extensively.          
- 23   c                                                                         
  23   c  COMM$The internal conversion coefficients (|a) presented in this       
  23  2c  evaluation have been calculated using the computer code BrIcc          
  23  3c  (2008Ki07) based on Band-Raman tables of conversion coefficients.  The 
@@ -45,7 +43,6 @@
  23  6c  spectroscopic factors and energy differences where                     
  23  7c  |DE{-x}=E{-x}({+23}Mg)-E{-x}({+23}Na).                                 
  23   c  CIT$NDS 171, 1 (2021)                                                  
- 23   c                                                                         
  23   c  ACKN$This evaluation benefits from earlier evaluations by R. B.        
  23  2c  Firestone (2007Fi02) and P. M. Endt (1998En04, 1990En08, 1978En02).    
  23  3c  Evaluators are thankful to the compilers of XUNDL datasets from        
@@ -56,44 +53,59 @@
  23  8c  2007El02, 2006Mi16, 2006Ia03 (B. Singh, J. Choquette, S. Geraedts, B.  
  23  9c  Karamy, J. Roediger, J. Chen, E. Thiagalingam, M. Birch, M. Mitchell,  
  23  ac  A. MacDonald (all from McMaster), F.G. Kondev (ANL), J.C. Batchelder   
- 23  bc  (UC Berkeley), C. Smith and C.D. Nesaraja (ORNL)). The support         
- 23  cc  of Ms. JoAnn Totans, NNDC, for providing secondary and other articles  
- 23  dc  is deeply acknowledged. Finally, the evaluators are grateful to        
- 23  ec  B. Singh for an in-depth review of the manuscript and for              
- 23  fc  many useful comments and suggestions.                                  
- 23   c                                                                         
+ 23  bc  (UC Berkeley), C. Smith and C.D. Nesaraja (ORNL)). The support of Ms.  
+ 23  cc  JoAnn Totans, NNDC, for providing secondary and other articles is      
+ 23  dc  deeply acknowledged. Finally, the evaluators are grateful to B. Singh  
+ 23  ec  for an in-depth review of the manuscript and for many useful comments  
+ 23  fc  and suggestions.                                                       
  23   c  FUND$This work was supported by Office of Basic Energy Sciences, US    
- 23  xc  Department of Energy, under contract DE-AC02-05CH11231.                
- 23  @c  #  sbasunia@lbl.gov                                                    
- 23  @c  ## anagha.chakraborty@visva-bharati.ac.in                              
- 23   c                                                                         
- 23   c                                                                         
+ 23  xc  Department of Energy, under contract DE-AC02-05CH11231.  #             
+ 23  xc  sbasunia@lbl.gov ## anagha.chakraborty@visva-bharati.ac.in             
  23  #t                      Properties of A=23 Mirror States (T=1/2)           
- 23  #t        E({+23}Na)      J|p     E({+23}Mg)     J|p                |DE{-x}
+ 23  #t        E({+23}Na)      J|p     E({+23}Mg)     J|p                       
+ 23  +t  \               |DE{-x}                                                
  23  #t                                                                         
  23  #t        0.0         3/2+     0.0       3/2+                  0           
- 23  #t       440.2 4      5/2+    450.70 15  5/2+                +10.5         
- 23  #t       2076.2 4     7/2+    2051.6 4   7/2+                -24.6         
- 23  #t       2390.9 3     1/2+    2357.0 7   1/2+                -33.9         
- 23  #t       2640.5 6     1/2-    2771.2 7   1/2-                +130.7        
- 23  #t       2703.8 5     9/2+    2714.5 5   9/2+                +10.7         
- 23  #t       2982.0 5     3/2+    2905.2 7   (3/2)+              -76.8         
- 23  #t       3677.9 5     3/2-    3794.1 4   3/2-                +116.2        
- 23  #t       3847.9 5     5/2-    3971.7 6   5/2-                +123.8        
- 23  #t       3914.6 4     5/2+    3860.6 7   3/2+,5/2+           -54.1         
- 23  #t       4429.63 16   1/2+    4356.4 20  1/2+                -76.6         
- 23  #t       4775.2 5     7/2+    4681.5 7   (7/2)+              -93.7         
- 23  #t       5378.56 15   5/2+    5287.5 8   3/2+,5/2+           -91.1         
- 23  #t       5534.2 6     11/2+   5453.7 6   (11/2)+             -80.5         
- 23  #t       5741.0 15    5/2+    5658 4     5/2+                -85           
- 23  #t       5965.9 9     3/2-    5992.8 9   1/2-,3/2-           +26.9         
- 23  #t       6041.9 6     7/2-    6129.3 7   (7/2-)              +87.4         
+ 23  #t       { 440.2 {I4}}      5/2+    { 450.70 {I15}}  5/2+                  
+ 23  +t  \               +10.5                                                  
+ 23  #t       { 2076.2 {I4}}     7/2+    { 2051.6 {I4}}   7/2+                  
+ 23  +t  \               -24.6                                                  
+ 23  #t       { 2390.9 {I3}}     1/2+    { 2357.0 {I7}}   1/2+                  
+ 23  +t  \               -33.9                                                  
+ 23  #t       { 2640.5 {I6}}     1/2-    { 2771.2 {I7}}   1/2-                  
+ 23  +t  \               +130.7                                                 
+ 23  #t       { 2703.8 {I5}}     9/2+    { 2714.5 {I5}}   9/2+                  
+ 23  +t  \               +10.7                                                  
+ 23  #t       { 2982.0 {I5}}     3/2+    { 2905.2 {I7}}   (3/2)+                
+ 23  +t  \             -76.8                                                    
+ 23  #t       { 3677.9 {I5}}     3/2-    { 3794.1 {I4}}   3/2-                  
+ 23  +t  \               +116.2                                                 
+ 23  #t       { 3847.9 {I5}}     5/2-    { 3971.7 {I6}}   5/2-                  
+ 23  +t  \               +123.8                                                 
+ 23  #t       { 3914.6 {I4}}     5/2+    { 3860.6 {I7}}   3/2+,5/2+             
+ 23  +t  \          -54.1                                                       
+ 23  #t       { 4429.63 {I16}}   1/2+    { 4356.4 {I20}}  1/2+                  
+ 23  +t  \               -76.6                                                  
+ 23  #t       { 4775.2 {I5}}     7/2+    { 4681.5 {I7}}   (7/2)+                
+ 23  +t  \             -93.7                                                    
+ 23  #t       { 5378.56 {I15}}   5/2+    { 5287.5 {I8}}   3/2+,5/2+             
+ 23  +t  \          -91.1                                                       
+ 23  #t       { 5534.2 {I6}}     11/2+   { 5453.7 {I6}}   (11/2)+               
+ 23  +t  \            -80.5                                                     
+ 23  #t       { 5741.0 {I15}}    5/2+    { 5658 {I4}}     5/2+                  
+ 23  +t  \               -85                                                    
+ 23  #t       { 5965.9 {I9}}     3/2-    { 5992.8 {I9}}   1/2-,3/2-             
+ 23  +t  \          +26.9                                                       
+ 23  #t       { 6041.9 {I6}}     7/2-    { 6129.3 {I7}}   (7/2-)                
+ 23  +t  \             +87.4                                                    
  23  #t    -------------------------------------------------------------------- 
  23  #t                      Isospin Quadruplet States (T=3/2) in A=23          
- 23  #t     J|p        E({+23}Ne)      E({+23}Na)       E({+23}Mg)    E({+23}Al)
+ 23  #t     J|p        E({+23}Ne)      E({+23}Na)       E({+23}Mg)              
+ 23  +t  \   E({+23}Al)                                                         
  23  #t                                                                         
- 23  #t     5/2+        0.0        7891.2 3     7803.0 6    0.0                 
- 23  #t     1/2+      1016.93 2    8665.0 18               550 20               
+ 23  #t     5/2+        0.0        { 7891.2 {I3}}     { 7803.0 {I6}}    0.0     
+ 23  #t     1/2+      { 1016.93 {I2}}    { 8665.0 {I18}}                        
+ 23  +t  \              { 550 {I20}}                                            
  23  #t    -------------------------------------------------------------------- 
 
  23N     ADOPTED LEVELS                                          21NDS    202101
@@ -109,17 +121,17 @@
  23N 3c  Produced by {+181}Ta({+40}Ar,X) E=95 MeV/nucleon (1998Yo06)            
  23N  c  Precise mass measurement: 2012Ga45, 2007Ju03                           
  23N   XA2H(24O,P)                                                              
- 23N  c  DICT$2H(24O,P)={+2}H({+24}O,p)                                         
+ 23N  c  DICT$ {+2}H({+24}O,P)={+2}H({+24}O,p)                                  
  23N   L 0.0                             14.1 MS +12-13                         
  23N X L XREF=A                                                                 
- 23N 2 L %B-=100$%B-N=42 6$%B-2N=8 4$%B-3N LT 3.4 (2003YO02)                    
- 23N  cL ${ <r{+2}>}{+1/2}({+23}N)=3.41~fm~{I23} (matter radius) (2001Oz03).    
+ 23N 2 L %B-=100$%B-N=42 6$%B-2N=8 4$%B-3N LT 3.4 (2003Yo02)                    
+ 23N  cL $<r{+2}>{+1/2}({+23}N)=3.41~fm~{I23} (matter radius) (2001Oz03).       
  23N  cL J$1/2- from shell model calculations (2017Jo06). 2015Zh05 assumes      
  23N 2cL {+21}N core and two valence neutrons, where J{+|p}({+21}N) assigned as 
  23N 3cL (1/2-) in 2015Fi05.                                                    
  23N  cL T$From |b-n(t) coin 2003Yo02. Other: 14.5~ms~{I14} (1998Yo06 - same    
  23N 2cL research group of 2003Yo02)                                            
- 23N  cL $Neutron Emission Probability %P{-n} |? 58~{I10} (From Fig. 5b - %Pn=|S
+ 23N  cL $Neutron Emission Probability %p{-n} |? 58~{I10} (From Fig. 5b - %Pn=|S
  23N 2cL i |* %Pin (2003Yo02)). Other: 80~{I21} (1998Yo06 - same research group 
  23N 3cL of 2003Yo02).                                                          
  23N   L 3600      AP                                                           
@@ -130,19 +142,19 @@
  23N     2H(24O,P)                     2017JO06                  21NDS    202101
  23N   H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23N 2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23N  c  DICT$2H(24O,P)={+2}H({+24}O,p)                                         
+ 23N  c  DICT$ {+2}H({+24}O,P)={+2}H({+24}O,p)                                  
  23N  c  Target: Liquid deuterium (LD{-2}); Projectile: {+24}O beam, E = 83.4   
  23N 2c  MeV/nucleon, was produced from fragmentation of primary beam of        
  23N 3c  {+48}Ca, E=140 MeV/nucleon, bombarding a {+9}Be target at NSCL         
  23N 4c  facility. A1900 fragment separator was used to select {+24}O from      
  23N 5c  reaction products. Remaining contaminants were removed by              
- 23N 6c  time-of-flight (TOF) in the off-line analysis. Finally, the {+24}O beam
+ 23N 6c  time-of-flight (tof) in the off-line analysis. Finally, the {+24}O beam
  23N 7c  was directed to bombard the liquid D{-2} target. {+23}N promptly       
  23N 8c  decayed to {+22}N. The resulting charged fragments were swept 43.3|' by
  23N 9c  a 4-Tm superconducting sweeper magnet into a collection of position-   
  23N ac  and energy-sensitive charged particle detectors. Elemental             
- 23N bc  identification was done by |DE and TOF; Isotope identification was done
- 23N cc  through correlations in the TOF, dispersion position, dispersive angle 
+ 23N bc  identification was done by |DE and tof; Isotope identification was done
+ 23N cc  through correlations in the tof, dispersion position, dispersive angle 
  23N dc  following the sweeper magnet. Neutrons were detected by Modular Neutron
  23N ec  Array (MoNA) and the Large-area multi-Institutional Scintillation      
  23N fc  Array (LISA), each consisted of 144 bars of plastic scintillator.      
@@ -184,22 +196,22 @@
  23O 3c  81 |mb {I26}.                                                          
  23O   XA1H(24O,23O)                                                            
  23O   XB2H(22O,P23O)                                                           
- 23O  c  DICT$2H(22O,P23O)={+2}H({+22}O,p{+23}O)                                
+ 23O  c  DICT$ {+2}H({+22}O,P23O)={+2}H({+22}O,p{+23}O)                         
  23O   XI9BE(24O,23O)                                                           
  23O   XC9BE(26F,2N22O)                                                         
- 23O  c  DICT$9BE(26F,2N22O)={+9}Be({+26}F,2n{+22}O)                            
+ 23O  c  DICT$ {+9}Be({+26}F,2N22O)={+9}Be({+26}F,2n{+22}O)                     
  23O   XD9BE(26NE,2PNX)                                                         
  23O   XFC(24O,N23O)                                                            
- 23O  c  DICT$C(24O,N23O)=C({+24}O,n{+23}O)                                     
+ 23O  c  DICT$ C({+24}O,N23O)=C({+24}O,n{+23}O)                                 
  23O   XGC(23O,22O),PB(23O,22O)                                                 
  23O   XH12C(24F,P23O)                                                          
- 23O  c  DICT$12C(24F,P23O)={+12}C({+24}F,p{+23}O)                              
- 23O  cL T         LABEL=T or |G                                                
+ 23O  c  DICT$ {+12}C({+24}F,P23O)={+12}C({+24}F,p{+23}O)                       
+ 23O  CL T         LABEL=T or |G                                                
  23O  cL E(A)$ Unbound state                                                    
  23O   L 0.0           1/2+            97 MS     8                              
  23O X L XREF=ABCDFGHI                                                          
  23O 2 L %B-=100$ %B-N=7 2                                                      
- 23O  cL ${ <r{+2}>}{+1/2}({+23}N)=2.95~fm~{I23} (matter radius) (2011Ka36)     
+ 23O  cL $<r{+2}>{+1/2}({+23}N)=2.95~fm~{I23} (matter radius) (2011Ka36)        
  23O 2cL using Fermi density and 2.97 fm {I11} using harmonic oscillator        
  23O 3cL density; deduced using Glauber model (2011Ka36). Also 3.20 fm {I4} and 
  23O 4cL 3.24 fm {I27} in 2001Oz03.                                             
@@ -270,20 +282,20 @@
  23O  c  Target: Liquid hydrogen H{-2}; {+24}O beam, E=62 MeV/nucleon, was      
  23O 2c  produced by fragmentation of {+40}Ar primary beam, E=95 MeV/nucleon,   
  23O 2c  bombarding a {+9}Be target at RIKEN facility. The reaction products    
- 23O 3c  were analyzed by fragment separator RIPS, energy loss and TOF methods. 
+ 23O 3c  were analyzed by fragment separator RIPS, energy loss and tof methods. 
  23O 5c  The {+24}O beam was tracked using two multiwire drift chambers.        
  23O 6c  |g rays were detected by an array of 48 NaI(Tl) detectors. The mass    
  23O 7c  and charge of the fragments following the {+1}H+{+24}O reaction were   
- 23O 8c  analyzed using B|r-TOF-|DE technique, by using two multiwire drift     
+ 23O 8c  analyzed using B|r-tof-|DE technique, by using two multiwire drift     
  23O 9c  chambers for B|r, plastic scintillator charged particle hodoscope for  
- 23O ac  TOF and energy-loss information. Neutrons were detected                
+ 23O ac  tof and energy-loss information. Neutrons were detected                
  23O bc  using a plastic scintillator placed at a distance of 4.7 m from the    
  23O cc  target. Measured ({+22}O)n coincidence. The decay energy spectrum      
  23O dc  was reconstructed from the measured four momenta of {+22}O fragment    
  23O ec  and emitted neutron. A resonance was observed at a decay energy of     
  23O fc  50 keV, which corresponded to the first excited state of {+23}O        
  23O gc  decaying by neutrons. Shell-model calculations.                        
- 23O  cL S         LABEL=C{+2}S                                                 
+ 23O  CL S         LABEL=C{+2}S                                                 
  23O   L 0.0            1/2+                                                    
  23O  cL J$From Adopted Levels                                                  
  23O   L 2.78E3    13   5/2+                            2        4.1      4     
@@ -298,11 +310,11 @@
  23O     2H(22O,P23O)                  2007EL02,2008EL02         21NDS    202101
  23O   H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23O 2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23O  c  DICT$2H(22O,P23O)={+2}H({+22}O,p{+23}O)                                
+ 23O  c  DICT$ {+2}H({+22}O,P23O)={+2}H({+22}O,p{+23}O)                         
  23O  c  Based on XUNDL:                                                        
  23O 2c  Compiled by: B. Singh (McMaster), April 5, 2007                        
  23O  c  {+22}O(d,p) in inverse kinematics.                                     
- 23O  c  2007El02,2008El02 - Target: CD{-2}; Projectile: {+22}O beam at an      
+ 23O  c  2007El02,2008El02 - Target: Cd{-2}; Projectile: {+22}O beam at an      
  23O 2c  energy of 34 MeV/nucleon was produced from fragmentation of primary    
  23O 3c  beam of {+40}Ar, E=94 MeV/nucleon, bombarding a {+9}Be target          
  23O 4c  at RIKEN facility. The reaction products were analyzed by fragment     
@@ -354,7 +366,7 @@
  23O     9BE(26F,2N22O)                2011HO05                  21NDS    202101
  23O   H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23O 2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23O  c  DICT$9BE(26F,2N22O)={+9}Be({+26}F,2n{+22}O)                            
+ 23O  c  DICT$ {+9}Be({+26}F,2N22O)={+9}Be({+26}F,2n{+22}O)                     
  23O  c  Based on XUNDL:                                                        
  23O 2c  Compiled by M. Birch and B. Singh (McMaster); August 6, 2011.          
  23O  c                                                                         
@@ -362,9 +374,9 @@
  23O 2c  produced at the Coupled Cyclotron Facility at NSCL. Used Modular       
  23O 3c  Neutron Array (MoNA) to measure E(n), {+22}O(n-n) coincidence and      
  23O 4c  identified {+22}O recoil fragments by energy loss and time-of-flight   
- 23O 5c  (TOF). Deduced a two-neutron cascade from a resonant state in {+24}O   
+ 23O 5c  (tof). Deduced a two-neutron cascade from a resonant state in {+24}O   
  23O 6c  decaying to {+23}O and finally to {+22}O g.s.                          
- 23O  cL T         LABEL=|G                                                     
+ 23O  CL T         LABEL=|G                                                     
  23O  cL J$From Adopted Levels                                                  
  23O   L 0.0          1/2+                                                      
  23O   L 2.8E3        (5/2)+           100 KEV                 2                
@@ -392,7 +404,7 @@
  23O 6c  position-sensitive parallel-plate avalanche counters (PPAC) for charged
  23O 7c  fragments and Modular neutron array (MoNA) of plastic scintillators for
  23O 8c  neutrons.                                                              
- 23O  cL T         LABEL=|G                                                     
+ 23O  CL T         LABEL=|G                                                     
  23O   L 0.0           1/2+                                                     
  23O  cL J$From Adopted Levels                                                  
  23O   L 2.79E+3   13 5/2+             5 KEV     LT                             
@@ -412,7 +424,7 @@
  23O     C(24O,N23O)                   2009KA14                  21NDS    202101
  23O   H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23O 2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23O  c  DICT$C(24O,N23O)=C({+24}O,n{+23}O)                                     
+ 23O  c  DICT$ C({+24}O,N23O)=C({+24}O,n{+23}O)                                 
  23O  c  Based on XUNDL:                                                        
  23O 2c  Compiled by B. Singh (McMaster); May 1, 2009                           
  23O  c  One-neutron knockout reaction                                          
@@ -424,7 +436,7 @@
  23O 6c  of the incident nuclei was measured using a multisampling ionization   
  23O 7c  chamber. The secondary (reaction) target was 4.05 g/cm{+2} thick       
  23O 8c  carbon. The outgoing {+23}O fragments were tracked using two           
- 23O 9c  time-projection chambers and then transported for B|r-|DE-TOF analysis.
+ 23O 9c  time-projection chambers and then transported for B|r-|DE-tof analysis.
  23O Ac  Measured momentum distribution. Comparison of experimental             
  23O Bc  spectroscopic factor with shell-model calculations using various       
  23O Cc  interactions. The data in this experiment did not show any significant 
@@ -438,7 +450,7 @@
  23O     12C(24F,P23O)                 2003TH07                  21NDS    202101
  23O   H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23O 2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23O  c  DICT$12C(24F,P23O)={+12}C({+24}F,p{+23}O)                              
+ 23O  c  DICT$ {+12}C({+24}F,P23O)={+12}C({+24}F,p{+23}O)                       
  23O  c  Also {+12}C({+25}F,pn{+23}O) and {+12}C({+26}F,p2n{+23}O)              
  23O  c  Other references: 2004Th13, 2003Th10 - both are conf. paper - from the 
  23O 2c  same research group of 2003Th07.                                       
@@ -453,7 +465,7 @@
  23O 8c  The outgoing {+23}O fragments were tracked by |DE-E signals.           
  23O 9c  Deduce one-proton knock out cross section, spectroscopic factor.       
  23O  c                                                                         
- 23O  cL S         LABEL=C{+2}S                                                 
+ 23O  CL S         LABEL=C{+2}S                                                 
  23O   L   0.0         1/2+                                     6.6       9     
  23O  cL J$From Adopted Levels                                                  
  23O  cL S$For {+12}C({+24}F,p{+23}O)                                           
@@ -493,7 +505,7 @@
  23F   L 0.0         (5/2+)            2.23 S    14                             
  23F 2 L %B-=100$ %B-N<14                                                       
  23F X L XREF=ACDE                                                              
- 23F  cL ${ <r{+2}>}{+1/2}({+23}F)=2.79~fm~{I4} (matter radius) (2001Oz03).     
+ 23F  cL $<r{+2}>{+1/2}({+23}F)=2.79~fm~{I4} (matter radius) (2001Oz03).        
  23F  cL J$From single neutron removal cross section, core fragment             
  23F 2cL longitudinal momentum distributions and calculations                   
  23F 3cL (2004Sa14, 2000Sa47). L=2 and configuration |p d{-5/2} (2004Sa14).     
@@ -588,7 +600,7 @@
  23F bc  {+24}O half-life and %|b-n branch.                                     
  23F  c  1999Re16,2001Pe14: Projectile fragmentation reactions of Ta({+36}S,X), 
  23F 2c  E({+36}S)=2.8 GeV; Magnetic Spectrometer (LISE3); nuclides were        
- 23F 3c  identified by TOF and energy loss in Si; 6 Si and 4 HPGe and 42        
+ 23F 3c  identified by tof and energy loss in Si; 6 Si and 4 HPGe and 42        
  23F 4c  {+3}He proportional counters; Measured: {+24}O half-life, %|b{+-}n.    
  24O   P 0.0          0+               72 MS     5              7.14E+3   17    
  24O  cP T$From 2015Bi05 (Weighted average of 61~ms~{I+32-19} (1990Mu06),       
@@ -718,7 +730,7 @@
  23F 7c  beamline.  The secondary beams were allowed to bombard a liquid helium 
  23F 8c  target. The reaction products detected by a |DE-E telescope. The       
  23F 9c  identification of the reaction products were carried out using         
- 23F Ac  time-of-flight (TOF), energy loss(|DE), and energy (E).                
+ 23F Ac  time-of-flight (tof), energy loss(|DE), and energy (E).                
  23F Bc  The |DE-E telescope consisted of 9 silicon (for |DE measurement)       
  23F Cc  and 36 NaI(Tl) (for E measurement) detectors. The gamma rays from the  
  23F Dc  reaction products were detected with an array (DALI2) of 150           
@@ -1553,23 +1565,23 @@
  23NE5c  (for calibration), one Mylar (for background subtraction). Protons were
  23NE6c  momentum analyzed in the Medium Resolution Spectrometer at five angles 
  23NE7c  from 0|' to 24|' in step of 6|'. Measured differential cross sections. 
- 23NE8c  Overall energy resolution 900~keV. Deduce Gamow-Teller (GT) transition 
+ 23NE8c  Overall energy resolution 900~keV. Deduce Gamow-Teller (>) transition  
  23NE9c  probabi1ities to low lying 1/2+, 3/2+, and 5/2 Ne states and the       
- 23NEac  GT{++} strength distribution up to 25000 keV excitation energy.        
+ 23NEac  >{++} strength distribution up to 25000 keV excitation energy.         
  23NE c  An expected value of unit cross section of 8.90 mb/sr {I45} was used   
- 23NE2c  by 1995Si19 to determine the values of B{++}{-GT}.                     
+ 23NE2c  by 1995Si19 to determine the values of B{++}{->}.                      
  23NE cL E,J$As listed in 1995Si19                                              
  23NE  L 0             5/2+                                                     
- 23NE cL $ |s(1.5|')=0.300 mb {I51}, B{++}{-GT}=0.038 {I6}                      
+ 23NE cL $ |s(1.5|')=0.300 mb {I51}, B{++}{->}=0.038 {I6}                       
  23NE  L 1017          1/2+                                                     
- 23NE cL $ |s(1.5|')=0.364 mb {I55}, B{++}{-GT}=0.048 {I7}                      
+ 23NE cL $ |s(1.5|')=0.364 mb {I55}, B{++}{->}=0.048 {I7}                       
  23NE  L 1823          3/2+                                                     
- 23NE cL $ |s(1.5|')=0.312 mb {I58}, B{++}{-GT}=0.041 {I8}                      
+ 23NE cL $ |s(1.5|')=0.312 mb {I58}, B{++}{->}=0.041 {I8}                       
  23NE  L 2315          5/2+                                                     
- 23NE cL $ |s(1.5|')|<0.162 mb, B{++}{-GT}|<0.021 {I8}                          
+ 23NE cL $ |s(1.5|')|<0.162 mb, B{++}{->}|<0.021 {I8}                           
  23NE  L 3445      13  3/2+ TO 1/2+                                             
  23NE cL E$3432-3458                                                            
- 23NE cL $ |s(1.5|')=2.35 mb {I24}, B{++}{-GT}=0.318 {I33}                      
+ 23NE cL $ |s(1.5|')=2.35 mb {I24}, B{++}{->}=0.318 {I33}                       
 
  23NE    23NA(N,PG)                    1969NA02                  21NDS    202101
  23NE  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
@@ -1651,15 +1663,15 @@
  23NA cL J(I)$From 1989Ba42 based on |g(|q) measurements, |g feeding from/to    
  23NA3cL resonance levels/low lying levels, and RUL (for levels with            
  23NA4cL measured/known lifetimes).                                             
- 23NA cL T         LABEL=T or |G                                                
+ 23NA CL T         LABEL=T or |G                                                
  23NA cL T$From (p,|g), except where noted. Doppler shift attenuation method    
  23NA2cL (DSAM). For weighted average, the listed uncertainty is the lowest     
  23NA3cL input value. |G data from (p,p'),(p,p'|g), except where otherwise      
  23NA4cL noted.                                                                 
  23NA cL T(F)$From ({+12}C,p|g)                                                 
  23NA cL T(Z)$From (|a,|g)                                                      
- 23NA cL BAND(A)$K|p=1/2+ g.s. band                                             
- 23NA cL BAND(B)$K|p=1/2- band                                                  
+ 23NA CL BAND(A)$K|p=1/2+ g.s. band                                             
+ 23NA CL BAND(B)$K|p=1/2- band                                                  
  23NA c                                                                         
  23NA cG E$From level energy difference (recoil energy subtracted), except      
  23NA2cG where otherwise noted.               .                                 
@@ -2552,7 +2564,7 @@
  23NA  G 5297.0       6.0    9                                                  
  23NA  G 5992.4       8.7    9                                                  
  23NA cG E$Other value: 5990 ({+12}C,p|g), yields a level energy of 8972.9 {I11}
- 23NA2CG in least-squares fit, if |DE=1 keV.                                    
+ 23NA2cG in least-squares fit, if |DE=1 keV.                                    
  23NA  G 6898.2       100     3                                                 
  23NA  G 8533.6        90.8  16                                                 
  23NA  G 8973.4        13     3                                                 
@@ -3910,7 +3922,7 @@
  23NA2c  bombarding NaCl powdered target, E{-d}=22 MeV. Active gases were swept 
  23NA3c  by flow of helium to a source chamber of small volume at 100 ft away   
  23NA4c  from the target. Contaminating activities were removed by activated    
- 23NA5c  coconut charcoal trap cooled with LN{-2}. |b particles were detected   
+ 23NA5c  coconut charcoal trap cooled with L(n){-2}. |b particles were detected 
  23NA6c  by a stilbene crystal, |g radiation was detected by two NaI(Tl)        
  23NA7c  crystals. Measured E|g, I|g, |g-|g coincidence, E|b spectrum; deduced  
  23NA8c  |b feeding to g.s. and excited states.                                 
@@ -4055,7 +4067,7 @@
  23NA  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23NA2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23NA c  Other references: 2018Ji01,2017Mu04,2007Sp03,2006Ba64,2006Ag08,        
- 23NA2c  2005Bb06,2005Je06,1990Ti02,1984FO12,1981Zy01,1980An08,1980Ke15,        
+ 23NA2c  2005Bb06,2005Je06,1990Ti02,1984Fo12,1981Zy01,1980An08,1980Ke15,        
  23NA3c  1977Ev02,1977Ke02,1976Ba05,1976Ba53,1975Jo03,1975Ke07,1975Gr25,        
  23NA4c  1975Co14,1975Co10,1974Vo02,1974Va01,1974Ke16,1973Fr07,1972Fr01,        
  23NA5c  1973Wa26.                                                              
@@ -4087,7 +4099,8 @@
  23NA4cG and 37|' against gating on the "all" axis. Evaluators assign without   
  23NA4cG sign as D, D+Q, Q compared to M1 or E1, M1+E2, E2, etc. in 2013Je04,   
  23NA5cG except where RUL can be used for known level lifetime.                 
- 23NA cG M(F)$From |g(|q) measurements. A2 and A4 values listed in comments.    
+ 23NA cG M(F)$From |g(|q) measurements. A{-2} and A{-4} values listed in        
+ 23NAxcG comments.                                                              
  23NA cG MR$From 1977Ke05, except otherwise noted. Phase convention             
  23NA2cG from 1970Kr03 (ENSDF policy).                                          
  23NA cL E$From least-squares fit to |g-ray energies, except otherwise noted.   
@@ -4096,10 +4109,10 @@
  23NA cL J$From 2013Je04, based on |g-ray multipolarities and placements.       
  23NA cL T$ From mean lifetime (listed in comments) determined by fractional    
  23NA2cL Doppler shift technique (2013Je04), except where otherwise noted.      
- 23NA cL S         LABEL=|s(tot)                                                
+ 23NA CL S         LABEL=|s(tot)                                                
  23NA cL S$From 1984Fo12 in units of |mb                                        
- 23NA cL BAND(A)$K|p=1/2+ g.s. band                                             
- 23NA cL BAND(B)$K|p=(1/2-) band                                                
+ 23NA CL BAND(A)$K|p=1/2+ g.s. band                                             
+ 23NA CL BAND(B)$K|p=(1/2-) band                                                
  23NA PN                                                                     5  
  23NA  L 0.0          3/2+                                             82 6 A   
  23NA  L 439.82    15 5/2+             1.22 PS   7                     83 7 A   
@@ -4770,12 +4783,12 @@
  23NA3cL resonance levels/low lying levels, and RUL (for levels with            
  23NA4cL measured/known lifetimes).                                             
  23NA cL J(E)      From Adopted Levels.                                         
- 23NA cL T         LABEL=T or |G                                                
+ 23NA CL T         LABEL=T or |G                                                
  23NA cL T(A)$From 1989Ba42                                                     
  23NA cL T(B)$From 1973Me11                                                     
  23NA cL T(C)$From 1979Sm02                                                     
  23NA cL T(D)$|G from 1968Ke11. |G{-p}=|G                                       
- 23NA cL S         LABEL=(2J+1)|G{-p}|G{-|g}/|G                                 
+ 23NA CL S         LABEL=(2J+1)|G{-p}|G{-|g}/|G                                 
  23NA cL S$From 1979Sm02, except where otherwise noted.                         
  23NA cL S(F)$From 1977Ke04                                                     
  23NA cL S(G)$From 1973EnVA, recalibrated on S(p,|g) for Ep=1278~keV.           
@@ -4869,8 +4882,8 @@
  23NA  G 3302.30       20.6  10                                                 
  23NA  G 4938.00       57.3  10  D+Q       -0.10 7                              
  23NA cG M$A{-2}=0.22 {I5}                                                      
- 23NA cG MR$or +2.2 {I4} (1989Ba42). -0.10 7 value assumed to be associated with
- 23NA2cG spin 5/2 and the other for 3/2.                                        
+ 23NA cG MR$or +2.2 {I4} (1989Ba42). -0.10 {I7} value assumed to be associated  
+ 23NA2cG with spin 5/2 and the other for 3/2.                                   
  23NA  G 5377.89       15.0  10  D+Q       -0.20 9                              
  23NA cG M$A{-2}=-0.46 {I9} (1989Ba42)                                          
  23NA cG MR$assumed for 5/2 or -2.1 {I5} for 3/2 (1989Ba42)                     
@@ -6593,11 +6606,11 @@
  23NA2cG by evaluators.                                                         
  23NA cG RI,MR$From 1970Po08, except as noted.                                  
  23NA cL E,L$From 1976Sh03                                                      
- 23NA cL S         LABEL=C{+2}S                                                 
+ 23NA CL S         LABEL=C{+2}S                                                 
  23NA cL S$From 1976Sh03 for E{-t}=15 MeV. Values for E{-t}=23.5 MeV (1976Sh03) 
  23NA2cL and 1988Ma23 are listed in comments. In 1976Sh03 values extracted      
  23NA3cL from measured cross section using the relation: (d|s/d|W){-exp}=       
- 23NA4cL NC{+2}S(|s{-DWUCK}/(2j+1)), N=9.3 and 12.7 for 15- and 23.5-MeV,       
+ 23NA4cL |a(N){+2}S(|s{-DWUCK}/(2j+1)), N=9.3 and 12.7 for 15- and 23.5-MeV,    
  23NA5cL respectively. In 1988Ma23: (d|s(|q)/d|W){-exp}=                        
  23NA6cL 2.0C{+2}S(l,j)((d|s(|q)/d|W){-FRUCK-2}.                                
  23NA cL J$From 1976Sh03, except where otherwise noted, based on |s(|q) and DWBA
@@ -6760,7 +6773,7 @@
  23NA cL J$From Adopted Levels, except where otherwise noted.                   
  23NA cL J(B)      From 1978Po03, based on measured cross sections and the      
  23NA2cL proportionality established in their work, i.e. |s/(2J+1)|s=25 |mb {I5}
- 23NA cL S         LABEL=Average |s                                             
+ 23NA CL S         LABEL=Average |s                                             
  23NA cL S         In units of |mb (1978Po03).                                  
  23NA  L 0             3/2+                                     124       4     
  23NA cL $|s/(2J+1)=31.0 |mb {I10} (1978Po03)                                   
@@ -6928,7 +6941,7 @@
  23NA  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23NA2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23NA c  Other references:  1967Ri04, 1971Ph01, 1974Pr12, 1987Do06.             
- 23NA c  1972LI02: {+26}Mg(p,|a|g) E=14.25 MeV.  Measured |a|g(|q), p|g(|q),    
+ 23NA c  1972Li02: {+26}Mg(p,|a|g) E=14.25 MeV.  Measured |a|g(|q), p|g(|q),    
  23NA2c  I|g, multigap magnetic spectrometer, NaI(Tl).  Also limited data for   
  23NA3c  {+23}Na(|a,|a|g).                                                      
  23NA c  1966Po06: 95% enriched {+26}Mg metallic target, E{-p}=9.3-10.5 MeV;    
@@ -7068,7 +7081,7 @@
  23NA  G 3535         100       D+Q                                             
  23NA2 G  A2=+0.20 8 $ A4=-0.38 13                                              
  23NA cG RI$(100) in 1972Li02                                                   
- 23NA cG MR$|d=-0.15 14 for 13/2 or +1.6 5 for 9/2 (1972Li02)                   
+ 23NA cG MR$|d=-0.15 {I14} for 13/2 or +1.6 {I5} for 9/2 (1972Li02)             
  23NA  L 6311       5 1/2                                                       
  23NA  G 3920         100                                                       
  23NA2 G A2=-0.02 5 $ A4=+0.05 8                                                
@@ -7078,10 +7091,10 @@
  23NA  G 3881         18      3                                                 
  23NA  G 4507         36      3                                                 
  23NA2 G  A2=-0.59 9 $ A4=-0.29 13                                              
- 23NA cG MR$|d=+0.44 14 for 5/2 or +0.13 7 for 9/2.                             
+ 23NA cG MR$|d=+0.44 {I14} for 5/2 or +0.13 {I7} for 9/2.                       
  23NA  G 6143         45      4                                                 
  23NA2 G  A2=+0.30 7 $ A4=-0.34 9                                               
- 23NA cG MR$|d=+2.6 4 for D+Q from 5/2 or -0.10 4 for Q+O from 9/2.             
+ 23NA cG MR$|d=+2.6 {I4} for D+Q from 5/2 or -0.10 {I4} for Q+O from 9/2.       
 
  23NA    24AL B+P DECAY                1994BA54                  21NDS    202101
  23NA  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
@@ -7106,11 +7119,11 @@
  23NA2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23NA c  Other: 1986No05                                                        
  23NA c  E= 12-32~MeV; |g rays were measured by NaI detector. Resolution |J5.5% 
- 23NA2c  for 25~MeV |g-ray energy. Measured |s(E;E|g,|q); Deduced resonance     
+ 23NA2c  for 25~MeV |g-ray energy. Measured |s(E; E|g,|q); Deduced resonance    
  23NA3c  level, level-width. Also studied {+11}B({+12}C,|g) reaction at 90|' -  
  23NA4c  only weak structure of {+23}Na was observed.                           
  23NA cL E$From Adopted Levels, except where otherwise noted                    
- 23NA cL T         LABEL=|G                                                     
+ 23NA CL T         LABEL=|G                                                     
  23NA cG E$From level energy difference, recoil energy subtracted.              
  23NA cG E(A)$Unresolved                                                        
  23NA  L 0.0                                                                    
@@ -7284,7 +7297,7 @@
  23NA cL E(A)$From Adopted Levels, rounded value to the nearest keV and without 
  23NA2cL uncertainty. Listed for |g-ray placement.                              
  23NA cL J$From Adopted Levels, except where otherwise noted.                   
- 23NA cL T         LABEL=|G                                                     
+ 23NA CL T         LABEL=|G                                                     
  23NA cL T$Uncertainty 30-50% (1984Cs01).                                       
  23NA cG E$From level energy differences, recoil energy subtracted.             
  23NA PN                                                                     7  
@@ -7381,7 +7394,7 @@
  23NA cL E(B)$Overlaps three excited level energies in Adopted Levels - not     
  23NA2cL cross-referenced (XREF) in Adopted Levels.                             
  23NA cL L$From Table I. Non-stripping listed as 'n.s.'                         
- 23NA cL S         LABEL=(2J+1)S{-rel}                                          
+ 23NA CL S         LABEL=(2J+1)S{-rel}                                          
  23NA cL S$Relative values for E=16.0 MeV, normalized to S{-rel}=1 (g.s.), are  
  23NA2cL listed in column. Relative values for 34.0 MeV, normalized to S{-rel}=1
  23NA3cL (4780 keV level), are listed in comments section. For a few levels,    
@@ -7514,7 +7527,7 @@
  23NA cL E(B)$Triplet (1979Bi04), not referenced in the Adopted Levels.         
  23NA cL E(C)$Overlaps more than two levels - not referenced in Adopted Levels. 
  23NA cL J$From (d|s/d|W) (|q) and DWBA calculations.                           
- 23NA cL S         LABEL=C{-exp}                                                
+ 23NA CL S         LABEL=C{-exp}                                                
  23NA cL S$C{-exp}=(d|s/d|W){-exp}/(d|s/d|W){-DWUCK}. For two possible spins,   
  23NA2cL listed value in column for the 1st and in comments for the             
  23NA3cL 2nd spin. Some other C{-exp} values are given                          
@@ -7668,7 +7681,7 @@
  23NA cL E(A)$Doublet (1978Fo15)                                                
  23NA cL E(B)$Triplet (1978Fo15), not referenced in the Adopted Levels.         
  23NA cL J,L$From measured d|s/d|W (|q) and DWBA calculations (1978Fo15)        
- 23NA cL S         LABEL=|s{-exp}/|s{-th}                                       
+ 23NA CL S         LABEL=|s{-exp}/|s{-th}                                       
  23NA cL S$For potential (n,n). Other value for potential (4,1) listed in       
  23NA2cL comments section.                                                      
  23NA  L 0.0          3/2+                                      210             
@@ -7707,7 +7720,7 @@
  23NA c  J|p({+22}Ne)=0+                                                        
  23NA c  Other references: 1973Ch07, 1967Mu13, 1964Pa08.                        
  23NA c  1993Te05: {+22}Ne(d,n) E=25 MeV.  Measured |s(|q). FWHM 170-200 keV.   
- 23NA c  1973Ch07: {+22}Ne(d,n) E=2.5-5.5 MeV.  Measured |s(E;En,|q).           
+ 23NA c  1973Ch07: {+22}Ne(d,n) E=2.5-5.5 MeV.  Measured |s(E; En,|q).          
  23NA2c  FWHM 50-320 keV.                                                       
  23NA cL E$From 1993Te05, except where otherwise noted. Uncertainty 10 keV for  
  23NA2cL prominent peaks and 30 keV for weakly populated peaks.                 
@@ -7717,7 +7730,7 @@
  23NA5cL Excitation levels without uncertainty are from 1973Ch07.               
  23NA cL L$From 1993Te05, except otherwise noted.                               
  23NA cL L(A),S(A)$From 1973Ch07                                                
- 23NA cL S         LABEL=(2J+1)C{+2}S                                           
+ 23NA CL S         LABEL=(2J+1)C{+2}S                                           
  23NA cL S$From 1993Te05, except where otherwise noted.                         
  23NA  L 0                                               (2)       (0.33)       
  23NA cL S$Other: (1.09) (1973Ch07)                                             
@@ -7804,7 +7817,7 @@
  23NA c  1971Eh01: {+22}Na target of activity 2 |mCi/cm{+2}. Measured proton and
  23NA2c  alpha emission from capture state with Si detector. Measured           
  23NA3c  35900 b {I1200} total cross section.                                   
- 23NA cL T         LABEL=|G                                                     
+ 23NA CL T         LABEL=|G                                                     
  23NA  L 0.0                                                                    
  23NA  L 1.235E4   31                                                           
  23NA cL E$Average from Ep(0)(c.m.)=4000, Ep(1275)(c.m.)=2250 for proton        
@@ -7827,7 +7840,7 @@
  23NA2c  g/cm{+2}) between thin Mylar foils; Measured |s(Ee') at 180|', deduced 
  23NA3c  level spin/parity, |G{-0}.                                             
  23NA c  1969Sa16,1968Sa24:  {+23}Na, {+39}K(e,e'), E=100-230~MeV; measured     
- 23NA2c  s(E;Ee',|q); deduced elastic, inelastic form factors, deduced B(EL).   
+ 23NA2c  s(E; Ee',|q); deduced elastic, inelastic form factors, deduced B(EL).  
  23NA cG E$From level energy differences                                        
  23NA  L 0.0          3/2+                                                      
  23NA  L 2080         7/2+             46 FS     7                              
@@ -7865,7 +7878,7 @@
  23NA cL J(C)$In 1968Ke11, based on measured |s(|q) mb/sr and fitting with      
  23NA2cL single-level, Breit-Wigner formula for resonances <2.1~MeV and         
  23NA3cL multilevel, multichannel R-matrix code for resonances above >2.1~MeV.  
- 23NA cL T          LABEL=|G                                                    
+ 23NA CL T          LABEL=|G                                                    
  23NA cL T$From 1968Ke11. |G{-p} listed in comments section.                    
  23NA cL T(A)$From 1967Ka10. |G{-p} (if available) listed in comments section.  
  23NA cL L$From 1967Ka10.                                                       
@@ -8254,7 +8267,7 @@
  23NA2cL 1967Ka10)                                                              
  23NA cL $|G{-p}=1000 eV                                                        
  23NA  L 11622     3                                                            
- 23NA cL E$Ep(Lab)=2958 3 (1967Ka10)                                            
+ 23NA cL E$Ep(Lab)=2958 {I3} (1967Ka10)                                         
  23NA  L 11664     4  1/2-,3/2-        14000 EV                             C   
  23NA cL E$Ep(Lab)=3001.0 from 1968Ke11. 11682~{I7} (Ep(Lab)=3020~{I7}          
  23NA2cL (2020~{I7} appears to be a typo - 1967Ka10) - possible doublet.        
@@ -8263,7 +8276,8 @@
  23NA cL E$Ep(Lab)=3030.0 from 1968Ke11                                         
  23NA cL $|G{-p}=500 eV                                                         
  23NA  L 11700     4  3/2-             7000 EV         1                    C   
- 23NA cL E$Ep(Lab)=3039.5 (1968Ke11). Other: 11714 4 (Ep(Lab)=3054 4 - 1967Ka10)
+ 23NA cL E$Ep(Lab)=3039.5 (1968Ke11). Other: 11714 {I4} (Ep(Lab)=3054 {I4} -    
+ 23NAxcL 1967Ka10)                                                              
  23NA cL $|G{-p}=3000 eV (1968Ke11); |G=12 keV and |G{-p}=6.0 keV (1967Ka10)    
  23NA  L 11708     4  5/2+             3200 EV                              C   
  23NA cL E$Ep(Lab)=3047.4 (1968Ke11)                                            
@@ -8493,55 +8507,55 @@
  23NA cL E(D)$Doublet (1981Ve13)                                                
  23NA cL J$From Adopted Levels                                                  
  23NA cL L,S$Relative spectroscopic factor from contributions of different      
- 23NA2cL L-transfer with zero-range (ZR) and finite-range (FR) DWBA             
+ 23NA2cL L-transfer with zero-range (Zr) and finite-range (Fr) DWBA             
  23NA3cL calculations.                                                          
  23NA cL $Maximum differential cross section (d|s/d|W'){-max} in unit of |mb/sr 
  23NA2cL listed in comments section.                                            
  23NA  L 0.0          3/2+                             2        0.59      7     
- 23NA cL S$0.42~{I11} (FR) for L=2; 0.39~{I8} (ZR)) and 0.90~{I18} (FR) for L=4 
+ 23NA cL S$0.42~{I11} (Fr) for L=2; 0.39~{I8} (Zr)) and 0.90~{I18} (Fr) for L=4 
  23NA cL $2.8 |mb/sr                                                            
  23NA  L 440          5/2+                             0        1.00      13A   
- 23NA cL S$1.00~{I14} (FR) for L=0; 1.43~{I12} (ZR)); 1.80~{I27} (FR) for L=2;  
- 23NA2cL 0.55~{I18} (ZR) 0.26~{I29} (FR) for L=4                                
+ 23NA cL S$1.00~{I14} (Fr) for L=0; 1.43~{I12} (Zr)); 1.80~{I27} (Fr) for L=2;  
+ 23NA2cL 0.55~{I18} (Zr) 0.26~{I29} (Fr) for L=4                                
  23NA cL $12 |mb/sr                                                             
  23NA  L 2079      7  7/2+                             2        0.33      6     
- 23NA cL S$0.25~{I6} (ZR) and 0.52~{I10} (FR) for L=4; 0.86~{I28} for L=6       
+ 23NA cL S$0.25~{I6} (Zr) and 0.52~{I10} (Fr) for L=4; 0.86~{I28} for L=6       
  23NA cL $1.5 |mb/sr                                                            
  23NA  L 2388      15 1/2+                             2        0.12            
- 23NA cL S$0.10 (FR) for L=2                                                    
+ 23NA cL S$0.10 (Fr) for L=2                                                    
  23NA cL $0.4 |mb/sr                                                            
  23NA  L 2640      20 1/2-                             3        0.58        C   
- 23NA cL S$0.94 (FR) for L=3                                                    
+ 23NA cL S$0.94 (Fr) for L=3                                                    
  23NA cL $1.4 |mb/sr                                                            
  23NA  L 2706         9/2+                             2        0.76      7 A   
- 23NA cL S$1.02~{I9} (ZR) and 1.97~{I14} (FR) for L=4; 1.09~{I37} (FR) for L=6  
+ 23NA cL S$1.02~{I9} (Zr) and 1.97~{I14} (Fr) for L=4; 1.09~{I37} (Fr) for L=6  
  23NA cL $4.5 |mb/sr                                                            
  23NA  L 2970      20 3/2+                                                      
  23NA cL E$2.97~MeV~{I20} in 1981Ve13                                           
  23NA cL $0.2 |mb/sr                                                            
  23NA  L 3680      7  3/2-                             1        0.17      15    
- 23NA cL S$0.18~{I21} (FR) for L=1; 0.76~{I20} (ZR) and 1.14~{I31} (FR) for L=3 
+ 23NA cL S$0.18~{I21} (Fr) for L=1; 0.76~{I20} (Zr) and 1.14~{I31} (Fr) for L=3 
  23NA cL $2.0 |mb/sr                                                            
  23NA  L 3863      7  5/2-                             1        0.35      24    
- 23NA cL S$0.74~{I21} (FR) for L=1; 0.49~{I23} (ZR) and 0.31~{I34} (FR) for L=3;
- 23NA2cL 0.1~{I6} (ZR) for L=5                                                  
+ 23NA cL S$0.74~{I21} (Fr) for L=1; 0.49~{I23} (Zr) and 0.31~{I34} (Fr) for L=3;
+ 23NA2cL 0.1~{I6} (Zr) for L=5                                                  
  23NA cL $2.2 |mb/sr                                                            
  23NA  L 3922      7  5/2+                             0        0.01      8     
- 23NA cL S$0.02~{I5} (FR) for L=0; 0.33~{I10} (ZR) and 0.36~{I14} (FR) for L=2; 
- 23NA2cL 0.21~{I15} (ZR) and 0.08~{I21} (FR) for L=4                            
+ 23NA cL S$0.02~{I5} (Fr) for L=0; 0.33~{I10} (Zr) and 0.36~{I14} (Fr) for L=2; 
+ 23NA2cL 0.21~{I15} (Zr) and 0.08~{I21} (Fr) for L=4                            
  23NA cL $1.8 |mb/sr                                                            
  23NA  L 4439      15 1/2+                             2        0.17            
- 23NA cL S$0.14 (FR) for L=2                                                    
+ 23NA cL S$0.14 (Fr) for L=2                                                    
  23NA cL $0.5 |mb/sr                                                            
  23NA  L 4779      7  7/2+                             2        0.15      4     
- 23NA cL S$0.16~{I7} (FR) for L=2; 0.17~{I5} (ZR) and 0.13~{I12} (FR) for L=4   
+ 23NA cL S$0.16~{I7} (Fr) for L=2; 0.17~{I5} (Zr) and 0.13~{I12} (Fr) for L=4   
  23NA cL $1.1 |mb/sr                                                            
  23NA  L 5378      7  5/2+                             2        0.28      5     
- 23NA cL S$0.26~{I6} (FR) for L=2; 0.11~{I5} (ZR) and 0.04~{I11} (FR) for L=4   
+ 23NA cL S$0.26~{I6} (Fr) for L=2; 0.11~{I5} (Zr) and 0.04~{I11} (Fr) for L=4   
  23NA cL $1.3 |mb/sr                                                            
  23NA  L 5532      10 11/2+                            4        0.00      4     
- 23NA cL S$0.09~{I5} (FR) for L=4; 0.96~{I27} (ZR) and 1.09~{I28} (FR) for L=6; 
- 23NA2cL 2.8~{I14} (ZR) for L=8                                                 
+ 23NA cL S$0.09~{I5} (Fr) for L=4; 0.96~{I27} (Zr) and 1.09~{I28} (Fr) for L=6; 
+ 23NA2cL 2.8~{I14} (Zr) for L=8                                                 
  23NA cL $0.8 |mb/sr                                                            
  23NA  L 5748      7                                                        D   
  23NA cL $2.8 |mb/sr                                                            
@@ -8552,15 +8566,15 @@
  23NA  L 6038      7                                                            
  23NA cL $1.3 |mb/sr                                                            
  23NA  L 6111      7      (11/2)+                      4        0.35      6     
- 23NA cL S$0.63 (FR) for L=4; 0.63~{I20} (ZR) for L=6                           
+ 23NA cL S$0.63 (Fr) for L=4; 0.63~{I20} (Zr) for L=6                           
  23NA cL $1.4 |mb/sr                                                            
  23NA  L 6233      7  (13/2+)                          4        0.10      6     
- 23NA cL S$0.31~{I8} (FR) for L=4; 2.20~{I34} (ZR) and 1.69~{I31} (FR) for L=6; 
- 23NA2cL 2.8~{I27} (ZR) for L=8                                                 
+ 23NA cL S$0.31~{I8} (Fr) for L=4; 2.20~{I34} (Zr) and 1.69~{I31} (Fr) for L=6; 
+ 23NA2cL 2.8~{I27} (Zr) for L=8                                                 
  23NA cL $1.6 |mb/sr                                                            
  23NA  L 6349      7    9/2-                           3        0.08      15    
- 23NA cL S$0.63~{I19} (FR) for L=3; 1.87~{I53} (ZR) and 2.46~{I97} (FR) for L=5;
- 23NA2cL 11.7~{I35} (ZR) and 1.3~{I80} (FR) for L=7                             
+ 23NA cL S$0.63~{I19} (Fr) for L=3; 1.87~{I53} (Zr) and 2.46~{I97} (Fr) for L=5;
+ 23NA2cL 11.7~{I35} (Zr) and 1.3~{I80} (Fr) for L=7                             
  23NA cL $1.9 |mb/sr                                                            
  23NA  L 6577      15                                                           
  23NA cL $0.5 |mb/sr                                                            
@@ -8573,7 +8587,7 @@
  23NA  L 7120      20                                                       B   
  23NA cL $1.3 |mb/sr                                                            
  23NA  L 7176      7                                   3        3.65        D   
- 23NA cL S$3.71 (FR) for L=3                                                    
+ 23NA cL S$3.71 (Fr) for L=3                                                    
  23NA cL $6.3 |mb/sr                                                            
  23NA  L 7250      20                                                       B   
  23NA cL $0.6 |mb/sr                                                            
@@ -8646,7 +8660,7 @@
  23NA cL E$From 1984Fo14.                                                       
  23NA cL E(A)$Doublet                                                           
  23NA cL E(B)$Triplet (1984Fo14), not referenced in the Adopted Levels.         
- 23NA cL S         LABEL=(d|s/d|W){-max}                                        
+ 23NA CL S         LABEL=(d|s/d|W){-max}                                        
  23NA cL S$In units of |mb/sr                                                   
  23NA  L 0.0                                                                    
  23NA  L 2082      7                                            12.3            
@@ -8721,12 +8735,12 @@
  23MG2cL analysis of measured excitation function.                              
  23MG cL T$From (({+12}C,n|g) - by DSA method), except otherwise noted.         
  23MG cL T(Z)$From ({+3}He,|a|g) by DSA method.                                 
- 23MG cL BAND(X)$|p+ band                                                       
- 23MG cL BAND(W)$K|p=(1/2-) band                                                
+ 23MG CL BAND(X)$|p+ band                                                       
+ 23MG CL BAND(W)$K|p=(1/2-) band                                                
  23MG  XA23AL EC DECAY                                                          
  23MG  XB24SI ECP DECAY                                                         
  23MG  XJ1H(22NA,P):RES                                                         
- 23MG c  DICT$1H(22NA,P):RES={+1}H({+22}Na,p):res                               
+ 23MG c  DICT$ {+1}H({+22}Na,P):RES={+1}H({+22}Na,p):res                        
  23MG  XK9BE(22MG,23MGG)                                                        
  23MG  XH12C(12C,NG)                                                            
  23MG  XL12C(16O,ANG)                                                           
@@ -9325,7 +9339,7 @@
  23MG  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23MG2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23MG c  Others: 1998Ba53, 1998Cz01, 2001Ba07, 2015Su15, 2016Su22               
- 23MG c  2009IC05,2009IC06: {+24}Si produced by fragmentation of {+28}Si beam,  
+ 23MG c  2009Ic05,2009Ic06: {+24}Si produced by fragmentation of {+28}Si beam,  
  23MG2c  E=100 MeV, bombarding a {+9}Be target. Reaction fragments were         
  23MG3c  collected and analyzed using RIPS facility at RIKEN. The |g's were     
  23MG4c  measured using a clover-type germanium detector and eight BGO counters.
@@ -9507,8 +9521,8 @@
  23MG cL E$Other: 3970 (1979Mi15 - Fig. 1)                                      
  23MG  L 4363      2   1/2+                              0        0.036     G   
  23MG cL E$Other: 4360 (1986Mi01).                                              
- 23MG cL S$and 0.025 (for 49.2~MeV), 0.070 and 0.045 (for 94.8~MeV), 0.070 0.050
- 23MG2cL (for 150.3~MeV) (1986Mi01).                                            
+ 23MG cL S$and 0.025 (for 49.2~MeV), 0.070 and 0.045 (for 94.8~MeV), 0.070      
+ 23MG2cL {I0}.050 (for 150.3~MeV) (1986Mi01).                                   
  23MG cL $d|s/d|W{-c.m.}=86 |mb/sr at |q{-c.m.}=18|' (1979Mi15)                 
  23MG  L 4686      7                                                        G   
  23MG cL E$Other: 4680 (1979Mi15 - Fig. 1)                                      
@@ -9639,7 +9653,7 @@
  23MG cL E$As listed in 1972Ne18                                                
  23MG cL J$From comparison of measured angular distributions with               
  23MG2cL coupled-channel Born approximation (CCBA) and DWBA calcualtions.       
- 23MG cL S         LABEL=C{+2}S                                                 
+ 23MG CL S         LABEL=C{+2}S                                                 
  23MG  L 0.0         3/2+                                          0.33         
  23MG  L 450         5/2+                                          2.2          
  23MG cL J$From the vector analyzing power data and DWBA predictions (1978Co13).
@@ -9665,7 +9679,7 @@
  23MG c  1981Na01: {+25}Mg(p,t), E=40 MeV. Measured |s(|q). DWBA analysis, shell
  23MG2c  model spectroscopic amplitudes. Enriched target. FWHM = 10-15 MeV.     
  23MG cL E(A)$7788~keV~{I25} in 1969Ha38 appears to be a doublet.               
- 23MG cL S         LABEL=d|s/d|W (|mb/sr)                                       
+ 23MG CL S         LABEL=d|s/d|W (|mb/sr)                                       
  23MG cL S$Value at the maximum in the angular distribution (1981Na01).         
  23MG c                                                                         
  23MG  L 0.0       3                                   2         76.0           
@@ -9941,7 +9955,7 @@
  23MG2 L %P=100                                                                 
  23MG2 L FLAG=C                                                                 
  23MG cL $ E(p)(c.m.)=998 {I2} from E(p)(Lab)=954 {I2} (2011Ki26). Other:       
- 23MG2cL $E(p)(lab)=942 {I10} (1998RoZX)                                        
+ 23MG2cL $ E(p)(lab)=942 {I10} (1998RoZX)                                       
  23MG  E              0.0064 4  9.7E-6 6   6.13   3             0.0064    4 Y   
  23MGS E EAV=1157.94 97$CK=0.001380 4$CL=0.0001201 3$CM+=7.735E-6 18            
  23MG cE $%Ip=0.0064 {I4} from 1.55 {I10} (2011Ki26)                            
@@ -10014,7 +10028,8 @@
  23MG2 L %P=100                                                                 
  23MG2 L FLAG=C                                                                 
  23MG cL $ E(p)(c.m.)=1841 {I4} from E(p)(Lab)=1760 {I4} (2011Ki26)             
- 23MG2cL Others: E(p)(c.m.)=1843 9 (2011Sa15), E(p)(lab)=1748 {I10} (1998RoZX)  
+ 23MG2cL Others: E(p)(c.m.)=1843 {I9} (2011Sa15), E(p)(lab)=1748 {I10}          
+ 23MGxcL (1998RoZX)                                                             
  23MG  E               0.05  1  0.0002     4.5    1             0.05      1 Z   
  23MGS E EAV=762.6 19$CK=0.00443 3$CL=0.000385 3$CM+=2.483E-5 17                
  23MG cE $%Ip=0.05 {I1} (2011Sa15); Other: %Ip=0.021 {I1} from 5.21 {I19}       
@@ -10049,7 +10064,7 @@
  23MG    1H(22NA,P):RES                2013JI13                  21NDS    202101
  23MG  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23MG2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
- 23MG c  DICT$1H(22NA,P):RES={+1}H({+22}Na,p):res                               
+ 23MG c  DICT$ {+1}H({+22}Na,P):RES={+1}H({+22}Na,p):res                        
  23MG c  Based on XUNDL:                                                        
  23MG c  Compiled by C.D. Nesaraja (ORNL), August 12, 2014                      
  23MG c  Resonant scattering of {+22}Na(p,p) measured using thick target        
@@ -10178,8 +10193,8 @@
  23MG cL J$From 2013Je04, based on decay scheme, |g-ray multipolarity, and band 
  23MG2cL assignments.                                                           
  23MG cL T$From 2013Je04 (Doppler shift technique), except otherwise noted.     
- 23MG cL BAND(A)$|p+ band                                                       
- 23MG cL BAND(B)$K|p=(1/2-) band                                                
+ 23MG CL BAND(A)$|p+ band                                                       
+ 23MG CL BAND(B)$K|p=(1/2-) band                                                
  23MG PN                                                                     5  
  23MG  L 0.0          3/2+                                                  A   
  23MG  L 450.3     6  5/2+             1.15 PS   12                         A   
@@ -10483,7 +10498,7 @@
  23MG2cL The relative uncertainty was 2~keV.                                    
  23MG cL L$From comparison of experimental angular distribution with DWBA       
  23MG2cL calculations.                                                          
- 23MG cL S         LABEL=(2J+1)C{+2}S                                           
+ 23MG CL S         LABEL=(2J+1)C{+2}S                                           
  23MG cL S$Values for l=2 listed in the column and for l=0, 1, 3 in the comments
  23MG2cL section. In some cases, 1995Sc36 list an upperlimit without a          
  23MG3cL defination for l=0 values. Those values are not listed in the dataset. 
@@ -10535,14 +10550,14 @@
  23MG  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23MG2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23MG c  J{+|p}({+23}Na)=3/2+                                                   
- 23MG c  Target: Thin foil of Na{-2}CO{-3} using polyvinyl alcohol as supporting
+ 23MG c  Target: Thin foil of Na{-2}Co{-3} using polyvinyl alcohol as supporting
  23MG2c  material (thickness about 2~mg/cm{+2}); Projectile: {+3}He, E=140      
  23MG3c  MeV/nucleon, from the K=400, RCNP Ring Cyclotron; Outgoing tritons were
  23MG4c  momentum analyzed and detected at the focal plane of the Grand Raiden  
  23MG5c  spectrometer with a multiwire drift-chamber system allowing track      
  23MG6c  reconstruction; FWHM=45~keV; Measured triton spectra mainly at 0|',    
  23MG7c  and also |Q(|%(|q{+2}+|f{+2})) within 0|' to 2.0|' in steps of 0.05|'  
- 23MG8c  for triton intensity; Deduce excitation energy, L value, B(GT)         
+ 23MG8c  for triton intensity; Deduce excitation energy, L value, B(>)          
  23MG9c  strength. Also studied isobaric analogue structure of {+23}Na, mirror  
  23MGac  nuclide of {+23}Mg.                                                    
  23MG cL E(A)$Close doublet state - the peak shape was  well reproduced at 5691 
@@ -10552,31 +10567,31 @@
  23MG2cL angle intervals of 0|'-0.5|', 0.5|'-1.0|', 1.0|'-1.5|', and            
  23MG3cL 1.5|'-2.0|'.                                                           
  23MG  L 0.0                                           0                        
- 23MG cL $ B(GT)=(0.340 {I14}) (including Fermi-transition strength)            
+ 23MG cL $ B(>)=(0.340 {I14}) (including Fermi-transition strength)             
  23MG  L 451                                           0                        
- 23MG cL $ B(GT)=0.146 {I6} (used for calibration)                              
+ 23MG cL $ B(>)=0.146 {I6} (used for calibration)                               
  23MG  L 2360      3                                   0                        
- 23MG cL $ B(GT)=0.055 {I4}                                                     
+ 23MG cL $ B(>)=0.055 {I4}                                                      
  23MG  L 2906      3                                   0                        
- 23MG cL $ B(GT)=0.193 {I11}                                                    
+ 23MG cL $ B(>)=0.193 {I11}                                                     
  23MG  L 3860      3                                   0                        
- 23MG cL $ B(GT)=0.055 {I4}                                                     
+ 23MG cL $ B(>)=0.055 {I4}                                                      
  23MG  L 4357      3                                   0                        
- 23MG cL $ B(GT)=0.250 {I13}                                                    
+ 23MG cL $ B(>)=0.250 {I13}                                                     
  23MG  L 5291      3                                   0                        
- 23MG cL $ B(GT)=0.066 {I5}                                                     
+ 23MG cL $ B(>)=0.066 {I5}                                                      
  23MG  L 5658      4                                   0                    A   
- 23MG cL $ B(GT)=0.270 {I17}                                                    
+ 23MG cL $ B(>)=0.270 {I17}                                                     
  23MG  L 5712      8                                   0                    A   
- 23MG cL $ B(GT)=0.061 {I9}                                                     
+ 23MG cL $ B(>)=0.061 {I9}                                                      
  23MG  L 6138      3                                                            
  23MG cL L$Populated with small L transfer, 2002Fu17 noted.                     
  23MG  L 6550      3                                   0                        
- 23MG cL $ B(GT)=0.116 {I7}                                                     
+ 23MG cL $ B(>)=0.116 {I7}                                                      
  23MG  L 6818      3                                   0                        
- 23MG cL $ B(GT)=0.028 {I3}                                                     
+ 23MG cL $ B(>)=0.028 {I3}                                                      
  23MG  L 6911      3                                   0                        
- 23MG cL $ B(GT)=0.057 {I4}                                                     
+ 23MG cL $ B(>)=0.057 {I4}                                                      
  23MG  L 7114                                                               B   
  23MG cL L$|=0 (from Fig. 5 caption)                                            
  23MG  L 7241                                                               B   
@@ -10592,17 +10607,17 @@
  23MG  L 8076      15                                                           
  23MG cL L$|=0 (from Fig. 5 caption)                                            
  23MG  L 8168      4                                   0                        
- 23MG cL $ B(GT)=0.290 {I15}                                                    
+ 23MG cL $ B(>)=0.290 {I15}                                                     
  23MG  L 8452      5                                   0                        
- 23MG cL $ B(GT)=0.039 {I3}                                                     
+ 23MG cL $ B(>)=0.039 {I3}                                                      
  23MG  L 9159      6                                   0                        
- 23MG cL $ B(GT)=0.069 {I5}                                                     
+ 23MG cL $ B(>)=0.069 {I5}                                                      
  23MG  L 9502      6                                   0                        
- 23MG cL $ B(GT)=0.055 {I4}                                                     
+ 23MG cL $ B(>)=0.055 {I4}                                                      
  23MG  L 10290     7                                   0                        
- 23MG cL $ B(GT)=0.046 {I4}                                                     
+ 23MG cL $ B(>)=0.046 {I4}                                                      
  23MG  L 11132     8                                   0                        
- 23MG cL $ B(GT)=0.062 {I5}                                                     
+ 23MG cL $ B(>)=0.062 {I5}                                                      
 
  23MG    24MG(3HE,A)                   1967HA17,1981EN04,1969JO1521NDS    202101
  23MG  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
@@ -10858,7 +10873,7 @@
  23AL cL J(A)$From systematics of {+23}Ne mirror states populated in {+23}F     
  23AL2cL decay.                                                                 
  23AL cL J(B)$Proposed by 2007He30 (p,p):Res, based on R-matrix analysis        
- 23AL2cL (SAMMY-M6-BETA code) of measured differential cross sections.          
+ 23AL2cL (SAMMY-M6-|b code) of measured differential cross sections.            
  23AL  XA23SI EC DECAY                                                          
  23AL  XD9BE(22MG,23ALG)                                                        
  23AL  XE9BE(24SI,23AL)                                                         
@@ -10892,9 +10907,10 @@
  23AL2cL (2009NaZV, 2014StZZ)                                                   
  23AL  L 550       20 (1/2+)                                                    
  23AL2 L %P=100$%IT=8.6E-7 17                                                   
- 23AL cL %IT$From |G|g/(|G|g+|Gp). |G|g=6.35|*10{-7}, average value of 5.49E-7  
- 23AL2cL eV ({+7}Li,{+8}He) and |G|g=7.2E-7 14 eV ({+23}Al,p{+22}Mg). |Gp=74 eV 
- 23AL3cL ({+7}Li,{+8}He). Uncertainty from the input value.                     
+ 23AL cL %IT$From |G|g/(|G|g+|Gp). |G|g=6.35|*10{-7}, average value of          
+ 23AL2cL 5.49|*10{+-7} eV ({+7}Li,{+8}He) and |G|g=7.2|*10{+-7} {I14} eV        
+ 23AL3cL ({+23}Al,p{+22}Mg). |Gp=74 eV ({+7}Li,{+8}He). Uncertainty from the    
+ 23ALxcL input value.                                                           
  23ALX L XREF=BC                                                                
  23AL cL J$Member of isospin quartet                                            
  23AL  L 1475      39  (3/2)+                                               A   
@@ -10953,13 +10969,13 @@
  23AL  H TYP=FUL$AUT=M.S. Basunia{+#}, A. Chakraborty{+##}$                     
  23AL2 H CIT=NDS 171, 1 (2021)$CUT=1-Jun-2020$                                  
  23AL c  E({+7}Li)=50.1 MeV/nucleon.  Magnetic spectrometer, plastic            
- 23AL2c  scintillator TOF.                                                      
+ 23AL2c  scintillator tof.                                                      
  23AL c  Other reference: 1988Wi18                                              
  23AL c                                                                         
  23AL c  All data from 2001Ca37, except otherwise noted                         
  23AL c                                                                         
  23AL cL J$From Adopted Levels                                                  
- 23AL cL S         LABEL=C{+2}S                                                 
+ 23AL CL S         LABEL=C{+2}S                                                 
  23AL  L 0.0          5/2+                                                      
  23AL  L 550       20 (1/2+)                                         0.66       
  23AL cL $|Gp=74 eV and |G|g=5.49|*10{+-7} eV (calcualted values in 2001Ca37);  
@@ -10977,14 +10993,14 @@
  23AL c  Other references: 1997Cz02 - same research group and same experiment of
  23AL2c  1997Bl04.                                                              
  23AL c  1997Bl04,1997Cz02: Produced by {+58}Ni({+36}Ar,x) E({+36}Ar)=95        
- 23AL2c  MeV/nucleon. LISE2 at GANIL. TOF mass identification, Si E|DE          
+ 23AL2c  MeV/nucleon. LISE2 at GANIL. tof mass identification, Si E|DE          
  23AL3c  telescope. Measured |b delayed Ep, %Ip, deduce %|e2p, level energy,    
  23AL4c  etc.                                                                   
  23AL c  2018Wa05: {+23}Si produced from {+28}Si beam, E=75.8~MeV/nucleon,      
  23AL2c  fragmentation on {+9}Be target (thickness 1980 |mm). {+23}Si was       
  23AL3c  separated by Radioactive Ion Beam Line in Lanzhou, China. Particles    
  23AL4c  identified by energy loss (|DE) by two Si detectors and time of flight 
- 23AL5c  (TOF) by two plastic scintillators. Implanted on Si array of two       
+ 23AL5c  (tof) by two plastic scintillators. Implanted on Si array of two       
  23AL6c  double-sided Si detectors (DSSD). Also a 314-|mm thick quadrant Si     
  23AL7c  detector for escaping protons, another 1546 |mm thick Si detector for  
  23AL8c  |b particle detection. Two additional Si and four clover HPGe          
@@ -11141,7 +11157,7 @@
  23AL c  S(2p)({+23}Al)=5645.2 {I4} (2017Wa10: AME-2016)                        
  23AL c  E=57.4 MeV/nucleon {+23}Al beam produced from fragmentation            
  23AL2c  of {+28}Si beam at 135 MeV/nucleon on {+9}Be production target.        
- 23AL3c  Particle identification of {+23}Al was done by means of B|r-|DE-TOF    
+ 23AL3c  Particle identification of {+23}Al was done by means of B|r-|DE-tof    
  23AL4c  method using RIPS beamline at RIBF-RIKEN facility. The reaction        
  23AL5c  target was {+12}C around which was a |g detector array of 160 NaI(Tl)  
  23AL6c  detectors (DALI2), after which there were five layers of Si-strip      
@@ -11173,7 +11189,7 @@
  23AL8c  was also used to evaluate contributions from carbon in the (CH{-2}){-n}
  23AL9c  target. Overall FWHM=20 keV at 500 keV to 45 keV at 3500 keV excitation
  23ALac  energy. R-matrix analysis.                                             
- 23AL cL J,L$Proposed by 2007He30, based on R-matrix analysis (SAMMY-M6-BETA    
+ 23AL cL J,L$Proposed by 2007He30, based on R-matrix analysis (SAMMY-M6-|b      
  23AL2cL code) of measured differential cross sections, except otherwise noted. 
  23AL c                                                                         
  23AL c  Suffixes p and p' imply the {+22}Mg(g.s.)+p (elastic) and              
