@@ -10,8 +10,8 @@
 140  #c       Engineering "Horia Hulubei", Bucharest, Romania.                  
 140  #c                                                                         
 140   c  ABST$The 2006 evaluation of A=140 was updated using experimental       
-140  2c  results published before November 2018 from the various reaction       
-140  2c  and decay studies leading to the nuclei {+140}Sb, {+140}Te, {+140}I,   
+140  2c  results published before November 2018 from the various reaction and   
+140  2c  decay studies leading to the nuclei {+140}Sb, {+140}Te, {+140}I,       
 140  2c  {+140}Xe, {+140}Cs, {+140}Ba, {+140}La, {+140}Ce, {+140}Pr, {+140}Nd,  
 140  2c  {+140}Pm, {+140}Sm, {+140}Eu, {+140}Gd, {+140}Tb, {+140}Dy, {+140}Ho.  
 140  2c  These data are summarized and presented, together with adopted level   
@@ -22,15 +22,15 @@
 140  2c  available at www.nndc.bnl.gov.                                         
 140   c  ACKN$The author is grateful to Dr. E.A. McCutchan and Dr. J.K. Tuli    
 140  2c  for their expert technical support all along this evaluation, as well  
-140  2c  as Dr. A. Sonzogni, head of NNDC, for their support                    
-140  2c  in maintaining the collaboration with Texas A&M University.            
-140  2c  The author also thanks Dr. B. Singh (McMaster University) and the other
-140  2c  compilers who                                                          
-140  2c  prepared the XUNDL files used in this evaluation. Last but not least   
-140  2c  the author thanks Joann Totans for important                           
-140  2c  technical aspects related with this evaluation.                        
+140  2c  as Dr. A. Sonzogni, head of NNDC, for their support in maintaining the 
+140  2c  collaboration with Texas A&M University.  The author also thanks Dr.   
+140  2c  B. Singh (McMaster University) and the other compilers who prepared    
+140  2c  the XUNDL files used in this evaluation. Last but not least the author 
+140  2c  thanks Joann Totans for important technical aspects related with this  
+140  2c  evaluation.                                                            
 140   c  FUND$This work is supported by the Office of Nuclear Physics, Office   
-140  2c  of Science, U.S. Department of Energy under Grant No. DE-FG03-93ER40773
+140  xc  of Science, U.S. Department of Energy under Grant No.                  
+140  xc  DE-FG03-93ER40773                                                      
 140   C  CIT$NDS 154, 1 (2018)                                                  
 
 140SN    COMMENTS                                                ENSDF    202102
@@ -58,7 +58,7 @@
 140SN4c  accelerator complex. Target={+9}Be with a thickness of 2.92 mm.        
 140SN6c  Nuclidic identification (PID) was made by determining the atomic number
 140SN7c  Z and mass-to-charge (A/Q) ratio of the ions using magnetic rigidity,  
-140SN7c  time-of-flight, and energy loss (TOF-B|r-|DE method) using the BigRIPS 
+140SN7c  time-of-flight, and energy loss (tof-B|r-|DE method) using the BigRIPS 
 140SN8c  fragment separator. The time-of-flight was measured using thin plastic 
 140SN9c  scintillators placed at foci of the BigRIPS. The B|r values were       
 140SNAc  deduced from trajectory reconstruction of measured position and angle  
@@ -97,8 +97,10 @@
 140SB    ADOPTED LEVELS, GAMMAS                                  18NDS    201812
 140SB  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140SB  Q 12640     SY 2220   SY 12790  SY -5850  SY    2017WA10                 
-140SB CQ $Uncertainties based on syst are: DQ-=600, DSN=720, DSP=780, DQA=720   
-140SB cQ $S(2n)=5860 {I1220} (2017Wa10,syst), ^Q(B-N)=8200 600 (2017Wa10,SY)    
+140SB cQ $Uncertainties based on syst are: |DQ(|b{+-})=600, |DS(n)=720,         
+140SBxcQ |DS(p)=780, |DQ(|a)=720                                                
+140SB cQ $S(2n)=5860 {I1220} (2017Wa10,syst), Q(|b{+-}n)=8200 {I600}            
+140SBxcQ (2017Wa10,syst)                                                        
 140SB c  2010Oh02: {+140}Sb nuclide identified in Be({+238}U,F) and             
 140SB2c  Pb({+238}U,F) reactions with a {+238}U{+86+} beam energy of            
 140SB3c  345 MeV/nucleon produced by the cascade operation of the RBIF          
@@ -126,8 +128,8 @@
 140SB2cG {+140}Sb. Particular arguments are given in the table when avaible     
 140SB  XA140SB IT DECAY (41 US)                                                 
 140SB DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140SB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140SB2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140SB cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140SB2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140SB PN                                                                     6  
 140SB  L 0.0           (3-,4-)            173 MS 12                             
 140SBX L XREF=A                                                                 
@@ -246,9 +248,9 @@
 140TE cQ $Q(|b{+-}n)=3820 {I60} (2017Wa10)                                      
 140TE c  Produced by Pb({+238}U,F), E=750 AMeV (1994Be24, 1998Do08), production 
 140TE2c  cross section |s=78 |mb (1994Be24). Identification by time-of-flight.  
-140TE C  2006KEZZ: 238U BEAM OF 750 MEV/u ON PB TARGET, FRAGMENTS FOLLOWING     
-140TE2C  PROJECTILE FISSION SEPARATED, IDENTIFIED, AND IMPLANTED INTO FOUR      
-140TE2C  DOUBLE-SIDED SILICON STRIP DETECTORS; MEASURED T1/2.                   
+140TE c  2006KeZZ: {+238}U beam of 750 MeV/u on Pb target, fragments following  
+140TE2c  projectile fission separated, identified, and implanted into four      
+140TE2c  double-sided silicon strip detectors; measured T{-1/2}.                
 140TE c  2004Sh46 calculated B(E2)|^ for g.s., and energy and g factor for      
 140TE2c  2{++}{-1} state (no numerical values given).                           
 140TE c  2017Mo12: most extensive data and study of {+140}Te from {+140}Sb      
@@ -258,8 +260,8 @@
 140TE cL J(a)$Assigned by 2017Mo12 as most likely populated by the |b{+-} decay 
 140TE  XA140SB B- DECAY                                                         
 140TE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140TE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140TE2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140TE cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140TE2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140TE PN                                                                     6  
 140TE  L 0.0          0+               348 MS    5                              
 140TEX L XREF=A                                                                 
@@ -347,8 +349,8 @@
 140I 2cL on their shell-model calculations, and partly based on log| {Ift}      
 140I 2cL values                                                                 
 140I  DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140I  CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140I 2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140I  cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140I 2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140I  PN                                                                     6  
 140I   XA140TE B- DECAY                                                         
 140I   L 0.0         (4-)              0.86 S    4                              
@@ -605,8 +607,8 @@
 140I  cL J$Assigned by 2017Mo19 based on their shell-model calculations, and    
 140I 2cL partly based on log| {Ift} values                                      
 140I  DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140I  CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140I 2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140I  cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140I 2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140TE  P 0.0            0+              348 MS   5                7030    60    
 140TE cP T$Adopted value.                                                       
 140TE cP QP$From 2017Wa10. 2017Mo19 used 7240 keV {I180}.                       
@@ -833,15 +835,15 @@
 140XE c  Angular momenta of {+252}Cf fission fragments: 2005Ja12                
 140XE cG $See {+140}I |b- for unplaced |g's                                     
 140XE cG E$From {+248}Cm decay unless noted otherwise                           
-140XE CG RI$From 140I B- DECAY unless noted otherwise                           
+140XE cG RI$From {+140}I |b{+-} decay unless noted otherwise                    
 140XE cG M,MR$Unless noted otherwise, from {+248}Cm decay                       
 140XE2cG from measured |g|g(|q) (2016Ur01 and 2003Ur02) and polarization        
 140XE2cG measurements (2003Ur02) combined with extra level scheme or theoretical
 140XE2cG arguments.                                                             
-140XE CG E(c)$From 140I B- DECAY                                                
-140XE CG RI(a)$From 252CF SF decay                                              
-140XE CG M(f),MR(g)$From 252CF SF decay from |g|g(|q)                           
-140XE CG E(e),RI(d)$From 248CM SF decay                                         
+140XE cG E(c)$From {+140}I |b{+-} decay                                         
+140XE cG RI(a)$From {+252}Cf SF decay                                           
+140XE cG M(f),MR(g)$From {+252}Cf SF decay from |g|g(|q)                        
+140XE cG E(e),RI(d)$From {+248}Cm SF decay                                      
 140XE cL $Disagreement comment (reproduced from {+252}Cf SF decay dataset):     
 140XE2cL Although there is a general good agreement in between the              
 140XE2cL experimental work of 2016Ur01 ({+248}Cm SF decay), 2016Hu10, and       
@@ -884,15 +886,15 @@
 140XE  XC235U(N,FG),238U(N,FG) E=3 MEV                                          
 140XE  XECOULOMB EXCITATION                                                     
 140XE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140XE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140XE2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140XE cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140XE2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140XE PN                                                                     6  
 140XE  L        0.0  0+                13.60 S   10                         A   
 140XEX L XREF=ABCDEF                                                            
 140XE cL T$from 1969Ca03. Others: 15.4 s {I3} (1974Gr29), 14.3 s {I13}          
 140XE2cL (1968Al06), 13.70 s {I15} (1966Ar08), 13.33 s {I27} (1965Pa14)         
 140XE2 L %B-=100                                                                
-140XE CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.8566 FM 125 (2013AN02)             
+140XE cL $RMS charge radius <r{+2}>{+1/2}=4.8566 fm {I125} (2013An02)           
 140XE  L 376.658   15 2+               70.5 PS   20                         A   
 140XEX L XREF=ABCDEF                                                            
 140XE cL T$weighted average of 70.5 ps {I22} (|b- decay (1999Li18))             
@@ -907,10 +909,10 @@
 140XE cL MOMM1$based on 2009Go09 measured g factor                              
 140XE2cL by the method of correlation attenuations in randomly oriented magnetic
 140XE2cL fields (IPAC) ({+252}Cf SF decay dataset). The value g=0.35 {I12}      
-140XE2CL reported by 2009Go09 was based on T1/2=0.113 NS 5 (1980ChZM) from which
-140XE2CL 2011STZZ deduced MOMM1=0.7 2. Based on the adopted T1/2=70.5 PS 20     
-140XE2CL one gets G=0.56 19 (also deduced by 2016Il01 in {+235}U(n,F|g)         
-140XE2CL E=thermal) which gives the MOMM1 value adopted here                    
+140XE2cL reported by 2009Go09 was based on T{-1/2}=0.113 ns {I5} (1980ChZM)     
+140XE2cL from which 2011StZZ deduced |m=0.7 {I2}. Based on the adopted          
+140XE2cL T{-1/2}=70.5 ps {I20} one gets g=0.56 {I19} (also deduced by 2016Il01  
+140XE2cL in {+235}U(n,F|g) E=thermal) which gives the |m value adopted here     
 140XE  G 376.657   15 100      E2                      0.0205                   
 140XEF G FLAG=c                                                                 
 140XE cG M$|a(K)exp in |b{+-} dataset                                           
@@ -955,7 +957,7 @@
 140XE  L 1512.86   203-                7.7 PS    LT                         B   
 140XEX L XREF=ABF                                                               
 140XE cL T$from |b- decay (1999Li18)                                            
-140XE cL J$|DJ=1 D |g to 2+; E2 |g from 5-                                      
+140XE cL J$|DJ=1 d |g to 2+; E2 |g from 5-                                      
 140XE  G 678.6        39     5 (E1)                    1.49E-3                  
 140XEB G BE1W>2.43E-5                                                           
 140XEF G FLAG=c                                                                 
@@ -1067,7 +1069,7 @@
 140XES G  NC=1.130E-5 16$OC=1.393E-6 20                                         
 140XE  L 2282.1     8 (4)                                                   D   
 140XEX L XREF=B                                                                 
-140XE cL J$|DJ=1 D |g to 3+                                                     
+140XE cL J$|DJ=1 d |g to 3+                                                     
 140XE  G 769.1       100     10 D(+Q)                                           
 140XEF G FLAG=eaf                                                               
 140XE cG M$(M1+E2) not adopted (see general disagreement comment)               
@@ -1295,15 +1297,15 @@
 140XE2cB also stated that the relatively strong |b{+-} transitions observed to  
 140XE2cB the 3- and 5- states are thus of the allowed Gamow-Teller type         
 140XE cB $The decay scheme is incomplete, reason for which limits were adopted  
-140XE2CB for the IB- and LOGFT values                                           
-140XE CG E,RI$FROM 1999LI18, except where noted                                 
+140XE2cB for the I|b{+-} and log| {Ift} values                                  
+140XE cG E,RI$From 1999Li18, except where noted                                 
 140XE cG E(A)$Transition feeding 376 level; used as gate in the half-life       
 140XE2cG determination                                                          
 140XE cG E(B)$Transition feeding 678 level used as gate in the half-life        
 140XE2cG determination                                                          
 140XE DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140XE CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140XE2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140XE cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140XE2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140XE cL J$From Adopted Levels                                                  
 140XE cL T$From 1999Li18 using fast timing method, except where noted           
 140XE cL T(C)$From Adopted Levels                                               
@@ -1334,8 +1336,8 @@
 140XES B EAV=4048.9 57                                                          
 140XE  G 376.657   1598.0    1 E2                      0.0205                   
 140XE2 G EKC=0.018 1 (1999Li18)                                                 
-140XE CG RI$98.2 1 (1999LI18) ADJUSTED FOR A SLIGHTLY DIFFERENT TOTAL CONVERSION
-140XE2CG COEFFICIENT VALUE                                                      
+140XE cG RI$98.2 {I1} (1999Li18) adjusted for a slightly different total        
+140XE2cG conversion coefficient value                                           
 140XE cG E$from 1979Bo26. Others: 377.1 {I4} (1971Kr22), 377.1 (1985RoZR)       
 140XE cG M$|a(K)exp slightly favors E2                                          
 140XES G  KC=0.01714 24$LC=0.00270 4$MC=0.000555 8                              
@@ -1475,9 +1477,9 @@
 140XE  L 376.7     10 2+               70.5 PS   22                         A   
 140XE2 L G=0.56 19                                                              
 140XEF L FLAG=I                                                                 
-140XE CL $G FACTOR MEASURED BY 2009GO09 BASED ON T1/2=0.113 NS 5 (1980ChZM) IS  
-140XE2CL G=0.35 12 (2009Go09). IF THE ADOPTED T1/2=70.5 PS 22 IS USED ONE       
-140XE2CL OBTAINS THE G=0.56 19 WHICH IS ADOPTED HERE                            
+140XE cL $g factor measured by 2009Go09 based on T{-1/2}=0.113 ns {I5}          
+140XE2cL (1980ChZM) is g=0.35 {I12} (2009Go09). If the adopted T{-1/2}=70.5 ps  
+140XE2cL {I22} is used one obtains the g=0.56 {I19} which is adopted here       
 140XE  G 376.7       100.0     E2                                               
 140XE cG RI$%I(377|g)=1.5 with 15% uncertainty (per 100 fissions of {+252}Cf)   
 140XExcG (1971Ch44)                                                             
@@ -1488,7 +1490,8 @@
 140XE  G 457.7       87.1    13E2                                               
 140XE cG RI$%I(458|g)=1.29 with 15% uncertainty (per 100 fissions of {+252}Cf)  
 140XExcG (1971Ch44)                                                             
-140XE CG $A2=+0.104 5, A4=+0.000 7 for 457.8-376.7 cascade (2017Na15)           
+140XE cG $A{-2}=+0.104 {I5}, A{-4}=+0.000 {I7} for 457.8-376.7 cascade          
+140XExcG (2017Na15)                                                             
 140XE cG $attenuated (458)(377)(|q): A{-2}=+0.095 {I4}, A{-4}=+0.010            
 140XExcG {I6} (2009Go09)                                                        
 140XE cG $({+140}Xe fragment)(457)(|q): A{-2}=+0.46 {I12}, A{-4}=+0.07 {I15}    
@@ -1500,10 +1503,11 @@
 140XE cG MR$or +1.3 {I2} (2016Hu10; +0.66 {I20} (2017Na17)                      
 140XE cG $A{-2}=+0.203 {I22}, A{-4}=-0.070 {I34} for 927.7-376.7 cascade        
 140XE2cG (2016Hu10)                                                             
-140XE CG $A2=+0.254 20, A4=+0.003 29 for 927.9-376.7 cascade (2017Na17)         
+140XE cG $A{-2}=+0.254 {I20}, A{-4}=+0.003 {I29} for 927.9-376.7 cascade        
+140XExcG (2017Na17)                                                             
 140XE  L 1416.9    14 6+                                                    A   
 140XE  G 582.5       52.5    8 E2                                               
-140XE CG $A2=+0.093 3, A4=+0.004 6 (2017Na15)                                   
+140XE cG $A{-2}=+0.093 {I3}, A{-4}=+0.004 {I6} (2017Na15)                       
 140XE  L 1513.1    13 3-                                                    B   
 140XE  G 1136.4      1.67    7 (E1)                                             
 140XE  L 1573.1    13 5+                                                    C   
@@ -1514,7 +1518,8 @@
 140XE cG $A{-2}=+0.189 {I5}, A{-4}=-0.017 {I8} for 738.6-sum cascade,           
 140XE2cG A{-2}=+0.128 {I11}, A{-4}=-0.003 {I17} for 381.6-738.6 cascade         
 140XE2cG (2016Hu10)                                                             
-140XE CG $A2=+0.117 11, A4=-0.007 16 for 738.6-457.8 cascade (2017Na15)         
+140XE cG $A{-2}=+0.117 {I11}, A{-4}=-0.007 {I16} for 738.6-457.8 cascade        
+140XExcG (2017Na15)                                                             
 140XE cG MR$or +3.0 {I3} for 381.6-738.6 cascade, +0.53 {I3} or                 
 140XE2cG +1.6 {I1} for 3|s on A{-4} (2016Hu10); +0.48 {I4} or +3.4 {I4}         
 140XE2cG (2017Na15)                                                             
@@ -1525,7 +1530,8 @@
 140XE  G 891.3       4.16    7 E2                                               
 140XE cG $A{-2}=+0.117 {I25}, A{-4}=-0.014 {I39} for 891.3-457.7 cascade        
 140XE2cG (2016Hu10)                                                             
-140XE CG $A2=+0.092 17, A4=+0.007 23 for 891.2-sum cascade (2017Na15)           
+140XE cG $A{-2}=+0.092 {I17}, A{-4}=+0.007 {I23} for 891.2-sum cascade          
+140XExcG (2017Na15)                                                             
 140XE cG M$2016Hu10 give (M1/E2) in Table I, however this is in disagreement    
 140XE2cG with the 891|g corresponding to a 6+ to 4+ transition and              
 140XE3cG the angular correlations results. 2017Na15 gives E2 with |d(Q/D)=0     
@@ -1538,7 +1544,8 @@
 140XE cG MR$or 1.3 {I2} (2016Hu10)                                              
 140XE cG $A{-2}=+0.128 {I11}, A{-4}=-0.003 {I17} for 381.6-738.6 cascade        
 140XE2cG (2016Hu10)                                                             
-140XE CG $A2=+0.117 11, A4=-0.007 16 for 381.5-738.6 cascade (2017Na15)         
+140XE cG $A{-2}=+0.117 {I11}, A{-4}=-0.007 {I16} for 381.5-738.6 cascade        
+140XExcG (2017Na15)                                                             
 140XE  G 537.7       3.03    6 (M1(+E2))                                        
 140XE cG $A{-2}=-0.066 {I34}, A{-4}=+0.019 {I53} for 537.7-582.5 cascade;       
 140XE2cG A{-2}=-0.086 {I23}, A{-4}=+0.002 {I35} for 537.7-457.7 cascade         
@@ -1547,12 +1554,12 @@
 140XE2cG 0 or +40 for 1.5|s for 537.7-457.7 cascade (2016Hu10)                  
 140XE  L 1983.5    15 8+                                                    A   
 140XE  G 566.6       35.6    5 E2                                               
-140XE CG $A2=+0.101 6, A4=+0.023 9 for 566.6-sum cascade (2017Na15)             
+140XE cG $A{-2}=+0.101 {I6}, A{-4}=+0.023 {I9} for 566.6-sum cascade (2017Na15) 
 140XE  L 2184.7    14 7-                                                    B   
 140XE  G 412.9       1.00    7 E2                                               
 140XE  G 459.0       0.73    5 (E1)                                             
 140XE  G 767.8       5.11    10(E1)                                             
-140XE CG $A2=-0.072 9, A4=-0.030 19 for 767.9-sum cascade (2017Na15)            
+140XE cG $A{-2}=-0.072 {I9}, A{-4}=-0.030 {I19} for 767.9-sum cascade (2017Na15)
 140XE cG MR$0.00 {II3} (2017Na15)                                               
 140XE  L 2256.6    14 8+                                                    E   
 140XE  G 273.1       0.94    3 (M1+E2)                                          
@@ -1590,7 +1597,7 @@
 140XE cG M,MR$(M1+E2) with |d=+0.21 {I11} or or +3.9 {I15} (2017Na15),          
 140XE2cG (E1) (2016Hu10), neither of which being adopted here (see general      
 140XE2cG disagreement comment)                                                  
-140XE CG $A2=+0.057 60, A4=+0.038 93 820.8-3815 cascade (2017Na15)              
+140XE cG $A{-2}=+0.057 {I60}, A{-4}=+0.038 {I93} 820.8-3815 cascade (2017Na15)  
 140XE  L 2933.2    16                                                           
 140XE  G 949.7       1.47    6                                                  
 140XE  L 2965.5    15 (10+)                                                 E   
@@ -1678,7 +1685,7 @@
 140XE c  There is disagreement as concerns the nature of some bands in this set 
 140XE2c  of SF decay data and the other set of SF decay data (see the           
 140XE2c  disagreement argument in {+252}Cf decay dataset)                       
-140XE c  $No possible normalization to absolute values of {+248}Cm SF decay     
+140XE c  $ No possible normalization to absolute values of {+248}Cm SF decay    
 140XE cG E,RI$From 2016Ur01                                                     
 140XE cG M,MR$From measured |g|g(|q) (2016Ur01 and 2003Ur02) and polarization   
 140XE2cG (2003Ur02) combined with extra level scheme or theoretical arguments.  
@@ -1731,7 +1738,7 @@
 140XE  G 1136.52   15 1.2    2  (E1)                                            
 140XE cG M$|DJ=1 from |g|g(|q) (2003Ur02) adopted as (E1) as interband |D|p=yes 
 140XE2cG transition                                                             
-140XE cG $(1136)(377)(|q): A{-2}=-{ 0.11 {I2}}, A{-4}=-{ 0.06 {I4}} (2003Ur02)  
+140XE cG $(1136)(377)(|q): A{-2}=-0.11 {I2}, A{-4}=-0.06 {I4} (2003Ur02)        
 140XE  L 1573.10    8 5+                                                    C   
 140XE  G 156.3     1 0.32    5                                                  
 140XE  G 268.60    6 0.9     1                                                  
@@ -1748,8 +1755,8 @@
 140XE  G 258.5     2 0.2     1                                                  
 140XE  G 937.03    5 3.7     2 E1(+M2)   +0.02    2                             
 140XE cG $A{-2}=-0.062 {I14}, A{-4}=-0.005 {I23}                                
-140XE cG $(937)(413)(|q): A{-2}=-{ 0.05 {I2}}, A{-4}=-{ 0.07 {I3}},             
-140XE2cG $(937)(sum)(|q): A{-2}=-{ 0.10 {I3}}, A{-4}=+{ 0.02 {I4}} (2003Ur02)   
+140XE cG $(937)(413)(|q): A{-2}=-0.05 {I2}, A{-4}=-0.07 {I3},                   
+140XE2cG $ (937)(sum)(|q): A{-2}=-0.10 {I3}, A{-4}=+0.02 {I4} (2003Ur02)        
 140XE  L 1954.55    8 7+                                                    C   
 140XE  G 228.70    7 0.9     1                                                  
 140XE  G 381.48    5 8.2     4 E2                                               
@@ -1764,9 +1771,9 @@
 140XE  G 459.0     2 0.3     1                                                  
 140XE  G 767.92    5 5.0     2 E1(+M2)   +0.01    2                             
 140XE cG $A{-2}=-0.065 {I9}, A{-4}=-0.008 {I16}                                 
-140XE cG $(768)(552)(|q): A{-2}=-{ 0.04 {I3}}, A{-4}=-{ 0.02 {I1}},             
-140XE2cG (768)(sum)(|q): A{-2}=-{ 0.07 {I3}}, A{-4}=+{ 0.01 {I1}},              
-140XE3cG POL=+{ 0.08 {I4}} (2003Ur02)                                           
+140XE cG $(768)(552)(|q): A{-2}=-0.04 {I3}, A{-4}=-0.02 {I1},                   
+140XE2cG (768)(sum)(|q): A{-2}=-0.07 {I3}, A{-4}=+0.01 {I1},                    
+140XE3cG POL=+0.08 {I4} (2003Ur02)                                              
 140XE  L 2256.66    9 (8+)                                                  E   
 140XE  G 273.24    6 1.2     1                                                  
 140XE  G 302.22    9 0.5     1                                                  
@@ -1790,9 +1797,9 @@
 140XE  G 551.64    5 5.1     3                                                  
 140XE  G 752.85    5 2.6     2 E1(+M2)   +0.007  14                             
 140XE cG $A{-2}=-0.066 {I11}, A{-4}=+0.016 {I17}                                
-140XE cG $(753)(510)(|q): A{-2}=-{ 0.07 {I2}}, A{-4}=-{ 0.01 {I3}},             
-140XE2cG (753)(sum)(|q): A{-2}=-{ 0.13 {I2}}, A{-4}=-{ 0.02 {I1}},              
-140XE3cG POL=+{ 0.16 {I8}} (2003Ur02)                                           
+140XE cG $(753)(510)(|q): A{-2}=-0.07 {I2}, A{-4}=-0.01 {I3},                   
+140XE2cG (753)(sum)(|q): A{-2}=-0.13 {I2}, A{-4}=-0.02 {I1},                    
+140XE3cG POL=+0.16 {I8} (2003Ur02)                                              
 140XE  L 2775.23   10  (8)                                                  D   
 140XE  G 820.68    7 1.6     2  D+Q                                             
 140XE cG M,MR$contradictorily assigned in {+252}Cf decay dataset as             
@@ -1816,7 +1823,7 @@
 140XE  G 313.3     2 0.3     1                                                  
 140XE  G 510.30    6 5.5     5                                                  
 140XE  G 655.3     3 0.7     1                                                  
-140XE cG $(656)(sum)(|q): A{-2}=-{ 0.11 {I3}}, A{-4}=+{ 0.01 {I4}} (2003Ur02)   
+140XE cG $(656)(sum)(|q): A{-2}=-0.11 {I3}, A{-4}=+0.01 {I4} (2003Ur02)         
 140XE  L 3269.87   11 12+                                                   A   
 140XE  G 679.11    5 6.7     3                                                  
 140XE cG $A{-2}=+0.091 {I10}, A{-4}=-0.012 {I16}                                
@@ -1930,22 +1937,22 @@
 140CS  Q 6219      10 4421    9 8695   8 70      16    2017WA10                 
 140CS d  Fission yields: 2005An01, 2003St03, 2000Lh02. - list not updated       
 140CS cG $See {+140}Xe |b{+-} decay and {+252}Cf SF decay for unplaced |g's     
-140CS CG E,RI,M,MR$UNAMBIGUOUSLY EITHER FROM 140XE B- DECAY OR FROM 252CF SF    
-140CS2CG DECAY (THERE IS NO OVERLAP IN BETWEEN THE LEVEL SCHEMES)               
+140CS cG E,RI,M,MR$Unambiguously either from {+140}Xe |b{+-} decay or from      
+140CS2cG {+252}Cf SF decay (there is no overlap in between the level schemes)   
 140CS DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140CS CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140CS2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140CS cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140CS2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140CS cL E$From least-squares fit to E|g's with |DE|g=0.3 keV assumed for       
 140CS2cL the |g's reported with no uncertainty.                                 
-140CS CL J$140XE B- DECAY: BASED ON G-RAY MULTIPOLARITIES.                      
-140CS2CL 252CF SF DECAY: BASED ON THE ASSUMPTION THAT ALL TRANSITIONS ARE       
-140CS2CL STRETCHED, (640.9G)(594.3G)(THETA) AND (454.7G)(594.3G)(THETA)         
-140CS2CL MEASURED ANGULAR CORRELATIONS, AND ICC(54.8G).                         
-140CS2CL 2010LI10 ASSIGNED (7-) AND (6-) FOR THE 249.7 AND 194.9 BANDHEADS      
-140CS2CL RESPECTIVELY BASED ON SIMILARITY WITH 138I ISOTONE, WITH HIGHER        
-140CS2CL DJ=2 IN-BAND TRANSITIONS ASSUMED (E2)'S, AND DJ=1 INTERBAND            
-140CS2CL TRANSITIONS. THE SIMILARITY ALSO EXTENDED TO THE LOWER-LYING           
-140CS2CL STATES DOWN TO (3-) ASSUMED TO THE LOWEST 0.0+X ISOMERIC STATE         
+140CS cL J${+140}Xe |b{+-} decay: based on |g-ray multipolarities.              
+140CS2cL {+252}Cf SF decay: based on the assumption that all transitions are    
+140CS2cL stretched, (640.9|g)(594.3|g)(|q) and (454.7|g)(594.3|g)(|q)           
+140CS2cL measured angular correlations, and |a(54.8|g).                         
+140CS2cL 2010Li10 assigned (7-) and (6-) for the 249.7 and 194.9 bandheads      
+140CS2cL respectively based on similarity with {+138}I isotone, with higher     
+140CS2cL |DJ=2 in-band transitions assumed (E2)'s, and |DJ=1 interband          
+140CS2cL transitions. The similarity also extended to the lower-lying           
+140CS2cL states down to (3-) assumed to the lowest 0.0+x isomeric state         
 140CS cL T         From {+140}Xe |b decay (1975Mo03), except where noted        
 140CSxcL otherwise                                                              
 140CS cL J(b)$|p=- from E1-M1-M1-M1 cascade from 1428, 1+                       
@@ -1963,17 +1970,17 @@
 140CSF L FLAG=b                                                                 
 140CS cL J         J from hfs (1979Ek02,1979Bo01), |p from E1-M1+M1+M1 cascade  
 140CS2cL starting at 1428, 1+ level (see footnote)                              
-140CS2 L MOMM1=+0.1338953 5 (1986Du16,2011STZZ)                                 
+140CS2 L MOMM1=+0.1338953 5 (1986Du16,2011StZZ)                                 
 140CS cL MOMM1$measured by atomic beam laser spectroscopy                       
 140CS cL MOMM1$Others: +0.134 {I1} (1981Th06), +0.134 {I2} (1979Ek02),          
 140CS2cL +0.134 {I3} (1979Bo01)                                                 
-140CS3 L MOME2=-0.112 7 (1979BO01,2011STZZ)                                     
+140CS3 L MOME2=-0.112 7 (1979Bo01,2011StZZ)                                     
 140CS cL MOME2$measured by collinear fast beam laser spectroscopy - accelerated 
 140CS2cL beam; Sternheimer shielding correction done by authors                 
 140CS cL MOME2     Other: -0.10 {I2} (1981Th06)                                 
 140CS cL T         from 1969Ca03. Others: 65.5 s {I7} (1974Gr29), 67.90 s {I83} 
 140CS2cL (1972Eh02), 65.7 s {I16} (1968Al06)                                    
-140CS CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.8554 FM 88 (2013AN02)              
+140CS cL $RMS charge radius <r{+2}>{+1/2}=4.8554 fm {I88} (2013An02)            
 140CS  L 0.0+X       (3-)                                                       
 140CS DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 140CSX L XREF=B                                                                 
@@ -2122,7 +2129,7 @@
 140CS  L 249.8+X    5 (7-)                                                  A   
 140CSX L XREF=B                                                                 
 140CS  G 54.8                  (M1)                    5.11                     
-140CS2 G ECC AP 17                                                              
+140CS cG $|a(exp) |? 17                                                         
 140CSS G  KC=4.37 7$LC=0.587 9$MC=0.1203 17                                     
 140CSS G  NC=0.0254 4$OC=0.00353 5$PC=0.0001722 25                              
 140CS  G 90.3                                                                   
@@ -2412,13 +2419,13 @@
 140CS cG M         |a(K)exp were normalized to |a(K)(E2)=0.00508 for 602|g      
 140CSxcG in {+140}Ba                                                            
 140CS DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140CS CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140CS2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140CS cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140CS2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140CS cL J         Adopted values                                               
 140CS cL T         From 1975Mo03                                                
 140XE  P 0.0         0+                13.60 S   10             4064      9     
 140XE cP E,J,T$From {+140}Xe Adopted Levels                                     
-140XE cP QP$From 2017WA10                                                       
+140XE cP QP$From 2017Wa10                                                       
 140XE dP $no need to re-run logft, QP is as before                              
 140CS  N 0.20       20.20      1.0       1.0                                    
 140CS cN NR        I(805|g)=20% {I2} if I|b(g.s.)=0 (1981Ot02)                  
@@ -2795,7 +2802,7 @@
 140CS2c  1974ClZX (and the others)                                              
 140CS cG E$From 2010Li10 unless otherwise noted                                 
 140CS cG RI$Unless otherwise noted, from e-mail reply to B. Singh of S.H. Liu   
-140CS2cG (first author of 2010LI10 on March 22, 2010).                          
+140CS2cG (first author of 2010Li10 on March 22, 2010).                          
 140CS2cG Uncertainties are specified as 10% to 30% from strong to weak          
 140CS2cG transitions. The evaluator                                             
 140CS2cG adopted 10% for I|g=2-10, 20% for I|g=0.5-2 and 30% for I|g<0.5        
@@ -2812,14 +2819,14 @@
 140CS2cL and {+140}Xe |b{+-} decay are still assigned to this dataset.          
 140CS cL E$From least-squares fit to E|g's, assuming                            
 140CS2cL |DE|g=0.3 keV for each |g ray                                          
-140CS CL J$Unless otherwise noted, from 2010Li10                                
-140CS2CL BASED ON SYSTEMATICS, THE ASSUMPTION THAT ALL TRANSITIONS ARE          
-140CS2CL STRETCHED, THE (640.9G)(594.3G)(THETA) AND (454.7G)(594.3G)(THETA)     
-140CS2CL MEASURED ANGULAR CORRELATIONS, AND THE ICC(54.8G),                     
-140CS2CL 2010LI10 ASSIGNED (7-) AND (6-) FOR THE 249.7 AND 194.9 LEVELS         
-140CS2CL RESPECTIVELY, WITH HIGHER DJ=2 (E2) IN-BAND TRANSITIONS, AND DJ=1      
-140CS2CL INTERBAND TRANSITIONS. 2010LI10 USED EXTENSIVELY THE COMPARISON WITH   
-140CS2CL 138I ISOTONE (2007RZ01).                                               
+140CS cL J$Unless otherwise noted, from 2010Li10                                
+140CS2cL based on systematics, the assumption that all transitions are          
+140CS2cL stretched, the (640.9|g)(594.3|g)(|q) and (454.7|g)(594.3|g)(|q)       
+140CS2cL measured angular correlations, and the |a(54.8|g),                     
+140CS2cL 2010Li10 assigned (7-) and (6-) for the 249.7 and 194.9 levels         
+140CS2cL respectively, with higher |DJ=2 (E2) in-band transitions, and |DJ=1    
+140CS2cL interband transitions. 2010Li10 used extensively the comparison with   
+140CS2cL {+138}I isotone (2007Rz01).                                            
 140CS cL E(X)$From 1974ClZX                                                     
 140CS cL J(Y)$From Adopted Levels                                               
 140CS cL T$From 1974ClZX, except where noted otherwise                          
@@ -11349,13 +11356,13 @@
 140PR    ADOPTED LEVELS, GAMMAS                                  18NDS    201812
 140PR  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140PR  Q -429      7 7941    10 5029    9-1080   50    2017WA10                 
-140PR C  2006UT01, 2006UT02: measured SIGMA=97 mb {I8} for 141PR(G,N)140PR      
+140PR c  2006Ut01, 2006Ut02: measured |s=97 mb {i8} for {+141}Pr(|g,n){+140}Pr  
 140PR c  2001Sa27, 1997KaZT: measured |s for {+141}Pr(n,2n){+140}Pr E=13.4-14.9 
 140PR2c  MeV.                                                                   
 140PR c  2008Br05, 2000Jo17, 1998JoZW, 1998Or04, 1997TeZZ, 1985Ni06, 1982Or08,  
 140PR2c  1980ZoZY, 1976Fo08, 1975Sc17, 1974Hu03, 1973GuZC, 1973GuZD,            
 140PR2c  1972GuZL, 1967Fu01: measured or analyzed data                          
-140PR2c  for IA |DJ|p=0+ (Fermi  {+140}Ce(p,n){+140}Pr (n spectra, p spectra,   
+140PR2c  for I|a |DJ|p=0+ (Fermi  {+140}Ce(p,n){+140}Pr (n spectra, p spectra,  
 140PR3c  |g, |g|g, differential |s type) transitions, |G{-IAS}, T{-1/2}         
 140PR c  1999Ab40, 1999Ab39: measured (|g,n) differential and integral effective
 140PR2c  |s and yields with |g source from 20 MeV electron bremsstrahlung;      
@@ -11369,8 +11376,8 @@
 140PR2cG {+130}Te({+14}N,4n|g) (2005Yu05)                                       
 140PR cG M(C)$|DJ=0 ((p,n|g), 1974Hu03)                                         
 140PR DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140PR CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140PR2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140PR cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140PR2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140PR cL E$From least-squares fit of |g's to levels (GTOL)                      
 140PR cL J$From L and (2J+1) rule for |s's ((p,d), (d,t), (p,{+3}He)),          
 140PR2cL except where noted otherwise                                           
@@ -11789,8 +11796,8 @@
 140PR c  Measured: |g, |g(t), |g|g                                              
 140PR c  Decay scheme from 1973GuZD, 1975Sc17.                                  
 140PR DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140PR CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140PR2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140PR cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140PR2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140PR cL J         Adopted values                                               
 140PR  P 763.7      5(7)-              3.05 US   20                             
 140PR cP $Adopted values                                                        
@@ -11844,7 +11851,7 @@
 140PR    130TE(14N,4NG)                2005YU05                  18NDS    201812
 140PR  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140PR c  {+130}Te({+14}N,4n|g){+140}Pr E=55-65 MeV;                             
-140PR2c  twelve BGO(AC)HPGe detectors placed at 45|', 70|', 90|', -70|' and     
+140PR2c  twelve BGO(Ac)HPGe detectors placed at 45|', 70|', 90|', -70|' and     
 140PR3c  -45|' relative to beam direction;                                      
 140PR4c  measured E|g, I|g, |g|g(t) with |D(t)=200 ns, angular distributions    
 140PR5c  from oriented states (ADO)                                             
@@ -12094,7 +12101,7 @@
 140PR    142ND(P,3HE) E=40 MEV         1983SMZX                  18NDS    201812
 140PR  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140PR c  Measured: |s(E,|q), DWBA analysis                                      
-140PR CL J$Values assumed in calculations of (DS/DW)(EXP)/(DS/DW)(DWBA)         
+140PR cL J$Values assumed in calculations of (d|s/d|W)(exp)/(d|s/d|W)(DWBA)     
 140PR CL S$LABEL=(DS/DW)(EXP)/(DS/DW)(DWBA)                                     
 140PR cL E         |DE=15-20 keV                                                
 140PR  L 0.0         1+                                0+2      0.05+0.17       
@@ -12206,15 +12213,15 @@
 140PR  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140PR c  1982Or08: E=38 MeV. Measured neutron spectra with tof                  
 140PR2c  method (time resolution = 0.9 ns), |s(|q).                             
-140PR3c  Deduced GT strength functions                                          
+140PR3c  Deduced > strength functions                                           
 140PR CL S$LABEL=DSIGMA/DOMEGA (mb/sr)                                          
 140PR cL S$At 0|'                                                               
 140PR  L  6500                                                   2.2            
-140PR cL $|G=1.7 MeV, B(GT)=26.24                                               
+140PR cL $|G=1.7 MeV, B(>)=26.24                                                
 140PR  L  11037                                                  11.6           
-140PR cL $|G|<0.075 MeV, B(GT)=23.91                                            
+140PR cL $|G|<0.075 MeV, B(>)=23.91                                             
 140PR  L  12100                                                  5.6            
-140PR cL $|G=3.4 MeV, B(GT)=40.88                                               
+140PR cL $|G=3.4 MeV, B(>)=40.88                                                
 
 140PR    142ND(D,A)                    2012BU03                  18NDS    201812
 140PR  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
@@ -12275,7 +12282,7 @@
 140ND cG E(b),RI(e)$From {+140}Pm |e (5.95 min)                                 
 140ND cG E(c),RI(f)$From {+126}Te({+18}O,4n|g)                                  
 140ND cG MR(h)$From {+140}Ce({+3+He,en|g)                                       
-140ND CG E(Z)$Differ by 3SIGMA or more from calculated value                    
+140ND cG E(Z)$Differ by 3|s or more from calculated value                       
 140ND cG M$From |a(K)exp ({+140}Pm |e (9.2 s), also K/L ratios, and {+140}Pm |e 
 140ND2cG (5.95 min)), angular distributions and linear pol                      
 140ND2cG ({+126}Te({+18}O,4n|g)),                                               
@@ -12338,9 +12345,9 @@
 140ND3cL (h{-9/2}f{-7/2}){+1}{--1/2}(i{-13/2}){+1}{-1/2}]~#                     
 140ND4cL |n[(d{-5/2}g{-7/2}){+7}{--1/2}(h{-11/2}){+3}{--1/2}]                   
 140ND CL BAND(M)$ Band D1.                                                      
-140ND2cL Configuration=|p(ABEF)~#|n(AA-barBG)                                   
+140ND2cL Configuration=|p(ABEF)~#|n(|a|a-barBG)                                 
 140ND CL BAND(N)$ Band D2.                                                      
-140ND2cL Configuration=|p(AA-barBE)~#|n(AA-barBC)                               
+140ND2cL Configuration=|p(|a|a-barBE)~#|n(|a|a-barBC)                           
 140ND CL BAND(O)$ Band D3.                                                      
 140ND2cL Configuration=|p(ABEH)~#|n(ABCG)                                       
 140ND CL BAND(P)$ Band D4.                                                      
@@ -12363,7 +12370,7 @@
 140ND2cL Configuration=|p(ABCE)~#|n(ABCI).                                      
 140ND3cL Positive parity is taken from figure 1 in 2013Le22 (negative           
 140ND4cL parity listed in authors' table I is a misprint, as confirmed          
-140ND5cL by e-mail reply of August 19, 2013 from C.M. Petrache to B. Singh)     
+140ND5cL by e-mail reply of August 19, 2013 from c.m. Petrache to B. Singh)     
 140ND CL BAND(w)$ Band D11, odd spin.                                           
 140ND2cL Configuration=|p(ABCE)~#|n(ABCI).                                      
 140ND3cL Positive parity is taken from figure 1 in 2013Le22 (negative           
@@ -12395,21 +12402,21 @@
 140ND  XD142ND(P,T) E=52 MEV                                                    
 140ND  XJCOULOMB EXCITATION                                                     
 140ND DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140ND PN                                                                     6  
 140ND  L 0.0         0+                3.37 D    2                          g   
 140NDX L XREF=ABCDEGHIJ                                                         
 140ND2 L %EC=100                                                                
 140ND cL T         from 1968La17                                                
-140ND CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.9101 FM 26 (2013AN02)              
+140ND cL $RMS charge radius <r{+2}>{+1/2}=4.9101 fm {I26} (2013An02)            
 140ND  L 773.65     62+                1.40 PS   11                         g   
 140NDX L XREF=ABCDEGHIJ                                                         
 140ND cL J         |g to 0+ is E2                                               
 140ND2 L BE2=0.725 56                                                           
 140ND cL BE2$weighted average (by evaluator) of BE2|^=0.74 {I8} and 0.71 {I8}   
 140ND2cL with {+48}Ti and {+64}Zn targets, respectively. 2013Ba38               
-140ND3CL (COULOMB EXCITATION dataset)                                           
+140ND3cL (Coulomb excitation dataset)                                           
 140ND3cL list BE2|^=0.72 {I5}                                                   
 140ND cL T$deduced by evaluator from BE2|^=0.725 {I56}                          
 140ND  G 773.74    6 100       E2                      0.00396                  
@@ -12452,7 +12459,7 @@
 140NDX L XREF=BIH                                                               
 140ND cL J$from (p,t) E=35.6 MeV measured d|s/d|W and DWBA calculations         
 140ND  G 446                                                                    
-140ND CG $G ray observed only by 2010GL05 (140CE(3HE,3NG) dataset)              
+140ND cG $|g ray observed only by 2010Gl05 ({+140}Ce({+3}He,3n|g) dataset)      
 140ND  G 1161.5    1  100    14                                                 
 140NDF G FLAG=ad                                                                
 140ND  G 1935      1  71     71                                                 
@@ -12468,7 +12475,7 @@
 140NDX L XREF=BHI                                                               
 140ND cL J$from (p,t) E=35.6 MeV measured d|s/d|W and DWBA calculations         
 140ND cL T$effective T{-1/2} from DSAM                                          
-140ND2CL (2010Gl05, 140CE(3HE,3NG) dataset)                                     
+140ND2cL (2010Gl05, {+140}Ce({+3}He,3n|g) dataset)                              
 140ND  G 1366.2    1  100    10M1(+E2)   -0.08   8     0.001683                 
 140NDF G FLAG=adh                                                               
 140NDS G  KC=0.001410 21$LC=0.000182 3$MC=3.84E-5 6                             
@@ -12534,9 +12541,9 @@
 140NDX L XREF=HI                                                                
 140ND cL J$from (p,t) E=35.6 MeV measured d|s/d|W and DWBA calculations         
 140ND  G 911                                                                    
-140ND CG E$from 140CE(3HE,3NG)                                                  
+140ND cG E$from {+140}Ce({+3}He,3n|g)                                           
 140ND  G 1626                                                                   
-140ND CG E$from 140CE(3HE,3NG)                                                  
+140ND cG E$from {+140}Ce({+3}He,3n|g)                                           
 140ND  L 2466.97   112+                                                         
 140NDX L XREF=BH                                                                
 140ND cL J$from (p,t) E=35.6 MeV measured d|s/d|W and DWBA calculations         
@@ -12681,7 +12688,7 @@
 140ND  L 3239.65   12 8-                                                    f   
 140NDX L XREF=CEG                                                               
 140ND cL J$7,8,9  from log| {Ift}=7.0 via 8- parent; M1+E2 |g to 7- in          
-140ND2CL 126TE(18O,4NG) dataset                                                 
+140ND2cL {+126}Te({+18}O,4n|g) dataset                                          
 140ND  G 177.38    4  33     1 M1(+E2)   -0.4    +4-3  0.284  5                 
 140NDF G FLAG=cf                                                                
 140NDS G  KC=0.236 7$LC=0.037 6$MC=0.0081 15                                    
@@ -12949,7 +12956,7 @@
 140NDF G FLAG=cf                                                                
 140NDS G  KC=0.0078 19$LC=0.00109 19$MC=0.00023 4                               
 140NDS G  NC=5.2E-5 9$OC=7.8E-6 15$PC=4.8E-7 13                                 
-140ND CG M$DJ=0 TRANSITION                                                      
+140ND cG M$|DJ=0 transition                                                     
 140ND  G 797.8     1  48     2 M1(+E2)   -0.3    +3-5  0.0056 7                 
 140NDF G FLAG=cf                                                                
 140NDS G  KC=0.0048 6$LC=0.00064 7$MC=0.000134 14                               
@@ -13026,7 +13033,7 @@
 140ND  G 544.44    9 100       [E1]                    0.00325                  
 140ND cG M$M1+E2 based on DCO (2005Pe24) also compatible with E1 - the latter   
 140ND2cG better supported by theory (2006Pe25, 2013Le22)                        
-140ND CG MR$-0.2 +2-14 if M1+E2                                                 
+140ND cG MR$-0.2 {I+2-14} if M1+E2                                              
 140NDF G FLAG=cf                                                                
 140NDS G  KC=0.00279 4$LC=0.000362 5$MC=7.62E-5 11                              
 140NDS G  NC=1.700E-5 24$OC=2.56E-6 4$PC=1.627E-7 23                            
@@ -14293,8 +14300,8 @@
 140ND  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140ND c  Measured: |g, ce, |g(t)                                                
 140ND DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140ND cG E,M$Adopted values                                                     
 140ND cL E$From E|g                                                             
 140ND cL J$Adopted values                                                       
@@ -14358,11 +14365,11 @@
 140ND2c  which leaves 19 parts for the intensity of this transition in the      
 140ND2c  level scheme of the |e+|b{++} decay of g.s.                            
 140ND cG RI$ Relative intensities are obtained from |g|g coin data              
-140ND2CG normalized to 100 parts for 773.6|g (2009Wi18) for both 140PM EC GS    
-140ND2CG DECAY (9.2 S) and 140PM EC isomer DECAY (5.95 M). By separation 19     
-140ND2CG parts are taken by the 773.6G for 140PM EC GS DECAY (9.2 S) which      
-140ND2CG is kept here as normalizing figure, while 81 parts are taken by the    
-140ND2CG 140PM EC isomer DECAY (5.95 M)                                         
+140ND2cG normalized to 100 parts for 773.6|g (2009Wi18) for both {+140}Pm |e    
+140ND2cG g.s. decay (9.2 s) and {+140}Pm |e isomer decay (5.95 min). By         
+140ND2cG separation 19 parts are taken by the 773.6|g for {+140}Pm |e g.s.      
+140ND2cG decay (9.2 s) which is kept here as normalizing figure, while 81 parts 
+140ND2cG are taken by the {+140}Pm |e isomer decay (5.95 min)                   
 140ND cG M$From |a(K)exp (1973VaYZ, normalized to |a(K)(773|g)=3.3|*10{+-3}     
 140ND2cG (E2), I|g from 1975Ke09) and |g|g(|q) (2009Wi18)                       
 140ND cG M$A{-2} and A{-4} coefficients are from email reply from E. Williams,  
@@ -14372,8 +14379,8 @@
 140ND cG E(A)      Observed only by 1975Za10.                                   
 140ND cG E(B)      Observed only by 1975Ke09.                                   
 140ND DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140ND cL E$ From least-squares fit to the E|g's.                                
 140ND cL J,T$Adopted values                                                     
 140ND cL J(C)$From |g|g(|q) (2009Wi18)                                          
@@ -14384,17 +14391,17 @@
 140ND cN NR$|SI|g(g.s.)=6.4% {I6}; I|b{++}/I(773|g)=17.8 {I16} (1975He09)       
 140ND PN                                                                     3  
 140ND  G 159.8      3 3.6    10                                             A   
-140ND CG           %IG=1.0 25, using the calculated normalization.              
+140ND cG           %I|g=1.0 {I25}, using the calculated normalization.          
 140ND  G 477.1      3 9.7    19                                             A   
-140ND CG           %IG=2.6  4, using the calculated normalization.              
+140ND cG           %I|g=2.6 {I4}, using the calculated normalization.           
 140ND  G 1013.8     3 2.7    11                                             A   
-140ND CG           %IG=0.7  3, using the calculated normalization.              
+140ND cG           %I|g=0.7 {I3}, using the calculated normalization.           
 140ND  G 1138.7     3 5.7    21                                             A   
-140ND CG           %IG=1.5  5, using the calculated normalization.              
+140ND cG           %I|g=1.5 {I5}, using the calculated normalization.           
 140ND  G 1204.8     3 7.0    15                                             A   
-140ND CG           %IG=1.9  4, using the calculated normalization.              
+140ND cG           %I|g=1.9 {I4}, using the calculated normalization.           
 140ND  G 1941.9     7 0.46   10                                             B   
-140ND CG           %IG=0.12  3, using the calculated normalization.             
+140ND cG           %I|g=0.12 {I3}, using the calculated normalization.          
 140ND  L 0.0         0+                3.37 D    2                              
 140ND2 L %EC=100                                                                
 140ND cL T,%EC$from Adopted Levels                                              
@@ -14406,7 +14413,7 @@
 140ND  E                2.3  4   0.46  8   5.55   8             2.8       5     
 140NDS E EAV=1943 12$CK=0.1385 20$CL=0.0194 3$CM+=0.00553 8                     
 140ND  G 773.74    6  19     1 E2                      0.00396                  
-140ND CG           %IG=5.1  6, using the calculated normalization.              
+140ND cG           %I|g=5.1 {I6}, using the calculated normalization.           
 140NDS G  KC=0.00334 5$LC=0.000483 7$MC=0.0001028 15                            
 140NDS G  NC=2.29E-5 4$OC=3.42E-6 5$PC=2.01E-7 3                                
 140ND cG E         from 1974FiZF                                                
@@ -14415,7 +14422,7 @@
 140ND  E               0.45  8   0.14  3   5.95   9             0.59      11    
 140NDS E EAV=1643 12$CK=0.203 3$CL=0.0285 5$CM+=0.00814 13                      
 140ND  G 639.4     1  2.2    3 E2                      0.00624                  
-140ND CG           %IG=0.59 10, using the calculated normalization.             
+140ND cG           %I|g=0.59 {I10}, using the calculated normalization.         
 140ND cG M$from |a(K)exp=5.4|*10{+-3} {I13} (1973VaYZ)                          
 140ND2 G A2=+0.33 1 $ A4=+1.00 1                                                
 140NDS G  KC=0.00523 8$LC=0.000792 11$MC=0.0001694 24                           
@@ -14428,53 +14435,53 @@
 140ND  E               1.34  17  0.45  6   5.43   6             1.79      23    
 140NDS E EAV=1607 12$CK=0.213 4$CL=0.0299 5$CM+=0.00854 13                      
 140ND  G 716.1     1  3.3    3 M1+E2     -1.22   14    0.0058619                
-140ND CG           %IG=0.88 12, using the calculated normalization.             
+140ND cG           %I|g=0.88 {I12}, using the calculated normalization.         
 140ND cG M$from |a(K)exp=3.9|*10{+-3} {I6} (1973VaYZ)                           
 140ND2 G A2=+0.388 2 $ A4=+0.225 3                                              
 140NDS G  KC=0.00498 17$LC=0.000693 19$MC=0.000147 4                            
 140NDS G  NC=3.29E-5 9$OC=4.95E-6 14$PC=3.07E-7 11                              
 140ND cG $ |g|g(|q) for 716-774 cascade (2009Wi18)                              
 140ND  G 1489.2    1  4.3    2 (E2)                    1.07E-3                  
-140ND CG           %IG=1.15 13, using the calculated normalization.             
+140ND cG           %I|g=1.15 {I13}, using the calculated normalization.         
 140NDS G  KC=0.000860 12$LC=0.0001125 16$MC=2.37E-5 4                           
 140NDS G  NC=5.30E-6 8$OC=8.05E-7 12$PC=5.22E-8 8$IPC=7.26E-5 11                
 140ND cG M$from |a(K)exp=6.1|*10{+-4} {I49} (1973VaYZ)                          
 140ND  L 1934.99   13 3-                                                        
 140ND  G 1161.5    1  0.14   2                                                  
-140ND CG           %IG=0.037  7, using the calculated normalization.            
+140ND cG           %I|g=0.037 {I7}, using the calculated normalization.         
 140ND  G 1935      1  0.2    LT                                             H   
-140ND CG           %IG=0.03  3, using the calculated normalization.             
+140ND cG           %I|g=0.03 {I3}, using the calculated normalization.          
 140ND  L 2139.68   12 2+               152 FS    62                             
 140ND cL E$ possible one-phonon mixed-symmetry state, strongly mixed with       
 140ND2cL fully-symmetric neighboring 2+ state (2009Wi18)                        
 140ND  E               0.086 15  0.053 9   6.23   8             0.139     24    
 140NDS E EAV=1305 11$CK=0.323 5$CL=0.0455 8$CM+=0.01297 21                      
 140ND  G 1366.2    1  0.42   4 M1(+E2)   -0.08   8     0.001683                 
-140ND CG           %IG=0.112 16, using the calculated normalization.            
+140ND cG           %I|g=0.112 {I16}, using the calculated normalization.        
 140ND2 G A2=+0.24 3 $ A4=+0.08 3                                                
 140NDS G  KC=0.001410 21$LC=0.000182 3$MC=3.84E-5 6                             
 140NDS G  NC=8.60E-6 13$OC=1.315E-6 20$PC=8.82E-8 14$IPC=3.72E-5 6              
 140ND cG $ |g|g(|q) for 1366-774 cascade (2009Wi18)                             
 140ND  G 2139.2    4  0.2    LT                                             H   
-140ND CG           %IG=0.03  3, using the calculated normalization.             
+140ND cG           %I|g=0.03 {I3}, using the calculated normalization.          
 140ND  L 2332.12   13 2+                                                        
 140ND cL E$ possible one-phonon mixed-symmetry state, strongly mixed with       
 140ND2cL fully-symmetric neighboring 2+ state (2009Wi18)                        
 140ND  E               0.085 23  0.065 17  6.10  12             0.15      4     
 140NDS E EAV=1216 11$CK=0.366 6$CL=0.0515 8$CM+=0.01469 23                      
 140ND  G 1558.6    1  0.31   3 M1+E2     -0.19   9     1.31E-32                 
-140ND CG           %IG=0.083 12, using the calculated normalization.            
+140ND cG           %I|g=0.083 {I12}, using the calculated normalization.        
 140ND2 G A2=+0.06 8 $ A4=-0.05 8                                                
 140NDS G  KC=0.001041 18$LC=0.0001340 23$MC=2.82E-5 5                           
 140NDS G  NC=6.32E-6 11$OC=9.67E-7 17$PC=6.49E-8 12$IPC=0.0001027 15            
 140ND cG $ |g|g(|q) for 1558-774 cascade (2009Wi18)                             
 140ND  G 2333.2    6  0.5    LT                                             H   
-140ND CG           %IG=0.07  7, using the calculated normalization.             
+140ND cG           %I|g=0.07 {I7}, using the calculated normalization.          
 140ND  L 2358.59   13 0+                                                    C   
 140ND  E               0.090 17  0.070 13  6.06   9             0.16      3     
 140NDS E EAV=1204 11$CK=0.372 6$CL=0.0524 9$CM+=0.01495 24                      
 140ND  G 1585.1    1  0.60   7 E2                      9.97E-4                  
-140ND CG           %IG=0.160 25, using the calculated normalization.            
+140ND cG           %I|g=0.160 {I25}, using the calculated normalization.        
 140ND2 G A2=+0.39 5 $ A4=+0.97 7                                                
 140NDS G  KC=0.000764 11$LC=9.94E-5 14$MC=2.09E-5 3                             
 140NDS G  NC=4.68E-6 7$OC=7.11E-7 10$PC=4.64E-8 7$IPC=0.0001072 15              
@@ -14483,22 +14490,22 @@
 140ND  E               0.027 8   0.024 7   6.50  13             0.051     15    
 140NDS E EAV=1155 11$CK=0.398 6$CL=0.0561 9$CM+=0.01602 25                      
 140ND  G 977.5     1  0.028  5                                                  
-140ND CG           %IG=0.0075 16, using the calculated normalization.           
+140ND cG           %I|g=0.0075 {I16}, using the calculated normalization.       
 140ND  G 1693.5    2  0.06   1 M1+E2     -0.9    +6-4  0.001079                 
-140ND CG           %IG=0.016  4, using the calculated normalization.            
+140ND cG           %I|g=0.016 {I4}, using the calculated normalization.         
 140ND2 G A2=-0.24 10 $ A4=-0.07 12                                              
 140NDS G  KC=0.00078 8$LC=0.000101 10$MC=2.12E-5 20                             
 140NDS G  NC=4.8E-6 5$OC=7.3E-7 7$PC=4.8E-8 5$IPC=0.000157 5                    
 140ND cG $ |g|g(|q) for 1694-774 cascade (2009Wi18)                             
 140ND  G 2467.1    6  0.2    LT                                             H   
-140ND CG           %IG=0.03  3, using the calculated normalization.             
+140ND cG           %I|g=0.03 {I3}, using the calculated normalization.          
 140ND  L 2546.75   10 0+                                                    C   
 140ND  E               0.20  3   0.20  3   5.56   7             0.40      6     
 140NDS E EAV=1118 11$CK=0.419 7$CL=0.0590 9$CM+=0.0168 3                        
 140ND  G 1057.6    1  0.9    1                                                  
-140ND CG           %IG=0.24  4, using the calculated normalization.             
+140ND cG           %I|g=0.24 {I4}, using the calculated normalization.          
 140ND  G 1773.1    1  0.58   7 E2                      9.06E-4                  
-140ND CG           %IG=0.154 25, using the calculated normalization.            
+140ND cG           %I|g=0.154 {I25}, using the calculated normalization.        
 140ND2 G A2=+0.30 3 $ A4=+1.15 5                                                
 140NDS G  KC=0.000619 9$LC=7.98E-5 12$MC=1.679E-5 24                            
 140NDS G  NC=3.76E-6 6$OC=5.72E-7 8$PC=3.76E-8 6$IPC=0.000186 3                 
@@ -14507,7 +14514,7 @@
 140ND  E               0.029 5   0.030 6   6.37   9             0.059     11    
 140NDS E EAV=1100 11$CK=0.429 7$CL=0.0604 9$CM+=0.0173 3                        
 140ND  G 1811.5    1  0.22   3 E2                      8.95E-4                  
-140ND CG           %IG=0.059 10, using the calculated normalization.            
+140ND cG           %I|g=0.059 {I10}, using the calculated normalization.        
 140ND2 G A2=+0.33 1 $ A4=+0.90 2                                                
 140NDS G  KC=0.000595 9$LC=7.66E-5 11$MC=1.611E-5 23                            
 140NDS G  NC=3.60E-6 5$OC=5.49E-7 8$PC=3.61E-8 5$IPC=0.000203 3                 
@@ -14516,20 +14523,20 @@
 140ND  E               0.056 10  0.060 11  6.06   8             0.116     21    
 140NDS E EAV=1089 11$CK=0.435 7$CL=0.0614 10$CM+=0.0175 3                       
 140ND  G 1121.7    1  0.08   1                                                  
-140ND CG           %IG=0.021  4, using the calculated normalization.            
+140ND cG           %I|g=0.021 {I4}, using the calculated normalization.         
 140ND  G 1837.4    1  0.25   3 (E2)                    8.89E-4                  
-140ND CG           %IG=0.067 11, using the calculated normalization.            
+140ND cG           %I|g=0.067 {I11}, using the calculated normalization.        
 140ND2 G A2=-0.31 4 $ A4=+0.15 5                                                
 140NDS G  KC=0.000579 9$LC=7.45E-5 11$MC=1.567E-5 22                            
 140NDS G  NC=3.51E-6 5$OC=5.34E-7 8$PC=3.52E-8 5$IPC=0.000215 3                 
 140ND cG $ |g|g(|q) for 1837-774 cascade (2009Wi18)                             
 140ND  G 2610.0    5  0.2    LT                                             H   
-140ND CG           %IG=0.03  3, using the calculated normalization.             
+140ND cG           %I|g=0.03 {I3}, using the calculated normalization.          
 140ND  L 2713.80   13 2+                                                        
 140ND  E               0.039 7   0.047 8   6.14   8             0.086     15    
 140NDS E EAV=1042 11$CK=0.464 7$CL=0.0654 10$CM+=0.0187 3                       
 140ND  G 1940.3    1  0.32   4 M1+E2     -0.96   +35-260.000964                 
-140ND CG           %IG=0.085 14, using the calculated normalization.            
+140ND cG           %I|g=0.085 {I14}, using the calculated normalization.        
 140ND2 G A2=-0.25 10 $ A4=+0.05 11                                              
 140NDS G  KC=0.00059 3$LC=7.5E-5 4$MC=1.58E-5 8                                 
 140NDS G  NC=3.54E-6 17$OC=5.4E-7 3$PC=3.62E-8 19$IPC=0.000274 6                
@@ -14538,14 +14545,14 @@
 140ND  E              0.0099 17  0.014 2   6.63   8             0.024     4     
 140NDS E EAV=987 11$CK=0.497 7$CL=0.0703 10$CM+=0.0201 3                        
 140ND  G 2059.3    1  0.09   1                                                  
-140ND CG           %IG=0.024  4, using the calculated normalization.            
+140ND cG           %I|g=0.024 {I4}, using the calculated normalization.         
 140ND2 G A2=+0.03 2 $ A4=-0.05 2                                                
 140ND cG $ |g|g(|q) for 2059-774 cascade (2009Wi18)                             
 140ND  L 2908.60   13 0+                                                    C   
 140ND  E              0.0010 2  0.0017 2   7.54   7             0.0027    4     
 140NDS E EAV=953 11$CK=0.519 7$CL=0.0734 11$CM+=0.0210 3                        
 140ND  G 2135.1    1  0.010  1 E2                      8.67E-4                  
-140ND CG           %IG=0.0027  4, using the calculated normalization.           
+140ND cG           %I|g=0.0027 {I4}, using the calculated normalization.        
 140ND2 G A2=+0.28 6 $ A4=+1.1 1                                                 
 140NDS G  KC=0.000440 7$LC=5.61E-5 8$MC=1.179E-5 17                             
 140NDS G  NC=2.64E-6 4$OC=4.02E-7 6$PC=2.67E-8 4$IPC=0.000356 5                 
@@ -14554,14 +14561,14 @@
 140ND  E              0.0033 6  0.0064 11  6.92   8             0.0097    16    
 140NDS E EAV=895 11$CK=0.557 8$CL=0.0788 11$CM+=0.0225 3                        
 140ND  G 896.1     2  0.005  4                                                  
-140ND CG           %IG=0.0013 11, using the calculated normalization.           
+140ND cG           %I|g=0.0013 {I11}, using the calculated normalization.       
 140ND  G 1623.1    2  0.031  1                                                  
-140ND CG           %IG=0.0083  9, using the calculated normalization.           
+140ND cG           %I|g=0.0083 {I9}, using the calculated normalization.        
 140ND  L 3139.90   13 0+                                                    C   
 140ND  E              0.0067 12  0.015 3   6.51   8             0.022     4     
 140NDS E EAV=848 11$CK=0.588 8$CL=0.0833 11$CM+=0.0238 3                        
 140ND  G 2366.4    1  0.08   1 E2                      8.91E-4                  
-140ND CG           %IG=0.021  4, using the calculated normalization.            
+140ND cG           %I|g=0.021 {I4}, using the calculated normalization.         
 140ND2 G A2=+0.5 3 $ A4=+1.1 4                                                  
 140NDS G  KC=0.000366 6$LC=4.64E-5 7$MC=9.74E-6 14                              
 140NDS G  NC=2.18E-6 3$OC=3.33E-7 5$PC=2.22E-8 4$IPC=0.000466 7                 
@@ -14570,7 +14577,7 @@
 140ND  E              0.0040 7   0.018 3   6.32   8             0.022     4     
 140NDS E EAV=684 11$CK=0.693 7$CL=0.0985 10$CM+=0.0282 3                        
 140ND  G 2733.2    2  0.08   1                                                  
-140ND CG           %IG=0.021  4, using the calculated normalization.            
+140ND cG           %I|g=0.021 {I4}, using the calculated normalization.         
 
 140ND    140PM EC DECAY (5.95 M)       1975KE09,2009WI18         18NDS    201812
 140ND  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
@@ -14605,8 +14612,8 @@
 140ND2c  can see the xundl file available online (compiled after 2009Wi18       
 140ND2c  by B. Karamy and B. Singh (McMaster).                                  
 140ND DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140ND DG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
 140ND2DG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
 140ND cG RI$Relative intensities from 1975Ke09                                  
@@ -14661,7 +14668,7 @@
 140ND  L 2221.51   107-                0.60 MS   5                           M1 
 140ND  E 4249      28  63.4  17  27.8  10  5.173 21             91.2      22    
 140NDS E EAV=1467 18$CK=0.258 7$CL=0.0362 9$CM+=0.01034 25                      
-140ND cE E$from Q(|e)=6484 {I70} measured by 1975Ke09 and adjusted by 2012AU05  
+140ND cE E$from Q(|e)=6484 {I70} measured by 1975Ke09 and adjusted by 2012Au05  
 140ND2cE to 6471 {I28}                                                          
 140ND  G 419.81    1 92       2E3                      0.0598                   
 140NDS G  KC=0.0437 7$LC=0.01256 18$MC=0.00282 4                                
@@ -14745,7 +14752,7 @@
 140ND5c  Multiplicity information was obtained from an inner ball of 210 BGO    
 140ND6c  detectors. Deduced SD band                                             
 140ND cL J$From stretched quadrupole in band |g's, probably E2, based on        
-140ND2cL intensity ratios at forward/backward angles, to 90 \|' (2004Ne13)      
+140ND2cL intensity ratios at forward/backward angles, to 90|' (2004Ne13)        
 140ND cL J(B)$Proposed spin of this level is 36|+2 (2004Ne13, by spin-fitting   
 140ND2cL methods)                                                               
 140ND cL E(b)$The level is questionable because the unique |g associated to it  
@@ -14838,13 +14845,13 @@
 140ND4c  for band D10. Also some gamma-ray placements differ.                   
 140ND c  Unless noted otherwise the data are from 2013Va10                      
 140ND cG $E|g values from 2013Le22 are in disagreement with those from other    
-140ND2CG measurements, as 1987Gu22 (126TE(18O,4NG) dataset) and 2009Wi18 and    
-140ND2cG 1975Ke09 (both {+140}Pm |e decay datasets), being systematically       
+140ND2cG measurements, as 1987Gu22 ({+126}Te({+18}O,4n|g) dataset) and 2009Wi18 
+140ND2cG and 1975Ke09 (both {+140}Pm |e decay datasets), being systematically   
 140ND2cG higher. A similar situation was encountered for the E|g data from      
-140ND2CG 2006Pe25 (see comment in the 126TE(18O,4NG) dataset). For this reason  
-140ND2cG the evaluator recalibrated the  E|g's from 2013Le22 following the same 
-140ND2CG procedure as described in 126TE(18O,4NG) dataset using the formula     
-140ND2CG E|g(recal) = a|*E|g+b, with a=1.001117 and b=-0.277197                 
+140ND2cG 2006Pe25 (see comment in the {+126}Te({+18}O,4n|g) dataset). For this  
+140ND2cG reason the evaluator recalibrated the  E|g's from 2013Le22 following   
+140ND2cG the same procedure as described in {+126}Te({+18}O,4n|g) dataset using 
+140ND2cG the formula E|g(recal)=a|*E|g+b, with a=1.001117 and b=-0.277197       
 140ND cG $Anisotropy ratio R was obtained from gated matrices for 90|' and for  
 140ND2cG forward/backward angles. Expected ratios were 0.61 {I3} for stretched  
 140ND3cG quadrupoles and 0.28 {I5} for stretched dipoles.                       
@@ -14874,7 +14881,7 @@
 140ND2cG most transitions are E2 and not M2, which makes the assignments        
 140ND2cG stronger). For adopted multipolarities see the Adopted Lavels, Gammas  
 140ND2cG dataset                                                                
-140ND CG E(Z)$Differ by 3SIGMA or more from calculated value                    
+140ND cG E(Z)$Differ by 3|s or more from calculated value                       
 140ND cL E$ From least-squares fit to E|g data (with first two excited states   
 140ND2cL added by compilers from Adopted Levels, Gammas dataset).               
 140ND3cL Reduced |h{+2}=1.9 (critical |h{+2}=1.4)                               
@@ -14920,9 +14927,9 @@
 140ND3cL (h{-9/2}f{-7/2}){+1}{--1/2}(i{-13/2}){+1}{-1/2}]~#                     
 140ND4cL |n[(d{-5/2}g{-7/2}){+7}{--1/2}(h{-11/2}){+3}{--1/2}]                   
 140ND CL BAND(M)$ Band D1.                                                      
-140ND2cL Configuration=|p(ABEF)~#|n(AA-barBG)                                   
+140ND2cL Configuration=|p(ABEF)~#|n(|a|a-barBG)                                 
 140ND CL BAND(N)$ Band D2.                                                      
-140ND2cL Configuration=|p(AA-barBE)~#|n(AA-barBC)                               
+140ND2cL Configuration=|p(|a|a-barBE)~#|n(|a|a-barBC)                           
 140ND CL BAND(O)$ Band D3.                                                      
 140ND2cL Configuration=|p(ABEH)~#|n(ABCG)                                       
 140ND CL BAND(P)$ Band D4.                                                      
@@ -14945,7 +14952,7 @@
 140ND2cL Configuration=|p(ABCE)~#|n(ABCI).                                      
 140ND3cL Positive parity is taken from figure 1 in 2013Le22 (negative           
 140ND4cL parity listed in authors' table I is a misprint, as confirmed          
-140ND5cL by e-mail reply of August 19, 2013 from C.M. Petrache to B. Singh)     
+140ND5cL by e-mail reply of August 19, 2013 from c.m. Petrache to B. Singh)     
 140ND CL BAND(w)$ Band D11, odd spin.                                           
 140ND2cL Configuration=|p(ABCE)~#|n(ABCI).                                      
 140ND3cL Positive parity is taken from figure 1 in 2013Le22 (negative           
@@ -15689,16 +15696,16 @@
 140ND  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140ND c  98.3% {+142}Nd, 500 |mg/cm{+2} target; excitation energy up to 4 MeV;  
 140ND2c  measured t in focal plane of QMG/2 spectrograph (KVI) with energy      
-140ND3c  resolution of 20-25 keV in angular range |q{-min}-|q{-max}=6 \|'-58 \|'
-140ND4c  with |D|q=4 \|'.                                                       
+140ND3c  resolution of 20-25 keV in angular range |q{-min}-|q{-max}=6|'-58|'    
+140ND4c  with |D|q=4|'.                                                         
 140ND c  Extracted |s for each peak from area, thickness and solid angle        
 140ND2c  (5 msr); weakest transitions of 2-3 |mb/sr at maximum of angular       
 140ND3c  distribution;                                                          
 140ND c  Measured p-elastic scattering for absolute |s normalization and        
 140ND2c  compared to optical model calculations; obtained absolute |s           
 140ND3c  normalization accuracy of 5-10% (better for relative |s).              
-140ND c  Listed E{-x}, J|p, d|s/d|W(10 \|') and d|s/d|W(max) (at the main       
-140ND2c  maximum; for 0 \|' reported DWBA values).                              
+140ND c  Listed E{-x}, J|p, d|s/d|W(10|') and d|s/d|W(max) (at the main         
+140ND2c  maximum; for 0|' reported DWBA values).                                
 140ND3c  Uncertainties: in E{-x}, |?2 keV below E{-x}=2.5 MeV, and increasing   
 140ND4c  up to 5-7 keV at highest energies; in d|s/d|W, statistical, and        
 140ND5c  uncertainties of DWBA normalized to experimental;                      
@@ -15716,7 +15723,7 @@
 140ND2cL J|p=0+ from 1987Pe07                                                   
 140ND cL J(B)      1996Po12 compared this level to level E{-x}=3061.8 keV,      
 140ND2cL J|p=7- from 1987Pe07                                                   
-140ND cL S$LABEL=d|s/d|W(10|') |mb/sr                                           
+140ND CL S$LABEL=d|s/d|W(10|') |mb/sr                                           
 140ND  L 0.0         0+                                         574       5     
 140ND cL           d|s/d|W(max)=700 {I70} |mb/sr                                
 140ND  L 774       2 2+                                         829       8     
@@ -15816,7 +15823,7 @@
 140ND c  Measured: |s(E,|q)                                                     
 140ND cL J(A)$From L (1982IsZV, the evidences were not presented )              
 140ND cL E(B)$From 1969Ba45, 1982IsZV                                           
-140ND cL S$LABEL=|s |mb (5|'-60|')                                              
+140ND CL S$LABEL=|s |mb (5|'-60|')                                              
 140ND  L 0.0                                           0                        
 140ND  L 770       10                                  2                        
 140ND  L 1480      10                                                           
@@ -15854,7 +15861,7 @@
 140ND c  Measured:                                                              
 140ND c  1987Gu22,1981Me09,1976Lu05: |g, |g|g, |g(|q), yield                    
 140ND c  1981Me09: linear pol                                                   
-140ND c  1980Me11,1982KaZO: |g(|q,H,T)                                          
+140ND c  1980Me11,1982KaZO: |g(|q,H,t)                                          
 140ND c  1981Me09: |g(t)                                                        
 140ND c  All data from 2006Pe25 unless otherwise noted                          
 140ND cG $The E|g values from 2006Pe25 are in disagreement with those           
@@ -15883,7 +15890,7 @@
 140ND cG E,RI      From 1987Gu22, except where noted (at E({+16}O)=76 MeV)      
 140ND cG M$|g(|q) at E({+16}O)=76 MeV (1987Gu22, also A{-2}, A{-4} in comments);
 140ND2cG linear pol (1981Me09) (details are not given); DCO ratio (2006Pe25 and 
-140ND2CG 2006PeZZ, same values as in 96ZR(48CA,4NG) dataset)                    
+140ND2cG 2006PeZZ, same values as in {+96}Zr({+48}Ca,4n|g) dataset)             
 140ND cG MR$From 1987Gu22                                                       
 140ND cG M(A)      A{-2} are from                                               
 140ND2cG (|a,4n|g) at E=52 MeV (A{-2}, if A{-4}=0) and at E=55 MeV (I|g)        
@@ -15962,10 +15969,11 @@
 140ND cG M         A{-2}=+0.25 {I2}, A{-4}=-0.02 {I2}                           
 140ND  L 3185.0     8 8+                                                    b   
 140ND  G 818.6                 E2                                           b  ?
-140ND CG M$E2 G from 2005Pe24 and 2006PeZZ; G not given by the newer references 
-140ND2CG 2013LE22 and 2013VA10 superseding them (96ZR(48CA,4NG) dataset)        
+140ND cG M$E2 |g from 2005Pe24 and 2006PeZZ; |g not given by the newer          
+140ND2cG references 2013Le22 and 2013Va10 superseding them                      
+140NDxcG ({+96}Zr({+48}Ca,4n|g) dataset)                                        
 140ND  G 963.8                 (E1)                                         b  ?
-140ND cG M$E1 |g in 2005PE24 and 2006PEZZ (no argument given) is missing in     
+140ND cG M$E1 |g in 2005Pe24 and 2006PeZZ (no argument given) is missing in     
 140ND2cG 2013Le22 and 2013Va10({+48}Ca,4n|g)                                    
 140ND  L 3240.06   168-                                                     C   
 140ND  G 177.38     4334     11M1+(E2)   -0.4    +4-3                           
@@ -15983,7 +15991,7 @@
 140ND cG M         A{-2}=+0.29 {I4}, A{-4}=-0.06 {I5}                           
 140ND2 G DCO=0.96 19                                                            
 140ND  L 3621.92   1610+               27 NS     5                              
-140ND2 L G=-0.192 12 (1980ME11)                                                 
+140ND2 L G=-0.192 12 (1980Me11)                                                 
 140ND cL T$measured: 22 ns {I1} (1981Me09), 32 ns {I1} (1980Me11), 25 ns        
 140NDxcL {I8} (1987Gu22), 32.9 ns {I18} (2006Pe25). The first value of 1980Me11 
 140NDxcL (32 ns) was subsequently corrected by 1981Me09 (22 ns) but reproduced  
@@ -16008,8 +16016,9 @@
 140ND  G 791.8     2 170                                                    b   
 140ND  L 4156.7    13 10+                                                   b   
 140ND  G 971.8     5            E2                                          b  ?
-140ND CG M$E2 G from 2005PE24 and 2006PEZZ; G not given by the newer references 
-140ND2CG 2013LE22 and 2013VA10 superseding them (96ZR(48CA,4NG) dataset)        
+140ND cG M$E2 |g from 2005Pe24 and 2006PeZZ; |g not given by the newer          
+140ND2cG references 2013Le22 and 2013Va10 superseding them                      
+140NDxcG ({+96}Zr({+48}Ca,4n|g) dataset)                                        
 140ND  L 4176.10   21 10-                                                   b   
 140ND  G 216.3     5  25                                                    b   
 140ND  G 554.6     5  49                                                    b   
@@ -16066,7 +16075,7 @@
 140ND  G 212.9     2  11                                                    b   
 140ND  G 608.6     5  4         M1+E2                                       b   
 140ND2 G DCO=0.62 7                                                             
-140ND CG M$DJ=0 TRANSITION                                                      
+140ND cG M$|DJ=0 transition                                                     
 140ND  G 797.8      1127      6M1(+E2)   -0.3    +3-5                           
 140ND cG M         A{-2}=-0.37 {I4}, A{-4}=+0.02 {I5}                           
 140ND2 G DCO=0.60 2                                                             
@@ -16121,7 +16130,8 @@
 140ND  G 544.44     9103      6M1(+E2)   -0.2    +2-14                          
 140ND cG M         A{-2}=-0.29 {I8}, A{-4}=+0.04 {I11}                          
 140ND2 G DCO=0.46 2                                                             
-140ND CG M$M1+E2 IN 2006PE25 BASED ON DCO IS E1 IN 2013LE22 (96ZR(48CA,4NG))    
+140ND cG M$M1+E2 in 2006Pe25 based on DCO is E1 in 2013Le22                     
+140NDxcG ({+96}Zr({+48}Ca,4n|g))                                                
 140ND  L 6408.5     317                                                     C   
 140ND  G 437.5     2  59                                                    b   
 140ND  G 505.27     872       6 M1+E2                                           
@@ -16285,8 +16295,8 @@
 140PM cG M$From (HI,xn|g) for |g's from levels that decay to the 0.0+x keV, 8-  
 140PM2cG isomer by |g(|q), DCO except where noted; from {+140}Sm |e             
 140PM2cG for the other |g's by |a(K)exp                                         
-140PM CG E(a),RI(b)$From 126TE(19F,5NG)                                         
-140PM CG M(c)$From 126TE(19F,5NG) based on measurements of DCO ratios           
+140PM cG E(a),RI(b)$From {+126}Te({+19}F,5n|g)                                  
+140PM cG M(c)$From {+126}Te({+19}F,5n|g) based on measurements of DCO ratios    
 140PM2cG (2010Wa37), |g(|q), and linear pol ((1981PoZV, 1982PoZX) , from in     
 140PM2cG {+126}Te({+19}F,5n|g). When linear pol is not available Q transitions  
 140PM2cG are most likely E2 based on heavy ion reaction type, deformation, and  
@@ -16316,8 +16326,8 @@
 140PM  XB126TE(19F,5NG)                                                         
 140PM  XC(HI,XNG)                                                               
 140PM DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140PM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140PM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140PM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140PM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140PM PN                                                                     6  
 140PM  L 0.0         1+                9.2 S     2                          X   
 140PMX L XREF=A                                                                 
@@ -16402,7 +16412,7 @@
 140PM cL J$8- assignment based on 1993De40, which removed 7- (1987Pe07):        
 140PM2cL log| {Ift}=5.2 to 7- (|n h11/2)(|n d3/2) daughter state and deduced    
 140PM2cL (|p d5/2)(|n h11/2) parent configuration (the only allowed transition  
-140PM2cL is |p d5/2 to |n d3/2 GT), of which only the 8- coupling can feed      
+140PM2cL is |p d5/2 to |n d3/2 >), of which only the 8- coupling can feed       
 140PM2cL mainly the 7- daughter. The 7- coupling of the parent state should     
 140PM2cL proceed predominantly to 6- (|n h11/2)(|n d3/2) daughter state and     
 140PM2cL the 7- daughter state should receive much weaker population, which     
@@ -16507,7 +16517,7 @@
 140PMS G  NC=2.57E-5 4$OC=3.80E-6 6$PC=2.16E-7 3                                
 140PM  L 386.23+X  108+                  1.0 NS  +10-5                          
 140PMX L XREF=BC                                                                
-140PM CL J$E1, DJ=0 G TO 8-                                                     
+140PM cL J$E1, |DJ=0 |g to 8-                                                   
 140PM cL T         from (HI,xn|g)                                               
 140PM  G 386.2     1 100       E1                      0.00755                  
 140PMB G BE1W=4.3E-6 +43-22                                                     
@@ -16520,7 +16530,7 @@
 140PM  G 808.3       18                                                        ?
 140PM  L 407.28+X  169+                                                     C   
 140PMX L XREF=BC                                                                
-140PM CL J$E1 G TO 8-                                                           
+140PM cL J$E1 |g to 8-                                                          
 140PM  G 21.3                                                                  S
 140PM  G 407.5     2 100       E1                      0.00664                  
 140PMF G FL=0.0+X                                                               
@@ -16550,7 +16560,7 @@
 140PM  G 926.3      232                                                        ?
 140PM  L 532.15+X  1710+                                                    C   
 140PMX L XREF=BC                                                                
-140PM CL J$M1+E2 G TO 9+                                                        
+140PM cL J$M1+E2 |g to 9+                                                       
 140PM  G 124.8     1 100        M1+E2                  0.93   11                
 140PMS G  KC=0.66 4$LC=0.20 11$MC=0.046 25                                      
 140PMS G  NC=0.0100 54$OC=0.00135 64$PC=3.7E-5 9                                
@@ -16589,7 +16599,7 @@
 140PM  G 1053.5     560                                                        ?
 140PM  L 934.29+X  2011+                                                    C   
 140PMX L XREF=BC                                                                
-140PM CL J$M1(+E2) G TO 10+                                                     
+140PM cL J$M1(+E2) |g to 10+                                                    
 140PM  G 402.1     1 100       (M1+E2)   +0.07   4     0.0346                   
 140PMS G  KC=0.0295 5$LC=0.00401 6$MC=0.000853 12                               
 140PMS G  NC=0.000192 3$OC=2.91E-5 5$PC=1.87E-6 3                               
@@ -16645,14 +16655,14 @@
 140PM  G 1670.0     533.9                                                       
 140PM  L 1301.5+X   8 11(-)                                                 E   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 9(-)                                                         
+140PM cL J$E2 |g to 9(-)                                                        
 140PM  G 495.1        100      E2                      0.01262                  
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.01040 15$LC=0.001745 25$MC=0.000379 6                            
 140PMS G  NC=8.45E-5 12$OC=1.221E-5 17$PC=6.03E-7 9                             
 140PM  L 1308.41+X 21 12+                                                   C   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 10+                                                          
+140PM cL J$E2 |g to 10+                                                         
 140PM  G 374.1     1 100     3 M1(+E2)   +0.08   10    0.0416 7                 
 140PMS G  KC=0.0355 6$LC=0.00484 7$MC=0.001031 15                               
 140PMS G  NC=0.000232 4$OC=3.51E-5 6$PC=2.25E-6 4                               
@@ -16666,7 +16676,7 @@
 140PM2cL 495|g-795|g in (HI,xn|g) (1993De40) with this intermediary level,      
 140PM2cL or 795|g-495|g in ({+19}F,5n|g) (2010Wa37), which was adopted by       
 140PM2cL evaluator                                                              
-140PM CL J$E2 G TO 9(-)                                                         
+140PM cL J$E2 |g to 9(-)                                                        
 140PM  G 795.5     1 100       E2                      0.00390                  
 140PMS G  KC=0.00329 5$LC=0.000480 7$MC=0.0001028 15                            
 140PMS G  NC=2.30E-5 4$OC=3.41E-6 5$PC=1.96E-7 3                                
@@ -16675,14 +16685,14 @@
 140PM  G 1677.5     5100                                                        
 140PM  L 1690.2+X   412(+)                                                  H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 11+                                                     
+140PM cL J$(M1+E2) |g to 11+                                                    
 140PM  G 755.9     3 100       (M1+E2)                 0.0058 14                
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.0049 12$LC=0.00068 14$MC=0.00014 3                               
 140PMS G  NC=3.3E-5 7$OC=4.9E-6 11$PC=3.01E-7 82                                
 140PM  L 1873.4+X   3 13+                                                   C   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 11+                                                          
+140PM cL J$E2 |g to 11+                                                         
 140PM  G 565.0     2 100     5 M1+E2     +0.13   6     0.0145223                
 140PMF G FLAG=bc                                                                
 140PMS G  KC=0.01240 20$LC=0.00167 3$MC=0.000355 6                              
@@ -16693,14 +16703,14 @@
 140PMS G  NC=1.548E-5 22$OC=2.31E-6 4$PC=1.374E-7 20                            
 140PM  L 1948.3+X  11 12(+)                                                 H   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 11+                                                     
+140PM cL J$(M1+E2) |g to 11+                                                    
 140PM  G 1014.0      100       (M1+E2)                 0.0029 7                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0025 6$LC=0.00033 7$MC=7.1E-5 14                                 
 140PMS G  NC=1.6E-5 3$OC=2.4E-6 5$PC=1.5E-7 4                                   
 140PM  L 2097.0+X   3 13(-)                                                 E   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 11(-)                                                        
+140PM cL J$E2 |g to 11(-)                                                       
 140PM  G 495.4     2           E2                      0.01260                 ?
 140PMS G  KC=0.01038 15$LC=0.001742 25$MC=0.000378 6                            
 140PMS G  NC=8.43E-5 12$OC=1.218E-5 18$PC=6.02E-7 9                             
@@ -16712,21 +16722,21 @@
 140PMS G  NC=2.31E-5 4$OC=3.42E-6 5$PC=1.97E-7 3                                
 140PM  L 2209.2+X   4 12(+)                                                 H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 11+                                                     
+140PM cL J$(M1+E2) |g to 11+                                                    
 140PM  G 1274.8    3 100       (M1+E2)                 0.0018 4                 
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.0015 3$LC=0.00020 4$MC=4.2E-5 8                                  
 140PMS G  NC=9.5E-6 17$OC=1.4E-6 3$PC=9.2E-8 19$IPC=1.67E-5 5                   
 140PM  L 2266.2+X  11 13(+)                                                 H   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 12(+)                                                   
+140PM cL J$(M1+E2) |g to 12(+)                                                  
 140PM  G 576.0        100      (M1+E2)                 0.011  3                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0095 25$LC=0.00136 24$MC=0.00029 5                               
 140PMS G  NC=6.5E-5 12$OC=9.8E-6 19$PC=5.8E-7 17                                
 140PM  L 2332.1+X   8 14+                                                   C   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 12+                                                          
+140PM cL J$E2 |g to 12+                                                         
 140PM  G 458.9        100    9 (M1+E2)                 0.020  5                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.017 5$LC=0.0025 4$MC=0.00054 7                                   
@@ -16737,28 +16747,28 @@
 140PMS G  NC=1.270E-5 18$OC=1.90E-6 3$PC=1.147E-7 16                            
 140PM  L 2354.2+X  11 14+                                                   H   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 12+                                                          
+140PM cL J$E2 |g to 12+                                                         
 140PM  G 1045.8       100      E2                      0.00215                  
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.00183 3$LC=0.000253 4$MC=5.38E-5 8                               
 140PMS G  NC=1.210E-5 17$OC=1.81E-6 3$PC=1.097E-7 16                            
 140PM  L 2444.1+X   8 12(+)                                                 H   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 11+                                                     
+140PM cL J$(M1+E2) |g to 11+                                                    
 140PM  G 1509.5       100      (M1+E2)                 0.0013020                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.00105 17$LC=0.000137 21$MC=2.9E-5 5                              
 140PMS G  NC=6.5E-6 10$OC=9.9E-7 16$PC=6.4E-8 11$IPC=8.2E-5 3                   
 140PM  L 2557.1+X   314+                                                    H   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 12+                                                          
+140PM cL J$E2 |g to 12+                                                         
 140PM  G 1248.6    2 100       E2                      1.51E-3                  
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.001277 18$LC=0.0001721 25$MC=3.66E-5 6                           
 140PMS G  NC=8.23E-6 12$OC=1.236E-6 18$PC=7.68E-8 11$IPC=1.218E-5 18            
 140PM  L 2570.7+X   314+                                                    H   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 12+                                                          
+140PM cL J$E2 |g to 12+                                                         
 140PM  G 697.4     2 100     7 (M1+E2)                 0.0070 17                
 140PMF G FLAG=bc                                                                
 140PMS G  KC=0.0059 15$LC=0.00083 17$MC=0.00018 4                               
@@ -16769,7 +16779,7 @@
 140PMS G  NC=8.04E-6 12$OC=1.207E-6 17$PC=7.51E-8 11$IPC=1.430E-5 23            
 140PM  L 2595.5+X   513(+)                                                  H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 12(+)                                                   
+140PM cL J$(M1+E2) |g to 12(+)                                                  
 140PM  G 386.0        71     14 D+Q                                             
 140PMF G FLAG=ab                                                                
 140PM  G 905.1        100    14(M1+E2)                 0.0038 9                 
@@ -16778,14 +16788,14 @@
 140PMS G  NC=2.1E-5 5$OC=3.2E-6 7$PC=1.98E-7 50                                 
 140PM  L 2625.2+X   414(-)                                                  F   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 13-                                                     
+140PM cL J$(M1+E2) |g to 13-                                                    
 140PM  G 528.2     2 100       (M1+E2)                 0.014  4                 
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.0118 30$LC=0.0017 3$MC=0.00037 6                                 
 140PMS G  NC=8.3E-5 13$OC=1.23E-5 22$PC=7.2E-7 21                               
 140PM  L 2664.7+X   513(+)                                                  H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 12(+)                                                   
+140PM cL J$(M1+E2) |g to 12(+)                                                  
 140PM  G 220.2        20     4                                                  
 140PMF G FLAG=ab                                                                
 140PM  G 455.2        41     6 (M1+E2)                 0.021  5                 
@@ -16814,21 +16824,21 @@
 140PMS G  NC=0.000257 4$OC=3.76E-5 6$PC=2.10E-6 3                               
 140PM  L 2776.7+X   4 13(+)                                                 H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 12+                                                     
+140PM cL J$(M1+E2) |g to 12+                                                    
 140PM  G 1468.4    3  100      (M1+E2)                 0.0013621                
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.00111 18$LC=0.000145 23$MC=3.1E-5 5                              
 140PMS G  NC=6.9E-6 11$OC=1.05E-6 17$PC=6.8E-8 12$IPC=6.75E-5 25                
 140PM  L 2830.0+X   9 15(-)                                                 E   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 13(-)                                                        
+140PM cL J$E2 |g to 13(-)                                                       
 140PM  G 732.8        100      E2                      0.00472                  
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.00397 6$LC=0.000589 9$MC=0.0001265 18                            
 140PMS G  NC=2.83E-5 4$OC=4.18E-6 6$PC=2.36E-7 4                                
 140PM  L 2905.7+X   4 14(+)                                                 H   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 13(+)                                                   
+140PM cL J$(M1+E2) |g to 13(+)                                                  
 140PM  G 129.1      340      10 D+Q                                             
 140PM  G 240.9     3 80      20(M1+E2)                 0.121  13                
 140PMF G FLAG=c                                                                 
@@ -16840,49 +16850,49 @@
 140PMS G  NC=0.000389 9$OC=5.65E-5 15$PC=2.90E-6 80                             
 140PM  L 2988.5+X   8 (14+)                                                 B   
 140PMX L XREF=B                                                                 
-140PM CL J$BAND HEAD ASSUMED (14+) (2010WA37); TWO G'S TO 13+ AND 13(+)         
+140PM cL J$band head assumed (14+) (2010Wa37); two |g's to 13+ and 13(+)        
 140PM  G 324.0        7      LT                                                 
 140PMF G FLAG=ab                                                                
 140PM  G 1115.0       100    21                                                 
 140PMF G FLAG=ab                                                                
 140PM  L 2992.5+X   4 16(-)                                                 D   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 15(-)                                                   
+140PM cL J$(M1+E2) |g to 15(-)                                                  
 140PM  G 244.8     2 100       (M1+E2)                 0.116  13                
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.094 15$LC=0.0172 22$MC=0.0038 6                                  
 140PMS G  NC=0.00084 12$OC=0.000120 11$PC=5.5E-6 15                             
 140PM  L 3132.6+X   5 15(+)                                                 A   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 14(+)                                                   
+140PM cL J$(M1+E2) |g to 14(+)                                                  
 140PM  G 226.9     2 100       (M1+E2)                 0.145  13                
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.117 17$LC=0.022 4$MC=0.0049 10                                   
 140PMS G  NC=0.00108 20$OC=0.000154 20$PC=6.8E-6 17                             
 140PM  L 3285.9+X  13 (15+)                                                 B   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO (14+)                                                   
+140PM cL J$(M1+E2) |g to (14+)                                                  
 140PM  G 297.4        100      (M1+E2)                 0.066  11                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.054 11$LC=0.0092 3$MC=0.00199 10                                 
 140PMS G  NC=0.000444 18$OC=6.43E-5 10$PC=3.25E-6 88                            
 140PM  L 3372.8+X   4 16(-)                                                 F   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 14(-)                                                        
+140PM cL J$E2 |g to 14(-)                                                       
 140PM  G 747.6     2 100       E2                      0.00450                  
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.00379 6$LC=0.000560 8$MC=0.0001202 17                            
 140PMS G  NC=2.69E-5 4$OC=3.98E-6 6$PC=2.26E-7 4                                
 140PM  L 3386.6+X   5 16(+)                                                 A   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 15(+)                                                   
+140PM cL J$(M1+E2) |g to 15(+)                                                  
 140PM  G 254.0     2 100       (M1+E2)                 0.104  12                
 140PMF G FLAG=c                                                                 
 140PMS G  KC=0.085 15$LC=0.0152 17$MC=0.0033 5                                  
 140PMS G  NC=0.00074 9$OC=0.000106 8$PC=5.0E-6 13                               
 140PM  L 3498.4+X   8 17(-)                                                 D   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 15(-)                                                        
+140PM cL J$E2 |g to 15(-)                                                       
 140PM  G 505.9        100    8 (M1+E2)                 0.016  4                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0131 34$LC=0.0019 3$MC=0.00041 6                                 
@@ -16891,26 +16901,26 @@
 140PMF G FLAG=ab                                                                
 140PM  L 3519.0+X  10 17(-)                                                 E   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 15(-)                                                        
+140PM cL J$E2 |g to 15(-)                                                       
 140PM  G 688.8        100      E2                      0.00546                  
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.00458 7$LC=0.000691 10$MC=0.0001486 21                           
 140PMS G  NC=3.33E-5 5$OC=4.90E-6 7$PC=2.72E-7 4                                
 140PM  L 3593.5+X   9 (16-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$ASSIGNED BY 2010WA37 IN (19F,5NG) DATASET FROM E2 535G FROM 18(-)    
-140PM2CL AND 221G TO 16(-). AS 2010WA37 DO NOT SHOW PROOF OF THE E2 CHARACTER   
-140PM2CL OTHER POSSIBLE VALUES ARE NOT EXCLUDED                                 
+140PM cL J$assigned by 2010Wa37 in ({+19}F,5n|g) dataset from E2 535|g from     
+140PM2cL 18(-) and 221|g to 16(-). As 2010Wa37 do not show proof of the E2      
+140PM2cL character other possible values are not excluded                       
 140PM  G 220.8        100                                                       
 140PMF G FLAG=ab                                                                
 140PM  L 3610.0+X  16 (16+)                                                 B   
 140PMX L XREF=B                                                                 
-140PM CL J$G TO (15+) AND MEMBER IN M1+E2 BAND                                  
+140PM cL J$|g to (15+) and member in M1+E2 band                                 
 140PM  G 324.1        100                                                       
 140PMF G FLAG=ab                                                                
 140PM  L 3652.3+X   8 17(+)                                                 A   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 15(+)                                                        
+140PM cL J$E2 |g to 15(+)                                                       
 140PM  G 265.8        100    4 (M1+E2)                 0.091  12                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.074 13$LC=0.0131 11$MC=0.0029 3                                  
@@ -16921,7 +16931,7 @@
 140PMS G  NC=7.31E-5 11$OC=1.059E-5 15$PC=5.34E-7 8                             
 140PM  L 3887.2+X   9 18(-)                                                 D   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 16(-)                                                        
+140PM cL J$E2 |g to 16(-)                                                       
 140PM  G 388.8        100    10                                                 
 140PMF G FLAG=ab                                                                
 140PM  G 894.7         67    10E2                      0.00300                  
@@ -16930,19 +16940,19 @@
 140PMS G  NC=1.733E-5 25$OC=2.58E-6 4$PC=1.522E-7 22                            
 140PM  L 3935.2+X  12 18(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 17(-)                                                   
+140PM cL J$(M1+E2) |g to 17(-)                                                  
 140PM  G 416.2        100      (M1+E2)                 0.026  6                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.022 6$LC=0.0033 4$MC=0.00072 7                                   
 140PMS G  NC=0.000161 16$OC=2.4E-5 3$PC=1.33E-6 39                              
 140PM  L 4002.8+X  19 (17+)                                                 B   
 140PMX L XREF=B                                                                 
-140PM CL J$G TO (16+) AND MEMBER IN M1+E2 BAND                                  
+140PM cL J$|g to (16+) and member in M1+E2 band                                 
 140PM  G 392.8        100                                                       
 140PMF G FLAG=ab                                                                
 140PM  L 4043.0+X   9 18(+)                                                 A   
 140PMX L XREF=BC                                                                
-140PM CL J$M1+E2 G TO 17(+)                                                     
+140PM cL J$M1+E2 |g to 17(+)                                                    
 140PM  G 390.7        100    5 (M1+E2)                 0.031  7                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.026 6$LC=0.0040 4$MC=0.00086 6                                   
@@ -16951,7 +16961,7 @@
 140PMF G FLAG=ab                                                                
 140PM  L 4128.2+X   9 18(-)                                                 F   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 16(-)                                                        
+140PM cL J$E2 |g to 16(-)                                                       
 140PM  G 534.6        9.2    25                                                 
 140PMF G FLAG=ab                                                                
 140PM  G 755.4        100    9 E2                      0.00439              @   
@@ -16960,16 +16970,16 @@
 140PMS G  NC=2.62E-5 4$OC=3.88E-6 6$PC=2.20E-7 3                                
 140PM  L 4393.0+X   8 19(-)                                                    ?
 140PMX L XREF=C                                                                 
-140PM CL E$LEVEL NOT CONFIRMED IN (19F,5NG) DATASET; 895G DECAYING FROM THIS    
-140PM2CL LEVEL IN (HI,XNG) MIGHT HAVE BEEN REPLACED AT 3887 LEVEL IN (19F,5NG)  
-140PM2CL DATASET                                                                
+140PM cL E$level not confirmed in ({+19}F,5n|g) dataset; 895|g decaying from    
+140PM2cL this level in (HI,xn|g) might have been replaced at 3887 level in      
+140PM2cL ({+19}F,5n|g) dataset                                                  
 140PM cL J$E2 |g to 17(-)                                                       
 140PM  G 894.6     3 100       E2                      0.00300                  
 140PMS G  KC=0.00254 4$LC=0.000361 5$MC=7.72E-5 11                              
 140PMS G  NC=1.733E-5 25$OC=2.58E-6 4$PC=1.522E-7 22                            
 140PM  L 4484.4+X  10 19(-)                                                 D   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 18(-)                                                   
+140PM cL J$(M1+E2) |g to 18(-)                                                  
 140PM  G 597.2       100     13(M1+E2)                 0.0102 25                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0087 23$LC=0.00124 23$MC=0.00026 5                               
@@ -16978,7 +16988,7 @@
 140PMF G FLAG=ab                                                                
 140PM  L 4486.0+X  11 18(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 17(-)                                                   
+140PM cL J$(M1+E2) |g to 17(-)                                                  
 140PM  G 892.5        20     8 E2                      0.00302                  
 140PMF G FLAG=ab                                                                
 140PMS G  KC=0.00256 4$LC=0.000363 5$MC=7.77E-5 11                              
@@ -16989,7 +16999,7 @@
 140PMS G  NC=1.8E-5 4$OC=2.7E-6 6$PC=1.7E-7 5                                   
 140PM  L 4508.0+X  10 19(+)                                                 A   
 140PMX L XREF=BC                                                                
-140PM CL J$(M1+E2) G TO 18(+)                                                   
+140PM cL J$(M1+E2) |g to 18(+)                                                  
 140PM  G 465.0        100    6 (M1+E2)                 0.019  5                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.016 4$LC=0.0024 4$MC=0.00052 7                                   
@@ -16998,7 +17008,7 @@
 140PMF G FLAG=ab                                                                
 140PM  L 4721.2+X  12 20(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$E2 G TO 18(-)                                                        
+140PM cL J$E2 |g to 18(-)                                                       
 140PM  G 593.1        5.3    LT                                                 
 140PMF G FLAG=ab                                                                
 140PM  G 785.9        100    21E2                      0.00401                  
@@ -17007,21 +17017,21 @@
 140PMS G  NC=2.37E-5 4$OC=3.52E-6 5$PC=2.02E-7 3                                
 140PM  L 4864.5+X  14 19(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 18(-)                                                   
+140PM cL J$(M1+E2) |g to 18(-)                                                  
 140PM  G 736.3        100      (M1+E2)                 0.0061 15                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0052 13$LC=0.00072 15$MC=0.00015 3                               
 140PMS G  NC=3.5E-5 7$OC=5.2E-6 11$PC=3.21E-7 88                                
 140PM  L 4956.4+X  14 19(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 18(-)                                                   
+140PM cL J$(M1+E2) |g to 18(-)                                                  
 140PM  G 828.2        100      (M1+E2)                 0.0046 11                
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0040 10$LC=0.00054 11$MC=0.000115 23                             
 140PMS G  NC=2.6E-5 6$OC=3.9E-6 9$PC=2.43E-7 64                                 
 140PM  L 5012.4+X  11 20(+)                                                 A   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 19(+)                                                   
+140PM cL J$(M1+E2) |g to 19(+)                                                  
 140PM  G 504.4        100    8 (M1+E2)                 0.016  4                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0132 34$LC=0.0019 3$MC=0.00042 6                                 
@@ -17030,14 +17040,14 @@
 140PMF G FLAG=ab                                                                
 140PM  L 5019.8+X  14 20(-)                                                 F   
 140PMX L XREF=BC                                                                
-140PM CL J$E2 G TO 18(-)                                                        
+140PM cL J$E2 |g to 18(-)                                                       
 140PM  G 891.6        100      E2                      0.00302                  
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.00256 4$LC=0.000364 5$MC=7.79E-5 11                              
 140PMS G  NC=1.747E-5 25$OC=2.60E-6 4$PC=1.533E-7 22                            
 140PM  L 5356.4+X  12 21(+)                                                 A   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 20(+)                                                   
+140PM cL J$(M1+E2) |g to 20(+)                                                  
 140PM  G 344.0        100    13(M1+E2)                 0.044  9                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.036 8$LC=0.00584 22$MC=0.00126 3                                 
@@ -17046,21 +17056,21 @@
 140PMF G FLAG=ab                                                                
 140PM  L 5525.2+X  17 21(-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$(M1+E2) G TO 20(-)                                                   
+140PM cL J$(M1+E2) |g to 20(-)                                                  
 140PM  G 505.4        100      (M1+E2)                 0.016  4                 
 140PMF G FLAG=abc                                                               
 140PMS G  KC=0.0132 34$LC=0.0019 3$MC=0.00041 6                                 
 140PMS G  NC=9.3E-5 14$OC=1.38E-5 24$PC=8.1E-7 24                               
 140PM  L 5786.2+X  17 (21-)                                                 G   
 140PMX L XREF=B                                                                 
-140PM CL J$ASSIGNED BY 2010WA37 IN (19F,5NG) DATASET FROM E2 922G TO 19(-).     
-140PM2CL AS 2010WA37 DO NOT SHOW PROOF OF THE E2 CHARACTER OTHER POSSIBLE       
-140PM2CL VALUES ARE NOT EXCLUDED                                                
+140PM cL J$assigned by 2010Wa37 in ({+19}F,5n|g) dataset from E2 922|g to 19(-).
+140PM2cL As 2010Wa37 do not show proof of the E2 character other possible       
+140PM2cL values are not excluded                                                
 140PM  G 921.7        100                                                       
 140PMF G FLAG=ab                                                                
 140PM  L 5941.4+X  16 (22+)                                                 A   
 140PMX L XREF=B                                                                 
-140PM CL J$ASSIGNED BY 2010WA37 IN (19F,5NG) DATASET BASED ON BAND STRUCTURE    
+140PM cL J$assigned by 2010Wa37 in ({+19}F,5n|g) dataset based on band structure
 140PM  G 585.0        100                                                       
 140PMF G FLAG=ab                                                                
 140PM  L 6391.5+X  20  23(-)                                                G   
@@ -17391,7 +17401,7 @@
 140PMS G  KC=0.0768 11$LC=0.01055 15$MC=0.00225 4                               
 140PMS G  NC=0.000507 8$OC=7.67E-5 11$PC=4.89E-6 7                              
 140PM cG M         |a(K)exp=0.075 {I21}, |a(L)exp=0.011 {I4} (1981PoZV),        
-140PM2cG |a(K)exp=0.069 {I10}, K/L=8.7 35 (1973VaYZ)                            
+140PM2cG |a(K)exp=0.069 {I10}, K/L=8.7 {I35} (1973VaYZ)                         
 140PM  G 341.3      221                                                         
 140PM2 G %IG=2.1  5                                                             
 140PM  G 844.8      26.2                                                        
@@ -18008,22 +18018,22 @@
 140SM2cL (2015Kl01)                                                             
 140SM cL J(b)$0,1,2 from log| {Ift}|<6.3 {Ivia} 1+ parent                       
 140SM cL J(d)$|p=- in (HI,xn|g) but not strong argument given. 1990Lu04         
-140SM2cL consider that typical stretched D A2,A4 values are characteristic      
+140SM2cL consider that typical stretched D A{-2},A{-4} values are characteristic
 140SM2cL for E1, which however do not exclude M1                                
 140SM  XA140EU EC DECAY                                                         
 140SM  XC141GD B+P DECAY                                                        
 140SM  XDCOULOMB EXCITATION                                                     
 140SM  XB(HI,XNG)                                                               
 140SM DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140SM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140SM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140SM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140SM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140SM PN                                                                     6  
 140SM  L 0.0         0+                14.82 M   12                             
 140SMX L XREF=ABCD                                                              
 140SM cL T         from 1972De23. Others: 14.7 min {I2} (1987De04), 14.75 min   
 140SM2cL {I15} (1968Bl14), 13.7 min {I8} (1967He23)                             
 140SM2 L %EC+%B+=100                                                            
-140SM CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.9565 FM 34 (2013AN02)              
+140SM cL $RMS charge radius <r{+2}>{+1/2}=4.9565 fm {I34} (2013An02)            
 140SM  L 530.68    102+                 6.10 PS  32                         a   
 140SM cL T$weighted average of 6.31 ps {I42} from 2015Be25 in (HI,xn|g) dataset 
 140SM3cL by recoil-distance Doppler-shift (RDDS) method and                     
@@ -18378,7 +18388,7 @@
 140SM cL J$Adopted values                                                       
 140EU  P 0.0         1+                1.51 S    2              8470      50    
 140EU cP E,J,T$from {+140}Eu Adopted Levels                                     
-140EU cP QP$from 2017WA10                                                       
+140EU cP QP$from 2017Wa10                                                       
 140SM  N     0.29   5              1.00                                         
 140SM cN NR        From I(K| x ray)/I(531|g)=0.142 {I14} one obtains            
 140SMxcN I(531|g)=29% {I3}                                                      
@@ -18394,79 +18404,79 @@
 140SMS E EAV=3212 24$CK=0.0451 9$CL=0.00641 13$CM+=0.00184 4                    
 140SM  G 531.0      1100      9 E2                                              
 140SM cG M$Q from 2015Sa40 (|g|g(|q))                                           
-140SM CG           %IG=29.0 25, using the calculated normalization.             
+140SM cG           %I|g=29.0 {I25}, using the calculated normalization.         
 140SM  L 990.64    12 2+                                                        
 140SM  E                1.5  4   0.10  3   5.79  11             1.6       4     
 140SMS E EAV=2991 24$CK=0.0544 12$CL=0.00773 17$CM+=0.00222 5                   
 140SM  G 459.9      111.0     8                                                 
-140SM CG           %IG=3.2  4, using the calculated normalization.              
+140SM cG           %I|g=3.2 {I4}, using the calculated normalization.           
 140SM  L 1246.52   184+                                                         
 140SM  G 715.4      20.6      1 E2                                              
-140SM CG           %IG=0.17  4, using the calculated normalization.             
+140SM cG           %I|g=0.17 {I4}, using the calculated normalization.          
 140SM  L 1420.31   20(1,2)                                                      
 140SM  E               0.32  6   0.027 5   6.32   9             0.35      7     
 140SMS E EAV=2785 24$CK=0.0654 15$CL=0.00930 21$CM+=0.00267 6                   
 140SM  G 1420.3     21.2      2                                                 
-140SM CG           %IG=0.35  7, using the calculated normalization.             
+140SM cG           %I|g=0.35 {I7}, using the calculated normalization.          
 140SM  L 1599.10   12 0+                                                        
-140SM CL J$from angular correlation coefficients for 1068G-531G cascade         
+140SM cL J$from angular correlation coefficients for 1068|g-531|g cascade       
 140SM2cL (2015Kl01,2015Sa40)                                                    
 140SM  E                3.2  6   0.29  6   5.26   9             3.5       7     
 140SMS E EAV=2700 24$CK=0.0708 17$CL=0.01008 24$CM+=0.00290 7                   
 140SM  G 352.4      20.4      2                                                ?
-140SM CG           %IG=0.12  6, using the calculated normalization.             
+140SM cG           %I|g=0.12 {I6}, using the calculated normalization.          
 140SM  G 608.6      11.9      2                                                 
-140SM CG           %IG=0.55  8, using the calculated normalization.             
+140SM cG           %I|g=0.55 {I8}, using the calculated normalization.          
 140SM  G 1068.0     111.0    11 E2                                              
-140SM CG           %IG=3.2  4, using the calculated normalization.              
+140SM cG           %I|g=3.2 {I4}, using the calculated normalization.           
 140SM cG $A{-2}=+0.27 {I11}, A{-4}=+1.03 {I17} for 1068|g-531|g cascade         
 140SM2cG (2015Sa40,2015Kl01)                                                    
-140SM CG M$DJ=2, E2 G based on angular correlation coefficients                 
+140SM cG M$|DJ=2, E2 |g based on angular correlation coefficients               
 140SM  L 1628.65   22 0,1,2                                                     
 140SM  E               0.53  10  0.049 9   6.03   9             0.58      11    
 140SMS E EAV=2686 24$CK=0.0718 17$CL=0.01022 24$CM+=0.00294 7                   
 140SM  G 1097.7     22.0      3                                                 
-140SM CG           %IG=0.58 10, using the calculated normalization.             
+140SM cG           %I|g=0.58 {I10}, using the calculated normalization.         
 140SM  L 1933.15   22 0,1,2                                                     
 140SM  E               0.23  6   0.025 7   6.28  12             0.26      7     
 140SMS E EAV=2540 24$CK=0.0827 20$CL=0.0118 3$CM+=0.00338 9                     
 140SM  G 1402.2     20.9      2                                                 
-140SM CG           %IG=0.26  7, using the calculated normalization.             
+140SM cG           %I|g=0.26 {I7}, using the calculated normalization.          
 140SM  L 2284.14   132+                                                         
 140SM  E               1.16  18  0.152 24  5.46   7             1.31      20    
 140SMS E EAV=2373 24$CK=0.0980 25$CL=0.0140 4$CM+=0.00401 11                    
 140SM  G 685.1      20.9      3                                                 
-140SM CG           %IG=0.26  9, using the calculated normalization.             
+140SM cG           %I|g=0.26 {I9}, using the calculated normalization.          
 140SM  G 1293.6     11.2      2                                                 
-140SM CG           %IG=0.35  7, using the calculated normalization.             
+140SM cG           %I|g=0.35 {I7}, using the calculated normalization.          
 140SM  G 1752.8     21.9      3                                                 
-140SM CG           %IG=0.55 10, using the calculated normalization.             
+140SM cG           %I|g=0.55 {I10}, using the calculated normalization.         
 140SM  G 2283.9     30.5      2                                                 
-140SM CG           %IG=0.15  6, using the calculated normalization.             
+140SM cG           %I|g=0.15 {I6}, using the calculated normalization.          
 140SM  L 2289.88   20(1,2)                                                      
 140SM  E               0.23  7   0.030 9   6.16  14             0.26      8     
 140SMS E EAV=2371 24$CK=0.0983 25$CL=0.0140 4$CM+=0.00402 11                    
 140SM  G 1299.4     20.3      1                                                 
-140SM CG           %IG=0.09  3, using the calculated normalization.             
+140SM cG           %I|g=0.09 {I3}, using the calculated normalization.          
 140SM  G 1758.7     40.4      2                                                 
-140SM CG           %IG=0.12  6, using the calculated normalization.             
+140SM cG           %I|g=0.12 {I6}, using the calculated normalization.          
 140SM  G 2289.1     50.2      1                                                 
-140SM CG           %IG=0.06  3, using the calculated normalization.             
+140SM cG           %I|g=0.06 {I3}, using the calculated normalization.          
 140SM  L 2482.34   17(1,2)+                                                     
 140SM  E               0.93  14  0.137 21  5.47   7             1.07      16    
 140SMS E EAV=2279 24$CK=0.108 3$CL=0.0154 4$CM+=0.00444 12                      
 140SM  G 882.7      30.2      1                                                 
-140SM CG           %IG=0.06  3, using the calculated normalization.             
+140SM cG           %I|g=0.06 {I3}, using the calculated normalization.          
 140SM  G 1491.3     22.1      3                                                 
-140SM CG           %IG=0.61 10, using the calculated normalization.             
+140SM cG           %I|g=0.61 {I10}, using the calculated normalization.         
 140SM  G 1952.0     21.4      2                                                 
-140SM CG           %IG=0.41  7, using the calculated normalization.             
+140SM cG           %I|g=0.41 {I7}, using the calculated normalization.          
 140SM cG E$ differs by 3|s from |DE{-levels}                                    
 140SM  L     2595.9 4 0,1,2                                                     
 140SM  E               0.80  17  0.13  3   5.49  10             0.93      20    
 140SMS E EAV=2226 24$CK=0.115 3$CL=0.0164 5$CM+=0.00470 13                      
 140SM  G 2064.9     33.2      6                                                 
-140SM CG           %IG=0.93 19, using the calculated normalization.             
+140SM cG           %I|g=0.93 {I19}, using the calculated normalization.         
 
 140SM    (HI,XNG)                      1990LU04                  18NDS    201812
 140SM  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
@@ -18524,9 +18534,9 @@
 140SM cG M         A{-2}=+0.29 {I4}, A{-4}=+0.01 {I6}                           
 140SM  L     3172.0 410+               19.4 NS   7                              
 140SM cL T$from 1988Ba22; other: 22.3 ns {I18} (1988St02)                       
-140SM2 L MOMM1=-1.76 20 (1988BA22,2014STZZ)                                     
+140SM2 L MOMM1=-1.76 20 (1988Ba22,2014StZZ)                                     
 140SM cL MOMM1     From |g(|q,H,t)                                              
-140SM3 L MOME2=1.67 48 (1985BE23,2014STZZ)                                      
+140SM3 L MOME2=1.67 48 (1985Be23,2014StZZ)                                      
 140SM cL MOME2     From |g(|q,t,electrical gradient)                            
 140SM  G 44                                                                    S
 140SM cG TI        I(|g+ce)(44|g)/I(|g+ce)(202.6|g)=0.3 (1988Ba22)              
@@ -18539,7 +18549,7 @@
 140SM cG M         A{-2}=+0.15 {I9}, A{-4}=-0.10 {I13}                          
 140SM  L     3210.8 310+               5.20 NS   14                             
 140SM cL T$from 1988Ba22; other: 6.2 ns {I8}(1988St02)                          
-140SM2 L MOMM1=+12.7 9 (1988BA22,2014STZZ)                                      
+140SM2 L MOMM1=+12.7 9 (1988Ba22,2014StZZ)                                      
 140SM cL MOMM1     From |g(|q,H,t)                                              
 140SM  G 16.4                  [E2]                                            S
 140SM cG E$from 1990Lu04 (omitted by 1994Pe19)                                  
@@ -18701,8 +18711,8 @@
 140SM c  Experiments completed at Lawrence Berkeley Laboratory SuperHILAC and   
 140SM2c  radioactive decay properties studied at the on-line mass separation    
 140SM2c  facility OASIS.                                                        
-140SM C  Reactions used to produce 141GD: 92MO(54FE,4pn), E=276 MEV;            
-140SM2C  92MO(52CR,2pn), E=210 MEV                                              
+140SM c  Reactions used to produce {+141}Gd: {+92}Mo({+54}Fe,4pn), E=276 MeV;   
+140SM2c  {+92}Mo({+52}Cr,2pn), E=210 MeV                                        
 140SM c  Measured |b-delayed E(p), (x-ray)-p coin, |g-p coin,                   
 140SM2c  T{-1/2}(p), %|b{++}p (partly superseded by 1989Gi06)                   
 140SM c  Mean E(p)=3520 {I30} keV                                               
@@ -18751,8 +18761,8 @@
 140SM3c  geometric model of Davydov and Filippov, algebraic model (IBA, E(5)    
 140SM4c  description), shell model, and beyond mean-field model (constrained    
 140SM5c  Hartree-Fock-Bogoliubov theory with Gogny DIS interaction).            
-140SM C  2015Kl01,2015Sa40: determined angular correlation coefficients for     
-140SM2C  459G-531G and 1068G-531G cascades                                      
+140SM c  2015Kl01,2015Sa40: determined angular correlation coefficients for     
+140SM2c  459|g-531|g and 1068|g-531|g cascades                                  
 140SM cG $E2 matrix elements are in eb units, B(E2) values in e{+2}b{+2} units, 
 140SM2cG and quadrupole moment Q in eb                                          
 140SM cG $B(E2)(W.u.) are deduced by evaluator from averaged values of          
@@ -18762,8 +18772,8 @@
 140SM2cG angular ranges are given under comments                                
 140SM cG M$As implied by Coulomb excitation; some values also implied from      
 140SM2cG |g|g(|q) (2015Sa40, 2015Kl01)                                          
-140SM CL E$Rounded-off values from Adopted Levels, Gammas Dataset               
-140SM CL J$From Adopted Levels, Gammas dataset                                  
+140SM cL E$Rounded-off values from Adopted Levels, Gammas Dataset               
+140SM cL J$From Adopted Levels, Gammas dataset                                  
 140SM PN                                                                     5  
 140SM  L 0.0         0+                                                         
 140SM  L 530.7     1  2+               5.8 PS    5                              
@@ -18788,7 +18798,7 @@
 140SM2cG {I+38-14}, when normalized to the known lifetime of the first 2+ state 
 140SM3cG in {+140}Sm                                                            
 140SM  L 990.4     1  2+                7.7 PS   12                             
-140SM CL J$from angular correlation coefficients for 459G-531G cascade          
+140SM cL J$from angular correlation coefficients for 459|g-531|g cascade        
 140SM cL T$deduced by evaluator from B(E2)|_=0.35 {I5} (2016Kl05)               
 140SM  G 459.9      1           E2(+M1)   +8     +22-4 0.0162                   
 140SM2 G BE2=0.35 5 (2016Kl05)$ BE2W=78 11                                      
@@ -18796,8 +18806,8 @@
 140SM2cG obtained using two different methods of normalization                  
 140SM cG RI$47 {I22} for 63|'-71|', 150 {I33} for 71|'-82|',                    
 140SM2cG 306 {I60} for 95|'-112|', 300 {I110} for 112|'-125|'                   
-140SM CG M,MR$mostly pure DJ=0, E2 G based on angular correlation coefficients: 
-140SM2cG (98% {I+2-4})E2+(2% {I+4-2})M1 (2015Sa40)                              
+140SM cG M,MR$mostly pure |DJ=0, E2 |g based on angular correlation             
+140SM2cG coefficients: (98% {I+2-4})E2+(2% {I+4-2})M1 (2015Sa40)                
 140SM cG $A{-2}=-0.15 {I7}, A{-4}=+0.28 {I8} for 460|g-531|g cascade            
 140SM2cG (2015Sa40,2015Kl01)                                                    
 140SM cG $E2 matrix element=1.33 {I+8-9}; B(E2)=0.35 {I5}, when normalized to   
@@ -18893,7 +18903,7 @@
 140EU3 L MOME2=+0.31 4 (2014StZZ)                                               
 140EU cL MOME2$By collinear fast beam laser spectroscopy - accelerated beam     
 140EU2cL (1985Ah02)                                                             
-140EU CL $^RMS CHARGE RADIUS <r{+2}>{+1/2}=4.9695 FM 91 (2013AN02)              
+140EU cL $RMS charge radius <r{+2}>{+1/2}=4.9695 fm {I91} (2013An02)            
 140EU  L     174.59 92+                                                         
 140EUX L XREF=ABE                                                               
 140EU cL J$|g to 1+ is M1, |DJ=1                                                
@@ -19642,7 +19652,7 @@
 140EU cG M$from measured K x ray minus contribution from electronic conversion  
 140EU2cG of 174.6|g; deduced |a(K)exp matches E2                                
 140EU  L 0+X          (5-)               125 MS  2                           M1 
-140EU2 L %IT=100 $%EC+%B+ LT 1 (1991FI03)                                       
+140EU2 L %IT=100 $%EC+%B+ LT 1 (1991Fi03)                                       
 140EU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 140EU cL E$x=210 {I25}, |?50 keV above 185.3 level; the measured K x rays are   
 140EU2cL from the conversion of 174.6|g and 185.3|g only, which implies that    
@@ -19672,8 +19682,8 @@
 140EU cG M         From |a(K)exp and |a(L)exp(174.7|g) (1988Tu05), except where 
 140EUxcG noted                                                                  
 140EU DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140EU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140EU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140EU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140EU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140EU cL E$From fit of |g's to levels (GTOL)                                    
 140EU cL J         Adopted values                                               
 140GD  P 0.0         0+                15.8 S    4              5200      60    
@@ -19692,10 +19702,10 @@
 140EU2cN of 2.4                                                                 
 140EU PN                                                                     3  
 140EU  G 532.0      49        5                                                 
-140EU CG           %IG=1.0  6, using the calculated normalization.              
+140EU cG           %I|g=1.0 {I6}, using the calculated normalization.           
 140EU cG E,RI      from 1988Tu05                                                
 140EU  G 686.2      46        4                                                 
-140EU CG           %IG=0.7  5, using the calculated normalization.              
+140EU cG           %I|g=0.7 {I5}, using the calculated normalization.           
 140EU cG E,RI      from 1988Tu05                                                
 140EU  G 774.6      3                                                           
 140EU cG E         from 1988Tu05. Seen only in |g|g                             
@@ -19715,142 +19725,142 @@
 140EU  G 174.8     2 108     19M1                      0.381                    
 140EUS G  KC=0.323 5$LC=0.0458 7$MC=0.00989 15                                  
 140EUS G  NC=0.00227 4$OC=0.000360 6$PC=3.56E-5 6                               
-140EU CG           %IG=11.9 24, using the calculated normalization.             
+140EU cG           %I|g=11.9 {I24}, using the calculated normalization.         
 140EU cG           Mult: |a(K)exp=0.34 {I4}, |a(L)exp=0.053 {I12}               
 140EU  L 185.30    203+                                                         
 140EU cL E$from Fig. 13 - decay scheme (1991Fi03)                               
 140EU  G 185.3     2 10      2 (E2)                    0.278                    
 140EUS G  KC=0.193 3$LC=0.0666 10$MC=0.01525 23                                 
 140EUS G  NC=0.00341 5$OC=0.000482 7$PC=1.618E-5 24                             
-140EU CG           %IG=1.1  3, using the calculated normalization.              
+140EU cG           %I|g=1.1 {I3}, using the calculated normalization.           
 140EU cG E,RI,M$from Fig. 13 - decay scheme (1991Fi03)                          
 140EU cG DE,DRI$assumed by evaluator                                            
 140EU  L 191.24     8                                                           
 140EU  G 191.2      149       9                                                 
-140EU CG           %IG=5.4 13, using the calculated normalization.              
+140EU cG           %I|g=5.4 {I13}, using the calculated normalization.          
 140EU  L      361.3 4                                                           
 140EU  E               0.31  12  0.11  4   6.45  17             0.42      16    
 140EUS E EAV=1738 28$CK=0.216 8$CL=0.0312 11$CM+=0.0090 4                       
 140EU  G 186.7      33.8     13                                                 
-140EU CG           %IG=0.42 16, using the calculated normalization.             
+140EU cG           %I|g=0.42 {I16}, using the calculated normalization.         
 140EU  L 379.00    10                                                           
 140EU  E                4.4  9    1.5  3   5.29  10             5.9       12    
 140EUS E EAV=1729 28$CK=0.218 8$CL=0.0315 12$CM+=0.0091 4                       
 140EU  G 379.0      154       8                                                 
-140EU CG           %IG=5.9 13, using the calculated normalization.              
+140EU cG           %I|g=5.9 {I13}, using the calculated normalization.          
 140EU  L 417.72    10                                                           
 140EU  E                3.0  6    1.1  2   5.43   9             4.1       8     
 140EUS E EAV=1711 28$CK=0.223 8$CL=0.0322 12$CM+=0.0093 4                       
 140EU  G 417.7      139       4                                                 
-140EU CG           %IG=4.3  8, using the calculated normalization.              
+140EU cG           %I|g=4.3 {I8}, using the calculated normalization.           
 140EU  L 427.92    10                                                           
 140EU  E                2.3  4   0.85  16  5.54   9             3.2       6     
 140EUS E EAV=1706 28$CK=0.224 8$CL=0.0324 12$CM+=0.0094 4                       
 140EU  G 236.7      18.9     13                                                 
-140EU CG           %IG=0.98 22, using the calculated normalization.             
+140EU cG           %I|g=0.98 {I22}, using the calculated normalization.         
 140EU  G 253.3      28.9     19                                                 
-140EU CG           %IG=1.0  3, using the calculated normalization.              
+140EU cG           %I|g=1.0 {I3}, using the calculated normalization.           
 140EU  G 427.9      211.4    13                                                 
-140EU CG           %IG=1.25 25, using the calculated normalization.             
+140EU cG           %I|g=1.25 {I25}, using the calculated normalization.         
 140EU  L 446.98    13                                                           
 140EU  E               0.58  18  0.21  7   6.13  14             0.79      24    
 140EUS E EAV=1698 28$CK=0.227 8$CL=0.0328 12$CM+=0.0095 4                       
 140EU  G 272.4      10.9                                                        
-140EU CG           %IG=0.099 16, using the calculated normalization.            
+140EU cG           %I|g=0.099 {I16}, using the calculated normalization.        
 140EU cG RI        from 1991Fi03; 10.8 in 1988Tu05                              
 140EU  G 446.9      36.3     19                                                 
-140EU CG           %IG=0.69 24, using the calculated normalization.             
+140EU cG           %I|g=0.69 {I24}, using the calculated normalization.         
 140EU  L 453.25    11                                                           
 140EU  E                1.8  6   0.65  22  5.65  15             2.4       8     
 140EUS E EAV=1695 28$CK=0.228 8$CL=0.0329 12$CM+=0.0095 4                       
 140EU  G 261.8     2 7.6     13M1                      0.1265                   
 140EUS G  KC=0.1074 16$LC=0.01507 22$MC=0.00325 5                               
 140EUS G  NC=0.000745 11$OC=0.0001183 17$PC=1.179E-5 17                         
-140EU CG           %IG=0.84 20, using the calculated normalization.             
+140EU cG           %I|g=0.84 {I20}, using the calculated normalization.         
 140EU cG M         |a(K)exp=0.095 {I30}                                         
 140EU  G 278.4      510.1    13                                                 
-140EU CG           %IG=1.11 23, using the calculated normalization.             
+140EU cG           %I|g=1.11 {I23}, using the calculated normalization.         
 140EU  G 453.4      219       6                                                 
-140EU CG           %IG=2.1  8, using the calculated normalization.              
+140EU cG           %I|g=2.1 {I8}, using the calculated normalization.           
 140EU  L      488.1 4                                                           
 140EU  E                0.9  3   0.36  11  5.90  14             1.3       4     
 140EUS E EAV=1678 28$CK=0.232 9$CL=0.0336 12$CM+=0.0097 4                       
 140EU  G 313.5      312.0    25                                                 
-140EU CG           %IG=1.3  4, using the calculated normalization.              
+140EU cG           %I|g=1.3 {I4}, using the calculated normalization.           
 140EU  L      535.7 4                                                           
 140EU  E               0.15  11  0.06  4    6.7   4             0.21      15    
 140EUS E EAV=1656 28$CK=0.239 9$CL=0.0345 13$CM+=0.0100 4                       
 140EU  G 344.5      41.9     13                                                 
-140EU CG           %IG=0.21 15, using the calculated normalization.             
+140EU cG           %I|g=0.21 {I15}, using the calculated normalization.         
 140EU  L 546.54    15                                                           
 140EU  E                1.9  4   0.77  15  5.56   9             2.7       5     
 140EUS E EAV=1651 28$CK=0.240 9$CL=0.0347 13$CM+=0.0100 4                       
 140EU  G 372.0      23.8     13                                                 
-140EU CG           %IG=0.42 16, using the calculated normalization.             
+140EU cG           %I|g=0.42 {I16}, using the calculated normalization.         
 140EU  G 546.5      220.3    19                                                 
-140EU CG           %IG=2.2  5, using the calculated normalization.              
+140EU cG           %I|g=2.2 {I5}, using the calculated normalization.           
 140EU  L 610.99    22                                                           
 140EU  E               0.54  13  0.23  5   6.07  11             0.77      18    
 140EUS E EAV=1621 28$CK=0.250 9$CL=0.0361 13$CM+=0.0104 4                       
 140EU  G 436.4      27.0     13                                                 
-140EU CG           %IG=0.77 19, using the calculated normalization.             
+140EU cG           %I|g=0.77 {I19}, using the calculated normalization.         
 140EU  L 687.04    22                                                           
 140EU  E               0.73  15  0.32  7   5.91  10             1.05      21    
 140EUS E EAV=1586 28$CK=0.261 10$CL=0.0377 14$CM+=0.0109 4                      
 140EU  G 495.8      29.5     13                                                 
-140EU CG           %IG=1.04 22, using the calculated normalization.             
+140EU cG           %I|g=1.04 {I22}, using the calculated normalization.         
 140EU  L 722.28     9                                                           
 140EU  E                2.3  5    1.0  2   5.39  10             3.3       7     
 140EUS E EAV=1569 28$CK=0.266 10$CL=0.0385 14$CM+=0.0111 4                      
 140EU  G 269.0      21.9      6                                                 
-140EU CG           %IG=0.21  8, using the calculated normalization.             
+140EU cG           %I|g=0.21 {I8}, using the calculated normalization.          
 140EU  G 304.5      21.3      6                                                 
-140EU CG           %IG=0.14  7, using the calculated normalization.             
+140EU cG           %I|g=0.14 {I7}, using the calculated normalization.          
 140EU  G 722.3      127       4                                                 
-140EU CG           %IG=3.0  7, using the calculated normalization.              
+140EU cG           %I|g=3.0 {I7}, using the calculated normalization.           
 140EU  L 749.94     81+                                                         
 140EU  E                14   2    6.7  10  4.58   7             21        3     
 140EUS E EAV=1557 28$CK=0.271 10$CL=0.0391 14$CM+=0.0113 4                      
 140EU  G 296.6     2 12.7    13M1                      0.0907                   
 140EUS G  KC=0.0769 11$LC=0.01076 16$MC=0.00232 4                               
 140EUS G  NC=0.000532 8$OC=8.45E-5 12$PC=8.43E-6 12                             
-140EU CG           %IG=1.4  3, using the calculated normalization.              
+140EU cG           %I|g=1.4 {I3}, using the calculated normalization.           
 140EU cG M         |a(K)exp=0.071 {I18}                                         
 140EU  G 558.7      333       3                                                 
-140EU CG           %IG=3.6  7, using the calculated normalization.              
+140EU cG           %I|g=3.6 {I7}, using the calculated normalization.           
 140EU  G 575.4     1 39       4M1                      0.01638                  
 140EUS G  KC=0.01395 20$LC=0.00191 3$MC=0.000411 6                              
 140EUS G  NC=9.41E-5 14$OC=1.497E-5 21$PC=1.511E-6 22                           
-140EU CG           %IG=4.3  8, using the calculated normalization.              
+140EU cG           %I|g=4.3 {I8}, using the calculated normalization.           
 140EU cG M         |a(K)exp=0.016 {I5}                                          
 140EU  G 749.9      1100     6                                                  
-140EU CG           %IG=11.0 19, using the calculated normalization.             
+140EU cG           %I|g=11.0 {I19}, using the calculated normalization.         
 140EU cG RI        41 {I12} in 1988Tu05 (I|g=38 if I|g(174.8|g)=100)            
 140EU  L 882.69    22                                                           
 140EU  E               0.69  14  0.36  7   5.82  10             1.05      21    
 140EUS E EAV=1495 28$CK=0.292 11$CL=0.0423 16$CM+=0.0122 5                      
 140EU  G 708.1      29.5     13                                                 
-140EU CG           %IG=1.04 22, using the calculated normalization.             
+140EU cG           %I|g=1.04 {I22}, using the calculated normalization.         
 140EU  L     1077.8 4                                                           
 140EU  E               0.21  9   0.14  6   6.20  19             0.35      15    
 140EUS E EAV=1405 28$CK=0.328 12$CL=0.0475 18$CM+=0.0137 5                      
 140EU  G 903.2      33.2     13                                                 
-140EU CG           %IG=0.35 16, using the calculated normalization.             
+140EU cG           %I|g=0.35 {I16}, using the calculated normalization.         
 140EU  L 1092.6    10                                                           
 140EU  E                0.6  3   0.39  20  5.74  22             1.0       5     
 140EUS E EAV=1398 28$CK=0.331 12$CL=0.0479 18$CM+=0.0138 5                      
 140EU  G 918        19        4                                                 
-140EU CG           %IG=1.0  5, using the calculated normalization.              
+140EU cG           %I|g=1.0 {I5}, using the calculated normalization.           
 140EU  L     1131.1 3                                                           
 140EU  E               0.34  10  0.22  7   5.97  14             0.56      17    
 140EUS E EAV=1380 28$CK=0.338 12$CL=0.0490 18$CM+=0.0142 6                      
 140EU  G 1131.1     35.1     13                                                 
-140EU CG           %IG=0.56 17, using the calculated normalization.             
+140EU cG           %I|g=0.56 {I17}, using the calculated normalization.         
 140EU  L 1215.99   22                                                           
 140EU  E                0.8  4    0.6  3   5.54  22             1.4       7     
 140EUS E EAV=1341 28$CK=0.356 13$CL=0.0515 19$CM+=0.0149 6                      
 140EU  G 1041.4     213       6                                                 
-140EU CG           %IG=1.4  7, using the calculated normalization.              
+140EU cG           %I|g=1.4 {I7}, using the calculated normalization.           
 
 140EU    92MO(51V,2PNG)                2003HE25                  18NDS    201812
 140EU  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
@@ -19898,7 +19908,7 @@
 140EU cL J$Based on measured mult and assignment of levels to rotational bands  
 140EU2cL built on 125 ms (first) and and 299 ns (second) isomers. The negative  
 140EU2cL parity bands are built on 5- (first isomer). TRS deformation           
-140EU2cL parameters: |b|?0.2, |g|?|+25 \|'                                      
+140EU2cL parameters: |b|?0.2, |g|?|+25|'                                        
 140EU cL J(X)$Assignment of positive parity bands based on syst of N=73,75,77   
 140EU2cL isotones of Cs, La, Pr, Pm, and Eu (1996Li13), suggesting 9+ for       
 140EU2cL second isomer. Spins are two units higher than reported by 2002Cu05    
@@ -20223,7 +20233,7 @@
 140EU2 G KC=0.193 3                                                             
 140EU cG RI$92 {I4} (1991Fi03)                                                  
 140EU  L 0+X          5-                 125 MS  2                           M1 
-140EU2 L %IT=100 $%EC+%B+ LT 1 (1991FI03)                                       
+140EU2 L %IT=100 $%EC+%B+ LT 1 (1991Fi03)                                       
 140EU DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 140EU cL E$x=210 {I25} (|?50 keV above the 185.3 level)                         
 140EU cL J$Deduced by 1991Fi03 from transition strength (RUL) arguments;        
@@ -20288,7 +20298,7 @@
 140EU2c  J|p values and 71|g placement. See footnote on 459.5+x level in        
 140EU2c  Adopted                                                                
 140EU cG RI$Prompt intensities, normalized to 100 for 640.4|g                   
-140EU cG TI$LABEL=I|g(delayed)                                                  
+140EU CG TI$LABEL=I|g(delayed)                                                  
 140EU cG TI$Delayed intensity, normalized to 100 for 170.3|g                    
 140EU cG E(X)$From figure 5 of 2002Cu05                                         
 140EU cG E(Y)$|g in delayed coin with the 299-ns isomer, but remains unplaced   
@@ -20308,7 +20318,7 @@
 140EU2cL deduced mult; above second isomer by assignment of levels to positive  
 140EU2cL parity rotational bands built on second isomer; the negative parity    
 140EU2cL band built on first isomer; TRS deformation parameters: |b{-2}=0.185,  
-140EU2cL |b{-4}=-0.024, |g=-25.5 \|'                                            
+140EU2cL |b{-4}=-0.024, |g=-25.5|'                                              
 140EU cL J$Positive spins above (8+) are two units lower than those reported    
 140EU2cL by 2003He25 ({+92}Mo({+51}V,2pn|g))                                    
 140EU cL T(D)$From Adopted Levels, Gammas                                       
@@ -20420,12 +20430,12 @@
 140GD cG E(g),RI(g)$From 2006Ol09 ({+92}Mo({+54}Fe,|a2p|g) dataset)             
 140GD cG E(h),RI(i)$From {+140}Tb |e decay dataset                              
 140GD DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-140GD CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-140GD2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+140GD cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+140GD2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 140GD cL E$From least-squares fit to |g energies.                               
 140GD cL J$Unless noted otherwise from (HI,xn|g) (1989Pa01) (see (HI,xn|g) for  
 140GD2cL details)                                                               
-140GD CL J(G)$Assigned by 2006Ol09 (92MO(54FE,A2PG) dataset)                    
+140GD cL J(G)$Assigned by 2006Ol09 ({+92}Mo({+54}Fe,|a2p|g) dataset)            
 140GD2cL from |g-ray multipolarities based on DCO                               
 140GD2cL measurements, with no listed DCO values or explicit multipolarities;   
 140GD2cL 8- for the isomer established from explicit determination of the       
@@ -20434,7 +20444,7 @@
 140GD CL BAND(B)$K=2+ G-VIBRATIONAL BAND (TENTATIVE)                            
 140GD CL BAND(D)$NEGATIVE PARITY BAND (TENTATIVE)                               
 140GD CL BAND(F)$POSITIVE PARITY BAND (TENTATIVE)                               
-140GD CL BAND(G)$K=8- strongly coupled BAND (2006OL09)                          
+140GD CL BAND(G)$K=8- strongly coupled BAND (2006Ol09)                          
 140GD  XB140TB EC DECAY                                                         
 140GD  XC141DY ECP DECAY:0.9 S                                                  
 140GD  XD92MO(54FE,A2PG)                                                        
@@ -20497,12 +20507,12 @@
 140GDS G  NC=4.38E-5 7$OC=6.60E-6 10$PC=3.74E-7 6                               
 140GD  L 2211.0     68-                1.5 NS     4                         G   
 140GDX L XREF=D                                                                 
-140GD CL J$M2 G to 6+ and E1 G to 8+                                            
+140GD cL J$M2 |g to 6+ and E1 |g to 8+                                          
 140GD cL T$based on observed intensity loss and energy shifts of transitions    
 140GD2cL below the isomer                                                       
-140GD2CL (2006Ol09, 92MO(54FE,A2PG) dataset)                                    
+140GD2cL (2006Ol09, {+92}Mo({+54}Fe,|a2p|g) dataset)                            
 140GD cL $Configuration: |n7/2+[404]~#|n9/2-[514], K{+|p}=8-                    
-140GD2CL (2006Ol09, 92MO(54FE,A2PG) dataset)                                    
+140GD2cL (2006Ol09, {+92}Mo({+54}Fe,|a2p|g) dataset)                            
 140GD  G 71.3      2  96     15E1                      0.721  12            g   
 140GDS G  KC=0.599 10$LC=0.0957 16$MC=0.0208 4                                  
 140GDS G  NC=0.00467 8$OC=0.000671 11$PC=3.19E-5 5                              
@@ -20728,7 +20738,7 @@
 140GD2cG typical values for stretched transitions.                              
 140GD cG E,RI      From 1989Pa01 at E({+50}Cr)=210 MeV                          
 140GD cL J$1989Pa01 J|p values are based on measured DCO,                       
-140GD2cL deformation (g.s. quoted values: |b=0.236, |g=-20\|',                  
+140GD2cL deformation (g.s. quoted values: |b=0.236, |g=-20|',                   
 140GD2cL Lund convention), and in-band I|g's. For the g.s. band the             
 140GD2cL assignments are definite (unambiguous 0+ of g.s., E2 329|g and         
 140GD2cL measured stretched Q's for other in-band |g's). The |p assignments are 
@@ -20886,17 +20896,17 @@
 
 140GD    92MO(54FE,A2PG)               2006OL09                  18NDS    201812
 140GD  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
-140GD C  2006OL09: 92MO(54FE,A2PG), E=240 MEV,                                  
+140GD c  2006Ol09: {+92}Mo({+54}Fe,|a2p|g), E=240 MeV,                          
 140GD2c  with tandem XTU accelerator of Legnaro National Laboratory,            
 140GD2c  GASP |g-ray HPGe detection array,                                      
 140GD2c  ISIS charged-particle detector array,                                  
 140GD2c  and Camel recoil mass spectrometer.                                    
-140GD2C  Efficiency calibration with standard 152EU and 133BA radioactive       
+140GD2c  Efficiency calibration with standard {+152}Eu and {+133}Ba radioactive 
 140GD2c  sources. DCO ratio analysis.                                           
-140GD2C  Observed nine bands, of which here reported is one band with relatively
-140GD2C  strong M1 transitions and negligible signature splitting with isomeric 
+140GD2c  Observed nine bands, of which here reported is one band with relatively
+140GD2c  strong M1 transitions and negligible signature splitting with isomeric 
 140GD2c  band-head indicating a strongly coupled high-K configuration           
-140GD CG RI$Relative to 100 for 4+ to 2+, 507.6G                                
+140GD cG RI$Relative to 100 for 4+ to 2+, 507.6|g                               
 140GD cL E$From least-squares fit to |g energies.                               
 140GD cL J$Assigned by 2006Ol09 from |g-ray multipolarities based on DCO        
 140GD2cL measurements, with no listed DCO values or explicit multipolarities;   
@@ -20915,7 +20925,7 @@
 140GD  L 2140.1    188+                                                     A   
 140GD  G 675.9                                                                  
 140GD  L 2211.4    188-                1.5 NS     4                         G   
-140GD CL J$M2 G to 6+ and E1 G to 8+                                            
+140GD cL J$M2 |g to 6+ and E1 |g to 8+                                          
 140GD cL T$based on observed intensity loss and energy shifts of transitions    
 140GD2cL below the isomer                                                       
 140GD cL $Configuration: |n7/2+[404]~#|n9/2-[514], K{+|p}=8-                    
@@ -20952,8 +20962,8 @@
 140TB    ADOPTED LEVELS, GAMMAS                                  18NDS    201812
 140TB  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
 140TB  Q -7650     SY10420   SY140     SY3340    SY    2017WA10                 
-140TB CQ $Uncertainties based on SYST are: DQ-=900, DSN=850, DSP=820, DQA=820   
-140TBaCQ (2017Wa10)                                                             
+140TB cQ $Uncertainties based on syst are: |DQ(|b{+-})=900, |DS(n)=850,         
+140TBacQ |DS(p)=820, |DQ(|a)=820 (2017Wa10)                                     
 140TB cQ $Q(|ep)=7630 {I800} (2017Wa10)                                         
 140TB c  Observed {+140}Tb delayed proton emission with |ep/|e=0.0026 {I13}     
 140TB2c  (1991Fi03), E(p)=2200-6600 (E(p)(av)=4.2 MeV) (1986Wi15), in           
@@ -20974,16 +20984,16 @@
 140TB2cL of +1 in spin, and consequently the signature inversion,               
 140TB2cL for the band of 2000Ri13, which were adopted here                      
 140TB CL BAND(A)$ |ph{-11/2}|nh{-11/2}, |a=1. Inverted signature as in          
-140TB2CL 92MO(54FE,APNG) (2000RI13), based on shift of +1 in spin               
+140TB2cL {+92}Mo({+54}Fe,|apn|g) (2000Ri13), based on shift of +1 in spin       
 140TB CL BAND(a)$ |ph{-11/2}|nh{-11/2}, |a=0. Inverted signature as in          
-140TB2CL 92MO(54FE,APNG) (2000RI13), based on shift of +1 in spin               
+140TB2cL {+92}Mo({+54}Fe,|apn|g) (2000Ri13), based on shift of +1 in spin       
 140TB cG E,RI,M$From 2000Ri13 ({+92}Mo({+54}Fe,|apn|g) dataset)                 
 140TB  XA92MO(54FE,APNG)                                                        
 140TB PN                                                                     6  
 140TB  L 0.0         (7+)              2.29 S    15                         C   
 140TB2 L %EC+%B+=100 $ %ECP=0.26 13 (1991Fi03)                                  
 140TB cL J$J|>5 from (|e+|b{++})-delayed proton to (15/2-) in {+139}Eu          
-140TB2cL (2003Xu04); |DJ|p=0,1;no from log| {Ift}=5.3 {I3} to 1464, 6+, and     
+140TB2cL (2003Xu04); |DJ|p=0,1; no from log| {Ift}=5.3 {I3} to 1464, 6+, and    
 140TB2cL 2140, 8+ in {+140}Gd; this assignment                                  
 140TB2cL is in agreement with predictions (1997Mo25), and is composed of |n9/2- 
 140TB2cL and |p5/2- quasi-particle with |e{-2}=0.208                            
@@ -21056,9 +21066,9 @@
 140TB2cL transitions, |DJ=2 for one in-band transition, and syst of less heavy  
 140TB2cL isotones                                                               
 140TB CL BAND(A)$ |ph{-11/2}|nh{-11/2}, |a=0 (signature inversion between here  
-140TB2CL and Adopted)                                                           
+140TB2cL and Adopted)                                                           
 140TB CL BAND(a)$ |ph{-11/2}|nh{-11/2}, |a=1 (signature inversion between here  
-140TB2CL and Adopted)                                                           
+140TB2cL and Adopted)                                                           
 140TB PN                                                                     5  
 140TB  L         X   (7+)                                                   a   
 140TB  L    118.7+X 3(8+)                                                   A   
@@ -21204,7 +21214,7 @@
 140DY c PIP$ from 2008Ka16                                                      
 140DY  L 202.20    20(2+)                                                       
 140DY   P968       10  0.9   2                                                  
-140DY c PE,IP$A 0.97 MeV fine structure proton decay from {+141}Ho g.s. to 2+   
+140DY c PE,IP$ A 0.97 MeV fine structure proton decay from {+141}Ho g.s. to 2+  
 140DY2c P level of g.s. band of {+140}Dy was measured by 2002RyZX and 2003BaZZ  
 140DY3c P and later reported by the same group in 2005Bi24 (Table 1).           
 140DY4c P Their measured fine structure branching ratio,                        
@@ -21217,7 +21227,7 @@
 
 140DY    140DY IT DECAY (7.0 US)       2002KR04,2002CU01         18NDS    201812
 140DY  H TYP=FUL$AUT=N. NICA$CIT=NDS 154, 1 (2018)$CUT=20-Nov-2018$             
-140DY C  2002Kr04,2003Kr22: 92MO(54FE,A2NG)                                     
+140DY c  2002Kr04,2003Kr22: {+92}Mo({+54}Fe,|a2n|g)                             
 140DY2c  E=315 MeV. Measured E|g, I|g, |g|g, |g(t) following A=140              
 140DY2c  selection using ORNL's Recoil Mass Spectrometer; |g information        
 140DY2c  obtained using 4 Clover Ge detectors (4 detectors in each Clover)      
