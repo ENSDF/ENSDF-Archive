@@ -1,32 +1,32 @@
 180      COMMENTS                                                15NDS    201506
 180    H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 126, 151 (2015)$CUT=1-Feb-2015$     
 180   C  TITL$NUCLEAR DATA SHEETS FOR A=180                                     
-180   C  AUTH$E.A. MCCUTCHAN                                                    
-180   C  INST$National Nuclear Data Center                                      
-180  #C  Brookhaven National Laboratory                                         
-180  #C  Upton, New York 11973-5000, USA                                        
+180   c  AUTH$E.A. MCCUTCHAN                                                    
+180   c  INST$National Nuclear Data Center                                      
+180  #c       Brookhaven National Laboratory                                    
+180  #c       Upton, New York 11973-5000, USA                                   
 180   c  ABST$Spectroscopic data for all nuclei with mass number A=180 have     
 180  2c  been evaluated, and the corresponding level schemes from radioactive   
 180  3c  decay and reaction studies are presented.                              
-180   C  CUT$All data received by February 2015 have been evaluated.            
-180  2C  The main source used for bibliographic information is the NSR          
-180  3C  database (2014Pr09).                                                   
+180   c  CUT$All data received by February 2015 have been evaluated.  The main  
+180  2c  source used for bibliographic information is the nsr database          
+180  3c  (2014Pr09).                                                            
 180   c  ACKN$The author thanks J.K. Tuli for useful discussions concerning     
 180  2c  this evaluation. The author is also grateful to F. Kondev for a        
 180  3c  detailed review of this manuscript and to B. Singh and collaborators   
 180  4c  for the A=180 XUNDL compilations.                                      
-180   C  FUND$Research sponsored by Office of Nuclear Physics, Office of        
-180  2C  Science, ^US Department of Energy, under contract ^DE-^AC02-98^CH10946.
+180   c  FUND$Research sponsored by Office of Nuclear Physics, Office of        
+180  xc  Science, US Department of Energy, under contract DE-AC02-98CH10946.    
 180   C  CIT$NDS 126, 151 (2015)                                                
-180   c  COMM$ The statistical analysis of |g-ray data and deduced level        
-180  2c  schemes is carried out through computer codes available at             
-180  3c  Brookhaven Lab's website: www.nndc.bnl.gov. The direct feeding(s) to   
-180  4c  excited states in |b{+-} and |e decays have generally been computed    
-180  5c  by the evaluator from I(|g+ce) intensity balances at each level; the   
-180  6c  associated log| {Ift} values are calculated using LOGFT code.          
-180  7c  Theoretical conversion coefficients are from BrIcc code: v2.3a         
-180  8c  (30-Jun-2013) (2008Ki07) with "Frozen Orbitals" approximation, and     
-180  9c  with implicit uncertainty of 1.4%.                                     
+180   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
+180  2c  is carried out through computer codes available at Brookhaven Lab's    
+180  3c  website: www.nndc.bnl.gov. The direct feeding(s) to excited states in  
+180  4c  |b{+-} and |e decays have generally been computed by the evaluator     
+180  5c  from I(|g+ce) intensity balances at each level; the associated log|    
+180  6c  {Ift} values are calculated using log| {Ift} code.  Theoretical        
+180  7c  conversion coefficients are from BrIcc code: v2.3a (30-Jun-2013)       
+180  8c  (2008Ki07) with "Frozen Orbitals" approximation, and with implicit     
+180  9c  uncertainty of 1.4%.                                                   
 
 180      REFERENCES                                              15NDS    201506
 180    R 1950WI67 JOUR PHRVA 80 495                                             
@@ -537,8 +537,8 @@
 180ER c  INST$Department of Physics and Astronomy,                              
 180ER#c       McMaster University, Hamilton, Ontario,                           
 180ER#c       Canada, L8S 4M1                                                   
-180ER c  ABST$Information about the identification and production               
-180ER2c  of {+180}Er nuclide from 2018Sh11 is presented.                        
+180ER c  ABST$Information about the identification and production of {+180}Er   
+180ER2c  nuclide from 2018Sh11 is presented.                                    
 180ER c  CUT$Literature available up to Jan 31, 2021 has been consulted.        
 180ER C  CIT$ENSDF                                                              
 180ER c  FUND$                                                                  
@@ -555,7 +555,7 @@
 180ER4c  accelerator complex. Target={+9}Be with a thickness of 2.92 mm.        
 180ER6c  Nuclidic identification (PID) was made by determining the atomic number
 180ER7c  Z and mass-to-charge (A/Q) ratio of the ions using magnetic rigidity,  
-180ER7c  time-of-flight, and energy loss (TOF-B|r-|DE method) using the BigRIPS 
+180ER7c  time-of-flight, and energy loss (tof-B|r-|DE method) using the BigRIPS 
 180ER8c  fragment separator. The time-of-flight was measured using thin plastic 
 180ER9c  scintillators placed at foci of the BigRIPS. The B|r values were       
 180ERAc  deduced from trajectory reconstruction of measured position and angle  
@@ -741,7 +741,7 @@
 180LU c  1995Me03: {+180}Yb activity from {+197}Au or {+136}Xe at 11            
 180LU2c  MeV/nucleon on targets of natural W or Re. Channel selection using     
 180LU3c  online mass separator, fast tape transport system, and the             
-180LU4c  FEBIAD-B2-C ion source to suppress contamination from {+180}Lu.        
+180LU4c  FEBIAD-|b{-2}-C ion source to suppress contamination from {+180}Lu.    
 180LU5c  Measured E|g, I|g, |g|g, |b|g, and I(ce) using setups of two Ge        
 180LU6c  detectors and a 4|p|b counter or a low-energy Ge detector and a        
 180LU7c  mini-orange electron spectrometer.                                     
@@ -877,7 +877,7 @@
 180HF    ADOPTED LEVELS, GAMMAS                                  15NDS    201506
 180HF  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 126, 151 (2015)$CUT=1-Feb-2015$     
 180HF  Q -846      3  7387.7615 8010   5  1283.0  18   2012WA38                 
-180HF CQ $S(2N)=13486.75 17;  S(2P)=14666 10 (2012WA38)                         
+180HF cQ $S(2n)=13486.75 {I17}; S(2p)=14666 {I10} (2012Wa38)                    
 180HF c  Other reactions:                                                       
 180HF c  {+174}Yb({+18}O,{+12}C): 2001Sa29                                      
 180HF c  {+180}Hf(|g,|g'); Mossbauer: 1966Ge08, 1968Sn02, 1970Ch27, 1972BoYJ,   
@@ -918,9 +918,9 @@
 180HF CL BAND(L)$KPI=0+ ROTATIONAL BAND                                         
 180HF CL BAND(M)$KPI=0+ ROTATIONAL BAND                                         
 180HF CL BAND(N)$KPI=2+ G VIBRATIONAL BAND                                      
-180HF cL BAND(X)$Low-K |g vibrational band. Suggested as even spin and          
+180HF CL BAND(X)$Low-K |g vibrational band. Suggested as even spin and          
 180HF2cL positive parity by 2008Ta28.                                           
-180HF cL BAND(Y)$Low-K |g vibrational band. Suggested as odd spin by 2008Ta28.  
+180HF CL BAND(Y)$Low-K |g vibrational band. Suggested as odd spin by 2008Ta28.  
 180HF D  CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
 180HF  XA180LU B- DECAY                                                         
 180HF  XB180TA EC DECAY                                                         
@@ -5191,7 +5191,7 @@
 180HF cG $|a(K)exp=0.0189 {I17} (1961Ed01). ce(L1)/ce(L3) exp: 3.0,             
 180HF2cG ce(L2)/ce(L3) exp: 1.9 s (1968Gv01,1975Gr18).                          
 180HF  L 1141.729  21 8-                5.53 H    2                         B   
-180HF2 L %B-=0.3 1$%IT=99.7 1 (1992KE04)                                        
+180HF2 L %B-=0.3 1$%IT=99.7 1 (1992Ke04)                                        
 180HF cL T$weighted average of 5.5 h {I1} (1951Bu50), 5.5 h {I1} (1963Ra14),    
 180HF2cL 5.519 h {I4} (1980Ho17), 5.40 h {I5} (2003Al36), and 5.540 h {I3}      
 180HF3cL (2006Vo12). A 0.4% uncertainty was added in quadrature to latter       
@@ -5272,12 +5272,12 @@
 180HF2cL when no uncertainty given.                                             
 180HF cL J$As proposed by 2007Ng03 based on DCO ratios for selected             
 180HF2cL transitions, decay properties and band assignments.                    
-180HF cL BAND(A)$K|p=0+, gs                                                     
-180HF cL BAND(C)$K|p=2+, |g-vibrational band, |a=0                              
-180HF cL BAND(c)$K|p=2+, |g-vibrational band, |a=1                              
+180HF CL BAND(A)$K|p=0+, gs                                                     
+180HF CL BAND(C)$K|p=2+, |g-vibrational band, |a=0                              
+180HF CL BAND(c)$K|p=2+, |g-vibrational band, |a=1                              
 180HF CL BAND(E)$K|p=0+ band.                                                   
 180HF CL BAND(K)$Low-K |g-vibrational band, likely even spin and positive       
-180HF2CL $parity.                                                               
+180HF2cL ; parity.                                                              
 180HF CL BAND(L)$Low-K |g-vibrational band, likely odd spin                     
 180HF CL BAND(I)$K|p=6+ two-quasi particle band,  |p7/2[404]~#|p5/2[402], |a=0. 
 180HF CL BAND(i)$K|p=6+ two-quasi particle band, |p7/2[404]~#|p5/2[402], |a=1.  
@@ -5549,7 +5549,7 @@
 180TA    ADOPTED LEVELS, GAMMAS                                  15NDS    201506
 180TA  H TYP=FUL$AUT=E.A. MCCUTCHAN$CIT=NDS 126, 151 (2015)$CUT=1-Feb-2015$     
 180TA  Q 702       3  6648   3  5760   3  2023    3    2012WA38                 
-180TA CQ $S(2N)=14478 SY {I52};  S(2P)=13174 3 (2012WA38)                       
+180TA cQ $S(2n)=14478 syst {i52}; S(2p)=13174 {I3} (2012Wa38)                   
 180TA c  Other reactions:                                                       
 180TA c  {+9}Be({+208}Pb,X|g): 2002Pf01, 2012My01                               
 180TA c  {+154}Sm({+40}Ar,{+14}N): 1983Va10                                     
@@ -5590,7 +5590,7 @@
 180TA CL BAND(C)$K=(5) band.                                                    
 180TA CL BAND(H)$K|p=7+ band. Configuration=|p5/2[402]|n9/2[624]                
 180TA CL BAND(D)$K|p=8+ band. Configuration=|p9/2[514]|n7/2[503]                
-180TA cL BAND(E)$Side band of Band G.                                           
+180TA CL BAND(E)$Side band of Band G.                                           
 180TA2cL Configuration=|p7/2[404]|n9/2[624]~#|n{+2}i{-13/2}                     
 180TA CL BAND(F)$K|p=8+ band. Configuration=|p7/2[404]|n9/2[624]                
 180TA CL BAND(I)$K|p=7- band. Configuration=|p7/2[404]|n7/2[514]                
@@ -5598,18 +5598,18 @@
 180TA CL BAND(K)$K|p=0- band. Configuration=|p9/2[514]|n9/2[624]                
 180TA CL BAND(L)$K|p=1- band. Configuration=|p7/2[404]|n5/2[512]                
 180TA CL BAND(M)$K|p=(14) band, 4-quasiparticle band.                           
-180TA2CL Configuration=|p9/2[514]|p7/2[404]|p5/2[402]|n7/2[514] or              
-180TA3CL |p9/2[514]|p7/2[404]|p5/2[402]|n7/2[503]                               
+180TA2cL Configuration=|p9/2[514]|p7/2[404]|p5/2[402]|n7/2[514] or              
+180TA3cL |p9/2[514]|p7/2[404]|p5/2[402]|n7/2[503]                               
 180TA CL BAND(O)$K|p=13- band.                                                  
-180TA2CL Configuration=|p7/2[404]|n9/2[624]|n7/2[514]|n3/2[512]                 
+180TA2cL Configuration=|p7/2[404]|n9/2[624]|n7/2[514]|n3/2[512]                 
 180TA CL BAND(P)$K|p=11- band, [9-]~#|g-vibration                               
 180TA CL BAND(Q)$K|p=9- band. Configuration=|p9/2[514]|n9/2[624]                
 180TA CL BAND(U)$K|p=15- band. Configuration= |n9/2[624]                        
-180TA2CL |p9/2[514]|p7/2[404]|p5/2[402]                                         
+180TA2cL |p9/2[514]|p7/2[404]|p5/2[402]                                         
 180TA CL BAND(V)$K|p=(18+) band. Configuration=|n9/2[624]|n7/2[514]|n11/2[615]  
-180TA2CL |p9/2[514]                                                             
+180TA2cL |p9/2[514]                                                             
 180TA CL BAND(W)$K|p=(19-) band. Configuration=|n9/2[624]|n7/2[514]|n1/2[510]   
-180TA2CL |p5/2[402]|p7/2[404]|p9/2[514]                                         
+180TA2cL |p5/2[402]|p7/2[404]|p9/2[514]                                         
 180TA CL BAND(b)$K|p=1+ band. Configuration=|p9/2[514]|n7/2[514]                
 180TA CL BAND(e)$K|p=(2+) band. Configuration=|n9/2[624]|p5/2[402].             
 180TA CL BAND(f)$K|p=3- band. Configuration=|p7/2[404]|n1/2[510]                
@@ -8020,17 +8020,17 @@
 180TA CL BAND(S)$K|p=14(+) band, 4-quasiparticle band.                          
 180TA CL BAND(N)$K=13 band, |p7/2+[404]|n9/2+[624]|n7/2-[514]|n3/2-[512]        
 180TA CL BAND(M)$K|p=13- band, |n9/2+[624]|n5/2-[512]|n3/2-[512] |p9/2-[514]    
-180TA2CL (1999Sa59) or |n9/2+[624]|n7/2-[514]|n1/2-[510] |p9/2-[514]            
-180TA3CL (1998Dr07).                                                            
+180TA2cL (1999Sa59) or |n9/2+[624]|n7/2-[514]|n1/2-[510] |p9/2-[514]            
+180TA3cL (1998Dr07).                                                            
 180TA CL BAND(L)$K|p=11- band, |n9/2+[624]|p9/2-[514]~#(|g-vibration)           
 180TA CL BAND(V)$OCTUPOLE BAND                                                  
 180TA CL BAND(W)$|b BAND                                                        
 180TA CL BAND(T)$K=(16) band, |n9/2+[624] |p5/2+[402]|p7/2+[404]|p9/2-[514] ~#  
-180TA2CL (octupole vibration)                                                   
+180TA2cL (octupole vibration)                                                   
 180TA CL BAND(O)$K|p=15- band, |n9/2+[624] |p9/2-[514]|p7/2+[404]|p5/2-[402]    
 180TA CL BAND(P)$K|p=18(+) band, |n9/2+[624]|n7/2-[514]|n11/2+[615] |p9/2-[514] 
 180TA CL BAND(U)$K|p=19- band, |n9/2+[624]|n7/2-[514]|n1/2-[510]                
-180TA2CL |p5/2+[402]|p7/2+[404]|p9/2-[514]                                      
+180TA2cL |p5/2+[402]|p7/2+[404]|p9/2-[514]                                      
 180TA cG E$From 1999Sa59, except where noted. 2002We01 have noted that the      
 180TA2cG energies between 250 keV and 500 keV have a systematic discrepancy of  
 180TA3cG about 0.4 keV compared with those from 1998Dr07 or 2002We01            
@@ -8038,7 +8038,7 @@
 180TA cG RI$From 1999Sa59 at E({+11}B)=57 MeV.                                  
 180TA cG M$From |g(|q) and R(DCO) in 1998Dr07 and 1999Sa59, respectively,       
 180TA2cG except where noted.                                                    
-180TA cG TI$LABEL=I|g                                                           
+180TA CG TI$LABEL=I|g                                                           
 180TA cG E(d)$Observed only by 1998Dr07.                                        
 180TA cG TI$From 1998Dr07. Authors state that values are indicative only, as    
 180TA2cG they are from a number of different measurements.                      
@@ -8820,7 +8820,7 @@
 180W  CL BAND(M)$KPI=2+ GAMMA VIBRATIONAL BAND.                                 
 180W  CL BAND(E)$KPI=(5-) ROTATIONAL BAND.                                      
 180W  CL BAND(B)$KPI=(8+) BAND. Interpreted as a Fermi-aligned i{-13/2}{+2},    
-180W 2CL t-band                                                                 
+180W 2cL t-band                                                                 
 180W  CL BAND(C)$KPI=8- ROTATIONAL BAND                                         
 180W  CL BAND(S)$KPI=16- BAND                                                   
 180W  CL BAND(G)$J=(17) BAND                                                    
@@ -10169,10 +10169,10 @@
 180W  cL J$As given in 1993YeZX.                                                
 180W  cL T$From centroid-shift analysis in 1993YeZX.                            
 180W  CL BAND(A,P)$GS BAND                                                      
-180W  cL BAND(B)$K|p=8+ band. Interpreted as a Fermi-aligned i{-13/2}{+2} band  
+180W  CL BAND(B)$K|p=8+ band. Interpreted as a Fermi-aligned i{-13/2}{+2} band  
 180W 2cL with configuration (|n7/2[633])(|n9/2[624])                            
 180W  CL BAND(C)$KPI=8- BAND. (|n9/2[624)(|n7/2[514]) configuration.            
-180W  cL BAND(D)$K|p=2- band.                                                   
+180W  CL BAND(D)$K|p=2- band.                                                   
 180W  cL E(K)$K|p=14- bandhead. Four qp-isomer with configuration               
 180W 2cL (|n9/2[624])(|n7/2[514])(|p7/2[404])(|p5/2[402]).                      
 180W  cG M$From |g(|q) in 1993YeZX, except where noted. A{-2}/A{-0} values are  
@@ -10183,14 +10183,14 @@
 180W 3cG the crossover transitions are Q in character based on their angular    
 180W 4cG distribution analysis. However, no details are given apart from the    
 180W 5cG A{-2} coefficients for a few sample transitions.                       
-180W  cG TI$LABEL=I|g                                                           
+180W  CG TI$LABEL=I|g                                                           
 180W  cG TI$Delayed I|g from 1993YeZX. Measured between beam bursts (|?40 ns)   
 180W 2cG and normalized to the total intensity (prompt and delayed) of the      
 180W 3cG 234|g, I|g(234|g)(prompt+delayed)=1000.                                
-180W  cL BAND(E)$K|p=16- band.                                                  
-180W  cL BAND(F)$K|p=19- band.                                                  
-180W  cL BAND(G)$K|p=(5-) band.                                                 
-180W  cL BAND(H)$K|p=16+ band.                                                  
+180W  CL BAND(E)$K|p=16- band.                                                  
+180W  CL BAND(F)$K|p=19- band.                                                  
+180W  CL BAND(G)$K|p=(5-) band.                                                 
+180W  CL BAND(H)$K|p=16+ band.                                                  
 180W   L 0.0          0+                                                    P   
 180W   L 103.5        2+                                                    P   
 180W   G 103.5        121    19                                  51.4     17    
@@ -10626,13 +10626,13 @@
 180W  CL BAND(A)$KPI=0+ GS ROTATIONAL BAND                                      
 180W  CL BAND(B)$KPI=2- OCTUPOLE VIBRATIONAL BAND                               
 180W  CL BAND(D)$KPI=8- BAND. Proposed configuration of                         
-180W 2CL (|n9/2[624])(|n7/2[514]) (1979FaZR).                                   
+180W 2cL (|n9/2[624])(|n7/2[514]) (1979FaZR).                                   
 180W  CL BAND(E)$KPI=(5) BAND. Proposed configuration of                        
-180W 2CL (|n9/2[624])(|n1/2[521]) (1979FaZR).                                   
+180W 2cL (|n9/2[624])(|n1/2[521]) (1979FaZR).                                   
 180W  cG E(a)$From {+177}Hf(|a,n|g) (1981Av04).                                 
 180W  cG RI(c)$Weighted averages of delayed I|g from 1966Bu08 and 1981Av04.     
 180W  CL BAND(F)$KPI=16+ BAND. Proposed 4-qp configuration of                   
-180W 2CL (|n9/2[624])(|n7/2[514])(|p7/2[404])(|p9/2[514]) (1979FaZR).           
+180W 2cL (|n9/2[624])(|n7/2[514])(|p7/2[404])(|p9/2[514]) (1979FaZR).           
 180W  cG M$From |g(|q) in 1979FaZR, except where noted.                         
 180W  cL E(r)$Four quasi-particle isomer with configuration                     
 180W 2cL (|v9/2[624])(|n7/2[514])(|p7/2[404])(|p5/2[402])                       
@@ -10866,7 +10866,7 @@
 180W  CL BAND(A)$KPI=0+ GS ROTATIONAL BAND                                      
 180W  CL BAND(C)$KPI=8- BAND. Configuration=|n7/2[514]9/2[624]                  
 180W  CL BAND(D)$KPI=14- BANDHEAD.                                              
-180W 2CL Configuration=|n7/2[514]9/2[624]|p5/2[402]7/2[404]                     
+180W 2cL Configuration=|n7/2[514]9/2[624]|p5/2[402]7/2[404]                     
 180W  CL BAND(J)$KPI=(16-) BAND                                                 
 180W  CL BAND(K)$K=(25) BAND                                                    
 180W  cG E(d)$Transition included in Fig. 2 of 1992YeZW but no transition       
@@ -11077,10 +11077,10 @@
 180W  cL J$Spin, parity, and configuration assignments from 1979Mo08; based on  
 180W 2cL band structure and |g-ray angular distribution results.                
 180W  CL BAND(B)$KPI=8- BAND. Probable                                          
-180W 2CL configuration=((|p7/2[404])+(|p9/2[514]))+(|n7/2[514])+(|n9/2[624]).   
+180W 2cL configuration=((|p7/2[404])+(|p9/2[514]))+(|n7/2[514])+(|n9/2[624]).   
 180W  CL BAND(D)$KPI=2- OCTUPOLE ROTATIONAL BAND. 1979Ma08 suggest that there   
-180W 2CL is a significant 2-qp component with a configuration of                
-180W 3CL ((|p5/2[402)+(|p9/2[514]))                                             
+180W 2cL is a significant 2-qp component with a configuration of                
+180W 3cL ((|p5/2[402)+(|p9/2[514]))                                             
 180W  CL BAND(A)$KPI=0+ GS ROTATIONAL BAND                                      
 180W  CL BAND(G)$KPI=2+ GAMMA ROTATIONAL BAND.                                  
 180W  CL BAND(E)$K=5 ROTATIONAL BAND                                            
@@ -11418,19 +11418,19 @@
 180RE CL BAND(E)$KPI=8+ band. Configuration=|n7/2[514]~#|p9/2[514]              
 180RE CL BAND(G)$KPI=9- band. Configuration=|n9/2[624]~#|p9/2[514]              
 180RE CL BAND(I)$KPI=13+ band. 4qp band with                                    
-180RE2CL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402])             
+180RE2cL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402])             
 180RE CL BAND(J)$KPI=14- band. 4qp band with                                    
-180RE2CL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402])             
+180RE2cL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402])             
 180RE CL BAND(K)$KPI=15- band. 4qp band with                                    
-180RE2CL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(9/2[514])             
+180RE2cL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(9/2[514])             
 180RE CL BAND(L)$KPI=16+ band. 4qp band with                                    
-180RE2CL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(9/2[514])             
+180RE2cL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(9/2[514])             
 180RE CL BAND(M)$KPI=21- band. 6qp band with                                    
-180RE2CL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402],9/2[514],    
-180RE3CL \7/2[404]).                                                            
+180RE2cL configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402],9/2[514],    
+180RE3cL \7/2[404]).                                                            
 180RE CL BAND(N)$KPI=(22+) band. 6qp band with                                  
-180RE2CL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402],9/2[514],    
-180RE3CL \7/2[404])                                                             
+180RE2cL configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402],9/2[514],    
+180RE3cL \7/2[404])                                                             
 180RE D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
 180RE  XA180OS EC DECAY                                                         
 180RE  XB170ER(14N,4NG),181TA(A,5NG)                                            
@@ -12349,9 +12349,9 @@
 180RE cL $Level scheme is that proposed by 1968Ha39 and should be considered    
 180RE2cL tentative.                                                             
 180RE CL BAND(A)$KPI=1- BAND. Probable                                          
-180RE2CL configuration=((|n7/2[514])-(|p5/2[402])                               
+180RE2cL configuration=((|n7/2[514])-(|p5/2[402])                               
 180RE CL BAND(B)$KPI=1+ BAND. Probable                                          
-180RE2CL configuration=((|p9/2[514])-(|n7/2[514]))                              
+180RE2cL configuration=((|p9/2[514])-(|n7/2[514]))                              
 180RE D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
 180OS  P 0.0          0+                21.5 M    4              1475     27    
 180RE  N 0.17      4            1.0       1.0                                   
@@ -12819,22 +12819,22 @@
 180RE CL BAND(D)$KPI=8+. Configuration=|n7/2[514]~#|p9/2[514]                   
 180RE CL BAND(K)$KPI=9-. Configuration=|n9/2[624]~#|p9/2[514]                   
 180RE CL BAND(E)$KPI=13+, 4-qp band.                                            
-180RE2CL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402])             
+180RE2cL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402])             
 180RE CL BAND(F)$KPI=14-, 4-qp band.                                            
-180RE2CL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402])             
+180RE2cL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402])             
 180RE CL BAND(G)$KPI=15-; 4-qp band.                                            
-180RE2CL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(9/2[514])             
+180RE2cL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(9/2[514])             
 180RE CL BAND(H)$KPI=16+; 4-qp band.                                            
-180RE2CL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(9/2[514])             
+180RE2cL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(9/2[514])             
 180RE CL BAND(I)$KPI=21-; 6-qp band.                                            
-180RE2CL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402],9/2[514],    
-180RE3CL 7/2[404]). The spin-parity of 5048 and 5455 levels in this band are    
-180RE4CL considered as tentative based on e-mail reply from P.M. Walker on      
-180RE5CL November 21, 2005, since the placements of 799.2|g and 809.2|g have    
-180RE6CL now been removed                                                       
+180RE2cL Configuration=|n(7/2[514],9/2[624],5/2[512])~#|p(5/2[402],9/2[514],    
+180RE3cL 7/2[404]). The spin-parity of 5048 and 5455 levels in this band are    
+180RE4cL considered as tentative based on e-mail reply from p.m. Walker on      
+180RE5cL November 21, 2005, since the placements of 799.2|g and 809.2|g have    
+180RE6cL now been removed                                                       
 180RE CL BAND(J)$KPI=(22+); 6-qp band.                                          
-180RE2CL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402],9/2[514],    
-180RE3CL 7/2[404])                                                              
+180RE2cL Configuration=|n(7/2[514],9/2[624],7/2[633])~#|p(5/2[402],9/2[514],    
+180RE3cL 7/2[404])                                                              
 180RE cL $The level scheme is that of 2005El10. Most band structures observed   
 180RE2cL in 1987Kr20 are similar to those reported by 2005El10, but differ in   
 180RE3cL bandhead energy and assigned spin. 1987Kr20 report a 46.3-keV level    
@@ -13321,19 +13321,19 @@
 180OS CL BAND(D)$KPI=7- ROTATIONAL BAND, |a=0                                   
 180OS CL BAND(E)$KPI=(7-,8-) ROTATIONAL BAND                                    
 180OS CL BAND(J)$Low K rotational band (K=1-3) with configuration               
-180OS2CL |n9/2[624]|n7/2[514] and strong mixing with either                     
-180OS3CL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=0.                    
+180OS2cL |n9/2[624]|n7/2[514] and strong mixing with either                     
+180OS3cL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=0.                    
 180OS CL BAND(F)$Low K rotational band (K=1-3) with configuration               
-180OS2CL |n9/2[624]|n7/2[514] and strong mixing with either                     
-180OS3CL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=1.                    
+180OS2cL |n9/2[624]|n7/2[514] and strong mixing with either                     
+180OS3cL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=1.                    
 180OS CL BAND(G)$ROTATIONAL BAND                                                
 180OS CL BAND(H)$ROTATIONAL BAND                                                
-180OS cL BAND(I)$Rotational Band. K|p=(7+) suggested for the bandhead at 2429   
+180OS CL BAND(I)$Rotational Band. K|p=(7+) suggested for the bandhead at 2429   
 180OS2cL keV in {+150}Nd({+36}S,6n|g),{+150}Nd({+34}S,4n|g)                     
 180OS CL BAND(K)$KPI=14+ ROTATIONAL BAND                                        
 180OS CL BAND(L)$KPI=16+ ROTATIONAL BAND                                        
 180OS CL BAND(N)$K|p=0+ |b-vibrational band                                     
-180OS cL BAND(Q)$Rotational band. K|p=(8-) suggested for the bandhead at 2636   
+180OS CL BAND(Q)$Rotational band. K|p=(8-) suggested for the bandhead at 2636   
 180OS2cL keV in {+150}Nd({+36}S,6n|g),{+150}Nd({+34}S,4n|g)                     
 180OS cG M(b)$From conversion electron data in {+180}Ir |e decay                
 180OS cG RI(i),E(h)$From {+180}Ir |e decay.                                     
@@ -13551,7 +13551,7 @@
 180OSS G KC=0.0123 10$LC=0.00258 12$MC=0.00061 3$NC=0.000148 7$OC=2.44E-5 12$   
 180OSS G PC=1.33E-6 11                                                          
 180OS cG MR$from |g|g(|q) in {+180}Ir |e decay                                  
-180OS cG RI$weighted average of 26 {I11} from {+180}Ir EC |e decay and 55       
+180OS cG RI$weighted average of 26 {I11} from {+180}Ir |e |e decay and 55       
 180OS2cG {I12} from {+150}Nd({+36}S,6n|g):Delayed                               
 180OS  G 996.94    24 100    14 M1+E2     -2.4   4      0.00594                 
 180OSF G FLAG=b                                                                 
@@ -14875,26 +14875,26 @@
 180OS2cL multipolarities, decay patterns, and assumed band structure.           
 180OS cL T$From centroid shift technique in {+168}Er({+16}O,4n|g) (2005Mo33),   
 180OS2cL except where noted.                                                    
-180OS cL BAND(A)$K|p=0+ g.s. rotational band                                    
-180OS cL BAND(B)$K|p=2+ |g-vibrational band                                     
-180OS cL BAND(C)$K|p=7- rotational band. 1999Li03 in the {+150}Nd({+36}S,6n|g)  
+180OS CL BAND(A)$K|p=0+ g.s. rotational band                                    
+180OS CL BAND(B)$K|p=2+ |g-vibrational band                                     
+180OS CL BAND(C)$K|p=7- rotational band. 1999Li03 in the {+150}Nd({+36}S,6n|g)  
 180OS2cL reaction, identify a new state at 1987-keV which is assigned as the    
 180OS3cL 8- member of this band. As a result, the excited band members given    
 180OS4cL here differ from those in the                                          
 180OS5cL {+150}Nd({+36}S,6n|g),{+150}Nd({+34}S,4n|g) dataset and in the         
 180OS6cL Adopted Levels by 59 keV and |DJ=1.                                    
-180OS cL BAND(D)$Low K rotational band (K=1-3) with configuration               
+180OS CL BAND(D)$Low K rotational band (K=1-3) with configuration               
 180OS2cL |n9/2[624]|n7/2[514] and strong mixing with either                     
 180OS3cL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=0.                    
-180OS cL BAND(E)$K|p=8- rotational band. Configuration: |n9/2[624]|n1/2[770].   
-180OS cL BAND(F)$Low K rotational band (K=1-3) with configuration               
+180OS CL BAND(E)$K|p=8- rotational band. Configuration: |n9/2[624]|n1/2[770].   
+180OS CL BAND(F)$Low K rotational band (K=1-3) with configuration               
 180OS2cL |n9/2[624]|n7/2[514] and strong mixing with either                     
 180OS3cL |p5/2[402]|p9/2[514] or |p5/2[402]|p1/2[541]. |a=1.                    
-180OS cL BAND(G)$K|p=7- rotational band                                         
-180OS cL BAND(H)$Rotational band                                                
-180OS cL BAND(I)$K|p=8+ rotational band.                                        
-180OS cL BAND(J)$Rotational band                                                
-180OS cL BAND(K)$K|p=0+ |b-vibrational band                                     
+180OS CL BAND(G)$K|p=7- rotational band                                         
+180OS CL BAND(H)$Rotational band                                                
+180OS CL BAND(I)$K|p=8+ rotational band.                                        
+180OS CL BAND(J)$Rotational band                                                
+180OS CL BAND(K)$K|p=0+ |b-vibrational band                                     
 180OS cL J(Q)$J|p=14+ was originally assigned by 1988Li02 based on M1+E2 for    
 180OS2cL 527|g. A measurement of the conversion electron spectrum with          
 180OS3cL significantly better energy resolution suggested an E2 multipolarity   
@@ -15354,7 +15354,7 @@
 180OS5c  between the 1 ns beam bursts.                                          
 180OS cL E$From a least-squares fit to E|g by evaluator                         
 180OS cL J$From the Adopted Levels                                              
-180OS CL E(A)$GS BAND                                                           
+180OS cL E(A)$g.s. band                                                         
 180OS cL $|g|g(t) data showed the existence of two isomeric states feeding the  
 180OS2cL observed levels, one with T{-1/2}|?130 ns and J|>18 which feeds the    
 180OS3cL states with J=10-18 and another with T{-1/2}|?20 ns and J|>8 which     
@@ -16009,16 +16009,16 @@
 180IR4cL assignments is given in the comments.                                  
 180IR CL BAND(A)$Doubly-decoupled band, |p1/2[541]|n1/2[521], |a=1.             
 180IR CL BAND(B)$|p1/2[541]|n5/2[512], |a=0. |p1/2[541]|n7/2[514] is also       
-180IR2CL possible but less likely. Band crossing is observed at ~h|w=0.26 MeV.  
+180IR2cL possible but less likely. Band crossing is observed at ~h|w=0.26 MeV.  
 180IR CL BAND(b)$|p1/2[541]|n5/2[512], |a=1. |p1/2[541]|n7/2[514] is also       
-180IR2CL possible.                                                              
+180IR2cL possible.                                                              
 180IR CL BAND(C)$|p1/2[541]|n(i{-13/2}), |a=0. Band crossing is observed at     
-180IR2CL ~h|w |? 0.35 MeV.                                                      
+180IR2cL ~h|w|?0.35 MeV.                                                        
 180IR CL BAND(c)$|p1/2[514]|n(i{-13/2}), |a=1.                                  
 180IR CL BAND(D)$|p9/2[514]|n(i{-13/2}), |a=0. Main component from i{-13/2}     
-180IR2CL orbital is 7/2[633]                                                    
+180IR2cL orbital is 7/2[633]                                                    
 180IR CL BAND(d)$|p9/2[514]|n(i{-13/2}), |a=1. Main component from i{-13/2}     
-180IR2CL orbital is 7/2[633]                                                    
+180IR2cL orbital is 7/2[633]                                                    
 180IR CL BAND(E)$|p(5/2[402] or 9/2[514])|n9/2[624]                             
 180IR CL BAND(e)$|p(5/2[402] or 9/2[514])|n9/2[624]                             
 180IR cG E(a)$From {+184}Au |a decay (47.6 s)                                   
@@ -16367,17 +16367,17 @@
 180IR cG RI$2002Zh01 given only a general statement that uncertainties are      
 180IR2cG 5-30%. Branching ratios are given in the comments.                     
 180IR CL BAND(A)$Doubly-decoupled band, |p1/2[541]|n1/2[521], |a=1.             
-180IR cL BAND(B)$|p1/2[541]|n5/2[512], |a=0. |p1/2[541]|n7/2[514] is also       
+180IR CL BAND(B)$|p1/2[541]|n5/2[512], |a=0. |p1/2[541]|n7/2[514] is also       
 180IR2cL possible but less likely. Band crossing is observed at ~h|w=0.26 MeV.  
 180IR CL BAND(b)$|p1/2[541]|n5/2[512], |a=1. |p1/2[541]|n7/2[514] is also       
-180IR2CL possible.                                                              
+180IR2cL possible.                                                              
 180IR CL BAND(C)$|p1/2[541]|n(i{-13/2}), |a=0. Band crossing is observed at     
-180IR2CL ~h|w |? 0.35 MeV.                                                      
+180IR2cL ~h|w|?0.35 MeV.                                                        
 180IR CL BAND(c)$|p1/2[514]|n(i{-13/2}), |a=1.                                  
 180IR CL BAND(D)$|p9/2[514]|n(i{-13/2}), |a=0. Main component from i{-13/2}     
-180IR2CL orbital is 7/2[633]                                                    
+180IR2cL orbital is 7/2[633]                                                    
 180IR CL BAND(d)$|p9/2[514]|n(i{-13/2}), |a=1. Main component from i{-13/2}     
-180IR2CL orbital is 7/2[633]                                                    
+180IR2cL orbital is 7/2[633]                                                    
 180IR CL BAND(E)$|p(5/2[402] or 9/2[514])|n9/2[624]                             
 180IR CL BAND(e)$|p(5/2[402] or 9/2[514])|n9/2[624]                             
 180IR PN                                                                     5  
@@ -17518,7 +17518,7 @@
 180PT4c  and |b feedings are not included in this evaluation.                   
 180PT cL E$From a least-squares fit to E|g's by evaluator                       
 180PT cL J$From the Adopted Levels                                              
-180PT CL E(A)$GS BAND.                                                          
+180PT cL E(A)$g.s. band.                                                        
 180PT cL E(B)$K|p=0+ band                                                       
 180PT cL E(C)$K|p=2+ |g-band                                                    
 180PT cG E,RI$From weighted average of data from 1999Da18 and 1990De04, except  
@@ -17815,7 +17815,7 @@
 180PT7cL values.                                                                
 180PT cL T$From RDM in 1990De04, except where noted. From |g(t) measurements    
 180PT2cL 1990De04 find no transitions with T{-1/2}>3.5 ns.                      
-180PT CL E(A)$GS BAND                                                           
+180PT cL E(A)$g.s. band                                                         
 180PT cL E(B)$K|p=0+ Band                                                       
 180PT cL E(C)$K|p=2+ |g-vibrational band                                        
 180PT cL E(D)$K|p=(4+,5-) rotational band                                       
@@ -18252,7 +18252,7 @@
 180AU  XA180HG EC DECAY                                                         
 180AU  XB184TL A DECAY                                                          
 180AU  L 0.0                            8.4 S     6                             
-180AU2 L %A GE 1.8$%EC+%B+ LE 98.2 (1986KE03)                                   
+180AU2 L %A GE 1.8$%EC+%B+ LE 98.2 (1986Ke03)                                   
 180AU cL T$weighted average of 8.1 s {I3} (1977Hu05) and 9.7 s {I6} (1993BoZK)  
 
 180HG    ADOPTED LEVELS, GAMMAS                                  15NDS    201506
@@ -18803,7 +18803,7 @@
 180HG cL E$From a least-squares fit to E|g's by evaluator                       
 180HG cL J$As suggested by 1988Dr05. Assignments are based on |g(|q) and        
 180HG2cL assumed rotational structure.                                          
-180HG CL E(A)$GS BAND                                                           
+180HG cL E(A)$g.s. band                                                         
 180HG D  CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
 180HG PN                                                                     5  
 180HG  G 605.0        6      1                                                  
@@ -19085,7 +19085,7 @@
 180TL cL J$direct feeding to 4+ and 6+ states in {+180}Hg; proposed             
 180TL2cL configuration of |p3s{-1/2} coupled with |n1h{-9/2}                    
 180TL3cL (2013KoZR,2011El07).                                                   
-180TL CL %EC+%B+,%A$from 2010An13                                               
+180TL cL %EC+%B+,%A$from 2010An13                                               
 180TL cL %A$other: 7 {I5} from 2003An27                                         
 180TL cL %ECSF$from 2013El08. Others: 3.6|*10{+-3} {I7} (2010An13, earlier      
 180TL2cL analysis of same data in 2013El08), |?1.0|*10{+-4} from 1987La23       
@@ -19133,7 +19133,7 @@
 180PB2c  |a|a correlations, T{-1/2}, |a-branching ratios.                       
 180PB cL E$From E|g.                                                            
 180PB cL J$From yrast structure and systematics of even A=182-188 Pb nuclei     
-180PB cL BAND(A)$Band based on (2+). Prolate structure based on systematics of  
+180PB CL BAND(A)$Band based on (2+). Prolate structure based on systematics of  
 180PB2cL heavier Pb isotopes and beyond-mean-field calculations (2010Ra12).     
 180PB D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
 180PB  XA92MO(90ZR,2NG)                                                         
@@ -19178,7 +19178,7 @@
 180PB2c  estimated to be 10 nb                                                  
 180PB cL E$From E|g.                                                            
 180PB cL J$From yrast structure and systematics of even A=182-188 Pb nuclei     
-180PB cL BAND(A)$Band based on (2+). Prolate structure based on systematics of  
+180PB CL BAND(A)$Band based on (2+). Prolate structure based on systematics of  
 180PB2cL heavier Pb isotopes and beyond-mean-field calculations (2010Ra12).     
 180PB D  CC$FROM BrIcc v2.3a (30-Jun-2013) 2008Ki07, "Frozen Orbitals" appr.    
 180PB PN                                                                     5  
