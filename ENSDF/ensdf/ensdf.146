@@ -2,9 +2,9 @@
 146    H TYP=FUL$AUT=Yu. KHAZOV, A. RODIONOV AND G. SHULYAK$                    
 146  2 H CIT=NDS 136, 163 (2016)$CUT=14-Jul-2016$                               
 146   C  TITL$NUCLEAR DATA SHEETS FOR A=146                                     
-146   C  AUTH$Yu. KHAZOV, A. RODIONOV AND G. SHULYAK                            
-146   C  INST$B.^P. Konstantinov Petersburg Nuclear Physics Institute           
-146  #C       Orlova Roscha, Gatchina 188300, Leningrad District, Russia        
+146   c  AUTH$Yu. KHAZOV, A. RODIONOV AND G. SHULYAK                            
+146   c  INST$B.P. Konstantinov Petersburg Nuclear Physics Institute            
+146  #c       Orlova Roscha, Gatchina 188300, Leningrad District, Russia        
 146   c  ABST$Evaluated nuclear structure and decay data for all nuclei within  
 146  2c  the A=146 mass chain are presented. The experimental data are          
 146  3c  evaluated and best values for level and gamma-ray energies, quantum    
@@ -15,13 +15,13 @@
 146  8c  {INuclear Data Sheets} {B82}, 187 (1997).                              
 146   c  CUT$All data received by July 14, 2016 have been compiled and          
 146  2c  evaluated.                                                             
-146   c  ACKN$The authors wish to thank Drs. I. Mitropolsky, L. Kabina,         
-146  2c  S. Sakharov and Mrs. E. Usacheva for their help during                 
-146  3c  this work, Dr. B. Singh (McMaster University) for helpful discussion   
-146  4c  and critical advice, Mrs. J. Totans (NNDC, Brookhaven) for assistance  
-146  5c  in obtaining rare literature data. Evaluators are grateful to reviewers
-146  6c  of this mass chain for constructive comments. The authors wish to thank
-146  7c  the compilers of Experimental Unevaluated Nuclear Data List (XUNDL).   
+146   c  ACKN$The authors wish to thank Drs. I. Mitropolsky, L. Kabina, S.      
+146  2c  Sakharov and Mrs. E. Usacheva for their help during this work, Dr. B.  
+146  3c  Singh (McMaster University) for helpful discussion and critical        
+146  4c  advice, Mrs. J. Totans (NNDC, Brookhaven) for assistance in obtaining  
+146  5c  rare literature data. Evaluators are grateful to reviewers of this     
+146  6c  mass chain for constructive comments. The authors wish to thank the    
+146  7c  compilers of Experimental Unevaluated Nuclear Data List (XUNDL).       
 146   C  CIT$NDS 136, 163 (2016)                                                
 
 146I     COMMENTS                                                ENSDF    202102
@@ -31,8 +31,8 @@
 146I  c  INST$Department of Physics and Astronomy,                              
 146I #c       McMaster University, Hamilton, Ontario,                           
 146I #c       Canada, L8S 4M1                                                   
-146I  c  ABST$Information about the identification, production and half-life    
-146I 2c  of {+146}I nuclide from 2020Wu04 and 2018Sh11 is presented.            
+146I  c  ABST$Information about the identification, production and half-life of 
+146I 2c  {+146}I nuclide from 2020Wu04 and 2018Sh11 is presented.               
 146I  c  CUT$Literature available up to Jan 31, 2021 has been consulted.        
 146I  C  CIT$ENSDF                                                              
 146I  c  FUND$                                                                  
@@ -49,7 +49,7 @@
 146I 4c  accelerator complex. Target={+9}Be with a thickness of 2.92 mm.        
 146I 6c  Nuclidic identification (PID) was made by determining the atomic number
 146I 7c  Z and mass-to-charge (A/Q) ratio of the ions using magnetic rigidity,  
-146I 7c  time-of-flight, and energy loss (TOF-B|r-|DE method) using the BigRIPS 
+146I 7c  time-of-flight, and energy loss (tof-B|r-|DE method) using the BigRIPS 
 146I 8c  fragment separator. The time-of-flight was measured using thin plastic 
 146I 9c  scintillators placed at foci of the BigRIPS. The B|r values were       
 146I Ac  deduced from trajectory reconstruction of measured position and angle  
@@ -120,7 +120,7 @@
 146XE2c  at the PSB-ISOLDE facility, UC{-2}/graphite target, E(p)=1.0, 1.4 GeV. 
 146XE  L 0.0         0+                146 MS    6                              
 146XE2 L %B-=100 $ %B-N=6.9 15 (2003Be05)                                       
-146XE CL T$FROM TIMING OF B-DELAYED NEUTRONS (2003BE05)                         
+146XE cL T$from timing of |b-delayed neutrons (2003Be05)                        
 146XE cL $Isotope shift measurements: 1989Bo03, 1988NeZZ (the same group)       
 146XE2cL relative to {+136}Xe; |d<r{+2}>=1.100 fm{+2} {I5} [100], square        
 146XE3cL brackets give the errors                                               
@@ -1177,7 +1177,7 @@
 146BA cG E(a)$From 2001Ha14; |DE|g=0.2 assumed by evaluators for E|g            
 146BA cG RI$From 2001Ha14                                                       
 146BA cL E$From a least-squares fit to E|g's, normalized |h{+2}=1.6             
-146BA CG E$IF |DE|g NOT GIVEN, +-0.20 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146BA cG E$If |DE|g not given, |+0.20 keV assumed for least-squares fitting     
 146BA cL J$Based on decay systematics, band assignment, branching ratios        
 146BA2cL (1995Zh34)                                                             
 146BA CL BAND(D)   GS BAND                                                      
@@ -1280,7 +1280,7 @@
 146BA c  2012Mu08: {+235}U(n,F), E=th; measured E|g, |g|g-coin. {+146}Ba;       
 146BA2c  deduced levels.                                                        
 146BA cG E$From 2012Mu08                                                        
-146BA CG M$From 2012Mu08                                                        
+146BA cG M$From 2012Mu08                                                        
 146BA cL J$From 'Adopted Levels'                                                
 146BA DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
 146BA  L 0.0         0+                                                         
@@ -1540,7 +1540,7 @@
 146LA  G 364.00    15                                                           
 146LA  L 619.8+X    4                    20 NS   AP                             
 146LAX L XREF=B                                                                 
-146LA cL T$from 1998Hw08, |g|g(T), GAMMASPHERE.                                 
+146LA cL T$from 1998Hw08, |g|g(t), GAMMASPHERE.                                 
 146LA  G 42.3      3                                                           S
 146LA  G 340.8     3                                                            
 146LA  L 647.09     5 1                                                         
@@ -3460,7 +3460,7 @@
 146CE cG E$Average E|g's from 1999HaZV and 1988Ph02, except as noted            
 146CE cG E(a)$From 1999HaZV, |DE|g=0.25 keV assumed by the evaluators           
 146CE cG RI$From 1999HaZV                                                       
-146CE CL E$IF |DE|g NOT GIVEN, +-0.25 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146CE cL E$If |DE|g not given, |+0.25 keV assumed for least-squares fitting     
 146CE cL E$From a least-squares fit to E|g; normalized |h{+2}=1.4               
 146CE cL J$From 'Adopted Levels'                                                
 146CE CL BAND(A)   GROUND STATE BAND                                            
@@ -3566,7 +3566,7 @@
 146CE  B             17.2    8             8.532 25                          1U 
 146CES B EAV=2882 15                                                            
 146CE  L 258.47     52+                                                     B   
-146CE cL $g=0.24 {I5} (TIPAC, 1986GI05).                                        
+146CE cL $g=0.24 {I5} (TIPAC, 1986Gi05).                                        
 146CE  B             27.7    8             6.220 17                             
 146CES B EAV=2781 14                                                            
 146CE  G 258.47     61000      E2                      0.0785                   
@@ -4118,7 +4118,7 @@
 146CE  G 1368.8    1 31       5E2                      1.09E-3              @   
 146CES G  KC=0.000909 13$LC=0.0001175 17$MC=2.45E-5 4                           
 146CES G  NC=5.42E-6 8$OC=8.77E-7 13$PC=6.61E-8 10$IPC=3.70E-5 6                
-146CE CG $A{-2}=0.10 {I7}, 1318|g-258|g(E2) cascade (2000Ya08), pure E2.        
+146CE cG $A{-2}=0.10 {i7}, 1318|g-258|g(E2) cascade (2000Ya08), pure E2.        
 146CE  L     1657.6 4 0+                                                        
 146CE  G 383.4      41.7      8                                             @   
 146CE  G 1398.7     71.8      9                                                 
@@ -4487,7 +4487,7 @@
 146PR cG M,MR$From |a(exp)'s, and from intensity balance at the level           
 146PR2cG and |a(theor)'s                                                        
 146PR DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146PR CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146PR cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146PR cL E$From a least-squares fit to E|g's, normalized |h{+2}=0.9             
 146PR PN                                                                     6  
 146PR  L 0.0          (2-)             24.09 M   10                             
@@ -4710,7 +4710,7 @@
 146PR  G 415.71     62.45     3                                                 
 146PR  G 468.02    151.48     2                                                 
 146PR  G 490.8      40.26     2                                                 
-146PR cG RI$from 1983Ge11, |?0.06 (1968HO16), 0.11 {I2} (1980Ya07)              
+146PR cG RI$from 1983Ge11, |?0.06 (1968Ho16), 0.11 {I2} (1980Ya07)              
 146PR  G 503.00     61.94     3                                                 
 146PR  L 878.60    11  1+                                                       
 146PR  B             0.199   13             4.7   3                             
@@ -4826,7 +4826,7 @@
 146ND cL MOMM1$+0.582 {I14}, projectile Coulomb excitation coupled to the       
 146ND2cL transient field technique (2001Ho02). Others: +0.50 {I8}               
 146ND3cL (1978Ka36,1989Ra17), +0.44 {I6} (1972Ku10), +0.64 {I10} (1987Be08)     
-146ND cL MOME2$-0.78 {I9} (1970GE08,1989RA17), Coulomb excitation.              
+146ND cL MOME2$-0.78 {I9} (1970Ge08,1989Ra17), Coulomb excitation.              
 146ND2cL Other: -0.72 {I20} (1971Cr01)                                          
 146ND  G 453.84    3 100       E2                      0.01535                  
 146NDB G BE2W=31.9 4                                                            
@@ -5009,7 +5009,7 @@
 146ND  G 511.9     10   100  5 E2                      0.01105              i   
 146ND  L 2045.70   224-,5                                                       
 146NDX L XREF=DFI                                                               
-146ND cL J$528.3|g D+(Q) to 5-, 1002.5|g to 4+, primary 5519.4|g in             
+146ND cL J$528.3|g D(Q) to 5-, 1002.5|g to 4+, primary 5519.4|g in              
 146ND2cL (n,|g), E(n)=2 keV (1983Ra18)                                          
 146ND  G 528.3      452       6D+(Q)                                        &   
 146NDF G FLAG=bg                                                                
@@ -5065,7 +5065,7 @@
 146ND  G 2148.8    2 100     15                                             h   
 146ND  L 2167.97   163-                                                         
 146NDX L XREF=DFIT(2171)                                                        
-146ND cL J$1124.8|g D+(Q) to 4+, 380.9|g to 2+, 650.6|g to 5-                   
+146ND cL J$1124.8|g D(Q) to 4+, 380.9|g to 2+, 650.6|g to 5-                    
 146ND  G 380.9       100     14                                                 
 146ND3 G FL=1787.30                                                             
 146NDF G FLAG=bg                                                                
@@ -5525,7 +5525,7 @@
 146NDF G FLAG=d                                                                 
 146ND  L 2913.55   17 3                                                         
 146NDX L XREF=IT(*)                                                             
-146ND cL J$1169.0|g D+(Q) to 4+, 2459.5|g D+(Q) to 2+, |g(|q).                  
+146ND cL J$1169.0|g D(Q) to 4+, 2459.5|g D(Q) to 2+, |g(|q).                    
 146ND  G 1169.0     3100     10D+(Q)     +0.06   10                             
 146NDF G FLAG=dh                                                                
 146ND  G 1869.8    5                                                            
@@ -6416,7 +6416,7 @@
 146ND cL E$From a least-squares fit to E|g's, normalized |h{+2}=0.45            
 146ND cL J$From 'Adopted Levels'                                                
 146ND DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146ND cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146PR  P 0.0         (2-)              24.09 M   10             4250      30    
 146PR cP $Jpi, T{-1/2} from 'Adopted Levels'                                    
 146ND  N 0.0463    19          1.0       1.0                                    
@@ -6835,7 +6835,7 @@
 146ND3cG spin-parity assignment for the low part level scheme. Stretched        
 146ND4cG quadrupoles are assumed to be E2 as no lifetimes longer than 8 ns were 
 146ND5cG observed.                                                              
-146ND cG MR$LABEL=R(DCO)                                                        
+146ND CG MR$LABEL=R(DCO)                                                        
 146ND cL $See 1991Ur01, 1996Ia01 for description of quasi-rotational bands      
 146ND cL J$From mult. and DCO analysis 1996Ia01.                                
 146ND CL BAND(A)$GS BAND                                                        
@@ -6962,7 +6962,7 @@
 146ND2c  deduced levels, J|p. Tandem, magnetic spectrograph, FWHM|?20 keV,      
 146ND3c  enriched target.                                                       
 146ND cL E,J$From 1972Ch11                                                      
-146ND cL S$LABEL=|s{-max} [arb. units]                                          
+146ND CL S$LABEL=|s{-max} [arb. units]                                          
 146ND  L 0.0          0+                                        100             
 146ND  L 454       15 (2+)                                      45              
 146ND  L 1046      20                                           6               
@@ -7029,7 +7029,7 @@
 146ND cL E(D)$Supported by primary 5645.7 {I2} and 5642.7 {I19} |g's in         
 146ND2cL 1976Bu14 and in 1989Bo55, correspondingly. Probably, these are single  
 146ND3cL transition                                                             
-146ND cL J(A)$Consistent with |g(|q,T) from aligned target (1967Po06)           
+146ND cL J(A)$Consistent with |g(|q,t) from aligned target (1967Po06)           
 146ND cL E(L)      Thermal neutron capture state                                
 146ND cL J(B)$From (p,p'), (p,t), (d,d'); |p conflicts with primary |g, E1      
 146ND DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
@@ -7859,7 +7859,7 @@
 146ND cG RI$branching is calculated by the evaluators from R{-exp} (1993Ma08),  
 146ND2cG except as noted                                                        
 146ND cG RI(B)$branching from 1977Be05                                          
-146ND CL E$IF |DE|g NOT GIVEN, +-1.50 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146ND cL E$If |DE|g not given, |+1.50 keV assumed for least-squares fitting     
 146ND cL $R{-exp}=(|G{-2+}/|G{-0})|*(E|g{-0}/E|g{-2}){+3} and |G{-0} from       
 146ND2cL 1990Pi04 and 1993Ma08, except as noted                                 
 146ND cL E$From a least-squares fit to E|g's                                    
@@ -8047,9 +8047,9 @@
 146ND2cG noted. Evaluators assumed that pure Q |g's are E2 and |g's with large  
 146ND3cG |d are M1+E2                                                           
 146ND cG E(M)$From 1994YaZT. |DE|g=0.5 assumed by the evaluators                
-146ND cG $Polarization pol=(1-NR)/(N-R), where count ratio N=N{-90|'}/N{-0|'},  
-146ND2cG R is sensitivity to linear polarization of polarimeter as a function   
-146ND3cG of energy (1984Ga31)                                                   
+146ND cG $Polarization pol=(1-I|g normalization)/(N-R), where count ratio       
+146ND2cG N=N{-90|'}/N{-0|'}, R is sensitivity to linear polarization of         
+146ND3cG polarimeter as a function of energy (1984Ga31)                         
 146ND cL E$From a least-squares fit to E|g's; normalized |h{+2}=1.6             
 146ND cL J$From 'Adopted Levels'                                                
 146ND cL T$From DSAM (1995Di06)                                                 
@@ -8509,7 +8509,7 @@
 146ND3c  Coulomb excitation. {+146}Nd; deduced levels, g factors. Transient     
 146ND4c  field technique.                                                       
 146ND c  1990St18: {+146}Nd({+58}Ni,{+58}Ni'), E=160 MeV; measured E|g,         
-146ND2c  I|g(|q,H,T) following Coulomb excitation. {+146}Nd; deduced levels,    
+146ND2c  I|g(|q,H,t) following Coulomb excitation. {+146}Nd; deduced levels,    
 146ND3c  g factors. Thin foil transient field technique                         
 146ND c  1987Be08: {+146}Nd({+32}S,{+32}S'), E=235 MeV; measured E|g,           
 146ND2c  I|g(|q,H,t), ({+32}S)|g coin. {+146}Nd; deduced levels, g factors      
@@ -8529,8 +8529,8 @@
 146ND cG E,M$From 'Adopted Gammas'                                              
 146ND cL E,J$From 'Adopted Levels'                                              
 146ND DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146ND  L 0.0         0+                                                         
 146ND  L 453.77      2+                19.9 PS   2                              
 146ND cL $g=+0.291 {I7} (2001Ho02). Others: +0.31 {I5} (1978Ka36), +0.22 {I3}   
@@ -8594,7 +8594,7 @@
 146ND2cL deduced and the level is not supported by other data                   
 146ND cL J$From comparison experimental and calculated differential cross       
 146ND2cL sections (1996Po12)                                                    
-146ND cL T$LABEL=|s [|mb/sr] at |q=10|'                                         
+146ND CL T$LABEL=|s [|mb/sr] at |q=10|'                                         
 146ND  L 0            0+                827      12                             
 146ND  L 454          2+                98       4                              
 146ND  L 1042         4+                30       2                              
@@ -8813,13 +8813,13 @@
 146ND5cG observed (1988Ur01)                                                    
 146ND cG M(A)$Pure D (|DJ=1) from DCO ratio, but M1 mult. ruled out because of  
 146ND2cG decay pattern                                                          
-146ND CL E$IF |DE|g NOT GIVEN, +-0.10 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146ND cL E$If |DE|g not given, |+0.10 keV assumed for least-squares fitting     
 146ND cL E$From a least-squares fit to E|g; normalized |h{+2}=0.8               
 146ND cL J$From |g multipolarity, syst                                          
 146ND cL $T{-1/2}<10 ns for all observed levels                                 
 146ND DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146ND CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146ND2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146ND cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146ND2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146ND PN                                                                     5  
 146ND  L 0.0         0+                                                         
 146ND  L 454.00    102+                                                         
@@ -8898,8 +8898,8 @@
 146PM cL T$|g|g(t) spectra have not shown any levels with T{-1/2}>10 ns         
 146PM2cL (1995Rz02).                                                            
 146PM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146PM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146PM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146PM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146PM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146PM PN                                                                     6  
 146PM  L 0.0         3-                5.53 Y    5                              
 146PMX L XREF=AB                                                                
@@ -9263,8 +9263,8 @@
 146PM cL E(B)$The state is somewhat uncertain because is based on a single      
 146PM2cL decay line                                                             
 146PM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146PM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146PM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146PM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146PM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146PM PN                                                                     5  
 146PM  G 74.3       1108      4                                                 
 146PM  G 74.9       198       3                                                 
@@ -9478,13 +9478,13 @@
 146PM3cG stretched |DJ=2 transitions). R|?1 is assumed stretched Q, implying to 
 146PM4cG be E2 for E|g<750 keV because of absence of levels with T{-1/2}>10 ns. 
 146PM5cG R=1.4-2.2 are considered as |DJ=1.                                     
-146PM CL E$IF |DE|g NOT GIVEN, +-0.10 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146PM cL E$If |DE|g not given, |+0.10 keV assumed for least-squares fitting     
 146PM cL E$From a least-squares fit to E|g's; normalized |h{+2}=0.9             
 146PM cL J$Deduced by 1995Rz02 relative to the reference level 872.9 keV        
 146PM2cL assuming spin equal J, and using R(DCO) ratios and |a(exp) values      
 146PM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146PM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146PM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146PM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146PM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146PM PN                                                                     5  
 146PM  L        0.0  3-                                                         
 146PM  L 17.19     10                                                           
@@ -9750,13 +9750,13 @@
 146SM2cL (1982Ro05), except as noted. The levels populated with significant     
 146SM3cL strength in {+146}Nd(|a,4n|g) reaction (1978Ki11) have                 
 146SM4cL T<0.6 ns                                                               
-146SM cL BAND(A)$ Sequence of levels with |DJ=2 based on ground state J|p=0+.   
-146SM cL BAND(B)$ Sequence of levels with |DJ=2 based on J|p=3- state.          
+146SM CL BAND(A)$ Sequence of levels with |DJ=2 based on ground state J|p=0+.   
+146SM CL BAND(B)$ Sequence of levels with |DJ=2 based on J|p=3- state.          
 146SM2cL One octupole phonon coupled state sequence.                            
-146SM cL BAND(C)$ Sequence of levels with |DJ=2 based on J|p=12+ state.         
+146SM CL BAND(C)$ Sequence of levels with |DJ=2 based on J|p=12+ state.         
 146SM2cL Two octupole phonon coupled states sequence.                           
-146SM cL BAND(D)$ Sequence of levels with |DJ=1 based on J|p=9- state.          
-146SM cL BAND(E)$ Sequence of levels with |DJ=1 based on J|p=6+ state.          
+146SM CL BAND(D)$ Sequence of levels with |DJ=1 based on J|p=9- state.          
+146SM CL BAND(E)$ Sequence of levels with |DJ=1 based on J|p=6+ state.          
 146SM  XA146PM B- DECAY                                                         
 146SM  XB146EU EC DECAY                                                         
 146SM  XC150GD A DECAY                                                          
@@ -9767,8 +9767,8 @@
 146SM  XH147SM(3HE,A)                                                           
 146SM  XI148SM(P,T)                                                             
 146SM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146SM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1                  
-146SM2CG AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                              
+146SM cG MR$If no value given it was assumed |d=1.00 for E2/M1                  
+146SM2cG and |d=0.10 for the other multipolarities                              
 146SM PN                                                                     6  
 146SM  L 0.0         0+                6.8E+7 Y   7                         A   
 146SMX L XREF=+$                                                                
@@ -11081,7 +11081,7 @@
 146SM  L 4174       4                                                           
 146SMX L XREF=GH(*)                                                             
 146SM cL XREF$h(4168)                                                           
-146SM CL J$L(d,t)=(5)                                                           
+146SM cL J$L(d,t)=(5)                                                           
 146SM  L 4194.90   1512+               10.4 PS   14                         C   
 146SMX L XREF=DE                                                                
 146SM cL J$411.4|g (E1) (stretched) to 11-, 1397|g E3 to 9-, 1011.4|g E2 from   
@@ -11298,7 +11298,7 @@
 146SM2 H CIT=NDS 136, 163 (2016)$CUT=14-Jul-2016$                               
 146SM c  1965Ad06,1969AdZW,1970An18,1976Ad08,1992Ad04: {+146}Eu |e decay [from  
 146SM2c  Ta,Er(p,X), E=660 MeV]; measured E|g, I|g, |g|g coin, E(ce), I(ce).    
-146SM3C  {+146}Sm; deduced levels, ICC, J|p, |d, log| {Ift}. Synchrocyclotron,  
+146SM3c  {+146}Sm; deduced levels, |a, J|p, |d, log| {Ift}. Synchrocyclotron,   
 146SM4c  chemical separation, Ge(Li) detectors, anti-Compton spectrometer,      
 146SM5c  magnetic spectrometer.                                                 
 146SM c  1995Va40: {+146}Eu |e decay [from {+146}Gd(|e) produced in Ta(p,X),    
@@ -11355,8 +11355,8 @@
 146SM cL J$From 'Adopted Levels'                                                
 146SM cL E(A)$Level introduced by 1995Va40                                      
 146SM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146SM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1                  
-146SM2CG AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                              
+146SM cG MR$If no value given it was assumed |d=1.00 for E2/M1                  
+146SM2cG and |d=0.10 for the other multipolarities                              
 146EU  P 0.0         4-                4.61 D    3              3879      6     
 146EU cP $T{-1/2} from 'Adopted Levels', Q(g.s.) from 2012Wa38                  
 146SM  N 0.981     19          1.0       1.0                                    
@@ -12523,12 +12523,12 @@
 146SM2c  E|a, T{-1/2}. Ionization chamber.                                      
 146SM c  Others: 1953Ra02, 1962Do13, 1962Si14, 1967Go32                         
 150GD  P 0.0         0+                1.79E+6 Y 8              2808      6     
-150GD cP QP$from 2012WA38                                                       
+150GD cP QP$from 2012Wa38                                                       
 146SM  N                       1.0                                              
 146SM  L 0.0         0+                                                         
 146SM  A 2726      9 100                                                        
 146SM cA E$weighted average of 2715 {I18} (1965Og01), 2700 {I150}               
-146SM2CA (1953Ra02), 2.7|*10{+3} {I1} (1966Fr11) and 2730 {I10} (1962Si14).     
+146SM2cA (1953Ra02), 2.7|*10{+3} {i1} (1966Fr11) and 2730 {i10} (1962Si14).     
 
 146SM    139LA(11B,4NG)                1995BA07,1982RO05         16NDS    201609
 146SM  H TYP=FUL$AUT=Yu. KHAZOV, A. RODIONOV AND G. SHULYAK$                    
@@ -12566,16 +12566,16 @@
 146SM cL J(j)$ J=12- in 'Adopted Levels, Gammas' according to {+144}Nd(|a,2n|g) 
 146SM2cL and {+146}Nd(|a,4n|g)                                                  
 146SM cL T(F)$From RDM (1998Bi11,1998Bi19)                                      
-146SM cL BAND(A)$ Sequence of levels based on ground state, J|p=0+              
-146SM cL BAND(B)$ Sequence of levels based on J|p=3- state.                     
+146SM CL BAND(A)$ Sequence of levels based on ground state, J|p=0+              
+146SM CL BAND(B)$ Sequence of levels based on J|p=3- state.                     
 146SM2cL One octupole phonon coupled level sequence.                            
-146SM cL BAND(C)$ Sequence of levels based on J|p=12+ state.                    
+146SM CL BAND(C)$ Sequence of levels based on J|p=12+ state.                    
 146SM2cL Two octupole phonon coupled level sequence.                            
-146SM cL BAND(D)$ Sequence of levels based on J|p=9- state                      
-146SM cL BAND(E)$ Sequence of levels based on J|p=6+ state                      
+146SM CL BAND(D)$ Sequence of levels based on J|p=9- state                      
+146SM CL BAND(E)$ Sequence of levels based on J|p=6+ state                      
 146SM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146SM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146SM2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146SM cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146SM2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146SM PN                                                                     5  
 146SM  L 0           0+                                                     A   
 146SM  L 747.2      32+                7.2 PS    LE                         A   
@@ -12868,7 +12868,7 @@
 146SM cL E$From 1975Oe01; |DE=0.1% or 3 keV whichever is larger. |DE=5-15 keV   
 146SM2cL in 1975Si03 measurements                                               
 146SM cL J$As assigned in 1975Oe01 from DWBA analysis                           
-146SM cL T$LABEL=d|s/d|W (mb/sr)                                                
+146SM CL T$LABEL=d|s/d|W (mb/sr)                                                
 146SM cL T$d|s/d|W in unit of mb/sr (max. value from 1975Oe01)                  
 146SM CL S$LABEL=C2S                                                            
 146SM cL S$From 1975Oe01                                                        
@@ -13044,7 +13044,7 @@
 146SM cL E$From 1997Or01, |DE=1-2 keV for states up to 3.5 MeV and |DE=3-5 keV  
 146SM cL L$From 1997Or01                                                        
 146SM2cL for higher excitation energies.                                        
-146SM cL T$LABEL=d|s/d|W                                                        
+146SM CL T$LABEL=d|s/d|W                                                        
 146SM cL T$Value at |W=5|' in units mb/sr                                       
 146SM CL S$LABEL=R                                                              
 146SM cL S$R=(d|s/d|W){-17.5|'}/(d|s/d|W){-5|'}; the ratio R is significant     
@@ -13116,7 +13116,7 @@
 146SM5c  reaction was studied with array consisting of eight HPGe detectors.    
 146SM c  1980Ko07: {+144}Nd(|a,2n|g), E=26 MeV, {+146}Nd({+3}He,3n|g), E=27     
 146SM2c  MeV; measured E|g, I|g, |g(|q), |g|g(t), ce, T{-1/2}. {+146}Sm;        
-146SM3C  deduced levels, J|p, |a. Cyclotron, Ge detectors, solenoidal and       
+146SM3c  deduced levels, J|p, |a. Cyclotron, Ge detectors, solenoidal and       
 146SM4c  double focusing electron spectrometers with Si(Li) detectors.          
 146SM c  1975Si03: {+144}Nd(|a,2n|g), E=22, 25, 27 MeV; measured E|g, I|g,      
 146SM2c  |g|g, I(ce). {+146}Sm; deduced levels, J|p. Ge(Li) and                 
@@ -13160,8 +13160,8 @@
 146SM cL T$From |g|g(t) 1980Ko07 except as noted                                
 146SM cL T(t)$From 0.6<T{-1/2}<1.6 ns (|g(t), 1978Ki11)                         
 146SM DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146SM CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1                  
-146SM2CG AND MR=0.10 FOR THE OTHER MULTIPOLARITIES                              
+146SM cG MR$If no value given it was assumed |d=1.00 for E2/M1                  
+146SM2cG and |d=0.10 for the other multipolarities                              
 146SM  L 0.0         0+                                                         
 146SM  L 747.182   202+                                                         
 146SM  G 747.18    2 100       E2                      0.00473                  
@@ -13327,7 +13327,7 @@
 146SMF G FLAG=e                                                                 
 146SMS G  KC=0.00967 14$LC=0.001632 23$MC=0.000356 5                            
 146SMS G  NC=8.00E-5 12$OC=1.148E-5 16$PC=5.58E-7 8                             
-146SM cG $A{-2}=+0.26 {I7}, A{-4}=-0.03 {I5}; A{-2}=+0.35 7 (1975Si03);         
+146SM cG $A{-2}=+0.26 {I7}, A{-4}=-0.03 {I5}; A{-2}=+0.35 {I7} (1975Si03);      
 146SM2cG A{-2}=-0.26 is a misprint in 1980Ko07; A{-2}=+0.32 {I4}, A{-4}=-0.02   
 146SM2cG {I6} (1978Ki11)                                                        
 146SM  G 788.76    3 100     13E1                      1.63E-3              @   
@@ -13498,7 +13498,7 @@
 146SM  G 1172.8     3100                                                        
 146SMF G FLAG=c                                                                 
 146SM  L 3011.22   13   +                                                       
-146SM CL E$suggested by 1975Si03 only                                           
+146SM cL E$suggested by 1975Si03 only                                           
 146SM  G 788.8      1100                                                    @   
 146SMF G FLAG=d                                                                 
 146SM  L 3014.70   18 3+                                                        
@@ -14071,27 +14071,27 @@
 146EU3cG dataset which obtained from fig. 1 of 1999Id01                         
 146EU cG RI(C)$From {+146}Gd |e+|b{++} decay                                    
 146EU cG M(R)$From RUL                                                          
-146EU CL E$IF |DE|g NOT GIVEN, +-0.30 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146EU cL E$If |DE|g not given, |+0.30 keV assumed for least-squares fitting     
 146EU cL E$From a least-squares fit to E|g, normalized |h{+2}=1.07.             
 146EU cL J$Spin assignment for the levels higher than 3300 keV was made on the  
 146EU2cL basis of angular distribution analysis in 1999Id01                     
 146EU cL T(t)$from |g|g(t) with pulsed beam (1999Id01)                          
-146EU cL E(a)$Possible configuration=|pd{-5/2}\{+-1}|*|nf{-7/2} (1988Er02).     
-146EU cL E(b)$Possible configuration=|pg{-7/2}\{+-1}|*|nf{-7/2} (1988Er02).     
+146EU cL E(a)$Possible configuration=|pd{-5/2}{+-1}|*|nf{-7/2} (1988Er02).      
+146EU cL E(b)$Possible configuration=|pg{-7/2}{+-1}|*|nf{-7/2} (1988Er02).      
 146EU cL E(f)$Possible configuration=|ph{-11/2}|*|nf{-7/2} (1988Er02).          
 146EU cL E(d)$possible configuration=|ph{-11/2}|*|nf{-7/2}|*3{+-}               
 146EU2cL (1988Er02), or |ph{-11/2}|*|ni{-13/2} for the level at 2027 keV,       
 146EU3cL 12{+-}, (1988La18, (|a,d) reaction).                                   
-146EU cL E(e)$Possible configuration=|pd{-5/2}\{+-1}|*|ni{+*}\{-13/2}           
+146EU cL E(e)$Possible configuration=|pd{-5/2}{+-1}|*|ni{+*}{-13/2}             
 146EU2cL (1988Er02)                                                             
 146EU cL E(g)$Possible configuration=                                           
-146EU2cL |pg{-7/2}\{+-1}|*|ni{+*}\{-13/2} (1988Er02)                            
+146EU2cL |pg{-7/2}{+-1}|*|ni{+*}{-13/2} (1988Er02)                              
 146EU cL E(i)$Possible configuration=9{++}|*(|p{+-2}){-{-2}+}   (1988Er02).     
 146EU cL E(j)$Possible configuration=                                           
-146EU2cL 9{++}|*(|pd{+-1}\{-5/2}|*g{+-1}\{-7/2}){-{-6}+} (1988Er02).            
+146EU2cL 9{++}|*(|pd{+-1}{-5/2}|*g{+-1}{-7/2}){-{-6}+} (1988Er02).              
 146EU cL E(k)$Possible configuration=                                           
-146EU2cL [|n(f{-7/2}h{-11/2}i{-13/2})|*|p(d{-5/2}\                              
-146EU3cL {+-1}h{+2}\{-11/2})]{-27{++}} (1999Id01),                              
+146EU2cL [|n(f{-7/2}h{-11/2}i{-13/2})|*|p(d{-5/2}                               
+146EU3cL {+-1}h{+2}{-11/2})]{-27{++}} (1999Id01),                               
 146EU4cL  see systematics of high spin isomers (2005Od03,2002Go06).             
 146EU cL J(A)$Cascades of 377(E3)|)275(M1)|)14.5(M1) and                        
 146EU2cL 294(E3)|)358(M1)|)14.5(M1) |g's from the 666 level to the 4- g.s. (no  
@@ -14107,8 +14107,8 @@
 146EU  XE147SM(A,P4NG)                                                          
 146EU  XF(HI,XNG)                                                               
 146EU DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146EU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146EU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146EU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146EU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146EU PN                                                                     6  
 146EU  L 0.0         4-                4.61 D    3                          a   
 146EUX L XREF=ACDEF                                                             
@@ -14119,7 +14119,7 @@
 146EU cL MOMM1$weighted average of +1.425 {I11} (1985Ah02) and +1.421 {I8}      
 146EU2cL (1993HuZU) (collinear-laser-ion-beam spectroscopy). Others: +1.3 {I2}  
 146EU3cL (1985Va21), +1.7 {I3} (1983Kr19)                                       
-146EU cL MOME2$from (collinear-laser-ion-beam spectroscopy) Q/Q({+153}Eu)=\     
+146EU cL MOME2$from (collinear-laser-ion-beam spectroscopy) Q/Q({+153}Eu)=      
 146EU2cL -0.0743 {I20} (1993HuZU), Q({+153}Eu)=2.412 {I21} (1984Ta04). Other:   
 146EU3cL -0.18 {I6} (1985Ah02)                                                  
 146EU cL T$weighted average of 4.59 d {I3} (1964Ta11) and 4.65 d {I4} (1970Ch09)
@@ -14137,7 +14137,7 @@
 146EU3cL ns (1976Se02), |?0.23 ns (1958Be72).                                   
 146EU  G 114.71    2 100       M1+(E2)   0.04    LT    1.247                    
 146EUB G BM1W>0.040                                                             
-146EU CG MR$from 1973Ga26. |d<0.01 (1963Bo44)                                   
+146EU cG MR$from 1973Ga26. |d<0.01 (1963Bo44)                                   
 146EU  L 230.23     32-                5.8 PS    15                             
 146EUX L XREF=ACD                                                               
 146EU cL J$log| {If{+1u}t}=8.22 in |e decay g.s., 0+ of {+146}Gd; 230.5|g       
@@ -14172,7 +14172,7 @@
 146EU cL J$log| {Ift}=7.24 in |e decay g.s., 0+ of {+146}Gd; 154.6|g            
 146EU2cL M1+(E2) to 2-                                                          
 146EU  G 154.57    2 100       M1(+E2)   0.071   LT    0.537                    
-146EU CG MR$from 1973Ga26. -0.041<|d<-0.018 (1963Bo44)                          
+146EU cG MR$from 1973Ga26. -0.041<|d<-0.018 (1963Bo44)                          
 146EU  L 421.59     7(3,4)-                                                     
 146EUX L XREF=A                                                                 
 146EU cL J$421.6|g M1 to 4-, 76.5|g from (1,2)-                                 
@@ -14444,12 +14444,12 @@
 146EU3c  Cyclotron, mass-separator, Ge(Li), X-ray detectors.                    
 146EU c  1978Ma47,1973Ga26: {+146}Gd |e decay [from Ta(p,X), E=660 MeV];        
 146EU2c  measured E|g, I|g, E(ce), Ice, L-subshell ratios. Deduced              
-146EU3C  levels, J|p, |a, |d. Ge(Li) detector, magnetic |b spectrometer.        
+146EU3c  levels, J|p, |a, |d. Ge(Li) detector, magnetic |b spectrometer.        
 146EU c  1976Se02: {+146}Gd |e decay [from {+144}Sm(|a,2n), E=27 MeV]; measured 
 146EU2c  E|g, I|g, |g|g, |g|g(|q), |g(X-ray) coin, |g(t), T{-1/2}.              
 146EU3c  Deduced levels, J|p, |d.                                               
 146EU c  1970An18: {+146}Gd |e decay; measured E|g, I|g, Ice, K-, L-,           
-146EU2C  M-subshell ratios. Deduced levels, |a, J|p, |d.                        
+146EU2c  M-subshell ratios. Deduced levels, |a, J|p, |d.                        
 146EU c  2013Bh07: {+146}Gd |e decay [from {+144}Sm(|a,2n), E|a=32 MeV];        
 146EU2c  measured E|g, I|g, |g|g-coin, level T{-1/2} by |g|g(t).                
 146EU3c  Deduced levels, J|p, |b feedings, log| {Ift}, configurations.          
@@ -14481,7 +14481,7 @@
 146EU cL E$From a least-squares fit to E|g data; normalized |h{+2}=0.7          
 146EU cL J$From 'Adopted Levels, Gammas'.                                       
 146EU DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146EU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146EU cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146GD  P 0.0         0+                48.27 D   9              1032      7     
 146GD cP $T{-1/2} from 'Adopted Levels', Q(g.s.) from 2012Wa38.                 
 146EU  N 0.469      71.0       1.0       1.0                                    
@@ -14498,12 +14498,12 @@
 146EU  G 114.71    2 94.5    10M1+(E2)   0.04    LT    1.247                    
 146EUS G  KC=1.055 15$LC=0.1510 22$MC=0.0326 5                                  
 146EUS G  NC=0.00747 11$OC=0.001184 17$PC=0.0001167 17                          
-146EU CG ECC$CEK=204 {I12} (1978Ma47); CEK=102 {I5}, CEL1=13, CEL2=0.95 {I15},  
-146EU2CG CEL3=0.26 {I8} (1973Ga26);                                             
-146EU CG $K:L1:L2:L3:M1:M2:M3+:N:O+=100.0 {I35}:13.6 {I5}:1.00 {I15}:<0.3:2.9   
-146EU2CG {I4}:0.32 {I16}:<0.2:0.80 {I11}:0.18 {I8} (1970An18)                   
-146EU cG CC$KC:L1C:L2C:L3C:M1C:M2C:M3C+:NC:(OC+PC)=100.0                        
-146EU2cG {I14}:13.05 {I18}:1.025 {I16}:0.1918 {I60}:2.805 {I40}:0.2474          
+146EU cG ECC$ce(K)=204 {i12} (1978Ma47); ce(K)=102 {i5}, ce(L1)=13, ce(L2)=0.95 
+146EU2cG {i15}, ce(L3)=0.26 {i8} (1973Ga26);                                    
+146EU cG $K:L1:L2:L3:M1:M2:M3+:N:O+=100.0 {i35}:13.6 {i5}:1.00 {i15}:<0.3:2.9   
+146EU2cG {i4}:0.32 {i16}:<0.2:0.80 {i11}:0.18 {i8} (1970An18)                   
+146EU cG CC$|a(K):|a(L1):|a(L2):|a(L3):|a(M1):|a(M2):|a(M3)+:|a(N):(|a(O)+|a(P))
+146EU2cG \=100.0 {I14}:13.05 {I18}:1.025 {I16}:0.1918 {I60}:2.805 {I40}:0.2474  
 146EU3cG {I40}:0.0472 {I40}:0.707 {I12}:0.1233 {I17} from exp. subshell ratios  
 146EU cG MR$from 1973Ga26. |d<0.01 (1963Bo44). |d=0.000 {I8} from exp.          
 146EU2cG subshell ratios                                                        
@@ -14517,14 +14517,14 @@
 146EU  G 115.51    2 94.5    10M1+(E2)   0.022   LT    1.223                    
 146EUS G  KC=1.034 15$LC=0.1478 21$MC=0.0319 5                                  
 146EUS G  NC=0.00731 11$OC=0.001160 17$PC=0.0001144 16                          
-146EU CG ECC$CEK=208 {I12} (1978Ma47); CEK=104 {I4}, CEL1=13.8 {I4}, CEL2=1.1   
-146EU2CG {I1}, CEL3=0.18 {I2} (1973Ga26);                                       
+146EU cG ECC$ce(K)=208 {i12} (1978Ma47); ce(K)=104 {i4}, ce(L1)=13.8 {i4},      
+146EU2cG ce(L2)=1.1 {i1}, ce(L3)=0.18 {i2} (1973Ga26);                          
 146EU cG $K:L1:L2:L3:M1:M2:M3+:N:O+P=102.2                                      
-146EU3CG {I35}:13.6 {I4}:1.02 {I15}:0.10 {I6}:3.0 {I4}:0.27 {I14}:<0.1:0.77     
-146EU4CG {I9}:0.16 {I8} (1970An18)                                              
-146EU CG CC$KC:L1C:L2C:L3C:M1C:M2C:M3C+:NC:(OC+PC)=100.0 {I14}:13.03 {I18}:     
-146EU2CG  1.071 {I22}:0.204 {I17}:2.794 {I40}:0.2406 {I50}:0.0501 {I40}:0.708   
-146EU3CG {I10}:0.1233 {I17} from exp. subshell ratios                           
+146EU3cG {i35}:13.6 {i4}:1.02 {i15}:0.10 {i6}:3.0 {i4}:0.27 {i14}:<0.1:0.77     
+146EU4cG {i9}:0.16 {i8} (1970An18)                                              
+146EU cG CC$|a(K):|a(L1):|a(L2):|a(L3):|a(M1):|a(M2):|a(M3)+:|a(N):(|a(O)+|a(P))
+146EU2cG \=100.0 {i14}:13.03 {i18}: 1.071 {i22}:0.204 {i17}:2.794 {i40}:0.2406  
+146EU3cG {i50}:0.0501 {i40}:0.708 {i10}:0.1233 {i17} from exp. subshell ratios  
 146EU cG MR$from 1973Ga26. |d<0.01 (1963Bo44). |d=0.0000 {I25} from exp.        
 146EU2cG subshell ratios                                                        
 146EU  G 230.51    20  0.19  10[E2]                    0.1347                   
@@ -14541,13 +14541,13 @@
 146EUS G  NC=0.00321 5$OC=0.000509 8$PC=5.02E-5 7                               
 146EU cG RI$|DI|g is not specified by the authors of 1981Ka07, the evaluators   
 146EU2cG assumed |DI|g=1 by analogy with the data for other transitions         
-146EU CG ECC$CEK=100 (1978Ma47); CEK=50 {I3}, CEL1=6.5 {I5}, CEL2=0.50 {I7},    
-146EU2CG CEL3=0.085 {I20} (1973Ga26); K:L1:L2:L3:M1:M2:M3+:N:O+^P=50.7          
-146EU3CG {I30}:6.78 {I20}:0.54 {I9}:<0.1:1.44 {I15}:0.15 {I8}:<0.1:0.42         
-146EU4CG {I8}:<0.1 (1970An18)                                                   
-146EU CG CC$KC:L1C:L2C:L3C:M1C:M2C:M3C+:NC:(OC+PC)=100.0 {I14}:13.02            
-146EU2CG {I18}:1.04 {I30}:0.206 {I30}:2.789 {I40}:0.2444 {I80}:0.0507           
-146EU3CG {I70}:0.708 {I10}:0.1230 17 from exp. subshell ratios                  
+146EU cG ECC$ce(K)=100 (1978Ma47); ce(K)=50 {i3}, ce(L1)=6.5 {i5}, ce(L2)=0.50  
+146EU2cG {i7}, ce(L3)=0.085 {i20} (1973Ga26); K:L1:L2:L3:M1:M2:M3+:N:O+P=50.7   
+146EU3cG {i30}:6.78 {i20}:0.54 {i9}:<0.1:1.44 {i15}:0.15 {i8}:<0.1:0.42         
+146EU4cG {i8}:<0.1 (1970An18)                                                   
+146EU cG CC$|a(K):|a(L1):|a(L2):|a(L3):|a(M1):|a(M2):|a(M3)+:|a(N):(|a(O)+|a(P))
+146EU2cG \=100.0 {i14}:13.02 {i18}:1.04 {i30}:0.206 {i30}:2.789 {i40}:0.2444    
+146EU3cG {i80}:0.0507 {i70}:0.708 {i10}:0.1230 {I17} from exp. subshell ratios  
 146EU cG MR$from 1973Ga26. -0.041<|d<-0.018 (1963Bo44). |d=0.08 {I15} from      
 146EU2cG exp. subshell ratios                                                   
 146EU  L     421.62 7(3)-                                                       
@@ -14639,19 +14639,19 @@
 146EU2cG author's mark that 'the width of arrows is proportional to the         
 146EU3cG intensities of transitions'; systematic inaccuracy |D(I|g+ce)|?0.5 for 
 146EU4cG each transition intensity was estimated.                               
-146EU CL E$IF |DE|g NOT GIVEN, +-0.50 KEV ASSUMED FOR LEAST-SQUARES FIT.        
+146EU cL E$If |DE|g not given, |+0.50 keV assumed for least-squares fit.        
 146EU cL E$From a least-squares fit to E|g's; |DE|g=0.5 assumed by evaluators;  
 146EU2cL normalized |h{+2}=0.91.                                                
 146EU cL J$From the angular distribution analysis and ce measurement            
 146EU cL T(a)$From |g(t) 1980LeZN                                               
 146EU cL T(b)$From |g|g(t) with pulsed beam (1999Id01)                          
 146EU cL E(d)$Possible configuration=                                           
-146EU2cL [|n(f{-7/2}h{-11/2}i{-13/2})|*|p(d{-5/2}\                              
-146EU3cL {+-1}h{+2}\{-11/2})]{-27{++}} (1999Id01),                              
+146EU2cL [|n(f{-7/2}h{-11/2}i{-13/2})|*|p(d{-5/2}                               
+146EU3cL {+-1}h{+2}{-11/2})]{-27{++}} (1999Id01),                               
 146EU4cL  see systematics of high spin isomers (2005Od03,2002Go06).             
 146EU DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146EU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146EU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146EU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146EU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146EU PN                                                                     1  
 146EU  L         0   4-                                                         
 146EU  L 14.5       55-                                                         
@@ -14838,10 +14838,10 @@
 146EU2cG crystal spectrometer (1986Bo23).                                       
 146EU cG M$from |a(exp) (1980Er04); were normalized to |a(K)(377|g, E3)=0.0668  
 146EU2cG (with BrIcc calculated)                                                
-146EU cL E(B)$Possible configuration=|pd{-5/2}\{+-1}|*|nf{-7/2} (1980Er04).     
-146EU cL E(C)$Possible configuration=|pg{-7/2}\{+-1}|*|nf{-7/2} (1980Er04).     
+146EU cL E(B)$Possible configuration=|pd{-5/2}{+-1}|*|nf{-7/2} (1980Er04).      
+146EU cL E(C)$Possible configuration=|pg{-7/2}{+-1}|*|nf{-7/2} (1980Er04).      
 146EU cL E(D)$Possible configuration=|ph{-11/2}|*|nf{-7/2} (1980Er04).          
-146EU CL E$IF |DE|g NOT GIVEN, +-0.30 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146EU cL E$If |DE|g not given, |+0.30 keV assumed for least-squares fitting     
 146EU cL E$From a least-squares fit to E|g                                      
 146EU cL J$From 'Adopted Levels'                                                
 146EU DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
@@ -14947,21 +14947,21 @@
 146EU cL E$From a least-squares fit to E|g's.                                   
 146EU cL E(B)$Measured in (|a,d) reaction only.                                 
 146EU cL J$From 'Adopted Levels'                                                
-146EU cL E(A)$Possible configuration=|pd{-5/2}\{+-1}|*|nf{-7/2} (1988Er02).     
-146EU cL E(C)$Possible configuration=|pg{-7/2}\{+-1}|*|nf{-7/2} (1988Er02).     
+146EU cL E(A)$Possible configuration=|pd{-5/2}{+-1}|*|nf{-7/2} (1988Er02).      
+146EU cL E(C)$Possible configuration=|pg{-7/2}{+-1}|*|nf{-7/2} (1988Er02).      
 146EU cL E(D)$Possible configuration=|ph{-11/2}|*|nf{-7/2} (1988Er02).          
 146EU cL E(f)$possible configuration=|ph{-11/2}|*|nf{-7/2}|*3{+-}               
 146EU2cL (1988Er02).                                                            
-146EU cL E(e)$Possible configuration=|pd{-5/2}\{+-1}|*|ni{+*}\{-13/2}           
+146EU cL E(e)$Possible configuration=|pd{-5/2}{+-1}|*|ni{+*}{-13/2}             
 146EU2cL (1988Er02)                                                             
-146EU cL E(g)$Possible configuration=|pg{+-1}\{-7/2}|*|ni{+*}\{-13/2}           
+146EU cL E(g)$Possible configuration=|pg{+-1}{-7/2}|*|ni{+*}{-13/2}             
 146EU2cL (1988Er02)                                                             
 146EU cL E(i)$Possible configuration=9{++}|*(|p{+-2}){-{-2}+} (1988Er02).       
 146EU cL E(j)$Possible configuration=                                           
-146EU2cL 9{++}|*(|pd{+-1}\{-5/2}|*g{+-1}\{-7/2}){-{-6}+} (1988Er02).            
+146EU2cL 9{++}|*(|pd{+-1}{-5/2}|*g{+-1}{-7/2}){-{-6}+} (1988Er02).              
 146EU DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146EU CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146EU2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146EU cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146EU2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146EU PN                                                                     5  
 146EU  L 0.0         4-                                                     A   
 146EU  L      14.52 95-                                                     A   
@@ -15147,15 +15147,15 @@
 146GD2cG (1987He16).                                                            
 146GD cL E$From a least-squares fit to E|g, normalized |h{+2}=0.62              
 146GD cL E(A)$Sequence of the levels with probable configuration                
-146GD2cL |ph{-11/2}d{+-1}\{-5/2} (1986Ya06)                                     
+146GD2cL |ph{-11/2}d{+-1}{-5/2} (1986Ya06)                                      
 146GD cL E(B)$Sequence of the levels with probable configuration                
-146GD2cL |ph{-11/2}g{+-1}\{-7/2}. The configuration assignments to 3389 keV,    
+146GD2cL |ph{-11/2}g{+-1}{-7/2}. The configuration assignments to 3389 keV,     
 146GD3cL and 3412 keV are ambiguous (1986Ya06)                                  
-146GD cL BAND(C)$ SD-1 BAND (1995Sc31,1990He14,1993Ha19,2001Cl05).              
+146GD CL BAND(C)$ SD-1 BAND (1995Sc31,1990He14,1993Ha19,2001Cl05).              
 146GD2cL Q{-0}=13.9 {I4} (2001Cl05). Percent population=0.65 {I19} (1993Ha19).  
-146GD cL BAND(D)$ SD-2 BAND (1995Sc31,1991Rz01,1993Ha19,2001Cl05).              
+146GD CL BAND(D)$ SD-2 BAND (1995Sc31,1991Rz01,1993Ha19,2001Cl05).              
 146GD2cL Q{-0}=13.9 {I3} (2001Cl05). Percent population=0.39 {I12} (1993Ha19).  
-146GD cL BAND(E)$ SD-3 BAND (?) (1995Sc31).                                     
+146GD CL BAND(E)$ SD-3 BAND (?) (1995Sc31).                                     
 146GD2cL this band belongs to {+147}Gd or {+146}Gd (1995Sc31).                  
 146GD3cL Population=1/8 of SD-1 (1995Sc31).                                     
 146GD  XA146TB EC DECAY (24.1 S)                                                
@@ -15171,7 +15171,7 @@
 146GD  XK(HI,XNG)                                                               
 146GD  XL(HI,XNG):SD                                                            
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146GD CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146GD cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146GD PN                                                                     6  
 146GD  L 0.0         0+                48.27 D   9                              
 146GDX L XREF=-(L)                                                              
@@ -15325,7 +15325,7 @@
 146GD cL E$two levels of 3388.70 {I13}, J|p=3,(1) and 3388.7 {I4}, J|p=2,4      
 146GD2cL stated in 2010CaZZ                                                     
 146GD cL J$1416.7|g D (|DJ=1, not excluded |DJ=2 or 0) to 2+, 357.6|g D         
-146GD2cL (|DJ=1) to 3+, assignment to |ph{-11/2}g{+-1}\{-7/2} multiplet         
+146GD2cL (|DJ=1) to 3+, assignment to |ph{-11/2}g{+-1}{-7/2} multiplet          
 146GD  G 357.6     3  70     13 D                                               
 146GD  G 1416.7    1  100    5  D                                               
 146GD  L 3411.84   10 4+                                                    B   
@@ -16343,7 +16343,7 @@
 146GD cL L$From 1979Al07                                                        
 146GD cL J$From 'Adopted Levels'                                                
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146GD CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146GD cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146GD PN                                                                     1  
 146GD  L 0.0         0+                48.27 D   9     0                        
 146GD cL T$from 'Adopted Levels'                                                
@@ -16421,13 +16421,13 @@
 146GD cL E(d)$Introduced by 1980BrZQ from (|a,6n|g)                             
 146GD cL J(b)$Interpreted as two-phonon excitation by 2010Ca08, 2006CaZX;       
 146GD2cL 3484.7 keV, 6+ |) 1579.4 keV, 3- |) g.s., 0+, E3-E3 cascade discovered 
-146GD cL BAND(A)$Sequence of the levels with probable configuration             
-146GD2cL |ph{-11/2}d{+-1}\{-5/2} (1986Ya06,2010CaZZ)                            
-146GD cL BAND(B)$Sequence of the levels with probable configuration             
-146GD2cL |ph{-11/2}g{+-1}\{-7/2}. The J=9-5 level assignments to the multiplet  
+146GD CL BAND(A)$Sequence of the levels with probable configuration             
+146GD2cL |ph{-11/2}d{+-1}{-5/2} (1986Ya06,2010CaZZ)                             
+146GD CL BAND(B)$Sequence of the levels with probable configuration             
+146GD2cL |ph{-11/2}g{+-1}{-7/2}. The J=9-5 level assignments to the multiplet   
 146GD3cL are the same in 1986Ya06 and 2010CaZZ but differ for J=4 and 3         
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146GD CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146GD cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146GD PN                                                                     5  
 146GD  G 105.5      3 2.5                                                   A   
 146GD cG $A{-2}=+0.04 {I13}, A{-4}=+0.17 {I21}                                  
@@ -17182,7 +17182,7 @@
 146GD c  1980Pa07: {+144}Sm({+12}C,{+10}Be), E=74 MeV; measured {+10}Be{+4+} ion
 146GD2c  spectra, |s(E({+10}Be),|q) at 20|', 25|', 30|'. {+146}Gd; deduced      
 146GD3c  levels. Cyclotron, Enge split-pole spectrograph, gas proportional      
-146GD4c  counter (|DE, E, TOF), FWHM|?100 keV.                                  
+146GD4c  counter (|DE, E, tof), FWHM|?100 keV.                                  
 146GD cL E$Associated by 1980Pa07 with the levels seen in |g ray studies        
 146GD2cL (1978Kl01,1978Og03,1979Kl04), except as noted.                         
 146GD cL E(A)$A state observed in 1980Pa07 but not populated in |g ray studies. 
@@ -17204,7 +17204,7 @@
 146GD2 H CIT=NDS 136, 163 (2016)$CUT=14-Jul-2016$                               
 146GD c  1976Vo07: {+144}Sm({+16}O,{+14}C), E=104 MeV; measured |s(E({+14}C),   
 146GD2c  |q), at 30|'-50|' in 5|' step; FWHM=100-140 keV. Cyclotron, magnetic   
-146GD2c  spectrometer, detector for heavy ions in focal plane (coordinate, TOF, 
+146GD2c  spectrometer, detector for heavy ions in focal plane (coordinate, tof, 
 146GD3c  dE/dx).                                                                
 146GD cL E$Derived by evaluators from fig. 4 of 1976Vo07                        
 146GD cL J$From 'Adopted Levels'. Assigned spins in fig. 9 of 1976Vo07          
@@ -17238,14 +17238,14 @@
 146GD2cG  if otherwise not stated.                                              
 146GD cG E(A)$Placement of 802|g and 781|g reversed as suggested in             
 146GD2cG ({+24}Mg,4n|g) by 1994We01                                             
-146GD CL E$IF |DE|g NOT GIVEN, +-0.30 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146GD cL E$If |DE|g not given, |+0.30 keV assumed for least-squares fitting     
 146GD cL E$From a least-squares fit to E|g; normalized |h{+2}=0.9               
 146GD cL J$From 1978Kl04 and 1980BrZQ; assigned configurations in 1980BrZQ      
 146GD cL T(C)$From |g(t) (1980BrZQ)                                             
-146GD cL J(D)$Probable configuration |ph{-11/2}g{+-1}\{-7/2} (1980BrZQ)         
-146GD cL J(E)$Probable configuration |ph{+2}\{-11/2}j{-0+}\{+-2} (1980BrZQ)     
-146GD cL BAND(A)$Sequence of levels with probable configuration                 
-146GD2cL |ph{-11/2}d{+-1}\{-5/2} (1980BrZQ)                                     
+146GD cL J(D)$Probable configuration |ph{-11/2}g{+-1}{-7/2} (1980BrZQ)          
+146GD cL J(E)$Probable configuration |ph{+2}{-11/2}j{-0+}{+-2} (1980BrZQ)       
+146GD CL BAND(A)$Sequence of levels with probable configuration                 
+146GD2cL |ph{-11/2}d{+-1}{-5/2} (1980BrZQ)                                      
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
 146GD PN                                                                     5  
 146GD  L 0.0         0+                48.27 D   9                              
@@ -17404,7 +17404,7 @@
 146GD cL L         From |s(|q), except L(1579)=3 from syst of L=3 shapes        
 146GD cL L(B)$|s(|q) consistent with L=0+6, as suggested by known 0+ and 6+     
 146GD2cL states at 3484.9 and 3485                                              
-146GD cL S$LABEL=d|s/d|W(20|') mb/sr                                            
+146GD CL S$LABEL=d|s/d|W(20|') mb/sr                                            
 146GD cL S$At E(p)=34.6 MeV                                                     
 146GD  L 0.0                                           0        71              
 146GD  L 1576       3                                  3        8.0             
@@ -17546,21 +17546,21 @@
 146GD2cL From theoretical analysis, 1993Ra07 suggests J=30 or 32. 1995Sc31      
 146GD3cL suggests J>31, presumably from population of normal states by the SD   
 146GD4cL band                                                                   
-146GD cL BAND(A)$ SD-1 BAND (1995Sc31,1990He14,1993Ha19,2001Cl05).              
+146GD CL BAND(A)$ SD-1 BAND (1995Sc31,1990He14,1993Ha19,2001Cl05).              
 146GD2cL Percent population=0.65 {I19} (1993Ha19) in {+122}Sn({+29}Si,5n|g),    
 146GD3cL |?1 (1990He14) in {+110}Pd({+40}Ar,4n|g). Q(intrinsic)=13.9 {I4}       
 146GD4cL (2001Cl05), 12 {I2} (1990He14)                                         
-146GD cL BAND(B)$ SD-2 BAND (1995Sc31,1991Rz01,1993Ha19,2001Cl05). Percent      
+146GD CL BAND(B)$ SD-2 BAND (1995Sc31,1991Rz01,1993Ha19,2001Cl05). Percent      
 146GD2cL population=0.39 {I12} (1993Ha19) in {+122}Sn({+29}Si,5n|g), |?0.7      
 146GD3cL (1991Rz01) in {+110}Pd({+40}Ar,4n|g). Q(intrinsic)=13.9 {I3}           
 146GD4cL (2001Cl05), 8 {I2} (1992StZU)                                          
-146GD cL BAND(C)$ SD-3 BAND (?) (1995Sc31).                                     
+146GD CL BAND(C)$ SD-3 BAND (?) (1995Sc31).                                     
 146GD2cL This band belongs to {+147}Gd or {+146}Gd (1995Sc31).                  
 146GD3cL Population=1/8 of SD-1 (1995Sc31)                                      
 146GD PN                                                                     5  
 146GD  L 0.0           0+                                                       
 146GD  L 0.0+X         J1                                                       
-146GD cL J$J{+|p}\{-1}=33-                                                      
+146GD cL J$J{+|p}{-1}=33-                                                       
 146GDF L FLAG=Aa                                                                
 146GD DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 146GD  L    826.3+X 3  J1+2                                                 A   
@@ -17594,7 +17594,7 @@
 146GD  L  17885.3+X17  J1+30                                                A   
 146GD  G 1553.6    9   0.16  5                                                  
 146GD  L  0.0+Y        J2                                                       
-146GD cL J$J{+|p}\{-2}=32-                                                      
+146GD cL J$J{+|p}{-2}=32-                                                       
 146GD DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 146GDF L FLAG=Bb                                                                
 146GD  L    806.2+Y 3  J2+2                                                 B   
@@ -17690,13 +17690,13 @@
 146GD2cG intensities equal to 10% for all transitions.                          
 146GD cL E$From a least-squares fit to E|g's, normalized |h{+2}=0.9             
 146GD cL J         From 1989StZY                                                
-146GD cL E(A)$State of |ph{-11/2}|nd{+-1}\{-5/2} multiplet, populated by        
-146GD2cL GT transition                                                          
-146GD cL E(B)$State of |nh{-9/2}d{+-1}\{-3/2} multiplet, populated by GT        
+146GD cL E(A)$State of |ph{-11/2}|nd{+-1}{-5/2} multiplet, populated by         
+146GD2cL > transition                                                           
+146GD cL E(B)$State of |nh{-9/2}d{+-1}{-3/2} multiplet, populated by >          
 146GD2cL transition                                                             
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
 146TB  P 0.0+X       5-                24.1 S    5              8320      40    
-146TB CP E$X=150 {I100} from systematics, 2012Au07, Q(g.s.) from 2012Wa38       
+146TB cP E$X=150 {i100} from systematics, 2012Au07, Q(g.s.) from 2012Wa38       
 146GD  N 1.0         1.0       1.0                                              
 146GD cN NR$from |S(I(|g+ce) to g.s.)=100                                       
 146GD PN                                                                     4  
@@ -17847,7 +17847,7 @@
 146GD2cG scheme given in this paper.                                            
 146GD3cG |DE|g=1 keV is assumed by the evaluators.                              
 146GD cG M,MR$From |g(|q), lin pol and |h{+2}-analysis of theirs (1994We01).    
-146GD CL E$IF |DE|g NOT GIVEN, +-0.20 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146GD cL E$If |DE|g not given, |+0.20 keV assumed for least-squares fitting     
 146GD cL E$From a least-squares fit to E|g, normalized |h{+2}=0.33              
 146GD cL J$From 1994We01: the assignment is a result of the |h{+2}-analysis     
 146GD2cL of the angular distribution and the experimental linear polarization   
@@ -17857,142 +17857,142 @@
 146GD2cL (1979Ke03).                                                            
 146GD cL E(C)$g=0.63 {I9} (1979Ha15); +0.7 {I4} (1979Ke03).                     
 146GD DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146GD CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146GD cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146GD PN                                                                     5  
 146GD  L 0.0         0+                                                         
 146GD  L 1579.31   203-                                                     A   
 146GD  G 1579.3      987     2 E3                      0.00216                  
 146GDS G  KC=0.001778 25$LC=0.000262 4$MC=5.71E-5 8                             
 146GDS G  NC=1.310E-5 19$OC=2.01E-6 3$PC=1.278E-7 18$IPC=4.64E-5 7              
-146GD CG $A2=0.254 4, A4=-0.025 6, A6=0.022 7, pol=0.31 5                       
+146GD cG $A{-2}=0.254 {I4}, A{-4}=-0.025 {I6}, A{-6}=0.022 {I7}, pol=0.31 {I5}  
 146GD  L 2657.8     35-                                                         
 146GD  G 1078.5      968     2 E2                      0.00235                  
 146GDS G  KC=0.00199 3$LC=0.000284 4$MC=6.17E-5 9                               
 146GDS G  NC=1.415E-5 20$OC=2.17E-6 3$PC=1.380E-7 20                            
-146GD CG $A2=0.153 4, A4=-0.036 5, pol=0.29 4                                   
+146GD cG $A{-2}=0.153 {I4}, A{-4}=-0.036 {I5}, pol=0.29 {I4}                    
 146GD  L 2982.0     47-                                                     B   
 146GD  G 324.2       1000    1 E2                      0.0476                   
 146GDS G  KC=0.0368 6$LC=0.00836 12$MC=0.00189 3                                
 146GDS G  NC=0.000428 6$OC=6.11E-5 9$PC=2.33E-6 4                               
-146GD CG $A2=0.149 3, A4=-0.036 4, pol=0.32 2                                   
+146GD cG $A{-2}=0.149 {I3}, A{-4}=-0.036 {I4}, pol=0.32 {I2}                    
 146GD  L 3182.3     48-                                                         
 146GD  G 200.2       360     1 M1+E2     +0.151  +4-3  0.284                    
 146GDS G  KC=0.240 4$LC=0.0349 5$MC=0.00759 11                                  
 146GDS G  NC=0.001745 25$OC=0.000270 4$PC=1.774E-5 25                           
-146GD CG $A2=0.005 4, A4=0.004 6, pol=-0.38 4                                   
+146GD cG $A{-2}=0.005 {I4}, A{-4}=0.004 {I6}, pol=-0.38 {I4}                    
 146GD  L 3293.6     48-                                                         
 146GD  G 111.2       71      1 M1+E2                   1.60   12                
 146GDS G  KC=1.06 20$LC=0.41 24$MC=0.10 6                                       
 146GDS G  NC=0.021 13$OC=0.0029 16$PC=6.9E-5 25                                 
-146GD CG $A2=0.345 8, A4=-0.02 1                                                
+146GD cG $A{-2}=0.345 {I8}, A{-4}=-0.02 {I1}                                    
 146GD  G 311.6       487     1 M1+E2     -0.032  +12-130.0864                   
 146GDS G  KC=0.0732 11$LC=0.01033 15$MC=0.00224 4                               
 146GDS G  NC=0.000516 8$OC=8.01E-5 12$PC=5.40E-6 8                              
-146GD CG $A2=-0.252 4, A4=0.005 5, pol=-0.25 2                                  
+146GD cG $A{-2}=-0.252 {I4}, A{-4}=0.005 {I5}, pol=-0.25 {I2}                   
 146GD  L 3428.1     59-                                                         
 146GD  G 134.5       334     1 M1+E2     -0.15   +4-6  0.866                    
 146GDS G  KC=0.727 12$LC=0.109 4$MC=0.0238 10                                   
 146GDS G  NC=0.00547 21$OC=0.00084 3$PC=5.39E-5 10                              
-146GD CG $A2=-0.263 4, A4=0.003 5, pol=-0.11 4                                  
+146GD cG $A{-2}=-0.263 {I4}, A{-4}=0.003 {I5}, pol=-0.11 {I4}                   
 146GD  G 246       1                                                        A   
 146GD  L 3864.5     510+                                                        
 146GD  G 436.4       817     1 E1                      0.00643                  
 146GDS G  KC=0.00548 8$LC=0.000745 11$MC=0.0001605 23                           
 146GDS G  NC=3.68E-5 6$OC=5.63E-6 8$PC=3.58E-7 5                                
-146GD CG $A2=-0.204 3, A4=-0.002 5, pol=0.31 2                                  
+146GD cG $A{-2}=-0.204 {I3}, A{-4}=-0.002 {I5}, pol=0.31 {I2}                   
 146GD  L 4501.6     510+                                                        
 146GD  G 1073.6      58      1 E1                      9.96E-4                  
 146GDS G  KC=0.000854 12$LC=0.0001112 16$MC=2.39E-5 4                           
 146GDS G  NC=5.48E-6 8$OC=8.50E-7 12$PC=5.75E-8 8                               
-146GD CG $A2=-0.14 3, A4=0.04 4, pol=0.30 7                                     
+146GD cG $A{-2}=-0.14 {I3}, A{-4}=0.04 {I4}, pol=0.30 {I7}                      
 146GD  L 4541.0     510+                                                        
 146GD  G 1112.9      63      1 E1                      9.35E-4                  
 146GDS G  KC=0.000800 12$LC=0.0001040 15$MC=2.23E-5 4                           
 146GDS G  NC=5.13E-6 8$OC=7.95E-7 12$PC=5.39E-8 8$IPC=2.91E-6 4                 
-146GD CG $A2=-0.12 4, A4=0.10 5, pol=-0.01 16                                   
+146GD cG $A{-2}=-0.12 {I4}, A{-4}=0.10 {I5}, pol=-0.01 {I16}                    
 146GD  L 4645.4     511(-)                                                      
 146GD  G 780.9       44      1 (E1)                    0.00183                  
 146GDS G  KC=0.001568 22$LC=0.000207 3$MC=4.45E-5 7                             
 146GDS G  NC=1.021E-5 15$OC=1.577E-6 22$PC=1.048E-7 15                          
-146GD CG $A2=-0.40 2, A4=-0.10 3, pol=0.13 6                                    
+146GD cG $A{-2}=-0.40 {I2}, A{-4}=-0.10 {I3}, pol=0.13 {I6}                     
 146GD  L 5094.2     511+                                                        
 146GD  G 592.7       87      1 M1                      0.01646                  
 146GDS G  KC=0.01400 20$LC=0.00193 3$MC=0.000418 6                              
 146GDS G  NC=9.62E-5 14$OC=1.498E-5 21$PC=1.021E-6 15                           
-146GD CG MR$0.00 3; A2=-0.135 11, A4=-0.021 15, pol=-0.21 3                     
+146GD cG MR$0.00 {I3}; A{-2}=-0.135 {I11}, A{-4}=-0.021 {I15}, pol=-0.21 {I3}   
 146GD  G 1229.7      259     1 M1+E2     -1.67   7     0.002084                 
 146GDS G  KC=0.00176 3$LC=0.000243 4$MC=5.25E-5 9                               
 146GDS G  NC=1.205E-5 20$OC=1.87E-6 3$PC=1.237E-7 21$IPC=9.34E-6 14             
-146GD CG $A2=-0.689 7, A4=0.185 9, pol=0.23 4                                   
+146GD cG $A{-2}=-0.689 {I7}, A{-4}=0.185 {I9}, pol=0.23 {I4}                    
 146GD  L 5277.1     511+                                                        
 146GD  G 736       1                                                        A   
 146GD  G 1412.5      60      1 M1+E2                   0.0018 4                 
 146GDS G  KC=0.0015 3$LC=0.00020 4$MC=4.2E-5 8                                  
 146GDS G  NC=9.7E-6 18$OC=1.5E-6 3$PC=1.03E-7 22$IPC=5.0E-5 3                   
-146GD CG $A2=-0.65 2, A4=0.23 3, pol=0.27 6                                     
+146GD cG $A{-2}=-0.65 {I2}, A{-4}=0.23 {I3}, pol=0.27 {I6}                      
 146GD  L 5350.3     512+                                                        
 146GD  G 1485.7      219     1 E2                      1.32E-3                  
 146GDS G  KC=0.001064 15$LC=0.0001451 21$MC=3.13E-5 5                           
 146GDS G  NC=7.19E-6 10$OC=1.113E-6 16$PC=7.38E-8 11$IPC=6.94E-5 10             
-146GD CG $A2=0.284 8, A4=-0.10 1, pol=0.42 6                                    
+146GD cG $A{-2}=0.284 {I8}, A{-4}=-0.10 {I1}, pol=0.42 {I6}                     
 146GD  L 5447.5     512+                                                        
 146GD  G 802.1       65      1 (E1)                    1.74E-3                  
 146GDS G  KC=0.001487 21$LC=0.000196 3$MC=4.21E-5 6                             
 146GDS G  NC=9.67E-6 14$OC=1.494E-6 21$PC=9.95E-8 14                            
-146GD CG $A2=0.54 2, A4=0.09 3, pol=-0.120 5                                    
+146GD cG $A{-2}=0.54 {I2}, A{-4}=0.09 {I3}, pol=-0.120 {I5}                     
 146GD  G 1583.1      62      1 E2                      1.21E-3                  
 146GDS G  KC=0.000944 14$LC=0.0001278 18$MC=2.76E-5 4                           
 146GDS G  NC=6.34E-6 9$OC=9.82E-7 14$PC=6.55E-8 10$IPC=0.0001039 15             
-146GD CG $A2=0.30 2, A4=-0.06 3, pol=0.48 7                                     
+146GD cG $A{-2}=0.30 {I2}, A{-4}=-0.06 {I3}, pol=0.48 {I7}                      
 146GD  L 5528.5     512+                                                        
 146GD  G 434.3       70      1 M1+E2     +0.07   +3-4  0.0362 6                 
 146GDS G  KC=0.0307 5$LC=0.00429 6$MC=0.000930 13                               
 146GDS G  NC=0.000214 3$OC=3.33E-5 5$PC=2.25E-6 4                               
-146GD CG $A2=-0.046 18, A4=0.029 24, pol=-0.13 3                                
+146GD cG $A{-2}=-0.046 {I18}, A{-4}=0.029 {I24}, pol=-0.13 {I3}                 
 146GD  L 5700.2     5(12)+                                                      
 146GD  G 1835.7      51      1 (E2)                    1.05E-3                  
 146GDS G  KC=0.000717 10$LC=9.58E-5 14$MC=2.06E-5 3                             
 146GDS G  NC=4.74E-6 7$OC=7.36E-7 11$PC=4.97E-8 7$IPC=0.000211 3                
-146GD CG $A2=0.30 3, A4=-0.06 3, pol=0.21 12                                    
+146GD cG $A{-2}=0.30 {I3}, A{-4}=-0.06 {I3}, pol=0.21 {I12}                     
 146GD  L 5729.7     5(12)+                                                      
 146GD  G 1865.2      29      1 (E2)                    1.04E-3                  
 146GDS G  KC=0.000696 10$LC=9.29E-5 13$MC=2.00E-5 3                             
 146GDS G  NC=4.60E-6 7$OC=7.14E-7 10$PC=4.83E-8 7$IPC=0.000224 4                
-146GD CG $A2=0.35 4, A4=-0.14 6, pol=0.5 2                                      
+146GD cG $A{-2}=0.35 {I4}, A{-4}=-0.14 {I6}, pol=0.5 {I2}                       
 146GD  L 5791.3     513+                                                        
 146GD  G 343.8       37      1 M1+E2                   0.053  14                
 146GDS G  KC=0.044 13$LC=0.0074 6$MC=0.00163 10                                 
 146GDS G  NC=0.000372 25$OC=5.6E-5 6$PC=3.1E-6 11                               
-146GD CG $A2=0.53 2, A4=0.07 3                                                  
+146GD cG $A{-2}=0.53 {I2}, A{-4}=0.07 {I3}                                      
 146GD  G 440.9       76      1 M1+E2                   0.027  8                 
 146GDS G  KC=0.023 7$LC=0.0036 6$MC=0.00078 12                                  
 146GDS G  NC=0.00018 3$OC=2.7E-5 5$PC=1.6E-6 6                                  
-146GD CG $A2=-0.711 12, A4=0.135 16, pol=0.28 3                                 
+146GD cG $A{-2}=-0.711 {I12}, A{-4}=0.135 {I16}, pol=0.28 {I3}                  
 146GD  G 514.2       148     1 E2                      0.01296                  
 146GDS G  KC=0.01057 15$LC=0.00187 3$MC=0.000415 6                              
 146GDS G  NC=9.45E-5 14$OC=1.400E-5 20$PC=7.10E-7 10                            
-146GD CG $A2=0.262 9, A4=-0.057 12, pol=0.38 4                                  
+146GD cG $A{-2}=0.262 {I9}, A{-4}=-0.057 {I12}, pol=0.38 {I4}                   
 146GD  G 697.1       357     1 E2                      0.00611                  
 146GDS G  KC=0.00508 8$LC=0.000805 12$MC=0.0001766 25                           
 146GDS G  NC=4.04E-5 6$OC=6.09E-6 9$PC=3.49E-7 5                                
-146GD CG $A2=0.250 6, A4=-0.096 8, pol=0.51 4                                   
+146GD cG $A{-2}=0.250 {I6}, A{-4}=-0.096 {I8}, pol=0.51 {I4}                    
 146GD  L 5893.7     514+                                                        
 146GD  G 102.3       70      1                                                  
-146GD CG $A2=-0.337 8, A4=0.002 11                                              
+146GD cG $A{-2}=-0.337 {I8}, A{-4}=0.002 {I11}                                  
 146GD  G 446.2       84      1 E2                      0.0189                   
 146GDS G  KC=0.01525 22$LC=0.00288 4$MC=0.000643 9                              
 146GDS G  NC=0.0001462 21$OC=2.14E-5 3$PC=1.011E-6 15                           
-146GD CG $A2=0.31 1, A4=-0.079 15, pol=0.48 4                                   
+146GD cG $A{-2}=0.31 {I1}, A{-4}=-0.079 {I15}, pol=0.48 {I4}                    
 146GD  G 543.5       73      1 E2                      0.01124                  
 146GDS G  KC=0.00920 13$LC=0.001592 23$MC=0.000352 5                            
 146GDS G  NC=8.03E-5 12$OC=1.194E-5 17$PC=6.21E-7 9                             
-146GD CG $A2=0.27 2, A4=-0.06 3, pol=0.46 4                                     
+146GD cG $A{-2}=0.27 {I2}, A{-4}=-0.06 {I3}, pol=0.46 {I4}                      
 146GD  L 5995.6     614+                                                        
 146GD  G 645.3       114     1 E2                      0.00734                  
 146GDS G  KC=0.00608 9$LC=0.000987 14$MC=0.000217 3                             
 146GDS G  NC=4.96E-5 7$OC=7.45E-6 11$PC=4.15E-7 6                               
 146GD cG E$=654.3 in table 1 is a misprint; =645.3 in fig. 1 (1994We01)         
-146GD CG $A2=0.269 15, A4=-0.064 20, pol=0.47 4                                 
+146GD cG $A{-2}=0.269 {I15}, A{-4}=-0.064 {I20}, pol=0.47 {I4}                  
 146GD  L 6119.7     615+                                                        
 146GD  G 124       1                                                        A   
 146GD  G 226       1                                                        A   
@@ -18002,7 +18002,7 @@
 146GD  G 402.9       23      1 E2                      0.0252                   
 146GDS G  KC=0.0200 3$LC=0.00400 6$MC=0.000894 13                               
 146GDS G  NC=0.000203 3$OC=2.96E-5 5$PC=1.313E-6 19                             
-146GD CG $A2=0.35 4, A4=-0.15 5, pol=0.79 12                                    
+146GD cG $A{-2}=0.35 {I4}, A{-4}=-0.15 {I5}, pol=0.79 {I12}                     
 146GD  G 505       1                                                        A   
 146GD  L 6819.7     617(+)                                                      
 146GD  G 421.3       28      1 (M1+E2)    -0.13  +8-15 0.0390 11                
@@ -18010,36 +18010,36 @@
 146GDS G  NC=0.000231 5$OC=3.59E-5 8$PC=2.42E-6 8                               
 146GD cG MR$the values of |d and |D|d are concluded in parentheses by authors   
 146GD2cG  of 1994We01.                                                          
-146GD CG $A2=-0.44 3, A4=0.10 4                                                 
+146GD cG $A{-2}=-0.44 {I3}, A{-4}=0.10 {I4}                                     
 146GD  L 7033.6     616-                                                        
 146GD  G 913.8       109     1 E1                      1.35E-3                  
 146GDS G  KC=0.001154 17$LC=0.0001513 22$MC=3.25E-5 5                           
 146GDS G  NC=7.46E-6 11$OC=1.155E-6 17$PC=7.75E-8 11                            
-146GD CG $A2=-0.20 1, A4=0.01 2, pol=0.33 3                                     
+146GD cG $A{-2}=-0.20 {I1}, A{-4}=0.01 {I2}, pol=0.33 {I3}                      
 146GD  L 7164.4     617-                                                        
 146GD  G 130.8       36      1 M1+E2     +0.28   +21-5 0.938                    
 146GDS G  KC=0.77 4$LC=0.128 25$MC=0.028 6                                      
 146GDS G  NC=0.0065 13$OC=0.00098 16$PC=5.7E-5 4                                
-146GD CG $A2=-0.291 15, A4=0.00 2, pol=0.7 3                                    
+146GD cG $A{-2}=-0.291 {I15}, A{-4}=0.00 {I2}, pol=0.7 {I3}                     
 146GD  G 766.0       203     1 E1                      0.00190                  
 146GDS G  KC=0.001629 23$LC=0.000215 3$MC=4.63E-5 7                             
 146GDS G  NC=1.062E-5 15$OC=1.640E-6 23$PC=1.089E-7 16                          
-146GD CG $A2=-0.241 7, A4=-0.01 1, pol=0.26 2                                   
+146GD cG $A{-2}=-0.241 {I7}, A{-4}=-0.01 {I1}, pol=0.26 {I2}                    
 146GD  L 7201.5    12                                                           
 146GD  G 803       1                                                        A   
 146GD  L 7512.7     616+                                                        
 146GD  G 1114.2      144     1 M1+E2     +0.2    2     0.0034815                
 146GDS G  KC=0.00297 13$LC=0.000402 16$MC=8.7E-5 4                              
 146GDS G  NC=2.00E-5 8$OC=3.11E-6 12$PC=2.14E-7 10$IPC=5.64E-7 10               
-146GD CG $A2=0.40 2, A4=-0.04 2, pol=0.66 6                                     
+146GD cG $A{-2}=0.40 {I2}, A{-4}=-0.04 {I2}, pol=0.66 {I6}                      
 146GD  L 7565.6     617-                                                        
 146GD  G 1167.2      41      1 E1                      8.69E-4                  
 146GDS G  KC=0.000734 11$LC=9.53E-5 14$MC=2.04E-5 3                             
 146GDS G  NC=4.70E-6 7$OC=7.29E-7 11$PC=4.95E-8 7$IPC=1.310E-5 19               
-146GD CG $A2=-0.23 4, A4=-0.04 5, pol=0.32 6                                    
+146GD cG $A{-2}=-0.23 {I4}, A{-4}=-0.04 {I5}, pol=0.32 {I6}                     
 146GD  L 7658.5     6                                                           
 146GD  G 838.8       37      1                                                  
-146GD CG $A2=0.25 3, A4=0.03 4                                                  
+146GD cG $A{-2}=0.25 {I3}, A{-4}=0.03 {I4}                                      
 146GD  G 1260      1                                                        A   
 146GD  L 7738.2     617+                                                        
 146GD  G 226       1                                                        A   
@@ -18047,59 +18047,59 @@
 146GD  G 260.9       32      1 M1+E2     -0.07   +5-8  0.1387 21                
 146GDS G  KC=0.1174 19$LC=0.01669 24$MC=0.00362 6                               
 146GDS G  NC=0.000834 12$OC=0.0001294 19$PC=8.68E-6 15                          
-146GD CG $A2=-0.35 2, A4=0.03 3, pol=-0.27 9                                    
+146GD cG $A{-2}=-0.35 {I2}, A{-4}=0.03 {I3}, pol=-0.27 {I9}                     
 146GD  L 8029.5     618+                                                        
 146GD  G 291.3       83      1 M1+E2     -0.021  +20-240.1034                   
 146GDS G  KC=0.0876 13$LC=0.01238 18$MC=0.00269 4                               
 146GDS G  NC=0.000618 9$OC=9.60E-5 14$PC=6.47E-6 9                              
-146GD CG $A2=-0.264 10, A4=0.014 14, pol=-0.28 4                                
+146GD cG $A{-2}=-0.264 {I10}, A{-4}=0.014 {I14}, pol=-0.28 {I4}                 
 146GD  G 463.9       9       1 E1                      0.00559                  
 146GDS G  KC=0.00476 7$LC=0.000645 9$MC=0.0001390 20                            
 146GDS G  NC=3.18E-5 5$OC=4.88E-6 7$PC=3.12E-7 5                                
-146GD CG $A2=0.07 2, A4=-0.63 3, pol=0.01 3                                     
+146GD cG $A{-2}=0.07 {I2}, A{-4}=-0.63 {I3}, pol=0.01 {I3}                      
 146GD  G 516.8       52      1 E2                      0.01280                  
 146GDS G  KC=0.01043 15$LC=0.00184 3$MC=0.000409 6                              
 146GDS G  NC=9.31E-5 13$OC=1.380E-5 20$PC=7.02E-7 10                            
-146GD CG $A2=0.01 2, A4=-0.03 2, pol=0.22 3                                     
+146GD cG $A{-2}=0.01 {I2}, A{-4}=-0.03 {I2}, pol=0.22 {I3}                      
 146GD  G 865.1       232     1 E1                      1.50E-3                  
 146GDS G  KC=0.001283 18$LC=0.0001685 24$MC=3.62E-5 5                           
 146GDS G  NC=8.31E-6 12$OC=1.285E-6 18$PC=8.60E-8 12                            
-146GD CG $A2=-0.211 6, A4=-0.02 1, pol=0.31 3                                   
+146GD cG $A{-2}=-0.211 {I6}, A{-4}=-0.02 {I1}, pol=0.31 {I3}                    
 146GD  G 1631.0      34      1 E2                      1.17E-3                  
 146GDS G  KC=0.000893 13$LC=0.0001205 17$MC=2.60E-5 4                           
 146GDS G  NC=5.97E-6 9$OC=9.26E-7 13$PC=6.19E-8 9$IPC=0.0001225 18              
-146GD CG $A2=0.29 4, A4=-0.04 5, pol=0.37 8                                     
+146GD cG $A{-2}=0.29 {I4}, A{-4}=-0.04 {I5}, pol=0.37 {I8}                      
 146GD  L 8076.5    16                                                           
 146GD  G 875       1                                                        A   
 146GD  L 8367.6     618+                                                        
 146GD  G 629.4       22      1 M1+E2     +4.5    +31-420.008  6                 
 146GDS G  KC=0.007 5$LC=0.0011 6$MC=0.00024 11                                  
 146GDS G  NC=5.E-5 3$OC=8.E-6 5$PC=5.E-7 4                                      
-146GD CG $A2=0.35 5, A4=0.18 6, pol=0.5 2                                       
+146GD cG $A{-2}=0.35 {I5}, A{-4}=0.18 {I6}, pol=0.5 {I2}                        
 146GD  G 709.1       207     1                                                  
-146GD CG $A2=0.140 7, A4=0.040 9, pol=0.19 2                                    
+146GD cG $A{-2}=0.140 {I7}, A{-4}=0.040 {I9}, pol=0.19 {I2}                     
 146GD  L 8649.1     719(-)                                                      
 146GD  G 649.9       54      1 (E1)                    0.00267                  
 146GDS G  KC=0.00228 4$LC=0.000304 5$MC=6.53E-5 10                              
 146GDS G  NC=1.498E-5 21$OC=2.31E-6 4$PC=1.516E-7 22                            
-146GD CG $A2=-0.44 2, A4=-0.04 2, pol=0.12 4                                    
+146GD cG $A{-2}=-0.44 {I2}, A{-4}=-0.04 {I2}, pol=0.12 {I4}                     
 146GD  L 8665.2     619+                                                        
 146GD  G 297.6       109     1 M1+E2     -0.086  +23-280.0974                   
 146GDS G  KC=0.0825 12$LC=0.01168 17$MC=0.00253 4                               
 146GDS G  NC=0.000583 9$OC=9.06E-5 13$PC=6.09E-6 9                              
-146GD CG $A2=-0.338 8, A4=0.011 11, pol=-0.20 3                                 
+146GD cG $A{-2}=-0.338 {I8}, A{-4}=0.011 {I11}, pol=-0.20 {I3}                  
 146GD  L 8803.5    19                                                           
 146GD  G 727       1                                                        A   
 146GD  L 8915.0     620-                                                    C   
 146GD  G 885.5       327     30M2+E3     -0.13   +6-4  0.0157124                
 146GDS G  KC=0.01321 21$LC=0.00195 3$MC=0.000426 7                              
 146GDS G  NC=9.82E-5 15$OC=1.523E-5 23$PC=1.017E-6 16                           
-146GD CG $A2=0.17 1, A4=-0.18 1, A6=0.02 1, pol=-0.37 8                         
+146GD cG $A{-2}=0.17 {I1}, A{-4}=-0.18 {I1}, A{-6}=0.02 {I1}, pol=-0.37 {I8}    
 146GD  L 9083.0     720+                                                        
 146GD  G 417.8       79      1 M1+E2     -0.27   +4-6  0.0389 8                 
 146GDS G  KC=0.0330 7$LC=0.00467 8$MC=0.001014 16                               
 146GDS G  NC=0.000233 4$OC=3.62E-5 6$PC=2.41E-6 6                               
-146GD CG $A2=-0.606 11, A4=0.061 15, pol=0.06 3                                 
+146GD cG $A{-2}=-0.606 {I11}, A{-4}=0.061 {I15}, pol=0.06 {I3}                  
 146GD  G 433.9                 (E1)                    0.00652                  
 146GDS G  KC=0.00556 8$LC=0.000755 11$MC=0.0001627 23                           
 146GDS G  NC=3.73E-5 6$OC=5.70E-6 8$PC=3.63E-7 5                                
@@ -18107,15 +18107,15 @@
 146GD  G 309.8       253     1 M1+E2     -0.058  +15-170.0876                   
 146GDS G  KC=0.0743 11$LC=0.01049 15$MC=0.00228 4                               
 146GDS G  NC=0.000524 8$OC=8.14E-5 12$PC=5.48E-6 8                              
-146GD CG $A2=-0.317 5, A4=-0.001 7, pol=-0.25 3                                 
+146GD cG $A{-2}=-0.317 {I5}, A{-4}=-0.001 {I7}, pol=-0.25 {I3}                  
 146GD  L 9253.5     721                                                         
 146GD  G 170.5       20      1                                                  
-146GD CG $A2=-0.39 9, A4=-0.07 11                                               
+146GD cG $A{-2}=-0.39 {I9}, A{-4}=-0.07 {I11}                                   
 146GD  L 9256.5     721-                                                        
 146GD  G 173.5       71      1 E1                      0.0662                   
 146GDS G  KC=0.0560 8$LC=0.00802 12$MC=0.001734 25                              
 146GDS G  NC=0.000394 6$OC=5.90E-5 9$PC=3.37E-6 5                               
-146GD CG $A2=-0.456 9, A4=0.025 13, pol=-0.31 11                                
+146GD cG $A{-2}=-0.456 {I9}, A{-4}=0.025 {I13}, pol=-0.31 {I11}                 
 146GD  L 9481.6     722-                                                        
 146GD  G 257       1                                                        A   
 146GD  L 9494.5    21                                                           
@@ -18125,29 +18125,29 @@
 146GDF G FL=9256.5                                                              
 146GDS G  KC=0.085 23$LC=0.0158 6$MC=0.00351 21                                 
 146GDS G  NC=0.00080 4$OC=0.0001180 17$PC=5.9E-6 21                             
-146GD CG $A2=-0.565 8, A4=0.04 1, pol=-0.10 4                                   
+146GD cG $A{-2}=-0.565 {I8}, A{-4}=0.04 {I1}, pol=-0.10 {I4}                    
 146GD  L 9744.5    21                                                           
 146GD  G 941       1                                                        A   
 146GD  L 9962.1     722-                                                        
 146GD  G 1047.1      77      1 E2                      0.00250                  
 146GDS G  KC=0.00211 3$LC=0.000303 5$MC=6.59E-5 10                              
 146GDS G  NC=1.511E-5 22$OC=2.32E-6 4$PC=1.465E-7 21                            
-146GD CG $A2=0.26 2, A4=-0.08 2, pol=0.41 5                                     
+146GD cG $A{-2}=0.26 {I2}, A{-4}=-0.08 {I2}, pol=0.41 {I5}                      
 146GD  L 10005.7    723-                                                        
 146GD  G 479.4       48      1 M1+E2     -0.47   +10-170.0259 15                
 146GDS G  KC=0.0219 13$LC=0.00314 12$MC=0.000683 25                             
 146GDS G  NC=0.000157 6$OC=2.42E-5 10$PC=1.59E-6 11                             
-146GD CG $A2=-0.82 2, A4=0.07 3, pol=0.04 3                                     
+146GD cG $A{-2}=-0.82 {I2}, A{-4}=0.07 {I3}, pol=0.04 {I3}                      
 146GD  L 10086.4    723-                                                        
 146GD  G 861.5       52      1 E2                      0.00379                  
 146GDS G  KC=0.00318 5$LC=0.000475 7$MC=0.0001037 15                            
 146GDS G  NC=2.37E-5 4$OC=3.62E-6 5$PC=2.20E-7 3                                
-146GD CG $A2=0.28 8, A4=-0.09 3, pol=0.56 7                                     
+146GD cG $A{-2}=0.28 {I8}, A{-4}=-0.09 {I3}, pol=0.56 {I7}                      
 146GD  L 10265.9    723-                                                        
 146GD  G 1041.0      99      1 E2                      0.00253                  
 146GDS G  KC=0.00214 3$LC=0.000307 5$MC=6.67E-5 10                              
 146GDS G  NC=1.531E-5 22$OC=2.35E-6 4$PC=1.482E-7 21                            
-146GD CG $A2=0.30 3, A4=-0.11 3, pol=0.38 6                                     
+146GD cG $A{-2}=0.30 {I3}, A{-4}=-0.11 {I3}, pol=0.38 {I6}                      
 146GD  L 10439.5   21                                                           
 146GD  G 695       1                                                        A   
 146GD  G 945       1                                                        A   
@@ -18155,20 +18155,20 @@
 146GD  G 807.7       36      1 E2                      0.00436                  
 146GDS G  KC=0.00366 6$LC=0.000555 8$MC=0.0001213 17                            
 146GDS G  NC=2.78E-5 4$OC=4.22E-6 6$PC=2.52E-7 4                                
-146GD CG $A2=0.29 6, A4=-0.07 8, pol=0.37 8                                     
+146GD cG $A{-2}=0.29 {I6}, A{-4}=-0.07 {I8}, pol=0.37 {I8}                      
 146GD  G 1288.1      57      1 E2                      1.67E-3                  
 146GDS G  KC=0.001400 20$LC=0.000194 3$MC=4.20E-5 6                             
 146GDS G  NC=9.65E-6 14$OC=1.488E-6 21$PC=9.71E-8 14$IPC=1.79E-5 3              
-146GD CG $A2=0.40 4, A4=-0.14 5, pol=0.46 7                                     
+146GD cG $A{-2}=0.40 {I4}, A{-4}=-0.14 {I5}, pol=0.46 {I7}                      
 146GD  L 11023.1    724+                                                        
 146GD  G 757.1       17      1 E1                      0.00195                  
 146GDS G  KC=0.001668 24$LC=0.000220 3$MC=4.74E-5 7                             
 146GDS G  NC=1.087E-5 16$OC=1.679E-6 24$PC=1.114E-7 16                          
-146GD CG $A2=-0.50 6, A4=0.08 7, pol=0.45 13                                    
+146GD cG $A{-2}=-0.50 {I6}, A{-4}=0.08 {I7}, pol=0.45 {I13}                     
 146GD  G 936.7       69      1 E1                      1.28E-3                  
 146GDS G  KC=0.001101 16$LC=0.0001442 21$MC=3.10E-5 5                           
 146GDS G  NC=7.11E-6 10$OC=1.101E-6 16$PC=7.39E-8 11                            
-146GD CG $A2=-0.33 3, A4=0.02 4, pol=0.34 4                                     
+146GD cG $A{-2}=-0.33 {I3}, A{-4}=0.02 {I4}, pol=0.34 {I4}                      
 146GD  L 11098.5   23                                                           
 146GD  G 659       1                                                        A   
 146GD  L 11243.4    725-                                                        
@@ -18176,56 +18176,56 @@
 146GD  G 977.6       33      1 E2                      0.00289                  
 146GDS G  KC=0.00244 4$LC=0.000354 5$MC=7.70E-5 11                              
 146GDS G  NC=1.765E-5 25$OC=2.70E-6 4$PC=1.686E-7 24                            
-146GD CG $A2=0.48 5, A4=-0.15 6, pol=0.79 8                                     
+146GD cG $A{-2}=0.48 {I5}, A{-4}=-0.15 {I6}, pol=0.79 {I8}                      
 146GD  L 11439.5    725+                                                        
 146GD  G 416.6       16      1 M1+E2     -0.25   +6-8  0.0394 9                 
 146GDS G  KC=0.0333 8$LC=0.00472 9$MC=0.001024 17                               
 146GDS G  NC=0.000236 4$OC=3.65E-5 7$PC=2.44E-6 7                               
-146GD CG $A2=-0.58 6, A4=0.16 7, pol=-0.02 2                                    
+146GD cG $A{-2}=-0.58 {I6}, A{-4}=0.16 {I7}, pol=-0.02 {I2}                     
 146GD  G 669.9       53      1 E1                      0.00250                  
 146GDS G  KC=0.00214 3$LC=0.000285 4$MC=6.12E-5 9                               
 146GDS G  NC=1.404E-5 20$OC=2.16E-6 3$PC=1.425E-7 20                            
-146GD CG $A2=-1.0 3, A4=0.4 4, pol=0.20 2                                       
+146GD cG $A{-2}=-1.0 {I3}, A{-4}=0.4 {I4}, pol=0.20 {I2}                        
 146GD  L 11449      3                                                           
 146GD  G 351       1                                                        A   
 146GD  L 11496.9    7(25)                                                       
 146GD  G 727.1       35      1 (D+Q)                                            
-146GD CG $A2=0.51 3, A4=0.13 4, pol=-0.03 9                                     
+146GD cG $A{-2}=0.51 {I3}, A{-4}=0.13 {I4}, pol=-0.03 {I9}                      
 146GD cG M$assignment is based on A{-2} and A{-4} values (evaluators).          
 146GD  L 11529.0    725-                                                        
 146GD  G 505.6       56      1 E1                      0.00460                  
 146GDS G  KC=0.00392 6$LC=0.000529 8$MC=0.0001139 16                            
 146GDS G  NC=2.61E-5 4$OC=4.01E-6 6$PC=2.58E-7 4                                
-146GD CG $A2=0.019 17, A4=-0.031 23, pol=0.38 3                                 
+146GD cG $A{-2}=0.019 {I17}, A{-4}=-0.031 {I23}, pol=0.38 {I3}                  
 146GD  L 11637.1    726+                                                        
 146GD  G 107.8       8       1 E1                      0.239                    
 146GDS G  KC=0.200 3$LC=0.0300 5$MC=0.00649 9                                   
 146GDS G  NC=0.001469 21$OC=0.000216 3$PC=1.132E-5 16                           
-146GD CG $A2=-0.10 6, A4=0.03 8                                                 
+146GD cG $A{-2}=-0.10 {I6}, A{-4}=0.03 {I8}                                     
 146GD  G 140.2       16      1  (D+Q)                                           
-146GD CG $A2=-0.20 4, A4=0.09 5                                                 
+146GD cG $A{-2}=-0.20 {I4}, A{-4}=0.09 {I5}                                     
 146GD cG M$assigned by the evaluators based on A{-2} and A{-4} values           
 146GD  G 197.8       16      1 M1+E2                   0.26   4                 
 146GDS G  KC=0.20 5$LC=0.045 10$MC=0.0102 25                                    
 146GDS G  NC=0.0023 6$OC=0.00033 6$PC=1.4E-5 5                                  
-146GD CG $A2=-0.32 4, A4=0.11 6, pol=0.06 3                                     
+146GD cG $A{-2}=-0.32 {I4}, A{-4}=0.11 {I6}, pol=0.06 {I3}                      
 146GD  G 393.8       45      1 E1                      0.00819                  
 146GDS G  KC=0.00698 10$LC=0.000952 14$MC=0.000205 3                            
 146GDS G  NC=4.70E-5 7$OC=7.18E-6 10$PC=4.53E-7 7                               
-146GD CG $A2=-0.24 2, A4=-0.02 3, pol=0.39 4                                    
+146GD cG $A{-2}=-0.24 {I2}, A{-4}=-0.02 {I3}, pol=0.39 {I4}                     
 146GD  L 11932.1    727+                                                        
 146GD  G 295.0       101     1 M1+E2     +0.042  +12-130.0999                   
 146GDS G  KC=0.0846 12$LC=0.01197 17$MC=0.00260 4                               
 146GDS G  NC=0.000597 9$OC=9.28E-5 13$PC=6.25E-6 9                              
-146GD CG $A2=-0.167 8, A4=-0.015 11, pol=-0.38 3                                
+146GD cG $A{-2}=-0.167 {I8}, A{-4}=-0.015 {I11}, pol=-0.38 {I3}                 
 146GD  L 12890.3    729+                                                        
 146GD  G 958.2       54      1 E2                      0.00301                  
 146GDS G  KC=0.00254 4$LC=0.000371 6$MC=8.06E-5 12                              
 146GDS G  NC=1.85E-5 3$OC=2.83E-6 4$PC=1.757E-7 25                              
-146GD CG $A2=0.22 2, A4=-0.13 3, pol=0.42 6                                     
+146GD cG $A{-2}=0.22 {I2}, A{-4}=-0.13 {I3}, pol=0.42 {I6}                      
 146GD  L 13695.3    8(30)                                                       
 146GD  G 805.0       22      1                                                  
-146GD CG $A2=0.99 10, A4=0.19 11                                                
+146GD cG $A{-2}=0.99 {I10}, A{-4}=0.19 {I11}                                    
 146GD  L 14013.0   11                                                           
 146GD  G 1123      1                                                        A   
 146GD  L 14175.7   11                                                           
@@ -18263,12 +18263,12 @@
 146TB9c  (2012Au07; systematics).                                               
 146TB c  In framework of shell model, nuclide {+146}Tb has one proton-particle  
 146TB2c  and one neutron-hole with respect to doubly closed {+146}Gd. The       
-146TB3c  ground state has |pd{+-1}\{-5/2}|nd{+-1}\{-3/2} structure. The higher  
+146TB3c  ground state has |pd{+-1}{-5/2}|nd{+-1}{-3/2} structure. The higher    
 146TB4c  lying states should arise from coupling of the odd neutrons in         
 146TB5c  s{-1/2}, d{-3/2} or h{-11/2} and odd protons in the same orbitals,     
 146TB6c  as well as in d{-5/2}. Intense |b{++} feedings of the states between   
 146TB7c  1.7 and 2.2 MeV were observed, these states were populated through     
-146TB8c  (|ph{+2}\{-11/2}){-0+}|)(|ph{-11/2}|nh{-9/2}){-1+} transitions.        
+146TB8c  (|ph{+2}{-11/2}){-0+}|)(|ph{-11/2}|nh{-9/2}){-1+} transitions.         
 146TB c  In the second part of the scheme, the states higher than the isomer    
 146TB2c  J=5- have two quasi-particles configuration, their mixture or          
 146TB3c  many-quasi-particle excitations, also coupling to the excitations of   
@@ -18301,29 +18301,29 @@
 146TB2cL 10+ |) 417.7|g E3 |) 7- |) 205.2|g M1 |) 6- |) 156.7|g M1 |) 5-.       
 146TB cL $Detailed shell-model configurations for many levels are               
 146TB2cL given in table II of 2004Kr14                                          
-146TB cL BAND(A)$Sequence based on J=18+ state.                                 
-146TB2cL Possible configuration=|p(h{+3}\{-11/2}d{+-2}\{-5/2})                  
-146TB3cL |nh{+-1}\{-11/2} and/or |p(h{+3}\{-11/2}g{+-2}\{-7/2})                 
-146TB4cL |nh{+-1}\{-11/2}                                                       
-146TB cL BAND(B)$Sequence based on J=19 state.                                  
-146TB2cL Possible configuration=|ph{-11/2}|n(h{+-3}\{-11/2}f{+2}\{-7/2}).       
-146TB cL BAND(C)$Sequence based on J=(23+) state.                               
-146TB2cL Possible configuration=|p(h{+3}\{-11/2}d{+-2}\{-5/2})                  
-146TB3cL \~#|n(h{+-3}\{-11/2}f{+2}\{-7/2}) and possible magnetic                
+146TB CL BAND(A)$Sequence based on J=18+ state.                                 
+146TB2cL Possible configuration=|p(h{+3}{-11/2}d{+-2}{-5/2})                    
+146TB3cL |nh{+-1}{-11/2} and/or |p(h{+3}{-11/2}g{+-2}{-7/2})                    
+146TB4cL |nh{+-1}{-11/2}                                                        
+146TB CL BAND(B)$Sequence based on J=19 state.                                  
+146TB2cL Possible configuration=|ph{-11/2}|n(h{+-3}{-11/2}f{+2}{-7/2}).         
+146TB CL BAND(C)$Sequence based on J=(23+) state.                               
+146TB2cL Possible configuration=|p(h{+3}{-11/2}d{+-2}{-5/2})                    
+146TB3cL \~#|n(h{+-3}{-11/2}f{+2}{-7/2}) and possible magnetic                  
 146TB4cL dipole rotational band.                                                
 146TB cL E(D)$States of probably two quasi-particle multiplet of                
-146TB2cL configuration=|ph{-11/2}|nh{+-1}\{-11/2}.                              
+146TB2cL configuration=|ph{-11/2}|nh{+-1}{-11/2}.                               
 146TB  XA146DY EC DECAY                                                         
 146TB  XB146TB IT DECAY                                                         
 146TB  XC115IN(34S,3NG)                                                         
 146TB  XD118SN(32S,P3NG)                                                        
 146TB  XE144SM(6LI,4NG)                                                         
 146TB DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146TB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1.                 
+146TB cG MR$If no value given it was assumed |d=1.00 for E2/M1.                 
 146TB PN                                                                     6  
 146TB  L 0.0         1+                8 S       4                              
 146TB2 L %EC+%B+=100                                                            
-146TB cL $configuration=|pd{+-1}\{-5/2}|nd{+-1}\{-3/2} (1987Zu02)               
+146TB cL $configuration=|pd{+-1}{-5/2}|nd{+-1}{-3/2} (1987Zu02)                 
 146TBX L XREF=A                                                                 
 146TB cL J$log| {Ift}=5.24 in {+146}Dy |e decay (J|p=0+); shell model           
 146TB2cL treatment and systematics.                                             
@@ -18502,24 +18502,24 @@
 146TB2cL {I110} higher g.s. (from systematics, 2012Au07).                       
 146TB cL J$from intense feeding of {+146}Gd |e decay: J|p=5- 2658.0 keV         
 146TB2cL level, log| {Ift}=5.1; J|p=4- 2996.6 keV level, log| {Ift}=5.3; J|p=6- 
-146TB3cL 3099.0 keV level, log| {Ift}=5.2 (1989StZY); configuration=\           
-146TB2cL (|ph{-11/2}|ns{+-1}\{-1/2})~#(|ph{-11/2}|nd{+-1}\{-3/2}) (1997Co23)    
+146TB3cL 3099.0 keV level, log| {Ift}=5.2 (1989StZY); configuration=            
+146TB2cL (|ph{-11/2}|ns{+-1}{-1/2})~#(|ph{-11/2}|nd{+-1}{-3/2}) (1997Co23)      
 146TB cL T$from I|g(t) (1993Al03), other: 23 s {I2} (1974Ne01).                 
 146TB  L 18.73+X   13 6-                                                        
 146TBX L XREF=BDE                                                               
 146TB cL J$343.1|g M1+E2 from 7-, 138.0|g M1 from 6-; configuration             
-146TB2cL =(|ph{-11/2}|ns{+-1}\{-1/2})~#(|ph{-11/2}|nd{+-1}\{-3/2}) (1997Co23)   
+146TB2cL =(|ph{-11/2}|ns{+-1}{-1/2})~#(|ph{-11/2}|nd{+-1}{-3/2}) (1997Co23)     
 146TB  G 18.7      5                                                           S
 146TB  L 156.70+X  10 6-                                                    J   
 146TBX L XREF=BDE                                                               
-146TB cL J$configuration=(|ph{-11/2}|ns{+-1}\{-1/2})~#\                         
-146TB2cL (|ph{-11/2}|nd{+-1}\{-3/2}) (1997Co23)                                 
+146TB cL J$configuration=(|ph{-11/2}|ns{+-1}{-1/2})~#\                          
+146TB2cL (|ph{-11/2}|nd{+-1}{-3/2}) (1997Co23)                                  
 146TB  G 138.0     1  30     16M1                      0.878                C   
 146TB  G 156.7     1  100    16M1                      0.614                C   
 146TB  L 361.87+X  13 7-                                                    J   
 146TBX L XREF=BDE                                                               
-146TB cL J$configuration=(|ph{-11/2}|ns{+-1}\{-1/2})~#\                         
-146TB2cL (|ph{-11/2}|nd{+-1}\{-3/2}) (1997Co23)                                 
+146TB cL J$configuration=(|ph{-11/2}|ns{+-1}{-1/2})~#\                          
+146TB2cL (|ph{-11/2}|nd{+-1}{-3/2}) (1997Co23)                                  
 146TB  G 205.2     1   8.4   10M1                      0.291                C   
 146TB  G 343.1     1  100     4M1+E2     1.6     6     0.050  7             C   
 146TB cG MR$Calculated with BriccMixing using ce data (2011Ko08)                
@@ -18528,30 +18528,30 @@
 146TB2 L %IT=100$FLAG=D                                                         
 146TB cL E$the value is not known exactly relative to ground state (930 keV     
 146TB2cL {I110} higher g.s. (from systematics, 2012Au07)).                      
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2} (1997Co23)                  
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2} (1997Co23)                   
 146TB cL T$weighted average from I|g(t) of 1.18 ms {I2} (1989Br22) and 1.24 ms  
 146TB2cL {I3} (2011Ko08)                                                        
 146TB  G 417.7     1  100      E3                      0.0757                   
 146TBB G BE3W=0.335 6                                                           
 146TB  L 804.57+X  24   8+                                                  D   
 146TBX L XREF=E                                                                 
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2} (1997Co23)                  
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2} (1997Co23)                   
 146TB  G 442.7     2 100       E1                      0.00649              E   
 146TB  L 1370.17+X 18 11+                                                   D   
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2} (1997Co23)                  
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2} (1997Co23)                   
 146TB  G 590.60    6  100      M1                      0.0180                   
 146TB  L 2147.40+X 18 11-                                                       
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2}~#3-({+146}Gd) (1997Co23)    
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2}~#3-({+146}Gd) (1997Co23)     
 146TB  G 777.23     2 100      E1                      0.00194                  
 146TB  L 2170.64+X 18 (11-)                                                     
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2}~#3-({+146}Gd) (1997Co23)    
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2}~#3-({+146}Gd) (1997Co23)     
 146TB  G 800.47     3 100      E1                      0.00183                  
 146TB  L 2188.31+X 18 12-                                                       
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2}~#3-({+146}Gd) (1997Co23)    
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2}~#3-({+146}Gd) (1997Co23)     
 146TB  G 40.90     12 7.0     7                                                 
 146TB  G 818.13     3 100     2E1                      1.75E-3                  
 146TB  L 2224.22+X 18(12+)                                                      
@@ -18561,7 +18561,7 @@
 146TB  G 854.05    1  80     30                                                 
 146TB  L 2577.84+X 18 13-                                                       
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{-11/2}|nh{+-1}\{-11/2}~#3-({+146}Gd) (1997Co23)    
+146TB cL J$configuration=|ph{-11/2}|nh{+-1}{-11/2}~#3-({+146}Gd) (1997Co23)     
 146TB  G 389.53     3 100      M1                      0.0522                   
 146TB  L 2760.31+X 23                                                           
 146TBX L XREF=C                                                                 
@@ -18572,12 +18572,12 @@
 146TB  L 3085.18+X 18 (13-)                                                     
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 896.87     3 100      (M1)                    0.00641                  
 146TB  L 3149.64+X 21 (13)-                                                     
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 571.8     1  100      (M1)                    0.0195                   
 146TB  L 3264.44+X 18 (14+)                                                     
 146TBX L XREF=CD                                                                
@@ -18586,18 +18586,18 @@
 146TB  L 3284.34+X 19 14-                                                       
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 199.17    12 7.7    9  D                                               
 146TB  G 706.43    9  100    11M1                      0.01150                  
 146TB  L 3368.02+X 19  15-                                                      
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 83.67     3  100      M1                      3.67                     
 146TB  L 3461.7+X   5  (14)-                                                   ?
 146TBX L XREF=E                                                                 
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 177.6     2           M1                      0.433                E  ?
 146TB cG $not suggested by {+115}In({+34}S,3n|g) (2004Kr14) and                 
 146TB2cG {+118}Sn({+32}S,p3n|g) (2004Xi01) where                                
@@ -18605,7 +18605,7 @@
 146TB  L 3487.86+X 19 16-                                                       
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 119.83    3  100      M1                      1.310                    
 146TB  L 3580.06+X 23 (15+)                                                     
 146TBX L XREF=CD                                                                
@@ -18613,7 +18613,7 @@
 146TB  L 3584.79+X 20 17-                                                       
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pg{+-1}\{-7/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pg{+-1}{-7/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 96.93     3  100      M1                      2.40                     
 146TB  L 3691.73+X 20                                                           
 146TBX L XREF=CDE                                                               
@@ -18630,7 +18630,7 @@
 146TB  L 4115.10+X 21 18-                                                       
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pg{+-1}\{-7/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pg{+-1}{-7/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 530.17    10 100      M1                      0.0236                   
 146TB  L 4140.67+X 20 17-                                                       
 146TBX L XREF=CDE                                                               
@@ -18652,7 +18652,7 @@
 146TB  L 4579.91+X 21 19-                                                       
 146TBX L XREF=CDE                                                               
 146TB cL J$configuration:                                                       
-146TB2cL |ph{+2}\{-11/2}|pg{+-1}\{-7/2}|nh{+-1}\{-11/2} (1997Co23)              
+146TB2cL |ph{+2}{-11/2}|pg{+-1}{-7/2}|nh{+-1}{-11/2} (1997Co23)                 
 146TB  G 464.73     9 100      M1                      0.0331                   
 146TB  L 4690.43+X 20 18+                                                   A   
 146TBX L XREF=CDE                                                               
@@ -18667,7 +18667,7 @@
 146TB  G 177.0     2  100      M1                      0.437                    
 146TB  L 5075.15+X 21 19+                                                   A   
 146TBX L XREF=CDE                                                               
-146TB cL J$configuration=|ph{+3}\{-11/2}|nh{+-1}\{-11/2} (1997Co23)             
+146TB cL J$configuration=|ph{+3}{-11/2}|nh{+-1}{-11/2} (1997Co23)               
 146TB  G 384.77    7  100    14 D                                               
 146TB  G 960.00    12  45     5E1                      1.29E-3                  
 146TB  L 5134.33+X 22 19-                                                       
@@ -18803,19 +18803,19 @@
 146TB PN                                                                     4  
 146TB  L 0.0+X       5-                                                         
 146TB DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
-146TB cL CONF$|ph{-11/2}|nd{+-1}\{-3/2}, probable admixture of                  
-146TB2cL |ph{-11/2}|ns{+-1}\{-1/2} (2011Ko08)                                   
+146TB cL CONF$|ph{-11/2}|nd{+-1}{-3/2}, probable admixture of                   
+146TB2cL |ph{-11/2}|ns{+-1}{-1/2} (2011Ko08)                                    
 146TB cL E$the value is not known exactly relative to ground state (150 keV     
 146TB2cL {I110} higher g.s. (from systematics, 2012Au07)).                      
 146TB  L 18.73+X   13(5-,6-)                                                    
-146TB cL CONF$|ph{-11/2}|ns{+-1}\{-1/2} (2011Ko08,1989Br22)                     
+146TB cL CONF$|ph{-11/2}|ns{+-1}{-1/2} (2011Ko08,1989Br22)                      
 146TB  G 18.7      5 2.1      1[M1]                    48     4                S
 146TBF G FLAG=B                                                                 
 146TBS G  LC=37 4$MC=8.2 7                                                      
 146TBS G  NC=1.89 16$OC=0.290 25$PC=0.0189 16                                   
 146TB cG RI$from intensity balance at the level and [M1] mult.                  
 146TB  L 156.70+X  10(6-)                                                       
-146TB cL CONF$|ph{-11/2}|nd{+-1}\{-5/2} (2011Ko08)                              
+146TB cL CONF$|ph{-11/2}|nd{+-1}{-5/2} (2011Ko08)                               
 146TB  G 138.0      51.5      8 M1                     0.878  16            B   
 146TBS G  KC=0.741 13$LC=0.1075 19$MC=0.0235 4                                  
 146TBS G  NC=0.00543 10$OC=0.000836 15$PC=5.51E-5 10                            
@@ -18823,7 +18823,7 @@
 146TBS G  KC=0.518 8$LC=0.0751 11$MC=0.01640 24                                 
 146TBS G  NC=0.00379 6$OC=0.000584 9$PC=3.85E-5 6                               
 146TB  L 361.87+X  13(7-)                                                       
-146TB cL CONF$|ph{-11/2}|nd{+-1}\{-3/2} (2011Ko08,1989Br22)                     
+146TB cL CONF$|ph{-11/2}|nd{+-1}{-3/2} (2011Ko08,1989Br22)                      
 146TB  G 205.2     2 7.6      9M1                      0.291                B   
 146TBS G  KC=0.245 4$LC=0.0354 5$MC=0.00772 11                                  
 146TBS G  NC=0.00178 3$OC=0.000275 4$PC=1.82E-5 3                               
@@ -18837,7 +18837,7 @@
 146TB  L  779.57+X 16 (10+)            1.20 MS   3                           M1 
 146TB cL E$the value is not known exactly relative to ground state (930 keV     
 146TB2cL {I110} higher g.s. (from systematics, 2012Au07)).                      
-146TB cL CONF$|ph{-11/2}|nh{+-1}\{-11/2} (1989Br22)                             
+146TB cL CONF$|ph{-11/2}|nh{+-1}{-11/2} (1989Br22)                              
 146TB cL T$weighted average of 1.18 ms {I2} (1989Br22) and 1.24 ms {I3}         
 146TB2cL (2011Ko08)                                                             
 146TB  G 417.7     1 100.0   30E3                      0.0757               A   
@@ -18859,7 +18859,7 @@
 146TB c  The level scheme of {+146}Tb contains 97% of the observed {+146}Dy     
 146TB2c  |e decay |g ray intensity (1987Zu02).                                  
 146TB c  Others: 1981Al23, 1993Al03                                             
-146TB CG RI$IF DRI NOT GIVEN, +-10.00% ASSUMED FOR INTENSITY BALANCE            
+146TB cG RI$If |DI|g not given, |+10.00% assumed for intensity balance          
 146TB cG E,TI$Taken from fig. 1 of 1987Zu02; |DE|g=0.2, if E|g|<500 keV, and    
 146TB2cG |DE|g=0.3, if E|g>500 keV (1987Zu02). Transition intensity is given    
 146TB3cG per 100 {+146}Dy decays, |D(I(|g+ce))'s are not stated in 1987Zu02;    
@@ -18867,7 +18867,7 @@
 146TB5cG 10% for all the transitions.                                           
 146TB cG M$From 1987Zu02 (|a(K)exp values were measured but not given)          
 146TB cL E$From a least-squares fit to E|g's; normalized |h{+2}=0.2             
-146TB cL E(A)$Configuration:  |pd{+-1}\{-5/2}|nd{+-1}\{-3/2} (1987Zu02)         
+146TB cL E(A)$Configuration:  |pd{+-1}{-5/2}|nd{+-1}{-3/2} (1987Zu02)           
 146TB cL T$From I|g(t) 1982No08                                                 
 146TB cL J$From 1988ZuZZ.                                                       
 146TB DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
@@ -19043,7 +19043,7 @@
 146TB cG $R{-DCO}=(I{-|g1} at 80|', gated with |g{-2} at 140|') /               
 146TB2cG (I{-|g1} at 140|', gated with |g{-2} at 80|') (obtained from sum gate  
 146TB3cG of 590, 818, 390, and 760 keV dipole transitions, except as noted)     
-146TB cG $Asymmetry parameters |D{-IPDCO}=pol=({Ia}N(perpendicular)-\           
+146TB cG $Asymmetry parameters |D{-IPDCO}=pol=({Ia}N(perpendicular)-            
 146TB2cG N(parallel)) / ({Ia}N(perpend.)+N(parallel)) were measured and         
 146TB3cG specified a polarization; parameter '{Ia}' is a function of E|g        
 146TB4cG (2004Kr14)                                                             
@@ -19065,14 +19065,14 @@
 146TB cL J$From 2004Kr14 based on multipolarities of |g-transitions and the     
 146TB2cL shell model treatment. Detailed shell-model configurations for many    
 146TB3cL levels are given in table II of 2004Kr14                               
-146TB cL BAND(A)$Level sequence based on the J|p=18+ state.                     
-146TB2cL Possible configuration=|p(h{+3}\{-11/2}d{+-2}\{-5/2})|nh{-11/2}{+-1}   
-146TB3cL and/or |p(h{+3}\{-11/2}g{+-2}\{-7/2})|nh{+-1}\{-11/2}                  
-146TB cL BAND(B)$Level sequence based on the J=19 state.                        
-146TB2cL Possible configuration=|ph{-11/2}|n(h{+-3}\{-11/2}f{+2}\{-7/2})        
-146TB cL BAND(C)$Probable magnetic-dipole rotational band                       
+146TB CL BAND(A)$Level sequence based on the J|p=18+ state.                     
+146TB2cL Possible configuration=|p(h{+3}{-11/2}d{+-2}{-5/2})|nh{-11/2}{+-1}     
+146TB3cL and/or |p(h{+3}{-11/2}g{+-2}{-7/2})|nh{+-1}{-11/2}                     
+146TB CL BAND(B)$Level sequence based on the J=19 state.                        
+146TB2cL Possible configuration=|ph{-11/2}|n(h{+-3}{-11/2}f{+2}{-7/2})          
+146TB CL BAND(C)$Probable magnetic-dipole rotational band                       
 146TB2cL based on the state with J|p=(23+). Possible configuration=             
-146TB3cL \|p(h{+3}\{-11/2}d{+-2}\{-5/2})~#|n(h{+-3}\{-11/2}f{+2}\{-7/2})        
+146TB3cL \|p(h{+3}{-11/2}d{+-2}{-5/2})~#|n(h{+-3}{-11/2}f{+2}{-7/2})            
 146TB DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
 146TB PN                                                                     5  
 146TB  L 0.0+X        5-               24.1 S    5                              
@@ -19126,7 +19126,7 @@
 146TB2 G DCO=0.74 5                                                             
 146TB  L 3150.1+X   3                                                           
 146TB cL E$in table 1 (2004Kr14), E(level)=2760.6 is a misprint (according to   
-146TB2cL fig. 1 572.0|g populates 2578.1 keV level), other measurements         
+146TB2cL fig. 1 {I572}.0|g populates 2578.1 keV level), other measurements      
 146TB3cL indicate the same.                                                     
 146TB  G 572.0        2.7    5                                                  
 146TB  L 3264.3+X   3 (14+)                                                     
@@ -19337,7 +19337,7 @@
 146TB3c  made according to obtained |g ray anisotropy and known (1997Co23)      
 146TB4c  multipolarities. Irregular level spacing and many parallel decay       
 146TB5c  branches suggest excitations through the coupling of valence nucleons  
-146TB6c  |ph{-11/2} and |nh{-11/2}\{+-1} with {+146}Gd core. No detail          
+146TB6c  |ph{-11/2} and |nh{-11/2}{+-1} with {+146}Gd core. No detail           
 146TB7c  experimental results have been given, besides the level scheme figure  
 146TB cG E$From fig. 3 of 2004Xi01, |DE|g=0.2 keV is assumed by evaluators for  
 146TB2cG each |g ray                                                            
@@ -19345,7 +19345,7 @@
 146TB2cG according to claim that 'the widths of arrows indicate the relative    
 146TB3cG transition intensities'. Systematic inaccuracy |D(I|g+ce)|?0.5 for     
 146TB4cG each transition intensity is estimated (evaluators).                   
-146TB CL E$IF |DE|g NOT GIVEN, +-0.20 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+146TB cL E$If |DE|g not given, |+0.20 keV assumed for least-squares fitting     
 146TB cL E$From 'Adopted Levels'                                                
 146TB cL J$From 2004Xi01; assigned from |g ray anisotropies (2004Xi01) and      
 146TB2cL multipolarities (1997Co23), no details were given                      
@@ -19502,21 +19502,21 @@
 146TB cL T$From I|g(t) (1993Al03)                                               
 146TB cL E(F)$The value is not known exactly. It is supposed as 150 keV         
 146TB2cL {I100} higher g.s. (from systematics, 2012Au07).                       
-146TB cL E(G)$Configuration=|ph{+3}\{-11/2}|nh{+-1}\{-11/2} was stated of       
-146TB2cL in text of 1997Co23. But |ph{+3}\{-11/2}j{-0}\{+-2}|nh{+-1}\{-11/2}    
+146TB cL E(G)$Configuration=|ph{+3}{-11/2}|nh{+-1}{-11/2} was stated of         
+146TB2cL in text of 1997Co23. But |ph{+3}{-11/2}j{-0}{+-2}|nh{+-1}{-11/2}       
 146TB3cL shown at fig. 1 apparently is a misprint.                              
 146TB cL E(A)$Member of configuration: |ph{-11/2}|ns{-1/2} or                   
-146TB2cL |ph{-11/2}|nd{+-1}\{-3/2}                                              
-146TB cL E(B)$Member of configuration: |ph{-11/2}|nh{+-1}\{-11/2}               
+146TB2cL |ph{-11/2}|nd{+-1}{-3/2}                                               
+146TB cL E(B)$Member of configuration: |ph{-11/2}|nh{+-1}{-11/2}                
 146TB cL E(C)$Member of configuration:                                          
-146TB2cL |ph{+2}\{-11/2}|nh{+-1}\{-11/2}~#3- ({+146}Gd)                         
+146TB2cL |ph{+2}{-11/2}|nh{+-1}{-11/2}~#3- ({+146}Gd)                           
 146TB cL E(D)$Member of configuration:                                          
-146TB2cL |ph{+2}\{-11/2}|pd{+-1}\{-5/2}|nh{+-1}\{-11/2}                         
+146TB2cL |ph{+2}{-11/2}|pd{+-1}{-5/2}|nh{+-1}{-11/2}                            
 146TB cL E(E)$Member of configuration:                                          
-146TB2cL |ph{+2}\{-11/2}|pg{+-1}\{-7/2}|nh{+-1}\{-11/2}                         
+146TB2cL |ph{+2}{-11/2}|pg{+-1}{-7/2}|nh{+-1}{-11/2}                            
 146TB DG CC$FROM BrIcc v2.3a (10-Sep-2014) 2008Ki07, "Frozen Orbitals" appr.    
-146TB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-146TB2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+146TB cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+146TB2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 146TB PN                                                                     1  
 146TB  L 0.0+X       5-                24.1 S    5                          F   
 146TB  L 18.8+X     3 6-                                                    A   
@@ -20693,10 +20693,10 @@
 146HO2cL an isomeric state                                                      
 146HO cL J$ Spin assignment of {+146}Ho                                         
 146HO2cL state is ambiguous: {Ii}) J|p=(6-)                                     
-146HO3cL (|ph{-11/2}|nd{+-1}\{-3/2}) multiplet member was assumed by 2010Ma37   
+146HO3cL (|ph{-11/2}|nd{+-1}{-3/2}) multiplet member was assumed by 2010Ma37    
 146HO4cL on the basis of relative proton branching ratio (equal to 0.9) to the  
 146HO5cL 13/2- and 15/2- levels in {+145}Tb and that the |b-delayed protons     
-146HO6cL de-excite the states populated by allowed GT-transitions of the        
+146HO6cL de-excite the states populated by allowed >-transitions of the         
 146HO7cL precursor (see also 1988WiZN); {Iii}) J|p=(9+,10+,11+) (but J=7-       
 146HO8cL can not be excluded) from strong |e decay to J|p=10+ isomer in         
 146HO9cL {+146}Dy (1982Gu07). The evaluators suggest the first version          
@@ -20735,16 +20735,16 @@
 146ER  N1                      0.15     5                                       
 146ER cN1BR        from 1993To02                                                
 147TM  P268         6(1/2+)            360 US    40             1059      3     
-147TM cP2QP$from 2012WA38                                                       
+147TM cP2QP$from 2012Wa38                                                       
 146ER  N2                      1.0                                              
 146ER cN2BR        from 1993To02                                                
 146ER  L 0.0         0+                1.7 S     6                              
 146ER cL T$from observation of (Ho K| X rays)(|b{++})(t) (1993To05)             
 146ER   P1051.0    24100                                                        
-146ER c PE$weighted average of 1055 {I6} (1982Kl03), 1059 {I10} (1983La27),     
+146ER c PE$ weighted average of 1055 {I6} (1982Kl03), 1059 {I10} (1983La27),    
 146ER2c P 1050 {I4} (1984HoZN), 1050 {I4} (1993Se04), 1045 {I10} (1993To02).    
 146ER   P1113       3100                                                        
-146ER c PE$weighted average of 1117 {I6} (1984HoZN), 1110.8 {I39} (1993Se04).   
+146ER c PE$ weighted average of 1117 {I6} (1984HoZN), 1110.8 {I39} (1993Se04).  
 
 146TM    ADOPTED LEVELS, GAMMAS                                  16NDS    201609
 146TM  H TYP=FUL$AUT=Yu. KHAZOV, A. RODIONOV AND G. SHULYAK$                    
@@ -20768,15 +20768,16 @@
 146TM  L 0.0         (5-)              68 MS     3                              
 146TM2 L %P=?$%EC+%B+=?                                                         
 146TMX L XREF=A$                                                                
-146TM CL J$CONF=53%[|ph{-11/2}~#|ns{-1/2}~#0+]+41%[|ph{-11/2}~#|ns{-1/2}~#2+]+\ 
-146TM2CL 4%[|pf{-7/2}~#|ns{-1/2}~#2+]+2%[|ps{-1/2}~#|n{-11/2}~#0+] (2006Ta08)   
+146TM cL J$configuration=53%[|ph{-11/2}~#|ns{-1/2}~#0+]+41%[|ph{-11/2}~#|ns{-1/2
+146TM2cL \}~#2+]+ 4%[|pf{-7/2}~#|ns{-1/2}~#2+]+2%[|ps{-1/2}~#|n{-11/2}~#0+]     
+146TMxcL (2006Ta08)                                                             
 146TM  L 182       4 (10+)             198 MS    3                          AM1 
 146TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 146TM2 L %P=?$%EC+%B+=?                                                         
 146TMX L XREF=A$                                                                
 146TM cL E$calculated from E(p) proton lines by the evaluators                  
-146TM CL J$CONF=55%[|ph{-11/2}~#|nh{-11/2}~#0+]+42%[|ph{-11/2}~#|nh{-11/2}~#2+]+
-146TM2CL 2.5%[|pf{-7/2}~#|nh{-11/2}~#2+]+0.5% others (2006Ta08)                 
+146TM cL J$configuration=55%[|ph{-11/2}~#|nh{-11/2}~#0+]+42%[|ph{-11/2}~#|nh{-11
+146TM2cL \/2}~#2+]+ 2.5%[|pf{-7/2}~#|nh{-11/2}~#2+]+0.5% others (2006Ta08)      
 146TM cL $Proton branch to excited state E=253 keV {I4}, J|p=(11/2-) of         
 146TM2cL {+145}Er: E(p)=1120 keV {I1}, I(p)=100% {I1}, T{-1/2}(p)=198 ms {I3}   
 146TM3cL (2006Ta08)                                                             
@@ -20835,8 +20836,9 @@
 146TM  L 0.0         (5-)              68 MS     5                              
 146TM2 L %P=?$%EC+%B+=14                                                        
 146TM cL $%|e+%|b{++} estimated in 2006Ta08                                     
-146TM CL J$CONF=53%[|ph{-11/2}~#|ns{-1/2}~#0+]+41%[|ph{-11/2}~#|ns{-1/2}~#2+]+\ 
-146TM2CL 4%[|pf{-7/2}~#|ns{-1/2}~#2+]+2%[|ps{-1/2}~#|n{-11/2}~#0+] (2006Ta08)   
+146TM cL J$configuration=53%[|ph{-11/2}~#|ns{-1/2}~#0+]+41%[|ph{-11/2}~#|ns{-1/2
+146TM2cL \}~#2+]+ 4%[|pf{-7/2}~#|ns{-1/2}~#2+]+2%[|ps{-1/2}~#|n{-11/2}~#0+]     
+146TMxcL (2006Ta08)                                                             
 146TM cL $Proton lines in decay to {+145}Er (2006Ta08): {Ii}) branch E(p)=1191  
 146TM2cL keV {I1}, I(p)=100.0% {I3}, T{-1/2}(p)=68 ms {I2} to the g.s.,         
 146TM3cL J|p=(1/2+), l(p)=5; {Iii}) branch E(p)=1016 keV {I4},                  
@@ -20848,8 +20850,8 @@
 146TM DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 146TM2 L %P=?$%EC+%B+=?                                                         
 146TM cL E$calculated from E(p) proton lines by evaluators                      
-146TM CL J$CONF=55%[|ph{-11/2}~#|nh{-11/2}~#0+]+42%[|ph{-11/2}~#|nh{-11/2}~#2+]+
-146TM2CL 2.5%[|pf{-7/2}~#|nh{-11/2}~#2+]+0.5% others (2006Ta08)                 
+146TM cL J$configuration=55%[|ph{-11/2}~#|nh{-11/2}~#0+]+42%[|ph{-11/2}~#|nh{-11
+146TM2cL \/2}~#2+]+ 2.5%[|pf{-7/2}~#|nh{-11/2}~#2+]+0.5% others (2006Ta08)      
 146TM cL $Proton lines in decay to {+145}Er (2006Ta08): {Ii}) branch E(p)=1120  
 146TM2cL keV {I1}, I(p)=100% {I1}, T{-1/2}(p)=198 ms {I2} to the excited state  
 146TM3cL E=253 keV {I4}, J|p=(11/2-), l(p)=5; {Iii}) branch E(p)=889 keV {I8},  
