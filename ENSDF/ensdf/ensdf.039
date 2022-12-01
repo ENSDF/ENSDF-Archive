@@ -9,39 +9,39 @@
  39  2c  decays have been evaluated for all known nuclides of mass 39           
  39  3c  (Mg,Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti). Detailed evaluated nuclear structure  
  39  4c  information is presented for each reaction and decay and the best      
- 39  5c  values combining all available data are recommended for level energies,
- 39  6c  half-lives, |g-ray energies and intensities, decay properties          
- 39  7c  (energies, intensities and placement of radiations), and other         
- 39  8c  spectroscopic data. The {+39}K, {+39}Ca and {+39}Ar are the most       
+ 39  5c  values combining all available data are recommended for level          
+ 39  6c  energies, half-lives, |g-ray energies and intensities, decay           
+ 39  7c  properties (energies, intensities and placement of radiations), and    
+ 39  8c  other spectroscopic data. The {+39}K, {+39}Ca and {+39}Ar are the most 
  39  9c  extensively studied nuclides; no excited states are known in {+39}Mg   
  39  ac  and {+39}Ti. This work supersedes the earlier full evaluation of A=39  
  39  bc  by B. Singh and J. Cameron (2006Si02).                                 
- 39   c  CUT$Literature available up to January 1, 2018 has been included.      
- 39  2c  The main bibliographic source was the NSR database (2014Pr09) at the   
+ 39   c  CUT$Literature available up to January 1, 2018 has been included.  The 
+ 39  2c  main bibliographic source was the NSR database (2014Pr09) at the       
  39  3c  Brookhaven laboratory webpage: www.nndc.bnl.gov/nsr/                   
  39   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  39  2c  is carried out through computer codes available at NNDC, BNL website:  
- 39  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 39  4c  states in |b{+-} and |e decays have generally been computed from       
- 39  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 39  6c  values are calculated using the log| {Ift} code. The Q values and      
+ 39  3c  www.nndc.bnl.gov. The direct feedings to excited states in |b{+-} and  
+ 39  4c  |e decays have generally been computed from I(|g+ce) intensity         
+ 39  5c  balances at each level; the associated log| {Ift} values are           
+ 39  6c  calculated using the log| {Ift} code. The Q values and                 
  39  7c  particle-separation energies have been adopted from 2017Wa10 (AME-16). 
  39  8c  In cases where weighted averaging procedures have been used, the       
- 39  9c  assigned uncertainty is generally not lower than the lowest uncertainty
- 39  Ac  given in a measurement. Nuclear charge radii have been adopted from    
- 39  Bc  the 2013An02 evaluation. Moments are from 2014StZZ and 2016St14        
- 39  Cc  compilations whenever possible. Theoretical total conversion           
- 39  Dc  coefficients are from the BrIcc code (2008Ki07) for frozen-orbit option
- 39  Ec  with an implicit uncertainty of 1.4% when not stated. Quoted values of 
- 39  FC  calculated neutron emission probabilities are from supplementary       
- 39  GC  material provided by the author of 2003Mo09.                           
+ 39  9c  assigned uncertainty is generally not lower than the lowest            
+ 39  Ac  uncertainty given in a measurement. Nuclear charge radii have been     
+ 39  Bc  adopted from the 2013An02 evaluation. Moments are from 2014StZZ and    
+ 39  Cc  2016St14 compilations whenever possible. Theoretical total conversion  
+ 39  Dc  coefficients are from the BrIcc code (2008Ki07) for frozen-orbit       
+ 39  Ec  option with an implicit uncertainty of 1.4% when not stated. Quoted    
+ 39  Fc  values of calculated neutron emission probabilities are from           
+ 39  Gc  supplementary material provided by the author of 2003Mo09.             
  39   c  ACKN$The author is thankful to the reviewer for his/her critical       
  39  2c  reading of the manuscript and many useful comments, and suggestions.   
  39  3c  The author is also grateful to all compilers of XUNDL datasets that    
  39  4c  have been used in this work.                                           
  39   c  CIT$NDS 149, 1 (2018)                                                  
  39   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 39  2c  Science, U.S. Department of Energy.                                    
+ 39  xc  Science, U.S. Department of Energy.                                    
 
  39MG    ADOPTED LEVELS:NOT OBSERVED                             18NDS    201803
  39MG  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
@@ -68,7 +68,7 @@
  39MG2c  2013Li39, 2006Zh19, 2005Ch71, 1996Re10                                 
  39MG  L  0                             180 NS   LT                            ?
  39MG2 L %N=?$                                                                  
- 39MG CL $ Calculated %N=14.4, %2N=57.8 (2003Mo09)                              
+ 39MG cL $Calculated %n=14.4, %2N=57.8 (2003Mo09)                               
  39MG cL J$7/2- (syst, 2017Au03), (1/2-) (syst, 1997Mo25)                       
  39MG cL T$Estimated from time-of-flight (2007Ba71). Calculated value for       
  39MG2cL |b decay=5.4 ms (2003Mo09)                                             
@@ -309,25 +309,26 @@
  39P     ADOPTED LEVELS, GAMMAS                                  18NDS    201803
  39P   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39P   Q 1.039E4   126.22E3  131.589E4 15-1.498E411    2017WA10                 
- 39P  CQ $Q(B-N)=6020 110, S(2n)=9920 120, S(2p)=37160 210 (2017Wa10)           
+ 39P  cQ $Q(|b{+-}n)=6020 {I110}, s(2n)=9920 {I120}, s(2p)=37160 {I210}         
+ 39P xcQ (2017Wa10)                                                             
  39P   XC40SI B-N DECAY:27.6 MS                                                 
  39P   XA9BE(48CA,XG)                                                           
  39P   XBCOULOMB EXCITATION                                                     
  39P  c  First identification of {+39}P nuclide by 1977Bu11 via U(p,X) reaction 
- 39P  C  MASS MEASUREMENT: 2000SA21, 2001SA72, 1991ZH24                         
- 39P  C  1988MU08: 39P PRODUCED IN FRAGMENTATION OF 86KR BEAM IN                
- 39P 2C  181TA(86KR,^X) AT 45 MEV/NUCLEON. MEASURED T1/2 AND %B-N               
- 39P  C  1998WIZV: 39P PRODUCED BY FRAGMENTATION OF 48CA BEAM IN                
- 39P 2C  9BE(48CA,X) AT 70 MEV/NUCLEON. MEASURED T1/2                           
- 39P  C  1999AI02: 39P BEAM PRODUCED BY FRAGMENTATION OF 55MN BEAM              
- 39P 2C  AT 50, 90 MEV/NUCLEON WITH A 9BE TARGET. MEASURED ENERGY-              
- 39P 3C  INTEGRATED CROSS SECTIONS; DEDUCED STRONG ABSORPTION RADII             
- 39P  C  2004GR20 (ALSO 2003GR22): 39P PRODUCED IN FRAGMENTATION OF 48CA BEAM IN
- 39P 2C  9BE(48CA,^X) E=60 MEV/NUCLEON; ^GANIL. MEASURED B, G, T1/2 USING       
- 39P 3C  ^Si AND ^Ge DETECTORS.                                                 
+ 39P  c  Mass measurement: 2000Sa21, 2001Sa72, 1991Zh24                         
+ 39P  c  1988Mu08: {+39}P produced in fragmentation of {+86}Kr beam in          
+ 39P 2c  {+181}Ta({+86}Kr,X) at 45 MeV/nucleon. Measured T{-1/2} and %|b{+-}n   
+ 39P  c  1998WiZV: {+39}P produced by fragmentation of {+48}Ca beam in          
+ 39P 2c  {+9}Be({+48}Ca,X) at 70 MeV/nucleon. Measured T{-1/2}                  
+ 39P  c  1999Ai02: {+39}P beam produced by fragmentation of {+55}Mn beam        
+ 39P 2c  at 50, 90 MeV/nucleon with a {+9}Be target. Measured energy-           
+ 39P 3c  integrated cross sections; deduced strong absorption radii             
+ 39P  c  2004Gr20 (also 2003Gr22): {+39}P produced in fragmentation of {+48}Ca  
+ 39P 2c  beam in {+9}Be({+48}Ca,X) E=60 MeV/nucleon; GANIL. Measured |b, |g,    
+ 39P 3c  T{-1/2} using Si and Ge detectors.                                     
  39P  c  2000Sa21 (also 2001Sa72): measured mass; reaction: {+181}Ta({+48}Ca,X) 
  39P 2c  at E=60 MeV/nucleon                                                    
- 39P  C  1991ZH24: measured mass; reaction: ^Th(p,^X) E=800 MEV                 
+ 39P  c  1991Zh24: measured mass; reaction: Th(p,X) E=800 MeV                   
  39P  c  Nuclear structure calculations: 2014Wa34, 2011Ka03, 2009Be10, 2009Co21,
  39P 2c  2009No01                                                               
  39P  cG E,RI$From ({+48}Ca,X|g), unless otherwise noted.                       
@@ -340,14 +341,14 @@
  39P X L XREF=CAB                                                               
  39P  cL J$from shell-model prediction (1997Mo25) and systematics of neighboring
  39P 2cL nuclei (2017Au03)                                                      
- 39P  CL T$WEIGHTED AVERAGE OF 0.25 S 8 (2004GR20), 0.32 S 3 (1998WIZV), and    
- 39P 2CL 0.19 S 5 (QUOTED BY 2017AU03 FROM ^Reeder et al., ^P-^Arles conference,
- 39P 3CL p587 (1995) and priv. comm. from authors of this conference report ).  
- 39P 4CL Other: 0.16 S +30-10 (1988MU08)                                        
- 39P  CL %B-N$FROM 2015Bi05 evaluation (adopts value from ^Reeder et al.,       
- 39P 2CL ^P-^Arles conference, p587 (1995) and priv. comm. from authors of this 
- 39P 3CL conference report). OTHER: 41 +32-16 (1988MU08)                        
- 39P  CL $Calculated %B-N=6.4 (2003Mo09)                                        
+ 39P  cL T$weighted average of 0.25 s {I8} (2004Gr20), 0.32 s {I3} (1998WiZV),  
+ 39P 2cL and 0.19 s {I5} (quoted by 2017Au03 from Reeder et al., P-Arles        
+ 39P 3cL conference, p587 (1995) and priv. comm. from authors of this           
+ 39P 4cL conference report ). Other: 0.16 s {I+30-10} (1988Mu08)                
+ 39P  cL %B-N$from 2015Bi05 evaluation (adopts value from Reeder et al.,        
+ 39P 2cL P-Arles conference, p587 (1995) and priv. comm. from authors of this   
+ 39P 3cL conference report). Other: 41 {I+32-16} (1988Mu08)                     
+ 39P  cL $Calculated %|b{+-}n=6.4 (2003Mo09)                                    
  39P   L 355        1 (3/2+)                                                    
  39P X L XREF=CA                                                                
  39P   G 355       1  100                                                   A   
@@ -356,7 +357,7 @@
  39P   L 973       1  (5/2+)            12.6 PS  AP                             
  39P 2 L BE2=0.0097 30                                                          
  39P X L XREF=CAB                                                               
- 39P  CL T$from BE2 and adopted branching ratios                                
+ 39P  cL T$from B(E2) and adopted branching ratios                              
  39P  cL $B(E2) from Coulomb excitation.                                        
  39P   G 619       7  67                                                        
  39P   G 973       1  100       [E2]                                            
@@ -460,7 +461,8 @@
  39P  cP J,T$From Adopted Levels of {+39}P                                      
  39P  cP QP$From 2017Wa10                                                       
  39S   N                         1                                              
- 39S  CN $%B-N=26 8 from Adopted Levels of {+39}P. Other: 41 +32-16 (1988MU08)  
+ 39S  cN $%|b{+-}n=26 {I8} from Adopted Levels of {+39}p. Other: 41 {I+32-16}   
+ 39S xcN (1988Mu08)                                                             
  39S   G 1126.2    7                                                            
  39S   G 1524.6    7                                                            
  39S   L  0           (7/2)-                                                    
@@ -503,22 +505,22 @@
  39S   XF12C(48CA,XG)                                                           
  39S  c  First identification of {+39}S nuclide by 1971Ar32.                    
  39S  c  Other measurements:                                                    
- 39S  C  1971AR32: 232TH(40AR,^X) E=290 MEV                                     
- 39S  C  1980HI01: 39S PRODUCED IN 40AR(N,2P) REACTION                          
- 39S  C  1997FO01: 208PB(37CL,^X) E=230 MEV. MEASURED YIELD OF 39S              
- 39S  C  1999AI02: 39S BEAM PRODUCED BY FRAGMENTATION OF 55MN BEAM              
- 39S 2C  AT 50, 90 MEV/NUCLEON WITH A 9BE TARGET. MEASURED ENERGY-              
- 39S 3C  INTEGRATED CROSS SECTIONS; DEDUCED STRONG ABSORPTION RADII             
+ 39S  c  1971Ar32: {+232}Th({+40}Ar,X) E=290 MeV                                
+ 39S  c  1980Hi01: {+39}S produced in {+40}Ar(n,2p) reaction                    
+ 39S  c  1997Fo01: {+208}Pb({+37}Cl,X) E=230 MeV. Measured yield of {+39}S      
+ 39S  c  1999Ai02: {+39}S beam produced by fragmentation of {+55}Mn beam        
+ 39S 2c  at 50, 90 MeV/nucleon with a {+9}Be target. Measured energy-           
+ 39S 3c  integrated cross sections; deduced strong absorption radii             
  39S  c  2008Kl02: {+39}Cl(|m{+-},|n),{+40}Cl(|m{+-},n|n)                       
- 39S  C  OTHER: 1975KA38                                                        
- 39S  C  FOLLOWING GAMMA RAYS HAVE BEEN ASSIGNED TO THIS NUCLIDE IN             
- 39S 2C  DIFFERENT DECAYS AND REACTIONS; BUT NONE HAS BEEN ASSIGNED             
- 39S 3C  IN A LEVEL SCHEME: 339.88 11, 398.61 14, 465.45 19, 904 7,             
- 39S 4C  1126.2 7, 1524.6 7. NOTE THAT 398.61+1126.2=1524.8;                    
- 39S 5C  FROM 40P B-N DECAY, 339.88G AND 398.61G ARE IN COIN WITH 465.45G,      
- 39S 6C  BUT NOT WITH EACH OTHER; AND 339.88+1126.2=1466.1 WHICH IS CLOSE       
- 39S 7C  TO 1469 GROUP SEEN IN (13C,14O) REACTION                               
- 39S  CG E,RI$FROM 208PB(36S,39SG) (2016CH33), unless otherwise noted.          
+ 39S  c  Other: 1975Ka38                                                        
+ 39S  c  Following |g rays have been assigned to this nuclide in                
+ 39S 2c  different decays and reactions; but none has been assigned             
+ 39S 3c  in a level scheme: 339.88 {I11}, 398.61 {I14}, 465.45 {I19}, 904 {I7}, 
+ 39S 4c  1126.2 {I7}, 1524.6 {I7}. Note that 398.61+1126.2=1524.8;              
+ 39S 5c  from {+40}P |b{+-}n decay, 339.88|g and 398.61|g are in coin with      
+ 39S 6c  465.45|g, but not with each other; and 339.88+1126.2=1466.1 which is   
+ 39S 7c  close to 1469 group seen in ({+13}C,{+14}O) reaction                   
+ 39S  cG E,RI$From {+208}Pb({+36}S,39Sg) (2016Ch33), unless otherwise noted.    
  39S  c  Level scheme is from 2016Ch33 in {+208}Pb({+36}S,{+39}S|g).            
  39S  cL E$From a least-squares fit to |g-ray energies, except where noted.     
  39S  cL J$Based on intensity considerations and comparison to shell model      
@@ -528,10 +530,10 @@
  39S   L 0            (7/2)-           11.5 S    5                              
  39S X L XREF=ABCD                                                              
  39S 2 L %B-=100                                                                
- 39S  CL J$ LOGFT=5.06 TO 5/2- in 39CL; SYSTEMATICS OF GS JPI=7/2- FOR N=23     
- 39S 2CL ISOTONES; PROBABLE |pf{-7/2}{+3} configuration (1989DR03); 7/2- from   
- 39S 3cL shell-model calculations (2016Ch33)                                    
- 39S  DL J$ 1990EN08 QUOTED (3/2,5/2,7/2)- FROM LOGFT=5.1 TO 5/2-               
+ 39S  cL J$log| {Ift}=5.06 to 5/2- in {+39}Cl; systematics of g.s. J|p=7/2- for 
+ 39S 2cL N=23 isotones; probable |pf{-7/2}{+3} configuration (1989Dr03); 7/2-   
+ 39S 3cL from shell-model calculations (2016Ch33)                               
+ 39S  DL J$ 1990En08 QUOTED (3/2,5/2,7/2)- FROM LOGFT=5.1 TO 5/2-               
  39S  cL T$from 1980Hi01.                                                       
  39S   L 58.73     18 (5/2-)                                                    
  39S X L XREF=ABD                                                               
@@ -688,38 +690,38 @@
  39CL2dL activity reported by King et al. (Phys Rev 55, 1118(A) (1939))         
  39CL3dL in {+36}S(|a,p) E=16 MeV reaction.                                     
  39CL4dL 2. D.R. Miller, Ph.D. thesis, UCRL-142 (1948)                          
- 39CL C  OTHER REACTIONS:                                                       
- 39CL C  40AR(MU-,X): 2008Kl02, 2003GL07                                        
- 39CL C  40AR(P,2P) E=1.93, 1.96 MEV; DEDUCED DIBARYON RESONANCE: 1986ER07      
- 39CL C  40AR(P,2P) E=460 MEV. MEASURED SIGMA(THETA), Q VALUE: 1966TY01         
- 39CL C  MAIN REACTIONS FOR PRODUCTION OF 39CL: 40AR(G,P); {+40}Ar(|a,|ap);     
- 39CL2C  37CL(T,P).                                                             
+ 39CL c  Other reactions:                                                       
+ 39CL c  {+40}Ar(|m{+-},X): 2008Kl02, 2003Gl07                                  
+ 39CL c  {+40}Ar(p,2p) E=1.93, 1.96 MeV; deduced dibaryon resonance: 1986Er07   
+ 39CL c  {+40}Ar(p,2p) E=460 MeV. Measured |s(|q), Q value: 1966Ty01            
+ 39CL c  Main reactions for production of {+39}Cl: {+40}Ar(|g,p);               
+ 39CL2c  {+40}Ar(|a,|ap); {+37}Cl(t,p).                                         
  39CL D   OTHER REACTIONS ARE LISTED UNDER 'DOCUMENT' RECORDS                   
  39CL D   IN THIS DATASET IN ENSDF                                              
- 39CL C  1999AI02: 39CL BEAM PRODUCED BY FRAGMENTATION OF 55MN BEAM             
- 39CL2C  AT 50, 90 MEV/NUCLEON WITH A 9BE TARGET. MEASURED ENERGY-              
- 39CL3C  INTEGRATED CROSS SECTIONS; DEDUCED STRONG ABSORPTION RADII             
+ 39CL c  1999Ai02: {+39}Cl beam produced by fragmentation of {+55}Mn beam       
+ 39CL2c  at 50, 90 MeV/nucleon with a {+9}Be target. Measured energy-           
+ 39CL3c  integrated cross sections; deduced strong absorption radii             
  39CL D  CROSS SECTIONS AND YIELDS IN DIFFERENT REACTIONS:                      
- 39CL D  40AR(G,P): 1986SUZZ, 1983SU02, 1979YA11, 1969HO16, 1950HA77, 1949HA53  
- 39CL D  (G,^X): 2000MA75, 1986AR13                                             
- 39CL D  (PI+,^X), (PI-,^X): 1973GA13                                           
- 39CL D  (P,^X): 2011TI03, 2011TI04, 2007KA33, 2007NA31, 2000DA06, 1997VO03,    
- 39CL2D  1983AS05, 1973GA13, 1963HO17, 1952RU23                                 
- 39CL D  (P,2P): 1999NA07                                                       
- 39CL D  (N,NP): 1968HU15                                                       
- 39CL D  (N,3HE): 1979WU11, 1978QA02, 1974DI05                                  
- 39CL D  (N,^X): 1976BL09, 1975KA38                                             
- 39CL D  37CL(T,P): 1972EN01                                                    
- 39CL D  (3HE,^X): 1984HA10                                                     
- 39CL D  40AR(A,AP): 1956PE38                                                   
- 39CL D  (12C,^X): 1996LI47, 1987CH34, 1984HA10                                 
- 39CL D  (37CL,^X): 1997FO01                                                    
- 39CL D  (40AR,^X): 2015MI06, 2012ZH06, 2007NO13, 1986ME05, 1971AR32            
+ 39CL D  40AR(G,P): 1986SuZZ, 1983Su02, 1979Ya11, 1969Ho16, 1950Ha77, 1949Ha53  
+ 39CL D  (G,^X): 2000Ma75, 1986Ar13                                             
+ 39CL D  (PI+,^X), (PI-,^X): 1973Ga13                                           
+ 39CL D  (P,^X): 2011Ti03, 2011Ti04, 2007Ka33, 2007Na31, 2000Da06, 1997Vo03,    
+ 39CL2D  1983As05, 1973Ga13, 1963Ho17, 1952Ru23                                 
+ 39CL D  (P,2P): 1999Na07                                                       
+ 39CL D  (N,NP): 1968Hu15                                                       
+ 39CL D  (N,3HE): 1979Wu11, 1978Qa02, 1974Di05                                  
+ 39CL D  (N,^X): 1976Bl09, 1975Ka38                                             
+ 39CL D  37CL(T,P): 1972En01                                                    
+ 39CL D  (3HE,^X): 1984Ha10                                                     
+ 39CL D  40AR(A,AP): 1956Pe38                                                   
+ 39CL D  (12C,^X): 1996Li47, 1987Ch34, 1984Ha10                                 
+ 39CL D  (37CL,^X): 1997Fo01                                                    
+ 39CL D  (40AR,^X): 2015Mi06, 2012Zh06, 2007No13, 1986Me05, 1971Ar32            
  39CL D  CU(P,X),(A,X),(12C,X),(20NE,X),(40AR,X) E=100, 230 MEV/NUCLEON:        
- 39CL2D  2003YA20                                                               
- 39CL D  CU(7LI,X) E=35 MEV/NUCLEON: 2004DE41                                   
- 39CL D  2H(48CA,X): 2006RO34                                                   
- 39CL D  237NP,238U(P,F): 2013DE37                                              
+ 39CL2D  2003Ya20                                                               
+ 39CL D  CU(7LI,X) E=35 MEV/NUCLEON: 2004De41                                   
+ 39CL D  2H(48CA,X): 2006Ro34                                                   
+ 39CL D  237NP,238U(P,F): 2013De37                                              
  39CL cG E,RI$From (t,p|g), unless otherwise noted. Quoted energy values without
  39CL2cG uncertainties are from level-energy differences. Upper limits of       
  39CL3cG intensities are given for many transitions in (t,p|g); they are not    
@@ -819,10 +821,10 @@
  39CLX L XREF=BCEH                                                              
  39CL cL J$L(pol d, {+3}He)=2 from 0+ and L+1/2 transfer from analyzing power.  
  39CL DL E$ TWO SEPARATE LEVELS AT 2053 20, 5/2+ AND 2060.5 10, 1/2+            
- 39CL2DL WERE ADOPTED BY 1998EN04; WHERE 1/2+ FOR 2060.5 LEVEL ORIGINATED       
- 39CL3DL FROM L=0 FOR A 2100 60 GROUP IN (D,3HE) WORK OF 1969WA03.              
+ 39CL2DL WERE ADOPTED BY 1998En04; WHERE 1/2+ FOR 2060.5 LEVEL ORIGINATED       
+ 39CL3DL FROM L=0 FOR A 2100 60 GROUP IN (D,3HE) WORK OF 1969Wa03.              
  39CL4DL HOWEVER, BASED ON (POL D,3HE) WORK, THE 2100 GROUP                     
- 39CL5DL IN 1969WA03 IS, INSTEAD, ASSOCIATED WITH THE 2233 GROUP IN 1993MA50    
+ 39CL5DL IN 1969Wa03 IS, INSTEAD, ASSOCIATED WITH THE 2233 GROUP IN 1993Ma50    
  39CL  G  2060.1   9  100                                                       
  39CL cG E$weighted average of 2060.3 {I10} from (t,p|g) and 2060.0 {I9} from   
  39CL2cG ({+40}Ar,X|g).                                                         
@@ -892,7 +894,7 @@
  39CL cG E$from ({+40}Ar,X|g)                                                   
  39CL  L 3533.7     6 (5/2+,7/2,9/2+)  0.14 PS   LT                             
  39CLX L XREF=BC                                                                
- 39CL CL J$1110.0|g to (9/2+) and 2232.6|g to (5/2+)                            
+ 39CL cL J$1110.0|g to (9/2+) and 2232.6|g to (5/2+)                            
  39CL  G 1110.0    5  100    17                                                 
  39CL  G 1788.7       55     17                                                 
  39CL  G 2232.4       17     14                                                 
@@ -987,14 +989,14 @@
 
  39CL    37CL(T,P)                     1973WA02                  18NDS    201803
  39CL  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
- 39CL C  JPI(37CL TARGET)=3/2+                                                  
- 39CL C  1973WA02: E=3.4 MEV; MEASURED PROTON SPECTRUM. FWHM=120 KEV            
- 39CL C  1984AN03: E=3.301 MEV. MEASURED SIGMA(THETA), DEDUCED Q VALUE          
- 39CL2C  FROM 2590 GROUP                                                        
- 39CL CL E$FROM PROTON SPECTRUM FIGURE 1 OF 1973WA02                            
- 39CL CL E(A)$1700+1720+1750+1790 FORM AN UNRESOLVED GROUP                      
- 39CL CL E(B)$2420+2490+2590 FORM AN UNRESOLVED GROUP TOGETHER                  
- 39CL2CL WITH 14C GS PEAK                                                       
+ 39CL c  J|p({+37}Cl target)=3/2+                                               
+ 39CL c  1973Wa02: E=3.4 MeV; measured proton spectrum. FWHM=120 keV            
+ 39CL c  1984An03: E=3.301 MeV. Measured |s(|q), deduced Q value                
+ 39CL2c  from 2590 group                                                        
+ 39CL cL E$From proton spectrum figure 1 of 1973Wa02                            
+ 39CL cL E(A)$1700+1720+1750+1790 form an unresolved group                      
+ 39CL cL E(B)$2420+2490+2590 form an unresolved group together                  
+ 39CL2cL with {+14}C g.s. peak                                                  
  39CL c  All data are from 1973Wa02, unless otherwise noted.                    
  39CL  L 0              3/2+                                                    
  39CL cL J$from Adopted Levels                                                  
@@ -1009,10 +1011,10 @@
  39CL  L 2420                                                               B   
  39CL  L 2490                                                               B   
  39CL  L 2590                                                               B   
- 39CL CL E$1984AN03 USED THIS GROUP (WITH ENERGY=2585.8 20 FROM                 
- 39CL2CL (T,PG)) TO DETERMINE Q VALUE=5701.9 25                                 
+ 39CL cL E$1984An03 used this group (with energy=2585.8 {I20} from              
+ 39CL2cL (t,p|g)) to determine Q value=5701.9 {I25}                             
  39CL  L 2830                                                                   
- 39CL CL E$UNRESOLVED FROM 18O GS PEAK                                          
+ 39CL cL E$unresolved from {+18}O g.s. peak                                     
  39CL  L 3120                                                                   
  39CL  L 3340                                                                  ?
  39CL  L 3530                                                                   
@@ -1049,7 +1051,7 @@
  39CL  L 396.42    7  1/2+             1.4 PS    GT                             
  39CL  G 396.42    7  100                                                       
  39CL  L    1301.47 9 (5/2+)           2.1 PS    GT                         A   
- 39CL CL T$ <2.8 NS FROM PG(T)                                                  
+ 39CL cL T$<2.8 ns from p|g(t)                                                  
  39CL  G 905.1     3  6      2                                               C  
  39CL  G 1301.46   10 94     2                                                  
  39CL  L 1695.4    6  5/2-             0.8 PS    +10-4                          
@@ -1065,7 +1067,7 @@
  39CL  G 1348.7       4      LT                                                ?
  39CL  G 1745.03   15 63     4                                               C  
  39CL  L    1786.1013  (7/2-)          1.4 PS    GT                         A   
- 39CL CL T$ <2.8 NS FROM PG(T)                                                  
+ 39CL cL T$<2.8 ns from p|g(t)                                                  
  39CL  G 484.61    10 100                                                       
  39CL  G 1389.7       14     LT                                                ?
  39CL  G 1786.1       9      LT                                                ?
@@ -1106,8 +1108,8 @@
  39CL  G 2093.2       7      LT                                                ?
  39CL  G 2489.6       8      LT                                                ?
  39CL  L     2586.320                  0.21 PS   LT                            ?
- 39CL CL E$ LEVEL UNCERTAIN IN 1973WA02, BUT GROUP SEEN IN (T,P) SPECTRUM       
- 39CL2CL OF 1973WA02 AND 1984AN03                                               
+ 39CL cL E$level uncertain in 1973Wa02, but group seen in (t,p) spectrum        
+ 39CL2cL of 1973Wa02 and 1984An03                                               
  39CL  G 1284.8    20 100                                                    C  
  39CL  L    2834.5725 (11/2+)          1.2 PS    GT                         A   
  39CL  G 344.9        2      LT                                                ?
@@ -1164,13 +1166,13 @@
  39CL2c  441-keV resonance with protons provided by the University of British   
  39CL3c  Columbia 3-MeV Van de Graaff accelerator on metallic lithium. Target   
  39CL4c  was argon gas. |g rays were detected by a NaI(Tl) crystal. Measured    
- 39CL5c  |s(E{-p}). Deduced Q-value=12460 {I100}                                
+ 39CL5c  |s(E{-p}). Deduced Q(|b{+-})value=12460 {I100}                         
  39CL c  1958Gu10: E=15 MeV. Measured |s(|q), possible group at 800 {I200} with 
  39CL2c  J|p=1/2+                                                               
- 39CL c  1951Wi51: E=17.6 MeV. Measured Q-value, possible group at 1 MeV        
- 39CL D  1986SUZZ, 1983SU02: E=10-26 MEV. MEASURED YIELDS                       
- 39CL D  1979YA11: E=30-65 MEV, MEASURED PRODUCTION RATE                        
- 39CL D  1969HO16: E<32.5 MEV. MEASURED SIGMA                                   
+ 39CL c  1951Wi51: E=17.6 MeV. Measured Q(|b{+-})value, possible group at 1 MeV 
+ 39CL D  1986SuZZ, 1983Su02: E=10-26 MEV. MEASURED YIELDS                       
+ 39CL D  1979Ya11: E=30-65 MEV, MEASURED PRODUCTION RATE                        
+ 39CL D  1969Ho16: E<32.5 MEV. MEASURED SIGMA                                   
  39CL cL E,S$From 1965Re08. Four peaks were observed and identified with proton 
  39CL2cL transitions to the ground, first and higher excited states in {+39}Cl  
  39CL CL S$LABEL=SIGMA (mb)                                                     
@@ -1190,9 +1192,9 @@
  39CL6c  Measured |s(E,|q), analyzing powers. Deduced levels, J, |p, L-transfer,
  39CL7c  spectroscopic factors from DWBA analysis. Comparisons with available   
  39CL8c  data.                                                                  
- 39CL c  1969WA03: (d,{+3}He) E=51.7 MeV deuteron beam was produced from the    
+ 39CL c  1969Wa03: (d,{+3}He) E=51.7 MeV deuteron beam was produced from the    
  39CL2c  Karlsruhe cyclotron. Target was natural Ar gas. Reaction products were 
- 39CL3c  detected with a |DE-E telescope of CO{-2}-cooled surface-barrier       
+ 39CL3c  detected with a |DE-E telescope of Co{-2}-cooled surface-barrier       
  39CL4c  counters (FWHM=250 keV). Measured |s(E,|q). Deduced levels, J, |p,     
  39CL5c  L-transfer, spectroscopic factors from DWBA analysis.                  
  39CL c  1975Wa17: (d,{+3}He) E=52 MeV deuteron beam was produced from the      
@@ -1206,66 +1208,66 @@
  39CL cL S$Extracted from comparisons of measured |s(|q) with DWBA predictions  
  39CL2cL in 1993Ma50.                                                           
  39CL cL E(A),J(A),L(A),S(A)$For a wide group in 1993Ma50                       
- 39CL CL E(B)$Very weak or not seen in 1969Wa03                                 
+ 39CL cL E(B)$Very weak or not seen in 1969Wa03                                 
  39CL CL S$LABEL=C2S                                                            
  39CL  L 0            3/2+                             2        2.17            
- 39CL CL S$ 2.00 (1969WA03)                                                     
+ 39CL cL S$2.00 (1969Wa03)                                                      
  39CL  L 393       10 1/2+                             0        1.20            
- 39CL CL S$ 1.20 (1969WA03)                                                     
- 39CL CL E$other: 380 10 (1969WA03)                                             
+ 39CL cL S$1.20 (1969Wa03)                                                      
+ 39CL cL E$other: 380 {I10} (1969Wa03)                                          
  39CL  L 1.16E3    16                                                           
- 39CL CL E$from 1250 +70-250 WEAK GROUP FROM 1969WA03 ONLY. THERE IS            
- 39CL2CL SOME EVIDENCE OF THIS GROUP IN SPECTRUM (FIGURE 2) OF 1993MA50         
+ 39CL cL E$from 1250 {I+70-250} weak group from 1969Wa03 only. There is         
+ 39CL2cL some evidence of this group in spectrum (figure 2) of 1993Ma50         
  39CL  L 1733      19 5/2+&(5/2,7/2)-                  2+3      0.37,0.76       
- 39CL CL E$Multiplet of 1696+1722                                               
- 39CL CL J$L=2+3 FOR 1696+1722 GIVES 5/2-,7/2- FOR                              
- 39CL2CL ONE COMPONENT AND 5/2+ FOR THE OTHER                                   
- 39CL CL L,S$ OTHER: L=3, C2S=0.47 (1969WA03)                                   
- 39CL CL E$other: 1700 20 (1969WA03)                                            
+ 39CL cL E$Multiplet of 1696+1722                                               
+ 39CL cL J$L=2+3 for 1696+1722 gives 5/2-,7/2- for                              
+ 39CL2cL one component and 5/2+ for the other                                   
+ 39CL cL L,S$other: L=3, C{+2}S=0.47 (1969Wa03)                                 
+ 39CL cL E$other: 1700 {I20} (1969Wa03)                                         
  39CL  L 2053      20 5/2+                             2        0.69            
- 39CL CL S$ 0.50 (1969WA03) FOR A 1960 80 GROUP                                 
+ 39CL cL S$0.50 (1969Wa03) for a 1960 {I80} group                               
  39CL  L 2233      20 1/2+                             0        0.26            
- 39CL CL S$ 0.26 (1969WA03) FOR A 2100 60 GROUP                                 
+ 39CL cL S$0.26 (1969Wa03) for a 2100 {I60} group                               
  39CL  L 2495      66 5/2+                             2        0.20            
- 39CL CL E$other: 2450 30 (1969WA03)                                            
- 39CL CL S$ 0.13 (1969WA03)                                                     
+ 39CL cL E$other: 2450 {I30} (1969Wa03)                                         
+ 39CL cL S$0.13 (1969Wa03)                                                      
  39CL  L 3171      10 5/2+,1/2+                        2,0      0.12,0.07       
- 39CL CL L,S$ OTHER: L=(3), C2S=0.08 (1969WA03)                                 
- 39CL CL E$other: 3170 40 (1969WA03)                                            
+ 39CL cL L,S$other: L=(3), C{+2}S=0.08 (1969Wa03)                               
+ 39CL cL E$other: 3170 {I40} (1969Wa03)                                         
  39CL  L 3475      44 5/2+                             2        0.58            
- 39CL CL S$ 0.47 (1969WA03)                                                     
- 39CL CL E$other: 3440 30 (1969WA03)                                            
+ 39CL cL S$0.47 (1969Wa03)                                                      
+ 39CL cL E$other: 3440 {I30} (1969Wa03)                                         
  39CL  L 4013      14 5/2+                             2        1.14            
- 39CL CL S$ 0.99 (1969WA03)                                                     
- 39CL CL E$other: 4020 10 (1969WA03)                                            
+ 39CL cL S$0.99 (1969Wa03)                                                      
+ 39CL cL E$other: 4020 {I10} (1969Wa03)                                         
  39CL  L 4.35E3    10 5/2+                             2        0.13        A   
- 39CL CL E$ 4250-4450 (1993MA50); 4410 50 (1969WA03)                            
- 39CL CL S$ 0.17 (1969WA03)                                                     
+ 39CL cL E$4250-4450 (1993Ma50); 4410 {I50} (1969Wa03)                          
+ 39CL cL S$0.17 (1969Wa03)                                                      
  39CL  L 4.63E3    18 5/2+                             2        0.11        A   
  39CLF L FLAG=B                                                                 
- 39CL CL E$ 4450-4800 (1993MA50); 4890 100 (1969WA03)                           
+ 39CL cL E$4450-4800 (1993Ma50); 4890 {I100} (1969Wa03)                         
  39CL  L 5.18E3    18 5/2+                             2        0.43        A   
- 39CL CL E$ 5000-5350 (1993MA50); 5320 30 (1969WA03)                            
- 39CL CL S$ 0.43 (1969WA03)                                                     
+ 39CL cL E$5000-5350 (1993Ma50); 5320 {I30} (1969Wa03)                          
+ 39CL cL S$0.43 (1969Wa03)                                                      
  39CL  L 5.45E3    10 5/2+                             2        0.24        A   
  39CLF L FLAG=B                                                                 
- 39CL CL E$ 5350-5550 (1993MA50)                                                
+ 39CL cL E$5350-5550 (1993Ma50)                                                 
  39CL  L 5.70E3    15 5/2+                             2        0.76        A   
- 39CL CL E$ 5550-5850 (1993MA50); 5750 30 (1969WA03)                            
- 39CL CL S$ 0.73 (1969WA03)                                                     
+ 39CL cL E$5550-5850 (1993Ma50); 5750 {I30} (1969Wa03)                          
+ 39CL cL S$0.73 (1969Wa03)                                                      
  39CL  L 5.98E3    13 5/2+                             2        0.38        A   
- 39CL CL E$ 5850-6100 (1993MA50); 6020 50 (1969WA03)                            
- 39CL CL S$ 0.38 (1969WA03)                                                     
+ 39CL cL E$5850-6100 (1993Ma50); 6020 {I50} (1969Wa03)                          
+ 39CL cL S$0.38 (1969Wa03)                                                      
  39CL  L 7.6E3     15 5/2+                             2        1.88        A   
  39CLF L FLAG=B                                                                 
- 39CL CL E$ 6100-9000 (1993MA50); 6900 100 (1969WA03)                           
+ 39CL cL E$6100-9000 (1993Ma50); 6900 {I100} (1969Wa03)                         
 
  39CL    40AR(T,A)                     1961JA07                  18NDS    201803
  39CL  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39CL c  1961Ja07: E=2.6 MeV triton beam bombarded a natural argon gas target.  
  39CL2c  Reaction products were analyzed with a magnetic spectrometer and       
  39CL3c  detected by a CsI scintillation counter. Measured E|a. Deduced level,  
- 39CL4c  and Q-value=7259 {I40}                                                 
+ 39CL4c  and Q(|b{+-})value=7259 {I40}                                          
  39CL  L 0               3/2+                                                   
  39CL cL J$from Adopted Levels                                                  
  39CL  L 364       30                                                           
@@ -1377,13 +1379,13 @@
  39AR c  First identification of {+39}Ar nuclide by 1950Br66 from |b-decay      
  39AR2c  spectrum.                                                              
  39AR c  Other reactions:                                                       
- 39AR C  2002OZ03: C(39AR,X): EFFECTIVE RADII MEASURED                          
- 39AR C  1979LO11: 44CA(A,9BE) E=100 MEV: MEASURED SIGMA(THETA)                 
- 39AR C  1979SC02, 1982RA15: 40CA(PI-,P) E=AT REST                              
- 39AR C  1987BL07: 40CA(PI-,P) E=120 MEV, MEASURED SIGMA(THETA)                 
- 39AR C  HYPERFINE STRUCTURE, ISOTOPE SHIFT, ETC: 1996KL04, 1967TR12            
- 39AR D  YIELDS AND CROSS SECTIONS: 1966ST26, 1971AR32, 1974BA16, 1974KO11,     
- 39AR2D  1984BA34, 1987FO02, 2007Na31, 2007No13                                 
+ 39AR c  2002Oz03: C({+39}Ar,x): effective radii measured                       
+ 39AR c  1979Lo11: {+44}Ca(|a,{+9}Be) E=100 MeV: measured |s(|q)                
+ 39AR c  1979Sc02, 1982Ra15: {+40}Ca(|p{+-},p) E=at rest                        
+ 39AR c  1987Bl07: {+40}Ca(|p{+-},p) E=120 MeV, measured |s(|q)                 
+ 39AR c  Hyperfine structure, isotope shift, etc: 1996Kl04, 1967Tr12            
+ 39AR D  YIELDS AND CROSS SECTIONS: 1966St26, 1971Ar32, 1974Ba16, 1974Ko11,     
+ 39AR2D  1984Ba34, 1987Fo02, 2007Na31, 2007No13                                 
  39AR cG E$Values with uncertainties are from {+39}Cl |b{+-} decay below 3287   
  39AR2cG level and from (HI,xn|g) above that; values without uncertainties are  
  39AR3cG from level-energy differences, unless otherwise noted.                 
@@ -1408,8 +1410,8 @@
  39AR  L 0            7/2-             268 Y     8                              
  39ARX L XREF=ABCDEFGHIJKLMNOP                                                  
  39AR2 L %B-=100                                                                
- 39AR2 L MOMM1=-1.588 15 (1996KL04)                                             
- 39AR2 L MOME2=-0.12 3 (1996KL04)                                               
+ 39AR2 L MOMM1=-1.588 15 (1996Kl04)                                             
+ 39AR2 L MOME2=-0.12 3 (1996Kl04)                                               
  39AR cL J$spin from optical hyperfine structure (1967Tr12); parity from        
  39AR2cL L(d,p)=L(p,d)=L(d,t)=L({+3}He,|a)=3                                    
  39AR cL T$from re-evaluation of T{-1/2}=269 d {I3} relative to T{-1/2}=35.1 d  
@@ -1424,18 +1426,18 @@
  39AR3cL 2014StZZ, 2016St14                                                     
  39AR cL $Experimental nuclear charge radius <r{+2}>{+1/2}=3.409 fm {I3}        
  39AR2cL (2013An02, evaluation)                                                 
- 39AR CL $DAVRSQ(38AR,39AR)=0.04 fm{+-2} {I7} (1996KL04)                        
- 39AR DL $ ADOPTED (1977EN02) NEUTRON PICK-UP SPECTROSCOPIC                     
+ 39AR cL $|D<r{+2}>({+38}Ar,{+39}Ar)=0.04 fm{+-2} {i7} (1996Kl04)               
+ 39AR DL $ ADOPTED (1977En02) NEUTRON PICK-UP SPECTROSCOPIC                     
  39AR2DL FACTOR (^S)=1.2 2                                                      
- 39AR DL $ ADOPTED (1977EN02) NEUTRON STRIPPING SPECTROSCOPIC                   
+ 39AR DL $ ADOPTED (1977En02) NEUTRON STRIPPING SPECTROSCOPIC                   
  39AR2DL FACTOR (^S)=0.64 12                                                    
  39AR  L 1267.207   8 3/2-             0.5 NS    LT                             
  39ARX L XREF=ABCDEFGHIJKLMNO                                                   
  39AR cL J$from L(pol d,t)=L(d,p)=L(p,d)=1 and L+1/2 transfer from analyzing    
  39AR2cL powers in (pol d,t)                                                    
  39AR cL T$from |g|g(t) in {+39}Cl |b{+-} decay (1956Pe38)                      
- 39AR DL $ ADOPTED (1977EN02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=0.10 2  
- 39AR DL $ ADOPTED (1977EN02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.57 9
+ 39AR DL $ ADOPTED (1977En02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=0.10 2  
+ 39AR DL $ ADOPTED (1977En02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.57 9
  39AR  G 1267.191  11 100       E2(+M3)  +0.06   4                              
  39AR cG E$others: 1266.5 {I10} from (n,p|g)                                    
  39AR cG M,MR$Q(+O) from |g(|q) in (|a,n|g); polarity from no level-parity      
@@ -1448,8 +1450,8 @@
  39AR cL J$L(pol d,t)=L(d,p)=L(p,d)=L({+3}He,|a)=2 and L-1/2 transfer from      
  39AR2cL analyzing powers in (pol d,t); also L({+3}He,p)=0 from 3/2+            
  39AR cL T$from |g|g(t) {+39}Cl |b{+-} decay (1956Pe38)                         
- 39AR DL $ ADOPTED (1977EN02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=2.0 3   
- 39AR DL $ ADOPTED (1977EN02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.06 3
+ 39AR DL $ ADOPTED (1977En02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=2.0 3   
+ 39AR DL $ ADOPTED (1977En02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.06 3
  39AR  G 250.333   3  100.0  22E1                      9.86E-4                  
  39AR dG E$uncertainty of 3 eV could be under-estimated considering the use of  
  39AR2dG Ge detectors.                                                          
@@ -1491,8 +1493,8 @@
  39AR  L 2358.284  11 1/2+             0.42 PS   GT                             
  39ARX L XREF=ABC(*)E(2347)FHIJ(2380)KM                                         
  39AR cL J$L(d,t)=L(d,p)=L(p,d)=L({+3}He,|a)=0                                  
- 39AR DL $ ADOPTED (1977EN02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=1.0 4   
- 39AR DL $ ADOPTED (1977EN02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.03 1
+ 39AR DL $ ADOPTED (1977En02) NEUTRON PICK-UP SPECTROSCOPIC FACTOR (^S)=1.0 4   
+ 39AR DL $ ADOPTED (1977En02) NEUTRON STRIPPING SPECTROSCOPIC FACTOR (^S)=0.03 1
  39AR  G  840.775  25 5.50   13                                                 
  39AR cG RI$from {+39}Cl |b{+-} decay. Other: 5.3 {I21} from (|a,n|g)           
  39AR  G   1091.056 8 100.0  20                                                 
@@ -1753,7 +1755,7 @@
  39AR cL E$weighted average of 4175 {I8} from (d,|a), 4177 {I8} from (p,d),     
  39AR2cL 4178 {I10} from ({+3}He,|a), 4184 {I10} from (|a,d), and 4180 {I20}    
  39AR3cL from (d,p)                                                             
- 39AR cL J$L(d,p)=1. 3/2- assigned by 1972Se04 in (d,p) based on L=1 and        
+ 39AR cL J$L(d,p)=1. {I3}/2- assigned by 1972Se04 in (d,p) based on L=1 and     
  39AR2cL observed J-dependence (Lee-Schiffer effect).                           
  39AR  L 4255       8 7/2-                                                      
  39ARX L XREF=CDEHIJKO                                                          
@@ -2047,7 +2049,7 @@
  39AR3cL evaluators from energy spectra.                                        
  39AR cL E(C)$Dominant transition; interpreted as analog of {+37}Cl g.s.        
  39AR cL J$From Adopted Levels                                                  
- 39AR cL S$LABEL=d|s/d|W (|mb/sr)                                               
+ 39AR CL S$LABEL=d|s/d|W (|mb/sr)                                               
  39AR cL S$At 19 MeV, |q=10|'. Uncertainty is about 20%.                        
  39AR cL S(A)$Weak group                                                        
  39AR  L 0            7/2-                             1+3+5    104             
@@ -2120,7 +2122,7 @@
  39AR cL E$From 1977To18, unless otherwise noted.                               
  39AR cL E(C),S(D)$Weighted average from 1977Na10 and 1977To18                  
  39AR cL L$From 1977Na10, unless otherwise noted.                               
- 39AR cL S$LABEL=d|s/d|W (mb/sr)                                                
+ 39AR CL S$LABEL=d|s/d|W (mb/sr)                                                
  39AR cL S$From 1977To18 at 10|', unless otherwise noted.                       
  39AR cL E(B),S(A)$From 1977Na10                                                
  39AR cL J$From 1977Na10. J|p=7/2+,9/2+ are possible from quoted L-transfers,   
@@ -2197,7 +2199,7 @@
  39AR cL E(A)$Weighted average of values from 1972Se04 and 1967Ho02             
  39AR cL J$Assignments are made by 1972Se04 based on L=1 from |s(|q) and        
  39AR2cL observed J-dependence (Lee-Schiffer effect).                           
- 39AR cL S$LABEL=(2J+1)C{+2}S                                                   
+ 39AR CL S$LABEL=(2J+1)C{+2}S                                                   
  39AR cL S$For L+1/2 transfer, unless otherwise noted. When two values are      
  39AR2cL given, these are for L+1/2 and L-1/2 transfers, respectively. Quoted   
  39AR3cL values are from 1972Se04 for levels below 6700 and from 1973Co14 for   
@@ -2317,7 +2319,7 @@
  39AR cL E$From 1977To17. Values are also available from 1968Jo04 but less      
  39AR2cL precise with |DE=20 keV.                                               
  39AR cL L$From 1977To17, unless otherwise noted.                               
- 39AR cL S$LABEL=C{+2}S                                                         
+ 39AR CL S$LABEL=C{+2}S                                                         
  39AR cL S$From 1977To17. Quoted values are for L+1/2 transfer; when two values 
  39AR2cL are given, these are for L+1/2 and L-1/2, respectively, unless         
  39AR3cL otherwise noted. Values from 1968Jo04 and 1965Wh02 (as quoted by       
@@ -2404,7 +2406,7 @@
  39AR cL E(A)$From figure 2 of 1975Se13                                         
  39AR cL L,J,S$From 1975Se13. J|p assignments are based on L from |s(|q) and    
  39AR2cL L+1/2 transfer from analyzing powers, unless otherwise noted.          
- 39AR cL S$LABEL=C{+2}S                                                         
+ 39AR CL S$LABEL=C{+2}S                                                         
  39AR tL $ ----------------------                                               
  39AR tL $   Relative population                                                
  39AR tL $     Level     at 40|'                                                
@@ -2566,7 +2568,7 @@
  39AR2c  |s(E({+17}O,|q), |q=5|'-25|' with a magnetic spectrograph (FWHM=100    
  39AR3c  keV). Deduced levels, relative yields.                                 
  39AR cL E$Rounded-off values from Adopted Levels                               
- 39AR cL S$LABEL=relative yield                                                 
+ 39AR CL S$LABEL=relative yield                                                 
  39AR cL S$At 13|'; estimated from Figure 10 of 1985Sh06                        
  39AR cL J$From Adopted Levels                                                  
  39AR  L 0             7/2-                                     10              
@@ -2585,7 +2587,7 @@
  39AR4c  momentum-analyzed with a quadrupole-triple-dipole magnetic spectrometer
  39AR5c  and detected in a position-sensitive ionization chamber. Measured      
  39AR6c  |s(E({+15}O),|q). Deduced levels, DWBA analysis.                       
- 39AR cL S$LABEL=d|s/d|W (mb/sr)                                                
+ 39AR CL S$LABEL=d|s/d|W (mb/sr)                                                
  39AR cL S$At 10|'; estimated from figure 1 of 1980Dr09                         
  39AR cL J$From Adopted Levels                                                  
  39AR  L 0            7/2-                                      0.25            
@@ -2602,7 +2604,7 @@
  39AR2cL nearby levels occur in the Adopted Levels                              
  39AR cL E(B)$Obscured by peak from {+11}B                                      
  39AR cL E(C)$Partially resolved.                                               
- 39AR cL S$LABEL=relative yield                                                 
+ 39AR CL S$LABEL=relative yield                                                 
  39AR cL S$At 30|'; estimated by evaluator from the spectrum figure in 1967Gr28 
  39AR cL J$From Hauser-Freshbach fit to |g(|q) (1969Bo30)                       
  39AR  L 0           7/2-                                       90              
@@ -2913,7 +2915,7 @@
  39AR2c  6-MV tandem Van de Graaff accelerator at Fysisch Laboratorium. Target  
  39AR3c  was 50 |mg/cm{+2} Ag{-2}S (81.1% in {+36}S) on a 200 |mg/cm{+2} Ag     
  39AR4c  backing. Neutrons were detected with a neutron detector in the Utrecht 
- 39AR5c  neutron TOF system; |g rays were detected with two Ge(Li) counters.    
+ 39AR5c  neutron tof system; |g rays were detected with two Ge(Li) counters.    
  39AR6c  Measured E|g, I|g, |g|g-coin, n|g(|q), Doppler-shift attenuation (DSA).
  39AR7c  Deduced levels, J, |p, T{-1/2}, |g-ray multipolarities, branching and  
  39AR8c  mixing ratios. Comparisons with available data and theoretical         
@@ -3115,24 +3117,24 @@
  39AR  L 1267.21     3/2-                                                   D   
  39ARF L FLAG=E                                                                 
  39AR  G 1267.19     100                                                        
- 39AR CG $A2=-0.028 14, -0.091 10 (D,PG); THE LATTER FOR SECONDARY G IN         
- 39AR2CG 3266-1267-0 CASCADE                                                    
+ 39AR cG $A{-2}=-0.028 {I14}, -0.091 {I10} (d,p|g); the latter for secondary |g 
+ 39AR2cG in 3266-1267-0 cascade                                                 
  39AR  L 1517.54     3/2+                                                   D   
  39AR  G 250.33      54.1                                                       
- 39AR CG $A2=-0.20 10                                                           
+ 39AR cG $A{-2}=-0.20 {I10}                                                     
  39AR  G 1517.51     45.9    12                                                 
- 39AR CG $A2=-0.06 5                                                            
+ 39AR cG $A{-2}=-0.06 {I5}                                                      
  39AR  L 2092.42   12 5/2-                                                      
  39AR  G 574.9       0.7     LT                                                ?
  39AR  G 825.2       3.9     8                                                  
- 39AR CG $A2=0.0 3                                                              
+ 39AR cG $A{-2}=0.0 {I3}                                                        
  39AR  G 2092.36     96.1    8                                                  
- 39AR CG $A2=-0.07 6, 0.00 2, A4=-0.21 10 (D,PG); THE LATTER A2                 
- 39AR2CG FOR SECONDARY G IN 2632-2093-0 CASCADE                                 
+ 39AR cG $A{-2}=-0.07 {I6}, 0.00 {I2}, A{-4}=-0.21 {I10} (d,p|g); the latter    
+ 39AR2cG A{-2} for secondary |g in 2632-2093-0 cascade                          
  39AR  L 2342.2    2  (5/2-,7/2,9/2-)                                           
  39AR  G 249.8       3       LT                                                ?
  39AR  G 2342.1      100                                                        
- 39AR CG $A2=+0.79 17                                                           
+ 39AR cG $A{-2}=+0.79 {I17}                                                     
  39AR  L 2359.0    5  1/2+                                                      
  39AR  G 266.6       0.6     LT                                                ?
  39AR  G 841.4       5       2                                                  
@@ -3142,31 +3144,31 @@
  39AR  G 340.9       10      LT                                                ?
  39AR  G 915.7       5.3     15                                                 
  39AR  G 1166.1      70.9    9                                                  
- 39AR CG $A2=+0.29 6                                                            
+ 39AR cG $A{-2}=+0.29 {I6}                                                      
  39AR  G 2433.2      23.8    9                                                  
- 39AR CG $ A2=-0.11 9                                                           
+ 39AR cG $A{-2}=-0.11 {I9}                                                      
  39AR  L 2481.49   13 7/2-                                                      
  39AR  G 389.07      17.5    6                                                  
- 39AR CG $ A2=-0.5 4                                                            
+ 39AR cG $A{-2}=-0.5 {I4}                                                       
  39AR  G 963.9       3       LT                                                ?
  39AR  G 1214.3      3       LT                                                ?
  39AR  G 2481.4      82.5    6                                                  
- 39AR CG $ A2=-0.41 6                                                           
+ 39AR cG $A{-2}=-0.41 {I6}                                                      
  39AR  L 2503.34   15 (5/2)+                                                    
  39AR  G 410.9       10      LT                                                ?
  39AR  G 985.79      91      3                                                  
- 39AR CG $ A2=-0.02 7                                                           
+ 39AR cG $A{-2}=-0.02 {I7}                                                      
  39AR  G 1236.1      9       3                                                  
  39AR  L 2523.74   17 (5/2-,7/2,9/2-)                                           
  39AR  G 1006.2      5       LT                                                ?
  39AR  G 2523.65     100                                                        
- 39AR CG $ A2=+0.20 9                                                           
+ 39AR cG $A{-2}=+0.20 {I9}                                                      
  39AR  L 2631.56   15 3/2-                                                  E   
  39AR  G 198.3       2       LT                                                ?
  39AR  G 272.6       2       LT                                                ?
  39AR  G 289.4       1.0     LT                                                ?
  39AR  G 539.14      81      2                                                  
- 39AR CG $ A2=-0.190 21                                                         
+ 39AR cG $A{-2}=-0.190 {I21}                                                    
  39AR  G 1114.00     13.4    17                                                 
  39AR  G 1364.3      5.7     8                                                  
  39AR  G 2631.5      0.7     LT                                                ?
@@ -3195,22 +3197,22 @@
  39AR  G 487.7       7       LT                                                ?
  39AR  G 737.5       4       LT                                                ?
  39AR  G 1312.3      46.3    13                                                 
- 39AR CG $ A2=-0.21 18                                                          
+ 39AR cG $A{-2}=-0.21 {I18}                                                     
  39AR  G 1562.7      53.7    13                                                 
- 39AR CG $ A2=+0.01 12                                                          
+ 39AR cG $A{-2}=+0.01 {I12}                                                     
  39AR  G 2829.8      1.3     LT                                                ?
  39AR  L 2950.1    2 (3/2+,5/2)                                                 
  39AR  G 300.1       10      LT                                                ?
  39AR  G 318.5       7       LT                                                ?
  39AR  G 426.4       5       LT                                                ?
  39AR  G 446.8       51.4    10                                                 
- 39AR CG $ A2=-0.12 12                                                          
+ 39AR cG $A{-2}=-0.12 {I12}                                                     
  39AR  G 468.6       4       LT                                                ?
  39AR  G 591.1       5       LT                                                ?
  39AR  G 607.9       3       LT                                                ?
  39AR  G 857.7       4       LT                                                ?
  39AR  G 1432.5      48.6    10                                                 
- 39AR CG $ A2=-0.28 9                                                           
+ 39AR cG $A{-2}=-0.28 {I9}                                                      
  39AR  G 1682.9      5       LT                                                ?
  39AR  G 2950.0      2       LT                                                ?
  39AR  L 3061.9    2  5/2-,7/2-                                                 
@@ -3250,7 +3252,7 @@
  39AR  G 1173.2      0.4     LT                                                ?
  39AR  G 1748.0      1.8     LT                                                ?
  39AR  G 1998.3      97.8    4  D+Q      -16     6                              
- 39AR CG $ A2=-0.093 11                                                         
+ 39AR cG $A{-2}=-0.093 {I11}                                                    
  39AR cG M,MR$based on p|g(|q) in 1978St16.                                     
  39AR  G 3265.5      0.4     LT                                                ?
  39AR  L 3287.0    4   1/2+                                                 B   
@@ -3289,7 +3291,7 @@
  39AR cL E(B)$Weak proton group (1961Ba31)                                      
  39AR cL J$From constancy of |s/(2J+1) with that of g.s. with known J           
  39AR2cL (1964Ba30), unless otherwise noted.                                    
- 39AR cL S$LABEL=|s(mb)                                                         
+ 39AR CL S$LABEL=|s(mb)                                                         
  39AR cL S$From 1964Ba30 at E{-n}=8 MeV                                         
  39AR  L 0            7/2-                                      14.0      20A   
  39AR cL J$from Adopted Levels                                                  
@@ -5429,7 +5431,7 @@
  39K     40SC ECP DECAY (182.3 MS)     1982HO09                  18NDS    201803
  39K   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39K  c  1982Ho09: Ions of {+40}Sc were produced via {+40}Ca(p,n) with 20 MeV   
- 39K 2c  protons from the University of Jyvaskyla MC-20 cyclotron incident on   
+ 39K 2c  protons from the University of Jyvaskyla |a(M)-20 cyclotron incident on
  39K 3c  self-supporting natural calcium targets of about 1 mg/cm{+2}.          
  39K 4c  |b-delayed particles were detected with Si(Au) surface-barrier         
  39K 5c  detectors and |g rays were detected with a |g-ray detector. Measured   
@@ -5514,7 +5516,7 @@
  39K  cL J$From Adopted Levels                                                  
  39K  cL T$Weighted average of values determined from Doppler-broadened         
  39K 2cL lineshape method and centroid-shift method in 1991Al06.                
- 39K  cL S$LABEL=|G (meV)                                                       
+ 39K  CL S$LABEL=|G (meV)                                                       
  39K   L 0             3/2+                                                     
  39K   L 2523          1/2+            64 FS     9              3.36      15    
  39K   G 2523                                                                   
@@ -5553,7 +5555,7 @@
  39K 3c  {+37}Cl). Neutrons were detected with two plastic scintillators.       
  39K 4c  Measured |s(|q). Deduced L-transfer from DWBA analysis for ground      
  39K 5c  state.                                                                 
- 39K  cL S$LABEL=d|s/d|W (0|') mb/sr                                            
+ 39K  CL S$LABEL=d|s/d|W (0|') mb/sr                                            
  39K   L 0                                             0        0.4             
 
  39K     38AR(P,G):RESONANCES          1984HA27,1986ZI02,1970MA3118NDS    201803
@@ -5604,7 +5606,7 @@
  39K  cL E$Deduced from E(p)(lab) of 1984Ha27 (and in some cases from 1970Ma31) 
  39K 2cL and S(p)=6381.34 {I19} (2017Wa10) for proton-unbound levels, using     
  39K 3cL E(level)=E(p)(c.m.)+S(p), with                                         
- 39K 4cL E(p)(c.m.)=E(p)(lab)|*M({+38}Ar)/[m{-p}+M({+38}Ar)]=E(p)(lab)\         
+ 39K 4cL E(p)(c.m.)=E(p)(lab)|*M({+38}Ar)/[m{-p}+M({+38}Ar)]=E(p)(lab)          
  39K 5cL |*37.963/38.971. Note that 1984Ha27 have used S(p)=6381.0 {I6}.        
  39K 6cL For bound levels, values with uncertainties are from 1970Ma31 and those
  39K 7cL without uncertainties are rounded-off values from Adopted Levels,      
@@ -5616,7 +5618,7 @@
  39K 3cL strengths) compared with RUL and |g decay modes, and assignments by    
  39K 4cL 1986Zi02 and 1970Ma31 are based on |g(|q); they are given under        
  39K 5cL comments if different.                                                 
- 39K  cL S$LABEL=(2J+1)|G{-p}|G{-|g}/|G (eV)                                    
+ 39K  CL S$LABEL=(2J+1)|G{-p}|G{-|g}/|G (eV)                                    
  39K  cL S$Resonance strengths from 1984Ha27, unless otherwise noted.           
  39K  cL E(Y)$From 1970Ma31                                                     
  39K  cL E(X)$From 1966Sk02                                                     
@@ -6484,7 +6486,7 @@
  39K  c  All data are from 1970Ha37, unless otherwise noted.                    
  39K  cL E$Except for levels above 7600, all other energies are quoted by       
  39K 2cL 1970Ha37 from Adopted Levels in 1967En05 evaluation.                   
- 39K  cL S$LABEL=(2J+1)C{+2}S                                                   
+ 39K  CL S$LABEL=(2J+1)C{+2}S                                                   
  39K  cL S$Spectroscopic factor (2J+1)C{+2}S=[d|s/d|W(exp)]/N|*[d|s/d|W(DWBA)], 
  39K 2cL where N is the normalization factor with N=1.48 in 1970Ha37.           
  39K  cL E(A)$From 1970Ha37, probably unresolved multiplet                      
@@ -6540,7 +6542,7 @@
  39K  cL $Spectroscopic factor C{+2}S is defined by                             
  39K 2cL (2J+1)C{+2}S=[d|s/d|W(exp)]/[N|*(d|s/d|W)(DWBA)], where N is the       
  39K 3cL normalization factor with N=4.6 in 1974Kn07.                           
- 39K  cL S$LABEL=(2J+1)C{+2}S                                                   
+ 39K  CL S$LABEL=(2J+1)C{+2}S                                                   
  39K  cL S$For J=L+1/2, except L-1/2 for g.s.                                   
  39K   L 0                                             2        1.98            
  39K   L 2519      10                                  0        0.13            
@@ -6566,7 +6568,7 @@
  39K  c  J|p({+39}K g.s.)=3/2+                                                  
  39K  c  1988Mo13: E=6.6, 8.5, 9.4 MeV bremsstrahlung electrons were produced   
  39K 2c  from the MUSL-2 accelerator of the University of Illinois. Targets     
- 39K 3c  were 6.8 g/cm{+2} K{-2}CO{-3} and 3.1 g/cm{+2} metallic K (93.26% in   
+ 39K 3c  were 6.8 g/cm{+2} K{-2}Co{-3} and 3.1 g/cm{+2} metallic K (93.26% in   
  39K 4c  {+39}K in natural potassium). Scattered |g rays were detected with     
  39K 5c  a 55-cm{+3} Ge(Li) detector (FWHM|?12 keV at 7 MeV). Measured E|g,     
  39K 6c  I|g. Deduced level, widths. Comparisons with available data.           
@@ -6578,10 +6580,10 @@
  39K  c  All data are from 1988Mo13, unless otherwise noted.                    
  39K  cL E$From E|g.                                                            
  39K  cL J$From Adopted Levels                                                  
- 39K  cL T$LABEL=|G                                                             
+ 39K  CL T$LABEL=|G                                                             
  39K  cL T$|G{-0}/|G{-|g}=1 (100% branching to g.s.) assumed if not             
  39K 2cL specified otherwise                                                    
- 39K  cL S$LABEL=g|G{-0}{+2}/|G (eV)                                            
+ 39K  CL S$LABEL=g|G{-0}{+2}/|G (eV)                                            
  39K  cL S$ g=(2J+1)/(2J{-0}+1), J=spin of excited state, J{-0}=spin of g.s.    
  39K   L 0             3/2+                                                     
  39K   L 2523      1   1/2+                                                     
@@ -6716,7 +6718,7 @@
  39K  c  1961Li04: E=0.2 to 3.5 MeV. Measured E|g. Four levels populated at     
  39K 2c  2519, 2817, 3021 and 3603 with |g to g.s. from each of the levels.     
  39K  cG E$From 1968Ni01 up to 3603, from 1989Ge09 above this energy            
- 39K  cG RI$LABEL=|s(mb)                                                        
+ 39K  CG RI$LABEL=|s(mb)                                                        
  39K  cG RI$From 1968Ni01 at E{-n}=3.96 MeV                                     
  39K  cG M$From |g(|q) in 1968Ni01                                              
  39K  cL E$From E|g.                                                            
@@ -6760,7 +6762,7 @@
  39K 5c  Deduced levels.                                                        
  39K  c  All data are from 1965To04.                                            
  39K  c  Others: 1966Bi15, 1961Li04, 1955To32                                   
- 39K  cL S$LABEL=|s(mb)                                                         
+ 39K  CL S$LABEL=|s(mb)                                                         
  39K  cL S$At E(n)=3.76 MeV                                                     
  39K   L 0                                                      800             
  39K   L 2500      30                                           104       5     
@@ -6779,21 +6781,21 @@
  39K 4c  backing. Scattered protons were detected with a surface-barrier        
  39K 5c  detector. Measured |s. Deduced levels, probable J|p from               
  39K 6c  Hauser-Feshbach analysis.                                              
- 39K  C  1966LI02, 1964JA02: E=155 MEV; MEASURED SIGMA(THETA), FWHM=100 KEV.    
- 39K 2C  SIX GROUPS REPORTED                                                    
- 39K  C  OTHERS:                                                                
- 39K  D  2005KO28: (P,P): E=800-1100 MEV, ANALYZED SIGMA(THETA)                 
- 39K  C  1980FA07: E=29.7 MEV. MEASURED SIGMA(THETA)                            
- 39K  C  1970HO26: E=4.5 MEV. FOUR GROUPS REPORTED.                             
- 39K  C  1968LO03: E=7.26 MEV; MEASURED ENERGIES OF 13 GROUPS FROM 2530-4740    
- 39K  C  1965NE09: E=141 MEV. MEASURED SIGMA                                    
- 39K  C  1964BO27: (POL P,P')                                                   
- 39K  C  (P,P), (P,P') LEADING TO RESONANCES IN 40CA: 1970DE30, 1968VA27        
+ 39K  c  1966Li02, 1964Ja02: E=155 MeV; measured |s(|q), FWHM=100 keV.          
+ 39K 2c  Six groups reported                                                    
+ 39K  c  Others:                                                                
+ 39K  D  2005Ko28: (P,P): E=800-1100 MEV, ANALYZED SIGMA(THETA)                 
+ 39K  c  1980Fa07: E=29.7 MeV. Measured |s(|q)                                  
+ 39K  c  1970Ho26: E=4.5 MeV. Four groups reported.                             
+ 39K  c  1968Lo03: E=7.26 MeV; measured energies of 13 groups from 2530-4740    
+ 39K  c  1965Ne09: E=141 MeV. Measured |s                                       
+ 39K  c  1964Bo27: (pol p,p')                                                   
+ 39K  c  (p,p), (p,p') leading to resonances in {+40}Ca: 1970De30, 1968Va27     
  39K  cL E$From 1958Sp88 for levels up to 5168, from 1966Li02 and 1964Ja02      
  39K 2cL for levels above this energy.                                          
  39K  cL J$From Hauser-Feshbach analysis in 1986St02, with brackets added by    
  39K 2cL the evaluator.                                                         
- 39K  cL S$LABEL=|s(rel)                                                        
+ 39K  CL S$LABEL=|s(rel)                                                        
  39K  cL S$Relative total cross-section from 1986St02.                          
  39K   L 0                                                                      
  39K   L 2526      7  (1/2+)                                    3.1       2     
@@ -6824,12 +6826,12 @@
  39K  c  1974Du01 (also 1972Du08): Two separate experiments were carried out    
  39K 2c  for p|g-coincidence measurement and lifetime (DSAM) measurement,       
  39K 3c  respectively. The first measurement: E=10, 11 and 12 MeV proton beams  
- 39K 4c  were produced from the EN-tandem Van de Graaff of the                  
+ 39K 4c  were produced from the E(n)-tandem Van de Graaff of the                
  39K 5c  Max-Planck-Institut fur Kernphysik. Targets were 350 |mg/cm{+2} {+39}KI
  39K 6c  on Au foils. |g rays were detected with a Ge(Li) detector and protons  
  39K 7c  were detected with two ion-implanted surface-barrier detectors.        
  39K 8c  Measured E|g, I|g, p|g-coin. Deduced levels, |g-ray branching ratios.  
- 39K 9c  The second measurement: E=6.0,6.8,8.2 MeV protons were from the EN-    
+ 39K 9c  The second measurement: E=6.0,6.8,8.2 MeV protons were from the E(n)-  
  39K ac  tandem Van de Graaff of the University of Liverpool. |g rays were      
  39K bc  detected with a Ge(Li)-NaI(Tl) escape-suppressed and pair-escape       
  39K cc  spectrometer. Measured E|g, I|g, Doppler-shift attenuation. Deduced    
@@ -7142,7 +7144,7 @@
  39K 3c  (FWHM=100 keV). Measured |s(|q), |q=25|' to 90|'. Deduced levels.      
  39K  c  1973Bu09: analyzed data of 1972El06                                    
  39K  c  All data are from 1972El06, unless otherwise noted.                    
- 39K  cL S$LABEL=|b{-L}{+p}                                                     
+ 39K  CL S$LABEL=|b{-L}{+p}                                                     
  39K  cL S$Partial deformation parameter defined as,                            
  39K 2cL |b{-L}{+p}=[(2J{-f}+1)/{(2L+1)(2J{-I}+1)}]{+1/2}|b{-L}, computed for   
  39K 3cL complex coupling, except for 2530 level where real part of             
@@ -7190,7 +7192,7 @@
  39K  c  Elastic scattering (|a,|a): 1966Gr09 (E=30.5 MeV)                      
  39K  cL $B(EL) values are extracted from DWBA analysis in 1977Bo12             
  39K  cL E,L$From 1977Bo12, unless otherwise stated                             
- 39K  cL S$LABEL=|b{-L}R                                                        
+ 39K  CL S$LABEL=|b{-L}R                                                        
  39K  cL S$From 1968Pe08, in units of fm.                                       
  39K   L 0                                                                      
  39K   L 2520                                          2        0.19            
@@ -7248,7 +7250,7 @@
  39K  c  1962Ch26: E(max)=35 MeV; measured |g yield.                            
  39K  c  All data are from 1974Br15, unless otherwise noted.                    
  39K  cL J$From Adopted Levels                                                  
- 39K  cL S$LABEL=Bremsstrahlung Yield                                           
+ 39K  CL S$LABEL=Bremsstrahlung Yield                                           
  39K  cL S$Integrated over several angles                                       
  39K  cL S(A)$Contribution from {+39}Ca peak from (|g,n|g') is negligible       
  39K 2cL due to high reaction threshold                                         
@@ -7296,23 +7298,23 @@
 
  39K     40CA(E,E'P)                   2001DI23,2001KR01,1976NA2018NDS    201803
  39K   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
- 39K  C  2005SA37, 2001DI23, 2001DI24, 2001VO09, 1994VO05: E=57, 78, 129,       
- 39K 2C  183.5 MEV. MEASURED SIGMA(THETA). PARAMETERS OF ^GDR IN 40CA           
- 39K  C  2001Kr01,1989KR05: MEASURED SPECTRAL FUNCTION. Deduced spectroscopic   
- 39K 2C  factors.                                                               
- 39K  C  1976NA20, 1974NA15: E=700-750 MEV. MEASURED SIGMA(THETA) OF PROTONS,   
- 39K 2C  ^PWIA ANALYSIS                                                         
- 39K  C  1976MO17: E=497 MEV. MEASURED SIGMA. ^DWIA ANALYSIS.                   
- 39K  C  1988TA24: E=129 MEV; MEASURED SIGMA(THETA) OF ELECTRONS AND PROTONS.   
- 39K 2C  PROTON RESOLUTION ALLOWED SEPARATION OF P{-0} CHANNEL FROM OTHERS.     
- 39K  C  1988RE01: E=52, 121, 146 MEV/c. MEASURED SIGMA(THETA) OF ELECTRONS     
- 39K 2C  AND PROTONS, DEDUCED STRUCTURE FUNCTIONS                               
- 39K  C  1985MO23: E=360-642 MEV; LONGITUDINAL TO TRANVERSE SIGMA RATIO         
- 39K  C  1973TZ01: E=497 MEV. MEASURED SIGMA                                    
- 39K  C  1973CA14: E=710 MEV. MEASURED SIGMA(THETA) OF PROTONS                  
- 39K  C  1971BU26: E=501 MEV. MEASURED SIGMA                                    
- 39K  C  1966AM03: E=580-750 MEV.                                               
- 39K  D  THEORY: 2005AM07, 2004VI11                                             
+ 39K  c  2005Sa37, 2001Di23, 2001Di24, 2001Vo09, 1994Vo05: E=57, 78, 129,       
+ 39K 2c  183.5 MeV. Measured |s(|q). Parameters of GDR in {+40}Ca               
+ 39K  c  2001Kr01,1989Kr05: measured spectral function. Deduced spectroscopic   
+ 39K 2c  factors.                                                               
+ 39K  c  1976Na20, 1974Na15: E=700-750 MeV. Measured |s(|q) of protons,         
+ 39K 2c  PWIA analysis                                                          
+ 39K  c  1976Mo17: E=497 MeV. Measured |s. DWIA analysis.                       
+ 39K  c  1988Ta24: E=129 MeV; measured |s(|q) of electrons and protons.         
+ 39K 2c  Proton resolution allowed separation of p{-0} channel from others.     
+ 39K  c  1988Re01: E=52, 121, 146 MeV/c. Measured |s(|q) of electrons           
+ 39K 2c  and protons, deduced structure functions                               
+ 39K  c  1985Mo23: E=360-642 MeV; longitudinal to tranverse |s ratio            
+ 39K  c  1973Tz01: E=497 MeV. Measured |s                                       
+ 39K  c  1973Ca14: E=710 MeV. Measured |s(|q) of protons                        
+ 39K  c  1971Bu26: E=501 MeV. Measured |s                                       
+ 39K  c  1966Am03: E=580-750 MeV.                                               
+ 39K  D  THEORY: 2005Am07, 2004Vi11                                             
  39K  cL E(A)$From 2001Di23                                                     
  39K  cL E(B)$From 1976Na20, deduced from separation energy differences, with   
  39K 2cL separation=8300 corresponding to ground state.                         
@@ -7347,7 +7349,7 @@
  39K 2c  via {+3}H(d,n) reaction with deuteron beam from the Cockcroft-Walton   
  39K 3c  200-keV accelerator at the Institute "Ruder Boskovic". Target was an 8 
  39K 4c  mg/cm{+2} foil of natural calcium on a gold backing. Charged particles 
- 39K 5c  were detected with a combination of three gas (CO{-2}) proportional    
+ 39K 5c  were detected with a combination of three gas (Co{-2}) proportional    
  39K 6c  counters and a CsI(Tl) scintillator. Measured |s(|q), |q=0|'-90|'.     
  39K 7c  Deduced levels, L, spectroscopic factors from DWBA analysis.           
  39K  c  1968Ka05: (n,np) E=14.1 MeV. Measured |s(E{-p},|q) of proton groups.   
@@ -7369,28 +7371,28 @@
  39K 8c  energies. Deduced levels, widths, spectroscopic factors from DWIA      
  39K 9c  analysis, L from multipole decomposition analysis (MDA).               
  39K  c  Others:                                                                
- 39K  C  2004AN01: E=1 GEV. MEASURED PROTON SPECTRA, INDUCED POLARIZATION       
- 39K  C  2001SC25, 2001CA23, 2001VO09: E=100 MEV. MEASURED SIGMA(THETA), DWBA   
- 39K 2C  AND ^DWIA ANALYSES                                                     
- 39K  C  2000NO03, 1998NO04, 1997HA15: (POL P,2P) E=392 MEV. MEASURED AY,       
- 39K 2C  SPIN TRANSFER                                                          
- 39K 2C  COEFFICIENTS, DWBA AND ^PWIA ANALYSES                                  
- 39K  C  1998CO13: E=392 MEV. MEASURED SIGMA(THETA), ^DWIA ANALYSIS             
- 39K  C  1990VO13: E=1 GEV. MEASURED SIGMA(THETA), DEDUCED DEFORMATION          
- 39K 2C  PARAMETERS                                                             
- 39K  C  1986SA24: E=76.1, 101.3. MEASURED SIGMA(THETA), ^DWIA ANALYSIS         
- 39K  C  1984REZW: (POL P,2P) E=150 MEV. MEASURED ANALYZING POWERS              
- 39K  C  1983FR10: E=150 MEV. MEASURED PP COIN                                  
- 39K  C  1983CH07: E=150 MEV. MEASURED SIGMA(THETA), ^DWIA ANALYSIS             
- 39K  C  1981AN19: (POL P,2P)E=200 MEV. MEASURED AY, SIGMA(THETA)               
- 39K  C  1978RO09: E=148.2 MEV. MEASURED SIGMA, ^DWIA ANALYSIS                  
- 39K  C  1973BR10, 1971BR20: E=45 MEV. MEASURED SIGMA(THETA)                    
- 39K  C  1971LA16: E=600 MEV. MEASURED SEPARATION ENERGY SPECTRA                
- 39K  C  1971HO03: E=156 MEV. MEASURED SIGMA, DEDUCED OPTICAL-MODEL PARAMETERS  
- 39K  C  1969JA12: E=385 MEV. MEASURED SIGMA(THETA)                             
- 39K  C  1967RU03, 1964RU05: E=156, 150 MEV. MEASURED SIGMA(THETA)              
- 39K  C  1966TY01: E=460 MEV. MEASURED SIGMA(THETA)                             
- 39K  C  1966NE03: E=150 MEV. MEASURED SIGMA(THETA)                             
+ 39K  c  2004An01: E=1 GeV. Measured proton spectra, induced polarization       
+ 39K  c  2001Sc25, 2001Ca23, 2001Vo09: E=100 MeV. Measured |s(|q), DWBA         
+ 39K 2c  and DWIA analyses                                                      
+ 39K  c  2000No03, 1998No04, 1997Ha15: (pol p,2p) E=392 MeV. Measured Ay,       
+ 39K 2c  spin transfer                                                          
+ 39K 2c  coefficients, DWBA and PWIA analyses                                   
+ 39K  c  1998Co13: E=392 MeV. Measured |s(|q), DWIA analysis                    
+ 39K  c  1990Vo13: E=1 GeV. Measured |s(|q), deduced deformation                
+ 39K 2c  parameters                                                             
+ 39K  c  1986Sa24: E=76.1, 101.3. Measured |s(|q), DWIA analysis                
+ 39K  c  1984ReZW: (pol p,2p) E=150 MeV. Measured analyzing powers              
+ 39K  c  1983Fr10: E=150 MeV. Measured pp coin                                  
+ 39K  c  1983Ch07: E=150 MeV. Measured |s(|q), DWIA analysis                    
+ 39K  c  1981An19: (pol p,2p)E=200 MeV. Measured Ay, |s(|q)                     
+ 39K  c  1978Ro09: E=148.2 MeV. Measured |s, DWIA analysis                      
+ 39K  c  1973Br10, 1971Br20: E=45 MeV. Measured |s(|q)                          
+ 39K  c  1971La16: E=600 MeV. Measured separation energy spectra                
+ 39K  c  1971Ho03: E=156 MeV. Measured |s, deduced optical-model parameters     
+ 39K  c  1969Ja12: E=385 MeV. Measured |s(|q)                                   
+ 39K  c  1967Ru03, 1964Ru05: E=156, 150 MeV. Measured |s(|q)                    
+ 39K  c  1966Ty01: E=460 MeV. Measured |s(|q)                                   
+ 39K  c  1966Ne03: E=150 MeV. Measured |s(|q)                                   
  39K  c  All data are from 2010Ya05, unless otherwise noted.                    
  39K  cL E$Deduced from separation energy difference by evaluator, with         
  39K 2cL separation energy=8.3|*10{+3} corresponding to the ground state.       
@@ -7483,7 +7485,7 @@
  39K  cL J$From analyzing powers in 1977Be70, unless otherwise noted.           
  39K  cL L$From 1981De19, unless otherwise noted. Data are also available       
  39K 2cL in 1976Do05 but less complete.                                         
- 39K  cL S$LABEL=C{+2}S                                                         
+ 39K  CL S$LABEL=C{+2}S                                                         
  39K  cL S$From 1981De19, unless otherwise stated. For L=0, 2s{-1/2} orbital;   
  39K 2cL for L=1, 2p{-3/2}; for L=2, 1d{-5/2} orbital (except 1d{-3/2} for g.s.,
  39K 3cL 5942, 7502 and 7606 levels); for L=3, 1f{-7/2} or 1f{-5/2} orbitals    
@@ -7704,7 +7706,7 @@
  39K  c  ({+18}O,{+19}F): 1982Re14 (E=62 MeV), 1972Si02 (E=48 MeV)              
  39K  c  ({+37}Cl,{+38}Ar): 1997Wi17 (E=97.3, 115 MeV)                          
  39K  cL E,J$From ({+7}Li,{+8}Be) (1979Hu03), except where noted.               
- 39K  cL S$LABEL=C{+2}S                                                         
+ 39K  CL S$LABEL=C{+2}S                                                         
  39K  cL S$C{+2}S=[d|s/d|W(exp)]/[d|s/d|W(DWBA)], from ({+7}Li,{+8}Be)          
  39K 2cL (1979Hu03), no normalization used                                      
  39K  cL L$From ({+13}C,{+14}N) (1976Bo01,1979Bo13)                             
@@ -7796,7 +7798,7 @@
  39K 5c  detected with photographic emulsions. Measured |s(|q). Deduced levels, 
  39K 6c  J, |p, L-transfers, strengths from DWBA analysis.                      
  39K  cL E,L,S$From 1979Su04                                                    
- 39K  cL S$LABEL=(d,|a) strength                                                
+ 39K  CL S$LABEL=(d,|a) strength                                                
  39K  cL J$From Adopted Levels                                                  
  39K   L 0             3/2+                                                     
  39K   L 3597      5   9/2-                                     0.10      LT    
@@ -7813,8 +7815,8 @@
  39K  c  1952Ze01: measured parent T{-1/2}                                      
  39K  c  2002Go28: measured E|b                                                 
  39K  c  2007Be13: measured specific activity in natural argon.                 
- 39K  D  PRODUCTION OF 39AR BY NEUTRONS ON ^KCl (1952ZE01), BY NEUTRON          
- 39K 2D  CAPTURE IN 38AR (1952KA44)                                             
+ 39K  D  PRODUCTION OF 39AR BY NEUTRONS ON ^KCl (1952Ze01), BY NEUTRON          
+ 39K 2D  CAPTURE IN 38AR (1952Ka44)                                             
  39AR  P 0            7/2-             268 Y     8              565       5     
  39AR cP J,T$From Adopted Levels of {+39}Ar.                                    
  39AR cP QP$From 2017Wa10                                                       
@@ -7938,8 +7940,8 @@
  39K 9c  Comparisons with shell-model calculations.                             
  39K  D  1979Fr08: 16O(28SI,X) E=55-96 MEV. MEASURED PRODUCTION SIGMA           
  39K  c  Measurements using {+28}Si({+16}O,|ap|g):                              
- 39K  c  1978Eg02: E=45 MeV {+16}O beam was produced from the Utrecht EN tandem 
- 39K 2c  accelerator. Target was 250 |mg/cm{+2} 99.91% enriched {+28}Si         
+ 39K  c  1978Eg02: E=45 MeV {+16}O beam was produced from the Utrecht E(n)      
+ 39K 2c  tandem accelerator. Target was 250 |mg/cm{+2} 99.91% enriched {+28}Si  
  39K 3c  on a Au backing. |g rays were detected with a NaI(Tl) Compton          
  39K 4c  suppression spectrometer (CSS) and an array of three Ge(Li) detectors. 
  39K 5c  Measured E|g, I|g, |g|g-coin, |g(|q), |g(lin pol). Deduced levels,     
@@ -7993,7 +7995,7 @@
  39K 5cL lacking, differences in assignments are pointed out                    
  39K  cL J(B)$Positive parity given in 1999AnZT                                 
  39K  cL T$From DSAM in 1975Uh01, unless otherwise noted.                       
- 39K  cL BAND(D)$ |g sequence based on 7/2- (1999AnZT)                          
+ 39K  CL BAND(D)$ |g sequence based on 7/2- (1999AnZT)                          
  39K  PN                                                                     6  
  39K   L 0            3/2+                                                      
  39K   L 2813.6     6 7/2-             43 PS     4                          D   
@@ -8546,15 +8548,15 @@
  39K   L 2814.22   17  7/2-                                                     
  39K 2 L G=1.5 3 (1975Bo44)                                                     
  39K   G 2814.24   20 45.8     M2+E3      +0.24  5                              
- 39K  CG $A2=+0.30 2, A4=-0.08 2, ^POL=-0.4 3 (1975Ol01)                        
+ 39K  cG $A{-2}=+0.30 {I2}, A{-4}=-0.08 {I2}, POL=-0.4 {I3} (1975Ol01)          
  39K   L 3597.62   17  9/2-                                                     
  39K   G 783.50    15 10.3     M1+E2     +1.5    8                              
- 39K  CG $A2=+0.32 3, A4=-0.05 3, ^POL=-0.40 12 (1975Ol01)                      
+ 39K  cG $A{-2}=+0.32 {I3}, A{-4}=-0.05 {I3}, POL=-0.40 {I12} (1975Ol01)        
  39K   L 3944.29   18  11/2-                                                    
  39K   G 346.69    10 12.6     M1+E2     -0.16   2                              
- 39K  CG $A2=-0.26 2, A4=-0.06 2, ^POL=-0.22 9 (1975Ol01)                       
+ 39K  cG $A{-2}=-0.26 {I2}, A{-4}=-0.06 {I2}, POL=-0.22 {I9} (1975Ol01)         
  39K   G 1130.03   12 21.8     E2                                               
- 39K  CG $A2=+0.20 2, A4=-0.13 2, ^POL=+0.28 10 (1975Ol01)                      
+ 39K  cG $A{-2}=+0.20 {I2}, A{-4}=-0.13 {I2}, POL=+0.28 {I10} (1975Ol01)        
  39K   L 5354.11   21  11/2-                                                    
  39K   L 5718.41   22  13/2-                                                    
  39K   L 6475.60   25  15/2+           11.8 PS   21                             
@@ -8563,7 +8565,7 @@
  39K 3cL in 1974Ko04, with the latter found to be in error due to the presence  
  39K 4cL of contaminant |g rays.                                                
  39K   G 757.19    12  6.4     E1(+M2)   +0.08   19                             
- 39K  CG $A2=-0.21 3, A4=-0.05 3, ^POL=+0.09 21 (1975Ol01)                      
+ 39K  cG $A{-2}=-0.21 {I3}, A{-4}=-0.05 {I3}, POL=+0.09 {I21} (1975Ol01)        
  39K   L 7141.8     4  15/2-                                                    
  39K   G 1787.7    5                                                            
  39K  cG RI$I|g(1788)/I|g(3197)=38 {I4}/62 {I4} (1977Wa14)                      
@@ -8584,7 +8586,7 @@
  39K   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39K  c  (|a,p|g) reactions:                                                    
  39K  c  1981No05 (also 1975No07): E=7.5-16 MeV alpha beams were produced from  
- 39K 2c  the Liverpool EN tandem Van de Graaff. Target was gas or solid argon;  
+ 39K 2c  the Liverpool E(n) tandem Van de Graaff. Target was gas or solid argon;
  39K 3c  |g rays were detected with Ge(Li) detectors. Measured E|g, I|g,        
  39K 4c  |g(|q,pol), |g|g-coin, Doppler shift attenuation (DSA). Deduced levels,
  39K 5c  J, |p, T{-1/2}, |g-ray multipolarities, branching ratios, mixing       
@@ -8644,13 +8646,13 @@
  39K  DG $relative intensity=100 (1974Al13)                                     
  39K  cG MR$others: +0.16 {I3} (1986St02), +0.19 {I10} (1974Al13)               
  39K  cG $A{-2}=+0.492 {I11}, A{-4}=-0.030 {I12}, POL=-0.50 {I3}                
- 39K  CG $A2=+0.66 3, A4=-0.04 4 (1986St02)                                     
- 39K  CG $A2=+0.37 3, A4=+0.01 3 (1974Al13)                                     
+ 39K  cG $A{-2}=+0.66 {I3}, A{-4}=-0.04 {I4} (1986St02)                         
+ 39K  cG $A{-2}=+0.37 {I3}, A{-4}=+0.01 {I3} (1974Al13)                         
  39K   L 3018.7    3 3/2-              14 FS     LT                             
  39K   G 3018.8    4 100       E1+M2     +0.05   4                              
  39K  cG $A{-2}=+0.207 {I8}, A{-4}=0.000 {I9}, POL=-0.23 {I5}                   
  39K  cG MR$other: +0.04 {I7} (1986St02)                                        
- 39K  CG $A2=+0.41 9 (1986St02)                                                 
+ 39K  cG $A{-2}=+0.41 {I9} (1986St02)                                           
  39K   L 3597.3    3 9/2-              42 PS     6                              
  39K  cL T$from DSAM in 1973Ke05                                                
  39K   G 783.2     2 44.6    17 M1+E2    +0.58   2                              
@@ -8658,21 +8660,21 @@
  39K  DG $relative intensity=18 (1974Al13)                                      
  39K  cG MR$others: +0.64 {I+10-8} (1979Ba54), +0.8 {I+16-3} (1974Al13)         
  39K  cG $A{-2}=+0.63 {I2}, A{-4}=+0.10 {I2}, POL=-0.94 {I2}                    
- 39K  CG $A2=+0.60 4, A4=+0.10 6 (1974Al13)                                     
+ 39K  cG $A{-2}=+0.60 {I4}, A{-4}=+0.10 {I6} (1974Al13)                         
  39K   G 3597.3    4 55.4    17 E3                                              
  39K  cG E$other: 3597.7 {I30} (1974Al13)                                       
  39K  DG $relative intensity=18 (1974Al13)                                      
  39K  cG $A{-2}=+0.70 {I3}, A{-4}=+0.11 {I3}, A{-6}=-0.13 {I4}, POL=+0.84 {I11} 
  39K  cG $|d(M4/E3)=0.00 {I5} (1986St02), +0.11 {I+15-11} (1979Ba54)            
- 39K  CG $A2=+0.81 3, A4=+0.12 7 (1986St02)                                     
+ 39K  cG $A{-2}=+0.81 {I3}, A{-4}=+0.12 {I7} (1986St02)                         
  39K   L 3883.1     8 5/2-              14 FS    5                              
  39K  cL J$3/2-,5/2- in 1986St02                                                
  39K   G 3883.0    10 100       E1(+M2)  -0.06   7                              
  39K  cG MR$other: +0.27 {I7}  for J=5/2, -0.12 {I10} for J=3/2 (1986St02)      
  39K  cG $A{-2}=-0.104 {I12}, A{-4}=-0.041 {I12}, POL=+0.34 {I10} at E|a=12.5   
  39K 2cG MeV                                                                    
- 39K  CG $A2=+0.15 11 (for J=5/2) or +0.18 {I13} (for J=3/2), A4=+0.04 2        
- 39K 2CG (for J=5/2) (1986St02)                                                 
+ 39K  cG $A{-2}=+0.15 {I11} (for J=5/2) or +0.18 {i13} (for J=3/2), A{-4}=+0.04 
+ 39K 2cG {I2} (for J=5/2) (1986St02)                                            
  39K   L 3939.0    5 3/2+                87 FS   21                             
  39K  cL J$3/2+,5/2+ in 1986St02                                                
  39K   G 1416.2    4 8.2     12 M1+E2     +0.61  12                             
@@ -8680,20 +8682,20 @@
  39K   G 3938.3    10 91.8   12 M1+E2    -1.2    +6-15                          
  39K  cG MR$other: -0.05 {I20} for J=3/2, +0.38 {I18} for J=5/2 (1986St02)      
  39K  cG $A{-2}=+0.343 {I13}, A{-4}=+0.059 {I12}, POL=+0.24 {I11}               
- 39K  CG $A2=+0.3 2 (for J=3/2 or 5/2), A4=+0.07 (for J=5/2) (1986St02)         
+ 39K  cG $A{-2}=+0.3 {I2} (for J=3/2 or 5/2), A{-4}=+0.07 (for J=5/2) (1986St02)
  39K   L 3944.2     3 11/2-              4.2 PS  GT                             
  39K   G 346.85    12 34.8   17 M1(+E2)  -0.01   1                              
  39K  cG E$other: 346.9 {I15} (1974Al13)                                        
  39K  DG $relative intensity=31 (1974Al13)                                      
  39K  cG MR$other: -0.05 {I5} (1974Al13)                                        
  39K  cG $A{-2}=-0.311 {I13}, A{-4}=-0.045 {I15}, POL=-0.40 {I3}                
- 39K  CG $A2=-0.31 5, A4=-0.03 4 (1974Al13)                                     
+ 39K  cG $A{-2}=-0.31 {I5}, A{-4}=-0.03 {I4} (1974Al13)                         
  39K   G 1129.8    2 65.2    17 E2                                              
  39K  cG E$other: 1129.4 {I10} (1974Al13)                                       
  39K  DG $relative intensity=27 (1974Al13)                                      
  39K  cG $|d(M3/E2)=-0.02 {I5} (1974Al13)                                       
  39K  cG $A{-2}=+0.407 {I8}, A{-4}=-0.271 {I10}, POL=+0.78 {I4}                 
- 39K  CG $A2=+0.34 3, A4=-0.111 5 (1974Al13)                                    
+ 39K  cG $A{-2}=+0.34 {I3}, A{-4}=-0.111 {I5} (1974Al13)                        
  39K   L 4081.9    4 3/2-              14 FS     7                              
  39K   G 1063.1    3 12.7    14 M1+E2    +0.16   13                             
  39K  cG $A{-2}=+0.27 {I5}, A{-4}=0.00 {I5}, POL=+0.19 {I13}                    
@@ -8702,7 +8704,7 @@
  39K   G 4082.4    13 68     4  E1(+M2)  -0.05   7                              
  39K  cG $A{-2}=+0.16 {I3}, A{-4}=+0.10 {I4}, POL=-0.57 {I26}                   
  39K  cG MR$other: +0.06 {I11} (1986St02)                                       
- 39K  CG $A2=+0.43 13 (1986St02)                                                
+ 39K  cG $A{-2}=+0.43 {I13} (1986St02)                                          
  39K   L 4095.7    4 1/2+              80 FS     21                             
  39K   G 1077.4    4 15.4    11                                                 
  39K   G 1572.5    3 84.6    11                                                 
@@ -8837,10 +8839,11 @@
  39K  cG MR$other: +19 {I+30-8} for J(5718)=13/2; -4.7 {I8} for J(5718)=9/2     
  39K xcG (1974Al13)                                                             
  39K  cG $A{-2}=+0.190 {I11}, A{-4}=-0.003 {I12}, POL=-0.40 {I6} at E|a=12.5 MeV
- 39K  CG $A2=+0.139 17, A4=-0.005 20, ^POL=-0.44 7 at E|a=11.5 MeV              
- 39K  CG $A2=+0.112 24, A4=+0.060 28, ^POL=-0.57 10 at E|a=13.0 MeV             
- 39K  CG $A2=+0.123 14, A4=+0.019 15, ^POL=-0.48 4 at E|a=16.0 MeV              
- 39K  CG $A2=+0.37 3, A4=+0.01 3 (1974Al13)                                     
+ 39K  cG $A{-2}=+0.139 {I17}, A{-4}=-0.005 {I20}, POL=-0.44 {I7} at E|a=11.5 MeV
+ 39K  cG $A{-2}=+0.112 {I24}, A{-4}=+0.060 {I28}, POL=-0.57 {I10} at E|a=13.0   
+ 39K xcG MeV                                                                    
+ 39K  cG $A{-2}=+0.123 {I14}, A{-4}=+0.019 {I15}, POL=-0.48 {I4} at E|a=16.0 MeV
+ 39K  cG $A{-2}=+0.37 {I3}, A{-4}=+0.01 {I3} (1974Al13)                         
  39K   L 5788.9    20  (5/2,7/2)+      35 FS     17                             
  39K   G 5788.4    20 100                                                       
  39K  cG $A{-2}=+0.26 {I7}, A{-4}=-0.08 {I7}                                    
@@ -8890,7 +8893,7 @@
  39K  cG MR$other: -0.04 {I4} for J(6475)=15/2; +0.11 {I6} for J(6475)=11/2     
  39K xcG (1974Al13)                                                             
  39K  cG $A{-2}=-0.285 {I15}, A{-4}=+0.019 {I15}, POL=+0.40 {I2} at E|a=13.0 MeV
- 39K  CG $A2=-0.31 5, A4=-0.03 4 (1974Al13)                                     
+ 39K  cG $A{-2}=-0.31 {I5}, A{-4}=-0.03 {I4} (1974Al13)                         
  39K   L 6502.6    20 (3/2,5/2)+       59 FS     21                             
  39K   G 6502      2                                                            
  39K   L 6531.6    20 (1/2:7/2+)       90 FS     60                             
@@ -9137,7 +9140,7 @@
  39K  cL L$From 1980Ro01 based on re-analysis of |s(|q) data in 1973Fa13 using  
  39K 2cL DWBA fits. Note that 1973Fa13 report L values only for 0, 2530, 2810   
  39K 3cL and 5280 levels from their DWBA analysis.                              
- 39K  cL S$LABEL=C{+2}S                                                         
+ 39K  CL S$LABEL=C{+2}S                                                         
  39K  cL S$From 1973Fa13, unless otherwise noted.                               
  39K   L 0                                               2       3.63           
  39K   L 2530                                            0       1.97           
@@ -9174,16 +9177,16 @@
  39CA  XM40CA(3HE,AG),3HE(40CA,AG)                                              
  39CA  XN40CA(28SI,29SI)                                                        
  39CA c  First identification of {+39}Ca nuclide by 1943Hu02                    
- 39CA C  OTHER REACTIONS:                                                       
- 39CA C  40CA(G,NG'): 1974BR15: 40CA RESONANCES                                 
- 39CA C  40CA(G,NG'): 1969UL01                                                  
- 39CA C  40CA(E,EN),(P,NP): 2001VO09                                            
- 39CA C  40CA(E,E'N): 1994TA12, 2005SA37; SEE DATASET                           
- 39CA C  40CA(PI+,P): 1987BL07, 1987MIZW                                        
- 39CA C  40CA(PI+,PI+N), (PI-,PI-N): 1980BU07, 1979LI11                         
- 39CA C  40CA(P,NP): 1990VO13: DEFORMATION PARAMETERS                           
- 39CA C  40CA(P,NP): 1984AH04, 1983AHZY, 1983CH07, 1982WA17, 1966NE03           
- 39CA C  40CA(POL P,np): 1986PAZI                                               
+ 39CA c  Other reactions:                                                       
+ 39CA c  {+40}Ca(|g,n|g'): 1974Br15: {+40}Ca resonances                         
+ 39CA c  {+40}Ca(|g,n|g'): 1969Ul01                                             
+ 39CA c  {+40}Ca(e,en),(p,np): 2001Vo09                                         
+ 39CA c  {+40}Ca(e,e'n): 1994Ta12, 2005Sa37; see dataset                        
+ 39CA c  {+40}Ca(|p{++},p): 1987Bl07, 1987MiZW                                  
+ 39CA c  {+40}Ca(|p{++},|p{++}n), (|p{+-},|p{+-}n): 1980Bu07, 1979Li11          
+ 39CA c  {+40}Ca(p,np): 1990Vo13: deformation parameters                        
+ 39CA c  {+40}Ca(p,np): 1984Ah04, 1983AhZY, 1983Ch07, 1982Wa17, 1966Ne03        
+ 39CA c  {+40}Ca(pol p,np): 1986PaZI                                            
  39CA c  Mass measurements: 2011Tu09, 2008Ge08                                  
  39CA cG E,RI$From (|a,n|g), unless otherwise noted.                            
  39CA cL E$From a least-squares fit |g-ray energies for levels (up to 3952)     
@@ -9198,8 +9201,8 @@
  39CA  L 0           3/2+              860.3 MS  10                             
  39CAX L XREF=ACDEFGHJKLMN                                                      
  39CA2 L %EC+%B+=100$                                                           
- 39CA2 L MOMM1=1.02168 12 (1976MI05,2014STZZ)                                   
- 39CA2 L MOME2=0.036 7 (1999MAZI,2016ST14)                                      
+ 39CA2 L MOMM1=1.02168 12 (1976Mi05,2014StZZ)                                   
+ 39CA2 L MOME2=0.036 7 (1999MaZI,2016St14)                                      
  39CA cL J$L(pol p,d)=L(pol d,t)=L(pol {+3}He,|a)=2 and L-1/2 transfer from     
  39CA2cL analyzing power                                                        
  39CA cL T$weighted average of 860.7 ms {I10} (2010Bl09), 860.4 ms {I30}        
@@ -9504,7 +9507,7 @@
  39CA cL J$L(p,d)=(3)                                                           
  39CA  L 7635      10 (5/2-,7/2-)                                               
  39CAX L XREF=J                                                                 
- 39CA CL J$L(p,d)=(3)                                                           
+ 39CA cL J$L(p,d)=(3)                                                           
  39CA  L 7711      10 3/2+,5/2+                                                 
  39CAX L XREF=JK                                                                
  39CA cL E$other: 7700 {I30} from (d,t)                                         
@@ -9597,7 +9600,7 @@
  39CAX L XREF=J                                                                 
  39CA  L 9505      10 (3/2+,5/2+)                                               
  39CAX L XREF=JK(9500)                                                          
- 39CA CL J$L(d,t)=(2)                                                           
+ 39CA cL J$L(d,t)=(2)                                                           
  39CA  L 10100        (1/2:5/2)+                                                
  39CAX L XREF=F                                                                 
  39CA cL J$L(p,n)=0 from 3/2+                                                   
@@ -9711,11 +9714,11 @@
  39CA4c  E=160 MeV run. Neutrons were detected with three large-volume          
  39CA5c  time-compensated plastic scintillators (FWHM=400 keV at 120 MeV and 600
  39CA6c  keV at 160 MeV). Measured |s(E{-n},|q). Deduced levels, L-transfers,   
- 39CA7c  B(GT) from DWBA analysis.                                              
+ 39CA7c  B(>) from DWBA analysis.                                               
  39CA c  1985Wa24: E=135 MeV proton beam was produced from the Indiana          
  39CA2c  University Cyclotron. Neutrons were detected with large-volume,        
  39CA3c  mean-timed neutron counters (FWHM|?320 keV at |?120 MeV). Measured     
- 39CA4c  |s(E{-n},|q). Deduced levels, L-transfers, B(GT) from DWIA analysis.   
+ 39CA4c  |s(E{-n},|q). Deduced levels, L-transfers, B(>) from DWIA analysis.    
  39CA c  Others:                                                                
  39CA c  1987Ra23: (p,n|g): measured absolute thick target |g yields            
  39CA c  1985Ki07: (p,n|g): measured relative thick target |g yields            
@@ -9728,35 +9731,35 @@
  39CA cL E(A),L(A)$Unresolved doublet in 1984Ra22                               
  39CA cL E(B),L(B)$Levels are not resolved but indicated by arrows in Figure 1  
  39CA2cL of 1985Wa24.                                                           
- 39CA cL S$LABEL=d|s/d|W(mb/sr)                                                 
+ 39CA CL S$LABEL=d|s/d|W(mb/sr)                                                 
  39CA cL S$From 1984Ra22, at 0|', uncertainties are statistical only. For       
  39CA2cL absolute uncertainties, add 20% in quadrature (1984Ra22)               
  39CA  L 0                                             0        3.6       2     
  39CA cL L$0 also from 1984Ra22                                                 
- 39CA cL $B(GT)=0.27 (normalized value to |b-decay) (1984Ra22)                  
+ 39CA cL $B(>)=0.27 (normalized value to |b-decay) (1984Ra22)                   
  39CA  L 5150                                          0        1.7       1 A   
  39CA cL E$other: 5300 for the 5100+5500 doublet (1984Ra22)                     
  39CA cL L$0 for the 5100+5500 doublet (1984Ra22)                               
- 39CA cL $B(GT)=0.19 {I2} (1984Ra22)                                            
+ 39CA cL $B(>)=0.19 {I2} (1984Ra22)                                             
  39CA  L 5500                                          0                    A   
  39CA cL L$see comment for 5150 level                                           
  39CA  L 6200                                           0       2.8       2     
  39CA cL E$from 1984Ra22                                                        
  39CA cL L$other:(0+1) from 1984Ra22                                            
- 39CA cL $B(GT)=0.31 {I3} (1984Ra22)                                            
+ 39CA cL $B(>)=0.31 {I3} (1984Ra22)                                             
  39CA  L 7250                                           0                   B   
  39CA  L 7450                                           0                   B   
  39CA  L 7900                                           0                   B   
  39CA  L 8000                                           0       1.70      15    
  39CA cL E$other: 8100 (1984Ra22)                                               
  39CA cL L$other: (0+1) (1984Ra22)                                              
- 39CA cL $B(GT)=0.20 {I3} (1984Ra22)                                            
+ 39CA cL $B(>)=0.20 {I3} (1984Ra22)                                             
  39CA  L 8200                                          0                    B   
  39CA  L 8450                                          0                    B   
  39CA  L 8750                                          0        0.9       1 B   
  39CA cL E$other: 9000 (1984Ra22)                                               
  39CA cL L$other: (0+1) (1984Ra22)                                              
- 39CA cL $B(GT)=0.10 {I2} (1984Ra22)                                            
+ 39CA cL $B(>)=0.10 {I2} (1984Ra22)                                             
  39CA  L 10100                                         0                        
 
  39CA    39K(3HE,T)                    1970SC03                  18NDS    201803
@@ -9766,12 +9769,12 @@
  39CA2c  University FN Tandem Van de Graaff. Tritons were detected and          
  39CA3c  identified by an E-|E counter telescope (FWHM=60 keV). Measured |s(|q).
  39CA4c  Deduced levels,                                                        
- 39CA cL S$LABEL=relative yield                                                 
+ 39CA CL S$LABEL=relative yield                                                 
  39CA cL S$Relative yield at 35 |'; read off from Figure 2 in 1970Sc03.         
  39CA cL E(A),S(A)$5070 and 5130 are unresolved. Yield is for 5070+5130         
  39CA  L 0                                                      300             
  39CA  L 2470                                                   150             
- 39CA CL $INTENSITY RELATIVE TO GS IS THE SAME AT 15 DEG.                       
+ 39CA cL $Intensity relative to g.s. is the same at 15|'.                       
  39CA  L 2800                                                   55              
  39CA  L 3600                                                   90              
  39CA  L 3950                                                   100             
@@ -9789,14 +9792,14 @@
  39CA3c  natural isotopic composition with a thickness of 1.5 g/cm{+2}.         
  39CA4c  De-excitation |g rays were detected with a 35 cm{+3} Ge(Li) detector.  
  39CA5c  Measured E|g, yields. Deduced upper limit for C{+2}S value.            
- 39CA C  OTHERS:                                                                
- 39CA C  1997SI04: ISOVECTOR QUADRUPOLE RESONANCE PARAMETERS FOR 40CA           
- 39CA C  1991ED01, 1990KE06, 1968GO29, 1966AN03, 1964BA24:  ^GDR IN 40CA        
- 39CA D  CROSS SECTIONS: 1974VE06, 1971IS06, 1970WU01, 1969WU02,                
- 39CA2D  1967MI15, 1967GO28, 1966MI04: CROSS SECTION                            
+ 39CA c  Others:                                                                
+ 39CA c  1997Si04: isovector quadrupole resonance parameters for {+40}Ca        
+ 39CA c  1991Ed01, 1990Ke06, 1968Go29, 1966An03, 1964Ba24: GDR in {+40}Ca       
+ 39CA D  CROSS SECTIONS: 1974Ve06, 1971Is06, 1970Wu01, 1969Wu02,                
+ 39CA2D  1967Mi15, 1967Go28, 1966Mi04: CROSS SECTION                            
  39CA c  All data are from 1977Ad03, unless otherwise noted.                    
  39CA cL J$From Adopted Levels                                                  
- 39CA cL S$LABEL=|s{-p}(eq.q.)                                                  
+ 39CA CL S$LABEL=|s{-p}(eq.q.)                                                  
  39CA cL S$Quoted values are for cross section per equivalent quantum. 1977Ad03 
  39CA2cL claim that the pion contribution to the yields are small and of the    
  39CA3cL same order of magnitude as or less than the statistical uncertainty.   
@@ -9883,7 +9886,7 @@
  39CA3cL 1993Ma22 suggest that L=2 strength in 5-10 MeV excitation region is    
  39CA4cL almost exclusively from d{-5/2}{+-1} transfer corresponding to         
  39CA5cL deeply-bound hole state.                                               
- 39CA cL S$LABEL=C{+2}S                                                         
+ 39CA CL S$LABEL=C{+2}S                                                         
  39CA cL L,S$From 1993Ma22, extracted from DWBA fit to experimental differential
  39CA2cL cross section. Spectroscopic factors are for L+1/2 transfer when J|p is
  39CA3cL not established by analyzing power; values from other measurements are 
@@ -9891,7 +9894,7 @@
  39CA  L 0            3/2+                              2        3.74     20    
  39CA cL S$others: 4.0 (1980Oh06), 7.0 (1975Ka10), 1.96 or 1.41 or 1.34         
  39CA2cL (1989Ab01), 3.0 (1984Sm04), 2.98 (1980Ho18), 4.3 (1975Ro27), 4.2       
- 39CA3CL (1972Ma23),3.7 (1968Ko11)                                              
+ 39CA3cL (1972Ma23),3.7 (1968Ko11)                                              
  39CA cL $ d|s/d|W(max)=3.4 mb/sr                                               
  39CA  L 2463      10 1/2+                              0        1.64     15    
  39CA cL S$others: 0.48 or 1.20 or 0.56 (1989Ab01), 1.4 (1975Ka10), 1.5         
@@ -9906,7 +9909,7 @@
  39CA cL $ d|s/d|W(max)=0.045 mb/sr                                             
  39CA  L 3636      10                                                           
  39CA cL $ 1980Oh06 interpret this state as 9/2- state populated by L=2, J=3/2  
- 39CA2CL transfer from 3740, 3- state in {+40}Ca with C{+2}S=1.86               
+ 39CA2cL transfer from 3740, 3- state in {+40}Ca with C{+2}S=1.86               
  39CA cL $ d|s/d|W(max)=0.038 mb/sr                                             
  39CA  L 3820      10                                  (3)      0.04            
  39CA cL L,S$from 1972Ma23                                                      
@@ -10073,7 +10076,7 @@
  39CA c  1968Ga13: (d,t) E=28 MeV. Measured |s(|q) for g.s.                     
  39CA c  1965Ne01: (d,t) E=34.4 MeV.                                            
  39CA c  All data are from 1976Do05, unless otherwise noted.                    
- 39CA cL S$LABEL=C{+2}S                                                         
+ 39CA CL S$LABEL=C{+2}S                                                         
  39CA cL L,S$From DWBA analysis of experimental differential cross sections     
  39CA2cL (1976Do05).                                                            
  39CA cL S$For L+1/2 transfer, unless otherwise noted.                          
@@ -10157,21 +10160,21 @@
  39CA4c  powers. Deduced levels, J, |p, L-transfers, spectroscopic factors      
  39CA5c  from DWBA analysis for g.s., 2470, 5120 and 6150 levels                
  39CA c  Others: ({+3}He,|a) reaction:                                          
- 39CA C  1994LU14: E=60 MEV. MEASURED SIGMA(THETA); DEDUCED NEUTRON             
- 39CA2C  HOLE-STRENGTH FUNCTION                                                 
- 39CA C  1984CHZT: E=132 MEV. MEASURED SIGMA(THETA), DWBA                       
- 39CA C  1981GR05: E=50.4 MEV. MEASURED SIGMA(THETA), DWBA FOR GS AND 2473      
- 39CA2C  LEVEL; DEDUCED OPTICAL-MODEL PARAMETERS                                
- 39CA C  1975AP01: E=16-27 MEV. MEASURED SIGMA(THETA) FOR GS AND 2473           
- 39CA C  1973RO18, 1972RO10, 1969RO01: E=11 MEV, 8 MEV (1969RO01).              
- 39CA2C  MEASURED SIGMA(THETA) FOR GS AND 2473                                  
- 39CA C  1971RA35: E=13.0 MEV. MEASURED SIGMA(THETA) FOR GS, 2473 AND 2811      
- 39CA C  1970BA08: E=12 MEV. MEASURED |s(|q).                                   
- 39CA C  1968LY01: E=14-28 MEV. MEASURED SIGMA(THETA) FOR GS AND 2473           
- 39CA C  1967BO39 (THESIS): EXCITATION OF ISOBARIC ANALOG STATES.               
- 39CA C  1986AR12: E=15 MEV. YIELD MEASUREMENT                                  
+ 39CA c  1994Lu14: E=60 MeV. Measured |s(|q); deduced neutron                   
+ 39CA2c  hole-strength function                                                 
+ 39CA c  1984ChZT: E=132 MeV. Measured |s(|q), DWBA                             
+ 39CA c  1981Gr05: E=50.4 MeV. Measured |s(|q), DWBA for g.s. and 2473          
+ 39CA2c  level; deduced optical-model parameters                                
+ 39CA c  1975Ap01: E=16-27 MeV. Measured |s(|q) for g.s. and 2473               
+ 39CA c  1973Ro18, 1972Ro10, 1969Ro01: E=11 MeV, 8 MeV (1969Ro01).              
+ 39CA2c  Measured |s(|q) for g.s. and 2473                                      
+ 39CA c  1971Ra35: E=13.0 MeV. Measured |s(|q) for g.s., 2473 and 2811          
+ 39CA c  1970Ba08: E=12 MeV. Measured |s(|q).                                   
+ 39CA c  1968Ly01: E=14-28 MeV. Measured |s(|q) for g.s. and 2473               
+ 39CA c  1967Bo39 (thesis): excitation of isobaric analog states.               
+ 39CA c  1986Ar12: E=15 MeV. Yield measurement                                  
  39CA cL E$From 1966Hi06; above 5130 the authors report only strong groups.     
- 39CA cL S$LABEL=C{+2}S                                                         
+ 39CA CL S$LABEL=C{+2}S                                                         
  39CA cL L,S$From 1965Bo15, unless otherwise noted.                             
  39CA cL L(B),S(B)$From 1965Ya04                                                
  39CA  L 0           3/2+                              2        3.4             
@@ -10241,7 +10244,7 @@
  39CA4c  detected with a Ge(Li) detector. Measured E|g, I|g, |a|g-coin, Doppler 
  39CA5c  shift attenuation (DSA). Deduced lifetimes for 2469 and 2797 levels.   
  39CA6c  Uncertainty due to stopping power is estimated to be 20% and included. 
- 39CA c  1988AL05: ({+40}Ca,|a|g) E=110 MeV {+40}Ca beam was produced from the  
+ 39CA c  1988Al05: ({+40}Ca,|a|g) E=110 MeV {+40}Ca beam was produced from the  
  39CA2c  MP tandem of the TASCC facility at the Chalk River Nuclear Lab. Target 
  39CA3c  was a {+3}He-implanted Ta foil. |a particles were detected with an     
  39CA4c  |DE-E silicon surface-barrier detector telescope and |g rays were      
@@ -10573,7 +10576,7 @@
  39CA8c  with a highly efficient array of 30 BGO detectors surrounding the      
  39CA9c  target; recoils were detected with an ionization chamber and two       
  39CAac  microchannel plates (MCPs) and identified based on time-of-flight      
- 39CAbc  (TOF). Measured E|g, I|g. Deduced yields, resonance energies and       
+ 39CAbc  (tof). Measured E|g, I|g. Deduced yields, resonance energies and       
  39CAcc  strengths. Implications on astrophysical {+38}K(p,|g) reaction rate.   
  39CA cL E$E=S(p)({+39}Ca)+E(p){-cm} with S(p)=5770.9 {I6} (2017Wa10) and       
  39CA2cL E(p){-cm} given in comments                                            
@@ -10597,7 +10600,7 @@
  39SC    ADOPTED LEVELS                                          18NDS    201803
  39SC  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39SC  Q -16370    SY18000   SY-597    24-5425   24    2017WA10                 
- 39SC CQ $DQ-=200, DSN=200 (SYST, 2017WA10)                                     
+ 39SC cQ $|DQ(|b{+-})=200, |DS(n)=200 (syst, 2017Wa10)                          
  39SC cQ $Q(|b{++})=13110 {I14}, Q(|ep)=7339 {I24} (2017Wa10)                   
  39SC  XA39TI EC DECAY (28.5 MS)                                                
  39SC  XB40CA(7LI,8HE)                                                          
@@ -10605,19 +10608,19 @@
  39SC c  First identification of {+39}Sc nuclide by 1988Wo07 via                
  39SC2c  {+40}Ca({+14}N,{+15}C)                                                 
  39SC c  Other measurements:                                                    
- 39SC C  1989LIZF: IN 9BE(40CA,^X) REACTION AT 26 MEV/NUCLEON, THE              
- 39SC2C  AUTHORS SEARCHED FOR 39SC; ONLY AN UPPER LIMIT FOR ITS                 
- 39SC3C  YIELD WAS ESTABLISHED FROM WHICH T1/2<130 NS WAS DEDUCED               
+ 39SC c  1989LiZF: in {+9}Be({+40}Ca,X) reaction at 26 MeV/nucleon, the         
+ 39SC2c  authors searched for {+39}Sc; only an upper limit for its              
+ 39SC3c  yield was established from which T{-1/2}<130 ns was deduced            
  39SC c  Theoretical calculations: 2014So09 (S(2n)), 1988Co15 (mass)            
  39SC  L 0            (7/2-)            300 NS   LT                             
  39SC2 L %P=100                                                                 
  39SCX L XREF=ABC                                                               
  39SC cL J$from systematics (1988Wo07,1992Mo15,2017Au03)                        
- 39SC CL T$FROM 1994BL10 WHERE 39SC ISOTOPE WAS NOT SEEN IN 9BE(58NI,^X)        
- 39SC2CL AT 650 MEV/NUCLEON WITH TOF=300 NS. OTHER: <130 NS (1989LIZF)          
+ 39SC cL T$from 1994Bl10 where {+39}Sc isotope was not seen in {+9}Be({+58}Ni,X)
+ 39SC2cL at 650 MeV/nucleon with tof=300 ns. Other: <130 ns (1989LiZF)          
  39SC  L 950       40  (3/2-)                                                  ?
  39SCX L XREF=C                                                                 
- 39SC CL J$from systematics in 1988Wo07 in ({+14}N,{+15}C)                      
+ 39SC cL J$from systematics in 1988Wo07 in ({+14}n,{+15}C)                      
  39SC  L 8960      60 (3/2+)                                                   ?
  39SCX L XREF=A                                                                 
  39SC cL E,J$IAS, decays by two-proton decay mode to {+37}K as suggested by     
@@ -10627,7 +10630,7 @@
  39SC  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39SC c  1988Mo18: E=27.24 {I5} MeV/nucleon {+7}Li beam was from K500 cyclotron 
  39SC2c  at NSCL. Reaction products were detected by the S320 spectrometer      
- 39SC3c  (FWHM=240 keV). Measured |s. Deduced Q-value=-37400 {I40}.             
+ 39SC3c  (FWHM=240 keV). Measured |s. Deduced Q(|b{+-})value=-37400 {I40}.      
  39SC  L 0                                                                      
  39SC cL $|s=70 nb/sr at 4.8|' (1988Mo18)                                       
 
@@ -10637,7 +10640,7 @@
  39SC2c  accelerator at the Australian National University. Target was          
  39SC3c  65 |mg/cm{+2} {+40}Ca on a 24 |mg/cm{+2} carbon backing. Reaction      
  39SC4c  products were momentum-analyzed in an Engel split-pole spectrometer.   
- 39SC5c  Measured |s. Deduced Q-value=-27670 {I30}                              
+ 39SC5c  Measured |s. Deduced Q(|b{+-})value=-27670 {I30}                       
  39SC  L 0            (7/2-)                                                    
  39SC cL J$from Adopted Levels                                                  
  39SC  L 950       40  (3/2-)                                                  ?
@@ -10660,9 +10663,9 @@
  39SC3c  Laboratory on natural Ca target. Charged particles were detected with  
  39SC4c  telescopes of Si detectors. Measured |b-delayed two-proton sum spectra.
  39SC5c  Deduced IAS for {+39}Sc.                                               
- 39SC C  1990De43: 39TI PRODUCED IN 58NI(58NI,^X) REACTION AT 65 MEV/NUCLEON at 
- 39SC2C  ^GANIL. MEASURED BETA-DELAYED PROTONS, T1/2. NO EVIDENCE FOUND FOR     
- 39SC3C  DELAYED TWO-PROTON DECAY                                               
+ 39SC c  1990De43: {+39}Ti produced in {+58}Ni({+58}Ni,X) reaction at 65        
+ 39SC2c  MeV/nucleon at GANIL. Measured |b-delayed protons, T{-1/2}. No         
+ 39SC3c  evidence found for delayed two-proton decay                            
  39SC c  {+39}Sc is unbound in g.s., it decays by proton emission to {+38}Ca    
  39SC2c  and two-proton decay to {+37}K.                                        
  39SC c  The decay scheme is incomplete since most of the observed |b-delayed   
@@ -10676,7 +10679,7 @@
  39TI  P 0            (3/2+)           28.5 MS   9                 16370  SY    
  39TI cP                                                                        
  39TI cP J,T$From Adopted Levels. T{-1/2} is adopted from 2007Do17, others: 31  
- 39TI2cP ms {I+6-4} from 2001Gi01, 26 ms {I+8-7} from 1990DE43                  
+ 39TI2cP ms {I+6-4} from 2001Gi01, 26 ms {I+8-7} from 1990De43                  
  39TI cP QP$16370 {I200} (syst,2017Wa10)                                        
  39SC  N                          1        1                                    
  39SC  L 0            (7/2-)                                                    
@@ -10700,19 +10703,19 @@
  39TI    ADOPTED LEVELS                                          18NDS    201803
  39TI  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 149, 1 (2018)$CUT=1-Jan-2018$             
  39TI  Q             16740   SY 840    SY-5010   SY    2017WA10                 
- 39TI CQ $ |D(SN)=360, |D(SP)=280, |D(QA)=280 (SYST, 2017WA10)                  
+ 39TI cQ $|D(S(n))=360, |D(S(p))=280, |D(Q(|a))=280 (syst, 2017Wa10)            
  39TI cQ $Q(|b{++})=16370 {I210},  Q(|ep)=16970 {I210} (syst, 2017Wa10)         
  39TI c  First identification of {+39}Ti nuclide by 1990De43                    
- 39TI C  1990DE43: 39TI PRODUCED IN 58NI(58NI,^X) REACTION AT 65 MEV/NUCLEON;   
- 39TI2C  MEASURED BETA-DELAYED PROTONS, T1/2. NO EVIDENCE FOUND FOR DELAYED     
- 39TI3C  TWO-PROTON DECAY                                                       
- 39TI C  1992MO15: 39TI PRODUCED IN CA(3HE,^X) REACTION AT 110 MEV. MEASURED    
- 39TI2C  BETA-DELAYED TWO-PROTON SUM SPECTRA. DEDUCED ^IAS FOR 39SC             
- 39TI C  1994BL10: 39TI PRODUCED IN FRAGMENTATION OF 58NI BEAM AT               
- 39TI2C  650 MEV/NUCLEON WITH A 9BE TARGET                                      
- 39TI C  2001GI01 (ALSO 2001GI02,2002CH28): 39TI PRODUCED IN FRAGMENTATION      
- 39TI2C  OF 58NI BEAM AT 74.5 MeV/nucleon WITH NATURAL ^Ni TARGET; ^GANIL.      
- 39TI3C  MEASURED DELAYED PROTONS, T1/2, YIELDS                                 
+ 39TI c  1990De43: {+39}Ti produced in {+58}Ni({+58}Ni,X) reaction at 65        
+ 39TI2c  MeV/nucleon; measured |b-delayed protons, T{-1/2}. No evidence found   
+ 39TI3c  for delayed two-proton decay                                           
+ 39TI c  1992Mo15: {+39}Ti produced in calc({+3}He,X) reaction at 110 MeV.      
+ 39TI2c  Measured |b-delayed two-proton sum spectra. Deduced IAS for {+39}Sc    
+ 39TI c  1994Bl10: {+39}Ti produced in fragmentation of {+58}Ni beam at         
+ 39TI2c  650 MeV/nucleon with a {+9}Be target                                   
+ 39TI c  2001Gi01 (also 2001Gi02,2002Ch28): {+39}Ti produced in fragmentation   
+ 39TI2c  of {+58}Ni beam at 74.5 MeV/nucleon with natural Ni target; GANIL.     
+ 39TI3c  Measured delayed protons, T{-1/2}, yields                              
  39TI c  2007Do17: {+39}Ti was produced in Ni({+58}Ni,X) reaction at 74.5       
  39TI2c  MeV/nucleon at GANIL. Measured decay-time distribution, |b-delayed     
  39TI3c  proton and |g spectra. Deduced {+39}Ti half-life, decay branching      
@@ -10720,24 +10723,25 @@
  39TI c  2016Bl05: {+9}Be({+78}Kr,X) E=345 MeV/nucleon. Measured |s.            
  39TI c  Theoretical calculations: 2013Ti01 (atomic mass)                       
  39TI D  CALCULATION OF PROBABILITIES FOR BETA-DELAYED ONE AND TWO-PROTON       
- 39TI2D  DECAYS: 1988GO21, 1988GO24, 1991DE26, 1991BR06, 2001GR29               
- 39TI D  SYSTEMATICS OF ONE AND TWO-PROTON SEPARATION ENERGIES: 1997CO19,       
- 39TI2D  1991BR06                                                               
- 39TI C  2001GI01 REPORT FOLLOWING DELAYED PROTON GROUPS FROM 39TI DECAY:       
- 39TI2C  2440 25 (8% 5), 3575 30 (6.5% 45), 3990 30 (7.3% 45),                  
- 39TI3C  4880 40 (12.5% 65), with energy in lab system. THE FIRST THREE GROUPS  
- 39TI4C  ARE INTERPRETED by 2001GI01 AS ECP DECAY TO 38CA, THE FOURTH GROUP AS  
- 39TI5C  EC2P DECAY TO 37K; CORRESPONDING PROTON (SUM) LINE IN 1992MO15 IS 4750 
- 39TI6C  40                                                                     
+ 39TI2D  DECAYS: 1988Go21, 1988Go24, 1991De26, 1991Br06, 2001Gr29               
+ 39TI D  SYSTEMATICS OF ONE AND TWO-PROTON SEPARATION ENERGIES: 1997Co19,       
+ 39TI2D  1991Br06                                                               
+ 39TI c  2001Gi01 report following delayed proton groups from {+39}Ti decay:    
+ 39TI2c  2440 {I25} (8% {I5}), 3575 {I30} (6.5% {I45}), 3990 {I30} (7.3% {I45}),
+ 39TI3c  4880 {I40} (12.5% {I65}), with energy in lab system. The first three   
+ 39TI4c  groups are interpreted by 2001Gi01 as |ep decay to {+38}Ca, the fourth 
+ 39TI5c  group as |e2p decay to {+37}K; corresponding proton (sum) line in      
+ 39TI6c  1992Mo15 is 4750 {I40}                                                 
  39TI c  2007Do17 report two proton groups of 3270 {I20} (7% {I2}) and 5170     
  39TI2c  {I30} (10% {I3}) (energy in c.m. system) from {+39}Ti |ep decay but do 
  39TI3c  not place them in the decay scheme due to low statistics and lack of   
  39TI4c  detailed analysis.                                                     
  39TI  L 0            (3/2+)           28.5 MS   9                              
  39TI2 L %EC+%B+=100$%ECP+%EC2P=100                                             
- 39TI CL T$FROM 2007DO17. OTHERS: 31 MS +6-4 (2001GI01), 26 MS +8-7 (1990DE43)  
- 39TI CL J$FROM SYSTEMATICS (1992MO15,2017AU03)                                 
- 39TI CL $DELAYED-2 PROTON DECAY OBSERVED BY 1992MO15; %ECP=93.7 28 reported    
- 39TI2CL in 2007DO17. FROM SYSTEMATICS, %ECP=85 15; %EC2P=15 (2017AU03).        
+ 39TI cL T$from 2007Do17. Others: 31 ms {I+6-4} (2001Gi01), 26 ms {I+8-7}       
+ 39TIxcL (1990De43)                                                             
+ 39TI cL J$from systematics (1992Mo15,2017Au03)                                 
+ 39TI cL $Delayed-2 proton decay observed by 1992Mo15; %|ep=93.7 {I28} reported 
+ 39TI2cL in 2007Do17. From systematics, %|ep=85 {I15}; %|e2p=15 (2017Au03).     
  39TI2 L ISPIN=5/2                                                              
 
