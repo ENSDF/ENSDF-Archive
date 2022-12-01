@@ -3,23 +3,22 @@
 256   c  AUTH$BALRAJ SINGH                                                      
 256   c  INST$Department of Physics and Astronomy                               
 256  #c       McMaster University, Hamilton, Ontario L7P4J5, Canada             
-256   c  ABST$Available nuclear structure information for the known             
-256  2c  A=256 nuclei (Cf, Es, Fm, Md, No, Lr, Rf and Db) is presented          
-256  3c  together with Adopted properties of levels and gamma rays. This        
-256  4c  evaluation supersedes data in the previous evaluations of A=256        
-256  5c  nuclides by 1999Ak02, 1989Sc26, 1981Sc06 and 1976Sc02.                 
+256   c  ABST$Available nuclear structure information for the known A=256       
+256  2c  nuclei (Cf, Es, Fm, Md, No, Lr, Rf and Db) is presented together with  
+256  3c  Adopted properties of levels and gamma rays. This evaluation           
+256  4c  supersedes data in the previous evaluations of A=256 nuclides by       
+256  5c  1999Ak02, 1989Sc26, 1981Sc06 and 1976Sc02.                             
 256   c  CUT$All literature available prior to March 22, 2017 has been          
-256  2c  considered with the primary source of bibliographic information        
-256  3c  being the Nuclear Sciences References (NSR) database described         
-256  4c  in 2011Pr03                                                            
-256   c  ACKN$ The evaluator is grateful to E. McCutchan (NNDC,BNL) for a       
-256  2c  prompt and thorough review, many useful comments and editorial         
-256  3c  corrections for this mass chain. This work benefited from the previous 
-256  4c  evaluations by Y.A. Akovali (1999Ak02) and M.R. Schmorak               
+256  2c  considered with the primary source of bibliographic information being  
+256  3c  the Nuclear Sciences References (NSR) database described in 2011Pr03   
+256   c  ACKN$The evaluator is grateful to E. McCutchan (NNDC,BNL) for a prompt 
+256  2c  and thorough review, many useful comments and editorial corrections    
+256  3c  for this mass chain. This work benefited from the previous evaluations 
+256  4c  by Y.A. Akovali (1999Ak02) and M.R. Schmorak                           
 256  5c  (1989Sc26,1981Sc06,1976Sc02), especially for datasets where little new 
-256  6c  information emerged during the last 18 years, and the contents of      
-256  7c  the data file remained essentially the same as in the previous         
-256  8c  evaluations.                                                           
+256  6c  information emerged during the last 18 years, and the contents of the  
+256  7c  data file remained essentially the same as in the previous             
+256  xc  evaluations.                                                           
 256   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
 256  2c  is carried out through computer codes available at data center in      
 256  3c  Brookhaven (www.nndc.bnl.gov). Theoretical conversion coefficients are 
@@ -31,7 +30,8 @@
 256  9c  being averaged.                                                        
 256   C  CIT$NDS 141, 327 (2017)                                                
 256   c  FUND$Work supported by the U.S. Department of Energy through a         
-256  2c  contract from the Brookhaven National Laboratory, Upton, New York, USA.
+256  xc  contract from the Brookhaven National Laboratory, Upton, New York,     
+256  xc  USA.                                                                   
 
 256CF    ADOPTED LEVELS                                          17NDS    201704
 256CF  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 141, 327 (2017)$CUT=22-Mar-2017$      
@@ -102,7 +102,7 @@
 256ES2cL calculations by 1997Mo25 give T{-1/2}(|a)=1|*10{+10} s for |a          
 256ES3cL partial half-life.                                                     
 256ES  L 0.0+X        (8+)             7.6 H                                 M1 
-256ES2 L %B-=100$ %B-SF=0.002 (1989HO10)                                        
+256ES2 L %B-=100$ %B-SF=0.002 (1989Ho10)                                        
 256ES cL T$measured by 1976HoZB.                                                
 256ES cL $Assignment: {+254}Es(t,p), chem, parent of {+256}Fm (1976HoZB,        
 256ES2cL 1976HuZU, 1976HoZF). Production |s of the isomer also measured         
@@ -143,11 +143,11 @@
 256FM cL $Assignments to band members are from depopulation patterns,           
 256FM2cL and energy fit to rotational bands.                                    
 256FM cL J(R)$Strong evidence for the presence of rotational band based on g.s. 
-256FM cL BAND(A)$K|p=0+ band.                                                   
-256FM cL BAND(B)$K|p=(2+) |g-vibrational band.                                  
-256FM cL BAND(O)$K|p=(2-) octupole-vibrational band.                            
-256FM cL BAND(D)$K|p=(3+) band                                                  
-256FM cL BAND(E)$K|p=(5+) band                                                  
+256FM CL BAND(A)$K|p=0+ band.                                                   
+256FM CL BAND(B)$K|p=(2+) |g-vibrational band.                                  
+256FM CL BAND(O)$K|p=(2-) octupole-vibrational band.                            
+256FM CL BAND(D)$K|p=(3+) band                                                  
+256FM CL BAND(E)$K|p=(5+) band                                                  
 256FM  XA256ES B- DECAY (25.4 M)                                                
 256FM  XB256ES B- DECAY (7.6 H)                                                 
 256FM  XC256MD EC DECAY (77.7 M)                                                
@@ -362,11 +362,11 @@
 256FM2cG approximation, value overlaps M1 and E2, when mixing ratio is unknown  
 256FM cL E$From least-squares fit to E|g values                                 
 256FM cL J$From Adopted Levels                                                  
-256FM cL BAND(A)$K|p=0+ g.s. band                                               
-256FM cL BAND(B)$K|p=2+ |g-vibrational band.                                    
-256FM cL BAND(O)$K|p=2- octupole-vibrational band.                              
-256FM cL BAND(D)$K|p=(3+) band                                                  
-256FM cL BAND(E)$K|p=(5+) band                                                  
+256FM CL BAND(A)$K|p=0+ g.s. band                                               
+256FM CL BAND(B)$K|p=2+ |g-vibrational band.                                    
+256FM CL BAND(O)$K|p=2- octupole-vibrational band.                              
+256FM CL BAND(D)$K|p=(3+) band                                                  
+256FM CL BAND(E)$K|p=(5+) band                                                  
 256ES  P 0.0+X        (8+)             7.6 H                     1700     SY    
 256ES cP J,T$From {+256}Es Adopted Levels                                       
 256ES cP QP$1700 {I100} (syst,2017Wa10)                                         
@@ -1050,7 +1050,7 @@
 
 256RF    208PB(50TI,2NG)               2012GR12,2009JE01,2011RO2017NDS    201704
 256RF  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 141, 327 (2017)$CUT=22-Mar-2017$      
-256RF c  DICT$208PB(50TI,2NG)={+208}Pb({+50}Ti,2n|g)                            
+256RF c  DICT$ {+208}Pb({+50}Ti,2n|g)={+208}Pb({+50}Ti,2n|g)                    
 256RF c  2012Gr12: E=242 MeV {+50}Ti beam produced in an ECR ion source using   
 256RF2c  the MIVOC (metallic Ions from volatile compounds) method. Target=446   
 256RF3c  |mg/cm{+2} {+208}Pb. |g rays were detected using the JUROGAM-II array  
