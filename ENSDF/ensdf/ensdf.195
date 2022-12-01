@@ -9,29 +9,27 @@
 195  #c       P. O. Box 275 (41)                                                
 195  #c       Beijing 102413                                                    
 195  #c       People's Republic of China                                        
-195   c  ABST$Experimental structure and decay data for all nuclides with       
-195  2c  mass number A=195 (Re, Os, Ir, Pt, Au, Hg, Tl, Pb, Bi, Po, At,         
-195  3c  Rn) have been revised, updated, and incorporated into                  
-195  4c  the ENSDF data file. All literature available by March 2014 has        
-195  5c  been considered. This evaluation supersedes the previous one           
-195  6c  for this mass chain (Zhou Chunmei, {INuclear Data Sheets} {i86},       
-195  7c  645 (1999), 1999Zh11). The detailed level schemes, decay schemes,      
-195  8c  experimental reaction and decay data on which they are based           
-195  9c  are summarized and presented here. References, J|p arguments, and      
-195  Ac  comments are given in the text. No excited state data are              
-195  Bc  yet available for {+195}Re and {+195}Rn. The adopted levels for        
-195  Cc  {+195}At are firstly presented in this evaluation. In addition,        
-195  xc  Q values have been updated based on 2012Wa38.                          
+195   c  ABST$Experimental structure and decay data for all nuclides with mass  
+195  2c  number A=195 (Re, Os, Ir, Pt, Au, Hg, Tl, Pb, Bi, Po, At, Rn) have     
+195  3c  been revised, updated, and incorporated into the ENSDF data file. All  
+195  4c  literature available by March 2014 has been considered. This           
+195  5c  evaluation supersedes the previous one for this mass chain (Zhou       
+195  6c  Chunmei, {INuclear Data Sheets} {i86}, 645 (1999), 1999Zh11). The      
+195  7c  detailed level schemes, decay schemes, experimental reaction and decay 
+195  8c  data on which they are based are summarized and presented here.        
+195  9c  References, J|p arguments, and comments are given in the text. No      
+195  Ac  excited state data are yet available for {+195}Re and {+195}Rn. The    
+195  Bc  adopted levels for {+195}At are firstly presented in this evaluation.  
+195  Cc  In addition, Q values have been updated based on 2012Wa38.             
 195   c  CUT$All data available before March 2014 have been considered.         
-195   c  The statistical analysis of |g-ray data has been carried out using     
-195  2c  the Avetools code, and the deduced level schemes using GTOL code.      
-195  3c  The direct feedings to excited                                         
-195  4c  states in |b{+-} and |e decays have generally been computed from       
-195  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
-195  6c  values have been calculated using the LOGFT code. The total internal   
-195  7c  conversion coefficients given here for the assigned multipolarities,   
-195  8c  as well as the mixing ratios are theoretical values calculated         
-195  9c  using the BRICC code.                                                  
+195   c  COMM$The statistical analysis of |g-ray data has been carried out      
+195  2c  using the Avetools code, and the deduced level schemes using GTOL      
+195  3c  code.  The direct feedings to excited states in |b{+-} and |e decays   
+195  4c  have generally been computed from I(|g+ce) intensity balances at each  
+195  5c  level; the associated log| {Ift} values have been calculated using the 
+195  6c  log| {Ift} code. The total internal conversion coefficients given here 
+195  7c  for the assigned multipolarities, as well as the mixing ratios are     
+195  8c  theoretical values calculated using the BRICC code.                    
 195   C  CIT$NDS 121, 395 (2014)                                                
 195   c  FUND$Supported by the China Institute of Atomic Energy, China.         
 
@@ -406,7 +404,7 @@
 195W 3c  Target=1.6 g/cm{+2} {+9}Be placed at the entrance of projectile        
 195W 4c  Fragment Separator (FRS). Particle identification was achieved by      
 195W 5c  event-by-event in-flight analysis of time-of-flight, energy loss       
-195W 6c  measurement, and magnetic rigidity (TOF-|DE'-B|r). Time-of-flight      
+195W 6c  measurement, and magnetic rigidity (tof-|DE'-B|r). Time-of-flight      
 195W 7c  measured using two plastic scintillation detectors, energy loss or     
 195W 8c  deposit by ionization chambers (MUSIC), and magnetic rigidity by four  
 195W 9c  time-projection chambers (TPC), which also provided energy deposit     
@@ -719,21 +717,22 @@
 195IRX L XREF=AC$                                                               
 195IR4 L FLAG=B$                                                                
 195IR  G 175.222   2 100       M1+E2     0.47    3     1.117  21                
-195IR3 G EM1C=0.032 6$ EL1C=0.127 17$ EL2C=0.018 3$ EL3C=0.015 3$               
+195IR cG $|a(M1)exp=0.032 {I6} |a(L1)exp=0.127 {I17} |a(L2)exp=0.018 {I3}       
+195IR2cG |a(L3)exp=0.015 {I3}                                                   
 195IR  L 233.512   2 3/2+                                                       
 195IRX L XREF=AC$                                                               
 195IR4 L FLAG=C$                                                                
 195IR  G 164.333   3 100     5 E2+M1     1.6     3     0.91   8                 
-195IR3 G EL1C=0.079 13$                                                         
+195IR cG $|a(L1)exp=0.079 {I13}                                                 
 195IR  G 233.512   4 51.7    25M1+E2     0.26    55    0.54   12                
-195IR3 G EL1C=0.067 17$                                                         
+195IR cG $|a(L1)exp=0.067 {I17}                                                 
 195IR  L 286.521   2 3/2+                                                       
 195IRX L XREF=AC$                                                               
 195IR4 L FLAG=E$                                                                
 195IR  G 111.300   2 13.4    12                                                 
 195IR  G 217.340   4 14.6    12                                                 
 195IR  G 286.516   4 100     4 M1+(E2)   0.43    5     0.286  8                 
-195IR3 G EKC=0.215 29$                                                          
+195IR cG $|a(K)exp=0.215 {I29}$                                                 
 195IR  L 394       5 (7/2+)                                                     
 195IRX L XREF=C$                                                                
 195IR cL J         K|p=3/2+ band member; systematics observed in {+191}Ir and   
@@ -744,17 +743,17 @@
 195IR cL J         K|p=1/2+ band member; M1+E2 |g to 3/2+                       
 195IR4 L FLAG=C$                                                                
 195IR  G 178.529   4 83      6 M1+E2     0.47    +25-331.06   11                
-195IR3 G EL1C=0.125 19$                                                         
+195IR cG $|a(L1)exp=0.125 {I19}                                                 
 195IR  G 342.854   7 98      4                                                  
 195IR  G 412.033   6 100     4 M1+(E2)   0.22    58       0.12 3                
-195IR3 G EKC=0.096 22$                                                          
+195IR cG $|a(K)exp=0.096 {I22}                                                  
 195IR  L  428.627   41/2+,3/2+                                                  
 195IRX L XREF=A$                                                                
 195IR4 L FLAG=EJ$                                                               
 195IR  G 359.445   4 100     4 M1+(E2)   0.39    LT    0.165  8                 
-195IR3 G EKC=0.152 23$                                                          
+195IR cG $|a(K)exp=0.152 {I23}                                                  
 195IR  G 428.629   7 54      2 M1+(E2)   0.72    LT    0.095  13                
-195IR3 G EKC=0.101 45$                                                          
+195IR cG $|a(K)exp=0.101 {I45}                                                  
 195IR  L   499.50   45/2+                                                       
 195IRX L XREF=AC$                                                               
 195IR  G 499.50    3                                                           S
@@ -763,15 +762,15 @@
 195IRX L XREF=AC$                                                               
 195IR4 L FLAG=G$                                                                
 195IR  G 252.685   4 100     5 M1+E2     1.5     13    0.25   19                
-195IR3 G EL1C=0.032 18$                                                         
+195IR cG $|a(L1)exp=0.032 {I18}                                                 
 195IR  G 539.212   2368      11M1+(E2)   0.56    LT    0.054  5                 
-195IR3 G EKC=0.053 14$                                                          
+195IR cG $|a(K)exp=0.053 {I14}                                                  
 195IR  L  581.795   75/2+                                                       
 195IRX L XREF=AC$                                                               
 195IR  G 406.574   7 100     6 M1                      0.1241                   
-195IR3 G EKC=0.148 29$                                                          
+195IR cG $|a(K)exp=0.148 {I29}                                                  
 195IR  G 581.792   1392      17M1                      0.0484                   
-195IR3 G EKC=0.058 14$                                                          
+195IR cG $|a(K)exp=0.058 {I14}                                                  
 195IR  L 626       5                                                            
 195IRX L XREF=C$                                                                
 195IR  L 720       5 11/2-                                                      
@@ -786,9 +785,9 @@
 195IR  G 347.45    3 32      4                                                  
 195IR  G 489.50    3 47      4                                                  
 195IR  G 542.521   2149      6 M1+(E2)   0.51    LT    0.054  4                 
-195IR3 G EKC=0.053 13$                                                          
+195IR cG $|a(K)exp=0.053 {I13}                                                  
 195IR  G 600.86    4 100     19M1+E2     0.62    66    0.036  10                
-195IR3 G EKC=0.028 11$                                                          
+195IR cG $|a(K)exp=0.028 {I11}                                                  
 195IR  L   860.94   5                                                           
 195IRX L XREF=A$                                                                
 195IR cL E         neutron-capture primary |g ray                               
@@ -804,7 +803,7 @@
 195IR cL J         |g to 3/2+ is M1+E2                                          
 195IR  G 515.114   1767      8                                                  
 195IR  G 657.24    5 100     10M1+E2     0.42    LT    0.0336 18                
-195IR3 G EKC=0.054 26$                                                          
+195IR cG $|a(K)exp=0.054 {I26}                                                  
 195IR  G 710.27    5 47      12                                                 
 195IR  G 874.54    2251      12                                                 
 195IR  L 960       5                                                            
@@ -1296,7 +1295,7 @@
 195IR c  See also {+195}Ir |b decay (3.67 h).                                   
 195IR cL J,T$From adopted levels                                                
 195IR  N             1         0.05    5                                        
-195IR cN BR        IT DECAY unobserved; %IT<10 deduced from ce spectrum         
+195IR cN BR        IT decay unobserved; %IT<10 deduced from ce spectrum         
 195IR2cN (1973Ja10).                                                            
 195IR PN                                                                     3  
 195IR cG           I(K| x ray,{+195}Ir)/I|g(433|g,{+195}Pt)<0.7 (1973Ja10)      
@@ -1376,7 +1375,7 @@
 195PTX L XREF=+$ FLAG=AG$                                                       
 195PT cL J         from nuclear magnetic resonance (1976Fu06) and               
 195PT2cL L=1 in {+194}Pt(d,p).                                                  
-195PT2 L MOMM1=+0.60952 6 (1951Pr02,2011STZZ)$                                  
+195PT2 L MOMM1=+0.60952 6 (1951Pr02,2011StZZ)$                                  
 195PT cL MOMM1     Nuclear magnetic resonance and {+23}Na                       
 195PT2cL standard (1951Pr02)                                                    
 195PT cL           Change of the mean-square charge radius (rel to {+198}Pt)    
@@ -1387,7 +1386,7 @@
 195PT cL T         from Mossbauer (1965Ha36). Others:                           
 195PT2cL 0.165 ns {I10} (1968GeZX), 0.152 ns {I14} (1966Bu04), 0.83 ns {I14}    
 195PT3cL (1972Sh38), |>0.15 ns (1966At03), 0.163 ns {I2} (1974Ru03).            
-195PT2 L MOMM1=-0.62 6 (1967Ag01,2011STZZ)$                                     
+195PT2 L MOMM1=-0.62 6 (1967Ag01,2011StZZ)$                                     
 195PT cL MOMM1     Mossbauer effect and {+195}Pt standard (1967Ag01).           
 195PT2cL Others: -0.60 {I15} (1967Bu20), -0.65 {I15} (1966At03).                
 195PT  G 98.857    10100       M1+E2     -0.130  4     6.86                     
@@ -1398,7 +1397,7 @@
 195PT cL J         |g to 1/2- is E2 and L=3 in {+194}Pt(d,p).                   
 195PT cL T         weighted av of 0.62 ns {I7} (1966Bl08), 0.69 ns {I3}         
 195PT2cL (1966Gr20,1966Gr20). Other: 0.61 ns {I7} (Coul. ex. B(E2)|^=0.19 {I2}).
-195PT3 L MOMM1=+0.90 6 (1974Ru03,2011STZZ)$                                     
+195PT3 L MOMM1=+0.90 6 (1974Ru03,2011StZZ)$                                     
 195PT cL MOMM1     Mossbauer effect and {+195}Pt standard (1974Ru03).           
 195PT2cL Others: 0.89 {I11} (1972Wo06), +0.81 {I+15-21} (1971Wa17)              
 195PT  G 30.876    6 92      4 M1+E2     -0.021  4     37.6                     
@@ -1427,7 +1426,7 @@
 195PT cL T         from B(E2)|^=0.39 {I2} (Coul. ex.). Others:                  
 195PT2cL 53 ps {I9} (recoil-distance Doppler,1971NoZT), 67 ps {I8} (pulsed beam,
 195PTxcL 1965Bl10)                                                              
-195PT2 L MOMM1=+0.16 3 (1972Va16,2011STZZ)$                                     
+195PT2 L MOMM1=+0.16 3 (1972Va16,2011StZZ)$                                     
 195PT cL MOMM1     From g=+0.104 {I21}, CEAD method (1972Va16).                 
 195PT  G 211.407   2 100       M1+E2     +0.38   3     0.737  14                
 195PT3 G FLAG=N$                                                                
@@ -1448,8 +1447,8 @@
 195PT2cL 1959Mc69,1970Br26).                                                    
 195PT cL T         from B(E2)|^=0.70 {I3} (Coul. ex.). Other: 80 ps {I4} in     
 195PT2cL recoil-distance Doppler (1971NoZT).                                    
-195PT cL           |m=+0.52 {I5} (1973Ga31,2011STZZ),                           
-195PT2cL +0.64 {I9} (1994La02,2011STZZ).                                        
+195PT cL           |m=+0.52 {I5} (1973Ga31,2011StZZ),                           
+195PT2cL +0.64 {I9} (1994La02,2011StZZ).                                        
 195PT cL MOMM1     Others: +0.56 {I7} (1972Va16), 0.74 {I13} (1972Sp03).        
 195PT  G 28          2.5     1                                                 S
 195PT3 G FL=211.4058$                                                           
@@ -1469,10 +1468,10 @@
 195PT3cL 4.1 d {I1} (1967Ab07), 4.5 d {I1} (1963Ka34), 3.5 d {I2} (1963Ve13),   
 195PT4cL 4.08 d {I12} (1960Br11), 3.75 d {I25} (1978LeZA).                      
 195PT2 L %IT=100$                                                               
-195PT3 L MOMM1=-0.606 15 (1972Ba22,2011STZZ)$                                   
+195PT3 L MOMM1=-0.606 15 (1972Ba22,2011StZZ)$                                   
 195PT cL           |m=- from 1991Sc28.                                          
 195PT cL MOMM1     From NMR on oriented {+195}Pt (1972Ba22).                    
-195PT4 L MOME2=+1.4 6 (1985Ed05,2011STZZ)$                                      
+195PT4 L MOME2=+1.4 6 (1985Ed05,2011StZZ)$                                      
 195PT cL MOME2     Static nuclear orientation with gamma detection (1985Ed05).  
 195PT2cL 1Other: +1.4 {I7} (1985Ed03).                                          
 195PT  G 19.8         0.24   1 [M4]                    6.10E8 21               S
@@ -1487,7 +1486,7 @@
 195PT cL J         |g(|q)'s to 5/2- and 3/2- ({+195}Pt(n,n'|g),1983Gh01), and   
 195PT2cL level is Coulomb-excited.                                              
 195PT cL T         from B(E2)|^=0.025 {I2} in Coul. ex.                         
-195PT cL           |m=+0.39 {I10} (1994La02,2011STZZ).                          
+195PT cL           |m=+0.39 {I10} (1994La02,2011StZZ).                          
 195PT cL MOMM1     Transient field integral perturbed angular correlation       
 195PT2cL (1994La02).                                                            
 195PT  G 150.11    159       2 [M1]                      2.09                   
@@ -1547,7 +1546,7 @@
 195PT cL J         J=5/2 from |g(|q)'s to 5/2- and 3/2-                         
 195PT2cL ({+194}Pt(n,n'|g),1983Gh01) and |p from M1 |g to 3/2-.                 
 195PT cL T         from Doppler-broadened line-shape measurements (1994La02)    
-195PT cL           |m=+1.6 {I6} (1994La02,2011STZZ).                            
+195PT cL           |m=+1.6 {I6} (1994La02,2011StZZ).                            
 195PT cL MOMM1     Transient field integral perturbed angular correlation       
 195PT2cL (1994La02).                                                            
 195PT  G 216.012   9 47      5 M1(+E2)   0.6     LT      0.69 7                 
@@ -1575,7 +1574,7 @@
 195PT5cL configuration=<6,1,0>-(2, 0) (1986Ma57). If their assignments are      
 195PT6cL correct, this level could be a doublet.                                
 195PT cL T         from B(E2) in Coul. ex. if branching (409|g)=0.46 {I5}       
-195PT cL           |m=+0.55 {I8} (1994La02,2011STZZ).                           
+195PT cL           |m=+0.55 {I8} (1994La02,2011StZZ).                           
 195PT cL MOMM1     Transient field integral perturbed angular correlation       
 195PT2cL (1994La02).                                                            
 195PT  G 119.12    1027      LE[M1,E2]                  3.2   9             @   
@@ -1609,7 +1608,7 @@
 195PTX L XREF=GI$                                                               
 195PT cL J         |g(|q) to 3/2- and |g to 1/2- in {+195}Pt(n,n'|g).           
 195PT cL T         from Doppler-broadened line-shape measurements (1994La02)    
-195PT cL           |m=+1.5 {I4} (1994La02,2011STZZ).                            
+195PT cL           |m=+1.5 {I4} (1994La02,2011StZZ).                            
 195PT cL MOMM1     Transient field integral perturbed angular correlation       
 195PT2cL (1994La02).                                                            
 195PT  G 305                                                                   ?
@@ -1635,7 +1634,7 @@
 195PTX L XREF=BGIKM(*558)$ FLAG=C$                                              
 195PT cL T         from B(E2) in Coul. ex.                                      
 195PT cL J         L({+3}He,|a)=5,6 for E=558, E2 |g to 5/2-                    
-195PT cL           |m=+1.55 {I12} (1994La02,2011STZZ).                          
+195PT cL           |m=+1.55 {I12} (1994La02,2011StZZ).                          
 195PT cL MOMM1     Transient field integral perturbed angular correlation       
 195PT2cL (1994La02).                                                            
 195PT  G 130.3     5 0.8     5 [E1]                    0.208  4                 
@@ -2514,7 +2513,7 @@
 195PTS G KC=0.467 7$LC=0.947 14$MC=0.244 4$NC+=0.0690 10                        
 195PT  L 1180      10                                                           
 195PT2 L FLAG=E$                                                                
-195PT cL T         g|G{+2}\{-|g0}/|G=2.4|*10{+-6} eV                            
+195PT cL T         g|G{+2}{-|g0}/|G=2.4|*10{+-6} eV                             
 195PT2cL (1977VeZM)                                                             
 
 195PT    195PT(N,N'G)                  1983GH01                  14NDS    201408
@@ -2732,8 +2731,8 @@
 195PT3 G FLAG=AB$                                                               
 195PT  L 0.0         1/2-              STABLE                                   
 195PT2 L FLAG=JK$                                                               
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=1/2-<7,0,0>-(0,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=1/2-<7,0,0>-(0,0)(1986Ma57)                                    
 195PT  L 98.9       33/2-              0.163 NS  2                              
 195PT2 L FLAG=JK$ BE2=0.072 12$                                                 
 195PT cL T         from 1974Ru03 (Moss).                                        
@@ -2742,8 +2741,8 @@
 195PT cL BE2       From B(E2)=0.076 {I12} (1985Br31) after correcting |a=7.6 to 
 195PT2cL 7.1. Earlier values are                                                
 195PT3cL incorrect since feeding from 199 level was not corrected for           
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<6,1,0>-(1,0) (1986Ma57)                                  
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<6,1,0>-(1,0) (1986Ma57)                                   
 195PT  G 98.9      5           M1+E2     -0.130  4     6.85   14                
 195PTS G KC=5.57 12$LC=0.981 21$MC=0.228 5$NC+=0.0672 14                        
 195PT cG E         from 1965Ro09.                                               
@@ -2757,8 +2756,8 @@
 195PT cL T         others: 0.61 ns {I7} if B(E2)|^=0.19 {I2}                    
 195PT cL           B(E2): 0.19 {I2} (1970Br26), 0.17 {I5} (1966Gr20), 0.39 {I13}
 195PT2cL (1959Mc69), 0.198 {I12} (1985Br31).                                    
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=5/2-<6,1,0>-(1,0) (1986Ma57)                                  
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=5/2-<6,1,0>-(1,0) (1986Ma57)                                   
 195PT  G 30.8                  M1+E2     -0.021  4     37.9                    S
 195PT3 G FLAG=YZ$                                                               
 195PTS G LC=29.2 5$MC=6.76 11$NC+=1.99 3                                        
@@ -2771,8 +2770,8 @@
 195PT cL BE2       Weighted average of 0.098 {I14} (1970Br26),                  
 195PT2cL 0.076 {I12} (1971Mi08), 0.082 {I12} (1982Ku22), and 0.054 {I5}         
 195PT3cL (1985Br31). These data have been corrected for adopted decay branching.
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<6,1,0>-(1,1) (1986Ma57)                                  
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<6,1,0>-(1,1) (1986Ma57)                                   
 195PT  G 100.7                 M1+E2     +0.02   23    6.53   14                
 195PT3 G FLAG=OPQ$                                                              
 195PTS G KC=5.4 3$LC=0.90 13$MC=0.21 4$NC+=0.061 10                             
@@ -2790,8 +2789,8 @@
 195PT2cL (1971Mi08) 0.35 {I4} (1966Gr20), 0.40 {I2} (1970Br26), 0.442 {I26}     
 195PT3cL (1982Ku22), 0.38 {I2} (1985Br31).                                      
 195PT cL           |g: +0.104 {I21} (1972Va16), +0.166 {I54} (1969Ku06)         
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<7,0,0>-(1,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<7,0,0>-(1,0)(1986Ma57)                                    
 195PT  G 211.2     3           M1+E2     +0.38   3     0.739  14                
 195PT3 G FLAG=B$                                                                
 195PTS G KC=0.596 13$LC=0.1093 16$MC=0.0256 4$NC+=0.00751 11                    
@@ -2801,8 +2800,8 @@
 195PTB G BM1W=0.024 4$BE2W=30 7                                                 
 195PT  L 222         (1/2-)                                                     
 195PT2 L FLAG=GHK$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=1/2-<6,1,0>-(1,1)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=1/2-<6,1,0>-(1,1)(1986Ma57)                                    
 195PT  L    239.1   45/2-              70 PS     5                          K   
 195PT cL T         from B(E2)|^. Other: 80 ps {I4} (1971NoZT) recoil distance   
 195PT2 L BE2=0.70 3                                                             
@@ -2812,8 +2811,8 @@
 195PTxcL authors is not specified.                                              
 195PT cL           g: 0.21 {I2} (1974Ga31), 0.22 {I3} (1972Va16) if T{-1/2}=80  
 195PT2cL ps. Other g: 1969Ku06, 1972Sp03                                        
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=5/2-<7,0,0>-(1,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=5/2-<7,0,0>-(1,0)(1986Ma57)                                    
 195PT  G 28                                                                    S
 195PTS G               LC=   39.7   $MC=   9.17                                 
 195PT  G 140.2     6 46      4 M1+E2     -0.19   6     2.50   6                 
@@ -2831,8 +2830,8 @@
 195PT  L    389.4   45/2-              9 PS      4                          K   
 195PT cL T$from B(E2)|^                                                         
 195PT2 L BE2=0.025 2                                                            
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=5/2-<6,1,0>-(1,1)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=5/2-<6,1,0>-(1,1)(1986Ma57)                                    
 195PT cL BE2$weighted average of 0.021 {I3} (1985Br31), 0.0264 {I19} (1982Ku22) 
 195PT  G 150       1                                                            
 195PTS G KC=  1.781   $LC=  0.296   $MC= 0.0682   $NC+=0.02150                  
@@ -2855,8 +2854,8 @@
 195PT2cG |d(290|g) (1985Br31).                                                  
 195PTB G BE2W=1.5 10                                                            
 195PT  L 420.0      63/2-                                                   K   
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<6,1,0>-(2,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<6,1,0>-(2,0)(1986Ma57)                                    
 195PT3 L BE2=0.030 2 (1985Br21)$                                                
 195PT  G 320.8                 M1+E2     -0.12   5     0.252  5                 
 195PT3 G FLAG=OPQ$                                                              
@@ -2867,8 +2866,8 @@
 195PT  L    449.6   8(7/2-)                                                    ?
 195PT2 L FLAG=H$                                                                
 195PT cL E$evaluator considers authors' evidence for this level to be tentative 
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=7/2-<6,1,0>-(1,1)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=7/2-<6,1,0>-(1,1)(1986Ma57)                                    
 195PT4 L BE2=0.18 3 (1982Ku22)$                                                 
 195PT  G 319.9       75       7M1+E2                   0.17   9                ?
 195PTS G KC=0.13 8$LC=0.028 7$MC=0.0068 12$NC+=0.0020 4                         
@@ -2879,8 +2878,8 @@
 195PT2 L FLAG=GHK$                                                              
 195PT cL E$excited via a two-step process (1986Ma57).                           
 195PT3 L BE2 LT 12E-5 (1985Br31)$                                               
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=5/2-<6,1,0>-(2,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=5/2-<6,1,0>-(2,0)(1986Ma57)                                    
 195PT cL E         449.6 (1982Ku22) may correspond to this level.               
 195PT  G 455.3                                                                  
 195PT3 G FLAG=O$                                                                
@@ -2888,8 +2887,8 @@
 195PT2 L FLAG=GHK$                                                              
 195PT cL           B(E2)(99-508)=0.48 {I10} (1986Ma57)                          
 195PT cL           T{-1/2}: from B(E2) for branching (409|g)=0.46 {I5}          
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=7/2-<6,1,0>-(2,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=7/2-<6,1,0>-(2,0)(1986Ma57)                                    
 195PT  G 296                                                                    
 195PT3 G FLAG=G$                                                                
 195PT cG           I|g/I|g(409|g)=0.046 {I10} (1986Ma57)                        
@@ -2897,8 +2896,8 @@
 195PT3 G FLAG=GI$                                                               
 195PTS G KC=0.0289 4$LC=0.00940 14$MC=0.00231 4$NC+=0.000665 10                 
 195PT  L 525.2      43/2-                                                   K   
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<7,0,0>-(2,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<7,0,0>-(2,0)(1986Ma57)                                    
 195PT3 L BE2=0.034 2 (1985Br31)$                                                
 195PT cL BE2$other: 0.030 (1986Ma57).                                           
 195PT  G 285.8     6  1.38   17M1+E2     +0.14   14    0.344  14             C  
@@ -2918,8 +2917,8 @@
 195PT  L 544.2      55/2-                                                       
 195PT2 L FLAG=HK$                                                               
 195PT cL           B(E2)(130-563)=0.024 {I12} (1986Ma57)                        
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=5/2-<7,0,0>-(2,0) (1986Ma57)                                  
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=5/2-<7,0,0>-(2,0) (1986Ma57)                                   
 195PT  G 305                                                                 C  
 195PT3 G FLAG=G$                                                                
 195PT  G 333                                                                    
@@ -2933,8 +2932,8 @@
 195PT  L 562.9      89/2-              14 PS     3                              
 195PT2 L FLAG=GHK$ BE2=0.40 7 (1986Ma57)$                                       
 195PT cL T$from B(E2)                                                           
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=9/2-<6,1,0>-(2,0)(1986Ma57)                                   
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=9/2-<6,1,0>-(2,0)(1986Ma57)                                    
 195PT  G 324                                                                 C  
 195PT cG           I|g/I|g(433|g)=0.089 {I11} (1986Ma57)                        
 195PT3 G FLAG=G$                                                                
@@ -2943,16 +2942,16 @@
 195PTS G KC=0.0253 4$LC=0.00779 11$MC=0.00191 3$NC+=0.000550 8                  
 195PT  L 589.9     103/2-                                                       
 195PT2 L FLAG=GHK$ BE2 LT 0.0008 (1985Br31)$                                    
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},            
-195PT2CL TAU{-2})=3/2-<6,1,0>-(2,1) (1986Ma57)                                  
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},             
+195PT2cL |t{-2})=3/2-<6,1,0>-(2,1) (1986Ma57)                                   
 195PT  G 589.9                                                                  
 195PT3 G FLAG=O$                                                                
 195PT  L 612.7      77/2-              6 PS      3                              
 195PT2 L FLAG=GHK$                                                              
 195PT cL           B(E2)(211-613)=0.34 {I14} (1986Ma57)                         
 195PT cL T$from B(E2)                                                           
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 7/2-<7,0,0>-(2,0) (1986Ma57)                                           
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 7/2-<7,0,0>-(2,0) (1986Ma57)                                           
 195PT  G 374                                                                 C  
 195PT3 G FLAG=G$                                                                
 195PT  G 402                                                                    
@@ -2962,15 +2961,15 @@
 195PT cG           I|g/I|g(402|g)=0.10 {I3} (1986Ma57).                         
 195PT  L 631.9      61/2-,3/2-                                                  
 195PT2 L FLAG=GHK$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 1/2-<6,1,0>-(2,1)(1986Ma57)                                            
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 1/2-<6,1,0>-(2,1)(1986Ma57)                                            
 195PT  G 392.8     5                                                         C  
 195PT3 G FLAG=G$                                                                
 195PT  L 666.9      8(9/2-)                                                     
 195PT2 L FLAG=GHK$                                                              
 195PT cL           B(E2)(239-667)=0.33 {I7} (1986Ma57)                          
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 9/2-<7,0,0>-(2,0)(1986Ma57)                                            
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 9/2-<7,0,0>-(2,0)(1986Ma57)                                            
 195PT  G 428                   (E2)                    0.0366                C  
 195PT3 G FLAG=G$                                                                
 195PTS G KC=0.0260 4$LC=0.00809 12$MC=0.00198 3$NC+=0.000571 8                  
@@ -2990,20 +2989,20 @@
 195PT cG MR$+1.0 {I4} or 3.6 {I14} (1982Ku22)                                   
 195PT  L 927         1/2-,3/2-                                                 ?
 195PT2 L FLAG=GHK$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 1/2-<5,0,0>-(0,0)(1986Ma57)                                            
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 1/2-<5,0,0>-(0,0)(1986Ma57)                                            
 195PT  L 1092.5     9(5/2 TO 13/2)                                              
 195PT2 L FLAG=GHK$                                                              
 195PT  G 529.6     5                                                            
 195PT3 G FLAG=G$                                                                
 195PT  L 1132        1/2-,3/2-                                                 ?
 195PT2 L FLAG=GHK$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 3/2-<5,0,0>-(1,0)(1986Ma57)                                            
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 3/2-<5,0,0>-(1,0)(1986Ma57)                                            
 195PT  L 1155.8    5 (5/2-)                                                    ?
 195PT2 L FLAG=GHK$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2},SIGMA{-3}>-(TAU{-1},TAU{-2})=   
-195PT2CL 5/2-<5,0,0>-(1,0)(1986Ma57)                                            
+195PT cL           configuration=J|p<|s{-1},|s{-2},|s{-3}>-(|t{-1},|t{-2})=     
+195PT2cL 5/2-<5,0,0>-(1,0)(1986Ma57)                                            
 
 195PT    196PT(P,D)                    1983VE02,1978BE09,1977SM0314NDS    201408
 195PT  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 121, 395 (2014)$  
@@ -3034,24 +3033,24 @@
 195PT cL J(S)      Analyzed by using multi-J supersymmetry model (1983Ve02).    
 195PT  L 0.0         1/2-                              1        0.44            
 195PT2 L FLAG=LS$                                                               
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2}>-(TAU{-1},TAU{-2})=             
-195PT2CL 1/2-<7,0>-(0,0)(1983Ve02)                                              
+195PT cL           configuration=J|p<|s{-1},|s{-2}>-(|t{-1},|t{-2})=            
+195PT2cL 1/2-<7,0>-(0,0)(1983Ve02)                                              
 195PT  L 97        2 3/2-                              1        0.66            
 195PT2 L FLAG=LS$                                                               
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2}>-(TAU{-1},TAU{-2})=             
-195PT2CL 3/2-<6,1>-(1,0)(1983Ve02)                                              
+195PT cL           configuration=J|p<|s{-1},|s{-2}>-(|t{-1},|t{-2})=            
+195PT2cL 3/2-<6,1>-(1,0)(1983Ve02)                                              
 195PT  L 130       2 5/2-                              3        2.00            
 195PT2 L FLAG=LS$                                                               
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2}>-(TAU{-1},TAU{-2})=             
-195PT2CL 5/2-<6,1>-(1,0)(1983Ve02)                                              
+195PT cL           configuration=J|p<|s{-1},|s{-2}>-(|t{-1},|t{-2})=            
+195PT2cL 5/2-<6,1>-(1,0)(1983Ve02)                                              
 195PT  L 199.5     25(3/2)-                            1        0.70            
 195PT2 L FLAG=JHGS$                                                             
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2}>-(TAU{-1},TAU{-2})=             
-195PT2CL 3/2-<6,1>-(1,1)(1983Ve02)                                              
+195PT cL           configuration=J|p<|s{-1},|s{-2}>-(|t{-1},|t{-2})=            
+195PT2cL 3/2-<6,1>-(1,1)(1983Ve02)                                              
 195PT  L 211       3 3/2-                              1        0.71            
 195PT2 L FLAG=HGS$                                                              
-195PT CL           CONF=JPI<SIGMA{-1},SIGMA{-2}>-(TAU{-1},TAU{-2})=             
-195PT2CL 3/2-<6,1>-(1,1) (1983Ve02)                                             
+195PT cL           configuration=J|p<|s{-1},|s{-2}>-(|t{-1},|t{-2})=            
+195PT2cL 3/2-<6,1>-(1,1) (1983Ve02)                                             
 195PT  L 239       3 5/2-                              3        0.44            
 195PT2 L FLAG=JGH$                                                              
 195PT  L 256       3 13/2+                             6        4.2             
@@ -3696,7 +3695,7 @@
 195PT4cG 98.84 {I5} (1970Ah05), 98.84 {I20} (1970To19), 99.06 {I3} (1969Fi08),  
 195PTxcG  98.8 {I3} (1967Sc18), 98.83 {I1} (1967Wa02), 98.9 {I5} (1965Ro19).    
 195PT cG MR        from L-subshell ratios: 1975GaZE, 1974Av01, 1970Ah05,        
-195PT2cG 1972HsZX. Others: -0.12 {I2} (1965Ca12) |g(|q,H,T)                     
+195PT2cG 1972HsZX. Others: -0.12 {I2} (1965Ca12) |g(|q,H,t)                     
 195PT cG           |a(L1)exp/|a(L2)exp/|a(L3)exp: 100 {I3}/13.6 {I7}/3.83 {I23} 
 195PT2cG (1970Ah05), 100/13.25 {I40}/3.75 {I20} (1972HsZX),                     
 195PT3cG 100/13.0 {I5}/3.53 {I17} (1974Av01), 100/13.5 {I7}/3.69 {I27}          
@@ -3720,7 +3719,7 @@
 195PT2cG Others: 9.31 (1964Go19), 12.3 {I18} (1965Ha13).                        
 195PT cG MR        0.021 {I4} from L-subshell ratios (1970Ah05,1972HsZX), sign  
 195PT2cG from ce|g(|q) (1968To04). Others: 0.014 {I3} with penetration          
-195PT3cG parameter=+2.4 10 (1972HsZX) revised to +1.9 {I15}                     
+195PT3cG parameter=+2.4 {I10} (1972HsZX) revised to +1.9 {I15}                  
 195PT cG           |a(L1)exp/|a(L2)exp/|a(L3)exp: 100 {I4}/10.9 {I4}/1.8 {I2}   
 195PT2cG (1970Ah05), 100/10.9 {I3}/1.8 {I7} (1972HsZX). Others: 1969Fi08,       
 195PTxcG 1970To19, 1975GaZE.                                                    
@@ -3840,7 +3839,7 @@
 195AU cL           For the interacting boson model see 1987Se03.                
 195AU cL E         From scheme and E|g using least-squares fit to data.         
 195AU CL BAND(A)   PI H11/2 DECOUPLED BAND.                                     
-195AU2CL LEVEL SPACING OF DJ=2 SEQUENCE                                         
+195AU2cL Level spacing of |DJ=2 sequence                                        
 195AU2cL Built on 11/2- is close to {+193}Au, {+191}Au, and {+196}Au g.s. band  
 195AU3cL (1976ViZN,1978Vi02,1977Pa16).                                          
 195AU CL BAND(B)$ Sequence on 21/2+.                                            
@@ -3859,12 +3858,12 @@
 195AU cL J         J=3/2 from atomic beam (1976Fu06), |p=+ from L=2             
 195AU2cL in {+194}Pt(|a,t).                                                     
 195AU cL T$From 2012Fi12, made a sample-height corrections based on             
-195AU2cL 186.098 D {I47} measurement with reference ionization chambers         
+195AU2cL 186.098 d {I47} measurement with reference ionization chambers         
 195AU3cL (1991UnZZ,2002Un02). Others: 186.09 d {I4} (1982HoZJ, replaced by      
 195AU4cL 2002Un02), 182.9 d {I5} (1963Ha17,1981KhZY),                           
 195AU5cL 185 d {I1} (1962Bo12), 199 d {I3} (1960Br11), 192 d {I5} (1959Bi07),   
 195AU6cL 185 d {I3} (1949Wi08), 180 d {I15} (1949St17).                         
-195AU cL           |m=0.1487 {I6} (1993Hi10, 2011STZZ).                         
+195AU cL           |m=0.1487 {I6} (1993Hi10, 2011StZZ).                         
 195AU cL MOMM1$Nuclear magnetic resonance on oriented nuclei(1993Hi10).         
 195AU2cL Others: +0.149 {I1} (1980Ek04), +0.151 {I7}                            
 195AU3cL (1989Wa11), +0.145 {I5} (1990Sa21)                                     
@@ -4175,7 +4174,7 @@
 195AU cL T         From |g|g(t) (2013Dr01).                                     
 195AU  G 166.9     1  100       E2                     0.708                    
 195AU3 G FL=1813.1                                                              
-195AU2 G ECC=0.72 6                                                             
+195AU cG $|a(exp)=0.72 {I6}                                                     
 195AUB G BE2W=10.9 25                                                           
 195AU  L 1983      4 9/2-,11/2-                                                 
 195AUX L XREF=E$                                                                
@@ -4183,7 +4182,7 @@
 195AU  L 2021.5     6(25/2+)                                                    
 195AUX L XREF=HK$                                                               
 195AU  G 208.3     5  100                                                       
-195AU2 G ECC=0.06 10                                                            
+195AU cG $|a(exp)=0.06 {I10}                                                    
 195AU  L 2126.2     6(27/2+)                                                    
 195AUX L XREF=HK$                                                               
 195AU  G 104.6     3  100    15                                                 
@@ -4223,7 +4222,7 @@
 195AU3cL {+193}Au                                                               
 195AU cL T         From |g|g(t) (2013Dr01).                                     
 195AU  G 177.7     1  100    4   M1                     1.415                   
-195AU2 G ECC=1.8 3                                                              
+195AU cG $|a(exp)=1.8 {I3}                                                      
 195AU cG E,RI$from 2013Dr01                                                     
 195AUB G BM1W AP 1.9E-5                                                         
 195AU  G 291.9     5  14.8   20                                                 
@@ -4344,7 +4343,7 @@
 195AU cL J,T       From adopted levels, except as noted.                        
 195AU cL T(T)      From delay coin (1970Fo08).                                  
 195AU cE IE,TI$From I(|g+ce) intensity imbalance from each level.               
-195AU2cE I|e/I(|e+|b{++}) is calculated by LOGFT code.                          
+195AU2cE I|e/I(|e+|b{++}) is calculated by log| {Ift} code.                     
 195AU cG CC        |a(K)exp, |a(L)exp, ce-ratios are from 1973Vi09, except as   
 195AUxcG noted.                                                                 
 195AU cG E         From high-resolution ce and photon studies (1973Vi09), except
@@ -4495,7 +4494,7 @@
 195AU2cG (1973Vi09); other |a(K)exp: 0.0072 {I14} (1971Fr03), 0.0079 {I8}       
 195AUxcG (1970Ca07,1966Ha47)                                                    
 195AU cG MR        from A{-2}=+0.22 {I5} (1970Ca07). Other |d|?0.66 from        
-195AUxcG |a(K)exp=0.0118 2                                                      
+195AUxcG |a(K)exp=0.0118 {I2}                                                   
 195AU  G 1111.04   1021.2    19M1                      0.01082                  
 195AUS G KC=0.00897 13$LC=0.001423 20$MC=0.000328 5$NC+=9.83E-5 14              
 195AU cG CC        |a(K)exp=0.0110 {I13}, |a(L1)exp+|a(L2)exp=0.0020 {I3}       
@@ -4660,7 +4659,8 @@
 195AUxcG (1974Fa06)                                                             
 195AU cG CC        measured total I(ce)=598 {I29} (1973Vi09),                   
 195AU2cG |a(L1)exp:|a(L2)exp:|a(L3)exp:|a(M2)exp:|a(M3)exp:3|a(N):|a(O+...)exp=1
-195AU3cG \.8 {I2}:100 {I4}:91 {I4}:28 {I2}:25 {I2}:12.8 {I9}:4.5 4 (1973Vi09).  
+195AU3cG \.8 {I2}:100 {I4}:91 {I4}:28 {I2}:25 {I2}:12.8 {I9}:4.5 {I4}           
+195AUxcG (1973Vi09).                                                            
 195AU  G 318.60    100.251   28M4                      11.67                    
 195AUS G KC=6.21 9$LC=4.02 6$MC=1.105 16$NC+=0.331 5                            
 195AU cG RI        others: 0.30 {I4} (1973Vi09), 0.24 {I3} (1971Fr03,1966Ha47)  
@@ -5217,7 +5217,7 @@
 195HGxcL (1978LeZA,1976Fu06)                                                    
 195HG cL T$From 2001Li17 (weighted average of six |g(t) measurements).          
 195HG2cL Others: 9.5 h {I5} (1952Hu54), 11.5 h {I10} (1973Vi09)                 
-195HG3 L MOMM1=+0.5414749 14 (1973Re04,2011STZZ)                                
+195HG3 L MOMM1=+0.5414749 14 (1973Re04,2011StZZ)                                
 195HG cL MOMM1     From optical pumping, nuclear magnetic resonance (1973Re04); 
 195HG2cL {+199}Hg standard. Others: +0.541475 {I1} (1978LeZA), +0.542272 {I34}  
 195HG3cL (1978LeZA, calculated with the use                                     
@@ -5244,13 +5244,13 @@
 195HGB G BE2W=4.2 7                                                             
 195HG  L  176.07    413/2+             41.6 H    8                           M  
 195HGX L XREF=ABCD$                                                             
-195HG2 L MOMM1=-1.0446473 26 (1973Re04,2011STZZ)$                               
+195HG2 L MOMM1=-1.0446473 26 (1973Re04,2011StZZ)$                               
 195HG cL MOMM1     From optical pumping, nuclear magnetic resonance (1973Re04), 
 195HG2cL {+199}Hg standard. Others: -1.044647 {I3} (1978LeZA), -1.05565 {I13}   
 195HG3cL (1978LeZA, calculated with the                                         
 195HG4cL hyperfine-structure ratio relative to {+199}Hg standard), -1.038       
 195HGxcL (1976Fu06).                                                            
-195HG3 L MOME2=+1.08 11 (1986Ul02,2011STZZ)$                                    
+195HG3 L MOME2=+1.08 11 (1986Ul02,2011StZZ)$                                    
 195HG cL MOME2     {+201}Hg standard. Other: +1.27 {I11} (1978LeZA), +1.2       
 195HG2cL (1976Fu06). For the Q calculation see 1985Kr14.                        
 195HG4 L %IT=54.2 20 $ %EC+%B+=45.8 20 $                                        
@@ -7919,7 +7919,7 @@
 195TLX L XREF=+$                                                                
 195TL cL           configuration=|p 1/2+[402] (1982Hi04)                        
 195TL4 L %EC+%B+=100$                                                           
-195TL5 L MOMM1=+1.58 4 (1969Go21,2011STZZ)$                                     
+195TL5 L MOMM1=+1.58 4 (1969Go21,2011StZZ)$                                     
 195TL cL MOMM1$from {+205}Tl standard and optical spectroscopy                  
 195TL2cL (1969Go21). Others: measured |m=+1.66 {I13} for                        
 195TL3cL {+195}Tl-{+205}Tl J=1/2 g.s. (1976Ek03), +1.59 {I9} (1984Be40)         
@@ -8794,15 +8794,15 @@
 195TL c  1964Si11, 1966Ma51: {+208}Pb(p,{+10}N), E(p)=100-160 MeV;              
 195TL2c  identification based upon mass separator.                              
 195TL c  For analysis, see 1978Va21.                                            
-195TL C  THE IDENTIFICATION OF THE 5.486-MEV ALPHA WITH A 199BI                 
-195TL2C  EXCITED STATE CANNOT be MADE WITH COMPLETE CONFIDENCE SINCE SYSTEMATIC 
-195TL3C  GIVES 4820 KEV 1000 (1975BoYG) FOR THE GROUND-STATE Q-VALUE, AND THIS I
-195TL4C  NOT NECESSARILY INCONSISTENT WITH THE OBSERVED QA OF 5599 KEV 6.       
-195TL5C  FURTHER, THE T=27 M 1 REPORTED FOR CE DECAY (1964Si11) LIES RELATIVELY 
-195TL6C  CLOSE TO THE MORE ACCURATELY DETERMINED T(ALPHA)=24.70 M 15. HOWEVER,  
-195TL7C  ALPHA DECAY FROM A (9/2-) 199BI GROUND STATE WOULD BE EXPECTED         
-195TL8C  TO POPULATE THE 483-KEV (9/2-) LEVEL IN 195TL WITH A CONSEQUENTLY      
-195TL9C  EVEN SMALLER ENERGY RELEASE.                                           
+195TL c  The identification of the 5.486-MeV |a with a {+199}Bi                 
+195TL2c  excited state cannot be made with complete confidence since systematic 
+195TL3c  gives 4820 keV {I1000} (1975BoYG) for the ground-state Q(|b{+-})value, 
+195TL4c  and this I not necessarily inconsistent with the observed Q(|a) of     
+195TL5c  5599 keV {I6}. Further, the T{-1/2}=27 min {I1} reported for ce decay  
+195TL6c  (1964Si11) lies relatively close to the more accurately determined     
+195TL7c  T{-1/2}(|a)=24.70 min {I15}. However, |a decay from a (9/2-) {+199}Bi  
+195TL8c  ground state would Be expected to populate the 483-keV (9/2-) level in 
+195TL9c  {+195}Tl with a consequently even smaller energy release.              
 195TL c  For the evaluations, see 1988Sc02 and 1986BrZQ.                        
 195TL cL J(A),T(A)$From adopted levels                                          
 195TL  N 1                     0.0001  AP                                       
@@ -9288,10 +9288,10 @@
 195PB4cL also lies in this range, then %IT=0.11 {I6}. %|a<0.01 from             
 195PB5cL extrapolation of log(T{-1/2}(|a)) vs E|a data for {+187}Pb and         
 195PBxcL {+191}Pb.                                                              
-195PB cL           |m=-1.1318 {I13} (1987Di06, 2011STZZ)                        
+195PB cL           |m=-1.1318 {I13} (1987Di06, 2011StZZ)                        
 195PB cL MOMM1$ CFBLS, {+207}Pb standard (1987Di06). Other:                     
 195PB2cL -1.128 {I7} ({+207}Pb standard, 1991Du07).                             
-195PB cL           Q=+0.306 {I15} (1991Du07, 2011STZZ)                          
+195PB cL           Q=+0.306 {I15} (1991Du07, 2011StZZ)                          
 195PB cL MOME2$ CFBLS, {+207}Pb standard (1991Du07). Other:                     
 195PBxcL  +0.29 {I1} (1987Di06).                                                
 195PB cL           Change of the mean-square charge radius                      
@@ -9411,7 +9411,7 @@
 195PB  G 586.5     2           E3(+M2)   4.5     +26-10 0.067  4                
 195PB3 G FLAG=EMY$                                                              
 195PBB G BM2W=3.7E-5 22$BE3W=1.19 18                                            
-195PB CG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
+195PB cG CC        E3 |a(theory)'s mult. By 0.975 {I10} (Cf. 1990Ne01)          
 195PB  L     1780.0 6(-)                                                        
 195PBX L XREF=A$                                                                
 195PB cL J         E2(+M1) to 7/2-,(3/2,5/2)-                                   
@@ -9475,7 +9475,7 @@
 195PB2cL (1986Pa16), 95 ns (1986LaZT), 94 ns (1983RaZW, evaluator reassigned to 
 195PBxcL this level).                                                           
 195PB cL           Configuration=(|n 1i{-13/2}){+-3}                            
-195PB cL           |m=-2.57 {I10} (1985St16, 2011STZZ).                         
+195PB cL           |m=-2.57 {I10} (1985St16, 2011StZZ).                         
 195PB cL MOMM1$ TDPAD (1985St16).                                               
 195PB2cL Other: -3.05 {I28} (1983RaZW)                                          
 195PB2 L G=-0.156 6 (1985St16)$                                                 
@@ -9702,7 +9702,7 @@
 195PB3 G FLAG=ER$                                                               
 195PB  L     X         (15/2-)                                              A   
 195PBX L XREF=C$                                                                
-195PB CL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+195PB cL E         level energy held fixed in least-squares adjustment          
 195PB  L 141.80+X  20  (19/2-)                                              A   
 195PBX L XREF=C$                                                                
 195PB  G   141.8   2 0.09    2                                              A   
@@ -10149,7 +10149,8 @@
 195PB2 L FLAG=BA$                                                               
 195PB  A 6059      3 100        1.20   15                                       
 195PB cA E         from weighted av: 6066 {I5} (1967Si09), 6053 {I5}            
-195PB2cA (1967Tr06), 6060 3 (1973BoXL), 6058 {I3} (1968Go12), 6059 (1986Wo03).  
+195PB2cA (1967Tr06), 6060 {I3} (1973BoXL), 6058 {I3} (1968Go12), 6059           
+195PBxcA (1986Wo03).                                                            
 195PB cA IA        from 1971Ho01, 1988Sc02.                                     
 195PB cA HF        using r{-0}=1.491 {I5}. See also 1988Sc02.                   
 
@@ -10196,7 +10197,7 @@
 195PB cG M(M)$Determined from total intensity balance (1996Ka15)                
 195PB PN                                                                     5  
 195PB  L 203       5 13/2+             15.0 M    12                          M1 
-195PB CL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+195PB cL E         level energy held fixed in least-squares adjustment          
 195PB cL E         to make comparisons easier with the even lead nuclei the     
 195PB2cL isomeric 13/2+ state is considered as g.s.                             
 195PB3cL (1996Ka15,1995Fa19,1986Pa16,1986Pa18) x=201 {I4} from adopted levels.  
@@ -10237,7 +10238,7 @@
 195PBxcG |a(L1)exp+|a(L2)exp/|a(L3)exp=6.05 {I100} (1986Pa18)                   
 195PB cG MR        from E3+(5 {I+}- 3%)M2                                       
 195PBS G K/T=0.039 4$L/T=0.0176 4                                               
-195PB CG CC        E3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
+195PB cG CC        E3 |a(theory)'s mult. By 0.975 {I10} (Cf. 1990Ne01)          
 195PB  L     1884.4 3(23/2-)                                                    
 195PB  G 125.0     1           (E2)+M1   0.65    LE    4.6    4 19.9      14 C  
 195PB3 G FL=1759.4 $FLAG=B$                                                     
@@ -10609,7 +10610,7 @@
 195PB  G 134                                                     0.58     2 A   
 195PB cG TI$0.53 {I3} from coin with SD-2 band (2005Jo10)                       
 195PB  L   203       13/2+                                                      
-195PB CL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+195PB cL E         level energy held fixed in least-squares adjustment          
 195PB  L 979          (11/2)+                                                   
 195PB  G 776                                                     0.10     2 A   
 195PB cG TI$0.12 {I4} from coin with SD-2 band (2005Jo10)                       
@@ -10626,7 +10627,7 @@
 195PB  G 618                                                     0.15     2 A   
 195PB cG TI$0.17 {I4} from coin with SD-2 band (2005Jo10)                       
 195PB  L     X         (15/2-)                                              A   
-195PB CL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
+195PB cL E         level energy held fixed in least-squares adjustment          
 195PB  L 141.80+X  20  (19/2-)                                              A   
 195PB  G   141.8   2                                               0.09   2 X   
 195PB cG E$reported by 2005Jo10 only                                            
@@ -10806,11 +10807,11 @@
 195BI6cL configuration with neighboring nuclei.                                 
 195BI cL T$From |g(t) pulsed-beam timing measurements in (HI,xn|g), except      
 195BI2cL as noted.                                                              
-195BI CG E$From 181TA(20NE,6NG)                                                 
+195BI cG E$From {+181}Ta({+20}Ne,6n|g)                                          
 195BI cG RI$Relative photon branching renormalized to 100 for the               
 195BI2cG strongest branching from each level. For                               
 195BI3cG SD band, values are relative transition intensities within the band    
-195BI CG M$From DCO value in 181TA(20NE,6NG)                                    
+195BI cG M$From DCO value in {+181}Ta({+20}Ne,6n|g)                             
 195BI cG RI(A)$Relative transition intensity within the band.                   
 195BI CL BAND(A)$ SD BAND (1996Cl01).                                           
 195BI2cL Percent population |?0.7 (1996Cl01) relative to 888|g (g.s. transition 
@@ -11010,7 +11011,7 @@
 195BI    199AT A DECAY (0.31 S)        2013JA06                  14NDS    201408
 195BI  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 121, 395 (2014)$  
 195BI2 H CUT=1-Mar-2014$                                                        
-195BI c  2013JA06: {+199}At from {+203}Fr(|a)[from {+169}Tm({+40}Ar,6n)].       
+195BI c  2013Ja06: {+199}At from {+203}Fr(|a)[from {+169}Tm({+40}Ar,6n)].       
 195BI2c  E({+40}Ar)=205 MeV provided by the K-130 cyclotron at the              
 195BI3c  Accelerator Laboratory in the University of Jyvaskyla (JYFL).          
 195BI4c  Target={+169}Tm (99.8%). Measured E|g, I|g, E|a, I|a, E(ce), I(ce),    
@@ -11152,9 +11153,9 @@
 195PO CL BAND(A)$ 13/2+ band.                                                   
 195PO PN                                                                     6  
 195PO  L 0.0         (3/2-)            4.64 S    9                              
-195PO2 L MOMM1=-0.601 42 (2014SE07)                                             
-195PO2 L MOME2=-0.87 25 (2014SE07)                                              
-195PO2 L %A=94 4 (2010CO13)$ %EC+%B+=6 4                                        
+195PO2 L MOMM1=-0.601 42 (2014Se07)                                             
+195PO2 L MOME2=-0.87 25 (2014Se07)                                              
+195PO2 L %A=94 4 (2010Co13)$ %EC+%B+=6 4                                        
 195POX L XREF=ABCD$                                                             
 195PO cL E         g.s. assignment based on E|a systematics and 1997Fo06        
 195PO cL J$from systematics (1980Sc26). Spin consistent with optical hyperfine  
@@ -11172,8 +11173,8 @@
 195PO  L 200       AP(5/2-)                                                    ?
 195PO cL E,J       from syst (1980Sc26)                                         
 195PO  L 230       AP(13/2+)           1.92 S    2                          AM  
-195PO2 L MOMM1=-0.932 65 (2014SE07)                                             
-195PO2 L MOME2=+1.30 45 (2014SE07)                                              
+195PO2 L MOMM1=-0.932 65 (2014Se07)                                             
+195PO2 L MOME2=+1.30 45 (2014Se07)                                              
 195POX L XREF=BCDE$                                                             
 195PO cL MOMM1,MOME2$hyperfine structure studies using in-source resonance      
 195PO2cL ionization spectroscopy at CERN-ISOLDE facility (2014Se07).            
@@ -11307,20 +11308,20 @@
 195PO  L    549.3   517/2+                                                  A   
 195PO  G     319.1  5    100  4                                                 
 195PO cG           I(143|')/I(90|')=1.5 {I2}                                    
-195PO cG E$Other: 318.7 5 (1997Fo06).                                           
+195PO cG E$Other: 318.7 {I5} (1997Fo06).                                        
 195PO  L    656.4   5(15/2+)                                                    
 195PO  G     426.6  5     17  2                                                ?
 195PO  L    937.4   721/2+                                                  A   
 195PO  G     388.1  5     55  4                                                 
 195PO cG           I(143|')/I(90|')=1.5 {I4}                                    
-195PO cG E$Other: 388.4 5 (1997Fo06).                                           
+195PO cG E$Other: 388.4 {I5} (1997Fo06).                                        
 195PO  L    1059.5  6(19/2+)                                                    
 195PO  G       404  1    5.7 10                                                ?
 195PO  G     510.0  5     13  3                                                ?
 195PO  L   1431.7   925/2+                                                  A   
 195PO  G     494.3  5     17  3                                                 
 195PO cG           I(143|')/I(90|')=1.3 {I5}                                    
-195PO cG E$Other: 495.8 5 (1997Fo06).                                           
+195PO cG E$Other: 495.8 {I5} (1997Fo06).                                        
 195PO  L   2020.7  13(29/2+)                                                A   
 195PO  G       589  1      6  2                                                 
 
@@ -11350,23 +11351,23 @@
 195PO    238U(P,X):DAVRSQ              2013SE03                  14NDS    201408
 195PO  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 121, 395 (2014)$  
 195PO2 H CUT=1-Mar-2014$                                                        
-195PO c  2013SE03: Beam of {+195}Po produced at the CERN ISOLDE facility by     
+195PO c  2013Se03: Beam of {+195}Po produced at the CERN ISOLDE facility by     
 195PO2c  impinging 1.4 GeV protons on a 50 g/cm{+2} thick, UC{-x} target.       
 195PO3c  Reaction products diffused out and transferred to the RILIS. Deduced   
 195PO4c  nuclear charge radius from the measured isotope shifts.                
 195PO cL E,J$From Adopted Levels                                                
-195PO cL $Systematic uncertainties in { |D<r{+2}>} arising                      
+195PO cL $Systematic uncertainties in |D<r{+2}> arising                         
 195PO2cL from electronic factor                                                 
 195PO3cL and mass-shift calculations are not included. Their magnitude is       
 195PO4cL similar to the quoted experimental uncertainty.                        
 195PO  L 0.0         (3/2-)                                                     
-195PO cL ${ |D<r{+2}>}({+195}Po,{+196}Po)=-0.29 GHz {I15}                       
-195PO cL ${ |D<r{+2}>}({+195}Po,{+210}Po)=-0.604 fm{+2} {I13}                   
-195PO cL ${ <|b{-2}{+2}>{+1/2}}=0.18                                            
+195PO cL $|D<r{+2}>({+195}Po,{+196}Po)=-0.29 GHz {I15}                          
+195PO cL $|D<r{+2}>({+195}Po,{+210}Po)=-0.604 fm{+2} {I13}                      
+195PO cL $<|b{-2}{+2}>{+1/2}=0.18                                               
 195PO  L 230       AP(13/2+)                                                    
-195PO cL ${ |D<r{+2}>}({+195}Po,{+196}Po)=-0.61 GHz {I15}                       
-195PO cL ${ |D<r{+2}>}({+195}Po,{+210}Po)=-0.575 fm{+2} {I13}                   
-195PO cL ${ <|b{-2}{+2}>{+1/2}}=0.18                                            
+195PO cL $|D<r{+2}>({+195}Po,{+196}Po)=-0.61 GHz {I15}                          
+195PO cL $|D<r{+2}>({+195}Po,{+210}Po)=-0.575 fm{+2} {I13}                      
+195PO cL $<|b{-2}{+2}>{+1/2}=0.18                                               
 
 195AT    ADOPTED LEVELS, GAMMAS                                  14NDS    201408
 195AT  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 121, 395 (2014)$  
@@ -11413,7 +11414,7 @@
 195AT2cL 146 ms {I+21-17} (1999Ta20), 135 ms {I30}                              
 195AT3cL and 55 ms {I25} |a(t) measurements (1996PuZZ),                         
 195AT4cL 150 ms {I30} and 140 ms {I50} (1995Le15),24 ms {I+34-10} (1995NoZW).   
-195AT cL E$ |a decay energy E|a=7075 4, 7221 4 (2003Ke04)                       
+195AT cL E$ |a decay energy E|a=7075 {I4}, 7221 {I4} (2003Ke04)                 
 195AT  G 33           100      [E3]                                            S
 195AT  L 118.8      5                                                          ?
 195ATX L XREF=B$                                                                
@@ -11474,7 +11475,7 @@
 195AT cL E,J$From 2013Ka16                                                      
 195AT cL T$ from adopted levels                                                 
 195AT  A 7664      11                                                           
-195AT cA E$from 2013Ka16. Others: 7668 {I15} (2013UU01),                        
+195AT cA E$from 2013Ka16. Others: 7668 {I15} (2013Uu01),                        
 195AT2cA  7655  {I40} (1999Ta20)                                                
 
 195AT    199FR A DECAY (6.2 MS)        2013KA16,2013UU01         14NDS    201408
@@ -11494,7 +11495,7 @@
 195AT cL E,J$from 2013Ka16                                                      
 195AT cL T$ from adopted levels                                                 
 195AT  A 7676      6                                                            
-195AT cA E$from 2013Ka16. Others: 7664 {I11} (2013UU01),                        
+195AT cA E$from 2013Ka16. Others: 7664 {I11} (2013Uu01),                        
 
 195AT    147SM(51V,3NG)                2013NY01                  14NDS    201408
 195AT  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 121, 395 (2014)$  
