@@ -7,45 +7,47 @@
  48  #c       East Lansing, Michigan 48824, USA                                 
  48   c  ABST$Experimental nuclear structure data from various reactions and    
  48  2c  decays are compiled and evaluated for all known nuclides with mass     
- 48  3c  number A=48 (S, Cl, Ar, K, Ca, Sc, Ti, V, Cr, Mn, Fe, Co, Ni). For each
- 48  4c  nuclide, detailed evaluated nuclear structure information is presented 
- 48  5c  for each individual reaction and decay, and the best values combining  
- 48  6c  all available data are recommended for spectroscopic properties, such  
- 48  7c  as level energies, half-lives, |g-ray energies and intensities, decay  
- 48  8c  radiations. No excited states have been identified in {+48}S, {+48}Cl, 
- 48  9c  {+48}Co and {+48}Ni, among which the first three even have no measured 
- 48  Ac  ground-state half-lives and decay modes. For {+48}Fe, a level scheme   
- 48  Bc  with a sequence of excited states was established for the first time   
- 48  Cc  from a recent one-neutron removal measurement by 2021Ya33. Data for    
- 48  Dc  excited states in {+48}Ar, {+48}K and {+48}Mn remain limited; no decay 
- 48  Ec  scheme has been measured for {+48}Ar and {+48}K yet, while the decay   
- 48  Fc  scheme for {+48}Ni is incomplete due to unobserved levels. {+48}Ti is  
- 48  Gc  the most studied nuclide through various reactions and decays, followed
- 48  Hc  by {+48}V, {+40}Ca, {+48}Sc, and {+48}Cr, among which no decay event to
- 48  Ic  {+48}Sc has been observed and the decay schemes for {+48}V and {+48}Cr 
- 48  Jc  are considered as incomplete. This work supersedes the previous full   
- 48  Kc  evaluations of A=48: 2006Bu08, 1993Bu04, 1985Al14, 1978Be01.           
+ 48  3c  number A=48 (S, Cl, Ar, K, Ca, Sc, Ti, V, Cr, Mn, Fe, Co, Ni). For     
+ 48  4c  each nuclide, detailed evaluated nuclear structure information is      
+ 48  5c  presented for each individual reaction and decay, and the best values  
+ 48  6c  combining all available data are recommended for spectroscopic         
+ 48  7c  properties, such as level energies, half-lives, |g-ray energies and    
+ 48  8c  intensities, decay radiations. No excited states have been identified  
+ 48  9c  in {+48}S, {+48}Cl, {+48}Co and {+48}Ni, among which the first three   
+ 48  Ac  even have no measured ground-state half-lives and decay modes. For     
+ 48  Bc  {+48}Fe, a level scheme with a sequence of excited states was          
+ 48  Cc  established for the first time from a recent one-neutron removal       
+ 48  Dc  measurement by 2021Ya33. Data for excited states in {+48}Ar, {+48}K    
+ 48  Ec  and {+48}Mn remain limited; no decay scheme has been measured for      
+ 48  Fc  {+48}Ar and {+48}K yet, while the decay scheme for {+48}Ni is          
+ 48  Gc  incomplete due to unobserved levels. {+48}Ti is the most studied       
+ 48  Hc  nuclide through various reactions and decays, followed by {+48}V,      
+ 48  Ic  {+40}Ca, {+48}Sc, and {+48}Cr, among which no decay event to {+48}Sc   
+ 48  Jc  has been observed and the decay schemes for {+48}V and {+48}Cr are     
+ 48  Kc  considered as incomplete. This work supersedes the previous full       
+ 48  xc  evaluations of A=48: 2006Bu08, 1993Bu04, 1985Al14, 1978Be01.           
  48   c  CUT$Literature available up to November 30, 2021 has been consulted.   
  48  2c  The main bibliographic source was the NSR database (2014Pr09) at the   
  48  3c  Brookhaven laboratory webpage: www.nndc.bnl.gov/nsr/                   
  48   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
- 48  2c  is carried out through a suite of computer codes available at IAEA-NDS 
- 48  3c  web page. The direct feedings to excited states in |b{+-} and |e       
- 48  4c  decays have generally been computed from I(|g+ce) intensity balances   
- 48  5c  at each level; the associated log| {Ift} values are calculated using   
- 48  6c  the LOGFT code. Theoretical total conversion coefficients are          
- 48  7c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
- 48  8c  an implicit uncertainty of 1.4% when not stated. Q values and particle 
- 48  9c  separation energies have been adopted from 2021Wa16 (AME2020). Static  
- 48  Ac  magnetic dipole moments are taken from 2019StZV (long-lived states)    
- 48  BC  and 2020StZV (short-lived states) evaluations, and static electric     
- 48  Cc  quadrupole moments from 2021StZZ and 2016St14 evaluations, when        
- 48  Dc  available in these publications. Nuclear rms charge radii have been    
- 48  Ec  adopted from 2013An02 evaluation. Quoted values of calculated neutron  
- 48  Fc  emission probabilities and halflives are from 2019Mo01 and 2016Ma12.   
- 48  Gc  In cases where weighted averaging procedures have been used, the       
- 48  Hc  assigned uncertainty in the result is generally not lower than the     
- 48  Ic  lowest uncertainty amongst the data points used in the procedure.      
+ 48  2c  is carried out through a suite of computer codes available at          
+ 48  3c  IAEA-Nuclear Data Sheets web page. The direct feedings to excited      
+ 48  4c  states in |b{+-} and |e decays have generally been computed from       
+ 48  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
+ 48  6c  values are calculated using the log| {Ift} code. Theoretical total     
+ 48  7c  conversion coefficients are calculated using the BrIcc code (2008Ki07) 
+ 48  8c  for frozen-orbit option with an implicit uncertainty of 1.4% when not  
+ 48  9c  stated. Q values and particle separation energies have been adopted    
+ 48  Ac  from 2021Wa16 (AME2020). Static magnetic dipole moments are taken from 
+ 48  Bc  2019StZV (long-lived states) and 2020StZV (short-lived states)         
+ 48  Cc  evaluations, and static electric quadrupole moments from 2021StZZ and  
+ 48  Dc  2016St14 evaluations, when available in these publications. Nuclear    
+ 48  Ec  rms charge radii have been adopted from 2013An02 evaluation. Quoted    
+ 48  Fc  values of calculated neutron emission probabilities and halflives are  
+ 48  Gc  from 2019Mo01 and 2016Ma12.  In cases where weighted averaging         
+ 48  Hc  procedures have been used, the assigned uncertainty in the result is   
+ 48  Ic  generally not lower than the lowest uncertainty amongst the data       
+ 48  xc  points used in the procedure.                                          
  48   c  ACKN$First of all, the author expresses his appreciation to all the    
  48  2c  evaluators of earlier evaluations that have provided invaluable        
  48  3c  resources for this work. The author is thankful to C. Nesaraja (ORNL)  
@@ -54,13 +56,13 @@
  48  6c  have been used in this work, and extends his gratitude to Dr. E.A.     
  48  7c  McCutchan (NNDC, BNL) for the final editorial review.                  
  48   c  CIT$NDS 179, 1 (2022)                                                  
- 48   c  PERM$Contacts: chenj@nscl.msu.edu                                      
- 48   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 48  2c  Science, U.S. Department of Energy, under contract No. DE-SC0016948.   
+ 48   c  PERM$Contacts: chenj@nscl.msu.edu FUND$ Work supported by the Office   
+ 48  2c  of Nuclear Physics, Office of Science, U.S. Department of Energy,      
+ 48  xc  under contract No. |DE-SC0016948.                                      
 
  48S     ADOPTED LEVELS                                          22NDS    202201
  48S   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
- 48S  cQ 16670 syst 2880 syst 23710 syst -19350 syst 2021Wa16                   
+ 48S  cQ $16670 syst 2880 syst 23710 syst -19350 syst 2021Wa16                  
  48S  cQ $ |DQ(|b{+-})=710, |DS(n)=640, |DS(p)=780, |DQ(|a)=710 (syst,2021Wa16) 
  48S  cQ $ S(2n)=4390 {I640}, Q(|b{+-}n)=13900 {I540} (syst,2021Wa16)           
  48S  c  1990Le03: {+64}Ni({+48}Ca,X): E=44 MeV/nucleon {+48}Ca beam at GANIL.  
@@ -173,7 +175,7 @@
  48ARbc  (particle)|g coin. Deduced excited states in {+48}Ar. Comparisons with 
  48ARcc  shell-model calculations                                               
  48AR c  Inclusive measured cross section=0.13 mb {I1}                          
- 48AR c  $2009Ga09 give measured population of 39% {I8} for the 2+ state        
+ 48AR c  $ 2009Ga09 give measured population of 39% {I8} for the 2+ state       
  48AR2c  and 34% {I5} for the 4+ state, the remaining is attributed to          
  48AR3c  populate the ground state                                              
  48AR cG E$From 2009Ga09                                                        
@@ -402,7 +404,7 @@
  48K 2cL PRISMA-CLARA facility (2011Kr12), unless otherwise noted               
  48K  PN                                                                     5  
  48K   L 0           (1-)                                                       
- 48K  cL E,J$the (1-) state at E=x proposed in 2004IsZX is resolved by 2001KR12 
+ 48K  cL E,J$the (1-) state at E=x proposed in 2004IsZX is resolved by 2001Kr12 
  48K 2cL to be the ground state based on observed |g-decay pattern of the (5+)  
  48K 3cL isomer and information from {+48}K |b{+-} decay                        
  48K   L 142.70    24(2-)              21 PS     6                              
@@ -436,9 +438,9 @@
  48CA c  Mass measurements: 2016Ko45, 2014Kw04, 2013Bu12, 2012Re17, 2006Fr27    
  48CA c  Measurements of hyperfine structure and isotope shift: 2019Kn01,       
  48CA2c  2017Ga02, 2015Go24                                                     
- 48CA c  $See {+48}Ca(pol p,p'):GDR,GQR for information on the giant            
+ 48CA c  $ See {+48}Ca(pol p,p'):GDR,GQR for information on the giant           
  48CA2c  dipole, giant quadrupole, spin dipole, and spin quadrupole resonances  
- 48CA c  $See {+48}Ca(e,e'n):GMR,GDR,GQR,IAR for information on the             
+ 48CA c  $ See {+48}Ca(e,e'n):GMR,GDR,GQR,IAR for information on the            
  48CA2c  giant monopole, giant dipole, and giant quadrupole resonances.         
  48CA cG E$Values with uncertainties are from (n,n'|g) and those without        
  48CA2cG uncertainties are from level-energy differences for transitions        
@@ -2208,7 +2210,7 @@
  48CA cL L$Identified as M1 transitions using the method described by           
  48CA2cL 1972ThZF; except for the 10227 state E2 may not be excluded due to the 
  48CA3cL weakness of the transitions (1983St09).                                
- 48CA cL S$LABEL=B(M1)|^                                                        
+ 48CA CL S$LABEL=B(M1)|^                                                        
  48CA cL S$From 1983St09.                                                       
  48CA  L 0.0          0+                                                    A   
  48CA  L 3837      17 2+                                                    A   
@@ -2417,7 +2419,7 @@
  48CA cL L$From comparison to DWBA or to experimental |s(|q) of states with     
  48CA2cL known spin and parity by 1988Fu01, unless otherwise noted. The         
  48CA3cL tentative assignments are unlikely to be in error by more than one unit
- 48CA cL S$LABEL=|b{-L}R(fm)                                                    
+ 48CA CL S$LABEL=|b{-L}R(fm)                                                    
  48CA cL S$From comparison to DWBA in 1988Fu01, unless otherwise noted. See     
  48CA2cL 1988Fu01 for %EWSR (Energy-Weighted Sum Rule) derived from these       
  48CA3cL deformation lengths.                                                   
@@ -3226,7 +3228,7 @@
  48CA5c  (1959Bl31).                                                            
  48CA c  Other: 1978BeWY                                                        
  48CA cL L,S$From DWBA fit to measured |s(|q) (1985Ha08)                        
- 48CA cL S$LABEL=|b{-2}                                                         
+ 48CA CL S$LABEL=|b{-2}                                                         
  48CA cL E(A)$Unresolved. From calculations assuming either a 3-                
  48CA2cL single-phonon transition or a one-step process to 4+, the 4+ state is  
  48CA3cL at best weakly excited.                                                
@@ -3256,7 +3258,7 @@
  48CA4c  neutron density distributions. See 1983Pe10, 1977Al07, 1975Le19        
  48CA cL E,J,L,S$From 1965Pe16, except as noted. R is Austern-Blair             
  48CA2cL interaction radius.                                                    
- 48CA cL S$LABEL=|b{-L}*R(fm)                                                   
+ 48CA CL S$LABEL=|b{-L}*R(fm)                                                   
  48CA cL E(A)$Reported by 1967Li13 only.                                        
  48CA cL J(C)$Results are discrepant in the various experiments; see the        
  48CA2cL Adopted Levels for discussion.                                         
@@ -3283,7 +3285,7 @@
  48CA  L 6.75E+3             2+                            2       0.22         
  48CA  L 6.82E+3                                                            A  ?
  48CA  L 7.05E+3            (3-)                          (3)     (0.16)        
- 48CA cL E$other: 7.03E+3 (1967Li13)                                            
+ 48CA cL E$other: 7030 (1967Li13)                                               
  48CA  L 7.16E+3                                                            A  ?
  48CA  L 7.53E+3                                                            A  ?
  48CA  L 7.76E+3             3-                            3       0.33         
@@ -3306,7 +3308,7 @@
  48CA5c  Deduced deformation parameters from DWBA analysis                      
  48CA cL E$From 1982Re03                                                        
  48CA cL L$From DWBA analysis of measured |s(|q) in 1982Hu10                    
- 48CA cL S$LABEL=|b{-L}                                                         
+ 48CA CL S$LABEL=|b{-L}                                                         
  48CA cL S$From DWBA analysis in 1973Be13                                       
  48CA  L    0.0                                                                 
  48CA  L    3833                                       2        0.06            
@@ -3343,7 +3345,7 @@
  48CA4c  B(E1)|^ from the work of 2002Ha13 to be 80|*10{+-5} e{+2}b {I8} from   
  48CA5c  56|*10{+-5} e{+2}b {I4} reported in 2002Ha13.                          
  48CA6c  2014De04 also report data on (|a,|a'|g)                                
- 48CA cG RI$LABEL=|G{-|g}/|G                                                    
+ 48CA CG RI$LABEL=|G{-|g}/|G                                                    
  48CA cG E,RI$From 2002Ha13, unless otherwise noted. E|g values are derived from
  48CA2cG excitation energies and |G{-|g}/|G=1.0 are assumed by 2002Ha13 to      
  48CA3cG obtain T{-1/2} where there is only a single transition.                
@@ -3429,7 +3431,7 @@
  48CA6c  mixing ratios.                                                         
  48CA cG $A{-2} and A{-4} values given under comments are from E(n)=8.0 MeV     
  48CA2cG (1992Va06)                                                             
- 48CA cG RI$LABEL=|s(mb)                                                        
+ 48CA CG RI$LABEL=|s(mb)                                                        
  48CA cG E,RI$From 1992Va06, obtained at E(n)=8.0 MeV. Values of |s(mb) are     
  48CA2cG for production cross sections, for which the uncertainties quoted      
  48CA2cG in 1992Va06 are statistical only and an additional 8% uncertainty      
@@ -3629,7 +3631,7 @@
  48CA3c  magnetic spectrometer Grand Raiden. Measured E|a, |s(|q=5|' to 25|').  
  48CA4c  Deduced resonance parameters for isoscalar giant monopole resonance    
  48CA5c  (ISGMR)                                                                
- 48CA cL T$LABEL=Width                                                          
+ 48CA CL T$LABEL=Width                                                          
  48CA cL E,T$Resonance parameters from Gaussian fits, unless otherwise noted    
  48CA cL E(A),T(A)$Parameters from a two-peak Gaussian. The centroid is         
  48CA2cL 27.3|*10{+3} {I13} with rms width=8.27 MeV {I22} and                   
@@ -3892,7 +3894,7 @@
  48SCS G  NC=7.7E-7 4                                                           
  48SC cG RI$from (p,n|g). Other: 4.2 {I13} from (|m{+-},|g).                    
  48SC cG M,MR$D+Q and |d from |g(|q) in (p,n|g); |D|p=yes from level scheme.    
- 48SC2cG MR$other: -1.8 {I3} also from (p,n|g) is ruled out by RUL since it     
+ 48SC2cG |d$ other: -1.8 {I3} also from (p,n|g) is ruled out by RUL since it    
  48SC3cG would require an isomeric T{-1/2}>60 ns for 1402 level.                
  48SC  G 779.1     3  100.0  11 E1+M2    -0.04   1                              
  48SCS G  CC=7.72E-5 11$KC=7.02E-5 10$LC=6.15E-6 9$MC=7.63E-7 11                
@@ -4443,7 +4445,7 @@
  48SC  L 16840     10 (1+)                                                      
  48SCX L XREF=DF                                                                
  48SC2 L ISPIN=4                                                                
- 48SC cL E$from ({+3}He,t). Other: 16.81E+3 {I5} from (p,n).                    
+ 48SC cL E$from ({+3}He,t). Other: 16810 {I5} from (p,n).                       
  48SC cL J$from DWIA and DWBA analysis of |s(|q) in (p,n),(pol p,n).            
  48SC cL $T=4 Gamow-Teller state.                                               
  48SC  L 17.8E+3   10                  6.0E+3 KEV10                             
@@ -4453,7 +4455,7 @@
  48SC    48CA B- DECAY: ?              2002BB03,2000HUZZ,1985AL1722NDS    202201
  48SC  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48SC c  1985Al17 searched for {+48}Ca |b{+-} decay in a 3.71-g {+48}Ca sample; 
- 48SC2c  |g|g coincidences were measured in HPGE (well-type) and NaI detectors. 
+ 48SC2c  |g|g coincidences were measured in HPGe (well-type) and NaI detectors. 
  48SC3c  {+48}Sc 252, 4+, state assumed not to be fed since the feeding would be
  48SC4c  fourth-forbidden nonunique with a Q(|b{+-}) of only 26 {I5}.           
  48SC c  2000HuZZ searched for {+48}Ca |b{+-} decay in the Modane Underground   
@@ -4570,7 +4572,7 @@
  48SC4cL is evident. Distribution of strength among odd J states also follows   
  48SC5cL expectations. See 1972Ri06 for detailed discussion.                    
  48SC cL J,L$From DWBA analysis, except as noted                                
- 48SC cL S$LABEL=[d|s/d|W{-exp}]/[d|s/d|W{-theory}]                             
+ 48SC CL S$LABEL=[d|s/d|W{-exp}]/[d|s/d|W{-theory}]                             
  48SC cL S$Normalized to 1 for 7+ state                                         
  48SC cL J(A)$From Adopted Levels                                               
  48SC cL E(B)$Reference point for excitation energies taken from 1970Oh01       
@@ -4615,14 +4617,14 @@
  48SC2c  powers(|q=0|' to 60|', 6|' steps). FWHM=400 keV                        
  48SC3c  (|q|<42|') to 700 keV. DWIA                                            
  48SC c  2004Ra26 reanalyzed the data of 1985An06 and a private communication   
- 48SC2c  from 1985An06 to extract B(GT{+-}) as part of an effort to deduce the  
+ 48SC2c  from 1985An06 to extract B(>{+-}) as part of an effort to deduce the   
  48SC3c  {+48}Ca T{-1/2}(2|n2|b{+-}). See {+48}Ca Adopted Levels for results.   
  48SC d  Note that 1968Mc10 and 1967Mc07 are not from the same first author.    
  48SC c  Others: 2009Ya07, 2004Ra26, 1997Pl01                                   
  48SC c  1592 {I20} state reported by 1965Ch16 and 3919 {I10} state reported by 
  48SC2c  1967Mc07 have not been confirmed in any other work and, therefore,     
  48SC3c  have not been adopted by the evaluator.                                
- 48SC cL $|SB(GT{+-})=1.561 {I246} (2004Ra26)                                   
+ 48SC cL $|SB(>{+-})=1.561 {I246} (2004Ra26)                                    
  48SC cL E(D)$From 1968Mc10 only                                                
  48SC cL E(E)$From 1967Mc07 only                                                
  48SC cL J$From 1967Mc08, based on auto-correlation coefficient obtained        
@@ -4632,7 +4634,7 @@
  48SC2cL qualitative difference was observed in the analyzing power between     
  48SC3cL the low-lying 0+ and 1+ states and the T=4, 1+, state at 16.8 MeV      
  48SC cL J(C)$From 2004Ra26, suggested from d|s/d|W.                            
- 48SC cL S$LABEL=d|s/d|W(|mb/sr)                                                
+ 48SC CL S$LABEL=d|s/d|W(|mb/sr)                                                
  48SC cL S$from 2004Ra26, with q=0.077 fm{+-1}. Uncertainties are statistical   
  48SC  L 0.0                                                                    
  48SC  L 133       7  5+                                                    B   
@@ -4675,9 +4677,9 @@
  48SC cL E$unweighted average of 2380 {I5} (1967Mc07) and 2392 {I4} (1968Mc10)  
  48SC  L 2513      4  1(+)                                      6.80        B   
  48SC cL E$weighted average of 2502 {I20} (1965Ch16), 2508 {I4} (1967Mc07), and 
- 48SC2cL 2518 {I4} (1968Mc10). Other: 2.52E+3 (1986An23)                        
+ 48SC2cL 2518 {I4} (1968Mc10). Other: 2520 (1986An23)                           
  48SC cL J$other: (0) from 1967Mc08 is discrepant                               
- 48SC cL $B(GT{+-})=1.328 {I159} (2004Ra26)                                     
+ 48SC cL $B(>{+-})=1.328 {I159} (2004Ra26)                                      
  48SC  L 2554      6                                                            
  48SC cL E$unweighted average of 2548 {I4} (1967Mc07) and 2560 {I4} (1968Mc10)  
  48SC  L 2637      5                                                            
@@ -4699,14 +4701,14 @@
  48SC cL E$weighted average of 2969 {I4} (1967Mc07) and 2978 {I4} (1968Mc10)    
  48SC  L 3024      4  1+                                        0.25        C   
  48SC cL E$weighted average of 3021 {I6} (1967Mc07) and 3025 {I4} (1968Mc10).   
- 48SC2cL Other: 3.02E+3 (2004Ra26)                                              
- 48SC cL $B(GT{+-})=0.049 {I18} (2004Ra26)                                      
+ 48SC2cL Other: 3020 (2004Ra26)                                                 
+ 48SC cL $B(>{+-})=0.049 {I18} (2004Ra26)                                       
  48SC  L 3052      4                                                            
  48SC cL E$weighted average of 3050 {I6} (1967Mc07) and 3053 {I4} (1968Mc10)    
  48SC  L 3149      4  1+                                        0.36        C   
  48SC cL E$weighted average of 3146 {I4} (1967Mc07) and 3152 {I4} (1968Mc10).   
- 48SC2cL Other: 3.17E+3 (2004Ra26)                                              
- 48SC cL $B(GT{+-})=0.070 {I26} (2004Ra26)                                      
+ 48SC2cL Other: 3170 (2004Ra26)                                                 
+ 48SC cL $B(>{+-})=0.070 {I26} (2004Ra26)                                       
  48SC  L 3215      7                                                            
  48SC cL E$unweighted average of 3208 {I4} (1967Mc07) and 3221 {I4} (1968Mc10)  
  48SC  L 3258      6                                                        E   
@@ -4733,7 +4735,7 @@
  48SC cL E$weighted average of 3667 {I5} (1967Mc07) and 3675 {I5} (1968Mc10)    
  48SC  L 3708      5                                            0.58            
  48SC cL E$weighted average of 3705 {I10} (1967Mc07) and 3709 {I5} (1968Mc10).  
- 48SC2cL Other: 3.69E+3 (2004Ra26)                                              
+ 48SC2cL Other: 3690 (2004Ra26)                                                 
  48SC cL J$d|s/d|W suggests J|p|=1+ (2004Ra26)                                  
  48SC  L 3743      4                                                        D   
  48SC  L 3774      5                                                        D   
@@ -4752,14 +4754,14 @@
  48SC  L 4091      5                                                            
  48SC cL E$weighted average of 4086 {I10} (1967Mc07) and 4092 {I5} (1968Mc10)   
  48SC  L 4141      5  1+                                        0.17        C   
- 48SC cL E$from 1968Mc10. Other: 4139 {I10} (1967Mc07), 4.14E+3 (2004Ra26)      
- 48SC cL $B(GT{+-})=0.032 {I12} (2004Ra26)                                      
+ 48SC cL E$from 1968Mc10. Other: 4139 {I10} (1967Mc07), 4140 (2004Ra26)         
+ 48SC cL $B(>{+-})=0.032 {I12} (2004Ra26)                                       
  48SC  L 4173      5                                                            
  48SC cL E$weighted average of 4169 {I10} (1967Mc07) and 4174 {I5} (1968Mc10)   
  48SC  L 4290      5                                                        D   
  48SC  L 4.79E+3     1+                                         0.42        C   
  48SC cL E$from 2004Ra26                                                        
- 48SC cL $B(GT{+-})=0.082 {I30} (2004Ra26)                                      
+ 48SC cL $B(>{+-})=0.082 {I30} (2004Ra26)                                       
  48SCF L FLAG=BC                                                                
  48SC  L 6.67E+3             0+                                             B   
  48SC2 L ISPIN=4                                                                
@@ -5059,7 +5061,7 @@
  48SC2cL E(level)>4500 are considered tentative and speculative by 1972Ri07     
  48SC cL J(A)$Identified as the T=3 states of the                               
  48SC2cL (|p1f{-7/2})(|n1f{-7/2}){-1} multiplet (1972Ri07).                     
- 48SC cL S$LABEL=^B(^GT{+-})                                                    
+ 48SC CL S$LABEL=^B(^GT{+-})                                                    
  48SC cL S$Quoted uncertainties are statistical only and the systematic         
  48SC2cL uncertainty is estimated to be 25% (2007Gr22)                          
  48SC cL E(X),S(X)$5050 and 5111; 5290 and 5360; 5900, 5960 and 6020 form       
@@ -5380,7 +5382,7 @@
  48SC c  Others: 1993Cr01, 1992Cr01, and 1989BhZY                               
  48SC cL E$From 1972WaZG                                                        
  48SC cL J$From DWBA analysis of |s(|q) and analyzing power (1984Ha22)          
- 48SC cL S$LABEL=d|s/d|W                                                        
+ 48SC CL S$LABEL=d|s/d|W                                                        
  48SC cL S$At 26.5|', no unit given (1972WaZG)                                  
  48SC cL L$From DWBA analysis of |s(|q) (1972WaZG)                              
  48SC cL L(A)$L=2 is dominant (1984Ha22)                                        
@@ -5420,7 +5422,7 @@
  48SC    48TI(MU-,G)                   2019ZI01                  22NDS    202201
  48SC  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48SC c  2019Zi01: Negative muon beams were produced from the |mE4 and |mE1     
- 48SC2c  lines of the Paul Scherrer Institute (PSI) in Switzerland. Target was  
+ 48SC2c  lines of the Paul Scherrer Institute (|Y) in Switzerland. Target was   
  48SC3c  250 mg/cm{+2} TiO{-2} powder (95.8% enriched in {+48}Ti). |mX rays and 
  48SC4c  |g rays were detected with HPGe detectors. Measured E|g, I|g, E(|mX    
  48SC5c  ray), I(|mX ray), |g(t). Deduced muon lifetime, partial capture        
@@ -5496,14 +5498,14 @@
  48SC2c  Target was 4.9 mg/cm{+2} metallic self-supporting 99% enriched {+48}Ti.
  48SC3c  Reaction products were momentum-analyzed with the Big-Bite Spectrometer
  48SC4c  (BBS) (FWHM=120 keV) and detected with the EuroSuperNova detector.     
- 48SC5c  Measured |s(|q(c.m.)=0|'-1.5|'). Deduced levels, J, |p, B(GT).         
+ 48SC5c  Measured |s(|q(c.m.)=0|'-1.5|'). Deduced levels, J, |p, B(>).          
  48SC6c  Measurement made as part of an effort to deduce the {+48}Ca            
  48SC7c  T{-1/2}(2|n2|b{+-}). See {+48}Ca 2|b{+-} for results.                  
  48SC c  Other: 2006Fr03, 1998GaZS                                              
- 48SC cL $|SB(GT{++})=0.427 {I108} (2004Ra26)                                   
+ 48SC cL $|SB(>{++})=0.427 {I108} (2004Ra26)                                    
  48SC cL E$From 2004Ra26, accurate to |?20 keV.                                 
  48SC cL J $Suggested from d|s/d|W (2004Ra26), except as noted.                 
- 48SC cL S$LABEL=d|s/d|W(|mb/sr)                                                
+ 48SC CL S$LABEL=d|s/d|W(|mb/sr)                                                
  48SC cL S$q=0. Uncertainties are statistical                                   
  48SC  L 0.0         6+                                                        S
  48SC cL E,J$from Adopted Levels.                                               
@@ -5512,28 +5514,28 @@
  48SC  L 1.4E+3      2-                                                         
  48SC cL E$from figure 4 of 2006Fr03                                            
  48SC  L 2.20E+3   2 1+                                         63.7      33    
- 48SC cL $B(GT{++})=0.047 {I12}                                                 
+ 48SC cL $B(>{++})=0.047 {I12}                                                  
  48SC  L 2.52E+3   2 1+                                         19.1      23    
  48SC cL $Strongest G-T transition in ({+3}He,t) is correlated with the         
  48SC2cL weakest one in (d,2p) (2006Fr03).                                      
- 48SC cL $B(GT{++})=0.014 {I5}                                                  
+ 48SC cL $B(>{++})=0.014 {I5}                                                   
  48SC  L 2.98E+3   2 1+                                         97.4      23    
  48SC  L 3.05E+3   2 1+                                         161.0     66    
  48SC cL $Barely observed in ({+3}He,t) (2006Fr03)                              
- 48SC cL $B(GT{++})=0.192 {I46} for 2.98 and 3.05 MeV doublet                   
+ 48SC cL $B(>{++})=0.192 {I46} for 2.98 and 3.05 MeV doublet                    
  48SC  L 3.15E+3   2 1+                                         23.1      26    
- 48SC cL $B(GT{++})=0.017 {I5}                                                  
+ 48SC cL $B(>{++})=0.017 {I5}                                                   
  48SC  L 3.70E+3   2 2-                                         29.2      46    
  48SC cL J$from figure 4 of 2006Fr03. d|s/d|W suggests J|p|=1+                  
  48SC  L 4.00E+3   2 1+                                         20.8      24    
- 48SC cL $B(GT{++})=0.016 {I5}                                                  
+ 48SC cL $B(>{++})=0.016 {I5}                                                   
  48SC  L 4.14E+3   2 1+                                         120.7     55    
  48SC cL $Barely observed in ({+3}He,t) (2006Fr03)                              
- 48SC cL $B(GT{++})=0.090 {I22}                                                 
+ 48SC cL $B(>{++})=0.090 {I22}                                                  
  48SC  L 4.28E+3   2 1+                                         33.5      34    
- 48SC cL $B(GT{++})=0.025 {I8}                                                  
+ 48SC cL $B(>{++})=0.025 {I8}                                                   
  48SC  L 4.76E+3   2 1+                                         34.3      32    
- 48SC cL $B(GT{++})=0.026 {I8}                                                  
+ 48SC cL $B(>{++})=0.026 {I8}                                                   
 
  48SC    49TI(D,3HE)                   1970OH04                  22NDS    202201
  48SC  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
@@ -5548,7 +5550,7 @@
  48SC8c  data.                                                                  
  48SC cL E$From 1970Oh04                                                        
  48SC cL L$From DWBA analysis of measured |s(|q) (1970Oh04)                     
- 48SC cL S$LABEL=C{+2}S                                                         
+ 48SC CL S$LABEL=C{+2}S                                                         
  48SC cL S$From 1970Oh04, at E(d)=19.45 MeV                                     
  48SC  L    0.0                                            3       0.61         
  48SC  L    133    5                                       3       0.79         
@@ -8245,7 +8247,7 @@
  48TI    48V EC DECAY                  2005TRZZ,1990ME15,1979GR0122NDS    202201
  48TI  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48TI c  The decay scheme is that of 1976Ja07.                                  
- 48TI c  2005TrZZ: {+48}V activity from {+nat}Ti(p,n) with the IPEN/CNEN-SP     
+ 48TI c  2005TrZZ: {+48}V activity from {+nat}Ti(p,n) with the IPEN/CNEN-S(p)   
  48TI2c  Cyclotron Accelerator. Measured E|g, I|g with a HPGe detector.         
  48TI c  1990Me15,1976Ja07: {+48}Sc activity from {+51}V(n,|a) at the Lawrence  
  48TI2c  Livermore Laboratory. Measured E|g, I|g with Ge(Li) detectors.         
@@ -8272,7 +8274,7 @@
  48TI5c  E(ce), I(ce), |b|g-coin.                                               
  48TI c  Others: 1974Ts01, 1972Em01, 1966Va26, 1957Ha32, 1953Ca43,              
  48TI2c  1953St30, 1952Ja20, 1946Go01                                           
- 48TI c  $|b-983|g circular polarization asymmetry parameter=-0.081 {I3}        
+ 48TI c  $ |b-983|g circular polarization asymmetry parameter=-0.081 {I3}       
  48TI2c  (1971Pi05). See 1971Pi05 for a summary of earlier measurements.        
  48TI cE $|b|g coincidence information is from 1967Ko10.                        
  48TI cE $P{-K}|w{-K}=0.2005 {I30} (1975Al23).                                  
@@ -8487,7 +8489,7 @@
  48TI4c  I|g, |g|g-coin, |g|g(|q). Deduced levels, J, |p, |g-ray                
  48TI5c  multipolarities, mixing ratios.                                        
  48TI c  1969Fe08: thermal neutrons were produced from the BR2 reactor at the   
- 48TI2c  SCK-CEN in Belgium. |g rays were detected with a Ge(Li) detector.      
+ 48TI2c  SCK-ce(N) in Belgium. |g rays were detected with a Ge(Li) detector.    
  48TI3c  Measured E|g, I|g. Deduced levels, |g ray branching ratios. Comparisons
  48TI4c  with available data.                                                   
  48TI c  1969TrZX: thermal neutrons were produced from the Swedish Reactor R2   
@@ -8872,7 +8874,7 @@
  48TI3c  |?30 |mg/cm{+2} thick 99% enriched {+47}Ti on |?50 |mg/cm{+2} carbon   
  48TI4c  backings. Reaction products were momentum-analyzed with a heavy        
  48TI5c  particle spectrograph (FWHM|?0.2%) and detected with photographic      
- 48TI6c  plates. Measured spectra at 145.5|'. Deduced levels, Q-value.          
+ 48TI6c  plates. Measured spectra at 145.5|'. Deduced levels, Q(|b{+-})value.   
  48TI7c  Report 24 levels.                                                      
  48TI c  Others:                                                                
  48TI c  1961Ha41: E=2.3-4.2 MeV deuterons were produced from the University    
@@ -8907,7 +8909,7 @@
  48TICcL (also 1961Ha41).                                                       
  48TI cL E$From 1965Ba07 (also in 1968Wi02), unless otherwise noted.            
  48TI cL E(B)$From 1964Bj01 only                                                
- 48TI cL S$LABEL=C{-2}S'                                                        
+ 48TI CL S$LABEL=C{-2}S'                                                        
  48TI cL L,S$From DWBA analysis of measured |s(|q) (1968Wi02,1965Ba07).         
  48TI2cL Quoted values of spectroscopic factors are from re-analysis of data    
  48TI3cL in 1965Ba07 and supersede values from 1965Ba07. |DC{+2}S'=25% for L=1  
@@ -9153,8 +9155,9 @@
  48TI cL E$From 1990Gu09, unless otherwise noted. For values quoted from        
  48TI2cL 1971He08, an additional 6% uncertainty in the normalization as noted   
  48TI3cL in 1971He08 is not included and has been added by the evaluator.       
- 48TI cL J$Spin and parities and B(XL)|^ are extracted from a model-independent 
- 48TI2cL analysis of measured |s(|q) (1990Gu09), unless otherwise noted.        
+ 48TI cL J$Spin and parities and B(L| x ray)|^ are extracted from a             
+ 48TI2cL model-independent analysis of measured |s(|q) (1990Gu09), unless       
+ 48TIxcL otherwise noted.                                                       
  48TI cL J(A)$From Adopted Levels.                                              
  48TI cL J(L)$Parentheses added by evaluator. These 3- assignments are extracted
  48TI2cL from model-independent analysis but considered questionable. See the   
@@ -9176,7 +9179,7 @@
  48TI2 L BE2=0.00112 20                                                         
  48TI  L 3239        (3+)                                                       
  48TI2 L BM3=0.50 10                                                            
- 48TI cL J$spin and parity and B(XL)|^ are preliminary (1990Gu09).              
+ 48TI cL J$spin and parity and B(L| x ray)|^ are preliminary (1990Gu09).        
  48TI  L 3374        2+&3-                                                      
  48TI cL E,J$2+ from model-independent analysis; but model-dependent analysis   
  48TI2cL shows a transition of another multipolarity (E3) is also excited       
@@ -9199,11 +9202,11 @@
  48TI6cL require further study.                                                 
  48TI  L 3742        1+                                                         
  48TI2 L BM1=0.52 8                                                             
- 48TI cL $BM1=0.61 {I6} from model-dependent analysis (1990Gu09)                
+ 48TI cL $B(M1)=0.61 {I6} from model-dependent analysis (1990Gu09)              
  48TI  L 3787        2-                                                         
  48TI  L 3849        (3+)                                                      ?
  48TIE L BM3=0.40 4                                                             
- 48TI cL J$spin and parity and B(XL)|^ are preliminary (1990Gu09).              
+ 48TI cL J$spin and parity and B(L| x ray)|^ are preliminary (1990Gu09).        
  48TI  L 3871        (3-)                                                   L   
  48TI  L 4102        1+                                                         
  48TI2 L BM1=0.17 7                                                             
@@ -9228,7 +9231,7 @@
  48TI cL E,J$could be 5633+5657 in model-independent analysis                   
  48TI  L 5657        1+                                                         
  48TI2 L BM1=0.25 4                                                             
- 48TI cL $BM1=0.33 {I4} from model-dependent analysis                           
+ 48TI cL $B(M1)=0.33 {I4} from model-dependent analysis                         
  48TI  L 5764        2+                                                         
  48TI2 L BE2=0.00031 10                                                         
  48TI  L 5835        (3-)                                                   L   
@@ -9476,7 +9479,7 @@
  48TI cL L$From DWBA analysis of measured |s(|q). Quoted values are from        
  48TI2cL 1972Ko43, unless otherwise noted. Values for levels up to 3283         
  48TI3cL are also from 1973Ba13 and 1983Sa29.                                   
- 48TI cL S$LABEL=(2L+1)|s{-exp}/|s{-DWBA}                                       
+ 48TI CL S$LABEL=(2L+1)|s{-exp}/|s{-DWBA}                                       
  48TI cL S$From 1973Ba13, unless otherwise noted.                               
  48TI cL L(B,C),S(B)$From 1983Sa29                                              
  48TI cL ISPIN$From 1978Ko27.                                                   
@@ -9682,7 +9685,7 @@
  48TI3c  E|g, I|g. Study of yields of high-spin states in nuclei produced in a  
  48TI4c  fragmentation reaction.                                                
  48TI c  1974Ta15: {+34}S({+16}O,2p|g) E=30-36 MeV {+16}O beams were produced   
- 48TI2c  from the Universite de Montreal EN Tandem accelerator. |g rays were    
+ 48TI2c  from the Universite de Montreal E(n) Tandem accelerator. |g rays were  
  48TI3c  detected with Ge(Li) detectors; neutrons were detected with a liquid   
  48TI5c  scintillator. Measured E|g, I|g, |g|g-coin, |g(|q), excitation         
  48TI6c  functions. Deduced levels, J, |p, band structures, |g-ray branching    
@@ -9783,7 +9786,7 @@
  48TI cL $Quoted values of relative spectroscopic factor S{-rel} are relative   
  48TI2cL to S({+44}Ti g.s.)=1.0 in corresponding transfer reactions.            
  48TI cL E$From 1981Be26, unless otherwise noted.                               
- 48TI cL S$LABEL=S{-rel}                                                        
+ 48TI CL S$LABEL=S{-rel}                                                        
  48TI cL S$From 1977Fu03                                                        
  48TI cL L$From DWBA analysis in 1981Be26, unless otherwise noted.              
  48TI cL L(A)$Shape of |s(|q) similar to that for the 2.00 MeV, 4+,             
@@ -9925,7 +9928,7 @@
  48TI2cL transfer=7/2, |D|p=yes. Parentheses are added for uncertain assignments
  48TI cL J(F)$|s(|q) similar for these states (1979Ba15), with total momentum   
  48TI2cL transfer=7/2, |D|p=no. Parentheses are added for uncertain assignments.
- 48TI cL S$LABEL=d|s/d|W{-max}(|mb/sr)                                          
+ 48TI CL S$LABEL=d|s/d|W{-max}(|mb/sr)                                          
  48TI  L 0             +                                        4.8         B   
  48TI  L 986       10  +                                        10.2        B   
  48TI  L 2296      10  +                                        16.3        B   
@@ -10823,7 +10826,7 @@
  48TI cL J(D)$From Adopted Levels.                                              
  48TI cL T$From |G, deduced by the evaluator from |G{+2}{-0}/|G in this dataset 
  48TI2cL  and the adopted branching ratio (|G{-0}/|G), except as noted.         
- 48TI cL S$LABEL=|G{+2}{-0}/|G (eV)                                             
+ 48TI CL S$LABEL=|G{+2}{-0}/|G (eV)                                             
  48TI dL $Quoted values of |G{+2}{-0}/|G from 1976Ra03 are deduced from         
  48TI2dL |G{-0} reported in 1976Ra03 and the branching ratios |G{-0}/|G used    
  48TI3dL to deduce the reported |G{-0}. 1976Ra03 does not report |G{+2}{-0}/|G  
@@ -10954,7 +10957,7 @@
  48TI D  NOTE TYPOGRAPHICAL ERROR IN 1978Sm04: THE STATE REPORTED AT 2007 KEV IS
  48TI2D  ASSOCIATED WITH THE 2009, 4+, STATE IN 46TI, NOT IN 48TI               
  48TI cL L,S$From DWBA analysis of measured |s(|q) (1972Le05)                   
- 48TI cL S$LABEL=|b{-2}                                                         
+ 48TI CL S$LABEL=|b{-2}                                                         
  48TI  L 984         2+                                    2       0.27   1     
 
  48TI    48TI(N,N'G)                   1993KO57,1974DI08         22NDS    202201
@@ -11831,7 +11834,7 @@
  48TI c  All data are from 1968Ha31, unless otherwise noted.                    
  48TI cL L,S$From DWBA analysis of measured |s(|q) in 1968Ha31, unless          
  48TI2cL otherwise noted.                                                       
- 48TI cL S$LABEL=|b{-L}                                                         
+ 48TI CL S$LABEL=|b{-L}                                                         
  48TI  L    0.0      0+                                                         
  48TI  L    976    6                                       2       0.20         
  48TI cL S$from 1974Ba74. Others: 1975Ba64 report |b{-L}(vib)=0.16,             
@@ -11895,7 +11898,7 @@
  48TI cL E$From 1973Ja18. |DE is not specified in                               
  48TI2cL 1973Ja18 but from resolution and statements in paper and a comparison  
  48TI3cL with adopted levels, |+10 keV appears a safe upper limit.              
- 48TI cL S$LABEL=|b{-L}                                                         
+ 48TI CL S$LABEL=|b{-L}                                                         
  48TI cL L$From DWBA analysis of measured |s(|q) in 1973Ja18, unless otherwise  
  48TI2cL noted.                                                                 
  48TI cL S$From DWBA analysis of measured |s(|q) in 1968Be23.                   
@@ -12011,7 +12014,7 @@
  48TI  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48TI c  J|p({+49}Ti)=7/2-                                                      
  48TI c  1964Ka19: E=17.5 MeV proton beam was produced from the Princeton       
- 48TI2c  FM cyclotron. Target was 1 mg/cm{+2} self-supporting enriched {+49}Ti  
+ 48TI2c  fm cyclotron. Target was 1 mg/cm{+2} self-supporting enriched {+49}Ti  
  48TI3c  foil. Reaction products were momentum-analyzed with a magnetic         
  48TI4c  spectrometer (FWHM=80 keV) and detected with |DE-E Si telescopes.      
  48TI5c  Measured |s(|q|?15|' to 90|'). Deduced levels, J, |p, L-transfers,     
@@ -12180,7 +12183,7 @@
  48TI3c  to |?30 |mg/cm{+2} thick |?70% enriched {+47}Ti on |?50 |mg/cm{+2}     
  48TI4c  carbon backings. Reaction products were momentum-analyzed with a heavy 
  48TI5c  particle spectrograph (FWHM|?0.4%) and detected with photographic      
- 48TI6c  plates. Measured spectra at 145.5|'. Deduced levels, Q-value.          
+ 48TI6c  plates. Measured spectra at 145.5|'. Deduced levels, Q(|b{+-})value.   
  48TI cL E$From 1966Do06, unless otherwise noted.                               
  48TI cL E(A)$As quoted by 1966Do06 from previous studies                       
  48TI cL E(B)$From 1964Bj01                                                     
@@ -12242,7 +12245,7 @@
  48TI2c  with statistical model.                                                
  48TI c  Others: 1962Sh29, 1961Ba41, 1960Br08                                   
  48TI cL E$As listed in Table 3 of 1967Br13                                     
- 48TI cL S$LABEL=|s(rel)                                                        
+ 48TI CL S$LABEL=|s(rel)                                                        
  48TI cL S$Relative cross sections from 1967Br13                                
  48TI  L    0.0                                                 116             
  48TI  L    983                                                 460             
@@ -12273,7 +12276,7 @@
  48TI6c  |s(E({+16}O),|q). Deduced levels, J|p, L, spectroscopic factors from   
  48TI7c  DWBA analysis.                                                         
  48TI CL S$LABEL=Spectroscopic factors                                          
- 48TI cL S$NC{+2}S{-1}C{+2}S{-2} values                                         
+ 48TI cL S$|a(N){+2}S{-1}C{+2}S{-2} values                                      
  48TI cL S,L$Extracted from  the comparison of |s(|q) distributions with the    
  48TI2cL DWBA predictions.                                                      
  48TI  L 0             0+                              0        0.92            
@@ -12319,8 +12322,8 @@
  48TI cL E,T,S$From moments of isoscalar multipoles determined from experimental
  48TI2cL strength distributions (2006To10), unless otherwise noted.             
  48TI3cL EWSR=Energy-Weighted Sum Rule                                          
- 48TI cL T$LABEL=|G                                                             
- 48TI cL S$LABEL=%EWSR                                                          
+ 48TI CL T$LABEL=|G                                                             
+ 48TI CL S$LABEL=%EWSR                                                          
  48TI cL E(A),T(A),S(A)$From a two-peak Gaussian fit to measured E1 strength    
  48TI2cL distributions with quoted values of widths for FWHM. %EWSR=87 {I11}    
  48TI3cL and rms width=3.72MeV {I+60-46} for the sum of two peaks with centroid 
@@ -12369,13 +12372,13 @@
  48V  cL T$From DSAM in ({+24}Mg,n3p|g) (2002Br42), unless otherwise noted.     
  48V  cL J$For levels from ({+3}He,t) up to 12675, 0+,1+ from L({+3}He,t)=0     
  48V 2cL from 0+ and (0+,1+) from L({+3}He,t)=(0), unless otherwise noted.      
- 48V  cL BAND(A)$K|p=4+, |a=0, g.s. yrast band                                  
- 48V  cL BAND(D)$K|p=1+, yrare band. Configuration=|p3/2[321]-|n5/2[312]        
+ 48V  CL BAND(A)$K|p=4+, |a=0, g.s. yrast band                                  
+ 48V  CL BAND(D)$K|p=1+, yrare band. Configuration=|p3/2[321]-|n5/2[312]        
  48V 2cL (2002Br42).                                                            
- 48V  cL BAND(E)$K|p=4+, |a=1, g.s. yrast band.                                 
- 48V  cL BAND(G)$K|p=1- rotational band                                         
- 48V  cL BAND(J)$K|p=4- rotational band                                         
- 48V  cL BAND(Q)$K|p=8- rotational band.                                        
+ 48V  CL BAND(E)$K|p=4+, |a=1, g.s. yrast band.                                 
+ 48V  CL BAND(G)$K|p=1- rotational band                                         
+ 48V  CL BAND(J)$K|p=4- rotational band                                         
+ 48V  CL BAND(Q)$K|p=8- rotational band.                                        
  48V 2cL Configuration=d{-3/2}{+-1}~#f{+n+1}{-7/2} (2002Br42).                  
  48V  PN                                                                     6  
  48V   XA48CR EC DECAY (21.56 H)                                                
@@ -13974,7 +13977,7 @@
  48V X L XREF=P                                                                 
  48V   L 8286.4    10 (15,13)                                                  ?
  48V X L XREF=B                                                                 
- 48V  cL J$2045|g |DJ=2 or |DJ=0 D  to (13+).                                   
+ 48V  cL J$2045|g |DJ=2 or |DJ=0 d  to (13+).                                   
  48V   G 2045         100      D,Q                                             ?
  48V  cG E$from ({+40}Ca,2p|g) only                                             
  48V  cG M$|DJ=0 dipole or |DJ=2 stretched quadrupole from |g anisotropy in     
@@ -14263,7 +14266,7 @@
 
  48V     48TI(P,N) IAS                 1986BR03                  22NDS    202201
  48V   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
- 48V  c  1986Br03: E=12 Mev or less proton beams were from the EN tandem        
+ 48V  c  1986Br03: E=12 Mev or less proton beams were from the E(n) tandem      
  48V 2c  and higher-energy protons beams were from the cyclograaff facility at  
  48V 3c  the Lawrence Livermore National Laboratory. Targets were 4 mg/cm{+2}   
  48V 4c  self-supporting {+48}Ti (99.1% enriched). Measured |s(|q(c.m.)),       
@@ -14424,8 +14427,8 @@
  48V 2c  at Carnegie-Mellon University. Measured |g|g(|q,H,t). Deduced T{-1/2}  
  48V 3c  and |m for the 308 level, mixing ratio for 112|g.                      
  48V  cE $The decay scheme is considered incomplete due to a large gap (|?1.2   
- 48V 2cE MeV) between Q-value=1657 keV {I7}(2021Wa16) and the highest observed  
- 48V 3cE level at E=421 keV                                                     
+ 48V 2cE MeV) between Q(|b{+-})value=1657 keV {I7}(2021Wa16) and the highest    
+ 48V 3cE observed level at E=421 keV                                            
  48V  cE TI$The total feeding is 97.6% {I21} and the missing feeding of 2.4%    
  48V 2cE {I21}, if significant, could be due to unobserved transitions from     
  48V 3cE higher levels not seen in the decay measurements.                      
@@ -14532,8 +14535,8 @@
  48V  cL J$From Adopted Levels. Assignments are supported by |g angular         
  48V 2cL anisotropy from 1994Ca04 and |g(|q) from 1973Hu08 in this dataset      
  48V  cL SEQ(E)$Sequence based on g.s.                                          
- 48V  cL BAND(F)$Band based on 1010, 4- state                                   
- 48V  cL BAND(G)$Band based on 520, 1- state                                    
+ 48V  CL BAND(F)$Band based on 1010, 4- state                                   
+ 48V  CL BAND(G)$Band based on 520, 1- state                                    
  48V  PN                                                                     5  
  48V   L 0.0          4+                                                    E   
  48V   L 308.8      5 2+                                                        
@@ -14684,7 +14687,7 @@
  48V  cL E$From a least-squares fit to |g-ray energies, assuming |DE|g=1 keV.   
  48V  cL T$From |g|g|g(t) in 2005Ma81                                           
  48V  cL J$From Adopted Levels.                                                 
- 48V  CL SEQ(A)$Sequence based on g.s.                                          
+ 48V  cL SEQ(A)$Sequence based on g.s.                                          
  48V  CL BAND(B)$Band based on 4-                                               
  48V   L 0.0          4+                                                    A   
  48V   L 421.0     10 1+               135 PS    LT                             
@@ -14763,7 +14766,7 @@
  48V Ac  large-scale shell-model calculations. See also 2002Me28 for the        
  48V Bc  report of the same lifetime measurements.                              
  48V  c  Other measurements:                                                    
- 48V  c  1978MoZZ,1976Mo26: {+27}Al({+24}Mg,2pn|g) {+24}Mg beam was from the CN 
+ 48V  c  1978MoZZ,1976Mo26: {+27}Al({+24}Mg,2pn|g) {+24}Mg beam was from the |eN
  48V 2c  Van de Graaff generator of Laboratori Nazionali di Legnaro. Measured   
  48V 3c  E|g, |g|g-coin. Deduced levels, band structure. 1976Mo26 and 1978MoZZ  
  48V 4c  also report data from {+35}Cl({+16}O,2pn|g) and (p,n|g)                
@@ -14781,17 +14784,17 @@
  48V 6cL 16- and 17- members of the K|p=8- band, parentheses have been added by 
  48V 7cL the evaluator.                                                         
  48V  cL T$From DSAM in 2002Br42, unless otherwise noted.                       
- 48V  cL BAND(A)$K|p=4+, |a=0, g.s. yrast band.                                 
+ 48V  CL BAND(A)$K|p=4+, |a=0, g.s. yrast band.                                 
  48V  dL $Membership above 2627, 9(+) proposed by 2000BrZU differs from previous
  48V 2dL work which assigned: 4675; 4967, 10+; 8285, (15)+; and 8584, (14+).    
- 48V  cL BAND(B)$K|p=1+, yrare band. Configuration=|p3/2[321]-|n5/2[312]        
+ 48V  CL BAND(B)$K|p=1+, yrare band. Configuration=|p3/2[321]-|n5/2[312]        
  48V 2cL (2002Br42).                                                            
- 48V  cL BAND(E)$K|p=4+, |a=1, g.s. yrast band.                                 
+ 48V  CL BAND(E)$K|p=4+, |a=1, g.s. yrast band.                                 
  48V  dL $See footnote for K|p=4+, |a=0, g.s. yrast band on differences in      
  48V 2dL membership                                                             
- 48V  cL BAND(G)$K|p=1- rotational band.                                        
- 48V  cL BAND(H)$K|p=4- rotational band.                                        
- 48V  cL BAND(K)$K|p=8- rotational band.                                        
+ 48V  CL BAND(G)$K|p=1- rotational band.                                        
+ 48V  CL BAND(H)$K|p=4- rotational band.                                        
+ 48V  CL BAND(K)$K|p=8- rotational band.                                        
  48V 2cL Configuration=d{-3/2}{+-1}~#f{+n+1}{-7/2} (2002Br42).                  
  48V  PN                                                                     7  
  48V   L 0.0          4+                                                    A   
@@ -15140,7 +15143,7 @@
  48V   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48V  c  Also includes {+35}Cl({+16}O,2pn|g) from 1978MoZZ and 1976Mo26         
  48V  c  1974Ta15: E=30-36 MeV {+16}O beams were produced from the Universite   
- 48V 2c  de Montreal EN Tandem accelerator. Targets were |?500 |mg/cm{+2}       
+ 48V 2c  de Montreal E(n) Tandem accelerator. Targets were |?500 |mg/cm{+2}     
  48V 3c  CdS (85.6% enriched in {+34}S) on thick Ni backings. |g rays were      
  48V 4c  detected with Ge(Li) detectors; neutrons were detected with a liquid   
  48V 5c  scintillator. Measured E|g, I|g, |g|g-coin, |g(|q), excitation         
@@ -15162,7 +15165,7 @@
  48V 6c  {+48}Ti(p,n|g) reaction. See that dataset for details.                 
  48V  c  Other measurement:                                                     
  48V  c  1978MoZZ,1976Mo26: {+35}Cl({+16}O,2pn|g) E=35-80 MeV {+16}O beams      
- 48V 2c  were from the CN Van de Graaff generator of Laboratori Nazionali di    
+ 48V 2c  were from the |eN Van de Graaff generator of Laboratori Nazionali di   
  48V 3c  Legnaro. Measured E|g, |g|g-coin, |g(|q), excitation functions.        
  48V 4c  Deduced levels, J. 1976Mo26 and 1978MoZZ also report data from         
  48V 5c  {+27}Al({+24}Mg,2pn|g) and (p,n|g)                                     
@@ -15195,9 +15198,9 @@
  48V  cL J$From Adopted Levels. Supporting arguments from this dataset are      
  48V 2cL given under comments or footnotes.                                     
  48V  cL T$From RDM in 1974Ha66, unless otherwise noted.                        
- 48V  cL BAND(G)$Band based on 1- (1974Ta15,1974Ha33). The 3432 member is       
+ 48V  CL BAND(G)$Band based on 1- (1974Ta15,1974Ha33). The 3432 member is       
  48V 2cL from 2002Br42.                                                         
- 48V  cL BAND(E)$Band based on 5+ (1974Ta15).                                   
+ 48V  CL BAND(E)$Band based on 5+ (1974Ta15).                                   
  48V  PN                                                                     7  
  48V   G 109.9     5                                                        X  ?
  48V   G 259.6     10                                                       X  ?
@@ -15447,7 +15450,7 @@
  48V 4c  the Argonne split-pole magnetic spectrograph and detected with         
  48V 5c  nuclear emulsions. Deduced levels, L-transfers from DWBA analysis.     
  48V  c  1969Sh03: E=15 MeV {+3}He beam was produced from the Universitat       
- 48V 2c  Heidelber's Model EN tandem Van de Graaff. Target was 100-250          
+ 48V 2c  Heidelber's Model E(n) tandem Van de Graaff. Target was 100-250        
  48V 3c  |mg/cm{+2} {+46}Ti on a gold backing. Reaction products were           
  48V 4c  momentum-analyzed with a broad-range magnetic spectrograph (FWHM=35    
  48V 5c  keV). Measured |s(|q), at 5|', 10|', 20|', 40|'. Deduced levels.       
@@ -15548,7 +15551,7 @@
 
  48V     46TI(A,PNG)                   1977SA03                  22NDS    202201
  48V   H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
- 48V  CL E$IF |DE|g NOT GIVEN, +-0.30 KEV ASSUMED FOR LEAST-SQUARES FITTING     
+ 48V  cL E$If |DE|g not given, |+0.30 keV assumed for least-squares fitting     
  48V  c  1977Sa03 (also 1974SaYX): E=24-42 MeV alpha beams were produced from   
  48V 2c  the Michigan State University cyclotron. |g rays were detected with    
  48V 3c  Ge(Li) detectors. Measured E|g, I|g, |g|g-coin, excitation functions.  
@@ -15559,8 +15562,8 @@
  48V  cL J$From |g excitation function and band assignments in 1977Sa03 for     
  48V 2cL levels at 2063 and above and from Adopted Levels for others, unless    
  48V 3cL otherwise noted..                                                      
- 48V  cL BAND(F)$K|p=10 band (1977Sa03)                                         
- 48V  cL BAND(G)$K|p=4- band (1977Sa03)                                         
+ 48V  CL BAND(F)$K|p=10 band (1977Sa03)                                         
+ 48V  CL BAND(G)$K|p=4- band (1977Sa03)                                         
  48V  PN                                                                     7  
  48V   L 0.0          4+                                                        
  48V  cL $Configuration=|p3/2[321]~#|n5/2[312] (1977Sa03)                       
@@ -15716,7 +15719,7 @@
  48V  cL $E{-p} values given under comments are in lab system.                  
  48V  cL E$From E{-p}(c.m.)+S(p)({+48}V), with S(p)({+48}V)=6829.4 {I10}        
  48V 2cL (2021Wa16)                                                             
- 48V  cL S$LABEL=Resonance Yield                                                
+ 48V  CL S$LABEL=Resonance Yield                                                
  48V   L 7702.3    14                                           50              
  48V  cL $E{-p}=891.7 {I10}                                                     
  48V   L 7705.9    14                                           70              
@@ -15944,7 +15947,7 @@
  48V 2cL d|s/d|W{-exp}=4.42|*(2J{-f}+1)/(2J{-i}+1)|*C{+2}S|*|s(|q){-DWBA},      
  48V 3cL where J{-f} is the level spin in {+48}V and J{-f} is the spin of       
  48V 4cL {+47}Ti g.s. (1968Do06)                                                
- 48V  cL S$LABEL=C{+2}S'                                                        
+ 48V  CL S$LABEL=C{+2}S'                                                        
  48V  cL S$C{+2}S'=(2J{-f}+1)/(2J{-i}+1)|*C{+2}S. Where multiple values are     
  48V 2cL quoted, each value is for the corresponding L-transfer in order.       
  48V  cL L(A)$Not consistent with adopted |p=-.                                 
@@ -16033,7 +16036,7 @@
  48V 5c  a Si(Li) detector; |g rays were detected with a Ge(Li) detector.       
  48V 6c  Measured E(e), I(e), e-|g-coin. Deduced conversion coefficient and     
  48V 7c  multipolarity for 1099|g. See also 1977Sa03.                           
- 48V  c  1976Mo26: E=6.15 MeV proton beam was produced from the CN Van de       
+ 48V  c  1976Mo26: E=6.15 MeV proton beam was produced from the |eN Van de      
  48V 2c  Graaff generator of Laboratori Nazionali di Legnaro. Target was a      
  48V 3c  730 |mg/cm{+2} {+48}Ti foil (>95% enriched). |g rays were detected     
  48V 4c  Ge(Li) detectors. Measured E|g, I|g, |g(|q), |g(lin pol), |g|g-coin.   
@@ -16060,8 +16063,8 @@
  48V 3cL which however are not porvided in 1973SaYJ.                            
  48V  cL J$From Adopted Levels. Supporting arguments from |g(|q), |g(lin pol)   
  48V 2cL and ce data in this dataset are given under comments where available.  
- 48V  cL BAND(F)$K|p=1- rotational band (1977Sa03).                             
- 48V  cL BAND(G)$K|p=4- rotational band (1977Sa03,1976Mo26)                     
+ 48V  CL BAND(F)$K|p=1- rotational band (1977Sa03).                             
+ 48V  CL BAND(G)$K|p=4- rotational band (1977Sa03,1976Mo26)                     
  48V  PN                                                                     7  
  48V   L 0.0          4+                                                        
  48V   L 308.31    8  2+               7.12 NS    4                             
@@ -16216,8 +16219,8 @@
  48V 5c  and detected with two multiwire drift chambers (MWDCs) which allow     
  48V 6c  track reconstruction. Measured |s(E{-t},|q) with five angle cuts       
  48V 7c  (0|'-0.5|', 0.5|'-0.8|', 0.8|'-1.2|', 1.2|'-1.6|', 1.6|'-2.0|').       
- 48V 8c  Deduced levels, L-transfers, T{-z}=+2 to +1 Gamow-Teller (GT)          
- 48V 9c  transitions, Gamow-Teller |b (B(GT)) strengths. DWBA analysis.         
+ 48V 8c  Deduced levels, L-transfers, T{-z}=+2 to +1 Gamow-Teller (>)           
+ 48V 9c  transitions, Gamow-Teller |b (B(>)) strengths. DWBA analysis.          
  48V Ac  Comparisons with shell-model calculations using GXPF1J interaction.    
  48V  c  1975Ma13: E=25 MeV {+3}He beam was produced from the ANL tandem Van de 
  48V 2c  Graaff accelerator. Target was 103 |mg/cm{+2} {+48}Ti (99.4% enriched).
@@ -16247,7 +16250,7 @@
  48V  cL E(A)$Calibration points with uncertainty=1 keV in 1975Ma13. Values are 
  48V 2cL taken by 1975Ma13 from 1973Hu08 and 1974SaZV.                          
  48V  cL E(B)$From 1972Be38 only                                                
- 48V  cL S$LABEL=B(GT) strength                                                 
+ 48V  CL S$LABEL=B(GT) strength                                                 
  48V  cL S$From 2016Ga23, with L=0 transitions assumed as Gamow-Teller          
  48V   L    0.0                                            4                    
  48V   L    308                                            2                A   
@@ -16787,12 +16790,12 @@
  48CRDcL 2003Je06 in {+46}Ti({+3}He,n|g). See additional arguments by 1998Br34  
  48CREcL in ({+28}Si,2|a|g) supporting J|p(3533)=4-. Note that Mult(87|g)=D,E2  
  48CRFcL from comparison to RUL is not consistent with this assignment.         
- 48CR cL BAND(O)$g.s. (yrast) band. 1994Ca04 in ({+40}Ca,np|g) reverse the      
+ 48CR CL BAND(O)$g.s. (yrast) band. 1994Ca04 in ({+40}Ca,np|g) reverse the      
  48CR2cL order of the 1744|g and 1876|g and, therefore, place the 8+ member of  
  48CR3cL the band at 5318 keV. Data from the other studies indicate that the 8+ 
  48CR4cL is at 5188 keV and this has been adopted by the evaluator. The odd-spin
  48CR5cL members of the band have been assigned only by 1994Ca04.               
- 48CR cL BAND(P)$Rotational-like structure based on 4-                          
+ 48CR CL BAND(P)$Rotational-like structure based on 4-                          
  48CR2cL (1998Br34,1998Le43,2003Je06). Possible (d{-3/2}){+1}(f{-7/2}){+9}      
  48CR3cL configuration. Members of the band for states above 11648 are from     
  48CR4cL figure 1 of 1998Le43 and were not discussed by 1998Br34. 2003Je06      
@@ -17195,7 +17198,7 @@
  48CR  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48CR c  2007Do17: {+49}Fe source was produced via fragmentation of 74.5        
  48CR2c  {+58}Ni from SISSI-LISE3 facility of GANIL on a 250 mg/cm{+2} natural  
- 48CR3c  Ni target. Fragment were selected by the ALPHA-LISE3 separator by      
+ 48CR3c  Ni target. Fragment were selected by the |a-LISE3 separator by         
  48CR4c  energy loss, residual energy and time-of-flight using two micro-channel
  48CR5c  plate (MCP) detectors and Si detectors, and were implanted into        
  48CR6c  double-sided silicon-strip detectors (DSSSD) and a thick Si(Li)        
@@ -17287,11 +17290,11 @@
  48CR2cL Values from DSAM centroid-shift analysis in 1996Ca38 are also available
  48CR3cL for several levels as noted.                                           
  48CR cL T(B)$Effective value (1998Br34)                                        
- 48CR cL BAND(D)$g.s. (yrast) band (1996Ca38,1998Br34,1998Le43).                
+ 48CR CL BAND(D)$g.s. (yrast) band (1996Ca38,1998Br34,1998Le43).                
  48CR2cL See discussion in the Adopted Levels on location of the 8+ state.      
- 48CR cL BAND(E)$Rotational-like structure based on (4-) (1998Br34,1998Le43).   
+ 48CR CL BAND(E)$Rotational-like structure based on (4-) (1998Br34,1998Le43).   
  48CR2cL Possible (d{-3/2}){+1}(f{-7/2}){+9} configuration.                     
- 48CR cL BAND(F)$Possible band based on (9+) state (1998Le43).                  
+ 48CR CL BAND(F)$Possible band based on (9+) state (1998Le43).                  
  48CR PN                                                                     5  
  48CR  L 0.0          0+                                                    D   
  48CR  L 752.2     3  2+                                                    D   
@@ -17413,9 +17416,9 @@
  48CR c  1967Mi02: E=10-12 MeV {+3}He beams from the ONR-CIT tandem on 84.5%    
  48CR2c  enriched {+46}Ti target. Neutron energies were measured by means of    
  48CR3c  (n,|a) reactions induced by neutrons in a silicon detector. Measured   
- 48CR4c  neutron spectrum. Deduced levels, Q-value, mass excess. Report g.s.,   
- 48CR5c  720, 2370 levels. Mass excess=-42813 keV {I19} from Q({+3}He,n)=5550   
- 48CR6c  keV {I18}                                                              
+ 48CR4c  neutron spectrum. Deduced levels, Q(|b{+-})value, mass excess. Report  
+ 48CR5c  g.s., 720, 2370 levels. Mass excess=-42813 keV {I19} from              
+ 48CR6c  Q({+3}He,n)=5550 keV {I18}                                             
  48CR c  Others:                                                                
  48CR c  1974FiZG,1975FiZL: E=25.4 MeV. Measured |s(E{-n},|q). Deduced levels.  
  48CR c  1970Br40: E=13.16 MeV. Measured |s(E{-n},|q). Deduced levels.          
@@ -17511,8 +17514,8 @@
  48CRBcL |p(3533)=+, considerable E2 character of the 1675|g and an E2 |g to 2+ 
  48CRCcL would be expected and that no |g from the 4064, J=5, to 1854, J=4+ was 
  48CRDcL observed.                                                              
- 48CR cL BAND(B)$g.s. band                                                      
- 48CR cL BAND(C)$Negative-parity non-yrast band.                                
+ 48CR CL BAND(B)$g.s. band                                                      
+ 48CR CL BAND(C)$Negative-parity non-yrast band.                                
  48CR2cL See footnote on J|p(3533) and J|p(4064) for arguments assigning        
  48CR3cL negative parity to this band.                                          
  48CR PN                                                                     5  
@@ -17699,7 +17702,7 @@
  48CR3c  two HPGe detectors and |b-delayed protons were detected with           
  48CR4c  two surface-barrier Si detector telescopes. Measured E|g, I|g,         
  48CR5c  |g(t), |b-delayed protons. Deduced levels, J, |p, parent T{-1/2},      
- 48CR6c  |b-decay branching ratios, log {Ift}, B(GT).                           
+ 48CR6c  |b-decay branching ratios, log {Ift}, B(>).                            
  48CR c  1987Se07: {+48}Mn ions were produced by fusion-evaporation of          
  48CR2c  11.7 MeV/nucleon {+40}Ca beam from the UNILAC at GSI with a 12.4       
  48CR3c  mg/cm{+2} tungsten window and a 27 mg/cm{+2} graphite catcher as       
@@ -17712,12 +17715,12 @@
  48CRAc  two surface-barrier Si detectors. Measured E|g, I|g, |b|g-coin,        
  48CRBc  |g|g-coin, |b|g|g-coin, |b|g(t), |b-delayed proton decay. Deduced      
  48CRCc  levels, J, |p, parent T{-1/2}, |b-decay branching ratios, log {Ift},   
- 48CRDc  B(GT). Comparisons with shell-model calculations.                      
+ 48CRDc  B(>). Comparisons with shell-model calculations.                       
  48CR c  The decay scheme is based on |g|g-coincidences and summing relation,   
  48CR2c  and halflife measurements in 1987Se07. The decay scheme could be       
- 48CR3c  incomplete due to a large gap between Q-value=13525 {I10} (2021Wa16)   
- 48CR4c  and the highest observed level at E=5793. The proton separation of     
- 48CR5c  {+48}Cr is S(p)=8103 {I7} (2021Wa16)                                   
+ 48CR3c  incomplete due to a large gap between Q(|b{+-})value=13525 {I10}       
+ 48CR4c  (2021Wa16) and the highest observed level at E=5793. The proton        
+ 48CR5c  separation of {+48}Cr is S(p)=8103 {I7} (2021Wa16)                     
  48CR cE $4.6|<log| {Ift}|<4.9 above 9.4 MeV excitation energy from             
  48CR2cE delayed proton intensities per 250 keV interval (1991Sz03).            
  48CR cE TI$From |g+ce intensity balance at each level. See comments for the    
@@ -17862,7 +17865,7 @@
  48CR9c  a private communication to 1994Ca04. 1992CaZX and 1993Ca36 are         
  48CRAc  preliminary reports of the results of 1994Ca04.                        
  48CR c  1979Ha45: E=14-36 MeV {+10}B beams were produced from the Aarhus       
- 48CR2c  University EN tandem accelerator. Targets are natural Ca (96.9% in     
+ 48CR2c  University E(n) tandem accelerator. Targets are natural Ca (96.9% in   
  48CR3c  {+40}Ca) layers of 250-400 |mg/cm{+2} thickness on 100 |mg/cm{+2} Au   
  48CR4c  backings (150 |mg/cm{+2} for lifetime measurements). |g rays were      
  48CR5c  detected with two coaxial Ge(Li) detectors. Measured E|g, I|g, |g(|q), 
@@ -17877,7 +17880,7 @@
  48CR7c  T{-1/2}, transition strengths. Comparisons with available data and     
  48CR8c  shell-model calculations.                                              
  48CR c  1979Ek03: E=24 MeV {+10}B beam was produced from the Liverpool         
- 48CR2c  EN tandem accelerator. Target was 300 |mg/cm{+2} natural Ca on a 2.5   
+ 48CR2c  E(n) tandem accelerator. Target was 300 |mg/cm{+2} natural Ca on a 2.5 
  48CR3c  mg/cm{+2} gold foil. |g rays were detected with two escape-suppression 
  48CR4c  spectrometer (ESS). Measured E|g, I|g, recoil distance with a plunger. 
  48CR5c  Deduced levels, T{-1/2}. 1979Ek03 report data mainly from              
@@ -17909,7 +17912,7 @@
  48CR cL J$From Adopted Levels, unless otherwise noted. Supporting arguments    
  48CR2cL and assignments from this dataset are given under comments where       
  48CR3cL available.                                                             
- 48CR cL BAND(A)$g.s. (yrast) band.                                             
+ 48CR CL BAND(A)$g.s. (yrast) band.                                             
  48CR PN                                                                     5  
  48CR  G 806         2                                                         ?
  48CR cG E$seen in 1994Ca04 only and placed from a 5318 level. It could         
@@ -18063,7 +18066,7 @@
  48CR5cL studies.                                                               
  48CR cL T$From DSAM line-shape analysis in 2004Br42 using narrow gate on       
  48CR2cL transition below (NGTB) procedure                                      
- 48CR cL BAND(A)$g.s. (yrast) band (1996Le03).                                  
+ 48CR CL BAND(A)$g.s. (yrast) band (1996Le03).                                  
  48CR  L 0            0+                                                    A   
  48CR  L 752.0     10 2+                                                    A   
  48CR  G 752                                                                    
@@ -18089,7 +18092,7 @@
  48CR    34S(16O,2NG)                  1975HA04                  22NDS    202201
  48CR  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48CR c  1975Ha04: E=30-36 MeV {+16}O beams were produced from the Universite   
- 48CR2c  de Montreal EN Tandem accelerator. Targets were |?500 |mg/cm{+2} CdS   
+ 48CR2c  de Montreal E(n) Tandem accelerator. Targets were |?500 |mg/cm{+2} CdS 
  48CR3c  (85.6% in {+34}S) on thick Ni backings (|?120 |mg/cm{+2} on 0.5        
  48CR4c  mg/cm{+2} Ni backing for lifetime measurements). |g rays were detected 
  48CR5c  with Ge(Li) detectors (|q=+90|',-55|'); neutrons were detected with a  
@@ -18098,7 +18101,7 @@
  48CR8c  J, |p, T{-1/2}, |g-ray multipolarities and mixing ratios, transition   
  48CR9c  strengths, deformation parameters.                                     
  48CR c  1979Ha45: E=34 MeV {+16}O beam was produced from the Aarhus University 
- 48CR2c  EN tandem. Target was 480 |mg/cm{+2} CsS (91.2% enriched) on a Au      
+ 48CR2c  E(n) tandem. Target was 480 |mg/cm{+2} CsS (91.2% enriched) on a Au    
  48CR3c  backing. |g rays were detected with two coaxial Ge(Li) detectors.      
  48CR4c  Measured |g(|q). Deduced |g ray multipolarity. 1979Ha45 state that     
  48CR5c  their results for 752.3|g and 1106.5|g agree with those in 1975Ha04,   
@@ -18142,7 +18145,7 @@
  48CR    36AR(14N,NPG)                 1979EK03                  22NDS    202201
  48CR  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48CR c  1979Ek03: E=28-36 MeV {+14}N beams were produced from the Liverpool    
- 48CR2c  EN tandem accelerator. Targets were |?10 mg/cm{+2} frozen {+36}Ar      
+ 48CR2c  E(n) tandem accelerator. Targets were |?10 mg/cm{+2} frozen {+36}Ar    
  48CR3c  (99.5% enriched) on 250 |mm gold backings. |g rays were detected with  
  48CR4c  two escape-suppression spectrometer (ESS) and a three-Ge(Li)           
  48CR5c  polarimeter; neutrons were detected with a liquid scintillator.        
@@ -18229,10 +18232,10 @@
  48MN cL J(D)$From similarity of sequences of transitions to those in mirror    
  48MN2cL nuclide {+48}V in ({+40}Ca,2n|g) (2006Be45). Parentheses added by      
  48MN3cL the evaluator due to no experimental evidence                          
- 48MN cL BAND(B)$Yrast structure, odd spins                                     
- 48MN cL BAND(b)$Yrast structure, even spins                                    
- 48MN cL BAND(A)$Band based on 1-.                                              
- 48MN cL BAND(C)$Band based on 4-.                                              
+ 48MN CL BAND(B)$Yrast structure, odd spins                                     
+ 48MN CL BAND(b)$Yrast structure, even spins                                    
+ 48MN CL BAND(A)$Band based on 1-.                                              
+ 48MN CL BAND(C)$Band based on 4-.                                              
  48MN  XA48FE EC DECAY                                                          
  48MN  XB50NI EC2P DECAY                                                        
  48MN  XC10B(40CA,2NG)                                                          
@@ -18363,10 +18366,10 @@
  48MN cL E$From a least-squares fit to |g-ray energies, assuming |DE|g=1 keV    
  48MN cL J$Proposed by 2006Be45 from similarity of sequences of transitions to  
  48MN2cL those in mirror nuclide {+48}V                                         
- 48MN cL BAND(B)$Yrast structure, odd spins                                     
- 48MN cL BAND(b)$Yrast structure, even spins                                    
- 48MN cL BAND(A)$Band based on 1-.                                              
- 48MN cL BAND(C)$Band based on 4-.                                              
+ 48MN CL BAND(B)$Yrast structure, odd spins                                     
+ 48MN CL BAND(b)$Yrast structure, even spins                                    
+ 48MN CL BAND(A)$Band based on 1-.                                              
+ 48MN CL BAND(C)$Band based on 4-.                                              
  48MN  L 0            4+                                                    b   
  48MN  L 311.0     10 2+                                                        
  48MN  G 311                                                                    
@@ -18425,10 +18428,10 @@
  48MN8c  detector placed upstream from the DSSSD. |g rays were detected by four 
  48MN9c  EXOGAM Ge Clover detectors. Measured E|g, I|g, E(p), I(p),             
  48MNAc  particle-|g-coin, implant-p time correlation. Deduced levels, J, |p,   
- 48MNBc  parent T{-1/2}, |b-decay branching ratios, B(GT) and B(F) values.      
+ 48MNBc  parent T{-1/2}, |b-decay branching ratios, B(>) and B(F) values.       
  48MN c  2007Do17: {+48}Fe source was produced via fragmentation of 74.5        
  48MN2c  MeV/nucleon {+58}Ni from SISSI-LISE3 facility of GANIL on a 250        
- 48MN3c  mg/cm{+2} natural Ni target. Fragment were selected by the ALPHA-LISE3 
+ 48MN3c  mg/cm{+2} natural Ni target. Fragment were selected by the |a-LISE3    
  48MN4c  separator by energy loss, residual energy and time-of-flight using     
  48MN5c  two micro-channel plate (MCP) detectors and Si detectors, and were     
  48MN6c  implanted into double-sided silicon-strip detectors (DSSSD) and a thick
@@ -18445,9 +18448,9 @@
  48MN7c  correlation. Deduced parent T{-1/2}, proton-decay branching ratio.     
  48MN c  All data are from 2016Or03, unless otherwise noted.                    
  48MN c  The decay scheme is considered as incomplete by the evaluator due to   
- 48MN2c  a large gap (|?6.5 MeV) between Q-value and the highest level          
+ 48MN2c  a large gap (|?6.5 MeV) between Q(|b{+-})value and the highest level   
  48MN3c  reported in the decay scheme.                                          
- 48MN cE $B(GT) and B(F) are transition strengths for allowed Gamow-Teller      
+ 48MN cE $B(>) and B(F) are transition strengths for allowed Gamow-Teller       
  48MN2cE and Fermi |b transitions, respectively (2016Or03).                     
  48MN cE TI$From 2016Or03 based on measured absolute proton emission            
  48MN2cE probabilities as given under comments, unless otherwise note.          
@@ -18492,7 +18495,7 @@
  48MN2cE {I14} given in 2016Or03 for 90|g (as M1) has been corrected for        
  48MN3cE conversion electrons. If not, the value of I(|e+|b{++}) should be      
  48MN4cE 45 {I15}                                                               
- 48MN cE $B(GT)=0.47 {i17}                                                      
+ 48MN cE $B(>)=0.47 {i17}                                                       
  48MN  G 89.9      6 72      14 (M1)                    0.040                   
  48MN cG E$from 2007Do17. Other: 90 {I1} (2016Or03)                             
  48MN cG RI$from 2016Or03                                                       
@@ -18517,26 +18520,26 @@
  48MN cL $E{-p}(c.m)=1186 {I10}, %I{-p}=1.0 {I3}                                
  48MN  E                1.0  3             4.8   2              1.0       3     
  48MNS E EAV=3326 45                                                            
- 48MN cE $B(GT)=0.06 {i2}                                                       
+ 48MN cE $B(>)=0.06 {i2}                                                        
  48MN  L 3495      14 1+                                                    B   
  48MN2 L %P=100                                                                 
  48MN cL $E{-p}(c.m)=1477 {I10}, %I{-p}=1.8 {I3}                                
  48MN  E                1.8  3  0.0020 3   4.5    1             1.8       3     
  48MNS E EAV=3183 45$CK=0.00099 4$CL=0.000104 5$CM+=1.81E-5 8                   
- 48MN cE $B(GT)=0.12 {i2}                                                       
+ 48MN cE $B(>)=0.12 {i2}                                                        
  48MN  L 3619      14 1+                                                    B  ?
  48MN2 L %P=100                                                                 
  48MNF L FLAG=A                                                                 
  48MN cL $E{-p}(c.m)=1601 {I10}, %I{-p}=0.9 {I3}                                
  48MN  E                0.9  3   0.001     4.7   2              0.9       3    ?
  48MNS E EAV=3122 45$CK=0.00105 5$CL=0.000110 5$CM+=1.91E-5 8                   
- 48MN cE $B(GT)=0.06 {i2}                                                       
+ 48MN cE $B(>)=0.06 {i2}                                                        
  48MN  L 3713      14 1+                                                    B   
  48MN2 L %P=100                                                                 
  48MN cL $E{-p}(c.m)=1695 {I10}, %I{-p}=1.3 {I2}                                
  48MN  E                1.3  2  0.0016 3   4.6    1             1.3       2     
  48MNS E EAV=3075 45$CK=0.00109 5$CL=0.000115 5$CM+=2.00E-5 9                   
- 48MN cE $B(GT)=0.10 {i2}                                                       
+ 48MN cE $B(>)=0.10 {i2}                                                        
  48MN  L 4299      14 1+                                                    B  ?
  48MN2 L %P=100                                                                 
  48MNF L FLAG=A                                                                 
@@ -18546,31 +18549,31 @@
  48MN cL $E{-p}(c.m)=2281 {I10}, %I{-p}=1.2 {I3}                                
  48MN  E                1.2  3  0.0019 5   4.4   1              1.2       3    ?
  48MNS E EAV=2788 45$CK=0.00144 7$CL=0.000151 7$CM+=2.63E-5 13                  
- 48MN cE $B(GT)=0.13 {i3}                                                       
+ 48MN cE $B(>)=0.13 {i3}                                                        
  48MN  L 4399      14 1+                                                    B   
  48MN2 L %P=100                                                                 
  48MN cL $E{-p}(c.m)=2381 {I10}, %I{-p}=0.9 {I4}                                
  48MN  E                0.9  4   0.002 1   4.5   2              0.9       4     
  48MNS E EAV=2739 45$CK=0.00152 8$CL=0.000159 8$CM+=2.77E-5 14                  
- 48MN cE $B(GT)=0.10 {i4}                                                       
+ 48MN cE $B(>)=0.10 {i4}                                                        
  48MN  L 4517      14 1+                                                    B   
  48MN2 L %P=100                                                                 
  48MN cL $E{-p}(c.m)=2499 {I10}, %I{-p}=1.3 {I5}                                
  48MN  E                1.3  5  0.0023 9   4.3   2              1.3       5     
  48MNS E EAV=2681 45$CK=0.00161 8$CL=0.000169 9$CM+=2.94E-5 15                  
- 48MN cE $B(GT)=0.16 {i6}                                                       
+ 48MN cE $B(>)=0.16 {i6}                                                        
  48MN  L 4755      14 1+                                                    B   
  48MN2 L %P=100                                                                 
  48MN cL $E{-p}(c.m)=2737 {I10}, %I{-p}=0.8 {I1}                                
  48MN  E                0.8  1   0.002     4.4    1             0.8       1     
  48MNS E EAV=2564 45$CK=0.00182 10$CL=0.000191 10$CM+=3.33E-5 17                
- 48MN cE $B(GT)=0.10 {i2}                                                       
+ 48MN cE $B(>)=0.10 {i2}                                                        
 
  48MN    50NI EC2P DECAY               2007DO17                  22NDS    202201
  48MN  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48MN c  2007Do17: {+50}Ni source was produced via fragmentation of 74.5        
  48MN2c  MeV/nucleon {+58}Ni from SISSI-LISE3 facility of GANIL on a 250        
- 48MN3c  mg/cm{+2} natural Ni target. Fragment were selected by the ALPHA-LISE3 
+ 48MN3c  mg/cm{+2} natural Ni target. Fragment were selected by the |a-LISE3    
  48MN4c  separator by energy loss, residual energy and time-of-flight using two 
  48MN5c  micro-channel plate (MCP) detectors and Si detectors, and were         
  48MN6c  implanted into double-sided silicon-strip detectors (DSSSD) and a thick
@@ -18663,7 +18666,7 @@
  48FE  H TYP=FUL$AUT=JUN CHEN$CIT=NDS 179, 1 (2022)$CUT=30-Nov-2021$            
  48FE c  2007Do17: {+49}Ni source ions were produced by fragmentation of 74.5   
  48FE2c  MeV/nucleon {+58}Ni primary beam on natural Ni target at SISSE-LISE3   
- 48FE3c  facility of GANIL. Fragments were selected by the ALPHA-LISE3 separator
+ 48FE3c  facility of GANIL. Fragments were selected by the |a-LISE3 separator   
  48FE4c  and implanted into double-sided silicon strip detectors (DSSSDs).      
  48FE5c  |g rays were detected by four Ge detectors. Measured E|g, I|g,         
  48FE6c  particle-|g-coin, implant-proton(t). Deduced parent T{-1/2}, decay     
@@ -18801,7 +18804,7 @@
  48NI6cL partial half-life for the |b{++}p channel is 7.0 ms {I+66-51}, and     
  48NI7cL for 2p channel is 3.0 ms {I+22-12} (2011Po09). Same half-life reported 
  48NI8cL in 2014Po05. Others: 2.1 ms {I+21-7} from 2005Do20; >0.5 |ms (2000Bl01,
- 48NI9cL estimated from TOF). See 2006Ro09 for                                  
+ 48NI9cL estimated from tof). See 2006Ro09 for                                  
  48NIacL calculations of the partial T{-1/2} ({+48}Ni g.s.,0+ |)                
  48NIbcL {+46}Fe g.s.,0+)'s for diproton and sequential 2p decay.               
  48NI cL $Decay modes from observation of two events decaying by |b{++}p decay  
