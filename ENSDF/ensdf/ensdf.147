@@ -3,44 +3,40 @@
 147   C  TITL$NUCLEAR DATA SHEETS FOR A=147                                     
 147   c  AUTH$N. Nica and B. Singh                                              
 147   c  INST${+1}Cyclotron Institute, Texas A&M University,                    
-147  2c       College Station, Texas 77843-3366 USA.                            
+147  #c       College Station, Texas 77843-3366 USA.                            
 147  #c       {+2}Department of Physics and Astronomy,                          
-147  2c       McMaster University,                                              
-147  3c       Hamilton, Ontario L8S 4M1, Canada.                                
-147   c  ABST$This work represents an update of the previous evaluation of      
-147  2c  the nuclear data on the A=147 nuclides (2009Ni02).                     
-147  2c  The experimental data from reaction and decay studies leading to       
-147  3c  the following nuclides have been reviewed:                             
-147  4c  {+147}I, {+147}Xe, {+147}Cs, {+147}Ba, {+147}La,                       
-147  4c  {+147}Ce, {+147}Pr, {+147}Nd, {+147}Pm, {+147}Sm,                      
-147  4c  {+147}Eu, {+147}Gd, {+147}Tb, {+147}Dy, {+147}Ho, {+147}Er, {+147}Tm.  
-147  5c  These data are presented, together with the                            
-147  6c  adopted level schemes and their properties.                            
-147  6c  {+147}Pm nuclide and half-life of {+147}Nd were evaluated by           
-147  6c  Balraj Singh                                                           
-147  6c  (McMaster University; balraj@mcmaster.ca). All the other nuclei were   
-147  6c  evaluated by Ninel Nica (Texas A&M University; nica@comp.tamu.edu)     
+147  #c       McMaster University,                                              
+147  #c       Hamilton, Ontario L8S 4M1, Canada.                                
+147   c  ABST$This work represents an update of the previous evaluation of the  
+147  2c  nuclear data on the A=147 nuclides (2009Ni02).  The experimental data  
+147  2c  from reaction and decay studies leading to the following nuclides have 
+147  3c  been reviewed: {+147}I, {+147}Xe, {+147}Cs, {+147}Ba, {+147}La,        
+147  4c  {+147}Ce, {+147}Pr, {+147}Nd, {+147}Pm, {+147}Sm, {+147}Eu, {+147}Gd,  
+147  4c  {+147}Tb, {+147}Dy, {+147}Ho, {+147}Er, {+147}Tm.  These data are      
+147  5c  presented, together with the adopted level schemes and their           
+147  6c  properties.  {+147}Pm nuclide and half-life of {+147}Nd were evaluated 
+147  6c  by Balraj Singh (McMaster University; balraj@mcmaster.ca). All the     
+147  6c  other nuclei were evaluated by Ninel Nica (Texas A&M University;       
+147  6c  nica@comp.tamu.edu)                                                    
 147   c  CUT$All data available prior to March 9, 2022 were considered.         
 147   c  ACKN$The authors are grateful to E. der Mateosian, L.K. Peker          
 147  2c  (1992De38), and B. Harmatz, W.B. Ewbank (1978Ha22) who evaluated this  
-147  2c  mass chain previously.                                                 
-147  2c  The authors are also grateful for the compilation work done by the     
-147  2c  XUNDL compilers and used in this evalution.                            
-147  2c  We are also grateful to B. Pritychenko for the NSR reference           
-147  2c  database (2011Pr03 and 2014Pr09), together with all NSR managers,      
-147  2c  which made possible this evaluation, as well as JoAnn Totans who       
-147  2c  graciously provided us with rare references and helps a lot in the     
-147  2c  overall NSR effort.                                                    
-147  2c  We also thank A.A. Sonzogni and D. Brown for the coordination of the   
-147  2c  National Nuclear                                                       
-147  2c  Data Center for the time this evaluation was completed, as well as     
-147  2c  notably E.A. McCutchan for her outstanding work on many of our mass    
-147  2c  chains as administrator of the ENSDF database as well as editor of     
-147  2c  the NDS publication, and also as ENSDF reviewer.                       
-147  2c  Finally one of us (NN) pays tribute to the memory of T.W. Burrows,     
-147  2c  our mentor evaluator.                                                  
+147  2c  mass chain previously.  The authors are also grateful for the          
+147  2c  compilation work done by the XUNDL compilers and used in this          
+147  2c  evalution.  We are also grateful to B. Pritychenko for the NSR         
+147  2c  reference database (2011Pr03 and 2014Pr09), together with all NSR      
+147  2c  managers, which made possible this evaluation, as well as JoAnn Totans 
+147  2c  who graciously provided us with rare references and helps a lot in the 
+147  2c  overall NSR effort.  We also thank A.A. Sonzogni and D. Brown for the  
+147  2c  coordination of the National Nuclear Data Center for the time this     
+147  2c  evaluation was completed, as well as notably E.A. McCutchan for her    
+147  2c  outstanding work on many of our mass chains as administrator of the    
+147  2c  ENSDF database as well as editor of the Nuclear Data Sheets            
+147  2c  publication, and also as ENSDF reviewer.  Finally one of us (NN) pays  
+147  2c  tribute to the memory of T.W. Burrows, our mentor evaluator.           
 147   c  FUND$This work is supported by the Office of Nuclear Physics, Office   
-147  2c  of Science, U.S. Department of Energy under Grant No. DE-FG03-93ER40773
+147  xc  of Science, U.S. Department of Energy under Grant No.                  
+147  xc  DE-FG03-93ER40773                                                      
 147   C  CIT$NDS 181, 1 (2022)                                                  
 
 147I     ADOPTED LEVELS                                          22NDS    202203
@@ -267,7 +263,7 @@
 147BA  G 109.8     1 100     2 M1+E2                   1.07   32                
 147BA cG M$M1+E2 from K/L ratio in |b{+-} decay (1987ScZG) and |a(K)exp in      
 147BA2cG {+248}Cm SF decay (2013Rz01).                                          
-147BA2 G EKC=1.1 2 (2013Rz01)                                                   
+147BA cG $|a(K)exp=1.1 {I2} (2013Rz01)                                          
 147BAS G  KC=0.78 14$LC=0.23 15$MC=0.049 32                                     
 147BAS G  NC=0.0103 65$OC=0.00142 83$PC=4.27E-5 6                               
 147BA  L 185.80     6(7/2-)                                                 E   
@@ -380,7 +376,7 @@
 147BAF G FLAG=c                                                                 
 147BAS G  KC=1.63 3$LC=0.868 15$MC=0.190 4                                      
 147BAS G  NC=0.0394 7$OC=0.00519 9$PC=7.35E-5 12                                
-147BA CG $EKC=2.4 {I4} (2013Rz01)                                               
+147BA cG $|a(K)exp=2.4 {i4} (2013Rz01)                                          
 147BA  L    451.32  7                                                           
 147BAX L XREF=A                                                                 
 147BA  G 123.9     1  10     2                                                  
@@ -394,7 +390,7 @@
 147BA  G 462.1     1  100    14                                                 
 147BA  L 473.59    22  (11/2)                                                   
 147BAX L XREF=B                                                                 
-147BA CL J$postulated by 2013Rz01 (based probably on band-like cascade)         
+147BA cL J$postulated by 2013Rz01 (based probably on band-like cascade)         
 147BA  G 194.4     2   100                                                  a   
 147BA  L    487.04 22                                                          ?
 147BAX L XREF=A                                                                 
@@ -517,7 +513,7 @@
 147BA  L 782.2      4  (15/2)                                                   
 147BAX L XREF=B                                                                 
 147BAF L FLAG=F                                                                 
-147BA CL J$postulated by 2013Rz01 (based probably on band-like cascade)         
+147BA cL J$postulated by 2013Rz01 (based probably on band-like cascade)         
 147BA  G 308.6     3   100                                                  a   
 147BA  L 787.11    10                                                           
 147BAX L XREF=A                                                                 
@@ -955,7 +951,7 @@
 147BA cL E$From least-squares fit to E|g data                                   
 147BA CL BAND(A)$K|p=5/2- band based on 85, (5/2-)                              
 147BA2cL |n5/2-[523] configuration. In analogy with g.s. band in {+145}Ba       
-147BA2cL (based on alignment of 2.8\|' and ~h|w |? 270 keV). Same               
+147BA2cL (based on alignment of 2.8|' and ~h|w |? 270 keV). Same                
 147BA2cL configuration also observed in N=91 isotones of Sm, Gd, Dy, and Er     
 147BA CL BAND(B)$Band based on 279, (9/2-)                                      
 147BA CL BAND(C)$Octupole vibration band. Based on 573, (11/2)                  
@@ -998,7 +994,7 @@
 147BA  G 24.4      1                                                        X   
 147BA  G 109.7     1 100     4 M1+E2                                            
 147BA2 G EKC=1.1 2 (2013Rz01)                                                   
-147BA CG M$DJ=1, M1+E2 transition based on EKC                                  
+147BA cG M$|DJ=1, M1+E2 transition based on |a(K)exp                            
 147BA  L 185.59     8(7/2)                                                  E   
 147BA cL J$|DJ=1, D 174.6|g from (9/2+), 360 level                              
 147BA  G  75.8     2   7     2                                                  
@@ -1043,18 +1039,18 @@
 147BA  L 427.2      3                                                       E  ?
 147BA  G 241.6     3   2     1                                                  
 147BA  L 450.87    14 (13/2+)                                               D   
-147BA cL J$calculated alignment of 5.4\|' relative to g.s.                      
+147BA cL J$calculated alignment of 5.4|' relative to g.s.                       
 147BA2cL of {+146}Ba (consistent with configuration originating from i{-13/2}   
 147BA2cL neutron orbital); this alignment is nealy identical with the alignment 
 147BA2cL in the 3/2+[651] band in {+149}Ce and supports (13/2+) adopted here    
 147BA  G 90.7      1  25     2  E2                                              
-147BA CG M$^Q,E2 based on angular correlation and EKC;                          
-147BA CG $EKC=2.4 {I4} (2013Rz01)                                               
+147BA cG M$Q,E2 based on angular correlation and |a(K)exp;                      
+147BA cG $|a(K)exp=2.4 {i4} (2013Rz01)                                          
 147BA cG $(90.7|g)(250.6|g)(|q) consistent with quadrupole-dipole cascade       
 147BA cG $1996Jo14 found M1+E2 based on |a(exp) and |a(K)exp but values are     
 147BA2cG not incompatible with E2                                               
 147BA  L 473.72    23  (11/2)                                                   
-147BA CL J$postulated by 2013Rz01 (based probably on band-like cascade)         
+147BA cL J$postulated by 2013Rz01 (based probably on band-like cascade)         
 147BA  G 194.4     2   5     1                                                  
 147BA  L 547.33    15 (13/2-)                                               A   
 147BA cL J$E2, 308.7|g to (9/2-), 239 level                                     
@@ -1077,7 +1073,7 @@
 147BA2cG quadrupole-dipole for 239 --> 250 cascade with intermediate 90.7|g     
 147BA  L 782.3      4  (15/2)                                                   
 147BAF L FLAG=F                                                                 
-147BA CL J$postulated by 2013Rz01 (based probably on band-like cascade)         
+147BA cL J$postulated by 2013Rz01 (based probably on band-like cascade)         
 147BA  G 308.6     3   2     1                                                  
 147BA  L 843.02    18  (15/2)                                               C   
 147BAF L FLAG=F                                                                 
@@ -2722,7 +2718,7 @@
 147LA2c  structure suggests presence of octupole correlations.                  
 147LA2c  Obtained B(E1)/B(E2) branching ratios and calculated dipole moment     
 147LA2c  D{-0} using the formula                                                
-147LA2c  D{-0}=[(5B(E1))/(16B(E2))]{+1/2}|*Q{-0} with Q{-0}=411 efm{+2}         
+147LA2c  D{-0}=[(5B(E1))/({+16}B(E2))]{+1/2}|*Q{-0} with Q{-0}=411 efm{+2}      
 147LA2c  (from interpolation of neighboring even-even nuclei).                  
 147LA c  2017Wa50: measured E|g, I|g, |g|g-coin, |g|g|g-coin, |g|g|g|g-coin,    
 147LA2c  |g|g(|q) using the Gammasphere array of 101 Ge detectors.              
@@ -2742,7 +2738,7 @@
 147LA dG RI$2017Wi15 give I346|g=100 and 2017Wa50 give I168|g=100               
 147LA cG M,MR$Unless noted otherwise from angular correlations measurements     
 147LA2cG of 2017Wi15 and 2017Wa50 with theoretical values A{-2}=0.102 and       
-147LA2cG A{-4}=0.009 for pure quadrupole-quadrupole (Q-Q) cascades, and         
+147LA2cG A{-4}=0.009 for pure quadrupole-quadrupole (Q(|b{+-})Q) cascades, and  
 147LA2cG A{-2}=-0.071 and A{-4}=0.00 for pure dipole-quadrupole (D-Q) cascades  
 147LA2cG (values quoted are from 2017Wi15 with very similar ones in 2017Wa50).  
 147LA2cG 2017Wi15 give definite electric and magnetic multipolarities for all   
@@ -3352,7 +3348,7 @@
 147CE  G  560.9        77    8                                              d   
 147CE  L 3355       3                                                          ?
 147CEX L XREF=D                                                                 
-147CE CL E$level not confirmed by 2014Li46 ({+252}Cf SF decay)                  
+147CE cL E$level not confirmed by 2014Li46 ({+252}Cf SF decay)                  
 147CE  G 484.6        100                                                   e  ?
 147CE cG $|g relocated to 2703 level by 2014Li46 ({+252}Cf SF decay)            
 147CE  L 3471.8    23 (37/2+)                                               A   
@@ -3534,7 +3530,7 @@
 147CES B EAV=2127.6 66                                                          
 147CE cB $log| {Ift} value from (5/2+) of {147}La parent is rather unfit for    
 147CE2cB (9/2+) adopted by the three high-spin datasets                         
-147CE2CB (252CF SF DECAY, 248CM SF DECAY, and 238U(12C,FG))                     
+147CE2cB ({+252}Cf SF decay, {+248}Cm SF decay, and {+238}U({+12}C,F|g))        
 147CE  G 283.400   16 23     1 E1                      0.01442              A   
 147CE2 G %IG=4.1  7                                                             
 147CES G  KC=0.01238 18$LC=0.001620 23$MC=0.000337 5                            
@@ -4074,7 +4070,7 @@
 147PRF G FLAG=a                                                                 
 147PRS G  KC=0.0877 13$LC=0.01204 17$MC=0.00252 4                               
 147PRS G  NC=0.000557 8$OC=8.68E-5 13$PC=5.44E-6 8                              
-147PR cG $|a(exp)=0.15 3 (2015Wa28, {+252}Cf SF decay)                          
+147PR cG $|a(exp)=0.15 {I3} (2015Wa28, {+252}Cf SF decay)                       
 147PR cG M$from 2015Wa28, {+252}Cf SF decay                                     
 147PR  L 452.32    12(3/2-,5/2-)                                                
 147PRX L XREF=AC(*461)                                                          
@@ -5273,7 +5269,7 @@
 147ND3 L %B-=100                                                                
 147ND2 L MOMM1=0.554 10 (2019StZV)$ MOME2=0.9 3 (2016St14)                      
 147ND cL MOMM1$from 1970PiZR measured by atomic beam magnetic resonance;        
-147ND2cL other value: 0.578 3 (2005St24) measured by electron paramagnetic      
+147ND2cL other value: 0.578 {I3} (2005St24) measured by electron paramagnetic   
 147ND2cL resonance (1957Ke13)                                                   
 147ND cL MOME2$measured by atomic beam magnetic resonance - thermal beam        
 147ND2cL (1970PiZR)                                                             
@@ -7596,16 +7592,16 @@
 147PM4cL quadrupole, |DJ=1 pure dipole as E1 and |DJ=1, mixed D+Q as M1+E2      
 147PM5cL transitions. In addition, ascending spins are assumed as the excitation
 147PM6cL energy rises, and band associations are considered                     
-147PM cL BAND(A)$|DJ=1 band based on g.s.                                       
+147PM CL BAND(A)$|DJ=1 band based on g.s.                                       
 147PM2cL This band and the band based on 11/2- exhibit alternating              
 147PM3cL parity structure                                                       
-147PM cL BAND(a)$|DJ=1 band based on 11/2-.                                     
+147PM CL BAND(a)$|DJ=1 band based on 11/2-.                                     
 147PM2cL This band and g.s. band exhibit alternating parity structure           
-147PM cL BAND(B)$|DJ=2, |ph{-11/2} band.                                        
-147PM cL BAND(C)$|DJ=2 band based on (27/2+)                                    
-147PM cL BAND(D)$|DJ=2 band based on (29/2+)                                    
+147PM CL BAND(B)$|DJ=2, |ph{-11/2} band.                                        
+147PM CL BAND(C)$|DJ=2 band based on (27/2+)                                    
+147PM CL BAND(D)$|DJ=2 band based on (29/2+)                                    
 147PM cL SEQ(E)$|DJ=2 |g cascade based on (23/2-)                               
-147PM cL SEQ(F)$DJ=2 |g cascade based on (27/2-)                                
+147PM cL SEQ(F)$|DJ=2 |g cascade based on (27/2-)                               
 147PM  XA147ND B- DECAY (11.03 D)                                               
 147PM  XH151EU A DECAY (4.6E18 Y)                                               
 147PM  XE136XE(15N,4NG)                                                         
@@ -7667,7 +7663,7 @@
 147PM2cL measurements. Other: 2.6 ns {I2} from |g|g(t) in (p,2n|g) (1977Ko24)   
 147PM  G 91.1050   16 100      M1+E2     +0.089  5     2.03                 X   
 147PM cG M$based on |a(K)exp in {+147}Nd |b{+-} decay                           
-147PM cG MR$from |g(|q,H,T) in {+147}Nd |b{+-} decay                            
+147PM cG MR$from |g(|q,H,t) in {+147}Nd |b{+-} decay                            
 147PMS G  KC=1.714 24$LC=0.249 4$MC=0.0534 8                                    
 147PM cG $91|g probability for emission of two K-electrons in internal          
 147PM2cG conversion (relative to one K-electron emission): 1.86|*10{+-3} {I9}   
@@ -7688,7 +7684,7 @@
 147PM  L 410.515    9  3/2+            0.139 NS  14                             
 147PMX L XREF=ACGFIJ                                                            
 147PM cL J$M1+E2 |g to 5/2+, 91; E2 |g to 7/2+ g.s.                             
-147PM2cL Combined analysis of |g|g(|q) and |g(|q,H,T) for 276|g and             
+147PM2cL Combined analysis of |g|g(|q) and |g(|q,H,t) for 276|g and             
 147PM3cL 410|g data gives best possible choice of 3/2 for 410 level and         
 147PM4cL 5/2 for 686 level in |b{+-} decay (1977Al34)                           
 147PM cL T$from |g|g(t) in {+147}Nd |b{+-} decay (1975Si01).                    
@@ -7715,28 +7711,28 @@
 147PM2cG +0.30 {I4} in |b{+-} decay                                             
 147PM  G 489.27    3 16.4    5 M1+E2     -0.79   +23-450.0179 18            X   
 147PM cG M$from ce data in {+147}Nd |b{+-} decay and (p,2n|g)                   
-147PM cG MR$from |g(|q,H,T) in {+147}Nd |b{+-} decay. Value is consistent       
+147PM cG MR$from |g(|q,H,t) in {+147}Nd |b{+-} decay. Value is consistent       
 147PM2cG with ce data.                                                          
 147PMF G FLAG=x                                                                 
 147PM  L 530.998    9  5/2+            0.093 NS  20                             
 147PMX L XREF=ACD(*)GJ                                                          
-147PM cL J$M1+E2 |g to 5/2+, 91; analysis of 440|g(|q,H,T) data by              
+147PM cL J$M1+E2 |g to 5/2+, 91; analysis of 440|g(|q,H,t) data by              
 147PM2cL 1977Al34 in |b{+-} decay. Configuration=fragment of |pd{-5/2} orbital  
 147PM cL T$from |b|g(t) in {+147}Nd |b{+-} decay, weighted                      
 147PM2cL average of 0.083 ns {I15} (1967Ra20) and 0.133 ns {I30} (1971Si20).    
 147PM  G 120.483   9 2.81    3  M1+E2    +0.048  21    0.911                X   
 147PM cG M$based on |a(K)exp in {+147}Nd |b{+-} decay                           
-147PM cG MR$from |g|g(|q) and |g(|q,H,T) in {+147}Nd |b{+-} decay               
+147PM cG MR$from |g|g(|q) and |g(|q,H,t) in {+147}Nd |b{+-} decay               
 147PMF G FLAG=x                                                                 
 147PMB G BM1W=0.0033 +9-6$BE2W=0.3 +4-2                                         
 147PM  G 439.875   17 9.18   8  M1+E2    +0.62   5     0.0247 5             X   
 147PM cG M$from ce data in {+147}Nd |b{+-} decay                                
-147PM cG MR$from |g|g(|q) and |g(|q,H,T) in {+147}Nd |b{+-} decay               
+147PM cG MR$from |g|g(|q) and |g(|q,H,t) in {+147}Nd |b{+-} decay               
 147PMF G FLAG=x                                                                 
 147PMB G BM1W=0.00016 +4-3 $ BE2W=0.19 5                                        
 147PM  G 531.012   18 100.0  10 M1+E2    -0.40   3     0.0162 3             X   
 147PM cG M$from ce data in {+147}Nd |b{+-} decay                                
-147PM cG MR$from |g(|q,H,T) in {+147}Nd |b{+-} decay                            
+147PM cG MR$from |g(|q,H,t) in {+147}Nd |b{+-} decay                            
 147PMF G FLAG=x                                                                 
 147PMB G BM1W=0.00117 +33-21$BE2W=0.37 +12-8                                    
 147PM  L 632.89     5 1/2+                                                      
@@ -7801,7 +7797,7 @@
 147PMX L XREF=ACD(*)FGIJ                                                        
 147PM cL J$M1+E2 |gs to 7/2+, g.s. and 5/2+, 91;                                
 147PM2cL L({+3}He,d)=(2) and possible d{-5/2} orbital.                          
-147PM3cL Combined analysis of |g|g(|q) and |g(|q,H,T) for 276|g and             
+147PM3cL Combined analysis of |g|g(|q) and |g(|q,H,t) for 276|g and             
 147PM4cL 410|g data gives best possible choice of 3/2 for 410 level and         
 147PM5cL 5/2 for 686 level in |b{+-} decay (1977Al34).                          
 147PM6cL Configuration=fragment of |pd{-5/2} orbital                            
@@ -7814,18 +7810,18 @@
 147PMB G BM1W LT 1.3E-4 $BE2W LT 2.9                                            
 147PM  G 196.64    3  21.9   4 M1+E2     -0.22   10    0.231                X   
 147PM cG M$from ce data in {+147}Nd |b{+-} decay                                
-147PM cG MR$from |g|g(|q) and |g(|q,H,T) in {+147}Nd |b{+-} decay               
+147PM cG MR$from |g|g(|q) and |g(|q,H,t) in {+147}Nd |b{+-} decay               
 147PMF G FLAG=x                                                                 
 147PMB G BM1W=9E-4 +6-3 $BE2W=0.6 +9-4                                          
 147PM  G 275.388   15 96.0   18 M1+E2    +0.109  7     0.0931               X   
 147PMF G FLAG=x                                                                 
 147PM cG M$from ce data in {+147}Nd |b{+-} decay                                
-147PM cG MR$from |g|g(|q) and |g(|q,H,T) in {+147}Nd |b{+-} decay.              
+147PM cG MR$from |g|g(|q) and |g(|q,H,t) in {+147}Nd |b{+-} decay.              
 147PM2cG Other: -0.21 {I3} in (p,2n|g), note opposite sign                      
 147PMB G BM1W=0.0015 +10-5 $BE2W=0.13 +9-4                                      
 147PM  G 594.796   21 29.5   3 E2(+M1)   6       GE    0.0079013            X   
 147PM cG M$from ce data in {+147}Nd |b{+-}                                      
-147PM cG MR$from |g|g(|q) and |g(|q,H,T) in {+147}Nd |b{+-} decay (1977Al34)    
+147PM cG MR$from |g|g(|q) and |g(|q,H,t) in {+147}Nd |b{+-} decay (1977Al34)    
 147PMF G FLAG=x                                                                 
 147PMB G BE2W=0.071 28 $ BM1W<2.0E-6                                            
 147PM cG $Uncertainty in B(E2)(W.u.) is mainly from 40% uncertainty in level    
@@ -7833,7 +7829,7 @@
 147PM  G 685.882   28 100.0  18 M1+E2    -0.97   30    0.0073 7             X   
 147PMB G BM1W=5.3E-5 +42-19 $BE2W=0.059 +41-26                                  
 147PM cG M$from ce data in {+147}Nd |b{+-} decay                                
-147PM cG MR$from |g(|q,H,T) in {+147}Nd |b{+-} decay                            
+147PM cG MR$from |g(|q,H,t) in {+147}Nd |b{+-} decay                            
 147PMF G FLAG=x                                                                 
 147PM  L 730.68    13  (9/2)+                                                   
 147PMX L XREF=CGJ                                                               
@@ -8408,12 +8404,12 @@
 147PM2cL data, assuming stretched transitions and increasing spins with         
 147PM3cL excitation energy                                                      
 147PM cL J(J)$Postulated by 1995Ur01 based on feeding and decay pattern         
-147PM cL BAND(A)$g.s. band                                                      
-147PM cL BAND(a)$Alternating parity band.                                       
+147PM CL BAND(A)$g.s. band                                                      
+147PM CL BAND(a)$Alternating parity band.                                       
 147PM2cL This band exhibits alternating parity relative to the g.s. band        
-147PM cL BAND(B)$|ph{-11/2} band.                                               
-147PM cL BAND(C)$Band based on 27/2+                                            
-147PM cL BAND(D)$Band based on 29/2+                                            
+147PM CL BAND(B)$|ph{-11/2} band.                                               
+147PM CL BAND(C)$Band based on 27/2+                                            
+147PM CL BAND(D)$Band based on 29/2+                                            
 147PM cL SEQ(E)$|g cascade based on 23/2-                                       
 147PM cL SEQ(F)$|g cascade based on 27/2-                                       
 147PM PN                                                                     5  
@@ -8456,8 +8452,8 @@
 147PM  G 189.0     3      1.5 4M1+E2                   0.252  8                 
 147PM2 G EKC=0.5 2                                                              
 147PMS G  KC=0.198 23$LC=0.042 12$MC=0.0093 28                                  
-147PM CG M$EKC marginally overlaps M1 or E2 when compared to theoretical        
-147PM2CG |a(K)(E2)=0.18 and |a(K)(M1)=0.22                                      
+147PM cG M$|a(K)exp marginally overlaps M1 or E2 when compared to theoretical   
+147PM2cG |a(K)(E2)=0.18 and |a(K)(M1)=0.22                                      
 147PM  G 492.2     1      8.0 7E1                      0.00427                  
 147PM2 G EKC=0.004 2$DCO=1.8 2                                                  
 147PMS G  KC=0.00366 6$LC=0.000481 7$MC=0.0001020 15                            
@@ -8479,8 +8475,8 @@
 147PM  G 246.8     2      2.4 4M1                      0.1252                   
 147PM2 G EKC=0.16 6$DCO=1.6 2                                                   
 147PMS G  KC=0.1065 15$LC=0.01470 21$MC=0.00313 5                               
-147PM CG M$EKC overlaps M1 when compared to theoretical                         
-147PM2CG |a(K)(E2)=0.077 and |a(K)(M1)=0.107                                    
+147PM cG M$|a(K)exp overlaps M1 when compared to theoretical                    
+147PM2cG |a(K)(E2)=0.077 and |a(K)(M1)=0.107                                    
 147PM  G 333.8     2      2.0 4E1                      0.01080                  
 147PM2 G EKC=0.007 4$DCO=1.8 4                                                  
 147PMS G  KC=0.00924 13$LC=0.001236 18$MC=0.000262 4                            
@@ -10550,7 +10546,7 @@
 147SM2cL 0.8148 {I7} measured by atomic beam magnetic resonance - thermal       
 147SM2cL beam (1966Wo05, as quoted by 2014StZZ)                                 
 147SM cL MOME2$measured by muonic x-ray hyperfine structure (1981Ba28);         
-147SM2cL other: -0.261 7 measured by atomic beam magnetic resonance - thermal   
+147SM2cL other: -0.261 {I7} measured by atomic beam magnetic resonance - thermal
 147SM2cL beam (re-evaluated data) (1992Le09, 2014StZZ)                          
 147SM4 L           %A=100                                                       
 147SM cL J$J=7/2 from 1952Bo21 by paramagnetic resonance measurements,          
@@ -10613,7 +10609,7 @@
 147SMF G FLAG=FH                                                                
 147SM cG MR$from {+147}Eu |e (1989Ad10). Others (same dataset): 0.00 {I4} from  
 147SM2cG A{-2}=+0.056 {I9} (1970Va38) (601|g)(197|g)(|q), -0.08 {I6} from       
-147SM3cG A{-2}=+0.075 11 (1970Be67), -0.03 {I9} from A{-2}=+0.064 {I19}         
+147SM3cG A{-2}=+0.075 {I11} (1970Be67), -0.03 {I9} from A{-2}=+0.064 {I19}      
 147SMxcG (1966Go26)                                                             
 147SMB G BM1W=0.029 +8-5 $BE2W<0.0095                                           
 147SMS G  KC=0.01156 17$LC=0.001563 22$MC=0.000334 5                            
@@ -12724,13 +12720,13 @@
 147EUxcL coming exclusively from {+139}La({+13}C,5n|g))                         
 147EU cL J(I)$Deduced in ({+139}La({+13}C,5n|g)) 1997Zh15 based on measured     
 147EUxcL mult's                                                                 
-147EU CL SEQ(a)$Member of CONF=|ph{-11/2}|nf{-7/2}{+2}                          
-147EU CL SEQ(b)$Member of CONF=|ph{-11/2}|nf{-7/2}h{-11/2}                      
+147EU cL SEQ(a)$Member of configuration=|ph{-11/2}|nf{-7/2}{+2}                 
+147EU cL SEQ(b)$Member of configuration=|ph{-11/2}|nf{-7/2}h{-11/2}             
 147EU CL BAND(c)$Member of CONF=|ph{-11/2}|nf{-7/2}{+2} coupled to 3- octupole  
 147EU2cL state                                                                  
 147EU CL BAND(e)$Member of CONF=|ph{-11/2}{+2}g{-7/2}{+-1}|nf{-7/2}h{-11/2}.    
 147EU CL BAND(f)$Member of CONF=|ph{-11/2}{+2}g{-7/2}{+-1}|nh{-11/2}i{-13/2}.   
-147EU CL E(g)$Member of 7-quasiparticle structure: |p{+2}|p{+-3}|n{+2}.         
+147EU cL E(g)$Member of 7-quasiparticle structure: |p{+2}|p{+-3}|n{+2}.         
 147EU2cL Among these 6963 and 7420 are assigned |ph{-11/2}{+2}g{-7/2}{+-1}      
 147EU3cL j{-2+}{+-2}|nf{-7/2}h{-11/2}; and 8512, 8612, 8727 and 8776 levels are 
 147EU4cL are assigned |ph{-11/2}{+2}g{-7/2}{+-1}j{-2+}{+-2}|nh{-11/2}i{-13/2}   
@@ -14956,13 +14952,13 @@
 147EU2cL calculations and structure arguments. All |p's are considered          
 147EU2cL tentative by evaluator, except when noted                              
 147EU cL J(A)$From 2001Po18 who cite 1992De38 (same as currently adopted)       
-147EU CL SEQ(a)$Member of CONF=|ph{-11/2}|nf{-7/2}{+2}                          
-147EU CL SEQ(b)$Member of CONF=|ph{-11/2}|nf{-7/2}h{-11/2}                      
+147EU cL SEQ(a)$Member of configuration=|ph{-11/2}|nf{-7/2}{+2}                 
+147EU cL SEQ(b)$Member of configuration=|ph{-11/2}|nf{-7/2}h{-11/2}             
 147EU CL BAND(c)$Member of CONF=|ph{-11/2}|nf{-7/2}{+2} coupled to 3- octupole  
 147EU2cL state                                                                  
 147EU CL BAND(e)$Member of CONF=|ph{-11/2}{+2}g{-7/2}{+-1}|nf{-7/2}h{-11/2}.    
 147EU CL BAND(f)$Member of CONF=|ph{-11/2}{+2}g{-7/2}{+-1}|nh{-11/2}i{-13/2}.   
-147EU CL E(g)$Member of 7-quasiparticle structure: |p{+2}|p{+-3}|n{+2}.         
+147EU cL E(g)$Member of 7-quasiparticle structure: |p{+2}|p{+-3}|n{+2}.         
 147EU2cL Among these 6963 and 7420 are assigned |ph{-11/2}{+2}g{-7/2}{+-1}      
 147EU3cL j{-2+}{+-2}|nf{-7/2}h{-11/2}; and 8512, 8612, 8727 and 8776 levels are 
 147EU4cL are assigned |ph{-11/2}{+2}g{-7/2}{+-1}j{-2+}{+-2}|nh{-11/2}i{-13/2}   
@@ -16047,7 +16043,7 @@
 147GD cL J         from M1+E2 |g to g.s.; |e (log| {Ift}=4.3) from 11/2- state  
 147GDxcL in {+147}Tb.                                                           
 147GD  G 1397.0    1 100      8M1                      0.00213                  
-147GD3 G EKC=0.0016 2                                                           
+147GD cG $|a(K)exp=0.0016 {I2}                                                  
 147GDS G  KC=0.001774 25$LC=0.000238 4$MC=5.13E-5 8                             
 147GDS G  NC=1.182E-5 17$OC=1.84E-6 3$PC=1.275E-7 18$IPC=4.77E-5 7              
 147GDB G BM1W=0.023 +24-9                                                       
@@ -16081,7 +16077,7 @@
 147GD3 L FLAG=X                                                                 
 147GD cL J         E1 |g to 7/2-, |g(|q) and excit in {+147}Sm({+3}He,3n|g).    
 147GD  G 1628.3    4 100       E1                      7.81E-4                  
-147GD3 G EKC=0.00054 15                                                         
+147GD cG $|a(K)exp=0.00054 {I15}                                                
 147GDB G BE1W=0.00013 +11-5                                                     
 147GDS G  KC=0.000414 6$LC=5.31E-5 8$MC=1.138E-5 16                             
 147GDS G  NC=2.61E-6 4$OC=4.07E-7 6$PC=2.79E-8 4$IPC=0.000300 5                 
@@ -16090,7 +16086,7 @@
 147GD cL J         E1 |g to 7/2-, |g(|q) and excitation function in             
 147GD2cL {+147}Sm({+3}He,3n|g).                                                 
 147GD  G 1643.0    3 100     10E1                      7.85E-4                  
-147GD3 G EKC=0.0004 1                                                           
+147GD cG $|a(K)exp=0.0004 {I1}                                                  
 147GDS G  KC=0.000407 6$LC=5.23E-5 8$MC=1.120E-5 16                             
 147GDS G  NC=2.57E-6 4$OC=4.00E-7 6$PC=2.75E-8 4$IPC=0.000311 5                 
 147GD  L 1699.53    43/2+                                                   X   
@@ -16110,7 +16106,7 @@
 147GD cL J         M1 |g to 13/2+, 15/2 excluded by excitation function         
 147GDxcL ({+147}Sm({+3}He,3n|g), 1982Pi07).                                     
 147GD  G 704.5     2 100      9M1                      0.01071                  
-147GD3 G EKC=0.0084 10                                                          
+147GD cG $|a(K)exp=0.0084 {I10}                                                 
 147GDS G  KC=0.00912 13$LC=0.001251 18$MC=0.000270 4                            
 147GDS G  NC=6.23E-5 9$OC=9.70E-6 14$PC=6.63E-7 10                              
 147GD cG M         from |a(K)exp in ({+3}He,3n|g).                              
@@ -16133,7 +16129,7 @@
 147GD2cL {+147}Tb. Conversion data allow both E2 and M1+E2, so that 11/2 could  
 147GD3cL be assigned, but |g(|q)({+147}Sm({+3}He,3n|g), 1983Ko42) confirms 9/2. 
 147GD  G 1797.1    4 100     11M1+E2                   0.0012317                
-147GD3 G EKC=0.00086 20                                                         
+147GD cG $|a(K)exp=0.00086 {I20}                                                
 147GDS G  KC=0.00087 13$LC=0.000116 17$MC=2.5E-5 4                              
 147GDS G  NC=5.8E-6 9$OC=9.0E-7 13$PC=6.1E-8 10$IPC=0.000207 15                 
 147GD  L 1847.12    4 1/2-                                                      
@@ -16193,7 +16189,7 @@
 147GD  G   609.6     100     10                                             P   
 147GD3 G FL=1775.7                                                              
 147GD  G 1388.8      59      7 E1                      7.56E-4                  
-147GD3 G EKC=0.0007 2                                                           
+147GD cG $|a(K)exp=0.0007 {I2}                                                  
 147GDS G  KC=0.000541 8$LC=6.98E-5 10$MC=1.496E-5 21                            
 147GDS G  NC=3.44E-6 5$OC=5.34E-7 8$PC=3.65E-8 6$IPC=0.0001264 18               
 147GD  L 2438.03    5 (3/2,5/2)-                                                
@@ -16208,7 +16204,7 @@
 147GD cL J         from E1 |g to 13/2+, |g(|q) ({+147}Sm({+3}He,3n|g), 1983Ko42)
 147GD2cL compatible with 15/2 to 13/2 transition.                               
 147GD  G 1441.8    2 100     10E1                      7.53E-4                  
-147GD3 G EKC=0.0005 2                                                           
+147GD cG $|a(K)exp=0.0005 {I2}                                                  
 147GDS G  KC=0.000507 8$LC=6.54E-5 10$MC=1.401E-5 20                            
 147GDS G  NC=3.22E-6 5$OC=5.00E-7 7$PC=3.42E-8 5$IPC=0.0001629 23               
 147GD  L 2488.19   13      17/2+                                                
@@ -16236,7 +16232,7 @@
 147GDS G  KC=0.390 6$LC=0.0603 9$MC=0.01308 19                                  
 147GDS G  NC=0.00295 5$OC=0.000428 7$PC=2.12E-5 3                               
 147GD  G 1575.1    1 100     3 E3                      0.00217                  
-147GD3 G EKC=0.0018 4                                                           
+147GD cG $|a(K)exp=0.0018 {I4}                                                  
 147GDB G BE3W=53 +15-10                                                         
 147GDS G  KC=0.00179 3$LC=0.000263 4$MC=5.74E-5 8                               
 147GDS G  NC=1.319E-5 19$OC=2.03E-6 3$PC=1.286E-7 18$IPC=4.55E-5 7              
@@ -16279,7 +16275,7 @@
 147GDS G  NC=0.000317 5$OC=4.75E-5 7$PC=2.75E-6 4                               
 147GD cG M$D from |g(|q) in IT decay (516 ns) (1982Br13)                        
 147GD  G 272.3     1 100      4E2                      0.0815                   
-147GD3 G EKC=0.074 15                                                           
+147GD cG $|a(K)exp=0.074 {I15}                                                  
 147GDB G BE2W=1.42 10                                                           
 147GDS G  KC=0.0612 9$LC=0.01575 23$MC=0.00358 5                                
 147GDS G  NC=0.000809 12$OC=0.0001140 16$PC=3.76E-6 6                           
@@ -16288,7 +16284,7 @@
 147GD cL J         from M1 |g to 17/2+; excitation function excludes 15/2 and   
 147GD2cL makes 19/2 more likely than 17/2 ({+147}Sm({+3}He,3n|g), 1983Ko42).    
 147GD  G 275.6     1 100     11M1                      0.1199                   
-147GD3 G EKC=0.12 4                                                             
+147GD cG $|a(K)exp=0.12 {I4}                                                    
 147GDS G  KC=0.1016 15$LC=0.01438 21$MC=0.00312 5                               
 147GDS G  NC=0.000718 10$OC=0.0001115 16$PC=7.51E-6 11                          
 147GD cG M         from |a(K)exp in ({+3}He,3n|g)                               
@@ -16669,12 +16665,12 @@
 147GD cL J$from M1+E2 |g to 27/2-                                               
 147GD  G 380.7     2  3.0    5                                                  
 147GD  G 444.0     1 60      2 (M1+E2)                 0.0267 76                
-147GD3 G EKC=0.017 7                                                            
+147GD cG $|a(K)exp=0.017 {I7}                                                   
 147GDS G  KC=0.0223 69$LC=0.0035 6$MC=0.00077 12                                
 147GDS G  NC=0.00018 3$OC=2.7E-5 5$PC=1.58E-6 56                                
 147GD  G 759.1     2  5.7    5                                                  
 147GD  G 868.9     1 100     3 M1+E2                   0.0051 14                
-147GD3 G EKC=0.0048 9                                                           
+147GD cG $|a(K)exp=0.0048 {I9}                                                  
 147GDS G  KC=0.0043 12$LC=0.00061 14$MC=0.00013 3                               
 147GDS G  NC=3.0E-5 7$OC=4.7E-6 12$PC=3.06E-7 91                                
 147GD  L 4533.59   16 29/2-                                                 A   
@@ -16692,7 +16688,7 @@
 147GD  G 406.5     1  2.45   25                                                 
 147GD  G 611.2     1  7.5    3                                                  
 147GD  G 1036.1    1  100    3 E1                      1.06E-3                  
-147GD3 G EKC=0.0007 3                                                           
+147GD cG $|a(K)exp=0.0007 {I3}                                                  
 147GDS G  KC=0.000912 13$LC=0.0001189 17$MC=2.55E-5 4                           
 147GDS G  NC=5.86E-6 9$OC=9.08E-7 13$PC=6.13E-8 9                               
 147GD cG M         1982Br13 assigned M1 on basis of a large negative            
@@ -16713,8 +16709,8 @@
 147GDX L XREF=FH                                                                
 147GD cL J         from M1 |g to 29/2+.                                         
 147GD  G 330.8     1 100.0   3 M1                      0.0738                   
-147GD3 G EKC=0.079 17                                                           
-147GD2 G ECC=0.07 2                                                             
+147GD cG $|a(K)exp=0.079 {I17}                                                  
+147GD cG $|a(exp)=0.07 {I2}                                                     
 147GDS G  KC=0.0625 9$LC=0.00880 13$MC=0.00191 3                                
 147GDS G  NC=0.000439 7$OC=6.83E-5 10$PC=4.61E-6 7                              
 147GD  G 415.2     1  3.71   25                                                 
@@ -16726,7 +16722,7 @@
 147GD  G 742.0     2  6.7    3                                                  
 147GD  G 964.9     2  4.1    7                                                  
 147GD  G 1390.0    1 100     3 E2                      1.46E-3                  
-147GD3 G EKC=0. 0012                                                            
+147GD cG $|a(K)exp=0.0012                                                       
 147GDS G  KC=0.001208 17$LC=0.0001660 24$MC=3.59E-5 5                           
 147GDS G  NC=8.24E-6 12$OC=1.273E-6 18$PC=8.38E-8 12$IPC=4.06E-5 6              
 147GD  L 5029.23   16 33/2+                                                 A   
@@ -16734,7 +16730,7 @@
 147GD cL J$from M1 |g to 31/2+.                                                 
 147GD  G 57.4      3  3.46   23                                                 
 147GD  G 80.4      1  100    11 M1                     3.77                     
-147GD2 G ECC=4.1 5                                                              
+147GD cG $|a(exp)=4.1 {I5}                                                      
 147GDS G  KC=3.18 5$LC=0.461 7$MC=0.1003 15                                     
 147GDS G  NC=0.0231 4$OC=0.00357 6$PC=0.000238 4                                
 147GD  G 185.2     3  14.8   21                                                 
@@ -16751,12 +16747,12 @@
 147GD  G 293.0     3  0.46   14                                                 
 147GD  G 316.0     2  2.2    4                                                  
 147GD  G 421.2     1 7.40    22M1(+E2)                 0.0308 86                
-147GD3 G EKC=0.039 15                                                           
+147GD cG $|a(K)exp=0.039 {I15}                                                  
 147GDS G  KC=0.0256 78$LC=0.0041 6$MC=0.00089 12                                
 147GDS G  NC=0.00020 3$OC=3.1E-5 6$PC=1.81E-6 64                                
 147GD  G 647.2     2  2.8    4                                                  
 147GD  G 814.1     1    36.2 8 M1                      0.00751                  
-147GD3 G EKC=0.0063 12                                                          
+147GD cG $|a(K)exp=0.0063 {I12}                                                 
 147GDS G  KC=0.00640 9$LC=0.000874 13$MC=0.000189 3                             
 147GDS G  NC=4.35E-5 6$OC=6.77E-6 10$PC=4.64E-7 7                               
 147GD  G 927.2     2  3.9    3                                                  
@@ -16764,9 +16760,8 @@
 147GD  G 1195.0    1  5.0    5                                                  
 147GD  G 1258.2    2  3.8    3                                                  
 147GD  G 1683.3    1   100   4 E2                      1.13E-3                  
-147GD3 G EKC=0.0011 4                                                           
+147GD cG $|a(K)exp=0.0011 {I4}                                                  
 147GDS G  KC=0.000842 12$LC=0.0001133 16$MC=2.44E-5 4                           
-147GD3 G EKC=0.0011 4                                                           
 147GDS G  NC=5.61E-6 8$OC=8.70E-7 13$PC=5.84E-8 9$IPC=0.0001439 21              
 147GD  L 5272.38   16(29/2+,31/2)                                               
 147GDX L XREF=H                                                                 
@@ -16777,7 +16772,7 @@
 147GDX L XREF=FH                                                                
 147GD cL J         from M1 |g to 31/2-, E2 |g to 29/2-.                         
 147GD  G 117.2     1   100   4 M1                      1.279                    
-147GD3 G EKC=1.3 5                                                              
+147GD cG $|a(K)exp=1.3 {I5}                                                     
 147GDS G  KC=1.081 16$LC=0.1557 23$MC=0.0338 5                                  
 147GDS G  NC=0.00779 11$OC=0.001208 18$PC=8.06E-5 12                            
 147GD  G 264.0     1  1.29   17                                                 
@@ -16786,11 +16781,11 @@
 147GD  G   433.6   1    4.7  5                                                  
 147GD  G   538.1   2    27                                                      
 147GD  G 848.7     1  24.7   10 E2                     0.00391                  
-147GD3 G EKC LT 0.0038                                                          
+147GD cG $|a(K)exp<0.0038                                                       
 147GDS G  KC=0.00328 5$LC=0.000493 7$MC=0.0001075 15                            
 147GDS G  NC=2.46E-5 4$OC=3.75E-6 6$PC=2.27E-7 4                                
 147GD  G 1152.2    1    55.3 18E2                      0.00206                  
-147GD3 G EKC=0.0016 6                                                           
+147GD cG $|a(K)exp=0.0016 {I6}                                                  
 147GDS G  KC=0.001744 25$LC=0.000246 4$MC=5.33E-5 8                             
 147GDS G  NC=1.224E-5 18$OC=1.88E-6 3$PC=1.209E-7 17$IPC=1.76E-6 3              
 147GD  L 5439.28   17(31/2-)                                                    
@@ -16803,13 +16798,13 @@
 147GDX L XREF=FH                                                                
 147GD cL J$from M1 |g to 33/2- and E2 |g to 31/2-.                              
 147GD  G 200.7     1   100   5 M1                      0.284                    
-147GD3 G EKC=0.22 6                                                             
+147GD cG $|a(K)exp=0.22 {I6}                                                    
 147GDS G  KC=0.240 4$LC=0.0342 5$MC=0.00744 11                                  
 147GDS G  NC=0.001712 24$OC=0.000266 4$PC=1.78E-5 3                             
 147GD  G 317.9     1  2.0    1                                                  
 147GD  G 553.9     1  0.87   6                                                  
 147GD  G 611.4     1  12.0   6 E2                      0.00837                  
-147GD3 G EKC=0.0070 15                                                          
+147GD cG $|a(K)exp=0.0070 {I15}                                                 
 147GDS G  KC=0.00691 10$LC=0.001143 16$MC=0.000252 4                            
 147GDS G  NC=5.75E-5 8$OC=8.61E-6 12$PC=4.70E-7 7                               
 147GD  L 5622.38   17(33/2)                                                     
@@ -16856,7 +16851,7 @@
 147GDX L XREF=FH                                                                
 147GD cL J$from M1 |g to 35/2-.                                                 
 147GD  G 340.1     1   100   7 M1                      0.0686                   
-147GD3 G EKC AP 0.029                                                           
+147GD cG $|a(K)exp |? 0.029                                                     
 147GD2 G ECC=0.07 1                                                             
 147GDS G  KC=0.0581 9$LC=0.00818 12$MC=0.001773 25                              
 147GDS G  NC=0.000408 6$OC=6.34E-5 9$PC=4.28E-6 6                               
@@ -16878,7 +16873,7 @@
 147GD  G 630.7     2  3.2    7                                                  
 147GD  G 983.8     1  91     3                                                  
 147GD  G 1064.3    1  100    4 E2                      0.00242                  
-147GD3 G EKC=0.0017 7                                                           
+147GD cG $|a(K)exp=0.0017 {I7}                                                  
 147GDS G  KC=0.00205 3$LC=0.000293 4$MC=6.35E-5 9                               
 147GDS G  NC=1.457E-5 21$OC=2.24E-6 4$PC=1.417E-7 20                            
 147GD  L 6081.62   17(35/2-)                                                    
@@ -16938,7 +16933,7 @@
 147GD cL J         from M1 |g to 37/2-.                                         
 147GD  G 155.5     3  0.38   13                                                 
 147GD  G 548.2     1   100   4 M1                      0.0200                   
-147GD3 G EKC=0.017 2                                                            
+147GD cG $|a(K)exp=0.017 {I2}                                                   
 147GDS G  KC=0.01703 24$LC=0.00236 4$MC=0.000510 8                              
 147GDS G  NC=0.0001174 17$OC=1.83E-5 3$PC=1.244E-6 18                           
 147GD  G 703.9     1  2.2    4                                                  
@@ -16956,18 +16951,18 @@
 147GDX L XREF=H                                                                 
 147GD cL J$from E1 |g to 37/2-.                                                 
 147GD  G 157.5     1  7.8    4 (M1)                    0.555                    
-147GD2 G ECC=0.6 2                                                              
+147GD cG $|a(exp)=0.6 {I2}                                                      
 147GDS G  KC=0.470 7$LC=0.0674 10$MC=0.01463 21                                 
 147GDS G  NC=0.00337 5$OC=0.000523 8$PC=3.49E-5 5                               
 147GD  G 248.1     2  2.1    4                                                  
 147GD  G 299.1     1  3.6    2                                                  
 147GD  G 440.1     1  1.3    2                                                  
 147GD  G 608.5     1  74     4 E2                      0.00847                  
-147GD3 G EKC=0.007 1                                                            
+147GD cG $|a(K)exp=0.007 {I1}                                                   
 147GDS G  KC=0.00699 10$LC=0.001158 17$MC=0.000255 4                            
 147GDS G  NC=5.82E-5 9$OC=8.72E-6 13$PC=4.76E-7 7                               
 147GD  G 698.3     1  100    4 E1                      0.00230                  
-147GD3 G EKC=0.0015 5                                                           
+147GD cG $|a(K)exp=0.0015 {I5}                                                  
 147GDS G  KC=0.00197 3$LC=0.000261 4$MC=5.61E-5 8                               
 147GDS G  NC=1.286E-5 18$OC=1.98E-6 3$PC=1.310E-7 19                            
 147GD  G 853.9     3  0.53   22                                                 
@@ -17011,7 +17006,7 @@
 147GD cL J$from E1 |g to 37/2-                                                  
 147GD  G 374.8     1  15     3                                                  
 147GD  G 915.5     1  100    3  E1                     1.34E-3                  
-147GD3 G EKC LT 0.001                                                           
+147GD cG $|a(K)exp<0.001                                                        
 147GDS G  KC=0.001150 17$LC=0.0001508 22$MC=3.24E-5 5                           
 147GDS G  NC=7.43E-6 11$OC=1.151E-6 17$PC=7.72E-8 11                            
 147GD  L 6894.83   16(39/2)                                                     
@@ -17029,22 +17024,22 @@
 147GD cL J$from M1 |g to 39/2+                                                  
 147GD  G 12.1         0.024  1                                                 S
 147GD  G 68.0      1  0.08   2 M1                      6.12                     
-147GD2 G ECC=5 2                                                                
+147GD cG $|a(exp)=5 {I2}                                                        
 147GDS G  KC=5.16 8$LC=0.751 11$MC=0.1633 24                                    
 147GDS G  NC=0.0376 6$OC=0.00582 9$PC=0.000387 6                                
 147GD  G 248.4     1  0.50   6                                                  
 147GD  G 285.4     1  11.4   4 M1                      0.1092                   
-147GD3 G EKC=0.075 16                                                           
-147GD2 G ECC=0.10 3                                                             
+147GD cG $|a(K)exp=0.075 {I16}                                                  
+147GD cG $|a(exp)=0.10 {I3}                                                     
 147GDS G  KC=0.0925 13$LC=0.01308 19$MC=0.00284 4                               
 147GDS G  NC=0.000653 10$OC=0.0001015 15$PC=6.84E-6 10                          
 147GD  G 435.3     1  12.6   6 (E1)                    0.00647                  
-147GD3 G EKC=0.009 4                                                            
+147GD cG $|a(K)exp=0.009 {I4}                                                   
 147GDS G  KC=0.00552 8$LC=0.000749 11$MC=0.0001615 23                           
 147GDS G  NC=3.70E-5 6$OC=5.66E-6 8$PC=3.60E-7 5                                
 147GD cG EKC$for 435.3|g+434.5|g                                                
 147GD  G 591.1     1  3.30   13(E2)                    0.00909                  
-147GD3 G EKC=0.002 3                                                            
+147GD cG $|a(K)exp=0.002 {I3}                                                   
 147GDS G  KC=0.00749 11$LC=0.001255 18$MC=0.000277 4                            
 147GDS G  NC=6.32E-5 9$OC=9.44E-6 14$PC=5.09E-7 8                               
 147GD  L 6936.96   16(39/2+)                                                    
@@ -17067,7 +17062,7 @@
 147GD  G 140.6     1  1.2    2                                                  
 147GD  G 196.6     1  3.5    2                                                  
 147GD  G 414.0     1  100    4 M1+E2                   0.0322 89                
-147GD3 G EKC=0.033 7                                                            
+147GD cG $|a(K)exp=0.033 {I7}                                                   
 147GDS G  KC=0.0267 82$LC=0.0043 6$MC=0.00094 12                                
 147GDS G  NC=0.00021 3$OC=3.2E-5 6$PC=1.89E-6 67                                
 147GD  G 571.5     1  7.3    7                                                  
@@ -17118,7 +17113,7 @@
 147GD  G 177.0     3    2.0  6                                                  
 147GD  G 354.0     1    7.9   6                                                 
 147GD  G 482.6     1  10.0   2 M1+E2                   0.0215 62                
-147GD3 G EKC=0.017                                                              
+147GD cG $|a(K)exp=0.017                                                        
 147GDS G  KC=0.0180 56$LC=0.0028 5$MC=0.00061 11                                
 147GDS G  NC=0.000139 25$OC=2.1E-5 5$PC=1.28E-6 45                              
 147GD  G 768.3     3  0.09   3                                                  
@@ -17261,35 +17256,35 @@
 147GDS G  LC=2.05 3$MC=0.445 7                                                  
 147GDS G  NC=0.1023 15$OC=0.01584 23$PC=0.001051 15                             
 147GD  G 72.7      1  21     5 M1                      5.05                     
-147GD2 G ECC=6 2                                                                
+147GD cG $|a(exp)=6 {I2}                                                        
 147GDS G  KC=4.26 7$LC=0.618 9$MC=0.1344 20                                     
 147GDS G  NC=0.0309 5$OC=0.00479 7$PC=0.000318 5                                
 147GD  G 73.7      1  2.7    9 M1                      4.85                     
-147GD2 G ECC=5 3                                                                
+147GD cG $|a(exp)=5 {I3}                                                        
 147GDS G  KC=4.09 6$LC=0.594 9$MC=0.1291 19                                     
 147GDS G  NC=0.0297 5$OC=0.00460 7$PC=0.000306 5                                
 147GD  G 105.5     3  0.6    3 (M1)                    1.73   3                 
-147GD2 G ECC=2.9 14                                                             
+147GD cG $|a(exp)=2.9 {I14}                                                     
 147GDS G  KC=1.458 24$LC=0.210 4$MC=0.0457 8                                    
 147GDS G  NC=0.01053 17$OC=0.00163 3$PC=0.0001088 18                            
 147GD  G 155.5     1  2.2    5 M1                      0.576                    
-147GD2 G ECC=0.9 3                                                              
+147GD cG $|a(exp)=0.9 {I3}                                                      
 147GDS G  KC=0.487 7$LC=0.0698 10$MC=0.01517 22                                 
 147GDS G  NC=0.00349 5$OC=0.000542 8$PC=3.62E-5 6                               
 147GD  G 168.2     3  0.59   15M1                      0.462                    
-147GD2 G ECC=0.6 3                                                              
+147GD cG $|a(exp)=0.6 {I3}                                                      
 147GDS G  KC=0.391 6$LC=0.0560 9$MC=0.01217 18                                  
 147GDS G  NC=0.00280 5$OC=0.000435 7$PC=2.91E-5 5                               
 147GD  G 204.4     1 13.4    13(M1)                    0.270                    
-147GD2 G ECC=0.22 6                                                             
+147GD cG $|a(exp)=0.22 {I6}                                                     
 147GDS G  KC=0.228 4$LC=0.0326 5$MC=0.00707 10                                  
 147GDS G  NC=0.001627 23$OC=0.000253 4$PC=1.694E-5 24                           
 147GD  G 207.7     1  12.2   9 M1                      0.258                    
-147GD2 G ECC=0.38 15                                                            
+147GD cG $|a(exp)=0.38 {I15}                                                    
 147GDS G  KC=0.218 3$LC=0.0312 5$MC=0.00676 10                                  
 147GDS G  NC=0.001557 22$OC=0.000242 4$PC=1.621E-5 23                           
 147GD  G 228.1     1  10.8   9 M1                      0.200                    
-147GD2 G ECC=0.25 7                                                             
+147GD cG $|a(exp)=0.25 {I7}                                                     
 147GDS G  KC=0.1692 24$LC=0.0241 4$MC=0.00522 8                                 
 147GDS G  NC=0.001203 17$OC=0.000187 3$PC=1.254E-5 18                           
 147GD  G 278.0     1  2.5    13                                                 
@@ -17300,16 +17295,16 @@
 147GD  G 747.2     1  25.5   9                                                  
 147GD  G 749.7     5  1.0    3                                                  
 147GD  G 838.7     1  71.3   21 E1                     1.59E-3                  
-147GD3 G EKC LT 0.002                                                           
+147GD cG $|a(K)exp<0.002                                                        
 147GDS G  KC=0.001362 19$LC=0.000179 3$MC=3.85E-5 6                             
 147GDS G  NC=8.84E-6 13$OC=1.367E-6 20$PC=9.12E-8 13                            
 147GD  G 855.8     2  2.9    5                                                  
 147GD  G 937.2     1  59     3  E1                     1.28E-3                  
-147GD3 G EKC LT 0.0012                                                          
+147GD cG $|a(K)exp<0.0012                                                       
 147GDS G  KC=0.001100 16$LC=0.0001441 21$MC=3.09E-5 5                           
 147GDS G  NC=7.10E-6 10$OC=1.100E-6 16$PC=7.39E-8 11                            
 147GD  G 967.1     1  38.9   25 E1                     1.21E-3                  
-147GD3 G EKC LT 0.0018                                                          
+147GD cG $|a(K)exp<0.0018                                                       
 147GDS G  KC=0.001037 15$LC=0.0001356 19$MC=2.91E-5 4                           
 147GDS G  NC=6.68E-6 10$OC=1.035E-6 15$PC=6.96E-8 10                            
 147GD  G 979.2     1  29.0   19                                                 
@@ -17345,7 +17340,7 @@
 147GD  G 837.0     4  0.7    3                                                  
 147GD  G 928.6     1  26     2                                                  
 147GD  G 1057.1    1  100    3  E1                     1.02E-3                  
-147GD3 G EKC=0.0008 9                                                           
+147GD cG $|a(K)exp=0.0008 {I9}                                                  
 147GDS G  KC=0.000879 13$LC=0.0001145 16$MC=2.46E-5 4                           
 147GDS G  NC=5.64E-6 8$OC=8.75E-7 13$PC=5.91E-8 9                               
 147GD  L 7994.43   16 43/2-                                                 A   
@@ -17355,7 +17350,7 @@
 147GD  G 77.2      3  0.18   5                                                 S
 147GD  G 90.8      1  0.40   9                                                  
 147GD  G 120.2     1  100    8  M1                     1.191                    
-147GD2 G ECC=1.05 18                                                            
+147GD cG $|a(exp)=1.05 {I18}                                                    
 147GDS G  KC=1.006 15$LC=0.1449 21$MC=0.0315 5                                  
 147GDS G  NC=0.00725 11$OC=0.001124 16$PC=7.50E-5 11                            
 147GD  G 168.6     1  12     5                                                  
@@ -17368,13 +17363,13 @@
 147GD  G 463.3     1  7.1    4                                                  
 147GD  G 598.2     1  8.6    5                                                  
 147GD  G 605.0     1  12.9   7                                                  
-147GDB G EKC=0.006 2                                                            
+147GD cG $|a(K)exp=0.006 {I2}                                                   
 147GD  G 641.8     1  1.17   18                                                 
 147GD  G 686.7     1  2.47   18                                                 
 147GD  G 781.7     1  7.1    4                                                  
 147GD  G 867.4     3  7.1    4                                                  
 147GD  G 958.9     1  17.9   9  E1                     1.23E-3                  
-147GD3 G EKC LT 0.0019                                                          
+147GD cG $|a(K)exp<0.0019                                                       
 147GDS G  KC=0.001054 15$LC=0.0001378 20$MC=2.96E-5 5                           
 147GDS G  NC=6.79E-6 10$OC=1.052E-6 15$PC=7.08E-8 10                            
 147GD  G 1087.4    1  16.2   5  E1                     9.73E-4                  
@@ -17400,7 +17395,7 @@
 147GD cL J$from M1 |g to 43/2+                                                  
 147GD  G 381.5     1  9.8    11                                                 
 147GD  G 764.1     1  100    3  M1                     0.00877                  
-147GD3 G EKC=0.0067 16                                                          
+147GD cG $|a(K)exp=0.0067 {I16}                                                 
 147GDS G  KC=0.00747 11$LC=0.001022 15$MC=0.000221 3                            
 147GDS G  NC=5.09E-5 8$OC=7.92E-6 11$PC=5.42E-7 8                               
 147GD  G 1118.1    1  8.4    7                                                  
@@ -17409,16 +17404,16 @@
 147GD cL J$from E1 |g to 43/2-.                                                 
 147GD  G 179.8     1  0.18   4                                                  
 147GD  G 207.4     1  3.81   14 M1                     0.259                    
-147GD2 G ECC=0.27 6  (2020Br06)                                                 
+147GD cG $|a(exp)=0.27 {I6} (2020Br06)                                          
 147GDS G  KC=0.219 3$LC=0.0313 5$MC=0.00679 10                                  
 147GDS G  NC=0.001563 22$OC=0.000243 4$PC=1.628E-5 23                           
 147GD  G 236.2     1  1.0    3                                                  
 147GD  G 339.2     1  100    3  E1                     0.01174                  
-147GD2 G ECC LT 0.03 (2020Br06)                                                 
+147GD cG $|a(exp)<0.03 (2020Br06)                                               
 147GDS G  KC=0.00999 14$LC=0.001375 20$MC=0.000297 5                            
 147GDS G  NC=6.78E-5 10$OC=1.033E-5 15$PC=6.42E-7 9                             
 147GD  G 369.4     1  7.6    3  E1                     0.00954                  
-147GD3 G EKC LT 0.009                                                           
+147GD cG $|a(K)exp<0.009                                                        
 147GDS G  KC=0.00813 12$LC=0.001113 16$MC=0.000240 4                            
 147GDS G  NC=5.49E-5 8$OC=8.38E-6 12$PC=5.25E-7 8                               
 147GD  G 561.6     1  0.31   4                                                  
@@ -17441,15 +17436,13 @@
 147GD2cL 1985Da20                                                               
 147GD cL J$from stretched E2 |g to 45/2+                                        
 147GD  G 254.4     1  100    3  E2                     0.1011                   
-147GD3 G EKC=0.075 14                                                           
-147GD2 G ECC=0.12 3                                                             
-147GDB G BE2W=0.0185 7                                                          
+147GD cG $|a(K)exp=0.075 {I14}                                                  
+147GD cG $|a(exp)=0.12 {I3}                                                     
+147GDB G BE2W=0.0197 8                                                          
 147GDS G  KC=0.0749 11$LC=0.0203 3$MC=0.00464 7                                 
 147GDS G  NC=0.001047 15$OC=0.0001467 21$PC=4.54E-6 7                           
-147GD2 G ECC LT 0.03 (2020Br06)                                                 
-147GDB G BE2W=8.9E-5 +8-7                                                       
 147GD  G 593.7     1  3.31   13 E3                     0.0237                   
-147GDB G EKC=0.0016 3                                                           
+147GD cG $|a(K)exp=0.0016 {I3}                                                  
 147GDB G BE3W=1.93 12                                                           
 147GDS G  KC=0.0180 3$LC=0.00436 7$MC=0.000993 14                               
 147GDS G  NC=0.000226 4$OC=3.27E-5 5$PC=1.317E-6 19                             
@@ -17969,22 +17962,22 @@
 147TB  P 0.0         (1/2+)            1.64 H    3              4614      8     
 147TB cP QP$From 2021Wa16                                                       
 147GD  N  0.913    21          1.0       1.0                                    
-147GD CN NR$calculated from |g feeding to g.s. (1997Wa04) based on the          
-147GD2CN assumptions that there is no (|e+|b{++}) feeding to g.s., and that the 
-147GD2CN |g decay to g.s. was measured completely (detection threshold is 0.06% 
-147GD2CN of most intense 1153|g); the total |g intensity to g.s. (relative to   
-147GD2CN 1153|g) quoted by 1997Wa04 is 111% {I3} (109.7% {I27} from placed      
-147GD2CN |g's, plus less than half of the unplaced |g intensity, or <1.7%       
-147GD2CN (evaluator)), whence the I|g normalization adopted here                
+147GD cN NR$calculated from |g feeding to g.s. (1997Wa04) based on the          
+147GD2cN assumptions that there is no (|e+|b{++}) feeding to g.s., and that the 
+147GD2cN |g decay to g.s. was measured completely (detection threshold is 0.06% 
+147GD2cN of most intense 1153|g); the total |g intensity to g.s. (relative to   
+147GD2cN 1153|g) quoted by 1997Wa04 is 111% {i3} (109.7% {i27} from placed      
+147GD2cN |g's, plus less than half of the unplaced |g intensity, or <1.7%       
+147GD2cN (evaluator)), whence the I|g normalization adopted here                
 147GD PN                                                                     3  
-147GD CL E$No uncertainties are available for the E{-|g} input. The E(level)    
-147GD2CL values are from a least-squares fit to the E{-|g} data with the        
-147GD2CL assumption that the uncertainties are the same for all the E{-|g}'s    
-147GD CL J$From 1997Wa04 (see Adopted Levels dataset for adopted J|p values)    
-147GD CL T(D)$From ce|g(t) (1974Bu24)                                           
-147GD CG $Unplaced |g's from 1997Wa04                                           
-147GD CG E$From 1997Wa04                                                        
-147GD CG RI$Relative to 1153|g                                                  
+147GD cL E$No uncertainties are available for the E{-|g} input. The E(level)    
+147GD2cL values are from a least-squares fit to the E{-|g} data with the        
+147GD2cL assumption that the uncertainties are the same for all the E{-|g}'s    
+147GD cL J$From 1997Wa04 (see Adopted Levels dataset for adopted J|p values)    
+147GD cL T(D)$From ce|g(t) (1974Bu24)                                           
+147GD cG $Unplaced |g's from 1997Wa04                                           
+147GD cG E$From 1997Wa04                                                        
+147GD cG RI$Relative to 1153|g                                                  
 147GD  G 1262.8    2 0.17    3                                                  
 147GD2 G %IG=0.155 28$                                                          
 147GD  G 1368.7    2 0.14    2                                               C  
@@ -18035,7 +18028,7 @@
 147GD2 G %IG=0.082 9$                                                           
 147GD  L 0.0         7/2-              38.06 H   12                             
 147GD2 L %EC+%B+=100                                                            
-147GD CL T,%EC+%B+$adopted values                                               
+147GD cL T,%EC+%B+$adopted values                                               
 147GD  L 1152.6       3/2-             0.2 NS    LE                         D   
 147GD  E                 3   1     4   2   7.18  19             7         3     
 147GDS E EAV=1101.7 37$CK=0.4945 21$CL=0.0730 3$CM+=0.02111 9                   
@@ -18043,7 +18036,7 @@
 147GD2 G %IG=91.30 24$                                                          
 147GDS G  KC=0.001743 25$LC=0.000246 4$MC=5.33E-5 8                             
 147GDS G  NC=1.223E-5 18$OC=1.88E-6 3$PC=1.208E-7 17$IPC=1.781E-6 25            
-147GD CG M$from |a(L)exp=0.00024 {I5} (1997Wa04)                                
+147GD cG M$from |a(L)exp=0.00024 {i5} (1997Wa04)                                
 147GD  L 1292.5       1/2+             0.2 NS    LE                         D   
 147GD  E                3.1  4    5.3  8   7.03   7             8.4       12    
 147GDS E EAV=1038.1 37$CK=0.5305 21$CL=0.0784 4$CM+=0.02268 9                   
@@ -18051,13 +18044,13 @@
 147GD2 G %IG=31.1 11$                                                           
 147GDS G  KC=0.0996 14$LC=0.01450 21$MC=0.00314 5                               
 147GDS G  NC=0.000712 10$OC=0.0001058 15$PC=5.83E-6 9                           
-147GD CG M$from |a(K)exp=0.099 {I4} and |a(L)exp=0.015 {I1} (1997Wa04)          
+147GD cG M$from |a(K)exp=0.099 {i4} and |a(L)exp=0.015 {i1} (1997Wa04)          
 147GD DG MR$0.000(+18) or 0.0(11) (BrIccMixing)                                 
 147GD  G 1292.51   7 1.25    5 E3                      0.00327               C  
 147GD2 G %IG=1.14 5$                                                            
 147GDS G  KC=0.00272 4$LC=0.000424 6$MC=9.28E-5 13                              
 147GDS G  NC=2.13E-5 3$OC=3.25E-6 5$PC=1.97E-7 3$IPC=5.92E-6 9                  
-147GD CG M$from |a(K)exp=0.0028 {I3} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0028 {i3} (1997Wa04)                                 
 147GD  L 1412.2       3/2+             0.35 NS   LE                         D   
 147GD  E                2.4  2    5.0  5   7.03   5             7.4       7     
 147GDS E EAV=983.8 37$CK=0.5618 21$CL=0.0831 4$CM+=0.02404 10                   
@@ -18065,8 +18058,8 @@
 147GD2 G %IG=6.85 24$                                                           
 147GDS G  KC=0.86 16$LC=0.31 16$MC=0.070 39                                     
 147GDS G  NC=0.0158 85$OC=0.0022 11$PC=5.6E-5 20                                
-147GD CG M$from |a(K)exp=1.01 {I6} and |a(L)exp=0.18 {I1} (1997Wa04); also K/L  
-147GD2CG ratio 3.0 {I11} (1971Af03)                                             
+147GD cG M$from |a(K)exp=1.01 {i6} and |a(L)exp=0.18 {i1} (1997Wa04); also K/L  
+147GD2cG ratio 3.0 {i11} (1971Af03)                                             
 147GD  G 259.6     1 0.4     LT                                              C  
 147GD2 G %IG<0.365$                                                             
 147GD  L 1627.9      5/2+                                                       
@@ -18076,7 +18069,7 @@
 147GD2 G %IG=2.87 13$                                                           
 147GDS G  KC=0.000414 6$LC=5.31E-5 8$MC=1.138E-5 16                             
 147GDS G  NC=2.61E-6 4$OC=4.07E-7 6$PC=2.80E-8 4$IPC=0.000300 5                 
-147GD CG M$from |a(K)exp=0.00037 {I4} (1997Wa04)                                
+147GD cG M$from |a(K)exp=0.00037 {i4} (1997Wa04)                                
 147GD  L 1699.5      3/2+                                                       
 147GD  E               0.75  4   2.37  11  7.265 23             3.12      15    
 147GDS E EAV=854.2 36$CK=0.6367 21$CL=0.0944 3$CM+=0.02733 9                    
@@ -18086,12 +18079,12 @@
 147GD2 G %IG=1.78 8$                                                            
 147GDS G  KC=0.0364 5$LC=0.00509 8$MC=0.001102 16                               
 147GDS G  NC=0.000254 4$OC=3.95E-5 6$PC=2.67E-6 4                               
-147GD CG M$from |a(K)exp=0.035 {I4} (1997Wa04)                                  
+147GD cG M$from |a(K)exp=0.035 {i4} (1997Wa04)                                  
 147GD  G 546.96    3 2.19    6 E1                      0.00386               C  
 147GD2 G %IG=2.00 7$                                                            
 147GDS G  KC=0.00330 5$LC=0.000443 7$MC=9.53E-5 14                              
 147GDS G  NC=2.18E-5 3$OC=3.36E-6 5$PC=2.18E-7 3                                
-147GD CG M$from |a(K)exp=0.0026 {I13} (1997Wa04)                                
+147GD cG M$from |a(K)exp=0.0026 {i13} (1997Wa04)                                
 147GD  L 1759.9        1/2+                                                     
 147GD  E               0.39  3   1.34  9   7.49   4             1.73      12    
 147GDS E EAV=827.1 36$CK=0.6519 20$CL=0.0967 3$CM+=0.02800 9                    
@@ -18099,7 +18092,7 @@
 147GD2 G %IG=2.40 8$                                                            
 147GDS G  KC=0.0549 8$LC=0.00771 11$MC=0.001672 24                              
 147GDS G  NC=0.000385 6$OC=5.98E-5 9$PC=4.04E-6 6                               
-147GD CG M$from |a(K)exp=0.053 {I4} (1997Wa04)                                  
+147GD cG M$from |a(K)exp=0.053 {i4} (1997Wa04)                                  
 147GD  G 467.4     1 0.14    7                                               C  
 147GD2 G %IG=0.13 6$                                                            
 147GD  L 1847.1       1/2-                                                      
@@ -18111,12 +18104,12 @@
 147GD2 G %IG=5.25 17$                                                           
 147GDS G  KC=0.00320 5$LC=0.000429 6$MC=9.24E-5 13                              
 147GDS G  NC=2.12E-5 3$OC=3.26E-6 5$PC=2.11E-7 3                                
-147GD CG M$from |a(K)exp=0.0024 {I9} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0024 {i9} (1997Wa04)                                 
 147GD  G 694.54    3 41.4    9 M1                      0.01110               C  
 147GD2 G %IG=37.8 12$                                                           
 147GDS G  KC=0.00944 14$LC=0.001296 19$MC=0.000280 4                            
 147GDS G  NC=6.45E-5 9$OC=1.005E-5 14$PC=6.87E-7 10                             
-147GD CG M$from |a(K)exp=0.0102 {I5} and |a(L)exp=0.0014 {I2} (1997Wa04)        
+147GD cG M$from |a(K)exp=0.0102 {i5} and |a(L)exp=0.0014 {i2} (1997Wa04)        
 147GD DG MR$0.00(+19) or 0.00(11) (BrIccMixing)                                 
 147GD  L 1947.6        5/2-                                                     
 147GD  E               0.306 14  1.50  7   7.384 22             1.81      8     
@@ -18125,7 +18118,7 @@
 147GD2 G %IG=2.00 7$                                                            
 147GDS G  KC=0.000831 12$LC=0.0001104 16$MC=2.38E-5 4                           
 147GDS G  NC=5.47E-6 8$OC=8.55E-7 12$PC=5.94E-8 9$IPC=0.000300 5                
-147GD CG M$from |a(K)exp=0.0019 {I3} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0019 {i3} (1997Wa04)                                 
 147GD  L 2233.2       (5/2)-                                                    
 147GD  E               0.065 4   0.59  4   7.69   3             0.66      4     
 147GDS E EAV=616.0 36$CK=0.7558 15$CL=0.11282 23$CM+=0.03269 7                  
@@ -18145,11 +18138,11 @@
 147GD2 G %IG=0.347 29$                                                          
 147GD  G 1285.45   7 0.36    2 M1,(E3)                                       C  
 147GD2 G %IG=0.329 20$                                                          
-147GD CG M$from |a(K)exp=0.0028 {I8} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0028 {i8} (1997Wa04)                                 
 147GD  G 2438.02   6 1.06    4                                                  
 147GD2 G %IG=0.97 4$                                                            
 147GD  L 2611.7       (1/2,3/2)+                                                
-147GD CL J$1997Wa04 assign |p=- but M1 |g to 1/2+, 1292 level                   
+147GD cL J$1997Wa04 assign |p=- but M1 |g to 1/2+, 1292 level                   
 147GD  E               0.033 2   0.92  6   7.35   3             0.95      6     
 147GDS E EAV=449.0 36$CK=0.8084 8$CL=0.12151 14$CM+=0.03524 5                   
 147GD  G 1199.53   6 0.66    3                                               C  
@@ -18158,8 +18151,8 @@
 147GD2 G %IG=0.35 5$                                                            
 147GDS G  KC=0.00203 3$LC=0.000272 4$MC=5.87E-5 9                               
 147GDS G  NC=1.353E-5 19$OC=2.11E-6 3$PC=1.458E-7 21$IPC=2.64E-5 4              
-147GD CG M$from |a(K)exp=0.0025 {I5} (1997Wa04) for this |g and 1319.8|g (from  
-147GD2CG 2947 level)                                                            
+147GD cG M$from |a(K)exp=0.0025 {i5} (1997Wa04) for this |g and 1319.8|g (from  
+147GD2cG 2947 level)                                                            
 147GD  L 2736.4       5/2-                                                      
 147GD  E              0.0094 11  0.42  5   7.63   6             0.43      5     
 147GDS E EAV=394.3 36$CK=0.8190 6$CL=0.1234 2$CM+=0.03582 4                     
@@ -18167,14 +18160,14 @@
 147GD2 G %IG=0.164 28$                                                          
 147GDS G  KC=0.000587 9$LC=7.59E-5 11$MC=1.627E-5 23                            
 147GDS G  NC=3.74E-6 6$OC=5.81E-7 9$PC=3.96E-8 6$IPC=8.56E-5 12                 
-147GD CG M$from |a(K)exp=0.0010 {I8} (1997Wa04) for this |g and 1324.3|g (from  
-147GD2CG 3172 level)                                                            
+147GD cG M$from |a(K)exp=0.0010 {i8} (1997Wa04) for this |g and 1324.3|g (from  
+147GD2cG 3172 level)                                                            
 147GD  G 1583.7    2 0.29    4 (M1)                    1.67E-3               C  
 147GD2 G %IG=0.26 4$                                                            
 147GDS G  KC=0.001329 19$LC=0.0001777 25$MC=3.83E-5 6                           
 147GDS G  NC=8.81E-6 13$OC=1.376E-6 20$PC=9.53E-8 14$IPC=0.0001179 17           
-147GD CG M$from |a(K)exp=0.0012 {I2} (1997Wa04) for this |g and 1585.6|g (from  
-147GD2CG 2947 level)                                                            
+147GD cG M$from |a(K)exp=0.0012 {i2} (1997Wa04) for this |g and 1585.6|g (from  
+147GD2cG 2947 level)                                                            
 147GD  L 2808.3                                                                 
 147GD  E              0.0077 7   0.47  4   7.54   4             0.48      4     
 147GDS E EAV=362.7 35$CK=0.8236 5$CL=0.1244 1$CM+=0.03610 3                     
@@ -18182,22 +18175,22 @@
 147GD2 G %IG=0.292 28$                                                          
 147GDS G  KC=0.001776 25$LC=0.000238 4$MC=5.14E-5 8                             
 147GDS G  NC=1.183E-5 17$OC=1.85E-6 3$PC=1.276E-7 18$IPC=4.75E-5 7              
-147GD CG M$from |a(K)exp=0.0019 {I4} (1997Wa04); tentative because this |g is   
-147GD2CG from complex line (1997Wa04)                                           
+147GD cG M$from |a(K)exp=0.0019 {i4} (1997Wa04); tentative because this |g is   
+147GD2cG from complex line (1997Wa04)                                           
 147GD  G 1655.7    2 0.21    2                                               C  
 147GD2 G %IG=0.192 19$                                                          
 147GD  L 2862.2      5/2+                                                       
-147GD CL J$1997Wa04 assign |p=- but E1 |g to 3/2-, 1152 level                   
+147GD cL J$1997Wa04 assign |p=- but E1 |g to 3/2-, 1152 level                   
 147GD  E              0.0064 9   0.51  7   7.48   6             0.52      7     
 147GDS E EAV=339.1 35$CK=0.8264 4$CL=0.12498 9$CM+=0.03628 3                    
 147GD  G 1709.6    1 0.57    7 E1                      8.04E-4              @C  
 147GD2 G %IG=0.52 7$                                                            
 147GDS G  KC=0.000382 6$LC=4.89E-5 7$MC=1.048E-5 15                             
 147GDS G  NC=2.41E-6 4$OC=3.75E-7 6$PC=2.58E-8 4$IPC=0.000361 5                 
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 1709.5 (Fig. 5a, 1997Wa04), probably a misprint           
-147GD CG M$from |a(K)exp=0.00040 {I12} (1997Wa04) for this |g, 1709.6|g (from   
-147GD2CG 3122 level), and 1707.1|g (from 3119 level)                            
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 1709.5 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG M$from |a(K)exp=0.00040 {i12} (1997Wa04) for this |g, 1709.6|g (from   
+147GD2cG 3122 level), and 1707.1|g (from 3119 level)                            
 147GD  L 2871.7                                                                 
 147GD  E              0.0042 5   0.36  4   7.63   5             0.36      4     
 147GDS E EAV=334.9 35$CK=0.8269 4$CL=0.12508 9$CM+=0.03632 3                    
@@ -18205,12 +18198,12 @@
 147GD2 G %IG=0.183 28$                                                          
 147GD  G 1579.2    1 0.19    3                                               C  
 147GD2 G %IG=0.173 28$                                                          
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 1579.3 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 1579.3 (Fig. 5a, 1997Wa04), probably a misprint           
 147GD  G 1718.5    3 0.17    3                                               ? ?
 147GD2 G %IG=0.155 28$                                                          
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 1718.7 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 1718.7 (Fig. 5a, 1997Wa04), probably a misprint           
 147GD  L 2878.0      (1/2,3/2)+                                                 
 147GD  E              0.0173 12  1.50  8   7.004 25             1.52      8     
 147GDS E EAV=332.2 35$CK=0.8271 4$CL=0.12515 9$CM+=0.03634 3                    
@@ -18222,13 +18215,13 @@
 147GD2 G %IG=0.75 4$                                                            
 147GDS G  KC=0.001588 23$LC=0.000213 3$MC=4.59E-5 7                             
 147GDS G  NC=1.056E-5 15$OC=1.647E-6 23$PC=1.140E-7 16$IPC=7.09E-5 10           
-147GD CG M$from |a(K)exp=0.0017 {I2} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0017 {i2} (1997Wa04)                                 
 147GD  G 1585.6    1 0.30    4 (M1)                    1.67E-3               C  
 147GD2 G %IG=0.27 4$                                                            
 147GDS G  KC=0.001326 19$LC=0.0001772 25$MC=3.82E-5 6                           
 147GDS G  NC=8.79E-6 13$OC=1.372E-6 20$PC=9.50E-8 14$IPC=0.0001188 17           
-147GD CG M$from |a(K)exp=0.0012 {I2} (1997Wa04) for this |g and 1583.7|g (from  
-147GD2CG 2736 level)                                                            
+147GD cG M$from |a(K)exp=0.0012 {i2} (1997Wa04) for this |g and 1583.7|g (from  
+147GD2cG 2736 level)                                                            
 147GD  L 2947.4      (3/2,5/2)+                                                 
 147GD  E              0.0034 4   0.44  4   7.50   4             0.44      4     
 147GDS E EAV=301.7 36$CK=0.8299 3$CL=0.12582 8$CM+=0.03654 3                    
@@ -18236,13 +18229,13 @@
 147GD2 G %IG=0.128 28$                                                          
 147GDS G  KC=0.00203 3$LC=0.000272 4$MC=5.87E-5 9                               
 147GDS G  NC=1.351E-5 19$OC=2.11E-6 3$PC=1.456E-7 21$IPC=2.65E-5 4              
-147GD CG M$from |a(K)exp=0.0025 {I5} (1997Wa04) for this |g and 1319.2|g (from  
-147GD2CG 2612 level)                                                            
+147GD cG M$from |a(K)exp=0.0025 {i5} (1997Wa04) for this |g and 1319.2|g (from  
+147GD2cG 2612 level)                                                            
 147GD  G 1535.2    1 0.34    2 M1,E2                   0.0015 3              C  
 147GD2 G %IG=0.310 20$                                                          
 147GDS G  KC=0.00121 22$LC=0.00016 3$MC=3.5E-5 6                                
 147GDS G  NC=8.1E-6 14$OC=1.26E-6 22$PC=8.6E-8 17$IPC=9.2E-5 6                  
-147GD CG M$from |a(K)exp=0.0012 {I3} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0012 {i3} (1997Wa04)                                 
 147GD  L 3119.0      (3/2,5/2)                                                  
 147GD  E              0.000585   0.246 11  7.655 22             0.247     11    
 147GDS E EAV=226.3 38$CK=0.8336 1$CL=0.12714 6$CM+=0.03696 2                    
@@ -18250,8 +18243,8 @@
 147GD2 G %IG=0.27 4$                                                            
 147GDS G  KC=0.000382 6$LC=4.90E-5 7$MC=1.050E-5 15                             
 147GDS G  NC=2.41E-6 4$OC=3.76E-7 6$PC=2.58E-8 4$IPC=0.000359 5                 
-147GD CG M$from |a(K)exp=0.00040 {I12} (1997Wa04) for this |g, 1709.6|g (from   
-147GD2CG 2862 level), and 1709.6|g (from 3122 level)                            
+147GD cG M$from |a(K)exp=0.00040 {i12} (1997Wa04) for this |g, 1709.6|g (from   
+147GD2cG 2862 level), and 1709.6|g (from 3122 level)                            
 147GD  G 3119.0    2 0.27    1                                                  
 147GD2 G %IG=0.247 11$                                                          
 147GD  L 3121.7                                                                 
@@ -18261,8 +18254,8 @@
 147GD2 G %IG=0.13 4$                                                            
 147GDS G  KC=0.000382 6$LC=4.89E-5 7$MC=1.048E-5 15                             
 147GDS G  NC=2.41E-6 4$OC=3.75E-7 6$PC=2.58E-8 4$IPC=0.000361 5                 
-147GD CG M$from |a(K)exp=0.00040 {I12} (1997Wa04) for this |g, 1709.6|g (from   
-147GD2CG 2862 level), and 1707.1|g (from 3119 level)                            
+147GD cG M$from |a(K)exp=0.00040 {i12} (1997Wa04) for this |g, 1709.6|g (from   
+147GD2cG 2862 level), and 1707.1|g (from 3119 level)                            
 147GD  G 1968.6    3 0.10    4                                                  
 147GD2 G %IG=0.09 4$                                                            
 147GD  L 3124.5      (3/2,5/2)-                                                 
@@ -18272,14 +18265,14 @@
 147GD2 G %IG=0.15 4$                                                            
 147GD  G 3124.5    3 0.23    2                                                  
 147GD2 G %IG=0.210 19$                                                          
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 3124.2 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 3124.2 (Fig. 5a, 1997Wa04), probably a misprint           
 147GD  L 3171.5      (1/2,3/2)+                                                 
 147GD  E               9.E-5 3   0.064 19  8.21  13             0.064     19    
 147GDS E EAV=202.9 36$CK=0.8340$CL=0.12748 5$CM+=0.03707 2                      
 147GD  G 1324.3    2                                                        &   
-147GD CG M$from |a(K)exp=0.0010 {I8} (1997Wa04) for this |g and 1324.3|g (from  
-147GD2CG 2736 level)                                                            
+147GD cG M$from |a(K)exp=0.0010 {i8} (1997Wa04) for this |g and 1324.3|g (from  
+147GD2cG 2736 level)                                                            
 147GD  G 1411.8    3 0.07    2                                                  
 147GD2 G %IG=0.064 18$                                                          
 147GD  L 3319.9                                                                 
@@ -18305,13 +18298,13 @@
 147GD2 G %IG=0.146 28$                                                          
 147GD  G 1727.4    3 0.14    3                                               C  
 147GD2 G %IG=0.128 28$                                                          
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 1127.4 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 1127.4 (Fig. 5a, 1997Wa04), probably a misprint           
 147GD  G 2421.0    4 0.6     2                                              @   
 147GD2 G %IG=0.55 18$                                                           
-147GD CG E$this value in Table 1, 2421.2 in Fig. 5a                             
-147GD CG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
-147GD2CG differs from 2421.2 (Fig. 5a, 1997Wa04), probably a misprint           
+147GD cG E$this value in Table 1, 2421.2 in Fig. 5a                             
+147GD cG E$from Table 1 (Gamma transitions in {+147}Gd, 1997Wa04); it           
+147GD2cG differs from 2421.2 (Fig. 5a, 1997Wa04), probably a misprint           
 147GD  L 3715.5      (1/2,3/2)-                                                 
 147GD  E                         1.92  13  6.30   4             1.92      13    
 147GDS E CK=0.8299 2$CL=0.1316 1$CM+=0.03849 4                                  
@@ -18337,7 +18330,7 @@
 147GD2 G %IG=0.183 28$                                                          
 147GDS G  KC=0.001721 25$LC=0.000231 4$MC=4.98E-5 7                             
 147GDS G  NC=1.146E-5 16$OC=1.79E-6 3$PC=1.236E-7 18$IPC=5.36E-5 8              
-147GD CG M$from |a(K)exp=0.0020 {I6} (1997Wa04)                                 
+147GD cG M$from |a(K)exp=0.0020 {i6} (1997Wa04)                                 
 147GD  G 2006.15   8 0.49    2                                               C  
 147GD2 G %IG=0.447 21$                                                          
 147GD  G 2093.5    3 0.13    3                                               C  
@@ -18448,7 +18441,7 @@
 147GDS E CK=0.8062 10$CL=0.1492 8$CM+=0.0446 3                                  
 147GD  G 2489.6    2 0.22    3                                              &? ?
 147GD2 G %IG=0.201 28$                                                          
-147GD CG E$this value in Table 1, 2489.5 in Fig. 5a                             
+147GD cG E$this value in Table 1, 2489.5 in Fig. 5a                             
 147GD  G 2837.8    3 0.26    4                                               C  
 147GD2 G %IG=0.24 4$                                                            
 147GD  G 2957.1    2 0.14    3                                               C  
@@ -18484,23 +18477,23 @@
 
 147GD    147TB EC DECAY (1.83 M)       1991MEZX                  22NDS    202203
 147GD  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
-147GD C  Measured: E|g, I|g, |g|g (1991MeZX), |g, |g|g, X|g, |g(t) (1985PiZX);  
-147GD2C  see also 1993Al03, 1974Ne01, 1976ToZO, 1975SpZU, 1973Bo13, 1969Ch32    
-147GD C  1991MeZX and 1985PiZX (same group) are similar, with more precise      
-147GD2C  I|g's for data from 1991MeZX, reason for which data is from 1991MeZX   
-147GD2C  when different. Both references have no reported unc's                 
-147GD2C  for E|g's and I|g's.                                                   
-147GD CL E$No uncertainties are available for the E{-|g} input. The E(level)    
-147GD2CL values are from a least-squares fit to the E{-|g} data with the        
-147GD2CL assumption that the uncertainties are the same for all the E{-|g}'s    
-147GD CL J         Adopted values                                               
-147GD CG M         Adopted values                                               
+147GD c  Measured: E|g, I|g, |g|g (1991MeZX), |g, |g|g, X|g, |g(t) (1985PiZX);  
+147GD2c  see also 1993Al03, 1974Ne01, 1976ToZO, 1975SpZU, 1973Bo13, 1969Ch32    
+147GD c  1991MeZX and 1985PiZX (same group) are similar, with more precise      
+147GD2c  I|g's for data from 1991MeZX, reason for which data is from 1991MeZX   
+147GD2c  when different. Both references have no reported unc's                 
+147GD2c  for E|g's and I|g's.                                                   
+147GD cL E$No uncertainties are available for the E{-|g} input. The E(level)    
+147GD2cL values are from a least-squares fit to the E{-|g} data with the        
+147GD2cL assumption that the uncertainties are the same for all the E{-|g}'s    
+147GD cL J         Adopted values                                               
+147GD cG M         Adopted values                                               
 147GD DG CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 147TB  P 50.6      9 (11/2-)           1.83 M    6              4614      8     
-147TB CP QP$From 2021Wa16                                                       
+147TB cP QP$From 2021Wa16                                                       
 147GD  N 0.0999                1.0                                              
 147GD PN                                                                     4  
-147GD CN NR$|SI(|g+ce)(to g.s.)=100                                             
+147GD cN NR$|SI(|g+ce)(to g.s.)=100                                             
 147GD  L 0.0         7/2-                                                       
 147GD  L 997.2      813/2+                                                      
 147GD  E               0.010     0.012      8.0                 0.022           
@@ -21671,9 +21664,9 @@
 147TB2cN |e+|b{++} feeding coming from {+147}Dy metastable state decay is not   
 147TBxcN known                                                                  
 147TB PN                                                                     5  
-147TB CL E$No uncertainties are available for the E{-|g} input. The E(level)    
-147TB2CL values are from a least-squares fit to the E{-|g} data with the        
-147TB2CL assumption that the uncertainties are the same for all the E{-|g}'s    
+147TB cL E$No uncertainties are available for the E{-|g} input. The E(level)    
+147TB2cL values are from a least-squares fit to the E{-|g} data with the        
+147TB2cL assumption that the uncertainties are the same for all the E{-|g}'s    
 147TB cL J,T$Adopted values                                                     
 147TB cE $In comments: relative intensity from |g intensity balance (Fig. 3,    
 147TB2cE "The {+147}Tb levels populated in |b-decay of {+147}Dy", 1984ScZU),    
@@ -21870,9 +21863,9 @@
 147TB2c  of {+147}Dy{+g.s.} branch (67 s)                                       
 147TB c  References for this dataset are common to {+147}Dy |e decay (67 s)     
 147TB2c  dataset (see it for description)                                       
-147TB CL E$No uncertainties are available for the E{-|g} input. The E(level)    
-147TB2CL values are from a least-squares fit to the E{-|g} data with the        
-147TB2CL assumption that the uncertainties are the same for all the E{-|g}'s    
+147TB cL E$No uncertainties are available for the E{-|g} input. The E(level)    
+147TB2cL values are from a least-squares fit to the E{-|g} data with the        
+147TB2cL assumption that the uncertainties are the same for all the E{-|g}'s    
 147TB cL J,T$Adopted values                                                     
 147TB cG E,RI$Observed only in 1984ScZU, unless noted otherwise                 
 147TB cG RI$Relative to 253|g from {+147}Dy |e decay (67 s)                     
@@ -22080,7 +22073,7 @@
 147TB2cA is deduced from interpolation (or unweighted average) of radius        
 147TB3cA parameters of the adjacent even-even nuclides.                         
 151HO  P 0.0         (11/2-)           35.2 S    1              4695.0    18    
-151HO cP QP$from 2021WA16                                                       
+151HO cP QP$from 2021Wa16                                                       
 147TB  N                       0.22    3                                        
 147TB cN BR$from 2009Si01 for E|a=4522, weighted average of 28% {I7} (1991To08),
 147TB2cN 22% {I3} (1990Po13), 22% {I3} (1982Ba75), 18% {I5} (1974Sc19), and 20% 
@@ -22136,7 +22129,7 @@
 147TB2cA is deduced from interpolation (or unweighted average) of radius        
 147TB3cA parameters of the adjacent even-even nuclides.                         
 151HO  P 41.0      2 (1/2+)            47.2 S    13             4695.0    18    
-151HO cP QP$from 2021WA16                                                       
+151HO cP QP$from 2021Wa16                                                       
 147TB  N                        0.80   18                                       
 147TB cN BR$adopted by 2009Si01 from %|a=80 {I+15-20} (1991To08). Others        
 147TB2cN (quoted by 2009Si01): 47 {I8} (1990Po13), >40 (1982Ba75), 19           
@@ -22573,9 +22566,9 @@
 147TB c  1980Kh06: E=32, 34, 36 MeV. Measured E|g, I|g, |g(|q), |g|g, |g|g(t),  
 147TBxc  I(ce)                                                                  
 147TB c  1979Br28: {+151}Eu(|a,8n|g), E=68-110 MeV. Measured E|g, I|g, I(ce)    
-147TB CL E$No uncertainties are available for the E{-|g} input. The E(level)    
-147TB2CL values are from a least-squares fit to the E{-|g} data with the        
-147TB2CL assumption that the uncertainties are the same for all the E{-|g}'s    
+147TB cL E$No uncertainties are available for the E{-|g} input. The E(level)    
+147TB2cL values are from a least-squares fit to the E{-|g} data with the        
+147TB2cL assumption that the uncertainties are the same for all the E{-|g}'s    
 147TB c  1973Bo13: {+151}({+3}He,7n|g), E=40-70 MeV at Texas A&M cyclotron.     
 147TB2c  Measured E|g, I|g, T{-1/2}                                             
 147TB cL J$From 1995Co12, based on |g multipolarities and identification of     
@@ -22701,7 +22694,7 @@
 147TB  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147TB c  1988Ni02: {+148}Ho precursor produced from {+94}Mo({+58}Ni,3pn),       
 147TB2c  E=257 MeV reaction al Lawrence Berkeley SuperHILAC. Evaporation        
-147TB2c  residues were collected with a tantalum catcher at about 3000\|'C      
+147TB2c  residues were collected with a tantalum catcher at about 3000|'C       
 147TB2c  located inside a surface ionization source. By diffusing out of the    
 147TB2c  catcher and after ionization, product ions were accelerated to 50 keV  
 147TB2c  and mass separated                                                     
@@ -23208,11 +23201,11 @@
 147HO4cL inequality for most cases). All assignments are tentative (evaluator)  
 147HO CL BAND(A)$YRAST SEQUENCE BASED ON GS                                     
 147HO CL BAND(a)$YRAST SEQUENCE BASED ON 13/2-                                  
-147HO CL SEQ(B)$|g SEQUENCE BASED ON 27/2-                                      
-147HO CL SEQ(C)$|g SEQUENCE BASED ON 21/2+                                      
-147HO CL SEQ(D)$|g SEQUENCE BASED ON 31/2-                                      
+147HO cL SEQ(B)$|g sequence based on 27/2-                                      
+147HO cL SEQ(C)$|g sequence based on 21/2+                                      
+147HO cL SEQ(D)$|g sequence based on 31/2-                                      
 147HO CL BAND(E)$|g SEQUENCE BASED ON 23/2+                                     
-147HO CL SEQ(F)$|g SEQUENCE BASED ON 31/2-                                      
+147HO cL SEQ(F)$|g sequence based on 31/2-                                      
 147HO cG E,RI$From ({+58}Ni,3p|g) (2001Ro15)                                    
 147HO cG M$2001Ro15 measure |g-ray anisotropies but do not adopt                
 147HO2cG multipolarities (see ({+58}Ni,3p|g)). Based on their measurements,     
@@ -23657,11 +23650,11 @@
 147HO2cL cases). All assignments are tentative (evaluator)                      
 147HO CL BAND(A)$YRAST SEQUENCE BASED ON GS                                     
 147HO CL BAND(a)$YRAST SEQUENCE BASED ON 13/2-                                  
-147HO CL SEQ(B)$|g SEQUENCE BASED ON 27/2-                                      
-147HO CL SEQ(C)$|g SEQUENCE BASED ON 21/2+                                      
-147HO CL SEQ(D)$|g SEQUENCE BASED ON 31/2-                                      
+147HO cL SEQ(B)$|g sequence based on 27/2-                                      
+147HO cL SEQ(C)$|g sequence based on 21/2+                                      
+147HO cL SEQ(D)$|g sequence based on 31/2-                                      
 147HO CL BAND(E)$|g SEQUENCE BASED ON 23/2+                                     
-147HO CL SEQ(F)$|g SEQUENCE BASED ON 31/2-                                      
+147HO cL SEQ(F)$|g sequence based on 31/2-                                      
 147HO cG $2001Ro15 measure |g-ray anisotropies,                                 
 147HO2cG R=2I(143|')/(I(79|')+I(101|')) based on which they                     
 147HO2cG assign E2 for R|>1 and M1 for R|<1. No explicit multipolarities were   
@@ -24061,7 +24054,7 @@
 147HO  G     350.3  4     33  4                                                 
 147HO  L     6895.7 5(43/2+)                                                    
 147HO  G     390.3  3     49  2 D                                               
-147HO cG           R=0.74 6                                                     
+147HO cG           R=0.74 {I6}                                                  
 147HO  L     7022.4 8(45/2-)                                                F   
 147HO  G     463.8  4     37  3 D                                               
 147HO cG           R=0.81 {I9}                                                  
@@ -24136,8 +24129,8 @@
 147ER cG M$From DCO in ({+58}Ni,2pn|g); 1992De30 assume E2 for quadrupole       
 147ER2cG transitions                                                            
 147ER DG CC$FROM BrIcc v2.3b (16-Dec-2014) 2008Ki07, "Frozen Orbitals" appr.    
-147ER CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-147ER2CG MR=1.00 FOR E3/M2 AND MR=0.10 FOR THE OTHER MULTIPOLARITIES            
+147ER cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+147ER2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 147ER  L 0.0           (1/2+)          3.2 S     12                         a   
 147ERX L XREF=AB                                                                
 147ER cL T$estimated by 2010Ma27 from the |b-delayed proton spectrum from the   
