@@ -8,14 +8,14 @@
  43  #c                                                                         
  43   c  INST${+#}Present address: NSCL, MSU, East Lansing, MI 48824, USA       
  43   c  ABST$The experimental data are evaluated for known nuclides of mass    
- 43  2c  number A=43 (Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti,V,Cr). Detailed evaluated level
- 43  3c  properties and related information are presented, including adopted    
- 43  4c  values of level and |g-ray energies, decay data (energies, intensities 
- 43  5c  and placement of radiations), and other spectroscopic data. This work  
- 43  6c  supersedes earlier full evaluations of A=43 published by 2001Ca24 and  
- 43  7c  1990En08 (also 1978En04, and 1998En04 update).                         
- 43  @c  No excited states are known in {+43}Al, {+43}Si and {+43}Cr. Only      
- 43  2c  one excited state is known in {+43}V which is the probable the Isobaric
+ 43  2c  number A=43 (Al,Si,P,S,Cl,Ar,K,Ca,Sc,Ti,V,Cr). Detailed evaluated      
+ 43  3c  level properties and related information are presented, including      
+ 43  4c  adopted values of level and |g-ray energies, decay data (energies,     
+ 43  5c  intensities and placement of radiations), and other spectroscopic      
+ 43  6c  data. This work supersedes earlier full evaluations of A=43 published  
+ 43  7c  by 2001Ca24 and 1990En08 (also 1978En04, and 1998En04 update).         
+ 43  @c  No excited states are known in {+43}Al, {+43}Si and {+43}Cr. Only one  
+ 43  2c  excited state is known in {+43}V which is the probable the Isobaric    
  43  3c  Analog State (IAS) of {+43}Cr ground state. Information for {+43}P,    
  43  4c  {+43}S, {+43}Cl, {+43}Ar and {+43}Ti is limited; there is either no    
  43  5c  decay data available or the decay schemes are incomplete in view of    
@@ -27,61 +27,61 @@
  43  3c  laboratory webpage: www.nndc.bnl.gov/nsr/                              
  43   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  43  2c  is carried out through computer codes available at NNDC, BNL website:  
- 43  3c  www.nndc.bnl.gov. The direct feedings to excited                       
- 43  4c  states in |b{+-} and |e decays have generally been computed from       
- 43  5c  I(|g+ce) intensity balances at each level; the associated log| {Ift}   
- 43  6c  values are calculated using LOGFT code. The Q values and               
- 43  7c  particle-separation energies have been adopted from 2012Wa38 (AME-12). 
- 43  8c  In cases where weighted averaging procedures have been used, the       
- 43  9c  assigned uncertainty is generally not lower than the lowest uncertainty
- 43  Ac  given in a measurement. Nuclear charge radii have been adopted from    
- 43  Bc  2013An02 evaluation. Moments are from 2014StZZ and 2013StZZ whenever   
- 43  Cc  possible. Theoretical total conversion coefficients are from BrIcc code
- 43  Dc  (2008Ki07) for frozen-orbit option with an implicit uncertainty of 1.4%
- 43  Ec  when not stated                                                        
+ 43  3c  www.nndc.bnl.gov. The direct feedings to excited states in |b{+-} and  
+ 43  4c  |e decays have generally been computed from I(|g+ce) intensity         
+ 43  5c  balances at each level; the associated log| {Ift} values are           
+ 43  6c  calculated using log| {Ift} code. The Q values and particle-separation 
+ 43  7c  energies have been adopted from 2012Wa38 (AME-12).  In cases where     
+ 43  8c  weighted averaging procedures have been used, the assigned uncertainty 
+ 43  9c  is generally not lower than the lowest uncertainty given in a          
+ 43  Ac  measurement. Nuclear charge radii have been adopted from 2013An02      
+ 43  Bc  evaluation. Moments are from 2014StZZ and 2013StZZ whenever possible.  
+ 43  Cc  Theoretical total conversion coefficients are from BrIcc code          
+ 43  Dc  (2008Ki07) for frozen-orbit option with an implicit uncertainty of     
+ 43  Ec  1.4% when not stated                                                   
  43   c  ACKN$We thank Dr. E. McCutchan (NNDC, BNL) for a review of this work,  
- 43  2c  and McMaster undergraduate students S. Geraedts, J. Roediger,          
- 43  3c  A. MacDonald and M. Birch for XUNDL compilations of several datasets   
- 43  4c  used in this work.                                                     
+ 43  2c  and McMaster undergraduate students S. Geraedts, J. Roediger, A.       
+ 43  3c  MacDonald and M. Birch for XUNDL compilations of several datasets used 
+ 43  4c  in this work.                                                          
  43   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 43  2c  Science, U.S. Department of Energy.                                    
+ 43  xc  Science, U.S. Department of Energy.                                    
  43   C  CIT$NDS 126, 1 (2015)                                                  
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                          Mirror States (T=1/2) of {+43}Sc and {+43}Ti   
  43  #t                                                                         
  43  #t    E({+43}Sc)    J|p          E({+43}Ti)    J|p                         
- 43  +t  \              E({+43}Sc)    J|p        E({+43}Ti)   J|p               
+ 43  +t                E({+43}Sc)    J|p        E({+43}Ti)   J|p                
  43  #t      0       7/2-           0       7/2-                                
- 43  +t  \            1830.33   11/2-      1857.7  (11/2-)                      
+ 43  +t              1830.33   11/2-      1857.7  (11/2-)                       
  43  #t    151.79    3/2+         313.0    (3/2+)                               
- 43  +t  \           2988.12   15/2-      2951.7  (15/2-)                       
+ 43  +t             2988.12   15/2-      2951.7  (15/2-)                        
  43  #t    472.60    3/2-         475                                           
- 43  +t  \                       3123.73   19/2-      3066.40 (19/2-)           
+ 43  +t                         3123.73   19/2-      3066.40 (19/2-)            
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                     Isospin Quadruplet States (T=3/2) in A=43 nuclei    
  43  #t                                                                         
  43  #t    E({+43}Ca)    J|p          E({+43}Sc)    J|p                         
- 43  +t  \              E({+43}Ca)    J|p        E({+43}Sc)   J|p               
+ 43  +t                E({+43}Ca)    J|p        E({+43}Sc)   J|p                
  43  #t      0       7/2-         4276      7/2-                                
- 43  +t  \            2611.1    1/2-       6685.1  1/2-                         
+ 43  +t              2611.1    1/2-       { 6685.1  {I1}}/2-                    
  43  #t   1957.4     1/2+         6223      1/2+                                
- 43  +t  \                                 6709    1/2-                         
+ 43  +t                                   6709    1/2-                          
  43  #t   { }2046.21    3/2-         6146    1/2-,3/2-                          
- 43  +t  \                                                                      
+ 43  +t                                                                         
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
  43  #t                     Isospin Sextuplet States (T=5/2) in A=43 nuclei     
  43  #t                                                                         
  43  #t    E({+43}K)     J|p          E({+43}Ca)    J|p                         
- 43  +t  \              E({+43}K)     J|p        E({+43}Ca)   J|p               
+ 43  +t                E({+43}K)     J|p        E({+43}Ca)   J|p                
  43  #t      0       3/2+         7990     (3/2)+                               
- 43  +t  \            975.32   3/2-       8993  1/2-,3/2-                       
+ 43  +t              975.32   3/2-       { 8993  {I1}}/2-,3/2-                  
  43  #t    561.20    1/2+         8590      1/2+                                
- 43  +t  \            1109.93   3/2+       9145  3/2+,5/2+                      
+ 43  +t              1109.93   3/2+       { 9145  {I3}}/2+,5/2+                 
  43  #t    738.30    7/2-         8767    5/2-,7/2-                             
- 43  +t  \         2451      1/2+      10485     1/2+                           
+ 43  +t           2451      1/2+      10485     1/2+                            
  43  #t  ---------------------------------------------------------------------  
  43  +t  ----------------                                                       
 
@@ -493,7 +493,7 @@
  43AL cQ $Estimated uncertainties: |DQ(|b{+-})=|DS(n)=920 (2012Wa38)            
  43AL cQ $S(2n)=2090 {I920}, Q(|b{+-}n)=23310 {I860} (syst,2012Wa38).           
  43AL2cQ S(2p)=53620 (calculated,1997Mo25)                                      
- 43AL CQ $Q- and SN from 2012Wa38; SP and QA from 1997Mo25                      
+ 43AL cQ $Q(|b{+-}) and S(n) from 2012Wa38; S(p) and Q(|a) from 1997Mo25        
  43AL c  First possible identification of {+43}Al nuclide by 2007Ba71           
  43AL c  2007Ba71: W({+48}Ca,X|g) E=141 MeV/nucleon beam from the National      
  43AL2c  Superconducting Cyclotron Laboratory (NSCL). The fragments were        
@@ -627,7 +627,7 @@
  43P 9c  levels, J, |p. Comparisons with shell-model calculations.              
  43P  c  2007Ba47: E({+44}S)=39 MeV/nucleon secondary beam produced from primary
  43P 2c  beam of {+48}Ca produced at GANIL facility with E=60 MeV/nucleon.      
- 43P 3c  Fragments separated using ALPHA spectrometer. Decay residue identified 
+ 43P 3c  Fragments separated using |a spectrometer. Decay residue identified    
  43P 4c  using time-of-flight and energy loss measurements. Measured E|g, I|g   
  43P 5c  using an array of 74 BaF{-2} crystals arranged in two hemispheres      
  43P 6c  above and below the {+9}Be target.                                     
@@ -640,7 +640,7 @@
  43P 7c  were identified by time-of-flight, energy loss measurement, position   
  43P 8c  and angle information. The |g-rays were detected in coin with knockout 
  43P 9c  residues of {+43}P using SeGA array of highly-segmented HPGe detectors.
- 43P AC  Shell-model calculations.                                              
+ 43P Ac  Shell-model calculations.                                              
  43P  c  All data from 2008Ri04 unless otherwise noted                          
  43P  cL E$From least-squares fit to E|g data (by evaluators)                   
  43P  cL L$From parallel momentum distributions and comparison with             
@@ -692,7 +692,7 @@
  43S  cG E,RI$From {+9}Be({+44}S,X|g) unless otherwise noted.                   
  43S  cL E$From least-squares fit to E|g data.                                  
  43S  cL J(B)$Proposed from shell-model calculations (2009Ri11)                 
- 43S  cL BAND(A)$Ground-state band                                              
+ 43S  CL BAND(A)$Ground-state band                                              
  43S   XA43S IT DECAY (415 NS)                                                  
  43S   XB9BE(44S,XG)                                                            
  43S   XC9BE(45CL,XG)                                                           
@@ -700,7 +700,7 @@
  43S  PN                                                                     6  
  43S   L 0           (3/2-)            265 MS    15                         A   
  43S X L XREF=ABCE                                                              
- 43S 2 L %B-=100$ %B-N=40 10 (1989LE16)                                         
+ 43S 2 L %B-=100$ %B-N=40 10 (1989Le16)                                         
  43S  cL $Configuration=|np{-3/2}. This state is found to be part               
  43S 2cL of well deformed K=1/2 decoupled rotational band from shell-model      
  43S 3cL calculations                                                           
@@ -711,8 +711,8 @@
  43S 3cL 220 ms {I+80-50} (1989Le16)                                            
  43S  cL $Measured mean-square radius (r{+2}{-0})=1.22 fm{+2} {I6} (2006Kh08)   
  43S   L 320.7     5  (7/2-)           415 NS    5                              
- 43S 2 L MOMM1=-1.110 14 (2009GA05,2014STZZ)                                    
- 43S 2 L MOME2=0.23 3 (2012CH16,2014STZZ)                                       
+ 43S 2 L MOMM1=-1.110 14 (2009Ga05,2014StZZ)                                    
+ 43S 2 L MOME2=0.23 3 (2012Ch16,2014StZZ)                                       
  43S X L XREF=A                                                                 
  43S  cL T$from 2009Ga05. Other: 0.48 |ms {I5} (2000Sa21)                       
  43S  cL J$7/2- proposed from shell-model calculations (2000Sa21); also from    
@@ -771,7 +771,7 @@
  43S 2 H CUT=31-Mar-2015$                                                       
  43S  c  2000Sa21, 2001Sa72: {+43}S was produced by fragmentation of {+48}Ca    
  43S 2c  beam at 60 MeV/nucleon on a tantalum target. Measured magnetic rigidity
- 43S 3c  of particles to deduce mass, TOF measurements, |DE-E measurement       
+ 43S 3c  of particles to deduce mass, tof measurements, |DE-E measurement       
  43S 4c  with an array of four-element silicon detector telescope. Delayed      
  43S 5c  |g-rays measured with 4|p NaI array surrounding the detector           
  43S 6c  telescope. Precision mass measurement is reported                      
@@ -803,7 +803,7 @@
  43S 2cL of well deformed K=1/2 decoupled rotational band from shell-model      
  43S 3cL calculations (2009Ga05).                                               
  43S   L  320.7    5 (7/2-)              0.48 US 5                              
- 43S 2 L MOMM1=1.095 14 (2009GA05)                                              
+ 43S 2 L MOMM1=1.095 14 (2009Ga05)                                              
  43S  cL J$from agreement of g(Schmidt)=-0.546 for |nf{-7/2} with the           
  43S 2cL experimental value (2009Ga05)                                          
  43S  cL T$from 2009Ga05, from time interval between an event in plastic        
@@ -836,7 +836,7 @@
  43S 2c  {+9}Be({+45}Cl,X|g).                                                   
  43S  cL E$From least-squares fit to E|g data.                                  
  43S  cL J$From comparisons with shell-model calculations.                      
- 43S  cL BAND(A)$Ground state rotational band                                   
+ 43S  CL BAND(A)$Ground state rotational band                                   
  43S  PN                                                                     5  
  43S   G 231       1 6       1                                                  
  43S   G 459       3 7       2                                                  
@@ -872,7 +872,7 @@
  43S 2c  {+9}Be({+44}S,X|g).                                                    
  43S  cL E$From least-squares fit to E|g data.                                  
  43S  cL J$From comparisons with shell-model calculations.                      
- 43S  cL BAND(A)$ground state rotational band                                   
+ 43S  CL BAND(A)$ground state rotational band                                   
  43S  PN                                                                     5  
  43S   G 231       1 8       5                                                  
  43S   G 459       3 10      7                                                  
@@ -1148,8 +1148,8 @@
  43AR  L 0            5/2(-)           5.37 M    6                              
  43ARX L XREF=ACDEF                                                             
  43AR2 L %B-=100                                                                
- 43AR2 L MOMM1=-1.021 6 (2008BL01,2014STZZ)                                     
- 43AR2 L MOME2=+0.142 14 (2008BL01,2014STZZ)                                    
+ 43AR2 L MOMM1=-1.021 6 (2008Bl01,2014StZZ)                                     
+ 43AR2 L MOME2=+0.142 14 (2008Bl01,2014StZZ)                                    
  43AR cL $Evaluated rms charge radius=3.4414 fm {I41} (2013An02)                
  43AR cL MOMM1,MOME2$fast beam collinear laser spectroscopy using highly        
  43AR2cL sensitive ion detection of optical resonance. Statistical              
@@ -1206,7 +1206,7 @@
  43ARF G FL=0+X                                                                 
  43AR  L 1610      40 (3/2-)                                                    
  43ARX L XREF=E                                                                 
- 43AR2 L B2=0.25 3 (1999MA89)                                                   
+ 43AR2 L B2=0.25 3 (1999Ma89)                                                   
  43AR cL $|b{-2} is from assumed E2 excitation                                  
  43AR cL J$from syst (1999Ma89)                                                 
  43AR  L 1740      50                                                           
@@ -1537,9 +1537,9 @@
  43K 4cL since the decay scheme of {+43}Ar decay is not considered as           
  43K 5cL well established                                                       
  43K  cL J(A)$L(d,{+3}He) and/or L(t,|a)=2                                      
- 43K  cL BAND(C)$Possible positive-parity yrast band.                           
+ 43K  CL BAND(C)$Possible positive-parity yrast band.                           
  43K 2cL Band from 1992Ko15.                                                    
- 43K  cL BAND(D)$Possible negative-parity yrast band.                           
+ 43K  CL BAND(D)$Possible negative-parity yrast band.                           
  43K 2cL Band from 1992Ko15.                                                    
  43K   XA43AR B- DECAY (5.37 M)                                                 
  43K   XB9BE(36S,NPG)                                                           
@@ -1553,7 +1553,7 @@
  43K   L 0            3/2+             22.3 H    1                              
  43K X L XREF=ABCDEFGH                                                          
  43K 2 L %B-=100$                                                               
- 43K 2 L MOMM1=+0.1633 8 (1982TO02,2014STZZ)                                    
+ 43K 2 L MOMM1=+0.1633 8 (1982To02,2014StZZ)                                    
  43K  cL MOMM1$ABLDS method (1982To02,1982Du06). Other: 1959Pe26                
  43K  cL $Evaluated rms charge radius=3.4556 fm {I86} (2013An02)                
  43K  cL $Adopted (by 1977En02) spectroscopic factor S=4.0 {I15} (proton pickup)
@@ -1576,7 +1576,7 @@
  43K   G 561.10    5  100                                                       
  43K   L 738.30     6 7/2-             200 NS    5                          D   
  43K X L XREF=ABCEF(748)GH                                                      
- 43K 2 L MOMM1=+4.43 5 (1983RA37,2014STZZ)                                      
+ 43K 2 L MOMM1=+4.43 5 (1983Ra37,2014StZZ)                                      
  43K  cL MOMM1$TDPAD method (1983Ra37). Others: 1976We23, 1976De41              
  43K  cL J$L(d,{+3}He)=L(t,|a)=3; 5/2 ruled out by |DJ=2 to 3/2+ from |g(|q,pol)
  43K 2cL in (|a,p|g)                                                            
@@ -2365,8 +2365,8 @@
  43K  cL J(Y)$Comparison with negative-parity levels of {+45}Sc suggests that   
  43K 2cL the 1816 keV transition corresponds to the decay of a 19/2- level      
  43K 3cL to the 15/2- level at 3116 keV (1998Mo16).                             
- 43K  cL BAND(C)$Possible positive-parity yrast band (1992Ko15)                 
- 43K  cL BAND(D)$Possible negative-parity yrast band (1992Ko15)                 
+ 43K  CL BAND(C)$Possible positive-parity yrast band (1992Ko15)                 
+ 43K  CL BAND(D)$Possible negative-parity yrast band (1992Ko15)                 
  43K  PN                                                                     5  
  43K   G 540.7     4  4.6    13                                                 
  43K   G 543.1     5  4.0    13                                                 
@@ -2550,8 +2550,8 @@
  43CA PN                                                                     6  
  43CA  L 0            7/2-             STABLE                                   
  43CAX L XREF=-(V)                                                              
- 43CA2 L MOMM1=-1.31726 60 (1972Ol01,2014STZZ)                                  
- 43CA2 L MOME2=-0.0408 8 (1991Si14,2008PY02,2014STZZ)                           
+ 43CA2 L MOMM1=-1.31726 60 (1972Ol01,2014StZZ)                                  
+ 43CA2 L MOME2=-0.0408 8 (1991Si14,2008Py02,2014StZZ)                           
  43CA cL $Evaluated rms charge radius=3.4954 fm {I19} (2013An02)                
  43CA cL MOMM1$optical method (1972Ol01). Other: -1.317643 {I7} (NMR,1973Lu08)  
  43CA cL MOME2$from CFBLS method (revised value by 1993Su36 from -0.043 {I9}    
@@ -3217,7 +3217,7 @@
  43CA  L 6223.6     8 (17/2,21/2)+     0.58 PS   15                         B   
  43CAX L XREF=DE                                                                
  43CA cL J$|DJ=1 stretched dipole transition to (15/2,19/2)+ from |g(|q,lin pol)
- 43CA2cL in (|a,n|g);RUL                                                        
+ 43CA2cL in (|a,n|g); RUL                                                       
  43CA  G      668.2 5 100       M1(+E2)                                         
  43CAF G FL=5555.4                                                              
  43CA  L 6300                                                                   
@@ -4897,7 +4897,7 @@
  43CA5c  21|' to 76|' in 5|' steps. Overall accuracy on absolute                
  43CA6c  cross sections |?25%. Deduced levels, J, |p, L spectroscopic factors   
  43CA7c  from DWBA analysis.                                                    
- 43CA c  1966Co06: E=17.5 MeV proton beam was produced from the Princeton FM    
+ 43CA c  1966Co06: E=17.5 MeV proton beam was produced from the Princeton fm    
  43CA2c  cyclotron. Target of 98.6% enriched {+44}Ca. Deuterons were detected   
  43CA3c  with |DE-E (solid-state detector) counter telescope, FWHM=80-100 keV.  
  43CA4c  Measured |s(|q) from 20|' to 160|' in 10|' steps.                      
@@ -5255,223 +5255,223 @@
  43CA cL E$From E{-c.m.}+S(n) where S(n)=7932.89 {I17} (2012Wa38)               
  43CA2cL and E{-c.m.} deduced from E{-n}(lab) in 2006MuZX.                      
  43CA CL T$LABEL=|G{-|g}                                                        
- 43CA cL S$LABEL=E{-n}(lab) (keV)                                               
+ 43CA CL S$LABEL=E{-n}(lab) (keV)                                               
  43CA cL $g|G{-n}=(2J+1)|G{-n}/2.                                               
  43CA cL $All resonance parameters including resonance neutron energies, J|p, L,
  43CA2cL g|G{-n} and |G{-|g} are directly adopted from the compilation in       
  43CA3cL 2006MuZX unless otherwise indicated.                                   
  43CA  L 7929.2                        1.06 EV         0        -3.85          ?
  43CA  L 7941.82   17                  0.56 EV   10    1        9.143     4     
- 43CA CL $g|G{-n}=1.0 eV {I5}                                                   
- 43CA CL $g|G{-n}|G{-|g}/|G=0.36 eV {I4}                                        
+ 43CA cL $g|G{-n}=1.0 eV {i5}                                                   
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.36 eV {i4}                                        
  43CA  L 7942.02   17                  0.645 EV  80    0        9.345     4     
- 43CA CL $g|G{-n}=3 eV {I1}                                                     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.53 eV {I6}                                        
+ 43CA cL $g|G{-n}=3 eV {i1}                                                     
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.53 eV {i6}                                        
  43CA  L 7951.50   17                                  1        19.06     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.13 eV {I1}                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.13 eV {i1}                                        
  43CA  L 7955.07   17                  0.435 EV  50    0        22.71     1     
- 43CA CL $g|G{-n}=20 eV {I5}                                                    
- 43CA CL $g|G{-n}|G{-|g}/|G=0.42 eV {I5}                                        
+ 43CA cL $g|G{-n}=20 eV {i5}                                                    
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.42 eV {i5}                                        
  43CA  L 7956.11   17                                  1        23.78     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.022 eV {I4}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.022 eV {i4}                                       
  43CA  L 7958.56   17                  0.68 EV   10    0        26.29     1     
- 43CA CL $g|G{-n}=3 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.56 eV {I6}                                        
+ 43CA cL $g|G{-n}=3 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.56 eV {i6}                                        
  43CA  L 7968.85   17                  0.56 EV   5     1        36.82     1     
- 43CA CL $g|G{-n}=2 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.53  eV {I6}                                       
+ 43CA cL $g|G{-n}=2 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.53 eV {i6}                                        
  43CA  L 7969.45   17                  1.36 EV   15    0        37.44     1     
- 43CA CL $g|G{-n}=1000 eV 300                                                   
+ 43CA cL $g|G{-n}=1000 eV 300                                                   
  43CA  L 7972.04   17                                  1        40.09     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.33  eV {I4}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.33 eV {i4}                                        
  43CA  L 7977.9                                        0        46              
- 43CA CL $g|G{-n}=300 eV                                                        
+ 43CA cL $g|G{-n}=300 eV                                                        
  43CA  L 7980.00   17                  0.61 EV   6     0        48.24     2     
- 43CA CL $g|G{-n}=15 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.59  eV {I6}                                       
+ 43CA cL $g|G{-n}=15 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.59 eV {i6}                                        
  43CA  L 7981.42   17                                  1        49.70     2     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.15  eV {I2}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.15 eV {i2}                                        
  43CA  L 7981.59   17                  0.31 EV   5     1        49.87     2     
- 43CA CL $g|G{-n}=10 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.30  eV {I3}                                       
+ 43CA cL $g|G{-n}=10 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.30 eV {i3}                                        
  43CA  L 7989.86   17                  0.79 EV   8     0        58.34     2     
- 43CA CL $g|G{-n}=5 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.68  eV {I7}                                       
+ 43CA cL $g|G{-n}=5 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.68 eV {i7}                                        
  43CA  L 7991.74   17                  0.8 EV    1     0        60.26     2     
- 43CA CL $g|G{-n}=20 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.77  eV {I8}                                       
+ 43CA cL $g|G{-n}=20 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.77 eV {i8}                                        
  43CA  L 7996.53   17                  0.38 EV   5     0        65.17     3     
- 43CA CL $g|G{-n}=50 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.38  eV {I5}                                       
+ 43CA cL $g|G{-n}=50 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.38 eV {i5}                                        
  43CA  L 8002.06   17                                  1        70.83     3     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.21 eV {I4}                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.21 eV {i4}                                        
  43CA  L 8006.39   17                                  1        75.27     3     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.44  eV {I5}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.44 eV {i5}                                        
  43CA  L 8007.56   17                  1.19 EV   15    0        76.46     3     
- 43CA CL $g|G{-n}=10 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=1.06  eV {I12}                                      
+ 43CA cL $g|G{-n}=10 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.06 eV {i12}                                       
  43CA  L 8013.58   17                  0.44 EV   5     0        82.63     4     
- 43CA CL $g|G{-n}=200 eV {I50}                                                  
- 43CA CL $g|G{-n}|G{-|g}/|G=0.44  eV {I5}                                       
+ 43CA cL $g|G{-n}=200 eV {i50}                                                  
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.44 eV {i5}                                        
  43CA  L 8014.19   17                  0.5 EV    1     1        83.25     4     
- 43CA CL $g|G{-n}=10 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.83  eV {I10}                                      
+ 43CA cL $g|G{-n}=10 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.83 eV {i10}                                       
  43CA  L 8020.10   17                                           89.31     4     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.79  eV {I10}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.79 eV {i10}                                       
  43CA  L 8020.46   17                                           89.68     4     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.69  eV {I10}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.69 eV {i10}                                       
  43CA  L 8023.43   19                                           92.72     8     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.51 eV {I7}                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.51 eV {i7}                                        
  43CA  L 8023.71   19                                           93.00     8     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.71  eV {I8}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.71 eV {i8}                                        
  43CA  L 8025.53   19                                           94.87     8     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.47  eV {I6}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.47 eV {i6}                                        
  43CA  L 8028.49   19                  0.98 EV   15    0        97.90     8     
- 43CA CL $g|G{-n}=5 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.82  eV {I10}                                      
+ 43CA cL $g|G{-n}=5 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.82 eV {i10}                                       
  43CA  L 8033.77   20                                  1        103.3     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.40  eV {I6}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.40 eV {i6}                                        
  43CA  L 8047.14   20                  1.60 EV   15    0        117.0     1     
- 43CA CL $g|G{-n}=20 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=1.50 eV {I15}                                       
+ 43CA cL $g|G{-n}=20 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.50 eV {i15}                                       
  43CA  L 8049.19   20                  0.41 EV   8     1        119.1     1     
- 43CA CL $g|G{-n}=10 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.76  eV {I12}                                      
+ 43CA cL $g|G{-n}=10 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.76 eV {i12}                                       
  43CA  L 8052.0    10                  1.55 EV         0        122       1     
- 43CA CL $g|G{-n}=3750 eV                                                       
- 43CA CL $g|G{-n}|G{-|g}/|G=1.55  eV                                            
+ 43CA cL $g|G{-n}=3750 eV                                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.55 eV                                             
  43CA  L 8055.93   20                  0.70 EV   8     1        126.0     1     
- 43CA CL $g|G{-n}=10 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=1.23  eV {I15}                                      
+ 43CA cL $g|G{-n}=10 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.23 eV {i15}                                       
  43CA  L 8057.0    10                                  0        127       1     
- 43CA CL $g|G{-n}=11000 eV                                                      
- 43CA CL $g|G{-n}|G{-|g}/|G=1.5                                                 
+ 43CA cL $g|G{-n}=11000 eV                                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.5                                                 
  43CA  L 8057.01   20                                  1        127.1     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.03  eV {I13}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.03 eV {i13}                                       
  43CA  L 8057.40   20                                           127.5     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.72  eV {I10}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.72 eV {i10}                                       
  43CA  L 8058.28   20                                           128.4     1     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.26  eV {I15}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.26 eV {i15}                                       
  43CA  L 8061.0    3                   0.56 EV   8     1        131.2     2     
- 43CA CL $g|G{-n}=5 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.50  eV {I8}                                       
+ 43CA cL $g|G{-n}=5 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.50 eV {i8}                                        
  43CA  L 8062.1    3                                   0        132.4     2     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.87  eV {I10}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.87 eV {i10}                                       
  43CA  L 8066.0    3                   0.41 EV   8     1        136.3     2     
- 43CA CL $g|G{-n}=5 eV                                                          
- 43CA CL $g|G{-n}|G{-|g}/|G=0.38  eV {I6}                                       
+ 43CA cL $g|G{-n}=5 eV                                                          
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.38 eV {i6}                                        
  43CA  L 8073.8    3                   0.94 EV   15    0        144.3     2     
- 43CA CL $g|G{-n}=75 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.93  eV {I13}                                      
+ 43CA cL $g|G{-n}=75 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.93 eV {i13}                                       
  43CA  L 8074.5    3                   0.47 EV   8     1        145.1     2     
- 43CA CL $g|G{-n}=20 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.89  eV {I13}                                      
+ 43CA cL $g|G{-n}=20 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.89 eV {i13}                                       
  43CA  L 8075.4    3                                            146.0     2     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.67  eV {I9}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.67 eV {i9}                                        
  43CA  L 8078.3    3                                   0        148.9     2     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.44  eV {I17}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.44 eV {i17}                                       
  43CA  L 8081.0    3                                            151.6     3     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.90  eV {I12}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.90 eV {i12}                                       
  43CA  L 8086.0    3                   1.63 EV   18    0        156.8     3     
- 43CA CL $g|G{-n}=300 eV {I50}                                                  
- 43CA CL $g|G{-n}|G{-|g}/|G=1.62  eV {I18}                                      
+ 43CA cL $g|G{-n}=300 eV {i50}                                                  
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.62 eV {i18}                                       
  43CA  L 8089.3    3                                            160.2     3     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.20  eV {I14}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.20 eV {i14}                                       
  43CA  L 8090.2    4                                            161.1     4     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.53  eV {I18}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.53 eV {i18}                                       
  43CA  L 8099.2    4                                            170.4     4     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.15  eV {I14}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.15 eV {i14}                                       
  43CA  L 8103.2    10                  1.9 EV    2     0        174.4     10    
- 43CA CL $g|G{-n}=2500 eV {I500}                                                
- 43CA CL $g|G{-n}|G{-|g}/|G=1.9  eV {I2}                                        
+ 43CA cL $g|G{-n}=2500 eV {i500}                                                
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.9 eV {i2}                                         
  43CA  L 8106.0    4                   1.70 EV   18    0        177.3     4     
- 43CA CL $g|G{-n}=200 eV                                                        
- 43CA CL $g|G{-n}|G{-|g}/|G=1.69  eV {I18}                                      
+ 43CA cL $g|G{-n}=200 eV                                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.69 eV {i18}                                       
  43CA  L 8113.6    4                                            185.1     4     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.78  eV {I11}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.78 eV {i11}                                       
  43CA  L 8115.3    4                   0.56 EV   10    0        186.8     4     
- 43CA CL $g|G{-n}=300 eV                                                        
- 43CA CL $g|G{-n}|G{-|g}/|G=0.56  eV {I10}                                      
+ 43CA cL $g|G{-n}=300 eV                                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.56 eV {i10}                                       
  43CA  L 8128.2    5                   1.02 EV   14             200.0     5     
- 43CA CL $g|G{-n}=300 eV                                                        
- 43CA CL $g|G{-n}|G{-|g}/|G=1.02  eV {I14}                                      
+ 43CA cL $g|G{-n}=300 eV                                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.02 eV {i14}                                       
  43CA  L 8132.8    5                                            204.8     5     
- 43CA CL $g|G{-n}|G{-|g}/|G=1.25  eV {I15}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.25 eV {i15}                                       
  43CA  L 8134.0    5                                            206.0     5     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.87  eV {I11}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.87 eV {i11}                                       
  43CA  L 8138.1    5                                            210.2     5     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.40  eV {I6}                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.40 eV {i6}                                        
  43CA  L 8139.8    5                   1.30 EV   18    0        211.9     5     
- 43CA CL $g|G{-n}=1750 eV                                                       
- 43CA CL $g|G{-n}|G{-|g}/|G=1.33  eV {I18}                                      
+ 43CA cL $g|G{-n}=1750 eV                                                       
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.33 eV {i18}                                       
  43CA  L 8141.5    5                   0.49 EV   10    1        213.7     5     
- 43CA CL $g|G{-n}=20 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=0.94  eV {I15}                                      
+ 43CA cL $g|G{-n}=20 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.94 eV {i15}                                       
  43CA  L 8144.2    5                                            216.4     5     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.63  eV {I10}                                      
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.63 eV {i10}                                       
  43CA  L 8149.0    5                   0.33 EV   5     1        221.2     5     
- 43CA CL $g|G{-n}=260 eV                                                        
- 43CA CL $g|G{-n}|G{-|g}/|G=0.67  eV {I10}                                      
+ 43CA cL $g|G{-n}=260 eV                                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.67 eV {i10}                                       
  43CA  L 8152.2    5                   0.325 EV  60    1        224.6     5     
- 43CA CL $g|G{-n}|G{-|g}/|G=0.31 eV {I6}                                        
+ 43CA cL $g|G{-n}|G{-|g}/|G=0.31 eV {i6}                                        
  43CA  L 8157.1    5                   1.08 EV   18    0        229.6     5     
- 43CA CL $g|G{-n}=50 eV                                                         
- 43CA CL $g|G{-n}|G{-|g}/|G=1.06  eV {I18}                                      
+ 43CA cL $g|G{-n}=50 eV                                                         
+ 43CA cL $g|G{-n}|G{-|g}/|G=1.06 eV {i18}                                       
  43CA  L 8165.8                                        >1       238.5           
- 43CA CL $g|G{-n}=500 eV                                                        
+ 43CA cL $g|G{-n}=500 eV                                                        
  43CA  L 8176.0                                        >1       249             
  43CA  L 8181.0                                        1        254             
- 43CA CL $g|G{-n}=800 eV                                                        
+ 43CA cL $g|G{-n}=800 eV                                                        
  43CA  L 8186.3                                        0        259.5           
- 43CA CL $g|G{-n}=750 eV                                                        
+ 43CA cL $g|G{-n}=750 eV                                                        
  43CA  L 8201.0                                        0        274.5           
- 43CA CL $g|G{-n}=750 eV                                                        
+ 43CA cL $g|G{-n}=750 eV                                                        
  43CA  L 8201.4                                        >1       275             
  43CA  L 8204.8                                        0        278.5           
- 43CA CL $g|G{-n}=1500 eV                                                       
+ 43CA cL $g|G{-n}=1500 eV                                                       
  43CA  L 8206.8                                        1        280.5           
- 43CA CL $g|G{-n}=750 eV                                                        
+ 43CA cL $g|G{-n}=750 eV                                                        
  43CA  L 8223.0                                        >1       297             
- 43CA CL $g|G{-n}=238 eV                                                        
+ 43CA cL $g|G{-n}=238 eV                                                        
  43CA  L 8259.0                                        >1       334             
- 43CA CL $g|G{-n}=460 eV                                                        
+ 43CA cL $g|G{-n}=460 eV                                                        
  43CA  L 8263.0                                        >1       338             
- 43CA CL $g|G{-n}=550 eV                                                        
+ 43CA cL $g|G{-n}=550 eV                                                        
  43CA  L 8281.0                                        0        356.5           
- 43CA CL $g|G{-n}=1500 eV                                                       
+ 43CA cL $g|G{-n}=1500 eV                                                       
  43CA  L 8302.5                                        >1       378.5           
- 43CA CL $g|G{-n}=295 eV                                                        
+ 43CA cL $g|G{-n}=295 eV                                                        
  43CA  L 8308.8                                        >1       385             
  43CA  L 8323.0                                        0        399.5           
- 43CA CL $g|G{-n}=500 eV                                                        
+ 43CA cL $g|G{-n}=500 eV                                                        
  43CA  L 8341.0                                        0        418             
- 43CA CL $g|G{-n}=400 eV                                                        
+ 43CA cL $g|G{-n}=400 eV                                                        
  43CA  L 8348.0                                        0        425             
- 43CA CL $g|G{-n}=300 eV                                                        
+ 43CA cL $g|G{-n}=300 eV                                                        
  43CA  L 8367.4                                        >1       445             
  43CA  L 8369.4                                        >1       447             
- 43CA CL $g|G{-n}=1000 eV                                                       
+ 43CA cL $g|G{-n}=1000 eV                                                       
  43CA  L 8372.8                                        0        450.5           
- 43CA CL $g|G{-n}=1750 eV                                                       
+ 43CA cL $g|G{-n}=1750 eV                                                       
  43CA  L 8399.6                                        0        478             
- 43CA CL $g|G{-n}=750 eV                                                        
+ 43CA cL $g|G{-n}=750 eV                                                        
  43CA  L 8412.8                                        0        491.5           
- 43CA CL $g|G{-n}=1000 eV                                                       
+ 43CA cL $g|G{-n}=1000 eV                                                       
  43CA  L 8418.7                                        >1       497.5           
  43CA  L 8430.0                                        >1       509             
  43CA  L 8434.3                                        0        513.5           
- 43CA CL $g|G{-n}=5500 eV                                                       
+ 43CA cL $g|G{-n}=5500 eV                                                       
  43CA  L 8452.4                                        0        532             
- 43CA CL $g|G{-n}=6500 eV                                                       
+ 43CA cL $g|G{-n}=6500 eV                                                       
  43CA  L 8465.5                                        0        545.5           
- 43CA CL $g|G{-n}=2000 eV                                                       
+ 43CA cL $g|G{-n}=2000 eV                                                       
  43CA  L 8474.8                                        0        555             
- 43CA CL $g|G{-n}=300 eV                                                        
+ 43CA cL $g|G{-n}=300 eV                                                        
  43CA  L 8479.7                                        0        560             
- 43CA CL $g|G{-n}=500 eV                                                        
+ 43CA cL $g|G{-n}=500 eV                                                        
  43CA  L 8484.1                                        >1       564.5           
  43CA  L 8490.0                                        0        570.5           
- 43CA CL $g|G{-n}=10000 eV                                                      
+ 43CA cL $g|G{-n}=10000 eV                                                      
  43CA  L 8492.0                                        >1       572.5           
 
  43SC    ADOPTED LEVELS, GAMMAS                                  15NDS    201506
@@ -5561,8 +5561,8 @@
  43SC  L 0.0          7/2-             3.891 H   12                         C   
  43SCX L XREF=-(LMN)                                                            
  43SC2 L %EC+%B+=100$                                                           
- 43SC2 L MOMM1=+4.528 10 (2011AV01,2014STZZ)                                    
- 43SC2 L MOME2=-0.27 5 (2011AV01,2014STZZ)                                      
+ 43SC2 L MOMM1=+4.528 10 (2011Av01,2014StZZ)                                    
+ 43SC2 L MOME2=-0.27 5 (2011Av01,2014StZZ)                                      
  43SC cL $Evaluated rms charge radius=3.558 fm {I15} (2013An02)                 
  43SC cL MOMM1,MOME2$from 2011Av01 (also 2006Ga47) using laser spectroscopy.    
  43SC2cL Others: |m=+4.503 {I4}, Q=-0.208 {I22} (2006Ga47,laser spectroscopy);  
@@ -5578,7 +5578,7 @@
  43SC  L 151.79     8 3/2+             438 US    7                          FM  
  43SCX L XREF=ACEFHIKOPRSU                                                      
  43SC2 L %IT=100                                                                
- 43SC2 L MOMM1=+0.348 6 (1977MI10,2014STZZ)                                     
+ 43SC2 L MOMM1=+0.348 6 (1977Mi10,2014StZZ)                                     
  43SC cL MOMM1$TDPAD method (1977Mi10)                                          
  43SC cL $Adopted (by 1977En02) spectroscopic factor S=0.35 {I6}                
  43SC2cL (proton stripping)                                                     
@@ -5656,7 +5656,7 @@
  43SCX L XREF=CEFHIKR                                                           
  43SC cL J$stretched E2 |g to 3/2+                                              
  43SC  G   456.73  10 39.4   15 M1+E2    -0.23    4                             
- 43SC CG RI$26 2 in (p,|g) E=res seems discrepant and is not included in        
+ 43SC cG RI$26 {I2} in (p,|g) E=res seems discrepant and is not included in     
  43SC2cG averaging                                                              
  43SCB G BM1W=0.06 3$BE2W=46 24                                                 
  43SC  G     1185.6 1 100     2  E2                                             
@@ -5692,8 +5692,8 @@
  43SC cL J$L({+3}He,d)=L(d,n)=1. Anisotropic |g(|q) rules out 1/2               
  43SC  G     631.8    100    7  M1+E2    -0.22   7                              
  43SCB G BM1W=2.1 8$                                                            
- 43SC CG $BE2W=720 +1230-470 as compared to RUL(E2)=300 suggests                
- 43SC2CG |d(E2/M1)|<0.15                                                        
+ 43SC cG $B(E2)(W.u.)=720 {I+1230-470} as compared to RUL(E2)=300 suggests      
+ 43SC2cG |d(E2/M1)|<0.15                                                        
  43SC  G      955.6   41     10 [E1]                                            
  43SCB G BE1W=0.006 3                                                           
  43SC  G     1338.7   85     7  M1+E2    -0.22   7                              
@@ -5722,7 +5722,7 @@
  43SCX L XREF=CEFHIKT                                                           
  43SC cL J$L(p,t)=5 from 7/2-; |DJ=2, E2 to 5/2+; M1+E2 |g to 7/2+              
  43SC  G   595.1   1  37.5   10 M1+E2    -0.19   4                              
- 43SC CG RI$19 2 in (p,|g) E=res seems discrepant and is not included in        
+ 43SC cG RI$19 {I2} in (p,|g) E=res seems discrepant and is not included in     
  43SC2cG averaging                                                              
  43SCB G BM1W=0.011 3$BE2W=3.3 16                                               
  43SC  G     1051.9 1 100     3  E2                                             
@@ -5925,8 +5925,8 @@
  43SC  G   1157.5  1  100        E2                                             
  43SCB G BE2W=5.4 7                                                             
  43SC  L 3123.73   15 19/2-            472 NS    4                          C   
- 43SC2 L MOMM1=+3.122 7 (1978HA07,2014STZZ)                                     
- 43SC2 L MOME2=0.199 14 (1981DA06,2014STZZ,2013STZZ)                            
+ 43SC2 L MOMM1=+3.122 7 (1978Ha07,2014StZZ)                                     
+ 43SC2 L MOME2=0.199 14 (1981Da06,2014StZZ,2013StZZ)                            
  43SCX L XREF=CDEFGHIJSTU                                                       
  43SC cL J$L(p,t)=6 from 7/2-; |DJ=2, E2 |g to 15/2-                            
  43SC cL MOMM1,MOME2$TDPAD method (1978Ha07,1981Da06).                          
@@ -7404,7 +7404,7 @@
  43SC cL J$L(d,n)=3                                                             
  43SC  L 10856.18  19 (27/2-)                                                   
  43SCX L XREF=CF                                                                
- 43SC cL J$|DJ=1 D |gs to (25/2-) and (25/2)+                                   
+ 43SC cL J$|DJ=1 d |gs to (25/2-) and (25/2)+                                   
  43SC  G 771.6     4 10.3    12                                                 
  43SC  G 860.4     2 12.2    20 D                                               
  43SC  G 3497.0    1 100     4  D                                               
@@ -7551,11 +7551,11 @@
  43SC  H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 126, 1 (2015)$       
  43SC2 H CUT=31-Mar-2015$                                                       
  43SC c  1987Ho14: {+43}Ti nuclides were produced by the {+40}Ca(|a,n) reaction 
- 43SC2c  with an 18 MeV alpha beam from the MC-20 cyclotron of the University of
- 43SC3c  Jyvaskyla. |b-rays were detected by a 500 |mm, 300 mm{+2} Si(Au)       
- 43SC4c  surface-barrier detector and |g-rays by a 15.5% Ge detector. Measured  
- 43SC5c  E|g, I|g, E(|b). Deduced levels,  |b- and |g-branchings, T{-1/2}.      
- 43SC6c  Comparison with shell-model calculations                               
+ 43SC2c  with an 18 MeV alpha beam from the |a(M)-20 cyclotron of the           
+ 43SC3c  University of Jyvaskyla. |b-rays were detected by a 500 |mm, 300       
+ 43SC4c  mm{+2} Si(Au) surface-barrier detector and |g-rays by a 15.5% Ge       
+ 43SC5c  detector. Measured E|g, I|g, E(|b). Deduced levels,  |b- and           
+ 43SC6c  |g-branchings, T{-1/2}. Comparison with shell-model calculations       
  43SC c  Others:                                                                
  43SC c  T{-1/2} and isotopic identification: 1967Al08, 1963Va37, 1961Ja22      
  43SC2c  (also 1960Ja12), 1954Ty33, 1948Sc20                                    
@@ -7565,8 +7565,8 @@
  43SC2cE at 472.7 giving an unrealistic log| {Ift}=6.3 for 7/2- to 3/2-.        
  43SC3cE This imbalance is due either to missing |g transitions to              
  43SC4cE the 472.7 level or to intensity problems in the |g-rays involved.      
- 43SC5cE Due to the large difference between the Q-value and the energy of      
- 43SC6cE highest populated level, this decay scheme seems incomplete.           
+ 43SC5cE Due to the large difference between the Q(|b{+-})value and the energy  
+ 43SC6cE of highest populated level, this decay scheme seems incomplete.        
  43SC cG M,MR$Multipolarities and mixing ratios from Adopted Gammas             
  43SC cG RI(A)$Estimated (evaluators) from log| {If{+1u}t}>8.5 and I|g(2137|g)  
  43SC cL E$From least-squares fit to E|g data                                   
@@ -7604,9 +7604,9 @@
  43SCS E EAV=1808.4 34$CK=0.002592 14$CL=0.0002605 1$CM+=4.436E-5 24            
  43SC  G     1882.5 3 5.9     8                                                 
  43SC  L     1963.0 4  (3/2,5/2)-                                               
- 43SC CL J$LOGFT=6.35 20 from 7/2- parent state disfavors 3/2, but              
- 43SC2CL the level is weakly populated and this argument is not strong enough   
- 43SC3CL to reject 3/2 which is supported by L-transfers in other experiments   
+ 43SC cL J$log| {Ift}=6.35 {I20} from 7/2- parent state disfavors 3/2, but      
+ 43SC2cL the level is weakly populated and this argument is not strong enough   
+ 43SC3cL to reject 3/2 which is supported by L-transfers in other experiments   
  43SC  E               0.022 10  7.E-5 3   6.35  20              0.022    10    
  43SCS E EAV=1769.5 34$CK=0.002755 15$CL=0.0002768 1$CM+=4.71E-5 3              
  43SC  G     1490.2 2 0.5     2 M1+E2    +0.21   6                              
@@ -7686,7 +7686,7 @@
  43SC2c  DWBA calculations                                                      
  43SC c  1963La04: E=20 MeV or less. Measured |s(|q) for selected groups.       
  43SC2c  A total of 14 groups reported                                          
- 43SC c  1961Ma03: E=21 MeV. Measured Q-value.                                  
+ 43SC c  1961Ma03: E=21 MeV. Measured Q(|b{+-})value.                           
  43SC t    --------------------------------------------                         
  43SC t        Relative total cross sections (1987Fr09)                         
  43SC t            Level      cross section                                     
@@ -7858,7 +7858,7 @@
  43SC PN                                                                     7  
  43SC  L 0.0         7/2-                                                       
  43SC  L 151.6     3 3/2+              438 US    7                              
- 43SC2 L G=+0.232 4 (1977MI10)                                                  
+ 43SC2 L G=+0.232 4 (1977Mi10)                                                  
  43SC cL T$470 |ms {I20} (1965De15), 435 |ms {I7} (1964Ho14)                    
  43SC  G 151.6        100       M2                      0.0406                  
  43SC cG M$from |a(K)(expt)=0.031 {I2}, K/L(expt)=9.0 {I7} (1966WaZW)           
@@ -8118,7 +8118,7 @@
  43SC  L 3123.2    3  19/2-            473 NS    5                              
  43SC cL T$from 1978Ha07. Others: 450 ns {I14} (1971Na10), 0.5 |ms {I1}         
  43SCxcL (1970Sa24)                                                             
- 43SC2 L G=+0.3286 7 (1978HA07)                                                 
+ 43SC2 L G=+0.3286 7 (1978Ha07)                                                 
  43SC cL G$other: +0.331 {I2} (1971Na10)                                        
  43SC  G 135.8     2  100                                                       
  43SC cG E$from 1970Sa24                                                        
@@ -9405,7 +9405,7 @@
  43SC  H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 126, 1 (2015)$       
  43SC2 H CUT=31-Mar-2015$                                                       
  43SC c  Target {+42}Ca J|p=0+                                                  
- 43SC c  1971Bo04: E=5.0-6.05 MeV deuteron beam was produced from the CN Van de 
+ 43SC c  1971Bo04: E=5.0-6.05 MeV deuteron beam was produced from the |eN Van de
  43SC2c  Graaff at the Hahn-Meitner-Institute, Berlin. Target of a 100          
  43SC3c  |mg/cm{+2} CaCO{-3} enriched to 92%. Neutron energy was measured by    
  43SC4c  time-of-flight, FWHM|?100 keV. Measured |s(E{-n},|q). Deduced levels,  
@@ -9526,12 +9526,12 @@
  43SC  H TYP=FUL$AUT=BALRAJ SINGH AND JUN CHEN{+#}$CIT=NDS 126, 1 (2015)$       
  43SC2 H CUT=31-Mar-2015$                                                       
  43SC c  1971Bo04 (also 1967LyZY): E=18 MeV {+3}He beam was produced from the   
- 43SC2c  EN Tandem Van de Graaff of the Max-Planck-Institut, Heidelberg. Target 
- 43SC3c  enriched {+42}Ca metal foil. Deuterons were momentum analyzed with a   
- 43SC4c  broad-range magnetic spectrograph and detected by a |DE-E counter      
- 43SC5c  telescope, overall FWHM=20 keV. Measured |s(E{-d},|q). Deduced levels, 
- 43SC6c  J, |p, L, spectroscopic factors from DWBA analysis. The uncertainty in 
- 43SC7c  cross sections is expected to be about 25%.                            
+ 43SC2c  E(n) Tandem Van de Graaff of the Max-Planck-Institut, Heidelberg.      
+ 43SC3c  Target enriched {+42}Ca metal foil. Deuterons were momentum analyzed   
+ 43SC4c  with a broad-range magnetic spectrograph and detected by a |DE-E       
+ 43SC5c  counter telescope, overall FWHM=20 keV. Measured |s(E{-d},|q). Deduced 
+ 43SC6c  levels, J, |p, L, spectroscopic factors from DWBA analysis. The        
+ 43SC7c  uncertainty in cross sections is expected to be about 25%.             
  43SC c  1968Br08: E=16.5 MeV. A total of 50 groups                             
  43SC2c  reported, but about 15 groups not confirmed by 1971Bo04                
  43SC c  1966Sc17: E=11 MeV {+3}He beam was produced from the tandem Van de     
@@ -9708,7 +9708,7 @@
  43SC cL E(C)$|s(|q) is similar to 1+ to 0+ spin-flip transitions               
  43SC cL E(X)$Possible contaminant                                              
  43SC cL E(Y)$Average of 4234 {I8} (1971Be29) and 4226 {I8} (1971Al19).         
- 43SC2cL Strongest transition. Interpreted as |D(T)=0 transition                
+ 43SC2cL Strongest transition. Interpreted as |D(t)=0 transition                
  43SC3cL to the IAS of {+43}Ca g.s. Coulomb-displacement energy=7238 {I4}       
  43SCxcL (1971Be29)                                                             
  43SC cL E(Z)$Probable IAS of 593, 3/2- in {+43}Ca                              
@@ -10265,9 +10265,9 @@
  43SC cG $POL=+0.26 {I6}. ADO=1.41 {I3}                                         
  43SC  L 3123.4     4  19/2-            469 NS   4                          B   
  43SC2 L FLAG=G                                                                 
- 43SC2 L MOME2=0.199 14 (1981DA06)                                              
+ 43SC2 L MOME2=0.199 14 (1981Da06)                                              
  43SC cL MOME2$time differential perturbed angular distribution method          
- 43SC2 L G=0.3279 19 (1994ZH43)                                                 
+ 43SC2 L G=0.3279 19 (1994Zh43)                                                 
  43SC  G 135.8     2  40.6      E2                                          D   
  43SC cG RI$34.3 (1976Po03)                                                     
  43SC cG $ADO=2.18 {I17}                                                        
@@ -10644,7 +10644,7 @@
  43SC2 H CUT=31-Mar-2015$                                                       
  43SC c  1967Mc07: (p,n): E=4.0-5.5 MeV proton beam was produced from the SUNI  
  43SC2c  5.5 MV Van de Graaff accelerator. Target of CaO evaporated onto 0.025  
- 43SC3c  cm tantalum discs 2.5 cm in diam. Neutrons were detected by a NE 213   
+ 43SC3c  cm tantalum discs 2.5 cm in diam. Neutrons were detected by a Ne 213   
  43SC4c  liquid scintillator. Measured |s(E{-n}). Deduced levels.               
  43SC c  1960Mc12: (p,n): E<4.9 MeV. Measured |s(E). Deduced levels.            
  43SC c  1971De17: (p,n): E<5.6 MeV. Measured |s(E).                            
@@ -10775,7 +10775,7 @@
  43TI PN                                                                     6  
  43TI  L 0            7/2-             509 MS    5                              
  43TI2 L %EC+%B+=100$ %ECP=?                                                    
- 43TI2 L MOMM1=0.85 2 (1993MA67,2014STZZ)                                       
+ 43TI2 L MOMM1=0.85 2 (1993Ma67,2014StZZ)                                       
  43TIX L XREF=ABCDE                                                             
  43TI cL MOMM1$|b-NMR in Pt (1993Ma67,1993Ma72,1992Ma63)                        
  43TI cL J$log| {Ift}=3.56 to 7/2- g.s. of {+43}Sc (super-allowed transition).  
@@ -10847,8 +10847,8 @@
  43TI  G  1094.0               [E2]                                             
  43TI  L 3066.4    10   (19/2-)        556 NS    6                              
  43TIX L XREF=BC                                                                
- 43TI2 L MOMM1=+7.22 1 (1978HA07,2014STZZ)                                      
- 43TI2 L MOME2=0.33 8 (1981DA06,2014STZZ,2013STZZ)                              
+ 43TI2 L MOMM1=+7.22 1 (1978Ha07,2014StZZ)                                      
+ 43TI2 L MOME2=0.33 8 (1981Da06,2014StZZ,2013StZZ)                              
  43TI cL MOMM1$TDPAD (1978Ha07)                                                 
  43TI cL MOME2$TDPAD (1981Da06; original value of 0.30 {I7} re-evaluated to     
  43TI2cL 0.33 {I8} by 2013StZZ                                                  
@@ -10966,7 +10966,7 @@
  43TI2 H CUT=31-Mar-2015$                                                       
  43TI c  2007Do17: Fragmentation reaction used to produce {+44}Cr isotope at    
  43TI2c  SISSE/LISE3 facility in GANIL. Primary beam: {+58}Ni{+26+} at 74.5     
- 43TI3c  MeV/nucleon; target=natural Ni. Fragment separator=ALPHA-LISE3.        
+ 43TI3c  MeV/nucleon; target=natural Ni. Fragment separator=|a-LISE3.           
  43TI4c  Fragment identification by energy loss, residual energy and time-of-   
  43TI5c  flight measurements using two micro-channel plate (MCP) detectors and  
  43TI6c  Si detectors. Double-sided silicon-strip detectors (DSSSD) and a thick 
@@ -11099,7 +11099,7 @@
  43V 2 H CUT=31-Mar-2015$                                                       
  43V  c  2007Do17: E=74.5 MeV/nucleon {+58}Ni{+26+} beam was produced at        
  43V 2c  SISSE/LISE3 facility in GANIL. Target of natural Ni. Fragments were    
- 43V 3c  selected by the separator ALPHA-LISE3 and identified by energy loss,   
+ 43V 3c  selected by the separator |a-LISE3 and identified by energy loss,      
  43V 4c  residual energy and time-of-flight measurements using two micro-channel
  43V 5c  plate (MCP) detectors and Si detectors. Double-sided silicon-strip     
  43V 6c  detectors (DSSSD) and a thick Si(Li) detector were used to detect      
@@ -11137,14 +11137,14 @@
  43CR3c  telescope. Measured T{-1/2}, E(p), I(p)                                
  43CR c  2007Do17: E=74.5 MeV/nucleon {+58}Ni was produced at the SISSI-LISE3   
  43CR2c  facility of GANIL, incident on a natural nickel target of 250          
- 43CR3c  mg/cm{+2}. Fragments were selected by the ALPHA-LISE3 separator,       
+ 43CR3c  mg/cm{+2}. Fragments were selected by the |a-LISE3 separator,          
  43CR4c  identified by two micro-channel plate (MCP) detectors and detected in a
  43CR5c  detection setup consisting of silicon and germanium detectors. Measured
  43CR6c  |b-delayed proton and |g spectra, branching ratios, half-life.         
  43CR c  2011Po01: E=161 MeV/nucleon {+58}Ni beam was produced at the NSCL,     
  43CR2c  MSU, incident on a target of 800 mg/cm{+2} natural nickel foil.        
  43CR3c  Reaction products were separated by the A1900 fragment separator and   
- 43CR4c  identified by time-of-flight (TOF) and energy-loss. Decays were detecte
+ 43CR4c  identified by time-of-flight (tof) and energy-loss. Decays were detecte
  43CR5c  using the Optical Time Projection Chamber (OTPC). Measured Ep, Ip,     
  43CR6c  branching ratios for difference decay modes. Deduced half-life.        
  43CR c  2012Au08 (also 2012As02): {+43}Cr nuclei produced in the reaction      
@@ -11166,8 +11166,8 @@
  43CR  L 0             (3/2+)            21.2 MS 7                              
  43CR2 L %EC+%B+=100$ %ECP=79.3 30 (2012Au08)$ %EC2P=11.6 10 (2012Au08)$        
  43CR2 L %EC3P=0.13 +18-8 (2012Au08)                                            
- 43CR CL $ Other: %EC+%B+=12 4, %ECP=81 4, %|e2P=7.1 4, %|e3p=0.08 3            
- 43CR2CL (2011Po01)                                                             
+ 43CR cL $Other: %|e+%|b{++}=12 {I4}, %|ep=81 {I4}, %|e2P=7.1 {I4}, %|e3p=0.08  
+ 43CR2cL {I3} (2011Po01)                                                        
  43CR cL $%|b{++}|a=?                                                           
  43CR cL $%|b{++}p=23 {I6} and %|b{++}2p=6 {I5} from 1992Bo37. %|b{++}p+%|b{++} 
  43CR2cL 2p=12 {I4} to the IAS (1992Bo37). Search for |b delayed |a decay proved
@@ -11235,12 +11235,12 @@
  43CR7c  {+45}Fe ions and their decay products induce ionizing electrons along  
  43CR8c  their trajectories which result in a camera signal, and a              
  43CR9c  photo-multiplier signal which are used to reconstruct the particle     
- 43CRAC  momentum. Two DGF-4C modules record |DE and time-of-flight information.
- 43CRBC  Measured decay particle spectra, half-lives, branching ratios and      
- 43CRCC  angular and energy correlations between the two protons emitted from   
- 43CRDC  the {+45}Fe ground state.                                              
+ 43CRAc  momentum. Two dgf-4C modules record |DE and time-of-flight information.
+ 43CRBc  Measured decay particle spectra, half-lives, branching ratios and      
+ 43CRCc  angular and energy correlations between the two protons emitted from   
+ 43CRDc  the {+45}Fe ground state.                                              
  43CR c  2007Gi10: {+45}Fe nuclei produced in the reaction Ni({+58}Ni,X) at the 
- 43CR2c  SISSI-ALPHA-LISE3 facility at GANIL. Two individual protons observed   
+ 43CR2c  SISSI-|a-LISE3 facility at GANIL. Two individual protons observed      
  43CR3c  for the first time in a 2-proton decay mode using a time-projection    
  43CR4c  chamber. Measured half-life and total decay energy. A total of ten     
  43CR5c  {+45}Fe implantations were recorded                                    
