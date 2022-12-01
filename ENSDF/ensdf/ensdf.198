@@ -21,14 +21,14 @@
 198  9c  presented in this evaluation. In addition, Q values have been updated  
 198  ac  based on 2012Wa38.                                                     
 198   c  CUT$All data available before December 2015 have been considered.      
-198   c  The statistical analysis of |g-ray data has been carried out using     
-198  2c  the Avetools code, and the deduced level schemes using GTOL code. The  
-198  3c  direct feedings to excited states in |b{+-} and |e decays have         
-198  4c  generally been computed from I(|g+ce) intensity balances at each       
+198   c  COMM$The statistical analysis of |g-ray data has been carried out      
+198  2c  using the Avetools code, and the deduced level schemes using GTOL      
+198  3c  code. The direct feedings to excited states in |b{+-} and |e decays    
+198  4c  have generally been computed from I(|g+ce) intensity balances at each  
 198  5c  level; the associated log| {Ift} values have been calculated using the 
-198  6c  LOGFT code. The total internal conversion coefficients given here for  
-198  7c  the assigned multipolarities and mixing ratios are                     
-198  8c  theoretical values calculated using the BRICC code.                    
+198  6c  log| {Ift} code. The total internal conversion coefficients given here 
+198  7c  for the assigned multipolarities and mixing ratios are theoretical     
+198  8c  values calculated using the BRICC code.                                
 198   C  CIT$NDS 133, 221 (2016)                                                
 198   c  FUND$Supported by the China Institute of Atomic Energy, China          
 
@@ -1671,7 +1671,7 @@
 198AUxc  measured.                                                              
 198AU c  See {+197}Au(n,|g): Res: C{-6}D{-6}, TAC datasets for energies and     
 198AU2c  parameters of neutron resonances from 0.00491-5.0122 keV               
-198AU C  197AU(N,G) E=RES: 2010MA18 (RESONANCES FROM 0.00491-5.0122 KEV)        
+198AU c  {+197}Au(n,|g) E=res: 2010Ma18 (resonances from 0.00491-5.0122 keV)    
 198AU  XA198AU IT DECAY (2.272 D)                                               
 198AU  XB195PT(A,P)                                                             
 198AU  XC196PT(A,NP)                                                            
@@ -1710,13 +1710,13 @@
 198AU2cG 1983LoZV, 1991BaZS, 1990Ni03, and 1997HeZZ.                            
 198AU cG           For unplaced gammas: see {+197}Au(n,|g) E=thermal            
 198AUxcG (1996Ma70,1996Ma75).                                                   
-198AU CG E         The primary G's from the capture state for thermal neutron   
-198AU2CG  capture are not included here. See the                                
-198AU3CG three 197AU(N,G) data sets for these data.                             
+198AU cG E         The primary |g's from the capture state for thermal neutron  
+198AU2cG capture are not included here. See the                                 
+198AU3cG three {+197}Au(n,|g) data sets for these data.                         
 198AU cG E,RI$From secondary |g's in {+197}Au(n,|g), except as                  
 198AU2cG noted. The intensities are relative photon branching from each level.  
 198AU cG E(D),RI(D)$From {+198}Au IT decay (2.272 d)                            
-198AU CG E(C),RI(C)$From {+197}Au(n,|g) E=2,24 KEV: ^Sec                        
+198AU cG E(C),RI(C)$From {+197}Au(n,|g) E=2,24 keV: Sec                         
 198AU cG M,MR      From internal-conversion electron measurements               
 198AU2cG in {+197}Au(n,|g) (1996Ma70,1996Ma75), except as noted.                
 198AU cG M(W)$From J|p between transition levels.                               
@@ -3149,7 +3149,7 @@
 198AU2 L FLAG=E                                                                 
 198AU  L 17135     5  0+                                                        
 198AUX L XREF=L                                                                 
-198AU CL J         IAS(198PT GS).                                               
+198AU cL J         IAS({+198}Pt g.s.).                                          
 
 198AU    198AU IT DECAY (2.272 D)      1972CU06,1973PA08,1975MA3016NDS    201603
 198AU  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 133, 221 (2016)$  
@@ -3209,7 +3209,7 @@
 198AU3 G FLAG=M$                                                                
 198AU cG           |a(K)exp=0.83 {I15}                                          
 198AU cG M         M1+(E2) from |g anisotropy I|g(|q,t) in Ni (1975Ma30)        
-198AU2cG with |d=-0.10 5                                                        
+198AU2cG with |d=-0.10 {I5}                                                     
 198AU  L     645.9217                                                          S
 198AU cL E         Possible a proposed 646 level could resolve intensity        
 198AU2cL imbalance at the 312 level. It could be fed directly from the isomer,  
@@ -3234,7 +3234,7 @@
 198AU  L      811.715(12-)             2.272 D   16                          M  
 198AU2 L FLAG=A$MOMM1=(+)5.85 9 (2005St24)                                      
 198AU3 L %IT=100$                                                               
-198AU CL           MOMM1 from NMR/^ON (2005ST24)                                
+198AU cL           |m from NMR/ON (2005St24)                                    
 198AU cL           No |b{+-} or |e branching observed (1972Cu06,1973Pa08)       
 198AU  G 115.2     150.052   5 (M4)                    2.49E3 22             C  
 198AUS G KC=185 5$LC=1620 150$MC=530 50$NC+=160 15                              
@@ -3269,8 +3269,8 @@
 198AU2c  (CP)(|g) (1978Li22)                                                    
 198AU c  |g|g(t) measurements, see 1993Pe04.                                    
 198AU c  |g|g-coin measurements, see 1995Bo41, 1995BoZY, 1978Li22, and 1975Mi05.
-198AU CL E         Below 1560.4 KEV, energies are from a least-squares fit to   
-198AU2CL G-ray energies.                                                        
+198AU cL E         Below 1560.4 keV, energies are from a least-squares fit to   
+198AU2cL |g-ray energies.                                                       
 198AU cL T         From |g|g(t) (1993Pe04), except as noted.                    
 198AU cL T(T)      From Adopted Levels.                                         
 198AU cL J         J|p are from circular polarization of                        
@@ -5749,7 +5749,7 @@
 198AU2c  Reported energy and |G of IAS in {+198}Au: E=17.135 MeV {I5},          
 198AU3c  |G=173 keV {I4}.                                                       
 198AU  L 17135     5  0+                                                        
-198AU CL J         IAS(198PT GS).                                               
+198AU cL J         IAS({+198}Pt g.s.).                                          
 
 198AU    197AU(N,G) E=RES:PRIMARY      1973LO11                  16NDS    201603
 198AU  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 133, 221 (2016)$  
@@ -5929,7 +5929,7 @@
 198AU cL E(C)$|G{-n} and |G{-|g} parameters should be taken with caution        
 198AU cL S(D)$Average value from TAC and C{-6}D{-6} detectors                   
 198AU cL S(E)$Value should be treated with caution                              
-198AU CL J$FROM L-VALUE FOR NEUTRON RESONANCES.                                 
+198AU cL J$From L-value for neutron resonances.                                 
 198AU  L SN+0.00491   2+                               0        8.5             
 198AU cL $E(n)=0.004905 keV                                                     
 198AU2 L WIDTHN=0.0152 EV       $ WIDTHG=0.124 EV      $                        
@@ -6491,7 +6491,7 @@
 198AU cL E(B)$ |G{-|g} parameter should be taken with caution                   
 198AU cL E(C)$ |G{-n} and |G{-|g} parameters should be taken with caution       
 198AU cL E(D)$ Average value from TAC and C{-6}D{-6} data                       
-198AU CL J$FROM L-VALUE IN NEUTRON RESONANCES.                                  
+198AU cL J$From L-value in neutron resonances.                                  
 198AU  L SN+0.00491   2+                               0        8.5             
 198AU cL $E(n)=0.004905 keV                                                     
 198AU2 L WIDTHN=0.0152 EV     $ WIDTHG=0.124 EV    $                            
@@ -7033,18 +7033,18 @@
 198AU    197AU(N,G) E=2,24 KEV: SEC    1989MA11                  16NDS    201603
 198AU  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 133, 221 (2016)$  
 198AU2 H CUT=1-Dec-2015$                                                        
-198AU C  Target JPI=3/2+.                                                       
-198AU C  Measured neutron binding energy SN=6512.26 KEV 10.                     
-198AU C  E=2,24 KEV average resonance neutron capture (^ARC). Measured EG, IG   
-198AU2C  with SILI. Level G-decay scheme of 198AU is based on                   
-198AU3C  other experimental information (1975MI05) and especially on new precise
-198AU2C  data of 1989MA11.                                                      
-198AU CL E         From EG's by using least-squares fit to data.                
-198AU CL J         From Adopted Levels.                                         
-198AU CL J(A)      Other: 0-,3- (1989MA11)                                      
-198AU CL J(B)      From S-WAVE neutron capture                                  
-198AU CG RI        %IG relative intensities from each level.                    
-198AU CG M,MR$From Adopted Gamma radiations.                                    
+198AU c  Target J|p=3/2+.                                                       
+198AU c  Measured neutron binding energy S(n)=6512.26 keV {I10}.                
+198AU c  E=2,24 keV average resonance neutron capture (ARC). Measured E|g, I|g  
+198AU2c  with Si(Li). Level |g-decay scheme of {+198}Au is based on             
+198AU3c  other experimental information (1975Mi05) and especially on new precise
+198AU2c  data of 1989Ma11.                                                      
+198AU cL E         From E|g's by using least-squares fit to data.               
+198AU cL J         From Adopted Levels.                                         
+198AU cL J(A)      Other: 0-,3- (1989Ma11)                                      
+198AU cL J(B)      From s-wave neutron capture                                  
+198AU cG RI        %I|g relative intensities from each level.                   
+198AU cG M,MR$From Adopted Gamma radiations.                                    
 198AU PN                                                                     7  
 198AU  L 0.0         2-                                                         
 198AU  L      55.21 31-                                                         
@@ -7560,9 +7560,9 @@
 198HG  H TYP=FUL$AUT=Huang Xiaolong and Kang Mengxiao$CIT=NDS 133, 221 (2016)$  
 198HG2 H CUT=1-Dec-2015$                                                        
 198HG  Q -3460     808485    3 7102.8  5 1382.8  9     2012Wa38                 
-198HG C  198PT CAN DECAY BY DOUBLE B- DECAY TO 198HG. UPPER LIMITS ON           
-198HG2C  198PT HALF-LIFE HAVE BEEN MEASURED. FOR DETAILS,                       
-198HG3C  SEE T1/2 COMMENT FOR GS OF 198PT IN Adopted Levels FOR 198PT           
+198HG c  {+198}Pt can decay by double |b{+-} decay to {+198}Hg. Upper limits on 
+198HG2c  {+198}Pt half-life have been measured. For details,                    
+198HG3c  see T{-1/2} comment for g.s. of {+198}Pt in Adopted Levels for {+198}Pt
 198HG  XA198AU B- DECAY (2.6941 D)                                              
 198HG  XB198TL EC DECAY (5.3 H)                                                 
 198HG  XC198TL EC DECAY (1.87 H)                                                
@@ -7610,8 +7610,8 @@
 198HG2cG transition levels.                                                     
 198HG cG RI        Relative photon branching from each level                    
 198HG DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198HG CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198HG2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198HG cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198HG2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198HG PN                                                                     6  
 198HG  L 0.0         0+                STABLE                                   
 198HG3 L FLAG=N$                                                                
@@ -8243,8 +8243,8 @@
 198HG c  1971Be09: measure E|g, I|g, I(ce), |g|g(|q), ce|g-(t), X|g-(t) with    
 198HG2c  Ge(Li)-NaI(Tl), Ge(Li)-Ge(Li), and Ge(Li).                             
 198HG DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198HG CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198HG2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198HG cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198HG2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198TL  P 0.0         2-                5.3 H     5              3460      80    
 198HG  N 0.106     100.106   101.0       1.0                                    
 198HG cN NR        Assuming I(|e+|b{++})(to g.s.)|?2.98                         
@@ -8269,42 +8269,62 @@
 198HG cL           |g|g(|q) measured for the levels with 1048.5, 1087.7,        
 198HG2cL 1401.5, 1419.4, 1548.5, 1612.4, 1832.6, 1847.2, 1858.8, 1899.4,        
 198HG3cL 1901.52360.8, and 2451.8                                               
-198HG TG                                                                        
-198HG TG                                                                        
-198HG TG $      |g|g(|q)-directional correction measurements                    
-198HG TG $--------------------------------------------------------------        
-198HG TG                                                                        
-198HG TG $Level   Cascade      A2           A4           |d(D+Q)     Refs.      
-198HG TG $------  --------   ---------    ---------    ---------  ---------     
-198HG TG $1048.4  637-412     +0.100 10    -0.006 15    |@         1969BeZR     
-198HG TG                     +0.112 15    +0.020 20    |@         1971Pa06      
-198HG TG                     +0.094  9    +0.002 15    |@         1971Be09      
-198HG TG $1087.8  676-412     -0.333  9    +0.232 13    +1.43 14  1964Sa11      
-198HG TG                     -0.281 12    +0.202 16    |?+1.1     1969BeZR      
-198HG TG                     -0.290 16    +0.194 23    +1.07 14  1971Pa06       
-198HG TG                     -0.287 10    +0.194 17    |?+1.1     1971Be09      
-198HG TG $1401.5  989-412     +0.52  22    +0.74  32    |@         1971Be09     
-198HG TG $1419.3 {I1008}-412     +0.260 50    -0.080 70              1969BeZR   
-198HG TG                     +0.220 40    -0.120 80    |?+1.3     1971Pa06      
-198HG TG                     +0.220 40    -0.070 60              1971Be09       
-198HG TG $1612.7 {I1201}-412     +0.390 21    +0.040 30    |?-0.26    1969BeZR  
-198HG TG                     +0.350 30    +0.030 40    -0.16 7   1971Pa06       
-198HG TG                     +0.421 17    +0.017 23    -0.26 2   1971Be09       
-198HG TG $1635.6  587-636     -0.058 15    +0.033 20              1971Be09      
-198HG TG $1832.5 {I1421}-412     +0.385 23    +0.050 30    |?-0.26    1969BeZR  
-198HG TG                     +0.370 30    +0.050 40    -0.19 7   1971Pa06       
-198HG TG                     +0.363 17    +0.021 24    -0.18 3   1971Be09       
-198HG TG $1847.2  798-412     +0.270 60    -0.250 90    -3 1      1971Be09      
-198HG TG $       1436-412     +0.054 36    -0.006 50    +0.15 5   1971Be09      
-198HG TG                     +0.020 50    +0.080 80              1971Pa06       
-198HG TG $1858.9 {I1447}-412     +0.387 31    +0.056 43    -0.20 5   1971Be09   
-198HG TG                     +0.420 50    +0.110 80    -0.8 5    1971Pa06       
-198HG TG $1901.4 {I1489}-412     +0.400 40    +0.015 56    -0.225 75 1971Be09   
-198HG TG $2360.6 {I1312}-412     -0.066 24    +0.026 34    -0.09 3   1971Be09   
-198HG TG $       1312-636     -0.066 22    +0.030 30    |?0        1971Be09     
-198HG TG $2451.9 {I2040}-412     -0.215 24    -0.031 32              1971Be09   
-198HG TG                                                                        
-198HG TG                                                                        
+198HG tG                                                                        
+198HG tG                                                                        
+198HG tG $      |g|g(|q)-directional correction measurements                    
+198HG tG $--------------------------------------------------------------        
+198HG tG                                                                        
+198HG tG $Level   Cascade      A{-2}           A{-4}           |d(D+Q)     Refs.
+198HG tG $------  --------   ---------    ---------    ---------  ---------     
+198HG tG $1048.4  {I637}-412     +0.100 {I10}    -0.006 {I15}    |@         1969
+198HG+tG BeZR                                                                   
+198HG tG                     +0.112 {I15}    +0.020 {I20}    |@         1971Pa06
+198HG tG                     +0.094  {I9}    +0.002 {I15}    |@         1971Be09
+198HG tG $1087.8  {I676}-412     -0.333  {I9}    +0.232 {I13}    +1.43 {I14}  19
+198HG+tG 64Sa11                                                                 
+198HG tG                     -0.281 {I12}    +0.202 {I16}    |?+1.1     1969BeZR
+198HG tG                     -0.290 {I16}    +0.194 {I23}    +1.07 {I14}  1971Pa
+198HG+tG 06                                                                     
+198HG tG                     -0.287 {I10}    +0.194 {I17}    |?+1.1     1971Be09
+198HG tG $1401.5  {I989}-412     +0.52  {I22}    +0.74  {I32}    |@         1971
+198HG+tG Be09                                                                   
+198HG tG $1419.3 {i1008}-412     +0.260 {I50}    -0.080 {I70}              1969B
+198HG+tG eZR                                                                    
+198HG tG                     +0.220 {I40}    -0.120 {I80}    |?+1.3     1971Pa06
+198HG tG                     +0.220 {I40}    -0.070 {I60}              1971Be09 
+198HG tG $1612.7 {i1201}-412     +0.390 {I21}    +0.040 {I30}    |?-0.26    1969
+198HG+tG BeZR                                                                   
+198HG tG                     +0.350 {I30}    +0.030 {I40}    -0.16 {I7}   1971Pa
+198HG+tG 06                                                                     
+198HG tG                     +0.421 {I17}    +0.017 {I23}    -0.26 {I2}   1971Be
+198HG+tG 09                                                                     
+198HG tG $1635.6  {I587}-636     -0.058 {I15}    +0.033 {I20}              1971B
+198HG+tG e09                                                                    
+198HG tG $1832.5 {i1421}-412     +0.385 {I23}    +0.050 {I30}    |?-0.26    1969
+198HG+tG BeZR                                                                   
+198HG tG                     +0.370 {I30}    +0.050 {I40}    -0.19 {I7}   1971Pa
+198HG+tG 06                                                                     
+198HG tG                     +0.363 {I17}    +0.021 {I24}    -0.18 {I3}   1971Be
+198HG+tG 09                                                                     
+198HG tG $1847.2  {I798}-412     +0.270 {I60}    -0.250 {I90}    -3 {I1}      19
+198HG+tG 71Be09                                                                 
+198HG tG $       1436-412     +0.054 {I36}    -0.006 {I50}    +0.15 {I5}   1971B
+198HG+tG e09                                                                    
+198HG tG                     +0.020 {I50}    +0.080 {I80}              1971Pa06 
+198HG tG $1858.9 {i1447}-412     +0.387 {I31}    +0.056 {I43}    -0.20 {I5}   19
+198HG+tG 71Be09                                                                 
+198HG tG                     +0.420 {I50}    +0.110 {I80}    -0.8 {I5}    1971Pa
+198HG+tG 06                                                                     
+198HG tG $1901.4 {i1489}-412     +0.400 {I40}    +0.015 {I56}    -0.225 {I75} 19
+198HG+tG 71Be09                                                                 
+198HG tG $2360.6 {i1312}-412     -0.066 {I24}    +0.026 {I34}    -0.09 {I3}   19
+198HG+tG 71Be09                                                                 
+198HG tG $       1312-636     -0.066 {I22}    +0.030 {I30}    |?0        1971Be0
+198HG+tG 9                                                                      
+198HG tG $2451.9 {i2040}-412     -0.215 {I24}    -0.031 {I32}              1971B
+198HG+tG e09                                                                    
+198HG tG                                                                        
+198HG tG                                                                        
 198HG cG E,RI      From 1971Pa06, except as noted.                              
 198HG cG RI        Relative intensities normalized to I|g(675.8|g)=100.         
 198HG cG M         From |a(K)exp measurements (1971Be09,1971Pa06), except as    
@@ -8738,8 +8758,8 @@
 198HG2c  Ge(Li) and Si(Li).                                                     
 198HG c  Others: 1954Pa19, 1957An55, 1960Ju01, 1968Pe13.                        
 198HG DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198HG CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198HG2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198HG cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198HG2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198TL  P 543.5     4 7+                1.87 H    3              3460      80    
 198HG  N     0.97                 0.559231.7889                                 
 198HG cN NR        From I(|g+ce)(587.2|g+767.3|g)=55.9% {I23} (no |e+|b{++}     
@@ -8905,8 +8925,8 @@
 198HG cL E(B)$Level not populated confirmed in the study by 2009Be18.           
 198HG cG           Unplaced transitions are tentatively assigned to {+198}Hg    
 198HG DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198HG CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198HG2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198HG cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198HG2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198HG PN                                                                     6  
 198HG  G 530.1     2 3.9     6                                              B   
 198HG  G 541.7     8 0.9     3                                              B   
@@ -9586,9 +9606,9 @@
 198HG cB           E|b=1371 {I4}, I|b=0.025% {I5} (1955El11) (first unique      
 198HGxcB forbidden(1U) shape factor applied)                                    
 198HG  L  411.80250172+                23.15 PS  28                             
-198HG CL $G=0.487 7 (1984Ha12). Other g: +0.55 11                               
-198HG2CL (1964Ko15,1973Di15,1974Ka18) GG(THETA,H)                               
-198HG3CL EXTERNAL H=57.15 KG; +0.36 TO +0.40 (1964Ke02,1973Ra35,1974Do01).      
+198HG cL $g=0.487 {I7} (1984Ha12). Other g: +0.55 {I11}                         
+198HG2cL (1964Ko15,1973Di15,1974Ka18) |g|g(|q,H)                                
+198HG3cL external H=57.15 kG; +0.36 to +0.40 (1964Ke02,1973Ra35,1974Do01).      
 198HG  B             98.990  9            7.3687  8                         C   
 198HGS B EAV=314.78 19                                                          
 198HG cB           E|b measurements: 959.0 {I25} (1954El04),                    
@@ -9742,8 +9762,8 @@
 198TL3cL on 934.7-keV, 8-                                                       
 198TL CL BAND(D)$ Band based on 686.9-keV level                                 
 198TL DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198TL CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198TL2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198TL cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198TL2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198TL PN                                                                     6  
 198TL  L 0.0         2-                5.3 H     5                              
 198TLX L XREF=+$                                                                
@@ -10202,8 +10222,8 @@
 198TL c  1971DoZZ: {+200}Hg(t,5n|g), E(t)=45 MeV; measured E|g, I|g, and I(ce). 
 198TL c  Others: 1976MaYU, 1957An53.                                            
 198TL DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198TL CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198TL2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198TL cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198TL2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198PB  P 0.0         0+                2.4 H     1              145E1     8     
 198TL  N 0.182     13          1.0       1.0                                    
 198TL cN NR        From I(|g+ce)(to g.s.)=100,                                  
@@ -10394,8 +10414,8 @@
 198TL3cL on 934.7-keV, 8-                                                       
 198TL CL BAND(D)$ Band based on 686.9-keV level                                 
 198TL DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198TL CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198TL2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198TL cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198TL2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198TL PN                                                                     5  
 198TL  L 0.0         2-                5.3 H     5                              
 198TL3 L FLAG=JT$                                                               
@@ -10954,7 +10974,7 @@
 198PBX L XREF=AC$                                                               
 198PB cL CONF$|n(i{-13/2}){+-1}|n(p{-3/2}){+-1} (1996Zh23)                      
 198PB3 L MOMM1=+0.38 3 (1985St16,2011StZZ)$                                     
-198PB CL           MOMM1 from TDPAD (2015STZZ)                                  
+198PB cL           |m from TDPAD (2015StZZ)                                     
 198PB cL J         E1 |g to 4+                                                  
 198PB cL T         From |g(t) measurement (1987Ca23). Others:                   
 198PB2cL 49 ns {I5} (from (K x-ray)|g(t)                                        
@@ -11761,8 +11781,8 @@
 198PB c  1970Ha14: measured E|g, I|g, Ice.                                      
 198PB c  Others: 1984Va11, 1984Va19.                                            
 198PB DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198PB CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198PB2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198PB cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198PB2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198BI  P 0+X          (7+)             11.6 M    3              6681      32    
 198PB  N                       1                                                
 198PB cN NR$Undetermined                                                        
@@ -11926,19 +11946,23 @@
 198PB c  1998Kr20: {+154}Sm({+48}Ca,4n|g) E=210 MeV. Measured lifetimes by RDM  
 198PB c  1997Cl03: {+186}W({+18}O,6n|g) E=99, 104 MeV. Measured lifetimes by    
 198PBxc  DSAM using GAMMASPHERE array                                           
-198PB C  1997DI03: 186W(18O,6NG) E=99, 104 MEV, MEASURED EG, IG, T1/2 BY ^DSAM. 
+198PB c  1997Di03: {+186}W({+18}O,6n|g) E=99, 104 MeV, measured E|g, I|g,       
+198PBxc  T{-1/2} by DSAM.                                                       
 198PB c  1997Hi07: {+186}W({+18}O,4n|g) E=110, 115 MeV. Deduced a dipole band   
 198PB c  1994Cl01: {+176}Yb({+26}Mg,4n|g) E=125 MeV. Measured lifetimes by RDM  
 198PB2c  and DSAM                                                               
-198PB C  1993CL05: 186W(17O,5NG) E=92, 98, 110 MEV, MEASURED EG, IG, GG-COIN.   
-198PB C  1992WA20: 154SM(48CA,4NG) E=205 MEV, MEASURED EG, GG-COIN, ^DSA.       
-198PB C  1992CL01: 186W(17O,5NG) E=92, 98 MEV, MEASURED EG, IG, GG(THETA).      
-198PB C  1989SU12: 184W(18O,4NG) E=85 MEV, MEASURED (ce), I(e), ce-ce COIN,     
-198PB2C  ce G-COIN, ce(T).                                                      
-198PB C  1989HO06: 198HG(3HE,3NG) E=27.5 MEV, MEASURED EG, IG, G(THETA),        
-198PB2C  GG-COIN, G(T).                                                         
-198PB C  1986HO03: 192OS(12C,6NG) E=100-106 MEV, MEASURED IG,G(THETA),          
-198PB2C  GG COIN,G(T),I(CE).                                                    
+198PB c  1993Cl05: {+186}W({+17}O,5n|g) E=92, 98, 110 MeV, measured E|g, I|g,   
+198PBxc  |g|g-coin.                                                             
+198PB c  1992Wa20: {+154}Sm({+48}Ca,4n|g) E=205 MeV, measured E|g, |g|g-coin,   
+198PBxc  DSA.                                                                   
+198PB c  1992Cl01: {+186}W({+17}O,5n|g) E=92, 98 MeV, measured E|g, I|g,        
+198PBxc  |g|g(|q).                                                              
+198PB c  1989Su12: {+184}W({+18}O,4n|g) E=85 MeV, measured (ce), I(e), ce-ce    
+198PB2c  coin, ce |g-coin, ce(t).                                               
+198PB c  1989Ho06: {+198}Hg({+3}He,3n|g) E=27.5 MeV, measured E|g, I|g, |g(|q), 
+198PB2c  |g|g-coin, |g(t).                                                      
+198PB c  1986Ho03: {+192}Os({+12}C,6n|g) E=100-106 MeV, measured I|g,|g(|q),    
+198PB2c  |g|g coin,|g(t),I(ce).                                                 
 198PB cG E$|D(E|g)=0.2 keV for I|g>50, 0.3 keV for I|g=20-50, 0.5 keV for       
 198PB2cG I|g=10-20, and 0.8 keV for I|g<10, based on a general statement        
 198PB3cG by 2001Go06                                                            
@@ -11948,9 +11972,9 @@
 198PB cG E(A)$From adopted gammas                                               
 198PB cG E(E)$From {+192}Os({+12}C,6n|g) (1986Ho03) and                         
 198PBxcG {+154}Sm({+48}Ca,4n|g) (1992Wa20).                                     
-198PB CG E(F)$FROM 1989HO06. UNCERTAINTIES OF 0.2 KEV IN EG HAVE BEEN           
-198PB2CG ASSIGNED BY THE EVALUATOR ON THE BASIS OF THE AUTHORS' EARLIER WORK    
-198PB3CG (1986HO03).                                                            
+198PB cG E(F)$From 1989Ho06. Uncertainties of 0.2 keV in E|g have been          
+198PB2cG assigned by the evaluator on the basis of the authors' earlier work    
+198PB3cG (1986Ho03).                                                            
 198PB cL E$From least-squares fit to E|g's                                      
 198PB cL J$From |g-ray multipolarities and band structure                       
 198PB cL T$From 1998Kr20, 1997Cl03 and/or 1994Cl01, except as noted             
@@ -11964,64 +11988,66 @@
 198PB  L    0.0       0+                                                    F   
 198PB  L    1063.4920 2+                                                    F   
 198PB  G 1063.5    2 100       E2                                           AC  
-198PB CG           G(THETA): A2=-0.03 3, A4=-0.02 5 (1986HO03)                  
-198PB CG           EKC: 0.0055 10 (1972IS01), 0.0048 4 (1986HO03),              
-198PB2CG 0.0045 3 (1985PA22)                                                    
+198PB cG           |g(|q): A{-2}=-0.03 {I3}, A{-4}=-0.02 {I5} (1986Ho03)        
+198PB cG           |a(K)exp: 0.0055 {I10} (1972Is01), 0.0048 {I4} (1986Ho03),   
+198PB2cG 0.0045 {I3} (1985Pa22)                                                 
 198PB  L     1625.9 3 4+                                                    F   
 198PB  G 562.4     2 83        E2                       0.0225              AC  
-198PB CG           G(THETA): A2=+0.04 4, A4=-0.04 6 (1986HO03)                  
-198PB CG           EKC: 0.0165 13 (1986HO03), 0.017 3 (1985PA22)                
+198PB cG           |g(|q): A{-2}=+0.04 {I4}, A{-4}=-0.04 {I6} (1986Ho03)        
+198PB cG           |a(K)exp: 0.0165 {I13} (1986Ho03), 0.017 {I3} (1985Pa22)     
 198PB  L     1823.4 4 (5)-                                                  F   
 198PB  G 197.6     2           E1                       0.0809              EC  
-198PB CG           G(THETA): A2=+0.13 4, A4=-0.03 7 (1986HO03)                  
-198PB CG           EKC=0.063 6 (1985PA22), ELC=0.011 3 (1972IS01)               
+198PB cG           |g(|q): A{-2}=+0.13 {I4}, A{-4}=-0.03 {I7} (1986Ho03)        
+198PB cG           |a(K)exp=0.063 {I6} (1985Pa22), |a(L)exp=0.011 {I3}          
+198PBxcG (1972Is01)                                                             
 198PB  L     1980.711 (4+)                                                  F   
 198PB  G      917.22                                                        F   
-198PB CG RI        I(917.2G)/I(1063.5G)=7.2 4/100 (1989HO06)                    
-198PB CG           G(THETA): A2=+0.20 3, A4=0 (1989HO06)                        
+198PB cG RI        I(917.2|g)/I(1063.5|g)=7.2 {I4}/100 (1989Ho06)               
+198PB cG           |g(|q): A{-2}=+0.20 {I3}, A{-4}=0 (1989Ho06)                 
 198PB  L     1996.411 (5)                                                   F   
 198PB  G      370.52                                                        F   
-198PB CG RI        I(370.5G)/I(1063.5G)=2.9 5/100 (1989HO06)                    
-198PB CG           G(THETA): A2=-0.18 5 , A4=-0.04 20 (1989HO06)                
+198PB cG RI        I(370.5|g)/I(1063.5|g)=2.9 {I5}/100 (1989Ho06)               
+198PB cG           |g(|q): A{-2}=-0.18 {I5}, A{-4}=-0.04 {I20} (1989Ho06)       
 198PB  L     2099.411 (4,5,6)                                               F   
 198PB  G      473.52                                                        F   
-198PB CG RI        I(473.5G)/I(1063.5G)=2.2 2/100 (1989HO06)                    
-198PB CG           G(THETA): A2=+0.20 3, A4=0 (1989HO06)                        
-198PB CG           MAY BE WRONG PLACEMENT IN ^Fig. 5 (1989HO06)                 
+198PB cG RI        I(473.5|g)/I(1063.5|g)=2.2 {I2}/100 (1989Ho06)               
+198PB cG           |g(|q): A{-2}=+0.20 {I3}, A{-4}=0 (1989Ho06)                 
+198PB cG           May Be wrong placement in Fig. 5 (1989Ho06)                  
 198PB  L     2141.3 4 (7)-             4.19 US   10                         F   
 198PB cL T         From |g(t) measurement (1987Ca23). Others:                   
 198PB2cL 3.7 |ms {I3} (1972Is01), 4 |ms (1973Dj01), |?5.3 |ms (1992Wa20).       
 198PB  G 317.9     2           E2                       0.099               EC  
-198PB CG           G(THETA): A2=+0.02 5, A4=-0.09 7 (1986HO03)                  
-198PB CG           ELC=2.8 4 (1972IS01); EKC=0.059 5, EL3C=0.012 4 (1985PA22).  
+198PB cG           |g(|q): A{-2}=+0.02 {I5}, A{-4}=-0.09 {I7} (1986Ho03)        
+198PB cG           |a(L)exp=2.8 {I4} (1972Is01); |a(K)exp=0.059 {I5},           
+198PBxcG |a(L3)exp=0.012 {I4} (1985Pa22).                                       
 198PB  L     2190.711 (6)                                                   F   
 198PB  G      367.22                                                        F   
-198PB CG RI        I(367.2G)/I(1063.5G)=3.9 5/100 (1989HO06)                    
-198PB CG           G(THETA): A2=-0.04 5, A4=-0.03 8 (1989HO06)                  
-198PB CG           NOTE INCORRECT PLACEMENT IN ^Fig. 5 (1989HO06)               
+198PB cG RI        I(367.2|g)/I(1063.5|g)=3.9 {I5}/100 (1989Ho06)               
+198PB cG           |g(|q): A{-2}=-0.04 {I5}, A{-4}=-0.03 {I8} (1989Ho06)        
+198PB cG           Note incorrect placement in Fig. 5 (1989Ho06)                
 198PB  L     2231.3 5 (9)-               137 NS  10                         F   
 198PB cL T         From ce(t) measurement (1989Su12). Other: 240 ns {I15} from  
 198PB2cL |g(t) measurement (1989Ho06).                                          
 198PB  G 90.0      2           E2                      9.98   17            E   
-198PB CG M         ^From CONVERSION MAINLY IN L2- AND L3-SUBSHELL (1973PA04)    
-198PB CG           EKC=1.8 10 FROM I(K X RAY)/IG (1978AL16), ELC=6.73 290       
-198PB2CG (1985PA22), ECC=10.2 (1989SU12).                                       
+198PB cG M         From conversion mainly in L2- and L3-subshell (1973Pa04)     
+198PB cG           |a(K)exp=1.8 {I10} from I(K x ray)/I|g (1978Al16),           
+198PB2cG |a(L)exp=6.73 {I290} (1985Pa22), |a(exp)=10.2 (1989Su12).              
 198PB  L     2257.711 (6-)                                                  F   
 198PB  G 434.2     2           M1+E2     0.10    7     0.156  3             F   
 198PB cG M         D+Q from |g(|q). Authors rule out E1+M2 on the basis of      
 198PB2cG |d|>0.15 and nonobservation of any delayed component.                  
-198PB CG           G(THETA): A2=+0.3 3, A4=+0.5 4 (1989HO06)                    
+198PB cG           |g(|q): A{-2}=+0.3 {I3}, A{-4}=+0.5 {I4} (1989Ho06)          
 198PB  L     2568.715 (6+)                                                  F   
 198PB  G      588.02                                                        F   
-198PB CG RI        I(588.0G)/I(1063.5G)=4.2 5/100 (1989HO06)                    
-198PB CG           G(THETA): A2=0.10 5 (1989HO06)                               
+198PB cG RI        I(588.0|g)/I(1063.5|g)=4.2 {I5}/100 (1989Ho06)               
+198PB cG           |g(|q): A{-2}=0.10 {I5} (1989Ho06)                           
 198PB  L     2602.715                                                       G   
 198PB  G     412                                                            F   
-198PB CG RI         I(412G)/I(1063.5G)= AP 3/100 (1989HO06)                     
+198PB cG RI        I(412|g)/I(1063.5|g)= |?3/100 (1989Ho06)                     
 198PB  L     2772.2 5 (10)+                                                     
 198PB  G 540.9     2 55        E1                                           A   
-198PB CG           G(THETA): A2=-0.08 3, A4=-0.07 5 (1986HO03).                 
-198PB CG           EKC: 0.0080 14 (1986HO03), 0.0081 12 (1985PA22)              
+198PB cG           |g(|q): A{-2}=-0.08 {I3}, A{-4}=-0.07 {I5} (1986Ho03).       
+198PB cG           |a(K)exp: 0.0080 {I14} (1986Ho03), 0.0081 {I12} (1985Pa22)   
 198PB  L     2821.6 6 (12)+                                                     
 198PB  G     49.2  5           E2                      195                      
 198PB cG E$From level-energy difference in 2001Go06, |D\ (E|g)=0.5 keV          
@@ -12744,8 +12770,8 @@
 198BI cG E(B)$From {+202}At |a decay (184 s)                                    
 198BI cG RI$Relative photon branching from each level.                          
 198BI DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198BI CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198BI2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198BI cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198BI2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198BI PN                                                                     6  
 198BI  L 0.0         (2+,3+)           10.3 M    3                          D   
 198BIX L XREF=ABCD$                                                             
@@ -13160,7 +13186,7 @@
 198BI8c  configurations. Comparison with tilted-axis cranking (TAC) model       
 198BI9c  calculations                                                           
 198BI c  1996Zh23: {+187}Re({+16}O,5n|g), E=85-105 MeV; measured E|g, I|g,      
-198BI2c  |g|g(t), |g(|q) with 6 BGO(AC)HPGe detectors and planar Ge detector.   
+198BI2c  |g|g(t), |g(|q) with 6 BGO(Ac)HPGe detectors and planar Ge detector.   
 198BI3c  See also 1996Zh04, 1996Zh27, 1995Zh08, 1994Da17.                       
 198BI cG $A 222.7|g placed from a 3075 level in 1996Zh23                        
 198BI2cG is not confirmed by 2014Pa53. Note that orderings of the |g rays in    
@@ -13209,8 +13235,8 @@
 198BI cG E,RI$From 2014Pa53, except as noted.                                   
 198BI cG RI        Relative intensity normalized to I|g(345.5 |g)=100 {I3}      
 198BI DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198BI CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198BI2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198BI cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198BI2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198BI PN                                                                     5  
 198BI  L 0.0         (2+,3+)           10.3 M    3                          F   
 198BI cL $Level not populated in the present study                              
@@ -13297,7 +13323,7 @@
 198BI  G 345.5     1 100     3 E1                      0.0221                   
 198BI cG M$DCO=1.81 {I27} (from 975.9-keV, |DJ=2, E2 gate);                     
 198BI2cG POL=+0.18 {I5} (2014Pa53).                                             
-198BI3cG  A{-2}=-0.29 {I5}, A{-4}=+0.02 {I4} (1996ZH23).                        
+198BI3cG  A{-2}=-0.29 {I5}, A{-4}=+0.02 {I4} (1996Zh23).                        
 198BI cG $Other: E|g=345.3 {I5} (1996Zh23)                                      
 198BI  G 453.7     3 11.4    7 E2                      0.0389                   
 198BI cG M$DCO=0.61 {I12} (from 625.8-keV, |DJ=1, M1(+E2) gate);                
@@ -13688,8 +13714,8 @@
 198PO cL E(B),J(C) From 1994La35.                                               
 198PO cL E         From level scheme and E|g's by using                         
 198PO2cL least-squares fit to E|g.                                              
-198PO CL J$Based on deduced transition multipolarities using G(THETA)           
-198PO2CL in 1990Ma14, except as noted.                                          
+198PO cL J$Based on deduced transition multipolarities using |g(|q)             
+198PO2cL in 1990Ma14, except as noted.                                          
 198PO cL T         From |g(t) measurements in 1990Ma14                          
 198PO CL BAND(X)   QUADRUPOLE COLLECTIVE BAND. MEMBERS OF THE BAND: 0+ TO 6+.   
 198PO CL BAND(Y)   OBLATE COLLECTIVE BAND. MEMBERS OF THE BANDS: 2+ TO 4+.      
@@ -13965,8 +13991,8 @@
 198PO4cL at spin of 21 and 3.9 MeV at spin of 0; SD well depth is               
 198PO5cL estimated at |?3.3 MeV {I5} at spin of 11 (2005Jo03)                   
 198PO DG CC$FROM BrIcc v2.3 (29-Mar-2013) 2008Ki07, "Frozen Orbitals" appr.     
-198PO CG MR$IF NO VALUE GIVEN IT WAS ASSUMED MR=1.00 FOR E2/M1,                 
-198PO2CG MR=1.00 FOR E3/M2 AND  MR=0.10 FOR THE OTHER MULTIPOLARITIES           
+198PO cG MR$If no value given it was assumed |d=1.00 for E2/M1,                 
+198PO2cG |d=1.00 for E3/M2 and |d=0.10 for the other multipolarities            
 198PO PN                                                                     5  
 198PO  L    Y        J                                                      Z   
 198PO cL E$y|?4.8 MeV from estimated SD excitation energy of 6.2 MeV {I5}       
@@ -14297,7 +14323,7 @@
 198RNxc  and %|a({+202}Ra)=100 is taken.                                        
 198RN c  Added-in-Proof: 1997Mo25 obtain T{-1/2}(|e+|b{++})=1.9605 s from their 
 198RN2c  calculations. This partial half-life gives %|e+|b{++}=0.036.           
-198RN C  NO CALCULATION FOR T1/2(B+) OF 202RA IS GIVEN IN 1997MoZW.             
+198RN c  No calculation for T{-1/2}(|b{++}) of {+202}Ra is given in 1997MoZW.   
 198RN cA HF        Requirement of HF(7860|a)=1.0 gives r{-0}({+198}Rn)=1.569    
 198RNxcA {I+20-14} (1996Le09).                                                  
 198RN  L 0             0+               3.8 MS   +13-8                          
