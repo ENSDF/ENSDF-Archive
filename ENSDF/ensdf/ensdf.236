@@ -7,22 +7,21 @@
 236  #c       Upton, New York 11973, USA                                        
 236   c  ABST$Experimental nuclear structure and decay data are evaluated for   
 236  2c  all of 10 known nuclides of mass 236 (Ac, Th, Pa, U, Np, Pu, Am, Cm,   
-236  3c  Bk, Cf). For each nuclide, detailed evaluated                          
-236  4c  spectroscopic information is presented in each reaction and decay, and 
-236  5c  the best values combining all available data are recommended for level 
+236  3c  Bk, Cf). For each nuclide, detailed evaluated spectroscopic            
+236  4c  information is presented in each reaction and decay, and the best      
+236  5c  values combining all available data are recommended for level          
 236  6c  properties, |g and |b radiations, and other spectroscopic properties   
-236  7c  in the Adopted Levels and Gammas.                                      
-236  8c  The present evaluation supersedes the earlier one on A=236             
-236  6c  by E. Browne, J. K. Tuli (2006Br20), published in                      
-236  7c  {BNuclear Data Sheets} 107, 2641 (2006).                               
+236  7c  in the Adopted Levels and Gammas.  The present evaluation supersedes   
+236  8c  the earlier one on A=236 by E. Browne, J. K. Tuli (2006Br20),          
+236  6c  published in {BNuclear Data Sheets} 107, 2641 (2006).                  
 236   c  CUT$All data received prior to April 1, 2022 have been considered in   
-236  2c  adopting the properties given in this evaluation.                      
-236  3c  Main bibliographic source was the NSR database (2014Pr09) at Brookhaven
-236  4c  laboratory webpage: www.nndc.bnl.gov/nsr/                              
-236   c  COMM$Theoretical total conversion coefficients are                     
-236  2c  calculated using the BrIcc code (2008Ki07) for frozen-orbit option with
-236  3c  an implicit uncertainty of 1.4% when not stated. Q values and particle-
-236  4c  separation energies have been adopted from 2021Wa16 (AME-2020).        
+236  2c  adopting the properties given in this evaluation.  Main bibliographic  
+236  3c  source was the NSR database (2014Pr09) at Brookhaven laboratory        
+236  4c  webpage: www.nndc.bnl.gov/nsr/                                         
+236   c  COMM$Theoretical total conversion coefficients are calculated using    
+236  2c  the BrIcc code (2008Ki07) for frozen-orbit option with an implicit     
+236  3c  uncertainty of 1.4% when not stated. Q values and particle- separation 
+236  4c  energies have been adopted from 2021Wa16 (AME-2020).                   
 236   c  ACKN$First of all, the author's appreciation is given to all the       
 236  2c  evaluators of earlier evaluations that have provided invaluable        
 236  3c  resources for this work. The authors are thankful to the reviewer for  
@@ -33,14 +32,13 @@
 236  8c  articles to facilitate the evaluation process.                         
 236   C  CIT$NDS 182, 2 (2022).                                                 
 236   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
-236  xc  Science, U.S. Department of Energy under contract                      
-236  xc  DE-AC02-98CH10946.                                                     
+236  xc  Science, U.S. Department of Energy under contract DE-AC02-98CH10946.   
 
 236AC    ADOPTED LEVELS                                          22NDS    202205
 236AC  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236AC  Q 4.97E+3   4  4.21E+34  7200   SY 2.72E+3 4    2021WA16                 
 236AC cQ $|DS(p)=300 (2021Wa16)                                                 
-236AC cQ $S(2n)=9.76E+3 {I4} (2021WA16)                                         
+236AC cQ $S(2n)=9760 {I4} (2021Wa16)                                            
 236AC c  2008ChZI,2010Ch19, 2012Ch19: Single {+236}Ac{+89+} ion was produced    
 236AC2c  by the fragmentation of {+238}U at an energy of 670 MeV/nucleon on a   
 236AC3c  4 g/cm{+2} {+9}Be target at GSI. It was separated in flight with       
@@ -57,7 +55,7 @@
 236TH    ADOPTED LEVELS, GAMMAS                                  22NDS    202205
 236TH  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236TH  Q 921       20 5834   19 8391   20 3333    17   2021WA16                 
-236TH CQ $S(2N)=10500 14,  S(2P)=15253 16 (2021WA16)                            
+236TH cQ $S(2n)=10500 {I14}, S(2p)=15253 {I16} (2021Wa16)                       
 236TH cL E$From E|g.                                                            
 236TH cL J$Proposed with the assumption of being members of ground state band   
 236TH2cL with E2 |g transitions, not experimentally determined (2007Is09).      
@@ -124,7 +122,7 @@
 236PA    ADOPTED LEVELS, GAMMAS                                  22NDS    202205
 236PA  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236PA  Q 2889      14 5026   20 5973   19 3755    19   2021WA16                 
-236PA CQ $S(2N)=11148 15,  S(2P)=14085 20 (2021WA16)                            
+236PA cQ $S(2n)=11148 {I15}, S(2p)=14085 {I20} (2021Wa16)                       
 236PA cG E,RI,M$From {+236}Th |b{+-} decay.                                     
 236PA D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 236PA  XA236TH B- DECAY                                                         
@@ -257,7 +255,7 @@
 236U     ADOPTED LEVELS, GAMMAS                                  22NDS    202205
 236U   H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236U   Q -9.3E+2   5  6545.5 3  7133   14 4573.0  9    2021WA16                 
-236U  CQ $S(2N)=11843.0 3,  S(2P)=12746.3 24 (2021WA16)                         
+236U  cQ $S(2n)=11843.0 {I3}, S(2p)=12746.3 {I24} (2021Wa16)                    
 236U  c  Spontaneous fission: 2005Xu01, 2004Ro01, 2001Vl04, 1997Ro12,           
 236U 2c  1993Mo16, 2001Po31 and 1994Pi12 (ternary fission accompanied by        
 236U 3c  emission of light charged particles); 2000Gu28 (fission fragments      
@@ -400,7 +398,7 @@
 236U  cL T$from {+236}Np |e decay (22.5 h)                                      
 236U  cL J$E3 |g to 4+, E1 |g to 0+                                             
 236U   G 538.09    7  1.14   8  E3                      0.20  8                 
-236U X G EKC=0.11 5                                                             
+236U  cG $|a(K)exp=0.11 {I5}                                                    
 236U S G KC=0.0623 9$LC=0.0587 8$MC=0.01603 22$NC=0.00437 6$OC=0.001025 14$     
 236U S G PC=0.0001801 25$QC=4.97E-6 7                                           
 236U B G BE3W=56 5                                                              
@@ -414,7 +412,7 @@
 236U  cG RI$weighted average of 1.11 {I12} (1969Le05) 1.1 {I1} (1975OtZX), 1.6  
 236U 2cG {I6} (1977Po05) and 1.6 {I3} (1984Mi02).                               
 236U   G 642.23    7  100    5 E1(+M2+E3)               0.15  2                 
-236U X G EKC=0.111 10$ELC=0.031 9                                               
+236U  cG $|a(K)exp=0.111 {I10} |a(L)exp=0.031 {I9}                              
 236U S G KC=0.0091 23$LC=0.0017 6$MC=4.2E-4 14$NC=1.1E-4 4$OC=2.7E-5 9$         
 236U S G PC=5.2E-6 17$QC=3.9E-7 13                                              
 236U B G BE1W=5.81E-8 22                                                        
@@ -433,7 +431,7 @@
 236U 3cG average of 0.112 {I10} (1969Le05), 0.11 {I3} (1977Po05) and 0.11 {I1}  
 236U 4cG (1983Fa15); |a(L)exp=0.031 {I9} (1977Po05).                            
 236U   G 687.59    6  27.4   5  E1                      0.31  2                 
-236U X G EKC=0.219 14$ELC=0.069 9                                               
+236U  cG $|a(K)exp=0.219 {I14} |a(L)exp=0.069 {I9}                              
 236U S G KC=0.00596 8$LC=0.001038 15$MC=0.0002473 35$NC=6.63E-5 9$              
 236U S G OC=1.599E-5 22$PC=3.03E-6 4$QC=2.237E-7 31                             
 236U B G BE1W=2.59E-8 8                                                         
@@ -1411,7 +1409,7 @@
 
 236U     236PA B- DECAY                1984MI02                  22NDS    202205
 236U   H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
-236U  c  $Decay scheme proposed in 1984Mi02. Others: 1968Tr07, 1973Ka10 and     
+236U  c  $ Decay scheme proposed in 1984Mi02. Others: 1968Tr07, 1973Ka10 and    
 236U 2c  1973Or06.                                                              
 236U  cB IB$From |g-ray intensity balance.                                      
 236U  cG E,RI$From 1984Mi02, unless otherwise noted.                            
@@ -1899,7 +1897,7 @@
 236U 2cG {I13} (1979McZP).                                                      
 236U  cG E$others: 642.06 keV {I17} (1969BaZW), 642.2 keV {I1} (1973Gr20), and  
 236U 2cG 641.8 keV {I1} (1972MaYR).                                             
-236U  cG RI$from 1972MaYR; others: 65 10 {I4} (1969We06) and 58 (1975OtZX).     
+236U  cG RI$from 1972MaYR; others: 65 {I10} {I4} (1969We06) and 58 (1975OtZX).  
 236U   G 687.59    6  18     3  E1                      0.31  2                 
 236U F G FLAG=D                                                                 
 236U X G EKC=0.219 14$ELC=0.069 9                                               
@@ -2206,7 +2204,7 @@
 236U 2cL for band assignments (1973Ka38).                                       
 236U  cL E$Level energies adjusted up by 15 keV to agree with values from       
 236U 2cL (n,|g) and (d,d') (1973Ka38).                                          
-236U  cL BAND(D)$Tentatively assigned K=0-                                      
+236U  CL BAND(D)$Tentatively assigned K=0-                                      
 236U  CL BAND(H)$K=6- CONF=((N,7/2(743))+(N,5/2(622)))                          
 236U  CL BAND(G)$K=3- CONF=((N,7/2(743))-(N,1/2(631)))                          
 236U  CL BAND(F)$K=4- CONF=((N,7/2(743))+(N,1/2(631)))                          
@@ -2262,8 +2260,8 @@
 236U  cG E(D)$Detected in coincidence with protons (1989Sc30).                  
 236U  cG E(V),M(V)$In band transition of rotational band in the second well of  
 236U 2cG the nuclear potential (1977Bo09)                                       
-236U  cG RI(E)$From 1989Sc30, 100% of isomeric |g decay accounting 5% 2 |gs     
-236U 2cG and |<3% 3 |gs decay.                                                  
+236U  cG RI(E)$From 1989Sc30, 100% of isomeric |g decay accounting 5% {I2} |gs  
+236U 2cG and |<3% {I3} |gs decay.                                               
 236U  cG RI(V)$From 1977Bo09.                                                   
 236U  cG E(A),M(A)$From Adopted Gammas.                                         
 236U  PN                                                                     6  
@@ -2432,7 +2430,7 @@
 236U   G 2054.2    10 100       (M1)                                            
 236U   L 2087.0    8  1(-)                                                      
 236U 2 L BE1=2.7 7                                                              
-236U  cL $|G{-0}{+2}/|G=3.1 meV {I7};|G{-0}=8.4 meV {I21}                       
+236U  cL $|G{-0}{+2}/|G=3.1 meV {I7}; |G{-0}=8.4 meV {I21}                      
 236U   G 2041.8    10 100       (E1)                                            
 236U   G 2087.0    10 60     12 (E1)                                            
 236U   L 2095.7    8  1(+)                                                      
@@ -2495,7 +2493,7 @@
 236U   G 2712.1    10 48     9  (E1)                                            
 236U   L 2756.2    8  1(+)                                                      
 236U 2 L BM1=0.08 2                                                             
-236U  cL |G{-0}{+2}/|G=3.9 meV {I9}; |G{-0}=6.3 meV {I16}                       
+236U  cL $|G{-0}{+2}/|G=3.9 meV {I9}; |G{-0}=6.3 meV {I16}                      
 236U   G 2711.0    10 55     16 (M1)                                            
 236U   G 2756.2    10 100       (M1)                                            
 236U   L 2823.3    8  1(+)                                                      
@@ -2538,7 +2536,7 @@
 236U 4c  FWHM=1.3 MeV {I2} (1986Ar02). Other: 1979Ar12 and 1982Ar14.            
 236U  c  {+236}U(|g,n), (|g,2n), (|g,F) studied for E|g=5-18.3 MeV. Deduced     
 236U 2c  |b{-2}=0.295, Q=10.3 {I4} from giant dipole resonance parameters       
-236U 3c  assuming nuclear radius R=1.15A{+1/3} fm (1980Ca08).                   
+236U 3c  assuming nuclear radius R=1.15|a{+1/3} fm (1980Ca08).                  
 236U  c  T{-1/2} |? 1 fs of Ex({+236}U)= 6.7-11.5 MeV in {+235}U(n,F) reaction  
 236U 2c  using the shadow (blocking) effect in single crystals (1977Vo04).      
 236U  c  {+236}U(|g,F) E|g=3.5-7.0 MeV; measured |s(|q) of fission fragments    
@@ -2547,8 +2545,8 @@
 
 236U     236U(D,PNG)                   1987ZE07                  22NDS    202205
 236U   H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
-236U  cL BAND(A)$K|p=0+ g.s rotational band                                     
-236U  cL BAND(B)$K|p=0- octupole vibrational band                               
+236U  CL BAND(A)$K|p=0+ g.s rotational band                                     
+236U  CL BAND(B)$K|p=0- octupole vibrational band                               
 236U  c  1987Ze07: E(d)=25 MeV. In-beam gammas and internal conversion          
 236U 2c  electrons measured in coincidence with ce(L2)(151.5).                  
 236U  c  Others: 1970Wo06, 1980Ti03, 1982Go02.                                  
@@ -2682,7 +2680,7 @@
 236U  cG E(A)$From Adopted Gammas                                               
 236U  cL E$From a least-squares fit to |g-ray energies.                         
 236U  cL T(B)$Recoil Distance Doppler in Coulomb excitation (1976Gu06).         
-236U  cL T(C)$Deduced from BE2 (1982Ow01).                                      
+236U  cL T(C)$Deduced from B(E2) (1982Ow01).                                    
 236U  cL J$From 1982Ow01, unless otherwise noted.                               
 236U  D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
 236U   G 145       1                                                            
@@ -2905,7 +2903,7 @@
 236U 2cG decay (1983Ah02) and |e branching=0.878 {I2}.                          
 236U  cL E$From a least-squares fit to |g-ray energies.                         
 236U  cL J,T$From Adopted Levels.                                               
-236U  c  $Decay scheme beyond 309.79-keV, 6+ state from 1981Li30.               
+236U  c  $ Decay scheme beyond 309.79-keV, 6+ state from 1981Li30.              
 236U  cE IE,TI$From intensity balances.                                         
 236U  cG E,M$From Adopted Gammas, unless otherwise noted.                       
 236U  D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
@@ -3003,7 +3001,7 @@
 236NP    ADOPTED LEVELS                                          22NDS    202205
 236NP  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236NP  Q 4.8E+2    5  5.74E+35  4.83E+35  5.01E+3 5    2021WA16                 
-236NP CQ $S(2N)=1.272E+4 5,  S(2P)=1.154E+4 5 (2021WA16 )                       
+236NP cQ $S(2n)=12720 {I50}, S(2p)=11540 {I50} (2021Wa16 )                      
 236NP c  Fission T{-1/2}, Cross section: 1998Er01, 1998Ro17, 1992Gr16,          
 236NP2c  1990Ro23, 1989Ko12, 1987Gr34                                           
 236NP CL BAND(C)$PI 5/2[523]+NU 1/2[631]                                        
@@ -3018,7 +3016,7 @@
 236NP2cL T{-1/2}(|e)=1.760|*10{+5} y {I4} and T{-1/2}(|a)=9.5|*10{+7} y {I25}   
 236NP3cL (1981Li30).                                                            
 236NP cL %B-$other: 13% {I1} (1983Ah02)                                         
-236NP2cL T$other: T{-1/2}(|b{+-})=1.29|*10{+6} y {I+7-5} (1972En06)             
+236NP2cL T$ other: T{-1/2}(|b{+-})=1.29|*10{+6} y {I+7-5} (1972En06)            
 236NP cL %EC$other: 87% {I1} (1983Ah02).                                        
 236NP cL J$|e decay to 6+ level in {+236}U and |b{+-} decay to 6+ level in      
 236NP2cL {+236}Pu; no |e decay and |b{+-} decay to 2+ or 0+ levels; large log   
@@ -3090,12 +3088,12 @@
 236PU cL E$Deduced by the evaluator from a least-squares fit to |g-ray          
 236PU2cL energies.                                                              
 236PU cL J$From band structure, unless indicated otherwise.                     
-236PU cL BAND(A)$K|p=0+ g.s. rotational band. Band assignment                   
+236PU CL BAND(A)$K|p=0+ g.s. rotational band. Band assignment                   
 236PU2cL from energy systematics (1983Ha31).                                    
-236PU cL BAND(B)$K|p=0- octupole vibrational band. Assignment based on          
+236PU CL BAND(B)$K|p=0- octupole vibrational band. Assignment based on          
 236PU2cL decay branching ratio to g.s. band (2005As01).                         
 236PU CL BAND(C)$KPI=0- (PI, 5/2[523])(PI, 5/2[642]), from SYST with 240PU      
-236PU2CL (2005As01)                                                             
+236PU2cL (2005As01)                                                             
 236PU cG E(Z),RI(Z)$From {+235}U(|a,3n|g)                                       
 236PU cG E(X),RI(X)$From {+236}Am |e decay (2.9 min)                            
 236PU cG E(Y),RI(Y)$From {+236}Am |e decay (3.6 min)                            
@@ -3461,7 +3459,7 @@
 236PU2c  decay to {+240}Am. %|a=99.7 {I3} is used here in order to calculate    
 236PU3c  |Dr{-0}.                                                               
 236PU cL E,J$From the Adopted Levels.                                           
-236PU cL BAND(A)$K=0+ g.s. rotational band.                                     
+236PU CL BAND(A)$K=0+ g.s. rotational band.                                     
 236PU cA E$Energies of |a particles to the g.s. and to the 44.63-keV level are  
 236PU2cA values recommended in 1991Ry01; E|a's to higher levels are from        
 236PU3cA 1976BaZZ, as adopted in 1991Sc08.                                      
@@ -3578,7 +3576,7 @@
 236PU cG E$From 2004Ab16 applying their general statement that uncertainties    
 236PU2cG are within 0.5 keV.                                                    
 236PU cL E$From E|g.                                                            
-236PU cL BAND(A)$g.s. band                                                      
+236PU CL BAND(A)$g.s. band                                                      
 236PU cL J$Fom g.s. band assignment (2002AbZV,2004Ab16).                        
 236PU  L 0.0          0+                                                    A   
 236PU  L 44.63     10 2+                                                    A   
@@ -3666,7 +3664,7 @@
 236CM4c  GSI. Evaporation residues (ERs) separated by the velocity filter SHIP  
 236CM5c  and implanted on a position-sensitive 16 strip Si detector (stop       
 236CM6c  detector). A Ge clover detector behind the Si detector for detecting   
-236CM7c  x rays and/or |g-rays. Measured E(|a), ER-|a correlations, T{-1/2},    
+236CM7c  x rays and/or |g-rays. Measured E(|a), Er-|a correlations, T{-1/2},    
 236CM8c  decay modes                                                            
 236CM cA IA$Estimated from the systematics of hindrance factors                 
 236CM2cA HF(2+)/HF(0+)=1.5 {I1}. It is consistent with the peak height as       
@@ -3694,7 +3692,7 @@
 236BK  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236BK  Q              7300   SY 1761   SY 7697    SY   2021WA16                 
 236BK cQ $|DS(n)=540; |DS(p)=375, |DQ(|a)=200 (2021Wa16)                        
-236BK cQ $S(2N)=15996 (syst) {I390},  S(2P)=5498 (syst) {I390},                 
+236BK cQ $S(2n)=15996 (syst) {I390},  S(2p)=5498 (syst) {I390},                 
 236BK2cQ Q(|ep)=1628 (syst) {I360} (2021Wa16)                                   
 236BK  XA240ES A DECAY                                                          
 236BK  L 0            (4+,6-)           22 S      +13-6                         
@@ -3713,7 +3711,7 @@
 236BK4cL possible configurations |p3/2[521]~#|n5/2[752] or                      
 236BK5cL |p7/2[633]~#|n5/2[752] for the ground state. Tentative assignments of  
 236BK6cL K|p=4+ or K|p=6- based on the Gallagher-Moszkowski rule.               
-236BK cL T$from ER-|a-fission(t) (2017Ko02). Other: |? 19 s (2020Po07, from     
+236BK cL T$from Er-|a-fission(t) (2017Ko02). Other: |? 19 s (2020Po07, from     
 236BK2cL two recoil-|a events).                                                 
 236BK  L 102       43 (1)                                                       
 236BKX L XREF=A                                                                 
@@ -3727,17 +3725,17 @@
 236BK    240ES A DECAY                 2017Ko02                  22NDS    202205
 236BK  H TYP=FUL$AUT=Shaofei Zhu$CIT=NDS 182, 2 (2022).$CUT=1-Apr-2022$         
 236BK c  2017Ko02: {+240}Es was produced in the {+209}Bi({+34}S,3n) reaction    
-236BK2c  with a beam at 186 MeV; evaporation residues (ER) were separated       
+236BK2c  with a beam at 186 MeV; evaporation residues (Er) were separated       
 236BK3c  in-flight by the RITU gas-filled separator and implanted into two      
 236BK4c  DSSD silicon detectors at the focal plane, surrounded by three         
 236BK5c  Clover-type HPGe detectors and a planer HPGe detector. Measured E|a,   
-236BK6c  E|g, ER-|a-|a, ER-fission, ER-|a-fission and ER-|a-|g time and         
+236BK6c  E|g, Er-|a-|a, Er-fission, Er-|a-fission and Er-|a-|g time and         
 236BK7c  position correlations.                                                 
 236BK cL J$From Adopted levels                                                  
 236BK cG E$From 2017Ko02                                                        
 236BK cG E(a)$Energy close to the Bk K x-ray line.                              
-236BK cA IA$From the reported 60 ER-8090|a events and 27 ER-8190|a events       
-236BK2cA correlated within a 30 s ER-|a correlation time window in 2017Ko02.    
+236BK cA IA$From the reported 60 Er-8090|a events and 27 Er-8190|a events       
+236BK2cA correlated within a 30 s Er-|a correlation time window in 2017Ko02.    
 236BK cA HF$r{-0}({+236}Bk)=1.5027 {I17}, from r{-0}({+236}Cm) in 2020Si16.     
 240ES  P 0            (1+)              6 S       2              8.26E+3  6     
 240ES cP T$From 2017Ko02; other: 8 s {I+6-2} (2020Kh08) and 4.7 s {I+38-14}     
@@ -3755,7 +3753,7 @@
 236BK cG E$relative intensities between the 125|g and 112|g suggesting the      
 236BK2cG 125|g is not a pure K x-ray line (2017Ko02)                            
 236BK  L 0.0          (4+,6-)           22 S      +13-6                         
-236BK cL T$from ER-8090|a-fission(t) in 2017Ko02.                               
+236BK cL T$from Er-8090|a-fission(t) in 2017Ko02.                               
 236BK  A 8190      3031      AP9.5     AP                                       
 236BK cA E$from 2017Ko02; others: 8120 {I77}, possible doublets (2020Po07);     
 236BK2cA 8050 {I30}, final state not determined with only one decay event       
