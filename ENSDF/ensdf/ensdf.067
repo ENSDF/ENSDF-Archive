@@ -1,8 +1,7 @@
  67      COMMENTS                                                05NDS    200512
- 67    H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
- 67  2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
+ 67   cH COMM$Typ=ful; aut=huo junde, huang xiaolong, j.k. Tuli; cit=Nuclear    
  67   C  TITL$NUCLEAR DATA SHEETS FOR A = 67*                                   
- 67   C  AUTH$HUO JUNDE                                                         
+ 67   c  AUTH$HUO JUNDE                                                         
  67   c  INST$National Nuclear Data Center                                      
  67  #c       Brookhaven National Laboratory                                    
  67  #c       Upton, NY 11973, USA                                              
@@ -10,14 +9,12 @@
  67   c  INST$Department of Physics                                             
  67  #c       Jilin University                                                  
  67  #c       Changchun 130023, People's Republic of China                      
- 67   c  PERM(a)$Permanent address: Department of Physics, Jilin University,    
- 67  #c  Changchun 130023, People's Republic of China                           
- 67   C  AUTH$HUANG XIAOLONG                                                    
- 67   C  INST$Chinese Nuclear Data Center                                       
- 67  #C       Institute of Atomic Energy                                        
- 67  #C       P. O. Box 275 (41)                                                
- 67  #C       Beijing 102413, People's Republic of China                        
- 67   C  AUTH$J.K. TULI                                                         
+ 67  #c  PERM(a)$Permanent address: Department of Physics, Jilin University,    
+ 67   c  Changchun 130023, People's Republic of China auth; huang xiaolong      
+ 67  #c  inst; Chinese Nuclear Data Center Institute of Atomic Energy p. O. Box 
+ 67  xc  275 (41)                                                               
+ 67  #c  Beijing 102413, People's Republic of China                             
+ 67   c  AUTH$J.K. TULI                                                         
  67   c  INST$National Nuclear Data Center                                      
  67  #c       Brookhaven National Laboratory                                    
  67  #c       Upton, NY 11973, USA                                              
@@ -28,11 +25,11 @@
  67   c  CUT$April 1, 2005.                                                     
  67   c  ACKN$We would like to thank the staff of the National Nuclear Data     
  67  3c  Center for their help in the preparation of this evaluation. The many  
- 67  4C  useful comments and corrections pointed out by the reviewer            
- 67  5c  are greatly appreciated.                                               
- 67   c  FUND$Work for one of the evaluators (JKT) sponsored by the             
- 67  xc  Division of Nuclear Physics, US Department of Energy, under contract   
- 67  xc  no. DE-AC02-98CH10886.                                                 
+ 67  4c  useful comments and corrections pointed out by the reviewer are        
+ 67  5c  greatly appreciated.                                                   
+ 67   c  FUND$Work for one of the evaluators (JKT) sponsored by the Division of 
+ 67  xc  Nuclear Physics, US Department of Energy, under contract no.           
+ 67  xc  DE-AC02-98CH10886.                                                     
 
  67      REFERENCES                                              05NDS    200512
  67    R 1953EA11 JOUR PHRVA 91 653                                             
@@ -192,8 +189,8 @@
  67V  c  INST$Department of Physics and Astronomy,                              
  67V #c       McMaster University, Hamilton, Ontario,                           
  67V #c       Canada, L8S 4M1                                                   
- 67V  c  ABST$Information about identification of the {+67}V nuclide            
- 67V 2c  in fragmentation experiment (2013Ta14) is presented.                   
+ 67V  c  ABST$Information about identification of the {+67}V nuclide in         
+ 67V 2c  fragmentation experiment (2013Ta14) is presented.                      
  67V  c  CUT$Literature available up to June 24, 2013 has been consulted.       
  67V  C  CIT$ENSDF                                                              
  67V  c  FUND$                                                                  
@@ -214,7 +211,7 @@
  67V Ac  was measured using plastic scintillators, Si detectors, and            
  67V Bc  parallel-plate avalanche counters. The simultaneous measurement of |DE 
  67V Cc  signals, the magnetic rigidity, total kinetic energy and the           
- 67V Dc  time-of-flight (TOF) provided identification of the atomic number,     
+ 67V Dc  time-of-flight (tof) provided identification of the atomic number,     
  67V Ec  charge state and mass number.                                          
  67V   L 0                               620 NS  GT                             
  67V 2 L %B-=?$ %B-N=? $ %B-2N=?                                                
@@ -241,64 +238,65 @@
  67MN    ADOPTED LEVELS                                          05NDS    200512
  67MN  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67MN2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67MN C  2003SO21: PRODUCED BY 76GE{++30} BEAM, E=61.8 MEV/^A ON 58NI TARGET.   
- 67MN2C  NUCLEI SEPARATED BY ^LISE3 ACHROMATIC SPECTROMETER. MEASURED B(T).     
- 67MN3C  IN 2003SO02 AUTHORS  REPORT PRODUCTION YIELD.                          
- 67MN C  1999HA05: SPALLATION OF U INDUCED BY 1 GEV P AT ^CERN. MEASURED        
- 67MN2C  DELAYED N                                                              
- 67MN C  Produced by PB(238U,F), E=75O MEV/^A (1995CzZZ,1997Au04)               
- 67MN2C  identification by time-of-flight.                                      
- 67MN C  1997BE70: Observed in fission of 238U, E=750/^A using fragment         
- 67MN2C  separator. Determined production cross section.                        
+ 67MN c  2003So21: produced by {+76}Ge{++30} beam, E=61.8 MeV/A on {+58}Ni      
+ 67MN2c  target. Nuclei separated by LISE3 achromatic spectrometer. Measured    
+ 67MN3c  |b(t). In 2003So02 authors report production yield.                    
+ 67MN c  1999Ha05: spallation of U induced by 1 GeV p at CERN. Measured         
+ 67MN2c  delayed n                                                              
+ 67MN c  Produced by Pb({+238}U,F), E=75O MeV/A (1995CzZZ,1997Au04)             
+ 67MN2c  identification by time-of-flight.                                      
+ 67MN c  1997Be70: Observed in fission of {+238}U, E=750/A using fragment       
+ 67MN2c  separator. Determined production cross section.                        
  67MN  Q 1.28E4    SY4.6E3   SY1.61E4  SY-1.37E4 SY    2012WA38                 
- 67MN CQ Note: Current evaluation has used the following Q record               
+ 67MN cQ $Note: Current evaluation has used the following Q record              
  67MN  Q 12289     SY5221    SY          -14916  SY    1995AU04                 
  67MN  L 0.0            (5/2-)         47 MS     2                              
  67MN2 L %B-=100$%B-N=?                                                         
- 67MN CL T$from 2003SO21. T1/2=42 MS 4 (1999HA05) MEASURED DELAYED N.           
- 67MN2CL OTHER: 1995CzZZ                                                        
- 67MN CL J$from systematics EXPECTED CONF= (N,F5/2)                             
+ 67MN cL T$from 2003So21. T{-1/2}=42 ms {I4} (1999Ha05) measured delayed n.     
+ 67MN2cL Other: 1995CzZZ                                                        
+ 67MN cL J$from systematics expected configuration=(n,f5/2)                     
 
  67FE    ADOPTED LEVELS, GAMMAS                                  05NDS    200512
  67FE  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67FE2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67FE C  Produced by fragmentation of 33 MEV/u 86KR beam on thick TI and TA     
- 67FE2C  targets. Identified by time-of-flight and DE-E measurements and        
- 67FE3C  obtained mass spectra with a charge resolution DELTA Z/Z LT 1.5% and   
- 67FE4C  a mass resolution DA/a LT 1% (1985Gu14)                                
- 67FE C  2004NIZY: fragmentation of E=63 MEV 85KR{++32} on 9BE, measured B-     
- 67FE C  1998SO20: fragmentation of E=60.4 MEV 86KR{++34} on 58NI,              
- 67FE2C  Fragments separated by ^LISE3 achrometer spectrometer. measured B-     
+ 67FE c  Produced by fragmentation of 33 MeV/u {+86}Kr beam on thick I(|g+ce)   
+ 67FE2c  and Ta targets. Identified by time-of-flight and |DE-E measurements and
+ 67FE3c  obtained mass spectra with a charge resolution |D' Z/Z<1.5% and        
+ 67FE4c  a mass resolution |DA/a<1% (1985Gu14)                                  
+ 67FE c  2004NiZY: fragmentation of E=63 MeV {+85}Kr{++32} on {+9}Be, measured  
+ 67FExc  |b{+-}                                                                 
+ 67FE c  1998So20: fragmentation of E=60.4 MeV {+86}Kr{++34} on {+58}Ni,        
+ 67FE2c  Fragments separated by LISE3 achrometer spectrometer. measured |b{+-}  
  67FE  Q 9.25E3    224.07E3  221.661E4 22-1.28E4 5     2012WA38                 
- 67FE CQ Note: Current evaluation has used the following Q record               
+ 67FE cQ $Note: Current evaluation has used the following Q record              
  67FE  Q 9.37E+3   524.19E+3 5116728   SY-12590  SY                             
- 67FE CL J$from suggested configurations assuming deformation B2 AP 0.26        
- 67FE2CL similar to neighboring 56FE (2003SA02)                                 
+ 67FE cL J$from suggested configurations assuming deformation |b{-2}|?0.26      
+ 67FE2cL similar to neighboring {+56}Fe (2003Sa02)                              
  67FE  L 0           (5/2+)            0.6 S     +2-1                           
  67FE2 L %B-=100                                                                
- 67FE CL T$from 2004NIZY. Others: T1/2=0.5 S 1 (1999SO20,1999LE67),             
- 67FE2CL 0.47 s 5 (1998AM04). OTHERS: 1997AMZZ, 1995AMZX                        
+ 67FE cL T$from 2004NiZY. Others: T{-1/2}=0.5 s {I1} (1999So20,1999Le67),       
+ 67FE2cL 0.47 s 5 (1998Am04). Others: 1997AmZZ, 1995AmZX                        
  67FE  L 367         (5/2-)                                                     
  67FE  G 367                                                                    
  67FE  L 387         (1/2-)            75 US     21                          M  
  67FE2 L %IT=100                                                                
- 67FE CL J$Possible CONF= 1/2-[301]                                             
+ 67FE cL J$Possible configuration=1/2-[301]                                     
  67FE  G 20                                                                     
  67FE  G 387                                                                    
 
  67FE    67FE IT DECAY                 2003SA02                  05NDS    200512
  67FE  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67FE2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67FE C  2003SA02: fragmentation of E=61.6 MEV/^A 76GE{++30} on 9BE,            
- 67FE2C  separation in ^LISE3 spectrometer. Measured G,G(T)                     
- 67FE C  1998GR14: FRAGMENTATION OF E=60.3 MEV/^A 86KR{++34} ON {+nat}Ni.       
- 67FE2C  Authors had assigned T1/2=43 US 30 to 367 level WITH 367G AS M2        
- 67FE CG M$Estimated from measured G(T), and observed retardation with          
- 67FE2CG respect to neighboring nuclei.                                         
+ 67FE c  2003Sa02: fragmentation of E=61.6 MeV/A {+76}Ge{++30} on {+9}Be,       
+ 67FE2c  separation in LISE3 spectrometer. Measured |g,|g(t)                    
+ 67FE c  1998Gr14: fragmentation of E=60.3 MeV/A {+86}Kr{++34} on {+nat}Ni.     
+ 67FE2c  Authors had assigned T{-1/2}=43 |ms {I30} to 367 level with 367|g as M2
+ 67FE cG M$Estimated from measured |g(t), and observed retardation with         
+ 67FE2cG respect to neighboring nuclei.                                         
  67FE  P 387         (1/2-)            75 US     21                             
  67FE  N                        1.0                                             
  67FE  L 0           (5/2+)            0.6 S     +2-1                           
- 67FE CL T$from 2004NIZY                                                        
+ 67FE cL T$from 2004NiZY                                                        
  67FE  L 367         (5/2-)                                                     
  67FE  G 367         100       [E1]                                             
  67FE  L 387         (1/2-)            75 US     21                             
@@ -313,13 +311,13 @@
  67CO3c  projectiles and on-line mass separator. Measured |b|g coincidences,    
  67CO4c  |b{+-} spectrum and T{-1/2}                                            
  67CO  Q 8421      7 6985    1612543   8 -10860  8     2012WA38                 
- 67CO CQ Note: Current evaluation has used the following Q record               
+ 67CO cQ $Note: Current evaluation has used the following Q record              
  67CO  Q 8.68E+3   327.02E+3 4112.78   44-11.14E341    2003AU03                 
  67CO  L 0           (7/2-)            0.425 S   20                             
  67CO2 L %B-=100                                                                
- 67CO CL T         From 1999We07. Others: 0.42 S 7(1985Bo49), 0.44 S 8          
- 67CO2CL           (1999So20), 0.31 S 2(1995AMZX), 0.436 S 77(1999Le67).        
- 67CO CL J         from shell model systematics                                 
+ 67CO cL T         From 1999We07. Others: 0.42 s {I7}(1985Bo49), 0.44 s {I8}    
+ 67CO2cL (1999So20), 0.31 s {I2}(1995AmZX), 0.436 s {I77}(1999Le67).            
+ 67CO cL J         from shell model systematics                                 
 
  67NI    ADOPTED LEVELS, GAMMAS                                  05NDS    200512
  67NI  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
@@ -328,17 +326,17 @@
  67NI  XB70ZN(A,7BE)                                                            
  67NI  XC70ZN(14C,17O)                                                          
  67NI  XD208PB(64NI,X)                                                          
- 67NI CG E,RI      FROM {+208}Pb({+64}Ni,X), EXCEPT AS NOTED.                   
- 67NI CG E(B)      FROM {+67}Co |b{+-} DECAY.                                   
+ 67NI cG E,RI      From {+208}Pb({+64}Ni,x), except as noted.                   
+ 67NI cG E(B)      From {+67}Co |b{+-} decay.                                   
  67NI cL J(A)$Suggested by 1999We07 based on estimated log| {Ift} values.       
  67NI  Q 3576      4 5808    4 14623   15-10532  6     2012WA38                 
- 67NI CQ Note: Current evaluation has used the following Q record               
+ 67NI cQ $Note: Current evaluation has used the following Q record              
  67NI  Q 3576      3 5808    3 1.492E+425-10622  168   2003AU03                 
  67NI PN                                                                     6  
  67NI  L 0           (1/2)-            21 S      1                              
  67NI2 L %B-=100$                                                               
- 67NI3 L MOMM1=+0.601 5 (2000RI14)$                                             
- 67NI CL MOMM1     from NMR on oriented nuclei                                  
+ 67NI3 L MOMM1=+0.601 5 (2000Ri14)$                                             
+ 67NI cL MOMM1     from NMR on oriented nuclei                                  
  67NIX L XREF=+                                                                 
  67NI cL T         from {+67}Ni |b{+-} decay (1983Ru06)                         
  67NI cL J$Allowed |b{+-} to 67Cu, 3/2-(gs). From shell model configuration=(|n 
@@ -354,7 +352,7 @@
  67NI  L 1007.2      (9/2+)            13.3 US   2                              
  67NIX L XREF=AB(1020)D                                                         
  67NI3 L MOMM1=0.56 3                                                           
- 67NI CL MOMM1$FROM G=0.125 6 (2002Ge16,2004Ge11)$                              
+ 67NI cL MOMM1$from g=0.125 {I6} (2002Ge16,2004Ge11);                           
  67NI cL J$from assigned multipolarity and expected configuration=(|n g{-9/2})  
  67NIxcL (1998Gr14).                                                            
  67NI cL T         from 1998Gr14. Others: >0.3 |ms (1994Pa20,1994Pa32),         
@@ -362,7 +360,7 @@
  67NI  G 313.1      1100       (M2)                                             
  67NI cG M$from comparison of measured T{-1/2} with Weisskopf estimate          
  67NI2cG (1998Gr14). Similar isomeric transition in {+65}Fe                     
- 67NIB G BM2=0.047 (1998GR14)$                                                  
+ 67NIB G BM2=0.047 (1998Gr14)$                                                  
  67NI  L 1140      30                                                           
  67NIX L XREF=C                                                                 
  67NI  L 1710      22                                                           
@@ -389,7 +387,7 @@
  67NI3cB consistent with the large |DJ|p (1988Bo06). The values are             
  67NI4cB the calculated values as given by 1999We07.                            
  67NI cG RI        Calculated from level scheme by evaluator                    
- 67NI CG M         FROM ADOPTED LEVELS                                          
+ 67NI cG M         From adopted levels                                          
  67NI  N 1.0                   1.0       1.0                                    
  67NI PN                                                                     4  
  67CO  P 0           (7/2-)            0.425 S   20             8.68E+3   32    
@@ -432,18 +430,18 @@
  67NI    208PB(64NI,X)                                           05NDS    200512
  67NI  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67NI2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67NI C  INCLUDING: ({+76}Ge,X) AND ({+86}Kr,X).                                
- 67NI C  1994PA20: THICK TARGET ({+208}Pb 98.7% ENRICHED), E({+64}NI)=350 MeV,  
- 67NI2C  11 COMPTON SUPPRESSED Ge DETECTORS AND AN LINER BALL OF 48 BGO         
- 67NI3C  ELEMENTS, MEASURED E|g, I|g, |g|g coincidence. SEE ALSO 1994PA32       
- 67NI4C  AND 1995FO16.                                                          
- 67NI C  2003MA50: E({+76}Ge)=60 MeV/NUCLEON,{+9}Be target,                     
- 67NI C  2002Ge16,2004Ge11: E({+76}Ge)=61.4 MEV/NUCLEON,{+9}Be target,          
- 67NI2C  TDPAD method, SEE ALSO 2001GE13.                                       
- 67NI C  1997IS13: E({+76}Ge)=635 MeV, TARGET:{+198}Pt, 4.3 mg/cm{+2},          
- 67NI2C  MEASURED E|g, |g|g coincidence.                                        
- 67NI C  1998Gr14: E({+86}Kr)=60.3 MeV/NUCLEON, natural Ni target               
- 67NI CG E,RI      FROM 1994PA20                                                
+ 67NI c  Including: ({+76}Ge,x) and ({+86}Kr,x).                                
+ 67NI c  1994Pa20: thick target ({+208}Pb 98.7% enriched), E({+64}Ni)=350 MeV,  
+ 67NI2c  11 Compton suppressed Ge detectors and an liner ball of 48 BGO         
+ 67NI3c  elements, measured E|g, I|g, |g|g coincidence. See also 1994Pa32       
+ 67NI4c  and 1995Fo16.                                                          
+ 67NI c  2003Ma50: E({+76}Ge)=60 MeV/nucleon,{+9}Be target,                     
+ 67NI c  2002Ge16,2004Ge11: E({+76}Ge)=61.4 MeV/nucleon,{+9}Be target,          
+ 67NI2c  TDPAD method, see also 2001Ge13.                                       
+ 67NI c  1997Is13: E({+76}Ge)=635 MeV, target:{+198}Pt, 4.3 mg/cm{+2},          
+ 67NI2c  measured E|g, |g|g coincidence.                                        
+ 67NI c  1998Gr14: E({+86}Kr)=60.3 MeV/nucleon, natural Ni target               
+ 67NI cG E,RI      From 1994Pa20                                                
  67NI PN                                                                     5  
  67NI  L 0.0         1/2-                                                       
  67NI  L 694.1        5/2-             150 PS    4                              
@@ -460,7 +458,7 @@
  67NI  G 313.1      1100       (M2)                                             
  67NI cG M         from comparison of measured T{-1/2} with Weisskopf estimate  
  67NI2cG (1998Gr14). Similar isomeric transition in {+65}Fe                     
- 67NIB G BM2=0.047 (1998GR14)$                                                  
+ 67NIB G BM2=0.047 (1998Gr14)$                                                  
 
  67CU    ADOPTED LEVELS, GAMMAS                                  05NDS    200512
  67CU  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
@@ -473,13 +471,13 @@
  67CU  XF70ZN(N,D)                                                              
  67CU  XG70ZN(P,A)                                                              
  67CU cL E         From a least-squares fit to the E|g data or from {+65}Cu(t,p)
- 67CU CL J         FROM (D,P) BASED ON ANGULAR DISTRIBUTION AND DWBA ANALYSIS   
- 67CU2CL (2001NY01), UNLESS GIVEN OTHERWISE.                                    
+ 67CU cL J         From (d,p) based on angular distribution and DWBA analysis   
+ 67CU2cL (2001Ny01), unless given otherwise.                                    
  67CU cG E         From {+67}Cu IT decay and {+67}Ni |b{+-} decay               
  67CU cG RI        Relative photon branching from each level                    
- 67CU CG M         FROM 2000As05 IN ^IT DECAY.                                  
+ 67CU cG M         From 2000As05 in IT decay.                                   
  67CU  Q 561.3     159132.0  148601.5  19-7893   19    2012WA38                 
- 67CU CQ Note: Current evaluation has used the following Q record               
+ 67CU cQ $Note: Current evaluation has used the following Q record              
  67CU  Q 561.7     159131.8  148601.5  19-7903   20    2003AU03                 
  67CU PN                                                                     6  
  67CU  L 0           3/2-              61.83 H   12                             
@@ -490,18 +488,19 @@
  67CU2cL 61.00 h {I25} (1970Ma56), 61.83 h {I7} (1972La14), 62.01 h {I14}       
  67CUxcL (1974Ro18)                                                             
  67CU  L 1115.4    4 5/2-                                                       
- 67CU CL J         compatible with DJ=1 M1 for |g to 3/2-. M2 G FROM 9/2+, 2502 
+ 67CU cL J         compatible with |DJ=1 M1 for |g to 3/2-. M2 |g from 9/2+,    
+ 67CUxcL 2502                                                                   
  67CUX L XREF=+                                                                 
  67CU  G 1115.3    5 100       M1                                               
  67CU  L 1170      20(1/2)-                                                     
  67CUX L XREF=CDE                                                               
- 67CU CL J         FROM (D,P) DJ. DJ=2, E2 FROM 7/2-. PI FROM E2 FROM 7/2-      
+ 67CU cL J         from (d,p) |DJ. |DJ=2, E2 from 7/2-. |p from E2 from 7/2-    
  67CU  L 1633      2                                                            
  67CUX L XREF=CD                                                                
  67CU  L    1669.63237/2-                                                       
  67CUX L XREF=AEFG                                                              
- 67CU CL J         compatible with DJ=1 M1 for |g to 5/2- and DJ=2 E2           
- 67CU2CL for |g to 1/2-.                                                        
+ 67CU cL J         compatible with |DJ=1 M1 for |g to 5/2- and |DJ=2 E2         
+ 67CU2cL for |g to 1/2-.                                                        
  67CU  G 554.2     3 89      11M1                                               
  67CU  G 1669.6    3 100     14E2                                               
  67CU  L 1937.1    4 3/2-                                                       
@@ -517,7 +516,7 @@
  67CUX L XREF=EG                                                                
  67CU  L     2502.8 39/2+              0.3 NS    LT                             
  67CUX L XREF=ACD                                                               
- 67CU CL J         DJ=3 E3 |g to 3/2-, GS and DJ=2 M2 |g to 5/2-, 1115.4.       
+ 67CU cL J         |DJ=3 E3 |g to 3/2-, g.s. and |DJ=2 M2 |g to 5/2-, 1115.4.   
  67CU  G 833.1     3 100     8  E1                                              
  67CU  G 1387.7    5  13     4  M2                                              
  67CU  G 2502.6    6 100     13 E3                                              
@@ -665,11 +664,11 @@
  67CU    67CU IT DECAY                 2000As05                  05NDS    200512
  67CU  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67CU2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67CU C  {+198}Pt({+76}Ge,^X), E=635 MeV, measured isomers T1/2, EG, IG,        
- 67CU2C  GG and (projectile-like fragment)G coincidences, angular correlations. 
- 67CU3C  Decay scheme established for isomeric state at 3464 keV.               
+ 67CU c  {+198}Pt({+76}Ge,X), E=635 MeV, measured isomers T{-1/2}, E|g, I|g,    
+ 67CU2c  |g|g and (projectile-like fragment)|g coincidences, angular            
+ 67CU3c  correlations. Decay scheme established for isomeric state at 3464 keV. 
  67CU cL J$From adopted levels                                                  
- 67CU CL E         From least-squares fit to EG data.                           
+ 67CU cL E         From least-squares fit to E|g data.                          
  67CU  P 3463.6      15/2+             2.4 NS    LT                             
  67CU  N 1.0                   1.0                                              
  67CU PN                                                                     3  
@@ -693,24 +692,24 @@
  67CU  G 860.9     3 100     7  E2                                              
  67CUS G CC=0.00040$KC=0.00035 1                                                
  67CU  L     3463.6 715/2+             2.4 NS    LT                          M  
- 67CU CL T         2.4 NS> T1/2 > 0.6 NS.                                       
+ 67CU cL T         2.4 ns>T{-1/2}>0.6 ns.                                       
  67CU  G 99.9      5 71      12 M1                      0.0551                  
  67CUS G KC=0.0484 15$LC=0.00505 16                                             
 
  67CU    64NI(A,P)                     2001NY01                  05NDS    200512
  67CU  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67CU2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67CU C  2001NY01: E(|a)=25 MeV, TARGET: PURITY 99.8%, FWHM= AP 25 KeV,         
- 67CU2C  POSITION-SENSITIVE FOCAL-PLANE DETECTOR, ANGLES RANGING: FROM 7.5 \|'  
- 67CU3C  TO 77.5 \|' IN STEPS OF 5 \|', DWBA analysis.                          
+ 67CU c  2001Ny01: E(|a)=25 MeV, target: purity 99.8%, FWHM= |?25 KeV,          
+ 67CU2c  position-sensitive focal-plane detector, angles ranging: from 7.5|'    
+ 67CU3c  to 77.5|' in steps of 5|', DWBA analysis.                              
  67CU c  1972Bu17: E(|a)=19.3 MeV, FWHM=150-200 keV; measured |s(|q),           
- 67CU2C  DWBA analysis.                                                         
+ 67CU2c  DWBA analysis.                                                         
  67CU c  Others: 1975Se14, 1968Se03, 1965Sa21                                   
- 67CU C  ALL DATA ARE FROM 2001NY01, EXCEPT AS NOTED.                           
- 67CU CL DE        2001NY01 OBSERVED THAT THE UNCERTAINTIES FOR THE STRONGEST   
- 67CU2CL           ARE AP 2 KeV, FOR THE WEAKEST ARE AP 5 KeV. THE REST ARE     
- 67CU3CL           ESTIMATED BASED ON AUTHORS' FIG.12 BY THE EVALUATORS.        
- 67CU CL J         BASED ON MEASURED ANGULAR DISTRIBUTIONS AND DWBA ANALYSIS.   
+ 67CU c  All data are from 2001Ny01, except as noted.                           
+ 67CU cL DE        2001Ny01 observed that the uncertainties for the strongest   
+ 67CU2cL are |?2 KeV, for the weakest are |?5 KeV. The rest are                 
+ 67CU3cL estimated based on authors' fig.12 by the evaluators.                  
+ 67CU cL J         Based on measured angular distributions and DWBA analysis.   
  67CU cL L         From 1972Bu17 based on DWBA fit to |s(|q) data               
  67CU  L 0           3/2-                              1                        
  67CU  L 1115        5/2-                              1+3                      
@@ -839,7 +838,7 @@
  67ZN cL J(J)      From |g(|q) and yield in {+64}Ni(|a,n|g)                     
  67ZN cG E         From {+64}Ni(|a,n|g), except where noted otherwise           
  67ZN cG E(Z),CC   From {+67}Ga |e decay                                        
- 67ZN cG RI        Relative branchings from each level at 90 \|' to the beam,   
+ 67ZN cG RI        Relative branchings from each level at 90|' to the beam,     
  67ZN2cG from (|a,n|g), except where noted otherwise                            
  67ZN cG M(B)      From |g(|q) in {+64}Ni(|a,n|g) and |DJ|p                     
  67ZN cG M(C)      From |g(|q) in {+64}Ni(|a,n|g) and RUL                       
@@ -850,20 +849,21 @@
  67ZN cG RI(E)     Relative branchings from |g(|q) in Coul. ex.                 
  67ZN cG RI(F)     Relative branchings from {+67}Zn(n,n'|g)                     
  67ZN  Q -1001.2   127052.32 228911.0  11-4792.7 8     2012WA38                 
- 67ZN CQ Note: Current evaluation has used the following Q record               
+ 67ZN cQ $Note: Current evaluation has used the following Q record              
  67ZN  Q -1000.8   127052.33 228911.1  10-4792.8 8     2003Au03                 
  67ZN PN                                                                     6  
  67ZN  L 0.0         5/2-              STABLE                                   
- 67ZN2 L MOMM1=+0.875479 9 (1967SP04,2001STZZ) $                                
- 67ZN2 L MOME2=+0.150 15 (1969LA05,2001STZZ)                                    
+ 67ZN2 L MOMM1=+0.875479 9 (1967Sp04,2001StZZ) $                                
+ 67ZN2 L MOME2=+0.150 15 (1969La05,2001StZZ)                                    
  67ZNX L XREF=+                                                                 
  67ZN cL           J=5/2 from optical spectroscopy (1976Fu06);                  
  67ZN2cL |p=- from L(d,p)=3                                                     
  67ZN  L 93.312    5 1/2-              9.07 US   4                              
- 67ZN2 L MOMM1=+0.587 11 (1988IK02,2001STZZ)                                    
+ 67ZN2 L MOMM1=+0.587 11 (1988Ik02,2001StZZ)                                    
  67ZNX L XREF=ABCDEFGHIKNO                                                      
- 67ZN CL T         weighted average of 9.34 US 20(1998At04),9.01 US 3(1996Hw03),
- 67ZN2CL 9.1 US 4(1975Ro25),9.20 US 7(1973Le18),9.15 US 5(1972Le37).            
+ 67ZN cL T         weighted average of 9.34 |ms {I20}(1998At04),9.01 |ms        
+ 67ZN2cL {I3}(1996Hw03), 9.1 |ms {I4}(1975Ro25),9.20 |ms {I7}(1973Le18),9.15    
+ 67ZNxcL |ms {I5}(1972Le37).                                                    
  67ZN cL           J=1/2 from circular polarization data in polarized neutron   
  67ZN2cL           capture; |p=- from L(d,p)=1                                  
  67ZN  G 93.311    5 100       E2                      0.873                Z   
@@ -871,7 +871,7 @@
  67ZN cG M         Q from |DJ; E2 from RUL                                      
  67ZNB G BE2W=0.287 11                                                          
  67ZN  L 184.579   6 3/2-              1.04 NS   2                          H   
- 67ZN2 L MOMM1=+0.50 6 (1969BO41,2002STZZ)                                      
+ 67ZN2 L MOMM1=+0.50 6 (1969Bo41,2002StZZ)                                      
  67ZNX L XREF=ABCDEFGHIKN                                                       
  67ZN cL T         delayed coin in {+67}Ga |e decay; other: 1.01 ns {I10} from  
  67ZN2cL Coulomb excitation                                                     
@@ -898,7 +898,7 @@
  67ZN3 G FLAG=DZ                                                                
  67ZN cG MR        =-0.17 {I8} or -2.4 {I3} from |g(|q) in (|a,n|g)             
  67ZN  L 604.48     59/2+              333 NS    14                         H   
- 67ZN2 L MOMM1=-1.097 9 (1973BE56,2001STZZ)$ MOME2=0.60 6 (1976CH37,2001STZZ)   
+ 67ZN2 L MOMM1=-1.097 9 (1973Be56,2001StZZ)$ MOME2=0.60 6 (1976Ch37,2001StZZ)   
  67ZNX L XREF=CDEFGKMP                                                          
  67ZN  G 604.48    5 100       M2+E3     0.54    LT                             
  67ZN cG M         from |a(K)exp in (|a,n|g)                                    
@@ -1464,16 +1464,16 @@
  67ZN  L 93.311    5 1/2-              9.10 US   7                              
  67ZN cL T         from 1973Le18                                                
  67ZN  G 93.311    5 16.1    2 E2                      0.873                    
- 67ZN3 G EKC=0.77 8(1966FR12)                                                   
+ 67ZN3 G EKC=0.77 8(1966Fr12)                                                   
  67ZNS G KC=0.751 $LC=0.0920                                                    
  67ZN  B             22      AP          6.0     AP                             
  67ZNS B EAV=154 3                                                              
  67ZN  L 184.577   6 3/2-                                                       
  67ZN  G 91.266    5 7.0     1 M1+E2     +0.06   5     0.083  8                 
- 67ZN3 G EKC=0.066 10(1969LI04)                                                 
+ 67ZN3 G EKC=0.066 10(1969Li04)                                                 
  67ZNS G KC=0.073 7$LC=0.0076 8                                                 
  67ZN  G 184.577   1048.7    3 M1+E2     0.34    4     0.0180 13                
- 67ZN3 G EKC=0.0156 10(1966FR12)                                                
+ 67ZN3 G EKC=0.0156 10(1966Fr12)                                                
  67ZNS G KC=0.0158 11$LC=0.00165 12                                             
  67ZN cG MR        from |a(K)exp+|a(L1)exp=1.72|*10{+-2} {I10}(1966Fr12)        
  67ZN  B             57      AP          5.2     AP                             
@@ -1490,7 +1490,8 @@
  67ZN    67GA EC DECAY                 2005Ya01,1978ME10         05NDS    200512
  67ZN  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67ZN2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67ZN C  2005Ya01: measured emission probabilities of XK and |g rays, Si(Li)    
+ 67ZN c  2005Ya01: measured emission probabilities of K| x ray and |g rays,     
+ 67ZNxc  Si(Li)                                                                 
  67ZN c  2000Si03: measured E|g, I|g, K x-|g coin. deduced |e branching         
  67ZN2c  ratio to the ground state and emission probabilities of 93keV |g ray.  
  67ZN3c  4|p(Liquid Scintillation)e, X-|g coincidence.                          
@@ -1518,12 +1519,13 @@
  67ZN cL E         From a least-squares fit to the E|g data                     
  67ZN cE IE        From |g-ray intensity balance at each level                  
  67GA  P 0.0         3/2-              3.2617 D  5              1000.8    12    
- 67GA cP T$Unweighted average of 3.261 1(1972Le37),3.264 4(1978La21),3.261 1    
- 67GA2cP (1978Me10),3.2594 12(1979De42),3.2607 8(1980Ho17),3.26154 54(2002Un02) 
- 67GA3cP 3.2623 15(2004Sc04),3.2634 16(2004Da05). Others: 3.29 8(1938Ma01),     
- 67GA4cP 3.46 (1948Ho04),3.26 2(1948Mc32),3.33(1950Ho26),3.246 13(1955To27),    
- 67GA5cP 3.30 7(1964Ru06),3.27 6,3.26 5,3.53 10,3.30 6,2.90 15,3.51 5,          
- 67GAxcP 3.78 18,3.49 18(1972Cr02).                                             
+ 67GA cP T$Unweighted average of 3.261 {I1}(1972Le37),3.264                     
+ 67GA2cP {I4}(1978La21),3.261 {I1} (1978Me10),3.2594 {I12}(1979De42),3.2607     
+ 67GA3cP {I8}(1980Ho17),3.26154 {I54}(2002Un02) 3.2623 {I15}(2004Sc04),3.2634   
+ 67GA4cP {I16}(2004Da05). Others: 3.29 {I8}(1938Ma01), 3.46 (1948Ho04),3.26     
+ 67GA5cP {I2}(1948Mc32),3.33(1950Ho26),3.246 {I13}(1955To27), 3.30              
+ 67GAxcP {I7}(1964Ru06),3.27 {I6},3.26 {I5},3.53 {I10},3.30 {I6},2.90           
+ 67GAxcP {I15},3.51 {I5}, 3.78 {I18},3.49 {I18}(1972Cr02).                      
  67ZN  N 1.0                   1.0       1.0                                    
  67ZN cN NR        From absolute |g intensities per 100 decays obtained         
  67ZN2cN           in 1991HiZZ and 2005Ya01.                                    
@@ -1534,25 +1536,25 @@
  67ZN  L     93.310 51/2-              9.07 US   4                              
  67ZN cL T         from adopted levels                                          
  67ZN  G 93.310    5 38.81   3 E2                        0.87                   
- 67ZN3 G EKC=0.77 8(1966FR12)                                                   
+ 67ZN3 G EKC=0.77 8(1966Fr12)                                                   
  67ZNS G KC=0.751 23$LC=0.092 3                                                 
  67ZN  E                         52.5  11  5.244 10                             
  67ZNS E CK=0.8836$CL=0.09882$CM+=0.01761                                       
  67ZN  L    184.576 63/2-              1.04 NS   2                              
- 67ZN2 L G=+0.33 4 (1969BO41)                                                   
+ 67ZN2 L G=+0.33 4 (1969Bo41)                                                   
  67ZN cL G         Others: +0.25 {I8} (1968Li02), +0.23 {I8} (1971Re01)         
  67ZN cL T         unweighted average of 1.06 ns {I4} (1975Ro25) and 1.026 ns   
  67ZN2cL {I14} (1972En08)                                                       
  67ZN  G 91.265    5 3.11    4 M1+E2     +0.06   5      0.083  8                
  67ZN cG MR        from 1975Th01                                                
- 67ZN3 G EKC=0.066 10(1969LI04)                                                 
+ 67ZN3 G EKC=0.066 10(1969Li04)                                                 
  67ZNS G KC=0.073 7$LC=0.0076 8                                                 
  67ZN  G 184.576   1021.41   1 M1+E2     0.38    8      0.019  3                
  67ZNS G KC=0.0169 23$LC=0.0018 3                                               
  67ZN cG MR        from |a(K)exp+|a(L1)exp=1.72|*10{+-2} {I10}(1966Fr12)        
  67ZN cG           Probability of K-capture=0.89 {I4} (1988Be55); assuming a    
  67ZN2cG coefficient of K-fluorescence=0.430 {I7} (1972Bb16)                    
- 67ZN3 G EKC=0.0156 10(1966FR12)                                                
+ 67ZN3 G EKC=0.0156 10(1966Fr12)                                                
  67ZNS G KC=0.0158 11$LC=0.00165 12                                             
  67ZN  E                         22.71 9  5.5153 22                             
  67ZNS E CK=0.8833$CL=0.09901$CM+=0.01765                                       
@@ -1585,7 +1587,7 @@
  67ZN cG MR        =-0.09 {I28} or +8.0 {I18} for (M1+E2)                       
  67ZN  G 794.381   150.0540  18E2(+M3)    0.04   4                              
  67ZNS G CC=0.00053 1$KC=0.00047 1                                              
- 67ZN DG CC        M3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 90NE01)               
+ 67ZN DG CC        M3 CC(THEORY)'S MULT. BY 0.975 10 (Cf. 1990Ne01)             
  67ZN cG MR        from 1978Lo06                                                
  67ZN  G 887.688   150.148   3 M1+E2     +0.96   9                              
  67ZNS G CC=0.00036$KC=0.00032                                                  
@@ -1639,10 +1641,10 @@
  67ZN  G 393.54    5 17                                                         
  67ZN cG MR        -0.17 {I8} or -2.4 {I3}  for M1+E2.                          
  67ZN  L 604.48    5 9/2+              333 NS    14                             
- 67ZN2 L G=-0.243 2 (1973BE56)                                                  
+ 67ZN2 L G=-0.243 2 (1973Be56)                                                  
  67ZN cL T         from 1973Be56                                                
  67ZN  G 604.48    5 100       M2+E3     0.54    LT                             
- 67ZN3 G EKC=2.4E-03 2 (1981GRZR)                                               
+ 67ZN3 G EKC=2.4E-03 2 (1981GrZR)                                               
  67ZN  L 814.90    6 7/2-              2.0 PS    +14-7                          
  67ZN cL J         7/2- from |g(|q) and linear polarization data of 815|g       
  67ZN2cL (1978Lo06)                                                             
@@ -1925,7 +1927,7 @@
  67ZN    65CU(A,PNG)                   1971SA26                  05NDS    200512
  67ZN  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67ZN2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67ZN C  TARGET JPI=3/2-                                                        
+ 67ZN c  Target J|p=3/2-                                                        
  67ZN c  E(|a)=30 MeV, measured T{-1/2} by pulsed beam method                   
  67ZN cL J         From adopted levels                                          
  67ZN  L 0.0         5/2-                                                       
@@ -1998,7 +2000,7 @@
  67ZN cL L(A)      From 1967Vo05                                                
  67ZN cL S(E)      From 1967Vo05 normalized to the 393 level as given by        
  67ZNxcL 1977Ab02                                                               
- 67ZN CL S         S=(2J+1)^S                                                   
+ 67ZN cL S         S=(2J+1)S                                                    
  67ZN cL E(B)      Unresolved levels                                            
  67ZN cL E(C)      From 1965Bo36                                                
  67ZN cL E(D)      From 1974Is01                                                
@@ -2110,7 +2112,7 @@
  67ZN c  Other: 1956Ve03                                                        
  67ZN  L 0                                                                      
  67ZN  L 93                            9.4 US    3                              
- 67ZN2 L G=+1.16 6 (1973PE14)                                                   
+ 67ZN2 L G=+1.16 6 (1973Pe14)                                                   
  67ZN cL T         from 1957Bu39                                                
 
  67ZN    67ZN(N,N'G)                   1977SMZH,1982KO35         05NDS    200512
@@ -2387,16 +2389,16 @@
  67ZN  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67ZN2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
  67ZN c  1975Bo01: E(d)=12 MeV, FWHM=45-65 keV; measured |s(|q),                
- 67ZN2c  |q=15 \|'- 145 \|', DWBA analysis                                      
+ 67ZN2c  |q=15|'- 145|', DWBA analysis                                          
  67ZN c  1981Bi04: E(pol d)=12.0 MeV, FWHM|?50 keV; measured |s(|q),            
- 67ZN2c  vector analyzing power, |q=20 \|'-120 \|', DWBA analysis               
+ 67ZN2c  vector analyzing power, |q=20|'-120|', DWBA analysis                   
  67ZN c  Other: 1960Ze02                                                        
  67ZN cL E(C)      Unresolved doublet                                           
  67ZN cL J         From analyzing power data (1981Bi04)                         
  67ZN cL E,L,S(B)  From 1975Bo01, except where noted otherwise                  
- 67ZN cL S$LABEL=C{+2}S                                                         
+ 67ZN CL S$LABEL=C{+2}S                                                         
  67ZN cL S(A)      Assuming p3/2 neutron transfer (1975Bo01)                    
- 67ZN CL S         From 1981Bi04, except where noted otherwise                  
+ 67ZN cL S         From 1981Bi04, except where noted otherwise                  
  67ZN  L 0           5/2-                               3        3.42           
  67ZN  L 93          (1/2-)                            1        0.54            
  67ZN  L 185         3/2-                              1        0.18            
@@ -2426,11 +2428,11 @@
  67ZN  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67ZN2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
  67ZN c  1973DaXY: E({+3}He)=15,17 MeV, FWHM=15-20 keV at most angles, measured 
- 67ZN2c  |s(|q), |q=5 \|'- 35 \|', DWBA analysis                                
+ 67ZN2c  |s(|q), |q=5|'- 35|', DWBA analysis                                    
  67ZN c  1967Bo39: E({+3}He)=33 MeV, FWHM=35 keV, measured |s(|q),              
- 67ZN2c  |q=15\|'- 45 \|', DWBA analysis                                        
+ 67ZN2c  |q=15|'- 45|', DWBA analysis                                           
  67ZN c  The level properties are based on 1973DaXY, except                     
- 67ZN2C  where noted otherwise                                                  
+ 67ZN2c  where noted otherwise                                                  
  67ZN cL E         Energy uncertainty is about 20 keV below 2 MeV and could     
  67ZN2cL not be estimated by authors above 2 MeV (1973DaXY)                     
  67ZN cL L         From 1973DaXY, unless indicated otherwise; determined by     
@@ -2527,22 +2529,23 @@
  67GA cG M(G)      From |g(|q) in {+67}Zn(p,n|g) and |DJ|p                      
  67GA cG M(H)      From |g(|q) in {+64}Zn(|a,p|g), {+53}Cr({+16}O,pn|g) and RUL 
  67GA cG MR(M)     From |g(|q) in {+64}Zn(|a,p|g), {+53}Cr({+16}O,pn|g)         
- 67GA CG E(O,P),RI(O,Q)$FROM {+12}C({+58}NI,3P|g)                               
+ 67GA cG E(O,P),RI(O,Q)$From {+12}C({+58}Ni,3P|g)                               
  67GA  Q -4221     5 11226   4 5268.8  12-3724.5 13    2012WA38                 
- 67GA CQ Note: Current evaluation has used the following Q record               
+ 67GA cQ $Note: Current evaluation has used the following Q record              
  67GA  Q -4222     5 11227   3 5269.2  11-3725.1 12    2003AU03                 
  67GA PN                                                                     6  
  67GA  L 0           3/2-              3.2617 D  5                          R   
  67GA2 L %EC=100                                                                
- 67GA2 L MOMM1=+1.8507 3$ MOME2=0.195 (1989RA17)                                
+ 67GA2 L MOMM1=+1.8507 3$ MOME2=0.195 (1989Ra17)                                
  67GAX L XREF=+                                                                 
- 67GA CL T$Unweighted average of 3.261 D 1(1972Le37),3.264 D 4(1978La21),       
- 67GA2CL 3.261 D 1(1978Me10),3.2594 D 12(1979De42),3.2607 D 8(1980Ho17),        
- 67GA3CL 3.26154 D 54(2002Un02) 3.2623 D 15(2004Sc04),3.2634 D 16(2004Da05).    
- 67GA4CL Others: 3.29 D 8(1938Ma01), 3.46 D(1948Ho04),3.26 D 2(1948Mc32),       
- 67GA5CL 3.33 D(1950Ho26),3.246 D 13(1955To27), 3.30 D 7(1964Ru06),3.27 D 6,    
- 67GA6CL 3.26 D 5, 3.53 D 10, 3.30 D 6, 2.90 D 15, 3.51 D 5, 3.78 D 18,         
- 67GA7CL 3.49 D 18(1972Cr02).                                                   
+ 67GA cL T$Unweighted average of 3.261 d {I1}(1972Le37),3.264 d {I4}(1978La21), 
+ 67GA2cL 3.261 d {I1}(1978Me10),3.2594 d {I12}(1979De42),3.2607 d               
+ 67GA3cL {I8}(1980Ho17), 3.26154 d {I54}(2002Un02) 3.2623 d                     
+ 67GA4cL {I15}(2004Sc04),3.2634 d {I16}(2004Da05). Others: 3.29 d               
+ 67GA5cL {I8}(1938Ma01), 3.46 d(1948Ho04),3.26 d {I2}(1948Mc32), 3.33           
+ 67GA6cL d(1950Ho26),3.246 d {I13}(1955To27), 3.30 d {I7}(1964Ru06),3.27 d      
+ 67GA7cL {I6}, 3.26 d {I5}, 3.53 d {I10}, 3.30 d {I6}, 2.90 d {I15}, 3.51 d     
+ 67GAxcL {I5}, 3.78 d {I18}, 3.49 d {I18}(1972Cr02).                            
  67GA cL           J=3/2 from atomic beam data (1976Fu06); |p=- from L(p,t)=0   
  67GA  L 166.98    3 1/2-              42 NS     21                             
  67GAX L XREF=ABCEFGHJ                                                          
@@ -2552,7 +2555,7 @@
  67GA  G 167.01    4 100       [M1]                    0.01823                  
  67GA  L 359.123   155/2-              49 PS     5                              
  67GA2 L FLAG=CS                                                                
- 67GA3 L MOMM1=1.40 65 (1989RA17)                                               
+ 67GA3 L MOMM1=1.40 65 (1989Ra17)                                               
  67GAX L XREF=ABCDEFGHJKL                                                       
  67GA cL           J=5/2 from |g(|q) in {+66}Zn(p,|g); |p=- from L(d,n)=3       
  67GA  G 359.12    2 100       M1+E2     -0.08   1                          D   
@@ -2583,7 +2586,7 @@
  67GA  G 914.68    4 100     3 (M1)                                         G   
  67GAB G BM1W=0.07 3                                                            
  67GA  G 1081.66   1133.4    10                                                 
- 67GA CG M         M1+E2                                                        
+ 67GA cG M         M1+E2                                                        
  67GA  L 1202.274  217/2-              1.5 PS    10                         C   
  67GA2 L FLAG=R                                                                 
  67GAX L XREF=ABCDEFGHJKL                                                       
@@ -2633,7 +2636,7 @@
  67GA  G 557.4     4 1.2     1                                                  
  67GA  G 728.7     4 48      5                                                  
  67GA  G 811.4     3 16      2                                                  
- 67GA CG M         M1+E2                                                        
+ 67GA cG M         M1+E2                                                        
  67GA cG MR        |<-0.3|>-1.7                                                 
  67GA  G 1280.4    2 7.7     8 (M1(+E2)) +0.5    LE                         G   
  67GA3 G FLAG=L                                                                 
@@ -2967,7 +2970,7 @@
  67GA2cG {+64}Zn(|a,p|g), {+53}Cr({+16}O,pn|g)                                  
  67GA  G 1451      2                                                            
  67GA  L 3577.95   6 15/2+             0.16 NS   4                          C   
- 67GA2 L MOMM1=-1.69 47 (1989RA17)                                              
+ 67GA2 L MOMM1=-1.69 47 (1989Ra17)                                              
  67GA3 L FLAG=K                                                                 
  67GAX L XREF=CDKL                                                              
  67GA  G     387.1  3    3.6 3                                              O   
@@ -3076,7 +3079,7 @@
  67GAX L XREF=K                                                                 
  67GA  G     469.9  5     12  6                                             O   
  67GA  G    1589.9  3    100 12                                             O   
- 67GA cG           DCO={ 1.46 {I14}}                                            
+ 67GA cG           DCO=1.46 {I14}                                               
  67GA  L 4760      20 1/2+                                                      
  67GAX L XREF=G                                                                 
  67GA cL J         L({+3}He,d)=0                                                
@@ -3389,105 +3392,105 @@
  67GA  L         0   3/2-                                                   A   
  67GA  L     358.96225/2-                                                   B   
  67GA  G     358.9  3     80  6                                                 
- 67GA cG           DCO={ 0.77 {I3}}                                             
+ 67GA cG           DCO=0.77 {I3}                                                
  67GA  L      910.9 45/2-                                                       
  67GA  G     910.9  4    0.2  1                                                 
  67GA  L 1201.92   237/2-                                                   A   
  67GA  G     842.9  3   15.8 14                                                 
- 67GA cG           DCO={ 0.60 {I6}}                                             
+ 67GA cG           DCO=0.60 {I6}                                                
  67GA  G    1202.0  3     52  5                                                 
- 67GA cG           DCO={ 1.45 {I7}}                                             
+ 67GA cG           DCO=1.45 {I7}                                                
  67GA  L     1412.3 37/2-                                                       
  67GA  G     501.4  4    0.2  1                                                 
  67GA  G    1053.2  4    1.0  1                                                 
  67GA  G    1412.2  7    0.2  1                                                 
  67GA  L     1518.8 39/2-                                                   B   
  67GA  G    1159.8  3     61  5                                                 
- 67GA cG           DCO={ 1.48 {I4}}                                             
+ 67GA cG           DCO=1.48 {I4}                                                
  67GA  L     2073.2 39/2+                                                   C   
  67GA  G     554.4  3     44  4                                                 
- 67GA cG           DCO={ 1.45 {I7}}                                             
+ 67GA cG           DCO=1.45 {I7}                                                
  67GA  G     660.2  7    0.1  1                                                 
  67GA  G     871.3  3     64  6                                                 
- 67GA cG           DCO={ 0.77 {I3}}                                             
+ 67GA cG           DCO=0.77 {I3}                                                
  67GA  G    1714.4  3    2.3  3                                                 
- 67GA cG           DCO={ 1.5 {I4}}                                              
+ 67GA cG           DCO=1.5 {I4}                                                 
  67GA  L     2596.3 8                                                           
  67GA  G    1183.9  7    0.6  2                                                 
  67GA  L     2653.1 411/2-                                                  A   
  67GA  G    1451.3  4    1.9  2                                                 
- 67GA cG           DCO={ 1.51 {I24}}                                            
+ 67GA cG           DCO=1.51 {I24}                                               
  67GA  L     2862.0 411/2+                                                      
  67GA  G    1343.0  3    5.3  5                                                 
- 67GA cG           DCO={ 0.68 {I9}}                                             
+ 67GA cG           DCO=0.68 {I9}                                                
  67GA  L     3031.2 413/2+                                                  C   
  67GA  G     168.8  4    0.2  1                                                 
  67GA  G     958.0  3    100  9                                                 
- 67GA cG           DCO={ 1.45 {I7}}                                             
+ 67GA cG           DCO=1.45 {I7}                                                
  67GA  L     3160.0 413/2-                                                  B   
  67GA  G    1641.3  3    4.4  4                                                 
- 67GA cG           DCO={ 1.47 {I21}}                                            
+ 67GA cG           DCO=1.47 {I21}                                               
  67GA  L     3190.2 411/2+                                                      
  67GA  G     328.4  4    0.1  1                                                 
  67GA  G    1116.9  3    1.1  1                                                 
  67GA  L     3577.4 415/2+                                                      
  67GA  G     387.1  3    1.3  1                                                 
- 67GA cG           DCO={ 1.50 {I21}}                                            
+ 67GA cG           DCO=1.50 {I21}                                               
  67GA  G     417.4  3    1.5  2                                                 
- 67GA cG           DCO={ 0.76 {I10}}                                            
+ 67GA cG           DCO=0.76 {I10}                                               
  67GA  G     546.1  3     39  3                                                 
- 67GA cG           DCO={ 0.62 {I4}}                                             
+ 67GA cG           DCO=0.62 {I4}                                                
  67GA  G     715.4  3    2.6  3                                                 
- 67GA cG           DCO={ 1.47 {I17}}                                            
+ 67GA cG           DCO=1.47 {I17}                                               
  67GA  L     3626.6 6                                                          ?
  67GA  G     595.4  4    0.4  1                                                ?
  67GA  L     3855.4 417/2+                                                      
  67GA  G     278.4  4    0.5  1                                                 
  67GA  G     824.0  3     41  4                                                 
- 67GA cG           DCO={ 1.46 {I10}}                                            
+ 67GA cG           DCO=1.46 {I10}                                               
  67GA  L     3884.5 6                                                           
  67GA  G    1022.5  4    0.8  1                                                 
  67GA  L     4179.4 5                                                           
  67GA  G     324.0  3    0.8  1                                                 
  67GA  L     4198.0 417/2+                                                  C   
  67GA  G     342.5  3    7.5  7                                                 
- 67GA cG           DCO={ 1.46 {I11}}                                            
+ 67GA cG           DCO=1.46 {I11}                                               
  67GA  G    1166.9  3    8.3  7                                                 
- 67GA cG           DCO={ 1.50 {I12}}                                            
+ 67GA cG           DCO=1.50 {I12}                                               
  67GA  L     4280.2 513/2-,15/2-                                            A   
  67GA  G    1627.2  4    0.9  1                                                 
  67GA  L     4289.9 419/2+                                                      
  67GA  G     434.3  4    0.5  1                                                 
  67GA  G     712.4  3   32    3                                                 
- 67GA cG           DCO={ 1.44 {I8}}                                             
+ 67GA cG           DCO=1.44 {I8}                                                
  67GA  L     4348.9 417/2+                                                      
  67GA  G     493.4  3    1.6  2                                                 
- 67GA cG           DCO={ 1.49 {I14}}                                            
+ 67GA cG           DCO=1.49 {I14}                                               
  67GA  G    1317.7  3    3.1  3                                                 
- 67GA cG           DCO={ 1.51 {I18}}                                            
+ 67GA cG           DCO=1.51 {I18}                                               
  67GA  L     4749.9 417/2-                                                  B   
  67GA  G     469.9  5    0.2  1                                                 
  67GA  G    1589.9  3    1.7  2                                                 
- 67GA cG           DCO={ 1.46 {I14}}                                            
+ 67GA cG           DCO=1.46 {I14}                                               
  67GA  L 4780.1     6                                                           
  67GA  G     924.6  4    0.6  1                                                 
- 67GA cG           DCO={ 1.5 {I6}}                                              
+ 67GA cG           DCO=1.5 {I6}                                                 
  67GA  L     4995.5 521/2+,23/2+                                                
  67GA  G     705.3  4    0.4  1                                                 
  67GA  L     5085.5 419/2(-)                                                    
  67GA  G     335.8  7    0.2  1                                                 
  67GA  G    1230.0  3    2.4  3                                                 
- 67GA cG           DCO={ 0.71 {I15}}                                            
+ 67GA cG           DCO=0.71 {I15}                                               
  67GA  L     5186.3 421/2+                                                      
  67GA  G     896.2  4    0.4  1                                                 
  67GA  G    1330.9  3    1.3  1                                                 
- 67GA cG           DCO={ 1.48 {I22}}                                            
+ 67GA cG           DCO=1.48 {I22}                                               
  67GA  L 5225.2     421/2-                                                      
  67GA  G     139.7  5    0.2  1                                                 
  67GA  G     475.2  3    0.8  1                                                 
- 67GA cG           DCO={ 1.49 {I22}}                                            
+ 67GA cG           DCO=1.49 {I22}                                               
  67GA  G     935.2  3   17.3 15                                                 
- 67GA cG           DCO={ 0.76 {I5}}                                             
+ 67GA cG           DCO=0.76 {I5}                                                
  67GA  L     5395.7 4(19/2-)                                                    
  67GA  G     646.1  4    0.2  1                                                 
  67GA  G    1540.1  4    0.6  1                                                 
@@ -3496,60 +3499,60 @@
  67GA  L     5490.7 421/2+                                                  C   
  67GA  G     304.2  4    0.2  1                                                 
  67GA  G    1141.7  3    2.5  2                                                 
- 67GA cG           DCO={ 1.48 {I20}}                                            
+ 67GA cG           DCO=1.48 {I20}                                               
  67GA  G    1292.7  3    9.4  8                                                 
- 67GA cG           DCO={ 1.52 {I14}}                                            
+ 67GA cG           DCO=1.52 {I14}                                               
  67GA  G    1635.5  3    6.3  5                                                 
- 67GA cG           DCO={ 1.50 {I12}}                                            
+ 67GA cG           DCO=1.50 {I12}                                               
  67GA  L     5574.3 6                                                          ?
  67GA  G     349.1  4    0.3  1                                                ?
  67GA  L     5677.1 621/2+                                                      
  67GA  G    1387.2  4    0.6  1                                                 
- 67GA cG           DCO={ 0.51 {I20}}                                            
+ 67GA cG           DCO=0.51 {I20}                                               
  67GA  L     5744.6 521/2(-)                                                    
  67GA  G     519.3  3    1.7  2                                                 
- 67GA cG           DCO={ 1.48 {I12}}                                            
+ 67GA cG           DCO=1.48 {I12}                                               
  67GA  G     659.3  4    0.4  1                                                 
  67GA  L     5751.2 6                                                          ?
  67GA  G     526.0  4    0.4  1                                                ?
  67GA  L     6185.6 5(23/2-)                                                    
  67GA  G     441.1  4    0.3  1                                                 
  67GA  G     789.9  3    1.0  1                                                 
- 67GA cG           DCO={ 1.46 {I16}}                                            
+ 67GA cG           DCO=1.46 {I16}                                               
  67GA  G    1100.0  4    0.4  1                                                 
  67GA  L     6379.1 525/2+                                                  C   
  67GA  G     888.4  3   19.0 17                                                 
- 67GA cG           DCO={ 1.46 {I10}}                                            
+ 67GA cG           DCO=1.46 {I10}                                               
  67GA  G    1193.0  4    0.6  1                                                 
  67GA  G    1383.2  5    0.2  1                                                 
  67GA  L     6588.8 6(25/2-)                                                    
  67GA  G    1363.8  4    0.9  1                                                 
- 67GA cG           DCO={ 1.5 {I5}}                                              
+ 67GA cG           DCO=1.5 {I5}                                                 
  67GA  L     6870.7 523/2(-)                                                    
  67GA  G    1126.0  5    0.4  1                                                 
  67GA  G    1645.4  4    1.1  1                                                 
- 67GA cG           DCO={ 0.85 {I12}}                                            
+ 67GA cG           DCO=0.85 {I12}                                               
  67GA  L     7551.7 6                                                           
  67GA  G    1172.6  4    0.8  1                                                 
  67GA  L     7601.7 6                                                           
  67GA  G    1222.6  4    0.7  1                                                 
  67GA  L     7618.9 629/2+                                                  C   
  67GA  G    1239.8  3    6.7  6                                                 
- 67GA cG           DCO={ 1.48 {I15}}                                            
+ 67GA cG           DCO=1.48 {I15}                                               
  67GA  L     7957.5 6(27/2-)                                                    
  67GA  G    1086.5  6    0.3  1                                                 
  67GA  G    1368.8  4    0.6  1                                                 
  67GA  L     8615.9 633/2+                                                  C   
  67GA  G     997.0  3    5.8  5                                                 
- 67GA cG           DCO={ 1.50 {I12}}                                            
+ 67GA cG           DCO=1.50 {I12}                                               
  67GA  L    10083.5 9                                                       C  ?
  67GA  G    1467.6  6    0.4  1                                                ?
 
  67GA    46TI(25MG,3PNG)               1991ZH28                  05NDS    200512
  67GA  H TYP=FUL$AUT=HUO JUNDE, HUANG XIAOLONG, J.K. TULI$                      
  67GA2 H CIT=NDS 106, 159 (2005)$CUT=1-Apr-2005$                                
- 67GA C  E=68 MeV. Measured E|g, I|g, NINETEEN OF 72 NAI(TL) DETECTORS OF THE   
- 67GA2C  SPIN SPECTROMETER WERE REPLACED BY Compton-suppressed Ge detectors.    
+ 67GA c  E=68 MeV. Measured E|g, I|g, nineteen of 72 NaI(Tl) detectors of the   
+ 67GA2c  spin spectrometer were replaced by Compton-suppressed Ge detectors.    
  67GA PN                                                                     5  
  67GA  L         0   3/2-                                                       
  67GA  L 359.0      85/2-                                                       
@@ -3668,8 +3671,8 @@
  67GA2c  polarization, T{-1/2} by DSAM                                          
  67GA c  1974Ha09: E(|a)=12.2 MeV and 14.2 MeV for {+64}Zn(|a,p|g)              
  67GA2c  reaction and E(|a)=24 MeV and 31 MeV for {+65}Cu(|a,2n|g) reaction;    
- 67GA3C  E|g, I|g, |g|g and p|g coincidences, |g(|q), |g yields, p|g(|q),       
- 67GA4C  linear polarization                                                    
+ 67GA3c  E|g, I|g, |g|g and p|g coincidences, |g(|q), |g yields, p|g(|q),       
+ 67GA4c  linear polarization                                                    
  67GA c  Data for all the levels below and above 2 MeV are taken                
  67GA2c  from 1977Al35 and 1978Al32, respectively, unless noted otherwise       
  67GA cL E         From 1977Al35 or 1978Al32                                    
@@ -3679,8 +3682,8 @@
  67GA cL T(R)      From recoil distance measurements by 1978Al32                
  67GA cG RI        Percent photon branching for each level                      
  67GA cG M,MR      From 1977al35, except as noted.                              
- 67GA CG M(A),MR(A)$FROM 1978AL32.                                              
- 67GA CG M(H),MR(H)$FROM 1974HA09                                               
+ 67GA cG M(A),MR(A)$From 1978Al32.                                              
+ 67GA cG M(H),MR(H)$From 1974Ha09                                               
  67GA cG E(C)      Part of unresolved doublets and triplets                     
  67GA PN                                                                     7  
  67GA  L 0           3/2-                                                       
@@ -3704,7 +3707,7 @@
  67GA  G 253.1     2 8.1     10                                                 
  67GA  G 915.4     7 68.0    28(M1)                                             
  67GA  G 1081.8    9 23.9    22                                                 
- 67GA CG M         M1+E2 (1977AL35)                                             
+ 67GA cG M         M1+E2 (1977Al35)                                             
  67GA  L 1201.7    9 7/2-              1.5 PS    10                         R   
  67GA  G 842.3     7 23.5    23M1+E2     -2.3    1                          H   
  67GA  G 1201.9    1076.5    23E2(+M3)   -0.00   2                          H   
@@ -3782,9 +3785,9 @@
  67GA cL J         (5/2-,9/2-) from |g(|q) and linear polarization of 1596|g    
  67GA2cL (1978Al32)                                                             
  67GA  G 1595.6    13100                                                        
- 67GA CG M         (M1+E2) (1978AL32)                                           
+ 67GA cG M         (M1+E2) (1978Al32)                                           
  67GA cG MR        +0.53 {I12} or +2.2 {I+13-7} for a 5/2- to 7/2- transition;  
- 67GA2cG -0.12 {I5} for a 9/2- to 7/2- transition (1978AL32)                    
+ 67GA2cG -0.12 {I5} for a 9/2- to 7/2- transition (1978Al32)                    
  67GA  L 2862.4    6 11/2+             0.87 PS   28                             
  67GA cL J         11/2- from |g(|q) and linear polarization of 789|g and       
  67GA2cL 1343|g (1978Al32). This experiment could not completely resolve 1343|g 
@@ -3805,9 +3808,9 @@
  67GA cL J         9/2+, 13/2+ from |g(|q) and polarization of 494|g (1978Al32) 
  67GA  G 493.5     4                                                            
  67GA cG M         E2 for a 9/2+ to 13/2+ transition; M1+E2 for a 13/2+ to      
- 67GA2cG 13/2+ transition (1978AL32)                                            
+ 67GA2cG 13/2+ transition (1978Al32)                                            
  67GA cG MR        -0.00 {I1} for a 9/2+ to 13/2+ transition; -0.33 {I2} for a  
- 67GA2cG 13/2+ to 13/2+ transition (1978AL32)                                   
+ 67GA2cG 13/2+ to 13/2+ transition (1978Al32)                                   
  67GA  G 1451      2                                                        C   
  67GA  L 3577.9    1115/2+             0.16 NS   4                          R   
  67GA cL           J=11/2, 15/2 from |g(|q) and polarization of 546|g           
@@ -3817,9 +3820,9 @@
  67GA cL J         13/2+,17/2+ from |g(|q) and polarization of 596|g (1978Al32) 
  67GA  G 596.8     7 100                                                        
  67GA cG M         M1+E2 if J|p(3629)=13/2+; E2(+M3) if J|p(3629)=17/2+         
- 67GA2CG           (1978AL32)                                                   
+ 67GA2cG (1978Al32)                                                             
  67GA cG MR        +0.39 {I9} for a 13/2+ to 13/2+ transition; +0.09 {I6} for a 
- 67GA2cG 17/2+ to 13/2+ transition (1978AL32)                                   
+ 67GA2cG 17/2+ to 13/2+ transition (1978Al32)                                   
  67GA  L 3855.7    1117/2+             11 PS     2                          R   
  67GA  G 824.0     5 100                                                        
  67GA  L 4199.1    11(17/2+)           0.69 PS   LT                         R   
@@ -4215,7 +4218,7 @@
  67GA cL           J=9/2 from |g(|q)                                            
  67GA  G 778.01    1127.5    15M1+E2     -0.06   3                              
  67GA  G 988.35    1021.5    14                                                 
- 67GA CG M         M1+E2                                                        
+ 67GA cG M         M1+E2                                                        
  67GA cG           |d=+0.75 {I15} or +2.0 {I4}                                  
  67GA  G 1279.68   7 48.4    23E2(+M3)   -0.02   2                              
  67GA  G 1831.51   302.6     5 E2                                               
@@ -4226,10 +4229,10 @@
  67GA  L 2281.94   9 7/2-              0.06 PS   2                              
  67GA cL           J=7/2 from |g(|q)                                            
  67GA  G 1371.03   1441.0    25                                                 
- 67GA CG M         (M1(+E2))                                                    
+ 67GA cG M         (M1(+E2))                                                    
  67GA cG MR        +0.08 {I9} or -7 {I+3-17}                                    
  67GA  G 1922.77   1255.0    25                                                 
- 67GA CG M         M1+E2                                                        
+ 67GA cG M         M1+E2                                                        
  67GA cG           |d=-0.28 {I10} or -1.9 {I4}                                  
  67GA  G 2281.8    3 4.0     6                                                  
  67GA  L 2374.2    3 3/2+,7/2+                                                 ?
@@ -4307,7 +4310,7 @@
  67GE2cG source in {+64}Zn(|a,n|g)                                              
  67GE PN                                                                     6  
  67GE  Q -6071     5 9122    6 6223    6 -2870   5     2012WA38                 
- 67GE CQ Note: Current evaluation has used the following Q record               
+ 67GE cQ $Note: Current evaluation has used the following Q record              
  67GE  Q -6.01E3   109105    316222     6-2870    5    2003AU03                 
  67GE  L 0           1/2-              18.9 M    3                              
  67GE2 L %EC+%B+=100                                                            
@@ -4353,12 +4356,12 @@
  67GE  G 592.0     3                                                            
  67GE  L 751.70    6 9/2+              146 NS    4                              
  67GEX L XREF=BC                                                                
- 67GE2 L MOMM1=-0.849 18 (1989RA17)$G=-0.1887 26 (1991LE34)                     
+ 67GE2 L MOMM1=-0.849 18 (1989Ra17)$G=-0.1887 26 (1991Le34)                     
  67GE cL MOMM1     From {+64}Zn(|a,n|g)                                         
  67GE cL           J=9/2 from |g(|q) and polarization studies                   
  67GE2cL in {+57}Fe({+12}C,2n|g); |p=+ from M2 to 5/2-.                         
- 67GE CL T         FROM 2000CH07. OTHERS: 110.9 NS {I14} (1979Al04), 70 NS {I7} 
- 67GE2CL           (1973BeVT), 102 NS {I10} (1978Na10).                         
+ 67GE cL T         from 2000Ch07. Others: 110.9 ns {i14} (1979Al04), 70 ns {i7} 
+ 67GE2cL (1973BeVT), 102 ns {i10} (1978Na10).                                   
  67GE  G 733.50    3 100       M2                                               
  67GE cG M         M2 from |a(K)exp in {+64}Zn(|a,n|g).                         
  67GEB G BM2W=0.0798 10                                                         
@@ -4642,7 +4645,7 @@
  67GE2cL (1979Al04) both measured by pulsed beam                                
  67GE cL J         5/2 from |g(|q) (1983Mu15)                                   
  67GE  G 18.20     5           E2                      364                      
- 67GE3 G EKC=176 29 (1978MU05)                                                  
+ 67GE3 G EKC=176 29 (1978Mu05)                                                  
  67GE cG EKC       Other: >300 (1979Al04)                                       
  67GE cG M         from |a(K)exp                                                
  67GE  L 122.59    15 3/2(-)                                                    
@@ -4663,11 +4666,11 @@
  67GE  G 471.2     3                                                            
  67GE  G 592.0     3                                                        A   
  67GE  L 752.2     3   9/2+            110.9 NS  14                             
- 67GE2 L G=-0.210 7 (1973BEVT)                                                  
+ 67GE2 L G=-0.210 7 (1973BeVT)                                                  
  67GE cL T         by pulsed beam (1979Al04); others: 70 ns {I7} (1973BeVT),    
  67GE2cL 102 ns {I10} (1978Na10)                                                
  67GE  G 734.0     3           M2                                               
- 67GE2 G EKC=1.41E-3 5 (1978NA10)                                               
+ 67GE2 G EKC=1.41E-3 5 (1978Na10)                                               
  67GE  L 808.13    18                                                           
  67GE  G 685.5     3 33      5                                              A   
  67GE  G 789.9     3 13      4                                                  
@@ -4751,7 +4754,7 @@
  67AS cG E,RI      From {+40}Ca({+32}S,|ap|g), except as noted.                 
  67AS cG RI        Relative photon branching from each level                    
  67AS  Q -1.001E4  7 12633   6 2269.2  25-2465.1 14    2012WA38                 
- 67AS CQ Note: Current evaluation has used the following Q record               
+ 67AS cQ $Note: Current evaluation has used the following Q record              
  67AS  Q -10157    SY1.32E+4 7 2.31E+3 10-2.52E+310    2003AU03                 
  67AS PN                                                                     6  
  67AS  L 0           (5/2-)            42.5 S    12                             
@@ -4841,7 +4844,7 @@
  67AS c  1990La14: Bombarding particle energy between 95 and 110 MeV. Measured  
  67AS2c    |g(|q),|g|g coincidences, and |g|g(|q), charged particle-|g|g and    
  67AS3c    neutron-|g|g coincidences and |g excitation functions.               
- 67AS C  ALL DATA ARE FROM 2001JE10.                                            
+ 67AS c  All data are from 2001Je10.                                            
  67AS cL E$From least-squares fit to E|g's, assuming minimum uncertainty        
  67AS2cL of 0.2 keV (by evaluator). Quoted uncertainty of 0.1 keV (in 2001Je10) 
  67AS3cL gives a poor least-squares adjustment with six E|g's (out of a total of
@@ -4854,48 +4857,48 @@
  67AS  G  68.3     1  26.1   15 (M1)                                            
  67AS  L     697.11 9 7/2-                                                      
  67AS  G 697.2     1  67.8   21                                                 
- 67AS cG $DCO=0.65 7                                                            
+ 67AS cG $DCO=0.65 {I7}                                                         
  67AS  L    1103.3410 7/2-                                                      
  67AS  G 1035.0    1  27.3   25                                                 
- 67AS cG $DCO=0.90 15                                                           
+ 67AS cG $DCO=0.90 {I15}                                                        
  67AS  G 1102.7    3  5.0    4                                                  
  67AS  L    1422.4310 9/2+              12 NS    2                          A   
  67AS  G 319.0     1 36.8    25                                                 
- 67AS cG $DCO=0.49 7                                                            
+ 67AS cG $DCO=0.49 {I7}                                                         
  67AS  G 725.4     1 72.5    25                                                 
- 67AS cG $DCO=0.54 6                                                            
+ 67AS cG $DCO=0.54 {I6}                                                         
  67AS  G 1422.4    3  13.2   15                                                 
  67AS  L 2282.20   19 (11/2+)                                               B   
  67AS  G 860.0     2  22.5   14                                                 
  67AS  L    2364.9914 13/2+                                                 A   
  67AS  G 942.5     1  100                                                       
- 67AS cG $DCO=0.96 11                                                           
+ 67AS cG $DCO=0.96 {I11}                                                        
  67AS  L    3180.2817 (13/2+)                                               B   
  67AS  G 814.9     1  7.8    6                                                  
  67AS cG E$poor fit. Level-energy difference=815.55                             
  67AS  G 898.7     3 26.0    14                                                 
  67AS  L 3593.46   17 17/2+                                                 A   
  67AS  G 1228.8    1  71     3                                                  
- 67AS cG $DCO=0.83 12                                                           
+ 67AS cG $DCO=0.83 {I12}                                                        
  67AS  L 3885.52   19 (15/2+)                                               B   
  67AS  G 704.0     2  18.5   18                                                 
  67AS  G 1520.1    5  15.7   18                                                 
- 67AS CG E,RI      FROM 1990LA14, RI IS BASED ON RI(G704)/RI(G1520)=20/17.      
+ 67AS cG E,RI      from 1990La14, I|g is based on I|g(g704)/I|g(g1520)=20/17.   
  67AS  G 1603.2    3  17.4   12                                                 
  67AS  L 4524.16   18 (19/2+)                                               B   
  67AS  G 638.3     1  25.6   19                                                 
- 67AS cG $DCO=0.95 11                                                           
+ 67AS cG $DCO=0.95 {I11}                                                        
  67AS  G 930.4     2  11.7   10                                                 
  67AS  L 4950.97   18 21/2+                                                 A   
  67AS  G 426.4     1  13.2   10                                                 
  67AS  G 1357.9    1  50.2   19                                                 
- 67AS cG $DCO=0.87 11                                                           
+ 67AS cG $DCO=0.87 {I11}                                                        
  67AS  L 5724.87   21 25/2+                                                 A   
  67AS  G 773.9     1  72     3                                                  
- 67AS cG $DCO=0.87 10                                                           
+ 67AS cG $DCO=0.87 {I10}                                                        
  67AS  L     6709.2 3 29/2+                                                 A   
  67AS  G 984.3     2  44.4   25                                                 
- 67AS cG $DCO=0.86 10                                                           
+ 67AS cG $DCO=0.86 {I10}                                                        
  67AS  L     7790.2 6 (33/2+)                                               A   
  67AS  G 1081.0    5  11.8   15                                                 
 
@@ -4906,11 +4909,11 @@
  67SE c  INST$Department of Physics and Astronomy,                              
  67SE#c       McMaster University, Hamilton, Ontario,                           
  67SE#c       Canada, L8S 4M1                                                   
- 67SE c  ABST$Excited states and gamma rays from reaction data in 2009Or02      
- 67SE2c  and 2009WiZX are included in the present update. In the 2005           
- 67SE3c  evaluation (2005Hu18), information was available for only the g.s.     
- 67SE3c  the information was with Q values and particle separation energies     
- 67SE4c  taken from 2021Wa16                                                    
+ 67SE c  ABST$Excited states and gamma rays from reaction data in 2009Or02 and  
+ 67SE2c  2009WiZX are included in the present update. In the 2005 evaluation    
+ 67SE3c  (2005Hu18), information was available for only the g.s.  the           
+ 67SE3c  information was with Q values and particle separation energies taken   
+ 67SE4c  from 2021Wa16                                                          
  67SE c  CUT$Literature available up to March 18, 2022 has been consulted.      
  67SE C  CIT$ENSDF                                                              
  67SE c  FUND$                                                                  
@@ -5148,7 +5151,7 @@
  67KR cP T$From {+67}Kr Adopted Levels, taken from 2016Go26                     
  67KR cP QP$16980 {I520} (syst,2021Wa16)                                        
  67BR  N                        0.63   14                                       
- 67BR cN BR$%EC+%B+=63 {I14} for decay of {+67}Kr, from 100-(%2p), where        
+ 67BR cN BR$%|e+%|b{++}=63 {I14} for decay of {+67}Kr, from 100-(%2p), where    
  67BR2cN %2p=37 {I14} for {+67}Kr is measured by 2016Go26 (also 2020Gi02).      
  67BR  L 0                                                                     ?
  67BR cL $Assuming that decay of {+67}Kr probably populates the g.s. of {+67}Br 
