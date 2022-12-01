@@ -4,11 +4,11 @@
  31   C  TITL$Nuclear Structure and Decay data for A=31 isobars                 
  31   c  AUTH$Jun Chen{+1} and Balraj Singh{+2}                                 
  31   c  INST${+1}National Superconducting Cyclotron Laboratory                 
- 31  2c       Michigan State University,                                        
- 31  3c       East Lansing, Michigan 48824, USA.                                
+ 31  #c       Michigan State University,                                        
+ 31  #c       East Lansing, Michigan 48824, USA.                                
  31  #c       {+2}Department of Physics and Astronomy,                          
- 31  2c       McMaster University,                                              
- 31  3c       Hamilton, Ontario L8S 4M1, Canada.                                
+ 31  #c       McMaster University,                                              
+ 31  #c       Hamilton, Ontario L8S 4M1, Canada.                                
  31   c  ABST$Experimental nuclear spectroscopic data are evaluated for 11      
  31  2c  known nuclides of mass 31 (F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar, K).    
  31  3c  Detailed evaluated information is presented for each reaction and      
@@ -21,43 +21,44 @@
  31  Ac  and {+31}Al. Information for excited states in {+31}Ne, {+31}Na,       
  31  Bc  {+31}Cl, {+31}Ar and {+31}K are limited; no excited states have yet    
  31  Cc  been identified in {+31}F, even its ground-state half-life is unknown. 
- 31  Dc  Significant new data have become available for the structure of {+31}S,
- 31  Ec  with its relevance to astrophysical applications.                      
- 31  Fc  This work supersedes the earlier evaluation of A=31 by 2013Ou01,       
- 31  Gc  with literature cutoff date of Feb 15, 2013.                           
- 31   c  CUT$Literature available up to June 24, 2022 has been consulted,       
- 31  2c  with the help of the primary bibliographic source, the NSR database    
+ 31  Dc  Significant new data have become available for the structure of        
+ 31  Ec  {+31}S, with its relevance to astrophysical applications.  This work   
+ 31  Fc  supersedes the earlier evaluation of A=31 by 2013Ou01, with literature 
+ 31  Gc  cutoff date of Feb 15, 2013.                                           
+ 31   c  CUT$Literature available up to June 24, 2022 has been consulted, with  
+ 31  2c  the help of the primary bibliographic source, the NSR database         
  31  3c  (2011Pr03) available at Brookhaven National Laboratory web page:       
  31  4c  www.nndc.bnl.gov/nsr/                                                  
  31   c  COMM$The statistical analysis of |g-ray data and deduced level schemes 
  31  2c  is carried out through a suite of computer codes such as GTOL and      
- 31  3c  Java-RULER available at IAEA-NDS web page. The direct feedings to      
- 31  4c  excited states in |b{+-} and |e decays have generally been computed    
- 31  5c  from I(|g+ce) intensity balances at each level; the associated         
- 31  6c  log {Ift} values are calculated using the LOGFT code. Theoretical total
- 31  7c  conversion coefficients are calculated using the BrIcc code (2008Ki07) 
- 31  8c  for frozen-orbit option with an implicit uncertainty of 1.4% when not  
- 31  9c  stated. Q values and particle separation energies have been adopted    
- 31  Ac  from 2021Wa16 (AME2020). Static magnetic dipole moments are taken from 
- 31  BC  2019StZV (long-lived states) and 2020StZV (short-lived states)         
- 31  Cc  evaluations, and static electric quadrupole moments from 2021StZZ      
- 31  Dc  evaluation, when available in these publications. Nuclear rms charge   
- 31  Ec  radii have been adopted from 2013An02 evaluation. In cases where       
- 31  Fc  weighted averaging procedures have been used, the assigned uncertainty 
- 31  Gc  in the result is generally not lower than the lowest uncertainty       
- 31  Hc  amongst the data points used in the procedure                          
- 31   c  ACKN$Earlier evaluations (2013Ou01,1998En04,1990En08), and compilations
- 31  2c  in the XUNDL database provided valuable resources for the present work.
- 31  3c  The evaluators are grateful to Elizabeth McCutchan (NNDC, BNL) for     
- 31  4c  detailed review at different stages of this work, and to the personnel 
- 31  5c  at the National Nuclear Data Center (NNDC) at Brookhaven National      
- 31  6c  Laboratory for facilitating this work.                                 
+ 31  3c  Java-RULER available at IAEA-Nuclear Data Sheets web page. The direct  
+ 31  4c  feedings to excited states in |b{+-} and |e decays have generally been 
+ 31  5c  computed from I(|g+ce) intensity balances at each level; the           
+ 31  6c  associated log {Ift} values are calculated using the log| {Ift} code.  
+ 31  7c  Theoretical total conversion coefficients are calculated using the     
+ 31  8c  BrIcc code (2008Ki07) for frozen-orbit option with an implicit         
+ 31  9c  uncertainty of 1.4% when not stated. Q values and particle separation  
+ 31  Ac  energies have been adopted from 2021Wa16 (AME2020). Static magnetic    
+ 31  Bc  dipole moments are taken from 2019StZV (long-lived states) and         
+ 31  Cc  2020StZV (short-lived states) evaluations, and static electric         
+ 31  Dc  quadrupole moments from 2021StZZ evaluation, when available in these   
+ 31  Ec  publications. Nuclear rms charge radii have been adopted from 2013An02 
+ 31  Fc  evaluation. In cases where weighted averaging procedures have been     
+ 31  Gc  used, the assigned uncertainty in the result is generally not lower    
+ 31  Hc  than the lowest uncertainty amongst the data points used in the        
+ 31  xc  procedure                                                              
+ 31   c  ACKN$Earlier evaluations (2013Ou01,1998En04,1990En08), and             
+ 31  2c  compilations in the XUNDL database provided valuable resources for the 
+ 31  3c  present work.  The evaluators are grateful to Elizabeth McCutchan      
+ 31  4c  (NNDC, BNL) for detailed review at different stages of this work, and  
+ 31  5c  to the personnel at the National Nuclear Data Center (NNDC) at         
+ 31  6c  Brookhaven National Laboratory for facilitating this work.             
  31   c  CIT$NDS 184, 29 (2022)                                                 
- 31   c  PERM$Contacts: chenj@nscl.msu.edu and balraj@mcmaster.ca               
- 31   c  FUND$Work supported by the Office of Nuclear Physics, Office of        
- 31  2c  Science, U.S. Department of Energy, J. Chen's work through             
- 31  3c  DE-SC0016948 grant at Michigan State University, and B. Singh's work   
- 31  4c  partly through a contract from Brookhaven National Laboratory.         
+ 31   c  PERM$Contacts: chenj@nscl.msu.edu and balraj@mcmaster.ca FUND$ Work    
+ 31  2c  supported by the Office of Nuclear Physics, Office of Science, U.S.    
+ 31  3c  Department of Energy, J. Chen's work through |DE-SC0016948 grant at    
+ 31  4c  Michigan State University, and B. Singh's work partly through a        
+ 31  xc  contract from Brookhaven National Laboratory.                          
 
  31F     ADOPTED LEVELS                                          ENSDF    202206
  31F   H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
@@ -995,7 +996,7 @@
  31MG cG RI$Intensities are normalized to 100 {+31}Mg fragments,                
  31MG2cG verified with author by email April 24, 2009                           
  31MG cL J$As given in 2008Te02.                                                
- 31MG cL S$LABEL=C{+2}S                                                         
+ 31MG CL S$LABEL=C{+2}S                                                         
  31MG PN                                                                     5  
  31MG  G 1100      5  1.1    10                                                 
  31MG  G 1215         1.8    10                                                 
@@ -1071,7 +1072,7 @@
  31MG cL E$From a least-squares fit to |g-ray energies measured in 2009Mi12.    
  31MG cL J$As assigned by 2009Mi12 based on cross sections, |g(|q) and          
  31MG2cL model considerations                                                   
- 31MG cL S$LABEL=|s (mb)                                                        
+ 31MG CL S$LABEL=|s (mb)                                                        
  31MG PN                                                                     5  
  31MG  G 1104.0    16  13.0  19                                                 
  31MG  G 1500.1    24  13    3                                                  
@@ -1483,9 +1484,9 @@
  31MG  B              2.6    7             5.3   1                             ?
  31MGS B EAV=5544.1 70                                                          
  31MG  G 3537.7    12 1.1    3                                                 ?
- 31MG cG E$weighted average of 3537.7 12 (1993Kl02), 3537.6 12 (1984Gu19)       
- 31MG cG RI$weighted average of 1.2 3 (1993Kl02) and 0.8 4 (1984Gu19)           
- 31MG cG $I|g(relative)=7.8 16 (1993Kl02), 5.5 18 (1984Gu19)                    
+ 31MG cG E$weighted average of 3537.7 {I12} (1993Kl02), 3537.6 {I12} (1984Gu19) 
+ 31MG cG RI$weighted average of 1.2 {I3} (1993Kl02) and 0.8 {I4} (1984Gu19)     
+ 31MG cG $I|g(relative)=7.8 {I16} (1993Kl02), 5.5 {I18} (1984Gu19)              
  31MG  G 3710.0    20 0.6    4                                              A  ?
  31MG cG $I|g(relative)=4.0 {I23} (1993Kl02)                                    
  31MG  G 3761.1    20 0.9    4                                              A  ?
@@ -1569,7 +1570,7 @@
  31AL cL E$From a least-squares fit to |g-ray energies for levels connected     
  31AL2cL with |g transitions and from particle-transfer reactions for others,   
  31AL3cL unless otherwise noted.                                                
- 31AL cL T$LABEL=T{-1/2} or |G                                                  
+ 31AL CL T$LABEL=T{-1/2} or |G                                                  
  31AL cL T$|G from R-matrix analysis in {+1}H({+30}Mg,p):IAR (2014Im02)         
  31AL cL J(A)$Allowed |b transitions (log| {Ift}=4.9-5.7) from 1/2+ ({+31}Mg    
  31ALxcL g.s.)                                                                  
@@ -1696,7 +1697,7 @@
  31AL5c  Ge detectors and one low-energy photon spectrometer (LEPS). Measured   
  31AL6c  E|g, I|g, |b|g-coin, |b|g|g-coin, fragment-|b time correlation.        
  31AL7c  Deduced levels, parent T{-1/2}, J, |p, |b-decay branching ratios,      
- 31AL8c  log {Ift}, B(GT). Comparisons with theoretical calculations.           
+ 31AL8c  log {Ift}, B(>). Comparisons with theoretical calculations.            
  31AL d  2005Ma86 was considered with the inclusion an Erratum                  
  31AL2d  published in Phys Rev C 76, 059902(E) (2007)                           
  31AL c  1993Kl02: Mg isotopes were produced by bombarding an Uranium Carbide   
@@ -1999,7 +2000,7 @@
  31AL cL J,T$From R-Matrix analysis in 2014Im02. Identification as IAR of       
  31AL2cL states in {+31}Mg is also used for J|p assignments. For first excited  
  31AL3cL state, consideration of a 7/2- gave a somewhat higher |h{+2} than 3/2+ 
- 31AL cL T$LABEL=|G                                                             
+ 31AL CL T$LABEL=|G                                                             
  31AL  L 15804     5  1/2+             15 KEV    8       0      0.07      8 A   
  31AL2 L WIDTHP=13 KEV 5 (2014Im02)                                             
  31AL cL E$IAR of {+31}Mg ground state, J|p=1/2+                                
@@ -2080,7 +2081,7 @@
  31SI cL E$From a least-squares fit to |g-ray energies for levels connected     
  31SI2cL with |g transitions assuming |DE|g=0.5 keV where not given, and from   
  31SI3cL transfer reactions for other levels, unless otherwise noted.           
- 31SI cL T$LABEL=T{-1/2} or |G                                                  
+ 31SI CL T$LABEL=T{-1/2} or |G                                                  
  31SI cL T$For low-lying excited states, values are from DSAM in (d,p|g);       
  31SI2cL for resonances, |G data are from {+30}Si(n,|g),(n,n):resonances        
  31SI cL J$In particle-transfer reactions, target J|p=0+ for (d,p) and (t,d)    
@@ -2652,9 +2653,9 @@
  31SIAcG cross section in mb by multiplying 1.07 {I2}. All values in the        
  31SIBcG table have been compared with values from 2007ChZX and they are in     
  31SICcG a good agreement. Budapest data for measured E|g and I|g values listed 
- 31SIDcG in comments have been taken from IAEA-NDS webpage:                     
+ 31SIDcG in comments have been taken from IAEA-Nuclear Data Sheets webpage:     
  31SIEcG https://www-nds.iaea.org/pgaa/pgaa7/isol/Si-30.htm                     
- 31SI cG RI$LABEL=|s{-|g} (mb)                                                  
+ 31SI CG RI$LABEL=|s{-|g} (mb)                                                  
  31SI cL E$From a least-squares fit to |g-ray energies.                         
  31SI cL J$From Adopted Levels, except as noted                                 
  31SI  N 0.934                                                                  
@@ -2965,7 +2966,7 @@
  31SI4cL energies are essentially from 1983Ha12 and adopted by 2018MuZY         
  31SI cL L,J,T$From 2018MuZY, based on the same references as listed in this    
  31SI2cL dataset                                                                
- 31SI cL T$LABEL=|G                                                             
+ 31SI CL T$LABEL=|G                                                             
  31SI  L 6577.09   4  1/2+                             0                       ?
  31SI cL E$fictitious level from 2018MuZY, not listed in the Adopted Levels.    
  31SI cL $E(n)(lab)=-10.65 keV {I3}, |G{-|g}=1 eV, g|G{-n}{+0}=2.69 eV          
@@ -3076,8 +3077,8 @@
  31SI cL E(H)$From 1983Wa25 only                                                
  31SI cL E(I)$From 1974Ho28 only                                                
  31SI cL J$From L-transfers and Ay(|q) (1987Da16)                               
- 31SI cL S$LABEL=(2J+1)C{+2}S                                                   
- 31SI cL L,S$From 2000PI01 extracted from DWBA fit to measured |s(|q), unless   
+ 31SI CL S$LABEL=(2J+1)C{+2}S                                                   
+ 31SI cL L,S$From 2000Pi01 extracted from DWBA fit to measured |s(|q), unless   
  31SI2cL otherwise noted. Values from other references are also quoted in       
  31SI3cL comments, and are in general agreement. Discrepancies are pointed out  
  31SI cL L(C)$From 1983Wa25                                                     
@@ -3508,7 +3509,7 @@
  31SI cL J$From L-transfers and analyzing powers Ay(|q) (1986Ha24), unless      
  31SI2cL otherwise noted                                                        
  31SI cL L$From DWBA fit to measured |s(|q) (1987Pe09,1986Ha24)                 
- 31SI cL S$LABEL=C{+2}S                                                         
+ 31SI CL S$LABEL=C{+2}S                                                         
  31SI cL S$From 1986Ha24. C{+2}S values from DWBA analysis with different       
  31SI2cL approximations (exact finite range, zero range and local-energy) are   
  31SI3cL reported by 1987Pe09 also.                                             
@@ -3550,18 +3551,18 @@
  31SI8c  angular-bin                                                            
  31SI c  All data are from 1999Se01                                             
  31SI  L 0                                                                      
- 31SI cL $B(GT)<0.10                                                            
+ 31SI cL $B(>)<0.10                                                             
  31SI cL $d{+2}|s/d|WdE=0.36 mb/sr MeV                                          
  31SI  L 750                                                                    
- 31SI cL $B(GT)=0.26 {I6}                                                       
+ 31SI cL $B(>)=0.26 {I6}                                                        
  31SI cL $d{+2}|s/d|WdE=1.35 mb/sr MeV for 1 MeV excitation energy              
  31SI  L 2320                                                                   
- 31SI cL $B(GT)=0.18 {I3}                                                       
+ 31SI cL $B(>)=0.18 {I3}                                                        
  31SI cL $d{+2}|s/d|WdE=0.88 mb/sr MeV for 2 MeV excitation energy              
  31SI  L 5000                                                                   
  31SI cL E$authors clearly state the 5 MeV peak they see is several unresolved  
  31SI2cL states.                                                                
- 31SI cL $B(GT)=0.88 {I13}                                                      
+ 31SI cL $B(>)=0.88 {I13}                                                       
  31SI cL $d{+2}|s/d|WdE=2.06 mb/sr MeV for 5 MeV excitation energy              
 
  31SI    32AL B-N DECAY (32.1 MS):?    2005UE01,1982MU08,1986DU0722NDS    202209
@@ -8388,13 +8389,13 @@
  31P  cL J(C)$Spin from |g(|q) and |g|g(|q) in 1966Va07                         
  31P  cL J(D)$Spin from |g(|q) and |g|g(|q) in 1964Va11                         
  31P  cL J(G)$Spin from |g(|q) and |g|g(|q) in 1969Wi02                         
- 31P  cL T$LABEL=T or |G                                                        
+ 31P  CL T$LABEL=T or |G                                                        
  31P  cL T$Lifetimes from DSAM. Values are weighted averages of the data given  
  31P 2cL in comments. Uncertainties from 1968Wo01 do not include the systematic 
  31P 3cL uncertainty in the slowing-down theory as stated by the authors and    
  31P 4cL the evaluators have added a 25% uncertainty for that in quadrature,    
  31P 5cL the same as estimated in 1975De31                                      
- 31P  cL S$LABEL=S{-p|g}(eV)                                                    
+ 31P  CL S$LABEL=S{-p|g}(eV)                                                    
  31P  cL S$Resonance strength S{-p|g}=(2J+1)|G{-p}|G{-|g}/|G. Values are from   
  31P 2cL 1975De31 normalized to S{-p|g}=3.10 eV {I26} (1958Sm95) for            
  31P 3cL E(p)(lab)=620 keV resonance, unless otherwise noted.                   
@@ -9030,7 +9031,7 @@
  31P   G 7943.5      20                                                         
  31P  cG RI$other: 18 (1968Wo01)                                                
  31P   L 8031.2    9  5/2                                       0.20            
- 31P  cL $|G{-|g}|>0.033 EV (2005Vo24)                                          
+ 31P  cL $|G{-|g}|>0.033 eV (2005Vo24)                                          
  31P  cL J$from |g(|q) in 1958Br98                                              
  31P  cL S$from 2005Vo24                                                        
  31P  cL $E(p)(lab)=759.3 {I9} (1959Ku79)                                       
@@ -9811,7 +9812,7 @@
  31P  cL J$from |g(|q) in 1961Va15                                              
  31P  cL T$from 1964Va11                                                        
  31P  cL $|G from 1964Va11                                                      
- 31P  cL $|G{-|g}=0.4 EV (2005Vo24)                                             
+ 31P  cL $|G{-|g}=0.4 eV (2005Vo24)                                             
  31P  cL $E(p)(lab)=1516.1 {I9} (1964Va11)                                      
  31P  cL S$other: 0.8 eV (2005Vo24)                                             
  31P   G 2302.4      0.7                                                        
@@ -11508,11 +11509,11 @@
  31P   H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
  31P 2 H CUT=24-Jun-2022$                                                       
  31P  c  1979Ho27: {+32}Cl from {+32}S(p,n){+32}Cl reaction using E=20 MeV      
- 31P 2c  protons from the University of Jyvaskyla MC-20 cyclotron using natural 
- 31P 3c  sulphur targets (95% {+32}S). Fast tape transport system for reaction  
- 31P 4c  products (<100 ms) towards counting chamber. Measured E(p) and I(p)    
- 31P 5c  using Si surface barrier detectors with Ge detectors to identify       
- 31P 6c  reaction products and particle to |g ratios.                           
+ 31P 2c  protons from the University of Jyvaskyla |a(M)-20 cyclotron using      
+ 31P 3c  natural sulphur targets (95% {+32}S). Fast tape transport system for   
+ 31P 4c  reaction products (<100 ms) towards counting chamber. Measured E(p)    
+ 31P 5c  and I(p) using Si surface barrier detectors with Ge detectors to       
+ 31P 6c  identify reaction products and particle to |g ratios.                  
  31P  c  1969St14: {+32}Cl from {+32}S(p,n) reaction using protons from UCLA    
  31P 2c  cyclotron. Measured delayed proton energy and intensity using a Si Au  
  31P 3c  surface barrier detector. Pneumatic rabbit system to move target from  
@@ -11662,7 +11663,7 @@
  31P  cL E$From 1979Es05                                                        
  31P  cL J$As used in 1979Es05 for extracting spectroscopic strengths. The      
  31P 2cL same values are adopted in Adopted Levels                              
- 31P  cL S$LABEL=Relative Strength                                              
+ 31P  CL S$LABEL=Relative Strength                                              
  31P  cL L,S$From DWBA analysis of measured |s(|q) (1979Es05)                   
  31P   L 0              1/2+                           2        1.00            
  31P   L 1270           3/2+                           4        0.73            
@@ -11763,8 +11764,8 @@
  31P 5c  |b-branching ratios.                                                   
  31P  c  2012Ba54: measured g.s. half-life of {+31}S                            
  31P  c  Total energy deposit calculated by the RADLIST code is 5398.6 {I18},   
- 31P 2c  in a good agreement with Q-value=5398.01 {I23} (2021Wa16), indicating  
- 31P 3c  the completeness of the decay scheme.                                  
+ 31P 2c  in a good agreement with Q(|b{+-})value=5398.01 {I23} (2021Wa16),      
+ 31P 3c  indicating the completeness of the decay scheme.                       
  31P  cE TI$From intensity balance for excited states                           
  31P  cG E,M,MR$From Adopted Gammas. None of the papers cited above contain     
  31P 2cG independently measured |g-ray energies                                 
@@ -11985,7 +11986,7 @@
  31P     20NE(12C,P)                   1980LA12                  22NDS    202209
  31P   H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
  31P 2 H CUT=24-Jun-2022$                                                       
- 31P  c  1980La12: E(c.m.)=6.9-16.8 MeV {+12}C from the EN tandem accelerator   
+ 31P  c  1980La12: E(c.m.)=6.9-16.8 MeV {+12}C from the E(n) tandem accelerator 
  31P 2c  at the University of Montreal. Target was natural and enriched Ne gas  
  31P 3c  (99.95% {+20}Ne). Double Si surface barrier detector for |DE-E reaction
  31P 4c  product determination. FWHM=175 keV. Measured excitation function (175 
@@ -12252,7 +12253,7 @@
  31P 5cL Levels.                                                                
  31P  cL T$From DSAM (1971De34). Quoted uncertainties include a systematic      
  31P 2cL uncertainty of 25% due to uncertainties in the stopping powers.        
- 31P  cL S$LABEL=(2J+1)(|G{-|a}|G{-|g})/|G (eV)                                 
+ 31P  CL S$LABEL=(2J+1)(|G{-|a}|G{-|g})/|G (eV)                                 
  31P  cL S$From 1971De34                                                        
  31P  PN                                                                     7  
  31P   L 0.0           1/2+                                                     
@@ -12302,7 +12303,7 @@
  31P   G 3539        15      5                                                  
  31P   G 4507        20      10                                                 
  31P   L 5892      2   9/2+,(7/2+)     62 FS     LE                             
- 31P  cL T$ |t|<90 FS 1971De34)                                                 
+ 31P  cL T$ |t|<90 fs 1971De34)                                                 
  31P   G 3658        100                                                        
  31P   L 6078.1    18  (7/2-,9/2-)     42 FS     LE                             
  31P  cL T$ |t|<60 fs (1971De34)                                                
@@ -12328,7 +12329,7 @@
  31P   G 2501        17      6                                                  
  31P   G 4698        63      12                                                 
  31P   L 7117.7    10  GE 3/2          69 FS     LE                             
- 31P  cL T$ |t|<100 FS } (1971De34)                                             
+ 31P  cL T$ |t|<100 fs } (1971De34)                                             
  31P   G 3702.9      50      GT                                                 
  31P   L 7441.4    10 GE 3/2           12 FS     10                             
  31P  cL T$ |t=17 fs {I14} (1971De34)                                           
@@ -12755,8 +12756,8 @@
  31P 2cL (2021Wa16); E(c.m.) deduced from listed E(lab) values                  
  31P  cL J$Proposed in 1965Ku05 based on comparisons of measured p(|q)          
  31P 2cL with theoretical predictions                                           
- 31P  cL T$LABEL=|G                                                             
- 31P  cL S$LABEL=(2J+1)|G{-|a}|G{-p}/|G (eV)                                    
+ 31P  CL T$LABEL=|G                                                             
+ 31P  CL S$LABEL=(2J+1)|G{-|a}|G{-p}/|G (eV)                                    
  31P  cL S$Values are for p{-0} (decay to g.s.) and p{-1} (to first 2+          
  31P 2cL state of {+30}Si); first value for g.s. and the second for 2+ state.   
  31P   L 11119     4                   20 KEV     LT            0.018           
@@ -13082,7 +13083,8 @@
  31P 3cL fs {I49} (1979Fo02), all by DSAM                                       
  31P  cL $g-factor=+0.20 {I5}, from precession angle (1982Ho06)                 
  31P   G 1266        100                                                        
- 31P  cG $M1+E2, |d=0.28 2 assumed by (1974Tw01), which is taken from 1968Wo01  
+ 31P  cG $M1+E2, |d=0.28 {I2} assumed by (1974Tw01), which is taken from        
+ 31P xcG 1968Wo01                                                               
  31P   L 2233.6    4 5/2+              256 FS    17                         X   
  31P  cL T$weighted average of 236 fs {I21} (1974Tw01), 208 fs {I79} (1970Va12),
  31P 2cL 263 fs {I21} (1969Cu01), 252 fs {I17} (1979Fo02), and 271 fs {I18}     
@@ -13123,7 +13125,7 @@
  31P  cG $A{-2}=-0.64 {I5}, A{-4}=+0.05 {I6}                                    
  31P   L 4261      1  3/2+             10 FS     LE                         X   
  31P   G 2995        36      4                                                  
- 31P  cG $ M1+E2,|d=+0.25 5 assumed by 1974Tw01, taken from (p,|g)              
+ 31P  cG $ M1+E2,|d=+0.25 {I5} assumed by 1974Tw01, taken from (p,|g)           
  31P   G 4261        64      4 M1+E2     +0.40   6                              
  31P  cG $A{-2}=+0.23 {I4}, A{-4}=+0.05 {I5}                                    
  31P   L 4430.5    5  7/2-             0.41 PS   11                         X   
@@ -13755,8 +13757,8 @@
  31P 3cL in E(p)(lab) has been assigned by the evaluators based on FWHM and     
  31P 4cL energy step size of 2-4 keV selected by 1982Ch09                       
  31P  cL J$From measured |a(|q)                                                 
- 31P  cL T$LABEL=|G                                                             
- 31P  cL S$LABEL=S{-|a|g}[eV]                                                   
+ 31P  CL T$LABEL=|G                                                             
+ 31P  CL S$LABEL=S{-|a|g}[eV]                                                   
  31P  cL S$Resonance strength=(2J+1)|G{-|a}|G{-|g}/|G (eV).                     
  31P   L 12043     2                   5 KEV      LT             25             
  31P  cL $E(p)(lab)=4906 {I2}                                                   
@@ -13928,7 +13930,7 @@
  31P 4c  distributions at 15|' intervals from 0|' to 75|', at 120|' and 150|'.  
  31P 5c  25 levels reported                                                     
  31P  cL E,L,S$From 1976Uz01, unless otherwise stated                           
- 31P  cL S$LABEL=(2J+1)C{+2}S                                                   
+ 31P  CL S$LABEL=(2J+1)C{+2}S                                                   
  31P  cL E(A)$From 1965Cu03                                                     
  31P  cL E(B)$Level reported only in 1976Uz01, as shown in the spectral in      
  31P 2cL Fig. 1, with uncertainty of 10 keV estimated by the evaluators based   
@@ -14077,7 +14079,7 @@
  31P  cL J$From L-transfers and Ay(|q) (1984Mc12)                               
  31P  cL L$From 1990Ve04, unless otherwise stated. Values from other            
  31P 2cL studies are in general agreement but are less complete.                
- 31P  cL S$LABEL=C{+2}S                                                         
+ 31P  CL S$LABEL=C{+2}S                                                         
  31P  cL S$From 1990Ve04, unless otherwise noted. Values from other studies are 
  31P 2cL not as complete and precise, and are given under comments where        
  31P 3cL available. C{+2}S=d|s/d|W(exp)/[N(d|s/d|W(DWBA))], where N=4.43,       
@@ -14377,7 +14379,7 @@
  31P  cL E,J$From 1975Ba22, unless otherwise noted                              
  31P  cL L$Agreement between 1975Ba22 and 1975Ts01 on all values but fits       
  31P 2cL are poor                                                               
- 31P  cL S$LABEL=C{+2}S                                                         
+ 31P  CL S$LABEL=C{+2}S                                                         
  31P  cL S$From 1975Ts01                                                        
  31P   L 0              1/2(+)                         (1)      0.56            
  31P   L 1270           3/2(+)                         (1+2)    0.30            
@@ -14423,8 +14425,8 @@
  31P 2cL from Adopted Levels                                                    
  31P  cL J$From Adopted Levels. Supporting arguments from this dataset are      
  31P 2cL given under comments                                                   
- 31P  cL T$LABEL=|G                                                             
- 31P  cL S$LABEL=(2J+1)|G{-|g0}[eV]                                             
+ 31P  CL T$LABEL=|G                                                             
+ 31P  CL S$LABEL=(2J+1)|G{-|g0}[eV]                                             
  31P  cL S$Data from 1972Sh07, except as noted. Uncertainty is statistical only.
  31P  cL S(A)$Estimated by 1972Sh07 from (2J+1)|G{-|g}|G{-p}/|G in              
  31P 2cL 1967En05 evaluation                                                    
@@ -14662,7 +14664,7 @@
  31P  cL J(D)$From analysis of |s(|q) in 1966Li02                               
  31P  cL J(F)$Suggested by 1971Ka58 based on comparisons of measured |s(|q)     
  31P 2cL with theoretical calculations.                                         
- 31P  cL S$LABEL=d|s/d|W(max) (mb/sr)                                           
+ 31P  CL S$LABEL=d|s/d|W(max) (mb/sr)                                           
  31P  cL S$From 1966Li02                                                        
  31P   L 0              1/2+                                                C   
  31P   L 1265           3/2+                                         3.4  3 C   
@@ -14789,7 +14791,7 @@
  31P  c  Other: 1961Sh19                                                        
  31P  cL E$From 1977Th11, unless otherwise stated                               
  31P  cL E(A)$From 1986Ar22                                                     
- 31P  cL S$LABEL=C{+2}S                                                         
+ 31P  CL S$LABEL=C{+2}S                                                         
  31P  cL S$From 1986Ar22                                                        
  31P   L 0                                                      1.0       1     
  31P   L 1266                                                   0.75      10    
@@ -14886,7 +14888,7 @@
  31P 3c  telescopes at three different angles for angular distribution          
  31P 4c  measurements |q{-c.m.}=15|'-60|'. FWHM=100 keV. DWBA analysis.         
  31P  c  1974Ma34 (also 1969Ka22): (d,{+3}He) E=51.7 MeV deuterons from         
- 31P 2c  Karlsruhe cyclotron. CO{-2} cooled surface barrier |DE-E detectors in  
+ 31P 2c  Karlsruhe cyclotron. Co{-2} cooled surface barrier |DE-E detectors in  
  31P 3c  a scattering chamber for {+3}He(|q), |q{-lab}=10|'-55|'. H{-2}S gas    
  31P 4c  target. FWHM=120 keV in 1974Ma34 and 300-400 keV in 1969Ka22. DWBA     
  31P 5c  analysis with modified nuclear radii. 1974Ma34 is a re-measurement     
@@ -14996,7 +14998,7 @@
  31P 2 H CUT=24-Jun-2022$                                                       
  31P  c  1983Os01: Re-analysis of 1976We21 data with significantly improved     
  31P 2c  DWBA fit to the data resulting from a better optical model.            
- 31P  c  1976We21: 36 MeV {+13}C beam from the University of Texas EN tandem    
+ 31P  c  1976We21: 36 MeV {+13}C beam from the University of Texas E(n) tandem  
  31P 2c  Van de Graaff accelerator. Si surface barrier detectors in a           
  31P 3c  scattering chamber for particle identification and angular distribution
  31P 4c  measurements. DWBA analysis.                                           
@@ -15146,7 +15148,7 @@
  31P 2cL |q(lab)=15|' to 50|' (1977Pe03)                                        
  31P  cL E$From 1977Pe03                                                        
  31P  cL L,S$From DWBA analysis of measured |s(|q) (1977Pe03)                   
- 31P  cL S$LABEL=Relative strength                                              
+ 31P  CL S$LABEL=Relative strength                                              
  31P   L 0                                             0        1.0             
  31P  cL $Integrated |s=86 |mb {I13}                                            
  31P   L 3260      30                                  2        1.03      16    
@@ -16105,7 +16107,7 @@
  31S  cL E(n)$Tentative level reported by 2020Se16 only.                        
  31S  cL E(P)$Rounded value from the Adopted Levels. 2020Se16 provide evidence  
  31S 2cL for a doublet corresponding to 6720+6749                               
- 31S  cL S$LABEL=C{+2}S                                                         
+ 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL S$From 1975Ka10 for levels below 4 MeV, from 2007Ma48 for higher       
  31S 2cL levels, unless otherwise stated                                        
  31S   L 0            1/2+                             0            1.0         
@@ -16338,7 +16340,7 @@
  31S  c  1972Dz01: E=17.7, 20.8, 23.0 MeV deuterons from Triangle Universities  
  31S 2c  Cyclo-Van de Graaff accelerator. Scattering chamber with silicon       
  31S 3c  |DE-E telescopes for energy and angular distribution of tritons.       
- 31S 4c  CS{-2} gas target. DWBA analysis. FWHM=120 keV.                        
+ 31S 4c  Cs{-2} gas target. DWBA analysis. FWHM=120 keV.                        
  31S 5c  Other: 1975DaYO:(pol d,t), measured |s(|q), Ay(|q)                     
  31S 6c  unpublished thesis.                                                    
  31S  c  1970Wh04: E=21.6 MeV deuterons from Yale Tandem Van de Graaff.         
@@ -16359,7 +16361,7 @@
  31S  cL E(D)$Known energy in literature used for calibration by 2013Ir02       
  31S  cL L(A)$From 1970Wh04, 1972Dz01 and 1977Tr02                              
  31S  cL E(B),L(C)$From 1977Tr02                                                
- 31S  cL S$LABEL=C{+2}S                                                         
+ 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL S$From 1977Tr02, C{+2}S formalism                                      
  31S  DL E$1977Tr02 give a compilation of the energy levels                     
  31S   L 0                                             0        0.83        A   
@@ -16413,7 +16415,7 @@
  31S  c  2017Ka25: beam={+30}P 30 MeV/nucleon from {+9}Be({+36}Ar,X),           
  31S 2c  E=150 MeV/nucleon primary reaction, followed by separation of          
  31S 3c  {+30}P fragments by A1900 fragment separator at NSCL-MSU facility.     
- 31S 4c  Target=deuterated polyethylene CD{-n}. In order to account for         
+ 31S 4c  Target=deuterated polyethylene Cd{-n}. In order to account for         
  31S 5c  contribution from carbon, polyethylene target CH{-n} was also used.    
  31S 6c  Measured E|g, I|g, ({+31}S)|g-coin, angle-integrated cross sections    
  31S 7c  using Gretina array for |g detection and S800 spectrograph for         
@@ -16429,7 +16431,7 @@
  31S  cL E(y)$Rounded energy from Adopted Levels                                
  31S  cL L$Implied value for {+30}P(d,n) reaction, and used for theoretical     
  31S 2cL cross sections                                                         
- 31S  cL S$LABEL=C{+2}S                                                         
+ 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL S$For {+30}P(d,n) reaction, with theoretical shell-model |s from       
  31S 2cL finite-range adiabatic approximation model                             
  31S  PN                                                                     6  
@@ -16490,9 +16492,9 @@
  31S  c  2018Be12, 2016Be05, 2016Be19: {+31}Cl ions were produced in            
  31S 2c  {+9}Be({+36}Ar,X), E({+36}Ar)=150 MeV/nucleon reaction at the          
  31S 3c  Coupled Cyclotron Facility of NSCL-MSU. The ions of interest were      
- 31S 4c  separated based on B|r and TOF techniques using A1900 Fragment         
+ 31S 4c  separated based on B|r and tof techniques using A1900 Fragment         
  31S 5c  Separator for B|r and Radio Frequency Fragment Separator (RFFS) for    
- 31S 6c  TOF. Contaminants in the {+31}Cl beam  were |?2% {+24}Na, |?1.5%       
+ 31S 6c  tof. Contaminants in the {+31}Cl beam  were |?2% {+24}Na, |?1.5%       
  31S 7c  {+29}P, small amount of stable {+28}Si and other light-ion beams.      
  31S 8c  The beam was implanted in a 25-mm thick plastic scintillator, which    
  31S 9c  also acted as a |b detector. The |g rays were detected in coincidence  
@@ -16507,7 +16509,7 @@
  31S 4c  the Radio Frequency Fragment Separator (RFFS), and transported into    
  31S 5c  the Gaseous Detector with Germanium Tagging (GADGET) system            
  31S 6c  consisting a customized gas-filled proportional counter called Proton  
- 31S 7c  detector (PD) surrounded by the SeGA array of 16 HPGe crystals.        
+ 31S 7c  detector (Pd) surrounded by the SeGA array of 16 HPGe crystals.        
  31S 8c  Measured E(p) and I(p) of |b-delayed protons, p|g-coin. Deduced        
  31S 9c  proton resonance energy, proton-decay branching ratio, resonance       
  31S ac  of the 6390 level. Discussed impact on the {+31}P(p,|g){+31}S          
@@ -16530,11 +16532,11 @@
  31S  c  1996Og01: reported two levels, and two proton branches                 
  31S  cE $Sum of I(|e+|b{+})=90 {I4} could indicate the decay scheme is not     
  31S 2cE complete, also considering that the total released energy of 10700     
- 31S 3cE {I260} calculated by the RADLIST code is less than Q-value=12008 {I3}  
- 31S 4cE (2021Wa16). The missing 10% {I4} may be accounted for by possible      
- 31S 5cE unobserved weak proton emissions from unobserved levels within the     
- 31S 6cE large gap between the highest observed level at 9031 and Q-value=12008 
- 31S 7cE {I3}                                                                   
+ 31S 3cE {I260} calculated by the RADLIST code is less than                     
+ 31S 4cE Q(|b{+-})value=12008 {I3} (2021Wa16). The missing 10% {I4} may be      
+ 31S 5cE accounted for by possible unobserved weak proton emissions from        
+ 31S 6cE unobserved levels within the large gap between the highest observed    
+ 31S 7cE level at 9031 and Q(|b{+-})value=12008 {I3}                            
  31S  cE TI$From |g-intensity balances considering corrections for internal     
  31S 2cE conversion are negligible. Above 6.9 MeV excitation, values are        
  31S 3cE deduced from proton intensities in 2011SaZM                            
@@ -16970,7 +16972,7 @@
  31S  cDPE$Proton energies in lab system                                        
  31S  cDPEI$From E(c.m.)+S(p)({+32}Cl)+E(level)({+31}S), where S(p)=1581.1 {I5} 
  31S 2cDP (2021Wa16) and E(c.m.) deduced from E(p) listed under comments using  
- 31S 3cDP E(c.m)=[1+mass(p)/mass({+31}S)]*E(p). Weighted average is taken       
+ 31S 3cDP E(c.m)=[1+mass(p)/mass({+31}S)]|*E(p). Weighted average is taken      
  31S 4cDP where there are more than one decay branches from a level in {+32}Cl  
  31S  cL J,T$From the Adopted Levels                                            
  32AR  P 0           0+                 98 MS    2              9553.2    18    
@@ -17729,8 +17731,8 @@
  31S 5c  range of 0.08 to 0.25 GK.                                              
  31S  c  J|p({+31}P g.s.)=1/2+                                                  
  31S  c  Data for levels below 6700 were presented in 2007Wr01                  
- 31S  cL L$LABEL=L{-min}                                                        
- 31S  cL S$LABEL=C{+2}S                                                         
+ 31S  CL L$LABEL=L{-min}                                                        
+ 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL L$For levels above 6700 values correspond to minimum proton orbital    
  31S 2cL angular momentum deduced from Legendre polynomial fit (using minimum   
  31S 3cL terms in the polynomial) of (t)(p)(|q) correlations,                   
@@ -18042,66 +18044,66 @@
  31S 4cL E=6629, <30                                                            
  31S   L 0            1/2+                             0        1.67        T   
  31S  cL $d|s/d|W=1434 |mb/sr                                                   
- 31S  CL L$from 1999Ve09, 1970Mo08, 1966Gr26, 1966Fo10, 1975In03                
+ 31S  cL L$from 1999Ve09, 1970Mo08, 1966Gr26, 1966Fo10, 1975In03                
  31S  cL S$others: 0.9 (1966Fo10), 0.96 (1975In03).                             
  31S 2cL C{+2}S=0.63-0.78 (1981Ba27)                                            
  31S   L 1245      5  3/2+                             2        1.80        T   
  31S  cL $d|s/d|W=1687 |mb/sr                                                   
- 31S  CL E$weighted average of 1246 10 (1970Mo08), 1250 10 (1999Ve09),          
- 31S 2CL 1245 8 (1972Bh01), 1243 10 (1966Gr26), 1242 20 (1966Aj01)              
+ 31S  cL E$weighted average of 1246 {I10} (1970Mo08), 1250 {I10} (1999Ve09),    
+ 31S 2cL 1245 {I8} (1972Bh01), 1243 {I10} (1966Gr26), 1242 {I20} (1966Aj01)     
  31S  cL L$from 1999Ve09, 1966Gr26, 1966Fo10, 1975In03                          
  31S  cL S$others: 1 (1966Gr26), 1.1 (1966Fo10), 0.7 (1975In03).                
  31S 2cL C{+2}S=0.5-0.8 (1981Ba27)                                              
  31S   L 2230      5  5/2+                             2        4.10        T   
  31S  cL $d|s/d|W=6184 |mb/sr                                                   
- 31S  CL E$weighted average of 2234 10 (1970Mo08), 2235 10 (1999Ve09),          
- 31S 2CL 2230 11 (1972Bh01), 2221 10 (1966Gr26), 2232 15 (1966Aj01)             
+ 31S  cL E$weighted average of 2234 {I10} (1970Mo08), 2235 {I10} (1999Ve09),    
+ 31S 2cL 2230 {I11} (1972Bh01), 2221 {I10} (1966Gr26), 2232 {I15} (1966Aj01)    
  31S  cL L$from 1999Ve09, 1966Gr26, 1966Fo10, 1975In03                          
  31S  cL S$others: 1.6 (1966Gr26), 2.9 (1966Fo10), 2.12 (1975In03)              
  31S 2cL C{+2}S=1.3-2.2 (1981Ba27)                                              
  31S   L 3077      10                                  0        0.068           
  31S  cL $d|s/d|W<120 |mb/sr                                                    
- 31S  CL E$weighted average of 3075 10 (1970Mo08), 3081 10 (1999Ve09),          
- 31S 2CL 3075 13 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 3075 {I10} (1970Mo08), 3081 {I10} (1999Ve09),    
+ 31S 2cL 3075 {I13} (1972Bh01)                                                  
  31S  cL L$from 1970Mo08 and 1999Ve09                                           
  31S   L 3282      5  (5/2)+                           2        1.27            
  31S  cL $d|s/d|W=1170 |mb/sr                                                   
- 31S  CL E$weighted average of 3286 10 (1970Mo08), 3286 10 (1999Ve09),          
- 31S 2CL 3281 14 (1972Bh01), 3274 10 (1966Gr26), 3287 15 (1966Aj01)             
+ 31S  cL E$weighted average of 3286 {I10} (1970Mo08), 3286 {I10} (1999Ve09),    
+ 31S 2cL 3281 {I14} (1972Bh01), 3274 {I10} (1966Gr26), 3287 {I15} (1966Aj01)    
  31S  cL L$from 1970Mo08, 1999Ve09, 1966Gr26, 1966Fo10                          
  31S  cL S$others: 0.7 (1966Gr26), 0.8 (1966Fo10)                               
  31S   L 3352      10                                                           
  31S  cL $d|s/d|W=54 |mb/sr                                                     
- 31S  CL E$weighted average of 3347 10 (1970Mo08), 3352 10 (1999Ve09)           
- 31S 2CL 3341 14 (1972Bh01), 3359 15 (1966Aj01),                                
+ 31S  cL E$weighted average of 3347 {I10} (1970Mo08), 3352 {I10} (1999Ve09)     
+ 31S 2cL 3341 {I14} (1972Bh01), 3359 {I15} (1966Aj01),                          
  31S   L 3437      10                                  2        0.14        B   
  31S  cL $d|s/d|W=180 |mb/sr                                                    
  31S  cL S$for d{-3/2} orbital                                                  
- 31S  CL E$weighted average of 3437 10 (1970Mo08), 3440 10 (1999Ve09),          
- 31S 2CL 3434 14 (1972Bh01), 3435 15 (1966Aj01),                                
+ 31S  cL E$weighted average of 3437 {I10} (1970Mo08), 3440 {I10} (1999Ve09),    
+ 31S 2cL 3434 {I14} (1972Bh01), 3435 {I15} (1966Aj01),                          
  31S  cL L$(2) (1970Mo08)                                                       
  31S   L 4083      12                                  2        1.81            
- 31S  CL E$weighted average of 4083 12 (1970Mo08), 4087 10 (1999Ve09),          
- 31S 2CL 4076 16 (1972Bh01), 4085 20 (1966Aj01),                                
+ 31S  cL E$weighted average of 4083 {I12} (1970Mo08), 4087 {I10} (1999Ve09),    
+ 31S 2cL 4076 {I16} (1972Bh01), 4085 {I20} (1966Aj01),                          
  31S  cL L$from 1999Ve09, 1970Mo08, 1966Fo10                                    
  31S  cL S$other: 1.1 (1966Fo10)                                                
  31S   L 4207      11                                                           
- 31S  CL E$weighted average of 4209 11 (1970Mo08), 4208 25 (1966Aj01),          
- 31S 2CL 4200 17 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 4209 {I11} (1970Mo08), 4208 {I25} (1966Aj01),    
+ 31S 2cL 4200 {I17} (1972Bh01)                                                  
  31S   L 4451      9                                   3        0.43            
  31S  cL $d|s/d|W=500 |mb/sr                                                    
  31S  cL L$L=2 (1966Fo10) disagrees with L=3 from 1970Mo08 and L=(3) 1999Ve09   
- 31S  CL E$weighted average of 4452 9  (1970Mo08), 4451 10 (1999Ve09),          
- 31S 2CL 4449 17 (1972Bh01), 4451 15 (1966Aj01),                                
+ 31S  cL E$weighted average of 4452 {I9} (1970Mo08), 4451 {I10} (1999Ve09),     
+ 31S 2cL 4449 {I17} (1972Bh01), 4451 {I15} (1966Aj01),                          
  31S   L 4524      12                                  2                        
  31S  cL E$not observed by 1999Ve09, from 1970Mo08                              
- 31S  CL E$weighted average of 4522 12 (1970Mo08), 4526 15 (1966Aj01)           
+ 31S  cL E$weighted average of 4522 {I12} (1970Mo08), 4526 {I15} (1966Aj01)     
  31S  cL L$from 1970Mo08                                                        
  31S  cL S$for g{-7/2} orbital                                                  
  31S   L 4580      9                                   (4)      0.19        B   
  31S  cL $d|s/d|W=80 |mb/sr                                                     
- 31S  CL E$weighted average of 4581 9  (1970Mo08), 4579 10 (1999Ve09),          
- 31S 2CL 4572 18 (1972Bh01), 4582 15 (1966Aj01)                                 
+ 31S  cL E$weighted average of 4581 {I9} (1970Mo08), 4579 {I10} (1999Ve09),     
+ 31S 2cL 4572 {I18} (1972Bh01), 4582 {I15} (1966Aj01)                           
  31S  cL S$0.19 (1999Ve09)                                                      
  31S   L 4602      18                                                          ?
  31S  cL E$from 1972Bh01 only, not resolved from 4572 level. This level is shown
@@ -18109,116 +18111,116 @@
  31S  cL $d|s/d|W=35 |mb/sr                                                     
  31S   L 4719      9                                   2        0.75            
  31S  cL $d|s/d|W=780 |mb/sr                                                    
- 31S  CL E$weighted average of 4717 9  (1970Mo08), 4720 10 (1999Ve09),          
- 31S 2CL 4722 18 (1972Bh01), 4718 15 (1966Aj01),                                
+ 31S  cL E$weighted average of 4717 {I9} (1970Mo08), 4720 {I10} (1999Ve09),     
+ 31S 2cL 4722 {I18} (1972Bh01), 4718 {I15} (1966Aj01),                          
  31S  cL L$2,(3) (1970Mo08), 2 (1999Ve09,1972Bh01)                              
  31S  cL S$0.75 (1999Ve09), 0.45 (1972Bh01)                                     
  31S   L 4866      9                                   (1)                     ?
  31S  cL E$not observed in 1999Ve09                                             
  31S  cL $d|s/d|W=60 |mb/sr                                                     
- 31S  CL E$weighted average of 4870 19 (1972Bh01), 4866 9  (1970Mo08),          
- 31S 2CL 4850 30 (1966Aj01)                                                     
+ 31S  cL E$weighted average of 4870 {I19} (1972Bh01), 4866 {I9} (1970Mo08),     
+ 31S 2cL 4850 {I30} (1966Aj01)                                                  
  31S  cL L$from 1970Mo08. Poor DWBA fit to |s(|q) for s{-1/2} or d{-5/2}        
  31S 2cL orbitals (1999Ve09)                                                    
  31S   L 4966      10                                  1        0.077           
  31S  cL $d|s/d|W=175 |mb/sr                                                    
- 31S  CL E$weighted average of 4968 10 (1970Mo08), 4975 10 (1999Ve09),          
- 31S 2CL 4965 19 (1972Bh01), 4976 15 (1966Aj01),                                
+ 31S  cL E$weighted average of 4968 {I10} (1970Mo08), 4975 {I10} (1999Ve09),    
+ 31S 2cL 4965 {I19} (1972Bh01), 4976 {I15} (1966Aj01),                          
  31S  cL L$from 1999Ve09, 1972Bh01, 1970Mo08                                    
  31S  cL S$0.077 (1999Ve09), 0.06                                               
  31S   L 5026      10                                                           
  31S  cL $d|s/d|W=142 |mb/sr                                                    
- 31S  CL E$weighted average of 5026 16 (1970Mo08), 5028 10 (1999Ve09),          
- 31S 2CL 5017 19 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 5026 {I16} (1970Mo08), 5028 {I10} (1999Ve09),    
+ 31S 2cL 5017 {I19} (1972Bh01)                                                  
  31S   L 5158      10  1/2+                            0        0.19            
  31S  cL $d|s/d|W=443 |mb/sr                                                    
- 31S  CL E$ weighted average of 5154 12 (1970Mo08), 5161 10 (1999Ve09),         
- 31S 2CL 5154 19 (1972Bh01), 5170 30 (1966Aj01)                                 
+ 31S  cL E$weighted average of 5154 {I12} (1970Mo08), 5161 {I10} (1999Ve09),    
+ 31S 2cL 5154 {I19} (1972Bh01), 5170 {I30} (1966Aj01)                           
  31S  cL L$from 1999Ve09, 1972Bh01, 1970Mo08                                    
  31S  cL S$0.19 (1999Ve09), 0.32 (1972Bh01)                                     
  31S   L 5306      10                                                           
- 31S  CL E$weighted average of 5301 11 (1970Mo08), 5305 10 (1999Ve09)           
- 31S 2CL 5315 15 (1966Aj01)                                                     
+ 31S  cL E$weighted average of 5301 {I11} (1970Mo08), 5305 {I10} (1999Ve09)     
+ 31S 2cL 5315 {I15} (1966Aj01)                                                  
  31S   L 5407      10                                                           
- 31S  CL E$5407 10 (1970Mo08)                                                   
+ 31S  cL E$5407 {I10} (1970Mo08)                                                
  31S   L 5438      11                                                           
- 31S  CL E$weighted average of 5440 11 (1970Mo08), 5420 30 (1966Aj01)           
+ 31S  cL E$weighted average of 5440 {I11} (1970Mo08), 5420 {I30} (1966Aj01)     
  31S   L 5519      10                                                           
  31S  cL $d|s/d|W=80 |mb/sr                                                     
- 31S  CL E$weighted average of 5517 15 (1970Mo08), 5519 10 (1999Ve09),          
- 31S 2CL 5509 21 (1972Bh01), 5520 30 (1966Aj01)                                 
+ 31S  cL E$weighted average of 5517 {I15} (1970Mo08), 5519 {I10} (1999Ve09),    
+ 31S 2cL 5509 {I21} (1972Bh01), 5520 {I30} (1966Aj01)                           
  31S   L 5682      10                                                           
- 31S  CL E$weighted average of 5680 10 (1970Mo08), 5677 10 (1999Ve09)           
- 31S 2CL 5697 15 (1966Aj01)                                                     
+ 31S  cL E$weighted average of 5680 {I10} (1970Mo08), 5677 {I10} (1999Ve09)     
+ 31S 2cL 5697 {I15} (1966Aj01)                                                  
  31S   L 5779      10                                  2        0.33        C   
  31S  cL $d|s/d|W=394 |mb/sr                                                    
- 31S  CL E$weighted average of 5777 11 (1970Mo08), 5777 10 (1999Ve09),          
- 31S 2CL 5774 21 (1972Bh01), 5792 15 (1966Aj01)                                 
+ 31S  cL E$weighted average of 5777 {I11} (1970Mo08), 5777 {I10} (1999Ve09),    
+ 31S 2cL 5774 {I21} (1972Bh01), 5792 {I15} (1966Aj01)                           
  31S  cL S$0.33 (1999Ve09), 0.27 (1972Bh01)                                     
  31S   L 5826      13                                                           
  31S  cL $d|s/d|W=50 |mb/sr                                                     
- 31S  CL E$weighted average of 5824 13 (1970Mo08), 5840 30 (1966Aj01)           
- 31S 2CL 5823 21 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 5824 {I13} (1970Mo08), 5840 {I30} (1966Aj01)     
+ 31S 2cL 5823 {I21} (1972Bh01)                                                  
  31S   L 5892      10                                  2        0.24        C   
  31S  cL $d|s/d|W=378 |mb/sr                                                    
- 31S  CL E$weighted average of 5893 10 (1970Mo08), 5889 10 (1999Ve09),          
- 31S 2CL 5889 22 (1972Bh01), 5910 30 (1966Aj01),                                
+ 31S  cL E$weighted average of 5893 {I10} (1970Mo08), 5889 {I10} (1999Ve09),    
+ 31S 2cL 5889 {I22} (1972Bh01), 5910 {I30} (1966Aj01),                          
  31S  DL S$ 1.67 (1999Ve09), 0.20 (1972Bh01)                                    
  31S   L 5979      10                                  (4)       0.39       B   
  31S  cL $d|s/d|W=100 |mb/sr                                                    
- 31S  CL E$weighted average of 5983 13 (1970Mo08), 5975 10 (1999Ve09),          
- 31S 2CL 5978 22 (1972Bh01), 5994 20 (1966Aj01)                                 
+ 31S  cL E$weighted average of 5983 {I13} (1970Mo08), 5975 {I10} (1999Ve09),    
+ 31S 2cL 5978 {I22} (1972Bh01), 5994 {I20} (1966Aj01)                           
  31S  cL S$1.67 (1999Ve09)                                                      
  31S   L 6156      12                                                           
  31S  cL $d|s/d|W=105 {I50} |mb/sr, partially obscured by                       
  31S 2cL |a from {+12}C({+3}He,|a){+11}C in 1972Bh01                            
- 31S  CL E$weighted average of 6154 12 (1970Mo08), 6165 25 (1966Aj01),          
- 31S 2CL 6150 22 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 6154 {I12} (1970Mo08), 6165 {I25} (1966Aj01),    
+ 31S 2cL 6150 {I22} (1972Bh01)                                                  
  31S   L 6263      10                                  0        0.33        C   
  31S  cL $d|s/d|W=700 |mb/sr                                                    
- 31S  CL E$weighted average of 6268 13 (1970Mo08), 6257 10 (1999Ve09),          
- 31S 2CL 6258 23 (1972Bh01), 6273 20 (1966Aj01)                                 
- 31S  cL S$0.33 (1999Ve09), 0.22 6 (1972Bh01)                                   
+ 31S  cL E$weighted average of 6268 {I13} (1970Mo08), 6257 {I10} (1999Ve09),    
+ 31S 2cL 6258 {I23} (1972Bh01), 6273 {I20} (1966Aj01)                           
+ 31S  cL S$0.33 (1999Ve09), 0.22 {I6} (1972Bh01)                                
  31S   L 6347      13                                                           
- 31S  CL E$weighted average of 6348 13 (1970Mo08), 6340 30 (1966Aj01)           
+ 31S  cL E$weighted average of 6348 {I13} (1970Mo08), 6340 {I30} (1966Aj01)     
  31S   L 6394      10                                                           
- 31S  CL E$weighted average of 6395 11 (1970Mo08), 6393 10 (1999Ve09),          
- 31S 2CL 6400 30 (1966Aj01)                                                     
+ 31S  cL E$weighted average of 6395 {I11} (1970Mo08), 6393 {I10} (1999Ve09),    
+ 31S 2cL 6400 {I30} (1966Aj01)                                                  
  31S   L 6543      12                                                           
- 31S  CL E$weighted average of 6540 12 (1970Mo08), 6560 30 (1966Aj01)           
+ 31S  cL E$weighted average of 6540 {I12} (1970Mo08), 6560 {I30} (1966Aj01)     
  31S   L 6593      15                                                          ?
- 31S  CL E$ 6593 15 (1970Mo08)                                                  
+ 31S  cL E$6593 {I15} (1970Mo08)                                                
  31S   L 6629      15                                                          ?
- 31S  CL E$weighted average of 6628 15 (1970Mo08), 6630 30 (1966Aj01)           
+ 31S  cL E$weighted average of 6628 {I15} (1970Mo08), 6630 {I30} (1966Aj01)     
  31S   L 6712      13                                                           
  31S  cL $d|s/d|W=90 |mb/sr                                                     
- 31S  CL E$weighted average of 6711 13 (1970Mo08), 6716 24 (1972Bh01)           
+ 31S  cL E$weighted average of 6711 {I13} (1970Mo08), 6716 {I24} (1972Bh01)     
  31S   L 6749      13                                                           
  31S  cL $d|s/d|W=60 |mb/sr                                                     
- 31S  CL E$weighted average of 6743 13 (1970Mo08), 6763 20 (1966Aj01),          
- 31S 2CL 6746 24 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 6743 {I13} (1970Mo08), 6763 {I20} (1966Aj01),    
+ 31S 2cL 6746 {I24} (1972Bh01)                                                  
  31S   L 6835      11                                                           
  31S  cL $d|s/d|W=127 |mb/sr                                                    
- 31S  CL E$6834 11 (1970Mo08), 6840 30 (1966Aj01), 6838 25 (1972Bh01)           
+ 31S  cL E$6834 {I11} (1970Mo08), 6840 {I30} (1966Aj01), 6838 {I25} (1972Bh01)  
  31S   L 6870      12                                                           
- 31S  CL E$6862 12 (1970Mo08), 6896 25 (1966Aj01), 6876 25 (1972Bh01)           
+ 31S  cL E$6862 {I12} (1970Mo08), 6896 {I25} (1966Aj01), 6876 {I25} (1972Bh01)  
  31S   L 6978      20                                  0        0.05      2 C   
  31S  cL $d|s/d|W=1000 |mb/sr                                                   
- 31S  CL E$weighted average of 6966 20 (1999Ve09), 6990 30 (1966Aj01),          
- 31S 2CL 6990 25 (1972Bh01)                                                     
+ 31S  cL E$weighted average of 6966 {I20} (1999Ve09), 6990 {I30} (1966Aj01),    
+ 31S 2cL 6990 {I25} (1972Bh01)                                                  
  31S  cL S$from 1972Bh01. Other: 0.03 (1999Ve09)                                
  31S   L 7036      10                                  2        1.52        C   
  31S  cL $d|s/d|W=2784 |mb/sr                                                   
- 31S  CL E$weighted average of 7036 11 (1970Mo08), 7033 10 (1999Ve09),          
- 31S 2CL 7039 25 (1972Bh01), 7048 20 (1966Aj01)                                 
+ 31S  cL E$weighted average of 7036 {I11} (1970Mo08), 7033 {I10} (1999Ve09),    
+ 31S 2cL 7039 {I25} (1972Bh01), 7048 {I20} (1966Aj01)                           
  31S  cL S$other: 1.85 (1972Bh01)                                               
  31S   L 7161      10                                  2        0.21        C   
  31S  cL $d|s/d|W=255 |mb/sr                                                    
- 31S  CL E$weighted average of 7161 11 (1970Mo08), 7156 10 (1999Ve09),          
- 31S 2CL 7163 25 (1972Bh01), 7181 20 (1966Aj01)                                 
+ 31S  cL E$weighted average of 7161 {I11} (1970Mo08), 7156 {I10} (1999Ve09),    
+ 31S 2cL 7163 {I25} (1972Bh01), 7181 {I20} (1966Aj01)                           
  31S  cL S$other: 0.21 (1972Bh01)                                               
  31S   L 7194      13                                                           
- 31S  CL E$weighted average of 7199 13 (1970Mo08), 7181 20 (1966Aj01)           
+ 31S  cL E$weighted average of 7199 {I13} (1970Mo08), 7181 {I20} (1966Aj01)     
  31S   L 7310      11                                                           
  31S  cL E$from 1970Mo08 only                                                   
  31S   L 7522      20                                                       A   
@@ -18226,8 +18228,8 @@
  31S   L 7660      30                                                       A   
  31S   L 7727      10                                  1+2,1+3              B   
  31S  cL E$L value implies a multiplet                                          
- 31S  CL E$weighted average of 7726 15 (1970Mo08), 7725 10 (1999Ve09),          
- 31S 2CL 7738 20 (1966Aj01)                                                     
+ 31S  cL E$weighted average of 7726 {I15} (1970Mo08), 7725 {I10} (1999Ve09),    
+ 31S 2cL 7738 {I20} (1966Aj01)                                                  
 
  31S     32S(3HE,AG)                   1970MO08,1971EN02         22NDS    202209
  31S   H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
@@ -18254,15 +18256,15 @@
  31S   L 0.0           1/2+                                                     
  31S  cL J$from Adopted Levels                                                  
  31S   L 1249.0    10 (3/2+)           0.50 PS   12                             
- 31S  CL E$from 1971En02. Other: 1246 10 (1970Mo08)                             
- 31S  CL T$|t=720 FS 180 (1971En02)                                             
+ 31S  cL E$from 1971En02. Other: 1246 {I10} (1970Mo08)                          
+ 31S  cL T$|t=720 fs {I180} (1971En02)                                          
  31S   G 1249.0    10 100       M1+E2    +0.35   2                              
  31S  cG E$ from 1971En02                                                       
  31S  cG MR$other: +5.3 {I4} (1970Mo08) which gives B(E2)(W.u.)=62 {I17},       
  31S 2cG rather high and improbable, thus the lower value is preferred.         
  31S   L 2237       6 (5/2+)           222 FS    55                             
- 31S  CL E$weighted average of 2234 10 (1970Mo08), 2232 2 (1971En02)            
- 31S  CL T$|t=320 FS 80 (1971En02)                                              
+ 31S  cL E$weighted average of 2234 {I10} (1970Mo08), 2232 {I2} (1971En02)      
+ 31S  cL T$|t=320 fs {I80} (1971En02)                                           
  31S   G 990       10 3      LE                                                 
  31S   G 2230      10 97     GE E2                                              
  31S  cG MR$for E2(+M3) suggested -0.05 {I4}, other value of -2.4 {I2}          
@@ -18315,7 +18317,7 @@
  31S  cL L$From comparison of angular distributions with those calculated from  
  31S 2cL DWBA analysis. The DWBA fits are acceptable in most cases.             
  31S  cL J$From L(p,t)=0 or 0+2 (1979Na07) from 3/2+ target                     
- 31S  cL S$LABEL=|e                                                             
+ 31S  CL S$LABEL=|e                                                             
  31S  cL S$The factor |e in 1979Na07 indicates ratio of experimental and        
  31S 2cL theoretical cross sections. See 1979Na07 for a detailed description.   
  31S   L 0                                             2            1.27        
@@ -18458,7 +18460,7 @@
  31S  cL E$From {+31}P({+3}He,t), except that values for 6376.9 and 6393.3      
  31S 2cL were taken from literature by 2007Wr01 for calibration purpose.        
  31S 3cL Values above 6639 are from 2009Wr02.                                   
- 31S  cL S$LABEL=C{+2}S                                                         
+ 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL L$As expected from other reactions and used as parameters for          
  31S 2cL analysis of (p,|g) reaction                                            
  31S  cL S$Calculated values from 2006Je03 used as parameters for               
@@ -18785,7 +18787,7 @@
  31CL4cL obtained using a multiplicative factor of 0.26 {I3}. This normalization
  31CL5cL factor is from weighted averaged absolute intensity of 29% {I3} for    
  31CL6cL 2008+2084 unresolved group measured by 1992Ba01 and 1991Bo32           
- 31CL cL E$Values given in 2000Fy01 from E(p)(lab)|*[1+M(p)/M({+30}S)]+\        
+ 31CL cL E$Values given in 2000Fy01 from E(p)(lab)|*[1+M(p)/M({+30}S)]+         
  31CL2cL E{-x}({+30}S)+S(p)({+31}Cl), where S(p)=290 {I50} (2003Au03) was used. 
  31CL3cL These values have been adjusted by the evaluators using S(p)=264 {I3}  
  31CL4cL (2021Wa16). Average is taken where multiple proton branches are        
@@ -18954,7 +18956,7 @@
  31CL4cL connected with two-proton decay: E(p)=6540 {I8} to 5217 level in       
  31CL5cL {+30}S, I(p)=0.84 {I11}; E(p)=6386 {I7} to 5389 level, I(p)=0.26 {I5}; 
  31CL6cL E(p)=5952 {I7} to 5842 level, I(p)=0.19 {I6}; E(p)=5632 {I6} to 6202   
- 31CL7cL level, I(p)=0.37 {I9}; E(p)=4389 {I5} to 7485 level, I(p)=0.59 11;     
+ 31CL7cL level, I(p)=0.37 {I9}; E(p)=4389 {I5} to 7485 level, I(p)=0.59 {I11};  
  31CL8cL E(p)=4289 {I4} to 7598 level, I(p)=0.31 {I8}; E(p)=4200 {I4} to 7693   
  31CL9cL level, I(p)=1.09 {I18}; E(p)=3806 {I4} to 8077 level (doubly placed).  
  31CL cL $Contribution from delayed two-proton branches to {+29}P (I(p) given   
