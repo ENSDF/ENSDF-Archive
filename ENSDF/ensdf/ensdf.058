@@ -4970,12 +4970,12 @@
  58CO D  FE(D,X) E<24 MEV: 2013Ud02: MEASURED EXCITATION FUNCTION               
  58CO D  FE(D,X) E<20 MEV: 2011Za08: MEASURED EXCITATION FUNCTION               
  58CO D  FE(P,XN) E<18.5 MEV: 2009Al01: MEASURED EXCITATION FUNCTION, YIELD     
- 58CO D  58FE(P,N) E=1-20 MEV: 2009Av03: ANALYZED SIGMA, PARTICLE EMISSION      
+ 58CO D  $58FE(P,N) E=1-20 MEV: 2009Av03: ANALYZED SIGMA, PARTICLE EMISSION     
  58CO2D  SPECTRA                                                                
  58CO D  TI(D,^X) E<10 MEV: 2009Ki01: MEASURED EXCITATION FUNCTION, YIELD       
  58CO D  59CO(N,2N) E<20 MEV: 2009Zh02: ANALYZED SIGMA(THETA)                   
- 58CO D  58NI(N,P) E=REACTOR: 2008Jo06: MEASURED EG, IG, AVERAGED CROSS SECTION 
- 58CO D  58NI(N,P) E<20 MeV: 2009La04: calculated excitation functions          
+ 58CO D  $58NI(N,P) E=REACTOR: 2008Jo06: MEASURED EG, IG, AVERAGED CROSS SECTION
+ 58CO D  $58NI(N,P) E<20 MeV: 2009La04: calculated excitation functions         
  58CO D  NI(P,X) E=5-27 MEV: 2007Al01: MEASURED EXCITATION FUNCTIONS            
  58CO D  2007Na31: 136XE(P,X) E=1 GEV/NUCLEON, MEASURED CROSS SECTION           
  58CO c  Structure calculations (levels, transition probabilities, etc.):       
@@ -8220,13 +8220,14 @@
  58NI2 H CIT=NDS 111, 897 (2010)$CUT=12-Jan-2010$                               
  58NI  Q -8561.0   5 12216.3 5 8172.2  5 -6399.2 4     2012WA38                 
  58NI cQ $Note: Current evaluation has used the following Q record              
- 58NI  Q -8565.6   1412217.0 188172.4  5 -6400.0 6     2009AUZZ,2003AU03        
+ 58NI2cQ -8565.6   1412217.0 {I188172}.4  {I5} -6400.0 {I6}                     
+ 58NIxcQ 2009AuZZ,2003Au03                                                      
  58NI cQ $S(2n)=22467 {I11}, S(2p)=14200.2 {I6} (2009AuZZ)                      
  58NI c  Other reactions:                                                       
  58NI c  {+56}Fe({+12}C,{+10}Be): 1998Pa43: E=60 MeV, |s(|q)                    
- 58NI D  58NI(T,T) E<40 MEV: 2007Li55: ANALYSIS of cross sections and           
+ 58NI D  $58NI(T,T) E<40 MEV: 2007Li55: ANALYSIS of cross sections and          
  58NI2D  SIGMA(THETA)                                                           
- 58NI D  58NI(T,T) E=17.33 MEV; 58NI(3HE,3HE) E=12-217, 450 MEV: 2009Pa07:      
+ 58NI D  $58NI(T,T) E=17.33 MEV; 58NI(3HE,3HE) E=12-217, 450 MEV: 2009Pa07:     
  58NI2D  ANALYZED SIGMA(THETA), DEDUCED OPTICAL MODEL PARAMETERS                
  58NI c  {+58}Ni({+6}Li,{+6}Li'): 1994Sa33,1989Na11; elastic and inelastic      
  58NI2c  scattering. Extracted deformation parameters, optical model potential. 
@@ -8355,7 +8356,7 @@
  58NI cL J(F)      4+ from (e,e') for 6930 {I15}                                
  58NI cL J(G)      3- from L({+3}He,{+3}He')=3 for 6780 {I25}                   
  58NI cL J(M)$(1+) from strong population of L(p,p')=0 state in near 0|' data   
- 58NI2cL (2007Fu04), and interpretation as GT transition                        
+ 58NI2cL (2007Fu04), and interpretation as > transition                         
  58NI cL J(H)$From analysis of |s(|q) and analyzing power data in (pol,p')      
  58NI cL J(X)$From |g(|q) and/or asymmetry measurement in (pol |g,|g')          
  58NI CL BAND(U)$ Band based on (16-), |a=0.                                    
@@ -9111,7 +9112,7 @@
  58NI  L 7271.7    7   1                0.99 FS  11                         X   
  58NIX L XREF=CE                                                                
  58NIF L FLAG=Z                                                                 
- 58NI cL J$possible negative parity since no analog GT state seen in {+58}Cu    
+ 58NI cL J$possible negative parity since no analog > state seen in {+58}Cu     
  58NI2cL from ({+3}He,t) (2002Fu07)                                             
  58NI  G 5817                                                                   
  58NI cG E$ from (p,p'|g)                                                       
