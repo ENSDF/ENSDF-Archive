@@ -505,7 +505,8 @@
 110NB2 H CUT=1-Aug-2011$                                                        
 110NB  Q 1.241E4   SY3.6E3   SY1.32E4  SY-8.5E3  SY    2012WA38                 
 110NB cQ $Note: Current evaluation has used the following Q record              
-110NB  Q   1.23E+4 SY  3.6E+3SY1.34E+4 SY-8.7E+3 SY    2011AUZZ                 
+110NB cQ $  1.23|*10{+4} syst  3.6e{++}3SY1.34E+4 syst-8.7|*10{+3} syst         
+110NBxcQ 2011AuZZ                                                               
 110NB cQ $|DQ(|b{+-})=300 keV, |DS(n)=400 keV, |DS(p)=600 keV, |DQ(|a)=600 keV  
 110NB2cQ in 2011AuZZ                                                            
 110NB  XABE(238U,F)                                                             
@@ -575,7 +576,7 @@
 110MO2 H CUT=1-Aug-2011$                                                        
 110MO  Q 6.48E3    3 5.95E3  3 1.52E4  6 -8.07E3 SY    2012WA38                 
 110MO cQ $Note: Current evaluation has used the following Q record              
-110MO  Q 6480      30  5950  30  15058 SY -7939  SY    2011AUZZ                 
+110MO cQ 6480      30  {I5950}  30  {I15058} syst -7939  syst    2011AuZZ       
 110MO cQ $|DS(p)=|DQ(|a)=300 (2011AuZZ)                                         
 110MO cL E$From a least-square fit to E{-|g}                                    
 110MO cL J$From the assigned band structures and systematics. The assignments   
@@ -738,7 +739,7 @@
 110TC2 H CUT=1-Aug-2011$                                                        
 110TC  Q 9038      134823    1311649   15-7258   11    2012WA38                 
 110TC cQ $Note: Current evaluation has used the following Q record              
-110TC  Q 9039      13   4823 13  11644 15 -7258  10    2011AuZZ                 
+110TC cQ 9039      13   4823 {I13}  11644 {I15} -7258  {I10}    2011AuZZ        
 110TC  XA110MO B- DECAY                                                         
 110TC  XB252CF SF DECAY                                                         
 110TC cL E$From a least-square fit to E{-|g}                                    
@@ -1048,7 +1049,7 @@
 110RU DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110RU  Q 2758      207406    1313079   13-6355   13    2012WA38                 
 110RU cQ $Note: Current evaluation has used the following Q record              
-110RU  Q 2774      20 7406   12 13079  13 -6350  13    2011AuZZ                 
+110RU cQ 2774      20 {I7406}   12 {I13079}  13 -6350  {I13}    2011AuZZ        
 110RU  XA110TC B- DECAY                                                         
 110RU  XB252CF SF DECAY                                                         
 110RU  XC248CM SF DECAY                                                         
@@ -2273,7 +2274,7 @@
 110RH2 H CUT=1-Aug-2011$                                                        
 110RH  Q 5503      185900    199382    20-5479   22    2012WA38                 
 110RH cQ $Note: Current evaluation has used the following Q record              
-110RH  Q 5505      185904    189398    21 -5495   22   2011AuZZ                 
+110RH cQ 5505      185904    189398    21 -5495   22   2011AuZZ                 
 110RH  XA110RU B- DECAY                                                         
 110RH  XB252CF SF DECAY                                                         
 110RH  XC(HI,XNG)                                                               
@@ -2621,7 +2622,7 @@
 110PD DG CC$ FROM BrIcc v2.3 (9-Dec-2011) 2008Ki07, "Frozen Orbitals" appr.     
 110PD  Q -873.8    148796.2  1310621   4 -4434   6     2012WA38                 
 110PD cQ $Note: Current evaluation has used the following Q record              
-110PD  Q -891       78816     710627   5 -4453    9    2011AUZZ                 
+110PD cQ -891       78816     710627   5 -4453    9    2011AuZZ                 
 110PD  XA110RH B- DECAY (3.35 S)                                                
 110PD  XB110RH B- DECAY (28.0 S)                                                
 110PD  XC110AG EC DECAY (24.56 S)                                               
@@ -4933,7 +4934,7 @@
 110AG DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110AG  Q 2891.0    136809.19 107140.1  14-3521   6     2012WA38                 
 110AG cQ $Note: Current evaluation has used the following Q record              
-110AG  Q 2892.9    156809.20 107143.0  20-3522   6     2011AUZZ                 
+110AG cQ 2892.9    156809.20 {I107143}.0  {I20}-3522   6     2011AuZZ           
 110AG  XA110AG IT DECAY (249.83 D)                                              
 110AG  XB109AG(N,G) E=THERMAL                                                   
 110AG  XC109AG(N,G) E=5.2 EV RES                                                
@@ -6446,7 +6447,7 @@
 110CD DG CC$ FROM BrIcc v2.3 (9-Dec-2011) 2008Ki07, "Frozen Orbitals" appr.     
 110CD  Q -3878     129915.7  178917.8  13-2866.3 13    2012WA38                 
 110CD cQ $Note: Current evaluation has used the following Q record              
-110CD  Q -3878     129917.3  218919.8  15-2870   4     2011AUZZ                 
+110CD cQ -3878     129917.3  {I218919}.8  {I15}-2870   4     2011AuZZ           
 110CD  XA110AG B- DECAY (24.56 S)                                               
 110CD  XB110AG B- DECAY (249.83 D)                                              
 110CD  XC110IN EC DECAY (69.1 M)                                                
@@ -12776,7 +12777,7 @@
 110IN DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110IN  Q -629      188054    135255    12-1953   12    2012WA38                 
 110IN cQ $Note: Current evaluation has used the following Q record              
-110IN  Q -628      188055    135257    12-1957   13    2011AUZZ                 
+110IN cQ -628      188055    135257    12-1957   13    2011AuZZ                 
 110IN  XA110SN EC DECAY                                                         
 110IN  XB96ZR(19F,5NG)                                                          
 110IN  XC100MO(14N,4NG)                                                         
@@ -15598,7 +15599,7 @@
 110SN DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110SN  Q -8392     1511282   166643    15-1135   14    2012WA38                 
 110SN cQ $Note: Current evaluation has used the following Q record              
-110SN  Q -8394     1511282   166644    14-1138   14    2011AUZZ                 
+110SN cQ -8394     1511282   166644    14-1138   14    2011AuZZ                 
 110SN  XA110SB EC DECAY                                                         
 110SN  XB94MO(19F,P2NG)                                                         
 110SN  XC98MO(16O,4NG)                                                          
@@ -16958,7 +16959,7 @@
 110SB DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110SB  Q -5220     9 9270    8 2108    10733     14    2012WA38                 
 110SB cQ $Note: Current evaluation has used the following Q record              
-110SB  Q -5220     9 9270    8 2106    10729     13    2011AUZZ                 
+110SB cQ -5220     9 {I9270}    8 {I2106}    10729     13    2011AuZZ           
 110SB  XA54FE(59CO,2PN),56FE(58NI,3PN)                                          
 110SB  XB110TE EC DECAY                                                         
 110SB cL E$From least-squares fit to E|g's. |DE|g=1 keV by the evaluators       
@@ -17670,7 +17671,7 @@
 110TE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 110TE  Q -1.177E4  5 12586   8 3268    9 2699    8     2012WA38                 
 110TE cQ $Note: Current evaluation has used the following Q record              
-110TE  Q -11766    5112586    83268    8 2699    8     2011AUZZ                 
+110TE cQ -11766    5112586    83268    8 {I2699}    8     2011AuZZ              
 110TE  XA54FE(58NI,2PG)                                                         
 110TE  XB58NI(58NI,A2PG)                                                        
 110TE  XC114CS ECA DECAY                                                        
@@ -19615,7 +19616,7 @@
 110I 2 H CUT=1-Aug-2011$                                                        
 110I   Q -8.55E3   121.086E4 5 4.E1    5 3.58E3  5     2012WA38                 
 110I  cQ $Note: Current evaluation has used the following Q record              
-110I   Q -8.54E3   12 10860  51  4.E1  5   3584  50    2011AUZZ                 
+110I  cQ -8.54E3   12 {I10860}  51  {I4}.E1  5   3584  {I50}    2011AuZZ        
 110I   XA114CS A DECAY (0.57 S)                                                 
 110I   XB58NI(58NI,APNG)                                                        
 110I  cL E$From least-squares fit to E|g's. |DE|g =1 keV by the evaluators      
@@ -19851,7 +19852,7 @@
 110XE2 H CUT=1-Aug-2011$                                                        
 110XE  Q             1.38E4  4 1.53E3  113875    11    2012WA38                 
 110XE cQ $Note: Current evaluation has used the following Q record              
-110XE  Q             14071   SY 1.53E3 11 3875   11    2011AuZZ                 
+110XE cQ             14071   syst 1.53E3 11 {I3875}   11    2011AuZZ            
 110XE cL E$From least-squares fit to E|g's                                      
 110XE CL BAND(A),J$ Possible members of g.s band (2007Sa36)                     
 110XE cG E,RI$From 2007Sa36. E|g are correlated with E|a({+110}Xe)=3717 keV 19  
