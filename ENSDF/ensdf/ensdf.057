@@ -382,7 +382,7 @@
  57CA  H TYP=FUL$AUT=BALRAJ SINGH$CUT=30-APR-2009$CIT=ENSDF$                    
  57CA  Q 1.38E4    SY1.0E3   SY2.21E4  SY-1.61E4 SY    2012WA38                 
  57CA cQ $Note: Current evaluation has used the following Q record              
- 57CA  Q 13570     SY 1750   SY 21500  CA -14150 SY    2009AUZZ,2003AU03        
+ 57CA cQ 13570     syst 1750   syst 21500  calc -14150 syst    2009AuZZ,2003Au03
  57CA cQ $|DQ(|b{+-})=1220, |DS(n)=1350, |DS(p)=1310, |DQ(|a)=1410              
  57CAxcQ (syst,2009AuZZ,2003Au03)                                               
  57CA cQ $Q(|b{+-}n)=10080 {I1220}, S(2n)=5150 {I1220} (2009AuZZ,2003Au03)      
@@ -443,7 +443,7 @@
  57SC  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
  57SC  Q 1.32E4    SY4.0E3   SY1.41E4  SY-1.15E4 SY    2012WA38                 
  57SC cQ $Note: Current evaluation has used the following Q record              
- 57SC  Q 12860     SY 3490   SY 14540  SY-11120  SY    2009AUZZ,2003AU03        
+ 57SC cQ 12860     syst 3490   syst 14540  syst-11120  syst    2009AuZZ,2003Au03
  57SC cQ $|DQ(|b{+-})=830, |DS(n)=990 {I1200}, |DS(p)=1140, |DQ(|a)=990         
  57SCxcQ (syst,2009AuZZ,2003Au03)                                               
  57SC cQ $Q(|b{+-}n)=10180 {I730}, S(2n)=7250 {I1020}, S(2p)=35000 {I1220}      
@@ -495,7 +495,8 @@
  57TI  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
  57TI  Q 1.04E4    4 2.7E3   3 1.64E4  SY-7.8E3  SY    2012WA38                 
  57TI cQ $Note: Current evaluation has used the following Q record              
- 57TI  Q 10.64E3   51 2.68E3 50 15560  SY-8070   SY    2009AUZZ,2003AU03        
+ 57TI cQ 10.64E3   51 {I2}.68E3 50 {I15560}  syst-8070   syst                   
+ 57TIxcQ 2009AuZZ,2003Au03                                                      
  57TI cQ $|DS(p)=830, |DQ(|a)=680 (syst,2009AuZZ,2003Au03)                      
  57TI cQ $Q(|b{+-}n)=4460 {I500}, S(2n)=8020 {I480}, S(2p)=30000 {I830} (syst)  
  57TI2cQ (2009AuZZ,2003Au03)                                                    
@@ -597,7 +598,7 @@
  57V   H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
  57V   Q 8.30E3    236.2E3   3 1.23E4  3 -8.5E3  4     2012WA38                 
  57V  cQ $Note: Current evaluation has used the following Q record              
- 57V   Q 8.34E3    23 6.18E3 31 12.54E330-8990   SY    2009AUZZ,2003AU03        
+ 57V  cQ 8.34E3    23 {I6}.18E3 31 {I12}.54E330-8990   syst    2009AuZZ,2003Au03
  57V  cQ $|DQ(|a)=380 (syst,2009AuZZ,2003Au03)                                  
  57V  cQ $Q(|b{+-}n)=3020 {I230}, S(2n)=11180 {I250}, S(2p)=29190 {I770}        
  57V 2cQ (2009AuZZ,2003Au03)                                                    
@@ -766,7 +767,7 @@
  57CR  H TYP=FMT$AUT=J. TULI$COM=ADDED ADOPTED SET$DAT=12-JUN-2003$             
  57CR  Q 4962.0    245314    3 1.369E4 18-8.12E3 10    2012WA38                 
  57CR cQ $Note: Current evaluation has used the following Q record              
- 57CR  Q 4962.7    26 5314.2 26 13.73E320-8.12E3 10    2009AUZZ,2003AU03        
+ 57CR cQ 4962.7    26 {I5314}.2 {I26} 13.73E320-8.12E3 10    2009AuZZ,2003Au03  
  57CR cQ $S(2n)=13559.3 {I20}, S(2p)=25430 {I150} (2009AuZZ,2003Au03)           
  57CR c  1978Da04: first identification and production of {+57}Cr in            
  57CR2c  {+48}Ca({+11}B,np) at E=21 MeV. Measured half-life                     
@@ -1080,7 +1081,7 @@
  57MN2c  1680.4 and associated gammas observed.                                 
  57MN  Q 2695.0    168646.6  169493.9  24-8061   4     2012WA38                 
  57MN cQ $Note: Current evaluation has used the following Q record              
- 57MN  Q 2691      3 8651    3 9485    10 -8065  4     1995AU04                 
+ 57MN cQ 2691      3 {I8651}    3 {I9485}    10 -8065  {I4}     1995Au04        
  57MN c  Other reactions:                                                       
  57MN c  {+59}Co(|m{+-},pn) E=0 MeV: 1978Wy01 measured the production. 1978Wy02 
  57MN2c  measured T{-1/2}.                                                      
@@ -1875,7 +1876,7 @@
  57FE  XT60NI(P,XG), 62NI(P,XG)                                                 
  57FE  Q -836.2    5 7646.08 4 10559.3121-7320.2 4     2012WA38                 
  57FE cQ $Note: Current evaluation has used the following Q record              
- 57FE  Q -836.0    4 7646.03 1010559.1 4 -7320.0 4     1995AU04                 
+ 57FE cQ -836.0    4 {I7646}.03 {I1010559}.1 {I4} -7320.0 {I4}     1995Au04     
  57FE cL           Configuration: see discussion in (n,|g) E=thermal            
  57FE2cL on the configurations of the g.s., 14.4, 1627.3 and 1725.4, and capture
  57FE3cL states                                                                 
@@ -4928,7 +4929,7 @@
  57CO PN                                                                     6  
  57CO  Q -3261.7   7 11376.5 6 6027.5  5 -7080.8 7     2012WA38                 
  57CO cQ $Note: Current evaluation has used the following Q record              
- 57CO  Q -3264.2   2611376.0 206027.6  4 -7081.0    7  1995AU04                 
+ 57CO cQ -3264.2   2611376.0 {I206027}.6  {I4} -7081.0    7  1995Au04           
  57CO  L 0.0         7/2-              271.74 D  6                              
  57CO2 L MOMM1=+4.720 10$MOME2=+0.52 9 (1989Ra17)$ISPIN=3/2                     
  57CO cL T         weighted average of 271.68 d {i9} (1997Ma75) and 271.79 d    
@@ -8614,7 +8615,7 @@
  57ZN  XA40CA(20NE,3N) E=70 MEV                                                 
  57ZN  Q -1.69E4   SY1.50E4  SY1.6E3   SY-5.34E3 SY    2012WA38                 
  57ZN cQ $Note: Current evaluation has used the following Q record              
- 57ZN  Q -1.68E+4  SY1.50E+4 SY1.37E+3 SY-5.73E+3SY    1995AU04                 
+ 57ZN cQ -1.68E+4  SY1.50E+4 SY1.37E+3 syst-5.73e{++}3syst    1995Au04          
  57ZN cQ DQ-       =300 keV from systematics                                    
  57ZN cQ DSN       =300 keV from systematics                                    
  57ZN cQ DSP       =200 keV from systematics                                    
@@ -8636,7 +8637,7 @@
  57ZN7c  with the same relative I's, E's, and T{-1/2}{-1/2}'s.                  
  57ZN  Q -1.69E4   SY1.50E4  SY1.6E3   SY-5.34E3 SY    2012WA38                 
  57ZN cQ $Note: Current evaluation has used the following Q record              
- 57ZN  Q -1.68E+4  SY1.50E+4 SY1.37E+3 SY-5.73E+3SY    1995AU04                 
+ 57ZN cQ -1.68E+4  SY1.50E+4 SY1.37E+3 syst-5.73e{++}3syst    1995Au04          
  57ZN cQ DQ-       =300 keV from systematics                                    
  57ZN cQ DSN       =300 keV from systematics                                    
  57ZN cQ DSP       =200 keV from systematics                                    
