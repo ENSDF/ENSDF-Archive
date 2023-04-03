@@ -315,7 +315,7 @@
  45P   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45P   Q 1.93E4    SY3.2E3   SY2.05E4  SY-2.10E4 SY    2012WA38                 
  45P  cQ $Note: Current evaluation has used the following Q record              
- 45P   Q 2.116E+4  SY 2.27E+3SY2.223E+4SY-2.023E4SY    2003AU03                 
+ 45P  cQ 2.116E+4  syst 2.27e{++}3SY2.223E+4syst-2.023E4SY    2003Au03          
  45P  cQ Q-        Estimated uncertainty=1.92 MeV                               
  45P  cQ SN        Estimated uncertainty=1.06 MeV                               
  45P  cQ SP,QA     Estimated uncertainty=1.13 MeV                               
@@ -332,7 +332,8 @@
  45S   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45S   Q 1.44E4    7 2.9E3   7 2.17E4  SY-1.85E4 8     2012WA38                 
  45S  cQ $Note: Current evaluation has used the following Q record              
- 45S   Q 14.37E+3  692.96E+3 71 2.07E+412-1.85E+4 8    2007JU03,2003AU03        
+ 45S  cQ 14.37E+3  692960 {I710} 2.07e{++}412-1.85|*10{+4} {I8}                 
+ 45S xcQ 2007Ju03,2003Au03                                                      
  45S  cQ $|D' ({+45}S)=-3990 keV {I690} (2007Ju03. See 2000Sa21 for experimental
  45S 2cQ details) compared to -3.25 MeV {I174} (2003Au03)                       
  45S  cQ Q-$from |D' ({+45}S) and |D' ({+45}Cl)=-18.36 MeV {I10} (2007Ju03).    
@@ -364,7 +365,7 @@
  45CL  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CL  Q 1.141E4   105.82E3  221.644E4 10-1.580E413    2012WA38                 
  45CL cQ $Note: Current evaluation has used the following Q record              
- 45CL  Q 1.141E4   12 6.20E3 16 1.654E441-1.551E425    2003AU03                 
+ 45CL cQ 1.141E4   12 {I6}.20E3 16 {I1}.654E441-1.551E425    2003Au03           
  45CL cQ           Q(|b{+-}n)=6.24 MeV {I12} (2003Au03)                         
  45CL cQ $|D'({+45}Cl)=-18.36 MeV {I12} (2003Au03) compared to -18.36 MeV {I10} 
  45CL2cQ (2007Ju03. See 2000Sa21 for experimental details)                      
@@ -409,7 +410,7 @@
  45CL  G 928       6           D,E2                                             
  45CL cG E$weighted average of 927 {I7} from ({+48}Ca,X|g), 929 {I9} from       
  45CL2cG ({+46}Ar,2p|g), and 929 {I17} from Coul. Ex.                           
- 45CL cG M$|DJ=2 Q or |DJ=0 D transition from angular anisotropy ratios in      
+ 45CL cG M$|DJ=2 Q or |DJ=0 d transition from angular anisotropy ratios in      
  45CL2cG ({+48}Ca,X|g)                                                          
  45CL  L 1616       8                                                           
  45CLX L XREF=B                                                                 
@@ -499,20 +500,21 @@
  45AR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45AR  Q 6844.8    8 5168.9  171.645E4 19-13187  5     2012WA38                 
  45AR cQ $Note: Current evaluation has used the following Q record              
- 45AR  Q 6844.8    8 5168.9  171.683E+411-1.318E412    2003AU03,2007YA08        
+ 45AR cQ 6844.8    8 {I5168}.9  {I171}.683e{++}411-1.318E412                    
+ 45ARxcQ 2003Au03,2007Ya08                                                      
  45AR cQ Q-        From |D' ({+45}Ar)=-29771 keV (2003Au03) and                 
  45AR2cQ |D' ({+45}K)=-36615.43 keV {I57} (2007Ya08. See {+45}K Adopted Levels  
  45AR3cQ for details). Other: 6838 keV {I10} (2003Au03)                         
  45AR cG $See |b{+-} decay, |b{+-}n decay, and ({+46}Ar,x|g) for unplaced gammas
  45AR cG E,RI      From |b{+-} decay, except as noted                           
- 45AR cG M(B)      |DJ=0 D or |DJ=2 Q from angular anisotropy ratio in          
+ 45AR cG M(B)      |DJ=0 d or |DJ=2 Q from angular anisotropy ratio in          
  45AR2cG ({+48}Ca,X|g); Ne M2 from comparison to RUL. 1|<|DJ|<3 from level      
- 45AR3cG scheme (L=3 to g.s. and L=1 to 542) excludes |DJ=0 D                   
+ 45AR3cG scheme (L=3 to g.s. and L=1 to 542) excludes |DJ=0 d                   
  45AR cG RI(A)     From ({+46}Ar,x|g)                                           
  45AR cG E(D)      Weighted average of 1908 {I6} from ({+46}Ar,x|g) and 1914    
  45AR2cG {I6} from ({+48}Ca,X|g)                                                
  45AR cG RI(E)     From ({+48}Ca,X|g)                                           
- 45AR cG M(F)      |DJ=0 D or |DJ=2 Q from angular anisotropy ratio in          
+ 45AR cG M(F)      |DJ=0 d or |DJ=2 Q from angular anisotropy ratio in          
  45AR2cG ({+48}Ca,X|g)                                                          
  45AR cL E         From least-squares fit to E|g's assuming |DE(|g)=1 keV when  
  45AR2cL not given, except as noted                                             
@@ -539,7 +541,7 @@
  45AR2 L %B-=100                                                                
  45ARX L XREF=ABCDEF                                                            
  45AR  L 542.1     6 1/2-,3/2-         0.34 NS   +32-15                         
- 45AR cL J         Ne 1/2- from |DJ=0 D or |DJ=2 Q to g.s. if J|p(g.s.)=7/2-    
+ 45AR cL J         Ne 1/2- from |DJ=0 d or |DJ=2 Q to g.s. if J|p(g.s.)=7/2-    
  45AR cL T         from line-shape analysis in ({+48}Ca,X|g)                    
  45ARX L XREF=ABCDE                                                             
  45AR  G 541.7     7 100       (E2)                                             
@@ -569,7 +571,7 @@
  45ARX L XREF=C                                                                 
  45ARF L FLAG=D                                                                 
  45AR  L 1911      5                                                            
- 45AR cL J         3/2,7/2,11/2 from |DJ=0 D or |DJ=2 Q to g.s. if              
+ 45AR cL J         3/2,7/2,11/2 from |DJ=0 d or |DJ=2 Q to g.s. if              
  45AR2cL J|p(g.s.)=7/2-. Ne 3/2 since not populated in |b{+-} decay             
  45ARX L XREF=DE                                                                
  45AR  G 1911      5 100       D,Q                                              
@@ -868,7 +870,8 @@
  45K   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45K   Q 4196.5    7 8905.5  7 11231.3 17-1.173E47     2012WA38                 
  45K  cQ $Note: Current evaluation has used the following Q record              
- 45K   Q 4196.5    7 8877    36 11231.3 7 -11733 69    2003AU03,2007YA08        
+ 45K  cQ 4196.5    7 {I8877}    36 {I11231}.3 {I7} -11733 {I69}                 
+ 45K xcQ 2003Au03,2007Ya08                                                      
  45K  cQ Q-        From |D' ({+45}K)=-36615.43 keV {I57} (2007Ya08) and         
  45K 2cQ |D' ({+45}Ca)=-40711.95 keV {I41} (2003Au03). Other: 4204 keV {I10}    
  45K xcQ (2003Au03)                                                             
@@ -1376,7 +1379,7 @@
  45CA  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CA  Q 259.0     8 7414.81 1712319.6 6 -10169.65     2012WA38                 
  45CA cQ $Note: Current evaluation has used the following Q record              
- 45CA  Q 255.8     8 7414.79 1712290   40-10169.45     2003AU03                 
+ 45CA cQ 255.8     8 {I7414}.79 {I1712290}   40-10169.45     2003Au03           
  45CA cG           See |b{+-} decay and (pol n,|g),(n,|g) for unplaced |g's     
  45CA cG E         From |b{+-} decay, except as noted                           
  45CA cG RI        From |b{+-} decay branching ratios in Table IV of 1980Hu10,  
@@ -1411,7 +1414,7 @@
  45CA2cL and ((|n 1f{-7/2}){+4} (|n 2p{-3/2})) (1969Gr21)                       
  45CA CL BAND(B)   (|n f{-7/2}){+-3} MULTIPLET.                                 
  45CA2cL Probable member of a (|n f{-7/2}){+-3} multiplet (1976Na21)            
- 45CA cL J(D)      L(d,p)=1. D,E2 |g to 7/2-                                    
+ 45CA cL J(D)      L(d,p)=1. d,E2 |g to 7/2-                                    
  45CA cL J(E)      Stretched quadrupole cascade in ({+14}C,n|a|g). Large angular
  45CA2cL momentum transfer in ({+3}He,{+6}He)                                   
  45CA cL T(F)      From DSAM in ({+14}C,n|a|g)                                  
@@ -9194,7 +9197,7 @@
  45TI2 H strengths for 301|g, 358.97|g and 586.41|g as they exceeded RUL        
  45TI  Q -7129     8 9531.9  128482.1  20-6296.1 9     2012WA38                 
  45TI cQ $Note: Current evaluation has used the following Q record              
- 45TI  Q -7126     17 9528.6 128478.6  20-6292.9 10    2003AU03                 
+ 45TI cQ -7126     17 {I9528}.6 {I128478}.6  {I20}-6292.9 {I10}    2003Au03     
  45TI cG           See (HI,xn|g) and (|a,n|g) for unplaced gammas               
  45TI cG E,RI      From (|a,n|g), except as noted                               
  45TI cG M,MR      From |g(|q) or n|g(Q) in (|a,n|g) and comparison to RUL,     
@@ -10891,7 +10894,7 @@
  45V   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45V   Q -1.237E4  4 1.584E4 191621    8 -5663   8     2012WA38                 
  45V  cQ $Note: Current evaluation has used the following Q record              
- 45V   Q -1.291E4  501.583E+4121620    17 -5622  17    2003AU03                 
+ 45V  cQ -1.291E4  501.583e{++}4121620    17 -5622  {I17}    2003Au03           
  45V  c  All data are from {+24}Mg({+24}Mg,p2n|g), except as noted              
  45V  cG           See |b{++}p decay for unplaced gammas                        
  45V  cG RI        Relative branching ratio from each level                     
@@ -11330,7 +11333,7 @@
  45CR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CR  Q -1.44E4   SY1.39E4  SY2.69E3  19-6.24E3 5     2012WA38                 
  45CR cQ $Note: Current evaluation has used the following Q record              
- 45CR  Q -13850    SY1.358E+4SY2.14E+3 52-5690   SY    2003AU03                 
+ 45CR cQ -13850    SY1.358E+4SY2.14E+3 {I52}-5690   syst    2003Au03            
  45CR cQ Q-        Estimated uncertainty=590 keV                                
  45CR cQ SN,QA     Estimated uncertainty=510 keV                                
  45CR cQ           Q(|ep)=11.29 MeV {I50}                                       
@@ -11347,7 +11350,7 @@
  45CR D  CALIBRATION OF THE PROTON DETECTOR WAS PROVIDED BY MEANS OF THE        
  45CR2D  DELAYED-PROTON EMITTERS 53CO(0.25 S) AND 37CA PRODUCED BY              
  45CR3D  40CA(16O,2NP), E=50 MEV, AND 24MG(16O,3N), E=77 MEV, RESPECTIVELY.     
- 45CR c  2007Do17: Ni({+58}Ni,X) E=74.5 MeV/nucleon. ALPHA-LISE3 fragment       
+ 45CR c  2007Do17: Ni({+58}Ni,X) E=74.5 MeV/nucleon. |a-LISE3 fragment          
  45CR2c  separator. Fragment identification by energy loss, residual energy and 
  45CR3c  tof measurements using two micro-channel plate (MCP) detectors and Si  
  45CR4c  detectors. Double-sided silicon-strip detectors (DSSSD) and a thick    
@@ -11414,7 +11417,7 @@
  45MN  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45MN  Q -1.86E4   SY1.99E4  SY-1.2E3  SY-7.8E3  SY    2012WA38                 
  45MN cQ $Note: Current evaluation has used the following Q record              
- 45MN  Q -18690    SY19590   SY-1060   SY-7330   SY    2003AU03                 
+ 45MN cQ -18690    SY19590   syst-1060   syst-7330   syst    2003Au03           
  45MN cQ Q-        Estimated uncertainty=370 keV                                
  45MN cQ SN        Estimated uncertainty=590 keV                                
  45MN cQ SP        Estimated uncertainty=300 keV                                
@@ -11430,7 +11433,7 @@
  45FE  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45FE  Q                       5.E2    SY              2012WA38                 
  45FE cQ $Note: Current evaluation has used the following Q record              
- 45FE  Q                        109    SY              2003AU03,2005DO20        
+ 45FE cQ                        109    syst              2003Au03,2005Do20      
  45FE cQ SP        Estimated uncertainty=550 keV                                
  45FE cQ $Q(|ep)=19.75 MeV {I23} (syst)                                         
  45FE cQ $Q(2p)=1154 keV {I16} from 2005Do20. Others: 1130 keV {I40} (2003Au03. 
