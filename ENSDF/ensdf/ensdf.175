@@ -339,7 +339,7 @@
 175ER2 H CUT=1-Jun-2004$                                                        
 175ER  Q 3.7E3     SY4.8E3   SY1.03E4  SY-9.E2   SY    2012WA38                 
 175ER cQ $Note: Current evaluation has used the following Q record              
-175ER  Q    3700   SY  4800  SY  10400 SY  -1000 SY    2003Au03                 
+175ER cQ $   3700   syst  4800  syst  10400 syst  -1000 syst    2003Au03        
 175ER cQ           |DQ(|b{+-})=400(syst), |DS(n)=500(syst), |DS(p)=600(syst),   
 175ERxcQ |DQ(|a)=500(syst)                                                      
 175ER c  Produced by {+176}Yb(n,2p) E=14 MeV (1996Zh03).                        
@@ -354,7 +354,7 @@
 175TM2 H CUT=1-Jun-2004$                                                        
 175TM  Q 2.39E3    5 6.52E3  7 7.7E3   SY-2.E2   6     2012WA38                 
 175TM cQ $Note: Current evaluation has used the following Q record              
-175TM  Q 2390      50 6520   70 7700   SY   -200  600  2003Au03                 
+175TM cQ 2390      50 {I6520}   70 {I7700}   syst   -200  {I600}  2003Au03      
 175TM cQ           |DS(p)=300(syst)                                             
 175TM cG E,RI$From {+175}Er |b{+-} decay.                                       
 175TM cL E$Deduced by evaluator from a least-squares fit to adopted E|g, except 
@@ -600,7 +600,7 @@
 175YB2 H CUT=1-Jun-2004$                                                        
 175YB  Q 471.0     135822.36 7 8.12E3  5 597.9   17    2012WA38                 
 175YB cQ $Note: Current evaluation has used the following Q record              
-175YB  Q 470.1     135822.35 7 8120    40470.1   13    2003Au03                 
+175YB cQ 470.1     135822.35 {I7} 8120    40470.1   13    2003Au03              
 175YB cG E,RI$From {+174}Yb(n,|g), except as noted.                             
 175YB cG E(K)$Weighted average of data from {+175}Tm |b{+-} decay and           
 175YBxcG {+174}Yb(n,|g).                                                        
@@ -2356,7 +2356,7 @@
 175LU2 H CUT=1-Jun-2004$                                                        
 175LU  Q -683.7    207666.7  105511.0  131619.0  17    2012WA38                 
 175LU cQ $Note: Current evaluation has used the following Q record              
-175LU  Q -686.8    197666.7  105510.1  131620.0  16    2003Au03                 
+175LU cQ -686.8    197666.7  {I105510}.1  {I131620}.0  {I16}    2003Au03        
 175LU cG E         From {+176}Yb(p,2n|g), except as noted.                      
 175LU cG RI(E)     From {+176}Yb(p,2n|g).                                       
 175LU cG E(A)$From {+175}Lu(n,n'|g).                                            
@@ -3965,7 +3965,7 @@
 175HF2 H CUT=1-Jun-2004$                                                        
 175HF  Q -2.08E3   3 6708.5  4 6200.7  222399.3  24    2012WA38                 
 175HF cQ $Note: Current evaluation has used the following Q record              
-175HF  Q -2080     306708.5   46197.5  222403.4  23    2003Au03                 
+175HF cQ -2080     306708.5   46197.5  {I222403}.4  {I23}    2003Au03           
 175HF cG E,RI$From {+175}Ta |e decay, except as noted.                          
 175HF cG M,MR$From {+175}Ta |e decay, except as noted.                          
 175HF cG M(X),MR(Y)$From {+170}Er({+9}Be,4n|g). D+Q assigned from |g(|q).       
@@ -6359,7 +6359,7 @@
 175TA2 H CUT=1-Jun-2004$                                                        
 175TA  Q -2.78E3   4 8.74E3  4 3.85E3  3 3.00E3  3     2012WA38                 
 175TA cQ $Note: Current evaluation has used the following Q record              
-175TA  Q -2780     408740    403850    303000    30    2003AU03                 
+175TA cQ -2780     408740    403850    303000    30    2003Au03                 
 175TA cG E,RI$From {+175}Lu(|a,4n|g), except as noted.                          
 175TA cG RI(V),MR$From {+170}Er({+10}B,5n|g).                                   
 175TA cG E(Z),RI(S),MR(W)$From {+175}W |e decay.                                
@@ -7895,7 +7895,7 @@
 175W 2 H CUT=1-Jun-2004$                                                        
 175W   Q -4.34E3   4 7.48E3  4 5.18E3  4 3.37E3  4     2012WA38                 
 175W  cQ $Note: Current evaluation has used the following Q record              
-175W   Q -4340     407480    405180    403370    40    2003Au03                 
+175W  cQ -4340     407480    405180    403370    40    2003Au03                 
 175W  cL E         Deduced by evaluator from a least-squares fit to the adopted 
 175W 2cL |g-ray energies.                                                       
 175W  cL J         Spin assignments are based on rotational structure,          
@@ -8296,7 +8296,7 @@
 175RE2 H CUT=1-Jun-2004$                                                        
 175RE  Q -5.18E3   3 9.69E3  4 2.35E3  4 4.01E3  4     2012WA38                 
 175RE cQ $Note: Current evaluation has used the following Q record              
-175RE  Q -5180     309690    402350    404010    40    2003Au03                 
+175RE cQ -5180     309690    402350    404010    40    2003Au03                 
 175RE c  See 1990Ri10 for a discussion of rotational structure in {+175}Re.     
 175RE cG E,RI      From {+161}Dy({+19}F,5n|g), except as noted.                 
 175RE cG E(A)$I|g not measured.                                                 
@@ -9512,7 +9512,7 @@
 175OS2 H CUT=1-Jun-2004$                                                        
 175OS  Q -6711     178181    163.72E3  3 4.56E3  3     2012WA38                 
 175OS cQ $Note: Current evaluation has used the following Q record              
-175OS  Q -6676     248180    173720    304560    30    2003Au03                 
+175OS cQ -6676     248180    173720    304560    30    2003Au03                 
 175OS cG E,RI      From {+150}Sm({+29}Si,4n|g), except as noted.                
 175OS cG E(Z),RI(Z)$From {+175}Ir |e decay.                                     
 175OS cG M$From angular distributions, except as noted.                         
@@ -10170,7 +10170,7 @@
 175IR2 H CUT=1-Jun-2004$                                                        
 175IR  Q -7694     221.060E4 3 688     165.43E3  3     2012WA38                 
 175IR cQ $Note: Current evaluation has used the following Q record              
-175IR  Q -7740     3010630   30721     235400    30    2003Au03                 
+175IR cQ -7740     3010630   30721     235400    30    2003Au03                 
 175IR cG E,RI      From {+147}Sm({+32}S,p3n|g).                                 
 175IR cL E         From {+147}Sm({+32}S,p3n|g).                                 
 175IR cL J         Spin and parity assignments are based on |g-ray angular      
@@ -10613,7 +10613,7 @@
 175PT2 H CUT=1-Jun-2004$                                                        
 175PT  Q -8.28E3   5 8453    212.12E3  4 6178    3     2012WA38                 
 175PT cQ $Note: Current evaluation has used the following Q record              
-175PT  Q -8250     508442    222110    306178     3    2003Au03                 
+175PT cQ -8250     508442    222110    306178     3    2003Au03                 
 175PT cG E,RI$From ({+35}Cl,p3n|g). |DE=0.3 to 0.9 keV.                         
 175PT cL J         Spin and parity assignments are based on rotational and      
 175PT2cL energy systematics of the i{-13/2} Coriolis-mixed band in other N=97   
@@ -10785,7 +10785,7 @@
 175AU2 H CUT=1-Jun-2004$                                                        
 175AU  Q -9.44E3   9 1.125E4 SY-6.1E2  4 6577    8     2012WA38                 
 175AU cQ $Note: Current evaluation has used the following Q record              
-175AU  Q -9450     SY11320   SY-590    406562    15    2003Au03                 
+175AU cQ -9450     SY11320   syst-590    406562    15    2003Au03               
 175AU cQ           |DQ(|b{+-})=110, |DS(n)=110(syst)                            
 175AU cG E$From {+92}Mo({+84}Sr,p2n|g). The placement of transitions and levels 
 175AU2cG was determined from the |g-ray coincidence relationships. Their        
@@ -11000,7 +11000,7 @@
 175HG2 H CUT=1-Jun-2004$                                                        
 175HG  Q             9.40E3  8 1.03E3  SY7072    5     2012WA38                 
 175HG cQ $Note: Current evaluation has used the following Q record              
-175HG  Q             9.41E3  10 1080   SY 7060   50    2009AUZZ,2003AU03        
+175HG cQ             9.41E3  10 {I1080}   syst 7060   50    2009AuZZ,2003Au03   
 175HG cQ $ |DS(p)=140 (2009AuZZ,2003Au03)                                       
 175HG cQ $Q(|ep)=10040 {I100}, s(2n)=21560 {I230} (syst), s(2p)=630 {I120}      
 175HG2cQ (2009AuZZ,2003Au03)                                                    
