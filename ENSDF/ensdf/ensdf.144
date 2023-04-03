@@ -482,7 +482,7 @@
 144I 2c  Identification by energy loss vs time-of-flight.                       
 144I   Q 1.16E4    SY2.7E3   SY1.23E4  SY-3.8E3  SY    2012WA38                 
 144I  cQ $Note: Current evaluation has used the following Q record              
-144I   Q 10600     SY2911    SY                        1995AU04                 
+144I  cQ 10600     SY2911    syst                        1995Au04               
 144I  cQ           |DQ(|b{+-})=594 keV                                          
 144I  cQ           |DS(n)=643 keV                                               
 144I   L X                             300 NS    GE                             
@@ -493,7 +493,7 @@
 144XE  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144XE  Q 6.40E3    3 4741    7 1.35E4  SY-2.94E3 3     2012WA38                 
 144XE cQ $Note: Current evaluation has used the following Q record              
-144XE  Q 5778      SY  4960  SY 12729  SY  -2863 SY    1995AU04                 
+144XE cQ 5778      syst  4960  syst 12729  syst  -2863 syst    1995Au04         
 144XE cQ           |DQ(|b{+-})=318 keV                                          
 144XE cQ           |DS(n)=388 keV                                               
 144XE cQ           |DS(p)=511 keV                                               
@@ -873,7 +873,7 @@
 144BA  XC248CM SF DECAY                                                         
 144BA  Q 3083      155901    1011382   23-1206   8     2012WA38                 
 144BA cQ $Note: Current evaluation has used the following Q record              
-144BA  Q 3119      565907    1811378   25 -1210  62    1995AU04                 
+144BA cQ 3119      565907    1811378   25 -1210  {I62}    1995Au04              
 144BA cL E         From a least-squares fit to E|g data                         
 144BA cG E,RI$From weighted average of {+248}Cm SF decay (1997Ur01) and         
 144BA2cG {+144}Cs |b{+-} decay (1980Sc16) values.                               
@@ -1471,7 +1471,7 @@
 144LA c  Fission yields: 1987Ch16, 1986Di09                                     
 144LA  Q 5582      144750    158202    15-224    16    2012WA38                 
 144LA cQ $Note: Current evaluation has used the following Q record              
-144LA  Q 5541      56 4780   58 8244   57 -269   56    1995AU04                 
+144LA cQ 5541      56 {I4780}   58 {I8244}   57 -269   56    1995Au04           
 144LA  L 0.0                  (3-)     40.8 S    4                              
 144LA2 L %B-=100                                                                
 144LA cL T$weighted av:                                                         
@@ -1931,7 +1931,7 @@
 144CE  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144CE  Q 318.6     9 6897    4 9549    8 414     9     2012WA38                 
 144CE cQ $Note: Current evaluation has used the following Q record              
-144CE  Q 318.7      86896     59539    16 410     9    1995Au04                 
+144CE cQ 318.7      86896     59539    16 {I410}     9    1995Au04              
 144CE  XA144LA B- DECAY                                                         
 144CE  XB252CF,242PU SF DECAY                                                   
 144CE c  Theory: 1992Bh04, 1992Eg01, 1992Na07, 1988So08                         
@@ -1969,7 +1969,7 @@
 144CES G CC=0.0088$KC=0.00731 22$LC=0.00112 4                                   
 144CE  L    1242.2115(3-)                                                   B   
 144CEX L XREF=AB                                                                
-144CE cL J$(303|g)(541|g)|q gives J=3 with 303|g as D+(Q), the latter is        
+144CE cL J$(303|g)(541|g)|q gives J=3 with 303|g as D(Q), the latter is         
 144CE2cL assumed to be E1. From systematics, member of octupole band.           
 144CE  G 303.6      3     6.6 4(E1+M2)   +0.007  8     0.0121  1                
 144CE  G 844.8      4     100 4(E1+M2)   -0.126  5     0.0013                   
@@ -2297,7 +2297,7 @@
 144CE  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144CE  Q 318.6     9 6897    4 9549    8 414     9     2012WA38                 
 144CE cQ $Note: Current evaluation has used the following Q record              
-144CE  Q 318.7      86896     59539    16 410     9    1995Au04                 
+144CE cQ 318.7      86896     59539    16 {I410}     9    1995Au04              
 144CE c  1982Mi01: activity {+235}U(n,F). Measured |g, |g|g(|q), |q=6 angles    
 144CE2c  between 90|' and 180|', Ge(Li).                                        
 144CE c  1976MoZB, 1978MoZQ: measured |g, ce, |g|g, semi; |b|g, scin-semi       
@@ -2983,7 +2983,7 @@
 144PR  XB144PR IT DECAY (7.2 M)                                                 
 144PR  Q 2997.4    245754    3 6433    4 1143    4     2012WA38                 
 144PR cQ $Note: Current evaluation has used the following Q record              
-144PR  Q 2997.5    24 5753.4 28 6433    3 1141    3    1995Au04                 
+144PR cQ 2997.5    24 {I5753}.4 {I28} 6433    3 {I1141}    3    1995Au04        
 144PR cL E$From least-squares fit to E|g                                        
 144PR cG $All data from {+144}Ce |b{+-} decay                                   
 144PR  L 0.0         0-                17.28 M   5                              
@@ -6378,7 +6378,7 @@
 144PM  XG148EU A DECAY                                                          
 144PM  Q 550       3 6526.8  164703    3 850     7     2012WA38                 
 144PM cQ $Note: Current evaluation has used the following Q record              
-144PM  Q 550.5     25 6526.7 15 4703.0 22 849     7    1995Au04                 
+144PM cQ 550.5     25 {I6526}.7 {I15} 4703.0 {I22} 849     7    1995Au04        
 144PM c  1985Ho01:                                                              
 144PM2c  {+144}Nd({+3}He,t), E=12.398 MeV {I15} studied IAS, total width=45 keV 
 144PM2c  {I7}, escape width=8.0 keV {I14}, spreading width=52 keV {I5},         
@@ -7329,7 +7329,7 @@
 144SM  XK142ND(A,2NG)                                                           
 144SM  Q -6346     1110520.1 246294    3 -1.4E2  3     2012WA38                 
 144SM cQ $Note: Current evaluation has used the following Q record              
-144SM  Q -6315     17 10520.024 6295   3  76       19  1995Au04                 
+144SM cQ -6315     17 {I10520}.024 {I6295}   3  {I76}       19  1995Au04        
 144SM c  Theory and calculations: The following is a partial list of references,
 144SM2c  for complete list see recent references (published every four months   
 144SM3c  in Nuclear Data Sheets) or NSR WWW database:                           
@@ -8113,7 +8113,7 @@
 
 144SM    148GD A DECAY                 1998AK04                           200702
 144SM  H TYP=FMT$AUT=J. Tuli$DAT=28-Mar-2007$COM=Corrected BR on N record$      
-144SM  H TYP=UPD$CIT=NDS 84, 1 (1198)$AUT=J. Tuli$DAT=1-Jan-1997$               
+144SM  H TYP=FUL$CIT=NDS 84, 1 (1198)$AUT=J. Tuli$CUT=1-Jan-1997$               
 148GD  P 0.0         0+                74.6 Y    30             3271.21   3     
 144SM  N                       1.0                                              
 144SM  L 0.0         0+                STABLE                                   
@@ -8963,7 +8963,7 @@
 144EU  XE122SN(27AL,5NG):SD                                                     
 144EU  Q -3.86E3   3 9449    163391    111.6E2   4     2012WA38                 
 144EU cQ $Note: Current evaluation has used the following Q record              
-144EU  Q -3740     SY9480    22 3423   17 344    35    1995AU04                 
+144EU cQ -3740     SY9480    22 {I3423}   17 {I344}    35    1995Au04           
 144EU cQ           |DQ(|b{+-})=200 keV                                          
 144EU c  Mass excess measurement: -75617 {I16} (1997Be63), other:               
 144EU2c  -75661 {I18} (1995Au04)                                                
@@ -10282,7 +10282,7 @@
 144GD  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144GD  Q -9.39E3   4 1.160E4 214.81E3  3 1.27E3  3     2012WA38                 
 144GD cQ $Note: Current evaluation has used the following Q record              
-144GD  Q -9074     SY 11750  SY 4958   SY 1113   SY    1995AU04                 
+144GD cQ -9074     syst 11750  syst 4958   syst 1113   syst    1995Au04         
 144GD cQ           |DQ(|b{+-})=359 keV                                          
 144GD cQ           |DS(n)=284 keV                                               
 144GD cQ           |DS(p)=201 keV                                               
@@ -11702,7 +11702,7 @@
 144TB  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144TB  Q -5.80E3   3 1.002E4 6 1.43E3  212.19E3  6     2012WA38                 
 144TB cQ $Note: Current evaluation has used the following Q record              
-144TB  Q -6092     SY 10139  SY 1894   SY 1717   SY    1995AU04                 
+144TB cQ -6092     syst 10139  syst 1894   syst 1717   syst    1995Au04         
 144TB cQ           |DQ(|b{+-})=499 keV                                          
 144TB cQ           |DS(n)=499 keV                                               
 144TB cQ           |DS(p)=359 keV                                               
@@ -12026,7 +12026,7 @@
 144DY  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144DY  Q -11961    1212472   153.44E3  6 2.79E3  3     2012WA38                 
 144DY cQ $Note: Current evaluation has used the following Q record              
-144DY  Q -11709    SY 12505  SY 3265   SY 2349   SY    1995AU04                 
+144DY cQ -11709    syst 12505  syst 3265   syst 2349   syst    1995Au04         
 144DY cQ           |DQ(|b{+-})=718 keV                                          
 144DY cQ           |DS(n)=643 keV                                               
 144DY cQ           |DS(p)=566 keV                                               
@@ -12154,7 +12154,8 @@
 144HO  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144HO  Q -8.00E3   SY1.06E4  SY-270    163.4E3   8     2012WA38                 
 144HO cQ $Note: Current evaluation has used the following Q record              
-144HO  Q -7699     SY 10990  SY -271   16 2860   SY    2003AU03,2008RA03        
+144HO cQ -7699     syst 10990  syst -271   16 {I2860}   syst                    
+144HOxcQ 2003Au03,2008Ra03                                                      
 144HO cQ Q-$ from mass excess of -36910 {I400} (syst,2003Au03) for {+144}Er     
 144HO2cQ and measured mass excess of -44609.5 {I90} (2008Ra03)                  
 144HO cQ $ S(p) from measured masses (2008Ra03). 2003Au03 give 160 {I360}       
@@ -12346,7 +12347,7 @@
 144ER  H TYP=FUL$AUT=A.A. Sonzogni$CUT=1-Sep-2004$CIT=ENSDF$                    
 144ER  Q -1.45E4   SY1.36E4  SY1.8E3   SY3.8E3   SY    2012WA38                 
 144ER cQ $Note: Current evaluation has used the following Q record              
-144ER  Q             13623.0 SY1914.0  SY3509.0  SY    2003AU03                 
+144ER cQ             13623.0 SY1914.0  SY3509.0  syst    2003Au03               
 144ER cQ $|DS(n)=718, |DS(p)=566, |DQ(|a)=643 (2003Au02)                        
 144ER c  Produced by {+90}Zr({+197}Au,x), E=30 MeV/nucleon (2000So11).          
 144ERac  Identification using A1200 mass separator at Michigan State            
@@ -12402,7 +12403,7 @@
 144TM2 H CIT=ENSDF$                                                             
 144TM  Q                       -1712   164.7E3   SY    2012WA38                 
 144TM cQ $Note: Current evaluation has used the following Q record              
-144TM  Q              11890  CA -1070  CA 4490   CA    1997MO25                 
+144TM cQ              11890  calc -1070  calc 4490   calc    1997Mo25           
 144TM c  2005Bi24, 2005Gr32: {+144}Tm formed in reaction {+92}Mo({+58}Ni,5np)   
 144TM2c  with the 340 MeV beam provided by the Recoil Mass Spectrometer at      
 144TM3c  HRIBF, Oak Ridge facility. The ions with mass 144 were separated and   
