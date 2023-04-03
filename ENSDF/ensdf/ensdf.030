@@ -223,7 +223,7 @@
  30F 2 H CUT=30-Jun-2010$                                                       
  30F   Q 2.51E4    SY-4.E2   SY                        2012WA38                 
  30F  cQ $Note: Current evaluation has used the following Q record              
- 30F   Q 25800     SY-540    SY                        2009AUZZ                 
+ 30F  cQ 25800     syst-540    syst                        2009AuZZ             
  30F  cQ $|DQ(|b{+-})=800 (syst), |DS(n)=800 (syst) (2009AuZZ)                  
  30F  cQ $Q(|b{+-})=25800 {I800}(syst), S(n)=-500 {I800}(syst) (2003Au03)       
  30F  c  1999Sa06: Ta({+40}Ar,x) E=94.1 MeV/u; RIPS fragment separator at       
@@ -236,7 +236,7 @@
  30NE2 H CUT=30-Jun-2010$                                                       
  30NE  Q 1.46E4    3 3.4E3   3 2.39E4  SY-1.41E4 4     2012WA38                 
  30NE cQ $Note: Current evaluation has used the following Q record              
- 30NE  Q 14.70E3   60 3.00E3 60 24000  SY -15000 SY    2009AUZZ                 
+ 30NE cQ 14.70E3   60 {I3}.00E3 60 {I24000}  syst -15000 syst    2009AuZZ       
  30NE cQ $|D(S(p))=800, |D(Q(|a))=600                                           
  30NE cQ $Q(|b{+-})14700 {I600}, S(n)=3000 {I600}, S(p)=24000 {I800}(syst),     
  30NE2cQ Q(|a)=-15000 {I600}(syst) (2003Au03)                                   
@@ -354,7 +354,7 @@
  30NA2 H CUT=30-Jun-2010$                                                       
  30NA  Q 17358     6 2277    9 1.721E4 10-1.262E48     2012WA38                 
  30NA cQ $Note: Current evaluation has used the following Q record              
- 30NA  Q 17270     30 2370   30 17.0E+33 -1232E+117    2009AUZZ                 
+ 30NA cQ 17270     30 {I2370}   30 {I17}.0|*10{+33} -1232e{++}117    2009AuZZ   
  30NA cQ $Q(|b{+-})=17270 {I30}, S(n)=2380 {I30}, S(p)=17000 {I300},            
  30NAxcQ Q(|a)=-12340 {I170} (2003Au03)                                         
  30NA c                                                                         
@@ -363,7 +363,7 @@
  30NA3c  respectively (1998Su07,1997Su04).                                      
  30NA c                                                                         
  30NA c  2007No13: Production cross sections |J0.1 |mb measured in fragmentation
- 30NA2c  of {+9}Be({+40}Ar,X): E=90A MeV.                                       
+ 30NA2c  of {+9}Be({+40}Ar,X): E=90|a MeV.                                      
  30NA c                                                                         
  30NA c  In 2006Kh08, 46.97 and 41.00 MeV/A beams of {+30}Na impinged on a Si   
  30NA2c  target, measured |s=2363 mb 28 and |s=2402 mb 29, respectively,        
@@ -536,7 +536,7 @@
  30MG2 H CUT=30-Jun-2010$                                                       
  30MG  Q 6989      156352    1218853   9 -11788  19    2012WA38                 
  30MG cQ $Note: Current evaluation has used the following Q record              
- 30MG  Q  6980     19 6361   17 18851  18 -11800 20    2009AUZZ                 
+ 30MG cQ $ 6980     19 {I6361}   17 {I18851}  18 -11800 {I20}    2009AuZZ       
  30MG cQ $Q(|b{+-})=6962 {I16}, S(n)=6363 {I16}, S(p)=18865 {I16}, Q(|a)=-11770 
  30MGxcQ {I30} (2003Au03)                                                       
  30MG c  Atomic excess mass measurement: 2006Ga04                               
@@ -546,7 +546,7 @@
  30MG3c  respectively (1998Su07,1997Su04).                                      
  30MG c                                                                         
  30MG c  Production cross sections |J50 |mb and |J0.2 mb were measured in       
- 30MG2c  fragmentation of {+9}Be({+40}Ar,X): E=90A MeV and 94A MeV and          
+ 30MG2c  fragmentation of {+9}Be({+40}Ar,X): E=90|a MeV and 94|a MeV and        
  30MG3c  {+181}Ta({+40}Ar,X): E=94 MeV/nucleon, respectively (2007No13).        
  30MG c  In 2006Kh08, 55.77 and 48.73 MeV/A beams of {+30}Mg impinged on a Si   
  30MG2c  target, measured |s=2370 mb 86 and |s=2342 mb 37, respectively,        
@@ -982,13 +982,14 @@
  30AL2 H CUT=30-Jun-2010$                                                       
  30AL  Q 8561      145739    1412559   18-11437  15    2012WA38                 
  30AL cQ $Note: Current evaluation has used the following Q record              
- 30AL  Q 8561      14 5728   14 12559  18-11437  14    2009AUZZ                 
+ 30AL cQ 8561      14 {I5728}   14 {I12559}  18-11437  {I14}    2009AuZZ        
  30AL cQ $Q(|b{+-})=8561 {I14}, S(n)=5728 {I14}, S(p)=12542 {I20}, S(|a)=-11435 
  30ALxcQ {I15} (2003Au03)                                                       
  30AL c                                                                         
  30AL c  2007No13: {+30}Al production cross section |J3 mb and |J8 mb were      
  30AL2c  measured in {+40}Ar fragmentation reactions of {+9}Be({+40}Ar,X),      
- 30AL3c  E=90A MeV, and {+181}Ta({+40}Ar,X), E=94A MeV, reactions, respectively.
+ 30AL3c  E=90|a MeV, and {+181}Ta({+40}Ar,X), E=94|a MeV, reactions,            
+ 30ALxc  respectively.                                                          
  30AL c  In 2006Kh08, 57.08 MeV/A beams of {+30}Al impinged on a Si target,     
  30AL2c  measured |s=2281 mb 515 for the Si({+30}Al,x) reaction and a           
  30AL3c  reduced strong absorption radius of <r{-0}{+2}|>1.2 fm{+2} 3 is        
@@ -1455,7 +1456,7 @@
  30SI2 H CUT=30-Jun-2010$                                                       
  30SI  Q -4232.4   4 10609.202 13517.3 10-10643.31     2012WA38                 
  30SI cQ $Note: Current evaluation has used the following Q record              
- 30SI  Q -4232.4   3 10609.20 2 13506.612              2009AUZZ                 
+ 30SI cQ -4232.4   3 {I10609}.20 {I2} 13506.612              2009AuZZ           
  30SI cQ $Q(|a)=-10643.29 {I4} (2009AuZZ)                                       
  30SI cQ $Q(|b{+-})=-4232.4 {I3}, S(n)=10609.20 {I2}, S(p)=13506.6 {I12}        
  30SIxcQ S(|a)=-10643.26 {I4} (2003Au03)                                        
@@ -1464,8 +1465,8 @@
  30SI2c  15 keV to 1389 keV energy range (2006MuZX). Other: 2003Gu05            
  30SI c                                                                         
  30SI c  2007No13: Production cross section |J80 mb and |J70 mb, measured in    
- 30SI2c  {+40}Ar fragmentation reactions of {+9}Be({+40}Ar,X), E=90A MeV, and   
- 30SI3c  {+181}Ta({+40}Ar,X), E=94A MeV, reactions, respectively.               
+ 30SI2c  {+40}Ar fragmentation reactions of {+9}Be({+40}Ar,X), E=90|a MeV, and  
+ 30SI3c  {+181}Ta({+40}Ar,X), E=94|a MeV, reactions, respectively.              
  30SI c                                                                         
  30SI c  2001Pa52: {+29}Si(n,|g) - mass measurement                             
  30SI c                                                                         
@@ -3775,7 +3776,7 @@
  30P 2 H CUT=30-Jun-2010$                                                       
  30P   Q -6141.60  2011319.5 7 5594.5  4 -10415.44     2012WA38                 
  30P  cQ $Note: Current evaluation has used the following Q record              
- 30P   Q -6138     3 11319.0 7 5594.5  3 -10415.3 3    2009AUZZ                 
+ 30P  cQ -6138     3 {I11319}.0 {I7} 5594.5  {I3} -10415.3 {I3}    2009AuZZ     
  30P  cQ $Q(|b{+-})=-6138 {I3}, S(n)=11319.3 {I7}, S(p)=5594.5 {I3},            
  30P xcQ Q(|a)=-10415.2 {I3} (2003Au03)                                         
  30P  c  Other reactions:                                                       
@@ -6640,7 +6641,7 @@
  30S 2 H CUT=30-Jun-2010$                                                       
  30S   Q -1.850E4  SY1.897E4 5 4395.5  7 -9343.0 4     2012WA38                 
  30S  cQ $Note: Current evaluation has used the following Q record              
- 30S   Q -18506    SY 18974  50 4399   3  -9343  4     2009AUZZ                 
+ 30S  cQ -18506    syst 18974  {I50} 4399   3  -9343  {I4}     2009AuZZ         
  30S  cQ $|DQ(|b{+-})=196(syst) (2009AuZZ)                                      
  30S  cQ $Q(|b{+-})=18510 {I200}(syst), S(n)=18970 {I50}, S(p)=4399 {I3},       
  30S xcQ S(|a)=-9343 {I4} (2003Au03)                                            
@@ -7051,7 +7052,7 @@
  30CL2 H CUT=30-Jun-2010$                                                       
  30CL  Q -1.70E4   SY1.74E4  SY-3.1E2  SY-9.0E3  SY    2012WA38                 
  30CL cQ $Note: Current evaluation has used the following Q record              
- 30CL  Q -15640    SY 16771  SY -314   SY -8955  SY    2009AUZZ                 
+ 30CL cQ -15640    syst 16771  syst -314   syst -8955  syst    2009AuZZ         
  30CL cQ $|DQ(|b{+-})=360(syst), |DS(n)=280(syst), |DS(p)=200(syst),            
  30CLxcQ |DQ(|a)=280(syst) (2009AuZZ)                                           
  30CL cQ $Q(|b{+-})=-15600 {I400}(syst), S(n)=16800 {I300}(syst), S(p)=-310     
