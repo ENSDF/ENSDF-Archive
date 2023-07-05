@@ -661,7 +661,26 @@
 142XEX L XREF=A                                                                 
 142XE  G     771.5                                                              
 
-142XE    248CM SF DECAY                1996Be06,1990Mo18,2003Ur0211NDS    201108
+142XE    COULOMB EXCITATION            2007KR19                  11NDS    201108
+142XE  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
+142XE2 H CIT=NDS 112, 1949 (2011)$CUT=1-Jun-2010$                               
+142XE DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
+142XE c  Beam={+142}Xe, target={+96}Mo                                          
+142XE c  E=2.84 MeV/nucleon beam provided by LINAC accelerator at               
+142XE2c  REX-ISOLDE facility at CERN. Measured E|g's using MINIBALL array       
+142XE3c  of eight segmented HPGe detectors. Kinematics determined with          
+142XE4c  double-sided silicon strip detector.                                   
+142XE cL E$From adopted dataset.                                                
+142XE  L 0            0+                                                        
+142XE  L 287.20    20 2+               0.20 NS   3                              
+142XE2 L BE2=0.69 10 (2007Kr19)                                                 
+142XE cL $Results for B(E2)|^ are preliminary as stated by 2007Kr19             
+142XE cL T$Deduced by evaluators using B(E2) value                              
+142XE  G 287.2     2           [E2]                    0.0481                   
+142XES G KC=0.0395 6$LC=0.00688 10$MC=0.001426 21$NC+=0.000322 5                
+142XES G NC=0.000289 5$OC=3.30E-5 5                                             
+
+142XE    248CM FISSION                 1996Be06,1990Mo18,2003Ur0211NDS    201108
 142XE  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
 142XE2 H CIT=NDS 112, 1949 (2011)$CUT=1-Jun-2010$                               
 142XE c  1996Be06: Eurogam-1 array with 5 low-energy photon spectrometers       
@@ -692,8 +711,6 @@
 142XE CL BAND(A)$GS BAND                                                        
 142XE CL BAND(B)$OCTUPOLE BAND                                                  
 142XE CL BAND(D)$POSSIBLE ROTATIONAL BAND                                       
-248CM  P 0.0          0+               3.48E+5 Y 6                              
-142XE  N 1                                                                      
 142XE  L        0.0  0+                                                     A   
 142XE  L 287.20    202+                                                     A   
 142XE2 L G=0.42 13 (2009Go09)                                                   
@@ -765,25 +782,6 @@
 142XE  G      553.9                                                             
 142XE  L 4511.2    16 (16+)                                                 A   
 142XE  G      771.5                                                         C   
-
-142XE    COULOMB EXCITATION            2007KR19                  11NDS    201108
-142XE  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
-142XE2 H CIT=NDS 112, 1949 (2011)$CUT=1-Jun-2010$                               
-142XE DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
-142XE c  Beam={+142}Xe, target={+96}Mo                                          
-142XE c  E=2.84 MeV/nucleon beam provided by LINAC accelerator at               
-142XE2c  REX-ISOLDE facility at CERN. Measured E|g's using MINIBALL array       
-142XE3c  of eight segmented HPGe detectors. Kinematics determined with          
-142XE4c  double-sided silicon strip detector.                                   
-142XE cL E$From adopted dataset.                                                
-142XE  L 0            0+                                                        
-142XE  L 287.20    20 2+               0.20 NS   3                              
-142XE2 L BE2=0.69 10 (2007Kr19)                                                 
-142XE cL $Results for B(E2)|^ are preliminary as stated by 2007Kr19             
-142XE cL T$Deduced by evaluators using B(E2) value                              
-142XE  G 287.2     2           [E2]                    0.0481                   
-142XES G KC=0.0395 6$LC=0.00688 10$MC=0.001426 21$NC+=0.000322 5                
-142XES G NC=0.000289 5$OC=3.30E-5 5                                             
 
 142CS    ADOPTED LEVELS, GAMMAS                                  11NDS    201108
 142CS  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
@@ -1401,7 +1399,7 @@
 142CS  G 1781.7     417       6                                                 
 142CS  G 1902.05   1876       7                                                 
 
-142CS    252CF SF DECAY                2010LI14,2009RZ02         11NDS    201108
+142CS    252CF FISSION                 2010LI14,2009RZ02         11NDS    201108
 142CS  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
 142CS2 H CIT=NDS 112, 1949 (2011)$CUT=1-Jun-2010$                               
 142CS c  2010Li14: Gammasphere detector array. Measured E|g, |g|g, |g|g(|q).    
@@ -1445,10 +1443,7 @@
 142CS CL BAND(C)$ Band based on 1150+x                                          
 142CS CL BAND(D)$ Band based on 1793+x                                          
 142CS CL BAND(E)$ Band based on 1073+x                                          
-252CF  P 0.0          0+               2.645 Y   8                              
-142CS  N 1.0                    ?                                               
-142CS PN                                                                        
-142CS  L 0+X          J(-)             ?                                     M  
+142CS  L 0+X          J(-)                                                   M  
 142CS DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 142CS cL E$most likely this level is not the ground state, since there is       
 142CS2cL no overlap with the data from |b-decay of {+142}Xe.                    
@@ -2036,7 +2031,7 @@
 142BA  G 2397.8    4 2.63    23                                             A   
 142BA  G 2938.6     50.45    10                                             A   
 
-142BA    248CM SF DECAY                1997Ur01                  11NDS    201108
+142BA    248CM FISSION                 1997Ur01                  11NDS    201108
 142BA  H TYP=FUL$AUT=T.D. Johnson, D. Symochko(a), M. Fadil(b), and J.K. Tuli$  
 142BA2 H CIT=NDS 112, 1949 (2011)$CUT=1-Jun-2010$                               
 142BA c  1997Ur01: measured |g, |g|g|g, linear polarization, DCO ratios. |g     
@@ -2067,7 +2062,6 @@
 142BA CL BAND(B)$OCTUPOLE BAND                                                  
 142BA CL BAND(C)$POSSIBLE ROTATIONAL BAND-1                                     
 142BA CL BAND(D)$POSSIBLE ROTATIONAL BAND-2                                     
-248CM  P 0.0         0+                3.48E+5 Y 6                              
 142BA  L        0.0  0+                                                     A   
 142BA  L 359.50    102+                 82 PS    8                          A   
 142BA cL T$differential-plunger technique (2005Bi02)                            
