@@ -2261,13 +2261,13 @@
  18O 2 G BE1W=4.4E-03 12                                                        
  18O   G 2359        3       LTE1                                               
  18O 2 G BE1W LT 2.4E-3                                                         
- 18O   G 3164        8       1 M1,E2     -0.21   3                              
+ 18O   G 3164        8       1 M1+E2     -0.21   3                              
  18O 2 G BM1W=4.8E-02 12$ BE2W=1.9 7                                            
  18O   G 3699        3       LTE1                                               
  18O 2 G BE1W LT 6.3E-04                                                        
  18O   G 3986        1       LTE1                                               
  18O 2 G BE1W LT 1.6E-04                                                        
- 18O   G 5637        62      3 E1,M2     -0.027  8                              
+ 18O   G 5637        62      3 E1+M2     -0.027  8                              
  18O 2 G BE1W=3.0E-03 6$ BM2W=0.33 20                                           
  18O   G 7618        23      2 E1                                               
  18O 2 G BE1W=4.6E-04 10                                                        
@@ -2582,7 +2582,7 @@
  18O  c  For references see tables 18.7 in 1972Aj02 and 1978Aj03                
  18O  cL E$Energy values without uncertainties are nominal.                     
  18O  cL J$J|p are consistent with L(n)                                         
- 18O  CL L$LABEL=LN                                                             
+ 18O  cL L$L{-n}                                                                
  18O  cL S$J|p are used to calculate S                                          
  18O   L 0           0+                                2        1.22            
  18O   L 1982      102+                                0 + 2    0.21+0.83       
@@ -3800,7 +3800,6 @@
  18F     16O(3HE,P)                                              95NP     199607
  18F   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  18F 2 H CUT=31-OCT-1994$                                                       
- 18F  CL L$LABEL=l                                                              
  18F   L 0           1+                                0                        
  18F 2 L ISPIN=0                                                                
  18F   L 937.1     4 3+                                2                        
@@ -4143,7 +4142,6 @@
  18NE    16O(3HE,N)                    1978AJ03,1981NE09         95NP     199607
  18NE  H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  18NE2 H CUT=31-OCT-1994$                                                       
- 18NE CL T$LABEL=WIDTH (C.M.)                                                   
  18NE cL T$1981Ne09                                                             
  18NE cL J$See also table 18.23 in 1978Aj03 and ref. 1981Ne09                   
  18NE  L 0           0+                                                         
@@ -4151,39 +4149,59 @@
  18NE  L 3376.2    4 4+                                                         
  18NE  L 3576.3    200+                                                         
  18NE  L 3616.4    6 2+                                                         
- 18NE  L 4513      131-                20 KEV    LE                             
- 18NE  L 4561      9 3+                25 KEV                                   
+ 18NE  L 4513      131-                                                         
+ 18NE cL $|G (c.m.)=20 keV {ILE}                                                
+ 18NE  L 4561      9 3+                                                         
+ 18NE cL $|G (c.m.)=25 keV                                                      
  18NE cL $The |G is estimated from a woods Saxon calculation 1991Ga03           
- 18NE  L 4587      130+                20 KEV    LE                             
- 18NE  L 5075      13(2+,3-)           40 KEV    20                             
- 18NE  L 5141      10(2+,3-)           20 KEV    15                             
- 18NE  L 6291      30(4+)              180 KEV   60                             
- 18NE  L 7062      12(1-,2+)           180 KEV   60                             
- 18NE  L 7712      20                  50 KEV    LE                             
- 18NE  L 7915      12(1-,2+)           50 KEV    LE                             
- 18NE  L 8100      14                  50 KEV    LE                             
- 18NE  L 850E1     30                  50 KEV    LE                             
+ 18NE  L 4587      130+                                                         
+ 18NE cL $|G (c.m.)=20 keV {ILE}                                                
+ 18NE  L 5075      13(2+,3-)                                                    
+ 18NE cL $|G (c.m.)=40 keV {I20}                                                
+ 18NE  L 5141      10(2+,3-)                                                    
+ 18NE cL $|G (c.m.)=20 keV {I15}                                                
+ 18NE  L 6291      30(4+)                                                       
+ 18NE cL $|G (c.m.)=180 keV {I60}                                               
+ 18NE  L 7062      12(1-,2+)                                                    
+ 18NE cL $|G (c.m.)=180 keV {I60}                                               
+ 18NE  L 7712      20                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
+ 18NE  L 7915      12(1-,2+)                                                    
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
+ 18NE  L 8100      14                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
+ 18NE  L 850E1     30                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
 
  18NE    20NE(P,T)                     1981NE09                  95NP     199607
  18NE  H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  18NE2 H CUT=31-OCT-1994$                                                       
- 18NE CL T$LABEL=WIDTH (C.M.)                                                   
- 18NE cL T$1981Ne09                                                             
+ 18NE cL $Width from 1981Ne09                                                   
  18NE cL J$See also table 18.23 in 1978Aj03 and ref. 1981Ne09                   
  18NE  L 1886      102+                                                         
  18NE  L 3375      104+                                                         
  18NE  L 3580      100+                                                         
  18NE  L 3612      102+                                                         
- 18NE  L 4522      101-                20 KEV    LE                             
- 18NE  L 4592      100+                20 KEV    LE                             
- 18NE  L 5099      10(2+,3-)           40 KEV    20                             
- 18NE  L 5151      10(2+,3-)           25 KEV    15                             
- 18NE  L 5453      10                  50 KEV    LE                             
- 18NE  L 6297      10(4+)              60 KEV    LE                             
- 18NE  L 6353      10                  60 KEV    LE                             
- 18NE  L 7713      10                  50 KEV    LE                             
- 18NE  L 7949      10                  60 KEV    LE                             
- 18NE  L 9198      10                  50 KEV    LE                             
+ 18NE  L 4522      101-                                                         
+ 18NE cL $|G (c.m.)=20 keV {ILE}                                                
+ 18NE  L 4592      100+                                                         
+ 18NE cL $|G (c.m.)=20 keV {ILE}                                                
+ 18NE  L 5099      10(2+,3-)                                                    
+ 18NE cL $|G (c.m.)=40 keV {I20}                                                
+ 18NE  L 5151      10(2+,3-)                                                    
+ 18NE cL $|G (c.m.)=25 keV {I15}                                                
+ 18NE  L 5453      10                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
+ 18NE  L 6297      10(4+)                                                       
+ 18NE cL $|G (c.m.)=60 keV {ILE}                                                
+ 18NE  L 6353      10                                                           
+ 18NE cL $|G (c.m.)=60 keV {ILE}                                                
+ 18NE  L 7713      10                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
+ 18NE  L 7949      10                                                           
+ 18NE cL $|G (c.m.)=60 keV {ILE}                                                
+ 18NE  L 9198      10                                                           
+ 18NE cL $|G (c.m.)=50 keV {ILE}                                                
 
  18NA    ADOPTED LEVELS                                                   201509
  18NA  H TYP=FUL$AUT=J.H. Kelley, G.C. Sheu$CUT=29-July-2015$CIT=ENSDF$         
@@ -4260,7 +4278,6 @@
  18NA4c  weakly populated to be observed.                                       
  18NA c  An earlier experiment utilizing a 150 |mg/cm{+2} C{-3}H{-6} foil       
  18NA2c  (2011As07,2011AsZX) produced similar results.                          
- 18NA CL T$LABEL=WIDTH                                                          
  18NA  L 0.30E3    11 2-               5 KEV     3                              
  18NA2 L %P AP 100.                                                             
  18NA cL E$from E{-res}=1552 keV {I5} and {+18}Na{-g.s.} with S{-p}=1.25 MeV    
@@ -4350,7 +4367,6 @@
  18NA c  Also see earlier analysis of data in (2008Mu13).                       
  18NA c  See (2003Gr01) for further discussion on the role of                   
  18NA2c  {+18}Na states in {+19}Mg 2p decay.                                    
- 18NA CL T$LABEL=WIDTH                                                          
  18NA  L 0            (1)-             0.2 MEV   LT                             
  18NA cL           In (2012Mu05) E{-res}(p+{+17}Ne)=1.23 MeV {I15}              
  18NA2cL while (2004Ze05) report 1.27 MeV {I17}.                                
@@ -4416,12 +4432,13 @@
  18MG8c  {+18}Mg{-g.s.} is predicted with S{-4p}|?-5.2 MeV.                     
  18MG8c  See also (Li, et al., Physics 3 {I977} (2021)).                        
  18MG c                                                                         
- 18MG CL S$LABEL={+14}O+4p Invariant Mass (MeV)                                 
  18MG cL J$From systematics.                                                    
- 18MG  L 0           0+                0.12 MEV    10             4.865   35    
+ 18MG  L 0           0+                0.12 MEV    10                           
+ 18MG cL ${+14}O+4p Invariant Mass (MeV)=4.865 {I35}                            
  18MG2 L XREF=A                                                                 
  18MG3 L %2P=100                                                                
- 18MG  L 1.84E3    142+                0.27 MEV    15             6.71    14    
+ 18MG  L 1.84E3    142+                0.27 MEV    15                           
+ 18MG cL ${+14}O+4p Invariant Mass (MeV)=6.71 {I14}                             
  18MG2 L XREF=A                                                                 
  18MG3 L %2P=100                                                                
 
@@ -4461,7 +4478,6 @@
  18MG c  Analysis of the |DE(0{++}-2{++}) systematics for nearby nuclei         
  18MG2c  suggests a disappearance of N=8 magicity in the Mg isotopes.           
  18MG CL S$LABEL={+14}O+4p Invariant Mass (MeV)                                 
- 18MG CL T$LABEL=|G                                                             
  18MG cL J$From systematics.                                                    
  18MG  L 0           0+                0.12 MEV    10             4.865   35    
  18MG2 L %2P AP 100                                                             
