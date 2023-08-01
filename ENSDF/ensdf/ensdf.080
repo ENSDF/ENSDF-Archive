@@ -1923,24 +1923,34 @@
  80AS cL E(C)$Not fully resolved and also too broad to be a single line         
  80AS cL E(A)$Too broad to be a single line                                     
  80AS cL E(B)$Not fully resolved                                                
- 80AS CL S$LABEL=d|s/d|w |mb/sr                                                 
  80AS cL S$At |q(lab)=30|'. Uncertainty=40%                                     
- 80AS  L    0                                                    0.35           
- 80AS  L  243      10                                            1.5            
- 80AS  L  355      15                                            0.60       A   
- 80AS  L  470      15                                            0.62           
+ 80AS  L    0                                                                   
+ 80AS cL $d|s/d|w=0.35                                                          
+ 80AS  L  243      10                                                           
+ 80AS cL $d|s/d|w=1.5                                                           
+ 80AS  L  355      15                                                       A   
+ 80AS cL $d|s/d|w=0.60                                                          
+ 80AS  L  470      15                                                           
+ 80AS cL $d|s/d|w=0.62                                                          
  80AS  L  517      15                                                       A   
- 80AS  L  649      15                                            3.0            
- 80AS  L  706      20                                            0.4            
- 80AS  L  805      20                                            0.9        A   
- 80AS  L  910      20                                            1.3            
- 80AS  L  949      20                                            1.4            
+ 80AS  L  649      15                                                           
+ 80AS cL $d|s/d|w=3.0                                                           
+ 80AS  L  706      20                                                           
+ 80AS cL $d|s/d|w=0.4                                                           
+ 80AS  L  805      20                                                       A   
+ 80AS cL $d|s/d|w=0.9                                                           
+ 80AS  L  910      20                                                           
+ 80AS cL $d|s/d|w=1.3                                                           
+ 80AS  L  949      20                                                           
+ 80AS cL $d|s/d|w=1.4                                                           
  80AS  L 1045      20                                                           
- 80AS  L 1170      20                                            0.61           
+ 80AS  L 1170      20                                                           
+ 80AS cL $d|s/d|w=0.61                                                          
  80AS  L 1270      30                                                       C   
  80AS  L 1310      30                                                       B   
  80AS  L 1385      30                                                           
- 80AS  L 1494      25                                            1.4        A   
+ 80AS  L 1494      25                                                       A   
+ 80AS cL $d|s/d|w=1.4                                                           
  80AS  L 1616      25                                                           
  80AS  L 1690      25                                                       A   
  80AS  L 1790      25                                                           
@@ -3313,7 +3323,6 @@
  80SE2c  analysis                                                               
  80SE c  1980No04, 1978Oh02: (pol d,d) E=12.5, 12 MeV. Theoretical analysis     
  80SE cL E$From 1965Li10                                                        
- 80SE CL S$LABEL=SIGMA(35 DEG) (MB/SR) (1965Li10)                               
  80SE cL J$Parity is from Blair phase rule (1965Li10) applied to                
  80SE2cL measured ratio |s(35|')/|s(47|'). Positive parity                      
  80SE3cL assigned for ratio of 0.9-1.7 and negative parity for ratio            
@@ -3323,22 +3332,38 @@
  80SE cL J(B)$Parity assignment cannot be confirmed from other reactions        
  80SE cL J(C)$Parity assignment agrees with that in 'adopted levels'            
  80SE  L    0                                                                   
- 80SE  L  660         (+)                                        5.22       C   
- 80SE  L 1440         (-)                                        0.93       A   
- 80SE  L 1480         (+)                                        0.15       C   
- 80SE  L 1690         (+)                                        0.40       C   
- 80SE  L 1860                                                    0.04           
- 80SE  L 1960         (-)                                        0.17       A   
- 80SE  L 2150                                                    0.10           
- 80SE  L 2320         (+)                                        0.24       B   
- 80SE  L 2500         (-)                                        0.40       B   
- 80SE  L 2720         (-)                                        1.38       C   
- 80SE  L 2820         (+)                                        0.11       B   
- 80SE  L 3030                                                    0.23           
- 80SE  L 3300         (+)                                        0.20       B   
- 80SE  L 3370         (-)                                        0.28       B   
- 80SE  L 3780         (-)                                        0.22       B   
- 80SE  L 4180         (-)                                        0.17       B   
+ 80SE  L  660         (+)                                                   C   
+ 80SE cL $|s(35=5.22                                                            
+ 80SE  L 1440         (-)                                                   A   
+ 80SE cL $|s(35=0.93                                                            
+ 80SE  L 1480         (+)                                                   C   
+ 80SE cL $|s(35=0.15                                                            
+ 80SE  L 1690         (+)                                                   C   
+ 80SE cL $|s(35=0.40                                                            
+ 80SE  L 1860                                                                   
+ 80SE cL $|s(35=0.04                                                            
+ 80SE  L 1960         (-)                                                   A   
+ 80SE cL $|s(35=0.17                                                            
+ 80SE  L 2150                                                                   
+ 80SE cL $|s(35=0.10                                                            
+ 80SE  L 2320         (+)                                                   B   
+ 80SE cL $|s(35=0.24                                                            
+ 80SE  L 2500         (-)                                                   B   
+ 80SE cL $|s(35=0.40                                                            
+ 80SE  L 2720         (-)                                                   C   
+ 80SE cL $|s(35=1.38                                                            
+ 80SE  L 2820         (+)                                                   B   
+ 80SE cL $|s(35=0.11                                                            
+ 80SE  L 3030                                                                   
+ 80SE cL $|s(35=0.23                                                            
+ 80SE  L 3300         (+)                                                   B   
+ 80SE cL $|s(35=0.20                                                            
+ 80SE  L 3370         (-)                                                   B   
+ 80SE cL $|s(35=0.28                                                            
+ 80SE  L 3780         (-)                                                   B   
+ 80SE cL $|s(35=0.22                                                            
+ 80SE  L 4180         (-)                                                   B   
+ 80SE cL $|s(35=0.17                                                            
 
  80SE    80SE(A,A')                    1988BA35                  05NDS    200508
  80SE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 105, 223 (2005)$CUT=22-Jun-2005$      
@@ -8064,16 +8089,17 @@
  80KR cG E$From 1993Gi01                                                        
  80KR cL E$From E|g's in figure 3 of 1993Gi01, unless otherwise stated          
  80KR cL J$From L(p,p')                                                         
- 80KR CL S$LABEL=BELW (1979Sa14,1978Ma11)                                       
  80KR cL S(A)$From 1979Sa14                                                     
  80KR cL E(B),S(B)$From 1978Ma11                                                
  80KR  L    0         0+                                                        
- 80KR  L  617.6    15 2+                                2        37       6 A   
+ 80KR  L  617.6    15 2+                                2                   A   
+ 80KR cL $B(EL)(W.u.)=37 {I6}                                                   
  80KR cL E$617 {I15} (1979Sa14)                                                 
  80KR cL           |b{-2}(DWBA)=0.284, |b{-2}(coupled-channel)=0.268 (1979Sa14).
  80KR2cL Deduced B(E2)=0.38 {I6}                                                
  80KR  G 617.6                                                                  
- 80KR  L 1257.2       2+                                2        1.5      3 A   
+ 80KR  L 1257.2       2+                                2                   A   
+ 80KR cL $B(EL)(W.u.)=1.5 {I3}                                                  
  80KR cL E$1250 {I15} (1979Sa14)                                                
  80KR cL           |b{-2}(DWBA)=0.059, |b{-2}(coupled-channel)=0.054 (1979Sa14).
  80KR2cL Deduced B(E2)=0.015 {I3}                                               
@@ -8082,14 +8108,17 @@
  80KR cL E$ 1320 {I15} (1969Ki14)                                               
  80KR cL J,T$ from 1993Gi01; Half-life from DSAM                                
  80KR  G 703.9                                                                  
- 80KR  L 1437.0       4+                                4        2.3      5 A   
+ 80KR  L 1437.0       4+                                4                   A   
+ 80KR cL $B(EL)(W.u.)=2.3 {I5}                                                  
  80KR cL E$1417 {I15} (1979Sa14)                                                
  80KR cL           |b{-4}(DWBA)=0.061, |b{-4}(coupled-channel)=0.064 (1979Sa14).
  80KR2cL Deduced B(E4)=0.0015 {I3}                                              
  80KR  G 819.4                                                                  
- 80KR  L 2414      15 3-                                3        16.1     24B   
+ 80KR  L 2414      15 3-                                3                   B   
+ 80KR cL $B(EL)(W.u.)=16.1 {I24}                                                
  80KR cL           Deduced B(E3)=0.043 {I7}                                     
- 80KR  L 2957      15 3-                                3         4.0     6 B   
+ 80KR  L 2957      15 3-                                3                   B   
+ 80KR cL $B(EL)(W.u.)=4.0 {I6}                                                  
  80KR cL           Deduced B(E3)=0.011 {I2}                                     
 
  80KR    COULOMB EXCITATION            2001ME20,1957HE48         05NDS    200508
