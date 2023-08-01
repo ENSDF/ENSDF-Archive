@@ -946,7 +946,7 @@
 151CEX L XREF=A                                                                 
 151CE  G 545.2                                                                  
 
-151CE    248CM FISSION                 1997HO11                  09NDS    200901
+151CE    248CM SF DECAY                1997HO11                  09NDS    200901
 151CE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151CE c  1997Ho11: Measured E|g, I|g, |g|g, |g|g(|q)(DCO) using EUROGAM II      
 151CE2c  array 52 escape-suppressed Ge detectors, 24 Clovers, and four LEPS.    
@@ -962,6 +962,8 @@
 151CE2cL systematics of N=93 isotones (1997Ho11)                                
 151CE CL BAND(A)$|n5/2[642] band (?).  Tentative assignment, the band shows     
 151CE2cL signature splitting.                                                   
+248CM  P 0            0+               3.48E5 Y  6                              
+151CE  N                        0.0839 16                                       
 151CE PN                                                                     7  
 151CE  L 0           (5/2+)                                                 A   
 151CEF L FLAG=B                                                                 
@@ -1169,7 +1171,7 @@
 151PR cG $Identification with {+151}Pr from fragment-fragment-X|g coincidences  
 151PR2cG (1974ClZW). |g yield per {+252}Cf(SF)=0.00177~{I6}                     
 
-151PR    252CF FISSION                 2000HW03                  09NDS    200901
+151PR    252CF SF DECAY                2000HW03                  09NDS    200901
 151PR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151PR c  2000Hw03 (also 2001Ha14): Measured E|g and |g|g using                  
 151PR2c  GAMMASPHERE array comprised of 72 Compton-suppressed Ge detectors.     
@@ -1177,6 +1179,8 @@
 151PR2c  belongs to {+151}Pr as explained in 2000Hw03                           
 151PR cL E$From E|g's, assuming |D(E|g)=0.3~keV for each |g ray                 
 151PR CL BAND(A)$|ph{-11/2} band.  Band assignment from systematics             
+252CF  P  0.0          0+               2.645 Y  8                              
+151PR  N                       0.03092 8                                        
 151PR  G 52.6                                                                   
 151PR cG E$from 1972ChYZ. Prompt |g identified through (fragment)(fragment)(x   
 151PR2cG ray)|g coincidences. This |g is not seen by 2000Hw03                   
@@ -2273,6 +2277,39 @@
 151ND  B               0.017                5.0                             A   
 151NDS B EAV=91 17                                                              
 
+151ND    252CF SF DECAY                1996BA34                  09NDS    200901
+151ND  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
+151ND c  1996Ba34: measured E|g, I|g, |g|g, |g|g|g and higher fold coin using   
+151ND2c  different detector arrays including GAMMASPHERE with 36 Ge detectors   
+151ND cL J$From 1996Ba34 based on probable i{-13/2} band assignment             
+151ND CL BAND(A)$Probable i{-13/2} band.  This band is built on 3/2[651] or     
+151ND2cL 5/2[642] orbital (1996Ba34).  Similar bands reported in other N=91     
+151ND3cL nuclides, {+155}Gd, {+157}Dy and {+159}Er                              
+252CF  P 0            0+               2.645 Y   8                              
+151ND  N                       0.03092 8                                        
+151ND PN                                                                     5  
+151ND  L  0.0+X         (9/2+)                                                  
+151ND cL E$this level may correspond to 95.9, (9/2+) level reported in (d,p)    
+151ND  L  149.4+X       (13/2+)                                             A   
+151ND cL E$this level may correspond to 258.9, (9/2+) level reported in (d,p),  
+151ND2cL but energy difference between 13/2+ and 9/2+ does not match 149.4|g    
+151ND3cL reported by 1996Ba34                                                   
+151ND  G  149.4        100                                                      
+151ND  L  376.5+X       (17/2+)                                             A   
+151ND  G  227.1         93                                                      
+151ND  L  684.4+X       (21/2+)                                             A   
+151ND  G  307.9         64                                                      
+151ND  L 1068.2+X       (25/2+)                                             A   
+151ND  G  383.6         50                                                      
+151ND  L 1520.6+X       (29/2+)                                             A   
+151ND  G  452.4         22                                                      
+151ND  L 2033.2+X       (33/2+)                                             A   
+151ND  G  512.6         8.7                                                     
+151ND  L 2600.8+X       (37/2+)                                             A   
+151ND  G  567.6          3                                                      
+151ND  L 3220.8+X       (41/2+)                                             A   
+151ND  G  620.0          1                                                      
+
 151ND    150ND(N,G) E=TH               1975SMZT,1976PI13,1985BUZU09NDS    200901
 151ND  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151ND c  1975SmZT and 1976Pi13 both use targets of neodymium oxide enriched in  
@@ -2961,37 +2998,6 @@
 151ND  L 949.1     2 (1/2-,3/2,5/2+)                                            
 151ND  G 760.1     2 1.2     AP                                              C  
 151ND  G 843       1                                                         ?  
-
-151ND    252CF FISSION                 1996BA34                  09NDS    200901
-151ND  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
-151ND c  1996Ba34: measured E|g, I|g, |g|g, |g|g|g and higher fold coin using   
-151ND2c  different detector arrays including GAMMASPHERE with 36 Ge detectors   
-151ND cL J$From 1996Ba34 based on probable i{-13/2} band assignment             
-151ND CL BAND(A)$Probable i{-13/2} band.  This band is built on 3/2[651] or     
-151ND2cL 5/2[642] orbital (1996Ba34).  Similar bands reported in other N=91     
-151ND3cL nuclides, {+155}Gd, {+157}Dy and {+159}Er                              
-151ND PN                                                                     5  
-151ND  L  0.0+X         (9/2+)                                                  
-151ND cL E$this level may correspond to 95.9, (9/2+) level reported in (d,p)    
-151ND  L  149.4+X       (13/2+)                                             A   
-151ND cL E$this level may correspond to 258.9, (9/2+) level reported in (d,p),  
-151ND2cL but energy difference between 13/2+ and 9/2+ does not match 149.4|g    
-151ND3cL reported by 1996Ba34                                                   
-151ND  G  149.4        100                                                      
-151ND  L  376.5+X       (17/2+)                                             A   
-151ND  G  227.1         93                                                      
-151ND  L  684.4+X       (21/2+)                                             A   
-151ND  G  307.9         64                                                      
-151ND  L 1068.2+X       (25/2+)                                             A   
-151ND  G  383.6         50                                                      
-151ND  L 1520.6+X       (29/2+)                                             A   
-151ND  G  452.4         22                                                      
-151ND  L 2033.2+X       (33/2+)                                             A   
-151ND  G  512.6         8.7                                                     
-151ND  L 2600.8+X       (37/2+)                                             A   
-151ND  G  567.6          3                                                      
-151ND  L 3220.8+X       (41/2+)                                             A   
-151ND  G  620.0          1                                                      
 
 151PM    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151PM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
@@ -24263,7 +24269,8 @@
 151ER  G 1140.2    2  87.0   18(E3)                    0.00539    87.5    18BC  
 151ERF G FLAG=D                                                                 
 151ERS G K/T=0.00437 6$L/T=0.000767 11$M/T=0.0001733 25$N+/T=4.64E-5 7          
-151ERS G N/T=4.02E-5 6$O/T=5.64E-6 8$P/T=2.65E-7 4$IP/T=2.45E-7 4               
+151ERS G N/T=4.02E-5 6$O/T=5.64E-6 8$P/T=2.65E-7 4                              
+151ER cG $IP/T=2.45|*10{+-7} {I4}                                               
 151ER DG E$ 1140.4 (1997Co24)                                                   
 151ER DG RI$ 93.5 16 FROM DECAY SCHEME (1988Ba02)                               
 151ER  L 1495.8    2  (9/2-)                                                    
