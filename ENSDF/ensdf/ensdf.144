@@ -526,7 +526,7 @@
 144XEX L XREF=A                                                                 
 144XE  G      614.7    100                                                      
 
-144XE    248CM FISSION                 1996BE06                  01NDS    200108
+144XE    248CM SF DECAY                1996BE06                  01NDS    200108
 144XE  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144XE c  Eurogam1 array with 5 Leps, 45 Compton-suppressed Ge detectors.        
 144XE c  Measured |g|g, x-ray|g|g. Observed coincidence with transition in      
@@ -538,6 +538,8 @@
 144XE2cG from 3% for strongest lines to 10% for weaker ones.                    
 144XE cL J$From |g(|q) and assuming |g's are members of rotational band.        
 144XE CL BAND(A)$GS BAND                                                        
+248CM  P 0.0          0+               3.48E+5 Y 6                              
+144XE  N                        0.0839                                          
 144XE  L        0.0  0+                                                     A   
 144XE  L     252.6   (2+)                                                   A   
 144XE  G      252.6                                                             
@@ -723,7 +725,7 @@
 144CS cN BR$%|b{+-}=100, %|b{+-}n=5.0 {I6} (2003Be05)                           
 144CS c  No information about population of levels in {+144}Cs is available     
 
-144CS    248CM FISSION                 2009RZ02                  ENSDF    201005
+144CS    248CM SF DECAY                2009RZ02                  ENSDF    201005
 144CS  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=30-APR-2010$                    
 144CS c  Includes {+235}U(n,F) and {+242}Am(n,F)                                
 144CS c  Measured E|g, I|g, |g|g, |g|g(|q), ce, ce(|g) coin, ce(fragment) coin, 
@@ -750,6 +752,7 @@
 144CS2cL Level observed in {+235}U(n,F)                                         
 144CS cL E(D)$ Level observed in prompt |g study of {+248}Cm SF decay           
 144CS CL BAND(A)$ Band based on (6-) (?)                                        
+248CM  P  0           0+               3.48E5 Y  6                              
 144CS PN                                                                     5  
 144CS  L 0.0         (1-)                                                   B   
 144CS  L 42.8      3 (2-)                                                   B   
@@ -821,7 +824,7 @@
 144CS  G 565.0        5      1                                              D  ?
 144CS cG E$ not included in the Adopted Gammas due to its tentative nature      
 
-144CS    252CF FISSION                 2010LUAA                  ENSDF    201005
+144CS    252CF SF DECAY                2010LUAA                  ENSDF    201005
 144CS  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=30-APR-2010$                    
 144CS c  2010LuAA: Luo et al. Nucl. Phys. A 838, 1 (2010)                       
 144CS c  2010LuAA: measured E|g, I|g, |g|g using Gammasphere array of 101 HPGe  
@@ -833,6 +836,7 @@
 144CS2cG arguments in double-gated |g-ray coincidence spectra                   
 144CS cL E$ From E|g's, uncertainty of 0.3 keV assumed by the evaluator         
 144CS CL BAND(A)$ DJ=2 BAND                                                     
+252CF  P  0           0+               2.645 Y   8                              
 144CS PN                                                                     6  
 144CS  L  0+X        J                                                      A   
 144CS  L 108.0+X    6 J+2                                                   A   
@@ -1234,7 +1238,7 @@
 144BA  G 2176.0     33.9      5D+Q                                              
 144BA cG MR        -0.72 {I+17-33} if J(2375)=1                                 
 
-144BA    248CM FISSION                 1997UR01                  01NDS    200108
+144BA    248CM SF DECAY                1997UR01                  01NDS    200108
 144BA  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144BA c  Eurogam2, 52 Ge including 24 {I4}-crystal clover detectors, 4 LEPs.    
 144BA2c  Measured |g-|g-|g(|q). Assigned by coincidence with Zr partner.        
@@ -1249,6 +1253,8 @@
 144BA CL BAND(B)$OCTUPOLE BAND                                                  
 144BA CL BAND(C)$ROTATIONAL BAND 1                                              
 144BA CL BAND(D)$ROTATIONAL BAND 2                                              
+248CM  P 0.0          0+               3.48E+5 Y 6                              
+144BA  N                       0.0839                                           
 144BA  L 0.0          0+                                                    A   
 144BA  L 199.20    10 2+                                                    A   
 144BA  G 199.2     1 100     5                                                  
@@ -1333,7 +1339,7 @@
 144BA  G 250.4     3 0.3     LE                                                ?
 144BA  G 723.1     2 1.2     3                                                  
 
-144BA    252CF FISSION                 1999HA10                  01NDS    200108
+144BA    252CF SF DECAY                1999HA10                  01NDS    200108
 144BA  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144BA c  1999Ha10: Gammasphere array experiment. Previous publications          
 144BA2c  from the same group, using a large number of Ge detectors and which are
@@ -1365,6 +1371,8 @@
 144BA CL BAND(B)   OCTUPOLE BAND                                                
 144BA CL BAND(C)   ROTATIONAL BAND 1                                            
 144BA CL BAND(D)   ROTATIONAL BAND 2                                            
+252CF  P 0.0          0+               2.645 Y   8                              
+144BA  N                       0.0309                                           
 144BA  L 0.0         0+                                                     A   
 144BA  L 199.0       2+                0.67 NS   11                         A   
 144BA cL T$from recoil distance (1983MaYT)                                      
@@ -2914,7 +2922,7 @@
 144CE  G 2731.4    120.13     3                                                 
 144CE3 G FLAG=B                                                                 
 
-144CE    252CF,242PU FISSION           1995ZH34                  01NDS    200108
+144CE    252CF,242PU SF DECAY          1995ZH34                  01NDS    200108
 144CE  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
 144CE c  Parent {+242}Pu: E=0.0; J|p=0+; T{-1/2}=3.733|*10{+5} y 12; %SF        
 144CExc  decay=5.5|*10{+-4}                                                     
@@ -2932,6 +2940,8 @@
 144CE cG E,RI$From 1995Zh34                                                     
 144CE CL BAND(A)$ Ground-state band.                                            
 144CE CL BAND(B)$ Octupole band.                                                
+252CF  P  0.0        0+                 2.645 Y  8                              
+144CE  N                       0.0309                                           
 144CE  L         0   0+                                                     A   
 144CE  L     397.20102+                                                     A   
 144CE  G     397.2        100                                                   
@@ -5742,22 +5752,36 @@
 144ND2c  IBM calculations and comparison with data can be found in              
 144ND3c  another publication by the same group, 1993Pe05.                       
 144ND cL J$From |s(|q) following DWBA calculations, as given by authors.        
-144ND CL S$LABEL=BEL                                                            
-144ND  L    696      2+                                         0.46       4    
-144ND  L   1315      4+                                         0.019      3    
-144ND  L    1510     3-                                         0.256     20    
-144ND  L    2073     2+                                         0.063      3    
-144ND  L    2093     5-                                         0.009      3    
-144ND  L   2109      4+                                         0.031      4    
-144ND  L    2218     6+                                         0.0052    18    
-144ND  L    2368     2+                                         0.0238    21    
-144ND  L    2451     4+                                         0.0113    17    
-144ND  L   2527      2+                                         0.035      3    
-144ND  L    2779     3-                                         0.044      6    
-144ND  L    2839     3-                                         0.0046     9    
-144ND  L    2967     3-                                         0.0081    11    
-144ND  L    2986     4+                                         0.0069    12    
-144ND  L    3053     5-                                         0.013      3    
+144ND  L    696      2+                                                         
+144ND cL $B(EL)=0.46 {I4}                                                       
+144ND  L   1315      4+                                                         
+144ND cL $B(EL)=0.019 {I3}                                                      
+144ND  L    1510     3-                                                         
+144ND cL $B(EL)=0.256 {I20}                                                     
+144ND  L    2073     2+                                                         
+144ND cL $B(EL)=0.063 {I3}                                                      
+144ND  L    2093     5-                                                         
+144ND cL $B(EL)=0.009 {I3}                                                      
+144ND  L   2109      4+                                                         
+144ND cL $B(EL)=0.031 {I4}                                                      
+144ND  L    2218     6+                                                         
+144ND cL $B(EL)=0.0052 {I18}                                                    
+144ND  L    2368     2+                                                         
+144ND cL $B(EL)=0.0238 {I21}                                                    
+144ND  L    2451     4+                                                         
+144ND cL $B(EL)=0.0113 {I17}                                                    
+144ND  L   2527      2+                                                         
+144ND cL $B(EL)=0.035 {I3}                                                      
+144ND  L    2779     3-                                                         
+144ND cL $B(EL)=0.044 {I6}                                                      
+144ND  L    2839     3-                                                         
+144ND cL $B(EL)=0.0046 {I9}                                                     
+144ND  L    2967     3-                                                         
+144ND cL $B(EL)=0.0081 {I11}                                                    
+144ND  L    2986     4+                                                         
+144ND cL $B(EL)=0.0069 {I12}                                                    
+144ND  L    3053     5-                                                         
+144ND cL $B(EL)=0.013 {I3}                                                      
 
 144ND    144ND(N,N'G)                  1998HI09                  01NDS    200108
 144ND  H TYP=FUL$AUT=A.A. Sonzogni$CIT=NDS 93, 599 (2001)$CUT=1-Dec-2000$       
@@ -8613,7 +8637,7 @@
 144SM3c  values obtained from DWBA analysis of angular distributions.           
 144SM c  Others: 1974La06 (Ep=30 MeV), 1973Ma31 (Ep=9.3-11 MeV).                
 144SM cL J$As given by authors, from literature and/or from 1993Ga16 in (n,n'|g)
-144SM CL S         LABEL=|b{-L}                                                 
+144SM CL S$LABEL=|b{-L}                                                         
 144SM cL S         A poor reproduction of |s(|q) is indicated by a |b{-L}       
 144SM2cL given in parentheses.                                                  
 144SM  L 0           0+                                                         
