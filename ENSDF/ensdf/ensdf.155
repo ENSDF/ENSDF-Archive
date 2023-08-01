@@ -227,7 +227,7 @@
 155ND2 L XREF=A                                                                 
 155ND  G 469.8                                                                  
 
-155ND    252CF FISSION                 2008HW02                  19NDS    201911
+155ND    252CF SF DECAY                2008HW02                  19NDS    201911
 155ND  H TYP=FUL$AUT=N. NICA$CIT=NDS 160, 1 (2019)$CUT=21-Oct-2019$             
 155ND c  Compiled for the XUNDL database by S. Geraedts and B. Singh (McMaster) 
 155ND c  Measured E|g, I|g, |g| coin using GAMMASPHERE array of                 
@@ -241,6 +241,9 @@
 155ND2cL as this one in {+155}Nd                                                
 155ND CL BAND(A)$|n3/2[521], |a=+1/2                                            
 155ND CL BAND(a)$|n3/2[521], |a=-1/2                                            
+252CF  P 0.0          0+               2.645 Y   8                              
+252CF cP T$From 2005Ni22                                                        
+155ND  N                       0.03092 8                                        
 155ND  L 0.0          (3/2-)                                                a   
 155ND  L 59.8      3  (5/2-)                                                A   
 155ND  G 59.8                                                                   
@@ -860,7 +863,7 @@
 155PM  L 3550                                                               Q  ?
 155PM  B                0.079                                                   
 
-155PM    252CF FISSION                 2009HW03,2018BH07         19NDS    201911
+155PM    252CF SF DECAY                2009HW03,2018BH07         19NDS    201911
 155PM  H TYP=FUL$AUT=N. NICA$CIT=NDS 160, 1 (2019)$CUT=21-Oct-2019$             
 155PM c  Compiled for the XUNDL database by K. Zuber (IFJ,PAN, Krakow) and B.   
 155PM2c  Singh (McMaster)                                                       
@@ -894,7 +897,9 @@
 155PM cL J(X)$From Adopted Levels, Gammas dataset                               
 155PM CL BAND(A)$|p5/2[532], |a=+1/2 band                                       
 155PM CL BAND(a)$|p5/2[532], |a=-1/2 band                                       
-155PM c  $ %SF({+252}Cf)=3.092 {I8} (2005Ni22)                                  
+252CF  P  0            0+              2.645 Y   8                              
+155PM  N                       0.03092 8                                        
+155PM cN BR$%SF({+252}Cf)=3.092 {I8} (2005Ni22)                                 
 155PM PN                                                                     5  
 155PM  L 0.0         5/2-                                                   A   
 155PMF L FLAG=X                                                                 
@@ -13832,7 +13837,7 @@
 155TBS G  KC=0.0090 29$LC=0.0013 4$MC=0.00029 7                                 
 155TBS G  NC=6.7E-5 16$OC=1.02E-5 26$PC=6.4E-7 22                               
 155TB  G 743.64    5  0      APE0+M1+E2                0.0078 24                
-155TB2 G %IG |? 0.121 $                                                         
+155TB2 G %IG AP 0.121 $                                                         
 155TBS G  KC=0.0066 21$LC=0.00096 24$MC=0.00021 5                               
 155TBS G  NC=4.8E-5 12$OC=7.4E-6 19$PC=4.7E-7 16                                
 155TB cG RI        1980Ab17 report I|g(743.64|g+743.9|g+745.2|g)=0.497 {I18}.   
