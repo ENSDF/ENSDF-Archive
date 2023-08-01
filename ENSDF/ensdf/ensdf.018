@@ -293,7 +293,6 @@
  18C 2c  products were generated for coincidences with each of the |g           
  18C 3c  transitions. The momentum distributions were then evaluated, via CDCC  
  18C 4c  analysis, to obtain {Il} values of the removed neutrons from {+19}C.   
- 18C  CL L$LABEL={Il}                                                           
  18C  cL J$From shell model expectations.                                       
  18C  cL L$Orbital angular momentum of removed neutron.                         
  18C   L 0           0+                                0                        
@@ -1099,20 +1098,22 @@
  18N 4c  MINIBALL |g-ray spectrometer which was located at the 1.72 g/cm{+2}    
  18N 5c  target permitted identification of {+18}N levels populated in the 1n   
  18N 6c  knockout reactions.                                                    
- 18N  CL S$LABEL=SIGMA (mb)                                                     
  18N  cL J$From Adopted Levels.                                                 
  18N  cL E(A)$Branching ratio (Branching) of 0.64 assigned by compilers to 0+115
  18N 2cL levels, assuming a maximum branching=0.36 for 587+728 levels.          
  18N 3cL (2012Ro22) do not mention the population of g.s. and 115 levels.       
- 18N   L 0           1-                                         41        10A   
+ 18N   L 0           1-                                                     A   
+ 18N  cL $|s (mb)=41 {I10}                                                      
  18N  cL $Cross section value deduced by the compilers from total cross section 
  18N 2cL of 65 mb {I10}.                                                        
  18N   L 115         (2-)                                                   A   
- 18N   L 587         (2-)                                       6         2     
+ 18N   L 587         (2-)                                                       
+ 18N  cL $|s (mb)=6 {I2}                                                        
  18N  cL S$<6 mb {I2}.                                                          
  18N  cL $This level is populated in Branching<0.09 {I2} of 1n-knockout         
  18N 2cL reactions at E/nucleon|?700 MeV.                                       
- 18N   L 728       40(3-)                                       15        2     
+ 18N   L 728       40(3-)                                                       
+ 18N  cL $|s (mb)=15 {I2}                                                       
  18N  cL S$>15 mb {I2}.                                                         
  18N  cL $This level is populated in Branching>0.23 {I1} of 1n-knockout         
  18N 2cL reactions at E/nucleon|?700 MeV. If this is the only level populated   
@@ -2149,35 +2150,58 @@
  18O 2 H CUT=31-OCT-1994$                                                       
  18O  c  Target: 99% enriched {+13}C. Projectile {+6}Li, E=28.0 MeV.            
  18O  cL J$Assignments are from adopted levels of 1987Aj02.                     
- 18O  CL S$LABEL=SIGMA(TOT)                                                     
  18O  cL S$The total cross sections generally agree with                        
  18O CcL a (2J+1) relationship.                                                 
- 18O   L 0.0         0+                                         6.1 UB    3     
- 18O   L 1987.     8 2+                                         39 UB     1     
- 18O   L 3555.     104+                                         56 UB     1     
- 18O   L 3632.     150+                                         13 UB     1     
- 18O   L 3926.     6 2+                                         36 UB     1     
- 18O   L 4455.     8 1-                                         46 UB     1     
- 18O   L 5095.     113-                                         74 UB     1     
- 18O   L 5256      9 2+                                         44 UB     1     
- 18O   L 5374.     8 3+                                         35 UB     1     
- 18O   L 5532.     8 2-                                         45 UB     1     
- 18O   L 6199.     8 1-                                         37 UB     1     
- 18O   L 6383.     11                                           131 UB    2     
+ 18O   L 0.0         0+                                                         
+ 18O  cL $|s(tot)=6.1 |mb {I3}                                                  
+ 18O   L 1987.     8 2+                                                         
+ 18O  cL $|s(tot)=39 |mb {I1}                                                   
+ 18O   L 3555.     104+                                                         
+ 18O  cL $|s(tot)=56 |mb {I1}                                                   
+ 18O   L 3632.     150+                                                         
+ 18O  cL $|s(tot)=13 |mb {I1}                                                   
+ 18O   L 3926.     6 2+                                                         
+ 18O  cL $|s(tot)=36 |mb {I1}                                                   
+ 18O   L 4455.     8 1-                                                         
+ 18O  cL $|s(tot)=46 |mb {I1}                                                   
+ 18O   L 5095.     113-                                                         
+ 18O  cL $|s(tot)=74 |mb {I1}                                                   
+ 18O   L 5256      9 2+                                                         
+ 18O  cL $|s(tot)=44 |mb {I1}                                                   
+ 18O   L 5374.     8 3+                                                         
+ 18O  cL $|s(tot)=35 |mb {I1}                                                   
+ 18O   L 5532.     8 2-                                                         
+ 18O  cL $|s(tot)=45 |mb {I1}                                                   
+ 18O   L 6199.     8 1-                                                         
+ 18O  cL $|s(tot)=37 |mb {I1}                                                   
+ 18O   L 6383.     11                                                           
+ 18O  cL $|s(tot)=131 |mb {I2}                                                  
  18O  cL $Unresolved doublet. J|p assignments are (2-),3- for the 6351 and      
  18O CcL 6404 keV levels respectively.                                          
- 18O   L 6882.     190-                                         5.3 UB    4     
- 18O   L 7117.     5 4+                                         208 UB    2     
- 18O   L 7618.     101-                                         33 UB     1     
- 18O   L 7764.     142-                                         37 UB     1     
- 18O   L 7850.     135-                                         101 UB    1     
- 18O   L 7962.     12(3+,4-)                                    84 UB     1     
- 18O   L 8026.     141-                                         19 UB     1     
- 18O   L 8120.     125-                                         140 UB    2     
- 18O   L 8200.     172+                                         48 UB     1     
- 18O   L 8274.     153-                                         103 UB    2     
- 18O   L 8401.     12                                           45 UB     1     
- 18O   L 8496.     15                                           75 UB     1     
+ 18O   L 6882.     190-                                                         
+ 18O  cL $|s(tot)=5.3 |mb {I4}                                                  
+ 18O   L 7117.     5 4+                                                         
+ 18O  cL $|s(tot)=208 |mb {I2}                                                  
+ 18O   L 7618.     101-                                                         
+ 18O  cL $|s(tot)=33 |mb {I1}                                                   
+ 18O   L 7764.     142-                                                         
+ 18O  cL $|s(tot)=37 |mb {I1}                                                   
+ 18O   L 7850.     135-                                                         
+ 18O  cL $|s(tot)=101 |mb {I1}                                                  
+ 18O   L 7962.     12(3+,4-)                                                    
+ 18O  cL $|s(tot)=84 |mb {I1}                                                   
+ 18O   L 8026.     141-                                                         
+ 18O  cL $|s(tot)=19 |mb {I1}                                                   
+ 18O   L 8120.     125-                                                         
+ 18O  cL $|s(tot)=140 |mb {I2}                                                  
+ 18O   L 8200.     172+                                                         
+ 18O  cL $|s(tot)=48 |mb {I1}                                                   
+ 18O   L 8274.     153-                                                         
+ 18O  cL $|s(tot)=103 |mb {I2}                                                  
+ 18O   L 8401.     12                                                           
+ 18O  cL $|s(tot)=45 |mb {I1}                                                   
+ 18O   L 8496.     15                                                           
+ 18O  cL $|s(tot)=75 |mb {I1}                                                   
  18O   L 8667.     13                                                           
  18O  cL           |s(max)=20.8 {I10} |mb/sr                                    
  18O   L 8.82E3    2                                                            
@@ -2345,8 +2369,6 @@
  18O 2 H CUT=31-OCT-1994$                                                       
  18O  c  For reactions {+14}C(|a,|g){+18}O, {+14}C(|a,n){+17}O, and             
  18O Cc  {+14}C(|a,|a){+14}C. For references see table 18.5 in 1978Aj03         
- 18O  CL S$LABEL=PARTICLES OUT                                                  
- 18O  CL T$LABEL=WIDTH(LAB)                                                     
  18O  cL T(B)$|G{-|g}=0.095 {I20}, 0.41 {I8}, 0.043 {I9}, 1.07 {I22}, 0.27      
  18O CcL {I5}, 0.41 {I9}, and 0.49 {I13} eV, respectively for {+18}O levels     
  18O CcL (7.11,7.62, 7.86, 8.04, 8.13, 8.21, and 8.28 MeV) 1987Ga15             
@@ -2356,35 +2378,48 @@
  18O  cL T(G)$|G|a, large; |G{-n}, small                                        
  18O   L 7114      2 4+                                                     B   
  18O 2 L %IT=100                                                                
- 18O   L 7619      2 1-                3 KEV     LT                         B   
+ 18O   L 7619      2 1-                                                     B   
+ 18O  cL $|G(LAB)=3 keV {ILT}                                                   
  18O 2 L %IT=100                                                                
  18O   L 7860      205-                                                     B   
  18O 2 L %IT=100                                                                
- 18O   L 8039      2 1-                3 KEV     LT                         B   
+ 18O   L 8039      2 1-                                                     B   
+ 18O  cL $|G(LAB)=3 keV {ILT}                                                   
  18O 2 L %IT=?$%A=?                                                             
  18O   L 8125      2 5-                                                     B   
  18O 2 L %IT=100                                                                
- 18O   L 8213      4 2+                1.3 KEV   1                          B   
+ 18O   L 8213      4 2+                                                     B   
+ 18O  cL $|G(LAB)=1.3 keV {I1}                                                  
  18O 2 L %IT=?$%N=?$ %A=?                                                       
- 18O   L 8282      3 3-                10 KEV    1                          B   
+ 18O   L 8282      3 3-                                                     B   
+ 18O  cL $|G(LAB)=10 keV {I1}                                                   
  18O 2 L %IT=?$%N=?$ %A=?                                                       
- 18O   L 8404      7                   10 KEV    7                              
+ 18O   L 8404      7                                                            
+ 18O  cL $|G(LAB)=10 keV {I7}                                                   
  18O 2 L %N=100                                                                 
- 18O   L 8817      12                  90 KEV    15                             
+ 18O   L 8817      12                                                           
+ 18O  cL $|G(LAB)=90 keV {I15}                                                  
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 8955      4                   55 KEV    3                              
+ 18O   L 8955      4                                                            
+ 18O  cL $|G(LAB)=55 keV {I3}                                                   
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 9361      15                  35 KEV    20                             
+ 18O   L 9361      15                                                           
+ 18O  cL $|G(LAB)=35 keV {I20}                                                  
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 9390      40                  150 KEV   AP                             
+ 18O   L 9390      40                                                           
+ 18O  cL $|G(LAB)=150 keV {IAP}                                                 
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 9470      40                  70 KEV    AP                             
+ 18O   L 9470      40                                                           
+ 18O  cL $|G(LAB)=70 keV {IAP}                                                  
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 9675      10                  80 KEV    40                             
+ 18O   L 9675      10                                                           
+ 18O  cL $|G(LAB)=80 keV {I40}                                                  
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 9880      40                  200 KEV   AP                             
+ 18O   L 9880      40                                                           
+ 18O  cL $|G(LAB)=200 keV {IAP}                                                 
  18O 2 L %N=?$ %A=?                                                             
- 18O   L 10118     103-                21 KEV    5                              
+ 18O   L 10118     103-                                                         
+ 18O  cL $|G(LAB)=21 keV {I5}                                                   
  18O 2 L %N=?$ %A=?                                                             
  18O   L 10290     204+                                                     D   
  18O 2 L %N=?$ %A=?                                                             
@@ -3507,74 +3542,107 @@
  18F     14N(A,X):RES                                            95NP     199607
  18F   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  18F 2 H CUT=31-OCT-1994$                                                       
- 18F  CL T$LABEL=WIDTH(C.M.)                                                    
- 18F  CL S$LABEL=(2J+1)WIDTHG WIDTHA /WIDTH (EV)                                
  18F  cL T(B)$|w g=0.45 eV {I2} 1982Be29                                        
- 18F   L 4657                                                   .00002    LT    
- 18F   L 4850        1                                          .00028    5     
+ 18F   L 4657                                                                   
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=.00002 {ILT}                              
+ 18F   L 4850        1                                                          
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=.00028 {I5}                               
  18F 2 L ISPIN=0$%IT=100                                                        
- 18F   L 4958        2+                                         .00005    LT    
+ 18F   L 4958        2+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=.00005 {ILT}                              
  18F 2 L ISPIN=1                                                                
- 18F   L 5299      3 4+                                         .084      4     
+ 18F   L 5299      3 4+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=.084 {I4}                                 
  18F 2 L ISPIN=0$%IT=100                                                        
- 18F   L 5502      3 3(-)                                       0.022     3     
+ 18F   L 5502      3 3(-)                                                       
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.022 {I3}                                
  18F 2 L ISPIN=0$%IT=100                                                        
- 18F   L 5603        1+                                         1.44      14    
+ 18F   L 5603        1+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=1.44 {I14}                                
  18F 2 L %IT=?$%A=?$WIDTHA=42.8 EV 16$WIDTHG=0.485 EV 46                        
- 18F   L 5604      2 1-                1.2 KEV   LT             2.60      21    
+ 18F   L 5604      2 1-                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=2.60 {I21}                                
+ 18F  cL $|G(c.m.)=1.2 keV {ILT}                                                
  18F 2 L ISPIN=0,1$%IT=?$%A=?$WIDTHA=32.0 EV 21$WIDTHG=0.891 EV 74              
- 18F   L 5673      2 1-                0.8 KEV   LT             1.4       2 B   
+ 18F   L 5673      2 1-                                                     B   
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=1.4 {I2}                                  
+ 18F  cL $|G(c.m.)=0.8 keV {ILT}                                                
  18F 2 L ISPIN=0,1$%IT=?$%A=?$WIDTHA=130 EV 5$WIDTHG=1.4 EV 3                   
- 18F   L 5788      4 2-                                         0.047     18    
+ 18F   L 5788      4 2-                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.047 {I18}                               
  18F 2 L ISPIN=0 $%IT=100                                                       
- 18F   L 6095      4 4-                                         0.20      4     
+ 18F   L 6095      4 4-                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.20 {I4}                                 
  18F 2 L ISPIN=0$%IT=100                                                        
- 18F   L 6100      7 1,2,3(-)                                   0.08      3     
+ 18F   L 6100      7 1,2,3(-)                                                   
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.08 {I3}                                 
  18F 2 L ISPIN=0$%IT=?$%A=?                                                     
- 18F   L 6241      3 3-                0.8 KEV   LT                             
+ 18F   L 6241      3 3-                                                         
+ 18F  cL $|G(c.m.)=0.8 keV {ILT}                                                
  18F 2 L ISPIN=0,1$%IT=?$%A=?                                                   
  18F  cL $This resonance corresponds to two states at 6240 and 6242 keV. The    
  18F 4cL lower member of the doublet (both of which have J|p=3- and mixed       
  18F 5cL isospin) has |G|a=133 eV {I4}, |G{-|g}=0.80 eV {I11}; the higher has   
  18F 6cL |G|a=137 eV {I11}, |G{-|g}=0.73 eV {I11}                               
- 18F   L 6260      3 1+                3 KEV     LT                             
+ 18F   L 6260      3 1+                                                         
+ 18F  cL $|G(c.m.)=3 keV {ILT}                                                  
  18F 2 L ISPIN=0$%IT=?$%A=?$WIDTHA=580 EV 12$WIDTHP=25 EV +35-25                
- 18F   L 6311      4 3+                                         0.52      12    
+ 18F   L 6311      4 3+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.52 {I12}                                
  18F 2 L ISPIN=0$%IT=100                                                        
- 18F   L 6384      4 2+                                         1.6       4     
+ 18F   L 6384      4 2+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=1.6 {I4}                                  
  18F 2 L ISPIN=0,1$%IT=100                                                      
- 18F   L 6480        3+                                         0.16      6     
+ 18F   L 6480        3+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.16 {I6}                                 
  18F 2 L ISPIN=(0)$%IT=100                                                      
- 18F   L 6567      4 5+                0.8 KEV   LT             0.29      6     
+ 18F   L 6567      4 5+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.29 {I6}                                 
+ 18F  cL $|G(c.m.)=0.8 keV {ILT}                                                
  18F 2 L ISPIN=0$%IT=?$%A=?                                                     
- 18F   L 6647      4 2-                1.6 KEV   LT             2.7       5     
+ 18F   L 6647      4 2-                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=2.7 {I5}                                  
+ 18F  cL $|G(c.m.)=1.6 keV {ILT}                                                
  18F 2 L ISPIN=1$%IT=?$%P=?                                                     
- 18F   L 6647      6 1-                93 KEV    5                              
+ 18F   L 6647      6 1-                                                         
+ 18F  cL $|G(c.m.)=93 keV {I5}                                                  
  18F 2 L %A=100                                                                 
  18F  cL $|G|a /|G=0.85                                                         
- 18F   L 6780        4+                                         0.12      7     
+ 18F   L 6780        4+                                                         
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.12 {I7}                                 
  18F 2 L ISPIN=0                                                                
- 18F   L 6803        1+,2+,3+                                   0.2       LT    
+ 18F   L 6803        1+,2+,3+                                                   
+ 18F  cL $(2J+1)|G{-|g} |G|a /|G (eV)=0.2 {ILT}                                 
  18F 2 L ISPIN=(0)                                                              
- 18F   L 6810      6 2-                101 KEV   5                              
+ 18F   L 6810      6 2-                                                         
+ 18F  cL $|G(c.m.)=101 keV {I5}                                                 
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7196      4 (4+)              4 KEV     LT                             
+ 18F   L 7196      4 (4+)                                                       
+ 18F  cL $|G(c.m.)=4 keV {ILT}                                                  
  18F 2 L %A=100                                                                 
- 18F   L 7270        (1+)              45 KEV    10                             
+ 18F   L 7270        (1+)                                                       
+ 18F  cL $|G(c.m.)=45 keV {I10}                                                 
  18F 2 L %A=100                                                                 
- 18F   L 7310        (3-)              53 KEV    6                              
+ 18F   L 7310        (3-)                                                       
+ 18F  cL $|G(c.m.)=53 keV {I6}                                                  
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7530        (3-)              35 KEV                                   
+ 18F   L 7530        (3-)                                                       
+ 18F  cL $|G(c.m.)=35 keV                                                       
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7570                          60 KEV                                   
+ 18F   L 7570                                                                   
+ 18F  cL $|G(c.m.)=60 keV                                                       
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7610                          40 KEV                                   
+ 18F   L 7610                                                                   
+ 18F  cL $|G(c.m.)=40 keV                                                       
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7740                          120 KEV                                  
+ 18F   L 7740                                                                   
+ 18F  cL $|G(c.m.)=120 keV                                                      
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7920        (2-)              30 KEV                                   
+ 18F   L 7920        (2-)                                                       
+ 18F  cL $|G(c.m.)=30 keV                                                       
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7950        (1+)              70 KEV                                   
+ 18F   L 7950        (1+)                                                       
+ 18F  cL $|G(c.m.)=70 keV                                                       
  18F 2 L %P=?$%A=?                                                              
 
  18F     16O(D,X)                                                95NP     199607
@@ -3907,127 +3975,209 @@
  18F   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  18F 2 H CUT=31-OCT-1994$                                                       
  18F  c  For references see tables 18.18 in 1978Aj03 and 1983Aj01.              
- 18F  CL T$LABEL=WIDTH(C.M.)                                                    
- 18F  CL S$LABEL=(2J+1)WIDTHG WIDTHP /WIDTH (EV)                                
  18F  cL J(G)$Assumed to be unresolved                                          
- 18F   L 6095      1 4-                0.24 KEV  3              0.26      5     
+ 18F   L 6095      1 4-                                                         
+ 18F  cL $|G(c.m.)=0.24 keV {I3}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.26 {I5}                               
  18F 2 L ISPIN=0$%IT=?$%A=?                                                     
- 18F   L 6102        (1+)              0.034 KEV 3                              
+ 18F   L 6102        (1+)                                                       
+ 18F  cL $|G(c.m.)=0.034 keV {I3}                                               
  18F 2 L %A=100                                                                 
- 18F   L 6136      1 0+                1 KEV     LT             2.2       6     
+ 18F   L 6136      1 0+                                                         
+ 18F  cL $|G(c.m.)=1 keV {ILT}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=2.2 {I6}                                
  18F 2 L ISPIN=1$%IT=100                                                        
- 18F   L 6161      1 3+                14.0 KEV  5              6.7       18    
+ 18F   L 6161      1 3+                                                         
+ 18F  cL $|G(c.m.)=14.0 keV {I5}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=6.7 {I18}                               
  18F 2 L ISPIN=1$%IT=?$%P=?$%A=?                                                
- 18F   L 6239      1 3-                0.19 KEV  3                              
+ 18F   L 6239      1 3-                                                         
+ 18F  cL $|G(c.m.)=0.19 keV {I3}                                                
  18F 2 L ISPIN=0,1$%IT=?$%P=?$%A=?                                              
  18F  cL $This corresponds to a doublet of 3-, mixed isospin states, separated  
  18F 4cL by 2.09 {I4} keV. |w g=2.04 {I45} eV for the lower resonance and       
  18F 5cL 1.16 {I26} eV for the higher one                                       
- 18F   L 6242        3-                0.18 KEV  4                              
+ 18F   L 6242        3-                                                         
+ 18F  cL $|G(c.m.)=0.18 keV {I4}                                                
  18F 2 L ISPIN=0,1$%IT=?$%A=?                                                   
  18F  cL $This corresponds to a doublet of 3-, mixed isospin states, separated  
  18F 4cL by 2.09 {I4} keV. |w g=2.04 {I45} eV for the lower resonance and       
  18F 5cL 1.16 {I26} eV for the higher one                                       
- 18F   L 6258      4 1+                0.60 KEV  12             0.02      LT    
+ 18F   L 6258      4 1+                                                         
+ 18F  cL $|G(c.m.)=0.60 keV {I12}                                               
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.02 {ILT}                              
  18F 2 L ISPIN=0$%A=100                                                         
- 18F   L 6281      1 2+                10.0 KEV  5              9.1       23    
+ 18F   L 6281      1 2+                                                         
+ 18F  cL $|G(c.m.)=10.0 keV {I5}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=9.1 {I23}                               
  18F 2 L ISPIN=1$%IT=?$%P=?$%A=?                                                
- 18F   L 6306      2 3+                0.95 KEV  14             0.64      17    
+ 18F   L 6306      2 3+                                                         
+ 18F  cL $|G(c.m.)=0.95 keV {I14}                                               
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.64 {I17}                              
  18F 2 L ISPIN=0$%IT=?$%P=?$%A=?                                                
- 18F   L 6386      2 2+                0.40 KEV  9              0.60      18    
+ 18F   L 6386      2 2+                                                         
+ 18F  cL $|G(c.m.)=0.40 keV {I9}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.60 {I18}                              
  18F 2 L ISPIN=0,1$%IT=?$%A=?                                                   
- 18F   L 6481      2 3+                0.40 KEV  10             0.36      15    
+ 18F   L 6481      2 3+                                                         
+ 18F  cL $|G(c.m.)=0.40 keV {I10}                                               
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.36 {I15}                              
  18F 2 L ISPIN=0$%IT=?$%A=?                                                     
- 18F   L 6565        5+                0.56 KEV  13             0.0023    LE    
+ 18F   L 6565        5+                                                         
+ 18F  cL $|G(c.m.)=0.56 keV {I13}                                               
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.0023 {ILE}                            
  18F 2 L ISPIN=0$%A=100                                                         
- 18F   L 6635        1                 80 KEV    2                              
+ 18F   L 6635        1                                                          
+ 18F  cL $|G(c.m.)=80 keV {I2}                                                  
  18F 2 L %A=100                                                                 
- 18F   L 6643.9    4 2-                0.60 KEV  7              4.3       12    
+ 18F   L 6643.9    4 2-                                                         
+ 18F  cL $|G(c.m.)=0.60 keV {I7}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=4.3 {I12}                               
  18F 2 L ISPIN=1$%IT=?$%A=?                                                     
- 18F   L 6646      4                   89 KEV    5                              
+ 18F   L 6646      4                                                            
+ 18F  cL $|G(c.m.)=89 keV {I5}                                                  
  18F 2 L %A=100                                                                 
- 18F   L 6777      2 4+                9.2 KEV   10             2.8       7     
+ 18F   L 6777      2 4+                                                         
+ 18F  cL $|G(c.m.)=9.2 keV {I10}                                                
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=2.8 {I7}                                
  18F 2 L ISPIN=0$%IT=?$%P=?$%A=?                                                
- 18F   L 6803.1    151+,2,3+           2 KEV     LE             0.54      20    
+ 18F   L 6803.1    151+,2,3+                                                    
+ 18F  cL $|G(c.m.)=2 keV {ILE}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=0.54 {I20}                              
  18F 2 L ISPIN=0$%IT=?$%P=?                                                     
- 18F   L 6809      5 2-                88 KEV    2                              
+ 18F   L 6809      5 2-                                                         
+ 18F  cL $|G(c.m.)=88 keV {I2}                                                  
  18F 2 L %A=100                                                                 
- 18F   L 6811        (2+)              3.0 KEV   5                              
+ 18F   L 6811        (2+)                                                       
+ 18F  cL $|G(c.m.)=3.0 keV {I5}                                                 
  18F 2 L %A=100                                                                 
- 18F   L 6870        (3-)              5.0 KEV   10                             
+ 18F   L 6870        (3-)                                                       
+ 18F  cL $|G(c.m.)=5.0 keV {I10}                                                
  18F 2 L %A=100                                                                 
- 18F   L 6876      3 3,4-              2 KEV     LE             1.0       4     
+ 18F   L 6876      3 3,4-                                                       
+ 18F  cL $|G(c.m.)=2 keV {ILE}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=1.0 {I4}                                
  18F 2 L ISPIN=0$%IT=?$%A=?                                                     
- 18F   L 7199      1 (4+)              6.5 KEV                  3.9             
+ 18F   L 7199      1 (4+)                                                       
+ 18F  cL $|G(c.m.)=6.5 keV                                                      
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=3.9                                     
  18F 2 L ISPIN=0$%A=100                                                         
- 18F   L 7247      2 (1+)              46.5 KEV                 8.8             
+ 18F   L 7247      2 (1+)                                                       
+ 18F  cL $|G(c.m.)=46.5 keV                                                     
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=8.8                                     
  18F 2 L ISPIN=0$%A=100                                                         
- 18F   L 7291      2 3-                38 KEV                   47              
+ 18F   L 7291      2 3-                                                         
+ 18F  cL $|G(c.m.)=38 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=47                                      
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7315      4 (3-)              52 KEV                   8.5             
+ 18F   L 7315      4 (3-)                                                       
+ 18F  cL $|G(c.m.)=52 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=8.5                                     
  18F 2 L ISPIN=(0)$%A=100                                                       
- 18F   L 7336      1 1-                16 KEV    2                              
+ 18F   L 7336      1 1-                                                         
+ 18F  cL $|G(c.m.)=16 keV {I2}                                                  
  18F 2 L ISPIN=1$%IT=?$%P=?$%A=?                                                
  18F  cL $|G{-|g}=3.5 {I10} eV                                                  
- 18F   L 7406      2 1+                14.6 KEV  14                             
+ 18F   L 7406      2 1+                                                         
+ 18F  cL $|G(c.m.)=14.6 keV {I14}                                               
  18F 2 L %P=100                                                                 
- 18F   L 7447      10                  140 KEV                  5.6             
+ 18F   L 7447      10                                                           
+ 18F  cL $|G(c.m.)=140 keV                                                      
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=5.6                                     
  18F 2 L %A=100                                                                 
- 18F   L 7454      2 1-                6 KEV                                    
+ 18F   L 7454      2 1-                                                         
+ 18F  cL $|G(c.m.)=6 keV                                                        
  18F 2 L %P=100                                                                 
- 18F   L 7478      2 (2)               12 KEV    3              1.5             
+ 18F   L 7478      2 (2)                                                        
+ 18F  cL $|G(c.m.)=12 keV {I3}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=1.5                                     
  18F 2 L %IT=?$%P=?$%A=?                                                        
- 18F   L 7485      2 (1-)              32 KEV                                   
+ 18F   L 7485      2 (1-)                                                       
+ 18F  cL $|G(c.m.)=32 keV                                                       
  18F 2 L %P=100                                                                 
- 18F   L 7506      2 4-                12 KEV    2              7.2             
+ 18F   L 7506      2 4-                                                         
+ 18F  cL $|G(c.m.)=12 keV {I2}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=7.2                                     
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7513      2                   4 KEV     LE                             
+ 18F   L 7513      2                                                            
+ 18F  cL $|G(c.m.)=4 keV {ILE}                                                  
  18F 2 L %IT=100                                                                
- 18F   L 7528      2 2-                16.5 KEV  30             5.5             
+ 18F   L 7528      2 2-                                                         
+ 18F  cL $|G(c.m.)=16.5 keV {I30}                                               
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=5.5                                     
  18F 2 L ISPIN=1$%IT=?$%P=?$%A=?                                                
  18F  cL $|G{-|g}=0.44 {I10} eV                                                 
- 18F   L 7532      5                   75 KEV                                   
+ 18F   L 7532      5                                                            
+ 18F  cL $|G(c.m.)=75 keV                                                       
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7555      2 (1-)              30 KEV                                   
+ 18F   L 7555      2 (1-)                                                       
+ 18F  cL $|G(c.m.)=30 keV                                                       
  18F 2 L %P=100                                                                 
- 18F   L 7584      2                   9 KEV     2              3.7         G   
+ 18F   L 7584      2                                                        G   
+ 18F  cL $|G(c.m.)=9 keV {I2}                                                   
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=3.7                                     
  18F 2 L %IT=?$%P=?$%A=?                                                        
  18F  cL $|G{-|g}=0.11 {I3} eV                                                  
- 18F   L 7685      2 3+,4+             36 KEV    4              25.1        G   
+ 18F   L 7685      2 3+,4+                                                  G   
+ 18F  cL $|G(c.m.)=36 keV {I4}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=25.1                                    
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7729      4 GE 1              66 KEV    5              28.2            
+ 18F   L 7729      4 GE 1                                                       
+ 18F  cL $|G(c.m.)=66 keV {I5}                                                  
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=28.2                                    
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7763      4                   70 KEV                                   
+ 18F   L 7763      4                                                            
+ 18F  cL $|G(c.m.)=70 keV                                                       
  18F 2 L %P=100                                                                 
- 18F   L 7878      3 GE 2              20 KEV                   24.4            
+ 18F   L 7878      3 GE 2                                                       
+ 18F  cL $|G(c.m.)=20 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=24.4                                    
  18F 2 L %P=?$%A=?                                                              
- 18F   L 7899      2 (2-)              38 KEV                   42              
+ 18F   L 7899      2 (2-)                                                       
+ 18F  cL $|G(c.m.)=38 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=42                                      
  18F 2 L %A=100                                                                 
- 18F   L 7941      12(1+)              112 KEV                  80              
+ 18F   L 7941      12(1+)                                                       
+ 18F  cL $|G(c.m.)=112 keV                                                      
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=80                                      
  18F 2 L %A=100                                                                 
- 18F   L 8064      6 GE 4              60 KEV                   11              
+ 18F   L 8064      6 GE 4                                                       
+ 18F  cL $|G(c.m.)=60 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=11                                      
  18F 2 L %P=?$%A=?                                                              
- 18F   L 8115      8                   96 KEV                                   
+ 18F   L 8115      8                                                            
+ 18F  cL $|G(c.m.)=96 keV                                                       
  18F 2 L %P=100                                                                 
- 18F   L 8209      2 2-                52 KEV                   63              
+ 18F   L 8209      2 2-                                                         
+ 18F  cL $|G(c.m.)=52 keV                                                       
+ 18F  cL $(2J+1)|G{-|g} |G{-p} /|G (eV)=63                                      
  18F 2 L %P=?$%A=?                                                              
- 18F   L 8238      2 4+                20 KEV                                   
+ 18F   L 8238      2 4+                                                         
+ 18F  cL $|G(c.m.)=20 keV                                                       
  18F 2 L %P=100                                                                 
- 18F   L 8370                          50 KEV    AP                             
+ 18F   L 8370                                                                   
+ 18F  cL $|G(c.m.)=50 keV {IAP}                                                 
  18F 2 L %A=100                                                                 
- 18F   L 9302      20                  95 KEV                                   
+ 18F   L 9302      20                                                           
+ 18F  cL $|G(c.m.)=95 keV                                                       
  18F 2 L %N=100                                                                 
- 18F   L 9536      20                  19 KEV                                   
+ 18F   L 9536      20                                                           
+ 18F  cL $|G(c.m.)=19 keV                                                       
  18F 2 L %N=100                                                                 
- 18F   L 9604      10                  33 KEV                                   
+ 18F   L 9604      10                                                           
+ 18F  cL $|G(c.m.)=33 keV                                                       
  18F 2 L %N=100                                                                 
- 18F   L 9694      10                  33 KEV                                   
+ 18F   L 9694      10                                                           
+ 18F  cL $|G(c.m.)=33 keV                                                       
  18F 2 L %N=100                                                                 
- 18F   L 9845      20                  100 KEV   AP                             
+ 18F   L 9845      20                                                           
+ 18F  cL $|G(c.m.)=100 keV {IAP}                                                
  18F 2 L %N=100                                                                 
- 18F   L 10128     10                  28 KEV                                   
+ 18F   L 10128     10                                                           
+ 18F  cL $|G(c.m.)=28 keV                                                       
  18F 2 L %N=100                                                                 
- 18F   L 10232     20                  140 KEV   AP                             
+ 18F   L 10232     20                                                           
+ 18F  cL $|G(c.m.)=140 keV {IAP}                                                
  18F 2 L %N=100                                                                 
 
  18F     17O(A,T)                      1992YA08                  95NP     199607
@@ -4477,10 +4627,11 @@
  18MGec  broad {+17}Na states.                                                  
  18MG c  Analysis of the |DE(0{++}-2{++}) systematics for nearby nuclei         
  18MG2c  suggests a disappearance of N=8 magicity in the Mg isotopes.           
- 18MG CL S$LABEL={+14}O+4p Invariant Mass (MeV)                                 
  18MG cL J$From systematics.                                                    
- 18MG  L 0           0+                0.12 MEV    10             4.865   35    
+ 18MG  L 0           0+                0.12 MEV    10                           
+ 18MG cL ${+14}O+4p Invariant Mass (MeV)=4.865 {I35}                            
  18MG2 L %2P AP 100                                                             
- 18MG  L 1.84E3    142+                0.27 MEV    15             6.71    14    
+ 18MG  L 1.84E3    142+                0.27 MEV    15                           
+ 18MG cL ${+14}O+4p Invariant Mass (MeV)=6.71 {I14}                             
  18MG2 L %2P AP 100                                                             
 
