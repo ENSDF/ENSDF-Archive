@@ -932,29 +932,7 @@
 147BA  L 2365.2    10                                                           
 147BA  G 2279.8    10 4.6    10                                             YC  
 
-147BA    148CS B-N DECAY               2018LI06,2017LI06         22NDS    202203
-147BA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
-147BA c  2018Li06, 2017Li06 (same group and setup): U(p,f), E=1.4 GeV using     
-147BA2c  General Purpose Separator (GPS) at ISOLDE-CERN.                        
-147BA2c  Measured E|g, I|g, E|b, |g|g- and |b|g-coin, half-lives                
-148CS  P 0.0                           0.1511 S  12             5282      24    
-148CS cP T$from 2020Li32                                                        
-148CS cP QP$From 2021Wa16                                                       
-147BA  N                       0.290   45              0.290  45                
-147BA cN BR$from 2020Li32                                                       
-147BA PN                                                                     5  
-147BA cG E,M$Adopted values                                                     
-147BA cL E,J,T$Adopted values                                                   
-147BA  L 0.0          (5/2-)           0.894 S   7                              
-147BA  L 109.8       (7/2-)            1.4 NS                                   
-147BA  G 109.8       100       M1+E2                                            
-147BA cG E$observed by 2018Li06 in the {+148}Ba |b-gated |g spectrum (recorded  
-147BA2cG in the first 500 ms relative to proton pulse) having a similar time    
-147BA2cG distribution (T{-1/2}=158 ms {I6}) as the 141.6|g from {+148}Ba |b{+-} 
-147BA2cG decay (T{-1/2}=151 ms {I1}), which excluded direct population from     
-147BA2cG {+147}Cs |b{+-} (T{-1/2}=229.5 ms {I10})                               
-
-147BA    248CM FISSION                 2013RZ01                  22NDS    202203
+147BA    248CM SF DECAY                2013RZ01                  22NDS    202203
 147BA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147BA c  Data set based on XUNDL file compiled by B. Singh (McMaster)           
 147BA c  2013Rz01: measured E|g, I|g, |g|g, |g|g(|q) for prompt |g rays using   
@@ -985,6 +963,7 @@
 147BA CL BAND(E)$K|p=(3/2-) band based on 46 level.                             
 147BA2cL Similar g.s. band in {+149}Ce                                          
 147BA cL J(F)$Based on assignment to fast |DJ=2, E2 band                        
+248CM  P  0.0           0+             3.48E+5 Y 6                              
 147BA PN                                                                     5  
 147BA  L  0.0         (5/2-)                                                    
 147BA cL J$assigned by 2013Rz01 from (13/2+) for 451 level based on             
@@ -1138,7 +1117,7 @@
 147BAF L FLAG=F                                                                 
 147BA  G 652.8     3   0.8   3                                                  
 
-147BA    252CF FISSION                 1996BA34,1995ZH34         22NDS    202203
+147BA    252CF SF DECAY                1996BA34,1995ZH34         22NDS    202203
 147BA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147BA c  1996Ba34, 1995Zh34:                                                    
 147BA2c  ORNL 20 Compton-suppressed Ge array and GAMMASPHERE with               
@@ -1152,6 +1131,9 @@
 147BA2cL from those in Adopted Levels                                           
 147BA CL BAND(A)$GS BAND                                                        
 147BA cG E(A)$Not observed in {+248}Cm SF decay (1996Jo14, 2013Rz01)).          
+252CF  P 0            0+               2.645 Y   8                              
+252CF cP $data from 2005Ni22                                                    
+147BA  N                       0.03092 8                                        
 147BA PN                                                                     5  
 147BA  L        0.0  (3/2+)                                                 A   
 147BA cL J$7/2- in 1996Ba34                                                     
@@ -1167,6 +1149,28 @@
 147BA  L       1140  (19/2+)                                                A  ?
 147BA cL J$21/2- in 1996Ba34                                                    
 147BA  G        428       32                                                A  ?
+
+147BA    148CS B-N DECAY               2018LI06,2017LI06         22NDS    202203
+147BA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
+147BA c  2018Li06, 2017Li06 (same group and setup): U(p,f), E=1.4 GeV using     
+147BA2c  General Purpose Separator (GPS) at ISOLDE-CERN.                        
+147BA2c  Measured E|g, I|g, E|b, |g|g- and |b|g-coin, half-lives                
+148CS  P 0.0                           0.1511 S  12             5282      24    
+148CS cP T$from 2020Li32                                                        
+148CS cP QP$From 2021Wa16                                                       
+147BA  N                       0.290   45              0.290  45                
+147BA cN BR$from 2020Li32                                                       
+147BA PN                                                                     5  
+147BA cG E,M$Adopted values                                                     
+147BA cL E,J,T$Adopted values                                                   
+147BA  L 0.0          (5/2-)           0.894 S   7                              
+147BA  L 109.8       (7/2-)            1.4 NS                                   
+147BA  G 109.8       100       M1+E2                                            
+147BA cG E$observed by 2018Li06 in the {+148}Ba |b-gated |g spectrum (recorded  
+147BA2cG in the first 500 ms relative to proton pulse) having a similar time    
+147BA2cG distribution (T{-1/2}=158 ms {I6}) as the 141.6|g from {+148}Ba |b{+-} 
+147BA2cG decay (T{-1/2}=151 ms {I1}), which excluded direct population from     
+147BA2cG {+147}Cs |b{+-} (T{-1/2}=229.5 ms {I10})                               
 
 147LA    ADOPTED LEVELS, GAMMAS                                  22NDS    202203
 147LA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
@@ -2607,8 +2611,10 @@
 147LA  L 1949.1                                                                 
 147LA  G  1781.6                                                            a   
 
-147LA    248CM FISSION                 1996UR02                  22NDS    202203
+147LA    248CM SF DECAY                1996UR02                  22NDS    202203
 147LA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
+248CM  P 0.0          0+               3.48E+5 Y 6                              
+248CM cP $Data from 2014Ma86 (Adopted Levels)                                   
 147LA c  1996Ur02: measured |g|g|g coincidence with Eurogam2 array with 52      
 147LA2c  Compton-suppressed Ge detectors and 4 LEPS detectors. {+147}La         
 147LA2c  identified by transitions depopulating the previously known levels     
@@ -2635,6 +2641,7 @@
 147LA CL BAND(C)$BAND 3                                                         
 147LA cG M(a)$Quadrupole transition (from angular correlations) situated in     
 147LA2cG band 1, most likely (E2) transition (1996Ur02)                         
+147LA  N                       0.0839  16                                       
 147LA  L        0.0  (5/2+)                                                     
 147LA  L       15.6                                                             
 147LA  G       15.7                                                            S
@@ -2699,7 +2706,7 @@
 147LA  G        234                                                            ?
 147LA  G      443.6             (E2)                                        a   
 
-147LA    252CF FISSION                 2017WI15,2017WA50,1999ZH0522NDS    202203
+147LA    252CF SF DECAY                2017WI15,2017WA50,1999ZH0522NDS    202203
 147LA  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147LA c  Dataset based on the following xundl compilations:                     
 147LA2c  2017Wi15 compiled by C.D. Nesaraja (ORNL);                             
@@ -2774,6 +2781,8 @@
 147LA CL BAND(f)$Band s=-i, |p=-.                                               
 147LA2cL Tentative negative parity branch proposed by 2017Wi15 due to close     
 147LA2cL proximity to the 697.5, 1030.4 and 1357.9 keV levels.                  
+252CF  P 0.0          0+               2.645 Y   8                              
+252CF cP J,T$From Adopted Levels of {+252}Cf                                    
 147LA PN                                                                     5  
 147LA  L 0.0         (5/2+)                                                     
 147LA  L 15.5                                                                   
@@ -3696,59 +3705,7 @@
 147CE  G 571.1     1 0.6     2                                                  
 147CE2 G %IG=0.11  4                                                            
 
-147CE    238U(12C,FG)                  2006VE04                  22NDS    202203
-147CE  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
-147CE c  2006Ve04: E=90 MeV; measured E|g, I|g, |g|g using Euroball 3           
-147CE2c  spectrometer containing 15 cluster Ge detectors, 26 clover Ge          
-147CE2c  detectors, and 30 tapered single crystal Ge detectors. No I|g's and    
-147CE2c  |DE|g's are reported                                                   
-147CE cL E$From least-squares fit to E|g's. As no uncertainties are available   
-147CE2cL for the E|g input, the E(level) values are calculated with the         
-147CE2cL assumption that the uncertainties are the same (of 1 keV) for all the  
-147CE2cL E|g's                                                                  
-147CE cL J$Assigned by 2006Ve04 based on the assumptions that in the            
-147CE2cL yrast decays, spin values increase with excitation energy, and by      
-147CE2cL analogy with level structure of well-known neighboring isotones        
-147CE CL BAND(A)$ Band 1,                                                       
-147CE2cL yrast band based on |ni{-13/2} orbital (2006Ve04)                      
-147CE CL BAND(B)$ Cascade 5,                                                    
-147CE2cL possible octupole band based on |ni{-13/2}~#3- (2006Ve04). 2190 level  
-147CE2cL and 566|g are common with those in {+252}Cf SF decay (1999Sa58), while 
-147CE2cL all the other levels and |g's are different                            
-147CE CL BAND(C)$ Cascade 6                                                     
-147CE  L 0.0          (5/2-)                                                    
-147CE  L 117.0        (7/2-)                                                    
-147CE  G 117.0                                                                  
-147CE  L 400.1        (9/2+)                                                    
-147CE  G 283.1                                                                  
-147CE  L 482.1        (13/2+)                                               A   
-147CE  G 82.0                                                                   
-147CE  L 732.8        (17/2+)                                               A   
-147CE  G 250.7                                                                  
-147CE  L 1123.8       (21/2+)                                               A   
-147CE  G 391.0                                                                  
-147CE  L 1364.8       (19/2-)                                               B   
-147CE  G 632                                                                    
-147CE  L 1624.2       (25/2+)                                               A   
-147CE  G 500.4                                                                  
-147CE  L 1741.8       (23/2-)                                               B   
-147CE  G 618                                                                    
-147CE  L 2190         (27/2-)                                               B   
-147CE  G 566                                                                    
-147CE  L 2212         (29/2+)                                               A   
-147CE  G 587.8                                                                  
-147CE  L 2698         (31/2-)                                               B   
-147CE  G 486                                                                    
-147CE  L 2773                                                               C   
-147CE  G 561                                                                    
-147CE  L 2871         (33/2+)                                               A   
-147CE  G 659.4                                                                  
-147CE  L 3355         (35/2-)                                               B   
-147CE  G 484                                                                    
-147CE  L 3467                                                               C   
-147CE  G 595.2                                                                  
-
-147CE    248CM FISSION                 1997HO11                  22NDS    202203
+147CE    248CM SF DECAY                1997HO11                  22NDS    202203
 147CE  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147CE c  1997Ho11: measured E|g, I|g, |g|g, using Eurogam 2                     
 147CE2c  array 52 escape-suppressed Ge detectors, 24 Clovers, and four LEPS.    
@@ -3763,6 +3720,9 @@
 147CE cG $|a(exp) from intensity balances (1997Ho11)                            
 147CE cG M$From DCO, |a(exp), and linear polarization                           
 147CE CL BAND(A)$BAND 1                                                         
+248CM  P 0            0+               3.48E+5 Y 6                              
+248CM cP E,J,T$from 2014Ma86 (Adopted Levels)                                   
+147CE  N                       0.0839  16                                       
 147CE  L 0.0          (5/2-)                                                B   
 147CE  L 118          (7/2-)                                                C   
 147CE  G 117.6                  (M1)                                            
@@ -3790,7 +3750,7 @@
 147CE  L 2874         (33/2+)                                               A   
 147CE  G 659.3                                                                  
 
-147CE    252CF FISSION                 2014LI46                  22NDS    202203
+147CE    252CF SF DECAY                2014LI46                  22NDS    202203
 147CE  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147CE c  Data set based on XUNDL files for 2014Li46 compiled by B. Singh,       
 147CE2c  and 1999Sa58 compiled by J. Chenkin and B. Singh (McMaster)            
@@ -3825,6 +3785,9 @@
 147CE CL BAND(C)$ Band based on (21/2)                                          
 147CE CL BAND(b)$ Cascade 4                                                     
 147CE CL BAND(c)$ Cascade 5                                                     
+252CF  P  0.0          0+               2.645 Y  8                              
+252CF cP E,J,T$from 2005Ni22 (Adopted Levels)                                   
+147CE  N                       0.03092 8                                        
 147CE PN                                                                     5  
 147CE  L  0.0         (5/2-)                                                    
 147CE  L 118.0        (7/2-)                                                    
@@ -3891,6 +3854,58 @@
 147CE  G  483.5       1.2    1                                                  
 147CE  L 4552         (45/2+)                                               A   
 147CE  G  595.8       0.5    LT                                                 
+
+147CE    238U(12C,FG)                  2006VE04                  22NDS    202203
+147CE  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
+147CE c  2006Ve04: E=90 MeV; measured E|g, I|g, |g|g using Euroball 3           
+147CE2c  spectrometer containing 15 cluster Ge detectors, 26 clover Ge          
+147CE2c  detectors, and 30 tapered single crystal Ge detectors. No I|g's and    
+147CE2c  |DE|g's are reported                                                   
+147CE cL E$From least-squares fit to E|g's. As no uncertainties are available   
+147CE2cL for the E|g input, the E(level) values are calculated with the         
+147CE2cL assumption that the uncertainties are the same (of 1 keV) for all the  
+147CE2cL E|g's                                                                  
+147CE cL J$Assigned by 2006Ve04 based on the assumptions that in the            
+147CE2cL yrast decays, spin values increase with excitation energy, and by      
+147CE2cL analogy with level structure of well-known neighboring isotones        
+147CE CL BAND(A)$ Band 1,                                                       
+147CE2cL yrast band based on |ni{-13/2} orbital (2006Ve04)                      
+147CE CL BAND(B)$ Cascade 5,                                                    
+147CE2cL possible octupole band based on |ni{-13/2}~#3- (2006Ve04). 2190 level  
+147CE2cL and 566|g are common with those in {+252}Cf SF decay (1999Sa58), while 
+147CE2cL all the other levels and |g's are different                            
+147CE CL BAND(C)$ Cascade 6                                                     
+147CE  L 0.0          (5/2-)                                                    
+147CE  L 117.0        (7/2-)                                                    
+147CE  G 117.0                                                                  
+147CE  L 400.1        (9/2+)                                                    
+147CE  G 283.1                                                                  
+147CE  L 482.1        (13/2+)                                               A   
+147CE  G 82.0                                                                   
+147CE  L 732.8        (17/2+)                                               A   
+147CE  G 250.7                                                                  
+147CE  L 1123.8       (21/2+)                                               A   
+147CE  G 391.0                                                                  
+147CE  L 1364.8       (19/2-)                                               B   
+147CE  G 632                                                                    
+147CE  L 1624.2       (25/2+)                                               A   
+147CE  G 500.4                                                                  
+147CE  L 1741.8       (23/2-)                                               B   
+147CE  G 618                                                                    
+147CE  L 2190         (27/2-)                                               B   
+147CE  G 566                                                                    
+147CE  L 2212         (29/2+)                                               A   
+147CE  G 587.8                                                                  
+147CE  L 2698         (31/2-)                                               B   
+147CE  G 486                                                                    
+147CE  L 2773                                                               C   
+147CE  G 561                                                                    
+147CE  L 2871         (33/2+)                                               A   
+147CE  G 659.4                                                                  
+147CE  L 3355         (35/2-)                                               B   
+147CE  G 484                                                                    
+147CE  L 3467                                                               C   
+147CE  G 595.2                                                                  
 
 147PR    ADOPTED LEVELS, GAMMAS                                  22NDS    202203
 147PR  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
@@ -5073,44 +5088,7 @@
 147PR  G 2246.9      1.7                                                        
 147PR2 G %IG=0.16                                                               
 
-147PR    148ND(T,A)                    1990ZY01                  22NDS    202203
-147PR  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
-147PR c  1990Zy01: E=35.32, 37.32 MeV. Measured |s(|q) and deduced relative     
-147PR2c  nuclear structure factors and calculated deformed Woods-Saxon proton   
-147PR2c  single particle levels and configurations                              
-147PR cL E$According to 1993Ma39 the excited level energies of 1990Zy01 do not  
-147PR2cL start with {+147}Pr g.s. as considered by 1990Zy01 but with the second 
-147PR2cL excited state situated at 28 keV. Consequently shown here are the      
-147PR2cL values given in Table 5 of 1990Zy01 plus 28 keV, which are in          
-147PR2cL relatively good agreement with the values of 1993Ma39 ({+147}Ce        
-147PR2cL |b{+-} decay dataset)                                                  
-147PR cL J$From 1990Zy01 from the L values deduced from |s(|q) measurements     
-147PR  L 28        20 7/2+                             4                        
-147PR cL $d|s/d|W (|mb/sr)=2156 {I129}                                          
-147PR cL CONF$3/2+[404]                                                         
-147PR  L 88        23 5/2+                             2                        
-147PR cL $d|s/d|W (|mb/sr)=880 {I139}                                           
-147PR cL CONF$1/2+[420] or 3/2+[411]                                            
-147PR  L 154       23                                                           
-147PR cL $d|s/d|W (|mb/sr)=158 {I82}                                            
-147PR  L 253       13                                                           
-147PR cL $d|s/d|W (|mb/sr)=89 {I20}                                             
-147PR  L 380        9 11/2-                            5                        
-147PR cL $d|s/d|W (|mb/sr)=1000 {I49}                                           
-147PR cL CONF$1/2-[550]                                                         
-147PR  L 461       15                                                           
-147PR cL $d|s/d|W (|mb/sr)=254 {I40}                                            
-147PR  L 556       21                                                           
-147PR  L 653       20                                                           
-147PR cL $d|s/d|W (|mb/sr)=131 {I40}                                            
-147PR  L 716       10 5/2+                             2                        
-147PR cL $d|s/d|W (|mb/sr)=404 {I109}                                           
-147PR cL CONF$5/2+[413] or 5/2+[402]                                            
-147PR  L 795       11 7/2+                             4                        
-147PR cL $d|s/d|W (|mb/sr)=722 {I109}                                           
-147PR cL CONF$5/2+[413]                                                         
-
-147PR    252CF FISSION                 2015WA28                  22NDS    202203
+147PR    252CF SF DECAY                2015WA28                  22NDS    202203
 147PR  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
 147PR c  2015Wa28 compiled for XUNDL compilation by B. Singh  (McMaster).       
 147PR2c  Includes prompt |g-ray study from {+9}Be({+238}U,F|g) reaction.        
@@ -5137,6 +5115,7 @@
 147PR cL J$From 2015Wa28                                                        
 147PR CL BAND(A)$Band based on (11/2-)                                          
 147PR CL BAND(B)$|g cascade                                                     
+252CF  P  0             0+              2.645 Y  8                              
 147PR  L  0.0         (3/2+)                                                    
 147PR  L 2.7        7 (5/2+)                                                    
 147PR  G 2.7       10                                                          S
@@ -5179,6 +5158,43 @@
 147PR  G 494.8     5                                                        X   
 147PR  L 1665.5+X  10                                                       B   
 147PR  G 542.6     5                                                        X   
+
+147PR    148ND(T,A)                    1990ZY01                  22NDS    202203
+147PR  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
+147PR c  1990Zy01: E=35.32, 37.32 MeV. Measured |s(|q) and deduced relative     
+147PR2c  nuclear structure factors and calculated deformed Woods-Saxon proton   
+147PR2c  single particle levels and configurations                              
+147PR cL E$According to 1993Ma39 the excited level energies of 1990Zy01 do not  
+147PR2cL start with {+147}Pr g.s. as considered by 1990Zy01 but with the second 
+147PR2cL excited state situated at 28 keV. Consequently shown here are the      
+147PR2cL values given in Table 5 of 1990Zy01 plus 28 keV, which are in          
+147PR2cL relatively good agreement with the values of 1993Ma39 ({+147}Ce        
+147PR2cL |b{+-} decay dataset)                                                  
+147PR cL J$From 1990Zy01 from the L values deduced from |s(|q) measurements     
+147PR  L 28        20 7/2+                             4                        
+147PR cL $d|s/d|W (|mb/sr)=2156 {I129}                                          
+147PR cL CONF$3/2+[404]                                                         
+147PR  L 88        23 5/2+                             2                        
+147PR cL $d|s/d|W (|mb/sr)=880 {I139}                                           
+147PR cL CONF$1/2+[420] or 3/2+[411]                                            
+147PR  L 154       23                                                           
+147PR cL $d|s/d|W (|mb/sr)=158 {I82}                                            
+147PR  L 253       13                                                           
+147PR cL $d|s/d|W (|mb/sr)=89 {I20}                                             
+147PR  L 380        9 11/2-                            5                        
+147PR cL $d|s/d|W (|mb/sr)=1000 {I49}                                           
+147PR cL CONF$1/2-[550]                                                         
+147PR  L 461       15                                                           
+147PR cL $d|s/d|W (|mb/sr)=254 {I40}                                            
+147PR  L 556       21                                                           
+147PR  L 653       20                                                           
+147PR cL $d|s/d|W (|mb/sr)=131 {I40}                                            
+147PR  L 716       10 5/2+                             2                        
+147PR cL $d|s/d|W (|mb/sr)=404 {I109}                                           
+147PR cL CONF$5/2+[413] or 5/2+[402]                                            
+147PR  L 795       11 7/2+                             4                        
+147PR cL $d|s/d|W (|mb/sr)=722 {I109}                                           
+147PR cL CONF$5/2+[413]                                                         
 
 147ND    ADOPTED LEVELS, GAMMAS                                  22NDS    202203
 147ND  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
@@ -10452,11 +10468,13 @@
 147PM c  1975Mi15: E(p)=20-30 MeV; measured E|a, |s(|q); deduced probability    
 147PM2c  of |a-cluster preformation.                                            
 147PM cL E,J$From the Adopted Levels                                            
-147PM CL S$LABEL=d|s/d|W (|mb/sr)                                               
 147PM cL S$From 1978Sh17                                                        
-147PM  L  0           7/2+                                        12.7          
-147PM  L  91          5/2+                                        15.7          
-147PM  L  649         11/2-                                        9.2          
+147PM  L  0           7/2+                                                      
+147PM cL $d|s/d|W (|mb/sr)=12.7                                                 
+147PM  L  91          5/2+                                                      
+147PM cL $d|s/d|W (|mb/sr)=15.7                                                 
+147PM  L  649         11/2-                                                     
+147PM cL $d|s/d|W (|mb/sr)=9.2                                                  
 
 147SM    ADOPTED LEVELS, GAMMAS                                  22NDS    202203
 147SM  H TYP=FUL$AUT=N. Nica and B. Singh$CIT=NDS 181, 1 (2022)$CUT=9-Mar-2022$ 
@@ -14170,7 +14188,8 @@
 147EU2 G %IG=4.45 35                                                            
 147EUS G KC=0.01507 22$LC=0.00337 5$MC=0.000759 11$NC+=0.000199 3               
 147EUS G NC=0.0001718 24$OC=2.57E-5 4$PC=1.626E-6 23                            
-147EU3 G EKC=0.0147 10$K:L:M=41:10:3 (1966Av02)                                 
+147EU3 G EKC=0.0147 10                                                          
+147EU cG $K:L:M=41:10:3 (1966Av02)                                              
 147EU  L 755.10     5 3/2+,5/2+                                                 
 147EU  E              0.0006624  0.46  17  8.68  16             0.46      17    
 147EUS E EAV=198.0 12$CK=0.8363$CL=0.12575 2$CM+=0.036562 5                     
@@ -14496,7 +14515,8 @@
 147EU2 G %IG=4.01 23                                                            
 147EUS G KC=0.0685 10$LC=0.00956 14$MC=0.00206 3$NC+=0.000555 8                 
 147EUS G NC=0.000472 7$OC=7.51E-5 11$PC=7.50E-6 11                              
-147EU3 G EKC=0.066 3$K:L1:L2:L3=100:14:0.65:0.3 (1966Av02)                      
+147EU3 G EKC=0.066 3                                                            
+147EU cG $K:L1:L2:L3=100:14:0.65:0.3 (1966Av02)                                 
 147EU cG MR        |d<0.14 (L2/L3 in 1966Av02)                                  
 147EU  G 318.60    1021.0    8 M1(+E2)                 0.062  14                
 147EU2 G %IG=2.08 12                                                            
@@ -22731,7 +22751,6 @@
 147TB2cN geometries.                                                            
 147TB PN                                                                     5  
 147TB  L 0.0         (1/2+)                                                     
-147TB  DP                                                                       
 147TB  L 50.6        (11/2-)                                                    
 147TB  DP             89     20                                                 
 147TB cDPIP$1988Ni02 list proton relative intensity for g.s.+50.6,              
