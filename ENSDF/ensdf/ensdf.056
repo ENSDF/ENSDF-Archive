@@ -4113,7 +4113,6 @@
  56MN t    (9-|@)d-2p     455-475         5.9                                   
  56MN t  ----------------------------------------------------                   
  56MN cG E$ 2006Me08 list values from {+56}Mn adopted gammas.                   
- 56MN CG RI$LABEL=Percent |g-ray yield                                          
  56MN cL E,J$2006Me08 list values from {+56}Mn adopted levels.                  
  56MN cL J(X)$From {+56}Mn adopted levels.                                      
  56MN  N    1                                                                   
@@ -4123,7 +4122,8 @@
  56MN  L 26.60        2+                                                    X   
  56MN  G 26.60                                                                  
  56MN  L 212.03       4+                                                        
- 56MN  G 212.02       1.7    3                                                  
+ 56MN  G 212.02                                                                 
+ 56MN cG $Percent=1.7 {I3}                                                      
  56MN cG E$transitions in {+54}Mn and {+56}Mn are too close to distinguish      
  56MN2cG (2006Me08)                                                             
  56MN cG RI$|<30% of |g-ray yield in {+56}Mn due to known cascading from        
@@ -7293,9 +7293,10 @@
  56FE2 H CUT=29-Oct-2009$                                                       
  56FE c  E=72 MeV, measured |s(E({+16}O),|q), DWBA analyses.                    
  56FE cL L         Based on |s(|q) fits with DWBA.                              
- 56FE CL S$LABEL=DS/DW, MB/SR                                                   
- 56FE  L 0                                                      0.048           
- 56FE  L 840       40                                           0.048           
+ 56FE  L 0                                                                      
+ 56FE cL $d|s/d|W,=0.048                                                        
+ 56FE  L 840       40                                                           
+ 56FE cL $d|s/d|W,=0.048                                                        
 
  56FE    59CO(P,A)                     1966BR05,1963BA33,1967BR1311NDS    201105
  56FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, YANG DONG$CIT=NDS 112, 1513 (2011)$     
@@ -7405,9 +7406,10 @@
  56FE c  The authors noted that in-spite of a large (n,|a) cross section        
  56FE2c  there is no positive indication for the existence of (n,|g|a) process. 
  56FE c  Other: 1974Ei01.                                                       
- 56FE CL S$LABEL=SIGMA(EA), b                                                   
- 56FE  L 0                                                       1.31     11    
- 56FE  L 847                                                     0.188    16    
+ 56FE  L 0                                                                      
+ 56FE cL $|s(E|a),=1.31 {I11}                                                   
+ 56FE  L 847                                                                    
+ 56FE cL $|s(E|a),=0.188 {I16}                                                  
 
  56FE    60NI(P,XG), (E,E'AG), (G,A)   1982LA13,1980VO10,1975SUZS11NDS    201105
  56FE  H TYP=FUL$AUT=HUO JUNDE, HUO SU, YANG DONG$CIT=NDS 112, 1513 (2011)$     
@@ -9990,7 +9992,7 @@
  56COS E EAV=65 5 $CK=0.8860 $CL=0.09584 $CM+=0.01668                           
  56CO  G 811.85    3 86.0    9 M1(+E2)   -0.02   2                           C  
  56CO3 G EKC+ELC=0.00020 4$ ECC=0.00026 (1965Oh01)                              
- 56COB G BM1W>0.00041?                                                          
+ 56COB G BM1W>0.00041                                                           
  56CO  L  1450.69   50+                1.58 NS   6                              
  56CO cL T         weighted average of 1.57 ns {I7} (1974Ho25) and 1.61 ns {I10}
  56CO2cL (1963We06).                                                            
@@ -11869,11 +11871,12 @@
  56NI5c  gas). Measured charged particles using Maya detector and Si detectors, 
  56NI6c  SPEG spectrometer. Angular distributions measured from  3|' to 7|'.    
  56NI7c  DWBA and RPA analyses.                                                 
- 56NI CL S$LABEL=%^EWSR                                                         
  56NI cL S$ EWSR=energy weighted sum rule                                       
- 56NI  L 16.2E3    5                                     2        76      13    
+ 56NI  L 16.2E3    5                                     2                      
+ 56NI cL $%EWSR=76 {I13}                                                        
  56NI cL E$ Giant quadrupole resonance (GQR)                                    
- 56NI  L 19.3E3    5                                     0       136      27    
+ 56NI  L 19.3E3    5                                     0                      
+ 56NI cL $%EWSR=136 {I27}                                                       
  56NI cL E$ Giant monopole resonance (GMR)                                      
 
  56NI    COULOMB EXCITATION            2004YU10                  11NDS    201105
