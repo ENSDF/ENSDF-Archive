@@ -1148,15 +1148,19 @@
  70CU2 H CUT=1-Jul-2016$                                                        
  70CU c  E(t)=24 MeV. Measured |s(|q) using Q3D spectrometer and 1 m long       
  70CU2c  helical cathode proportional counter (FWHM=10 keV).                    
- 70CU CL S$LABEL=|s{-rel}                                                       
  70CU cL S$Arbitrary units measured at |q=30|'.                                 
  70CU cL E(a)$Strongly excited states proposed to have dominant                 
  70CU2cL |p2p{-3/2}|n1g{-9/2} configuration.                                    
- 70CU  L 0.0                                                     8.08       a   
- 70CU  L 100       6                                             5.84       a   
- 70CU  L 226       6                                             6.50       a   
- 70CU  L 366       6                                             1.28           
- 70CU  L 506       6                                             2.85           
+ 70CU  L 0.0                                                                a   
+ 70CU cL $|s{-rel}=8.08                                                         
+ 70CU  L 100       6                                                        a   
+ 70CU cL $|s{-rel}=5.84                                                         
+ 70CU  L 226       6                                                        a   
+ 70CU cL $|s{-rel}=6.50                                                         
+ 70CU  L 366       6                                                            
+ 70CU cL $|s{-rel}=1.28                                                         
+ 70CU  L 506       6                                                            
+ 70CU cL $|s{-rel}=2.85                                                         
 
  70ZN    ADOPTED LEVELS, GAMMAS                                  16NDS    201609
  70ZN  H TYP=FUL$AUT=G. G~URDAL, E.A. MCCUTCHAN$CIT=NDS 136, 1 (2016)$          
@@ -2226,20 +2230,23 @@
  70ZN2c  1973An28; (pol p,p'): 1985MaZO                                         
  70ZN cL E$From 1987Ja05.                                                       
  70ZN cL L$From DWBA analysis in 1987Ja05.                                      
- 70ZN CL S$LABEL=d|s/d|W (76|')                                                 
  70ZN cL S$From 1967Ca15 in units of mb/sr.                                     
  70ZN cL E(A)$Doublet                                                           
  70ZN PN                                                                     1  
  70ZN  L 0                                              0                       
- 70ZN  L 886       5                                    2        0.339          
+ 70ZN  L 886       5                                    2                       
+ 70ZN cL $d|s/d|W=0.339                                                         
  70ZN cL B2$0.20 (1993Mo15), 0.229 (1968Le23), 0.240 {I17} (1987Ja05)           
  70ZN cL J$analyzing power consistent with J|p=2+ (1993Mo15).                   
- 70ZN  L 1554      5                                    (1)+2    0.015      A   
+ 70ZN  L 1554      5                                    (1)+2               A   
+ 70ZN cL $d|s/d|W=0.015                                                         
  70ZN cL E$other: 1560 {I20} (1967Ca15).                                        
- 70ZN  L 1764      5                                             0.083          
+ 70ZN  L 1764      5                                                            
+ 70ZN cL $d|s/d|W=0.083                                                         
  70ZN cL E$other: 1760 {I20} (1967Ca15).                                        
  70ZN  L 1790      5                                                            
- 70ZN  L 1960      5                                    2        0.026          
+ 70ZN  L 1960      5                                    2                       
+ 70ZN cL $d|s/d|W=0.026                                                         
  70ZN cL E$other: 1950 {I20} (1967Ca15).                                        
  70ZN  L 2150      5                                                            
  70ZN  L 2375      5                                    2                       
@@ -2247,7 +2254,8 @@
  70ZN  L 2665      5                                    2                       
  70ZN  L 2694      5                                    4                       
  70ZN  L 2805      5                                                            
- 70ZN  L 2863      5                                    3        0.430          
+ 70ZN  L 2863      5                                    3                       
+ 70ZN cL $d|s/d|W=0.430                                                         
  70ZN cL B3$0.20 (1993Mo15), 0.216 (1968Le23), 0.210 {I15} (1987Ja05)           
  70ZN cL J$analyzing power consistent with 3- (1993Mo15)                        
  70ZN cL E$other: 2870 {I20} (1967Ca15).                                        
@@ -2255,22 +2263,26 @@
  70ZN  L 2975      5                                    4                       
  70ZN  L 3042      5                                    5                       
  70ZN  L 3235      5                                    4                       
- 70ZN  L 3328      5                                    (0)      0.062          
+ 70ZN  L 3328      5                                    (0)                     
+ 70ZN cL $d|s/d|W=0.062                                                         
  70ZN cL E$other: 3320 {I20} (1967Ca15).                                        
  70ZN  L 3419      5                                    3                       
- 70ZN  L 3464      5                                    4        0.052          
+ 70ZN  L 3464      5                                    4                       
+ 70ZN cL $d|s/d|W=0.052                                                         
  70ZN cL E$other: 3460 {I20} (1967Ca15).                                        
  70ZN  L 3506      5                                    5                       
  70ZN  L 3635      5                                    2                       
  70ZN  L 3680      5                                                            
- 70ZN  L 3712      5                                    2        0.060          
+ 70ZN  L 3712      5                                    2                       
+ 70ZN cL $d|s/d|W=0.060                                                         
  70ZN cL E$other: 3710 {I25} (1967Ca15).                                        
  70ZN  L 3750      5                                    (1)                     
  70ZN  L 3813      5                                    (1)+4               A   
  70ZN  L 3844      5                                    (1)                     
  70ZN  L 3888      5                                    4                       
  70ZN  L 3948      5                                    (1)                     
- 70ZN  L 4016      10                                   4        0.033          
+ 70ZN  L 4016      10                                   4                       
+ 70ZN cL $d|s/d|W=0.033                                                         
  70ZN cL E$other: 4010 {I30} (1967Ca15).                                        
  70ZN  L 4066      10                                   4                       
  70ZN  L 4136      10                                   2                       
@@ -3728,7 +3740,6 @@
  70GA cG $|a(K)exp normalized to Hager-Seltzer value of 5.86|*10{+-2} for the   
  70GA2cG 187.6|g assumed to be E2; estimated uncertainty in data 10-36%         
  70GA3cG (1984Fe03)                                                             
- 70GA CG TI$LABEL=I|g'                                                          
  70GA cG TI$From 1984Fe03, normalized to I|g(691|g)=100.                        
  70GA cG M$Based on internal conversion data of 1984Fe03, except where noted.   
  70GA cG MR$From |g(|q) in 1973Na17, except where noted.                        
@@ -3824,19 +3835,22 @@
  70GA  L 0.0          1+                                                        
  70GA  L 508.1     1  2+                                                        
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 508.1     1  100       M1                     0.00121   109      7  C  
+ 70GA  G 508.1     1  100       M1                     0.00121               C  
+ 70GA cG $I|g'=109 {I7}                                                         
  70GAX G EKC=9.7E-04 12 (1984Fe03)                                              
  70GA cG M$A{-2}=-0.27 {I5}, A{-4}=+0.05 {I5} (1973Na17).                       
  70GA cG MR$0.00 {I+10-7} from |g(|q) in 1973Na17.                              
  70GA  L 651.1     1  1+,2+                                                     
  70GA cL J$|g(|q) consistent with J=1 or J=2                                    
- 70GA  G 651.2     1  100                                        37       3  C  
+ 70GA  G 651.2     1  100                                                    C  
+ 70GA cG $I|g'=37 {I3}                                                          
  70GA cG M$A{-2}=-0.20 {I5}, A{-4}=+0.05 {I5} (1973Na17).                       
  70GA cG MR$-0.09 {6} or +2.6 {I+6-2} if 651-keV level has J=2, from |g(|q) in  
  70GA2cG 1973Na17.                                                              
  70GA  L 690.9     1  2-                                                        
  70GA cL J$|g(|q) consistent with J=1 or J=2                                    
- 70GA  G 690.8     1  100       E1                               100      10 C  
+ 70GA  G 690.8     1  100       E1                                           C  
+ 70GA cG $I|g'=100 {I10}                                                        
  70GAX G EKC=2.8E-04 10 (1984Fe03)                                              
  70GA cG M$A{-2}=-0.31 {I8}, A{-4}=+0.13 {I8} (1973Na17), A{-2}=-0.30 {I2},     
  70GA2cG A{-4}=+0.05 (1975Hu06)                                                 
@@ -3845,14 +3859,16 @@
  70GA  L 878.6     2  4-                22.7 NS   5                             
  70GA cL T$from |g|g(t) in 1975Hu06.                                            
  70GA cL J$|g(|q) consistent with J=4 (1975Hu06).                               
- 70GA  G 187.6     3  100       E2                               30       5  C  
+ 70GA  G 187.6     3  100       E2                                           C  
+ 70GA cG $I|g'=30 {I5}                                                          
  70GA cG $|a(K) exp normalized to Hager Seltzer value for pure E2,              
  70GA2cG |a(K)=0.0586 (1984Fe03).                                               
  70GA cG M$A{-2}=+0.17 {I10}, A{-4}=+0.08 {I9} (1973Na17).                      
  70GA cG MR$|d(O/Q)=0.00 {I+9-14} from |g(|q) in 1973Na17.                      
  70GA  L 901.3     1  1+,2+,3+                                                  
  70GA cL J$|g(|q) consistent with J=1-4.                                        
- 70GA  G 393.1     1  100    9  M1+E2     0.7    LT              14.1     13    
+ 70GA  G 393.1     1  100    9  M1+E2     0.7    LT                             
+ 70GA cG $I|g'=14.1 {I13}                                                       
  70GAX G EKC=2.2E-03 4 (1984Fe03)                                               
  70GA cG M$A{-2}=+0.20 {I5}, A{-4}=-0.02 {I5} (1973Na17).                       
  70GA cG MR$from |a(K)exp.                                                      
@@ -3860,121 +3876,159 @@
  70GAF G FLAG=n                                                                 
  70GA  L 995.4     1  2+                                                        
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 344.5     2  50     13 M1                               1.1      1     
+ 70GA  G 344.5     2  50     13 M1                                              
+ 70GA cG $I|g'=1.1 {I1}                                                         
  70GAX G EKC=2.6E-03 8 (1984Fe03)                                               
  70GA cG M$A{-2}=-0.27 {I9}, A{-4}=+0.14 {I9} (1973Na17).                       
  70GA cG MR$+0.1 {I2} from |g(|q) in 1973Na17.                                  
- 70GA  G 487.2     1  100    9                                   7.6      LT    
- 70GA  G 995.9     3  66     11                                  4.4      7     
+ 70GA  G 487.2     1  100    9                                                  
+ 70GA cG $I|g'=7.6 {ILT}                                                        
+ 70GA  G 995.9     3  66     11                                                 
+ 70GA cG $I|g'=4.4 {I7}                                                         
  70GA cG M$A{-2}=-0.35 {I3}, A{-4}=+0.07 {I3} (1973Na17).                       
  70GA cG MR$0.34 {I9} or 1.2 {I2} from |g(|q) in 1973Na17.                      
  70GA  L 1002.6    10                                                           
- 70GA  G 1002.8    10 100                                        1        LT    
+ 70GA  G 1002.8    10 100                                                       
+ 70GA cG $I|g'=1 {ILT}                                                          
  70GA  L 1009.2    10                                                           
- 70GA  G 1009.2    10 100                                        4.8      13    
+ 70GA  G 1009.2    10 100                                                       
+ 70GA cG $I|g'=4.8 {I13}                                                        
  70GAF G FLAG=n                                                                 
  70GA cG TI$summed intensity for 1009.2 and 1010.3 doublet.                     
  70GA  L 1009.5    2  1+,2+,3+                                                  
  70GA cL J$|g(|q) consistent with J=1,2,3                                       
- 70GA  G 318.5     2  100       D+Q                              19.8     LT    
+ 70GA  G 318.5     2  100       D+Q                                             
+ 70GA cG $I|g'=19.8 {ILT}                                                       
  70GAX G EKC=3.8E-3 10 (1984Fe03)                                               
  70GA cG M$A{-2}=-0.10 {I3}, A{-4}=-0.06 {I3} (1973Na17).                       
  70GA cG M$M1 or E1+M2 from |a(K)exp (1984Fe03). Decay scheme requires E1+M2    
- 70GA  G 1010.3    10 24                                         4.8      13    
+ 70GA  G 1010.3    10 24                                                        
+ 70GA cG $I|g'=4.8 {I13}                                                        
  70GAF G FLAG=n                                                                 
  70GA cG TI$summed intensity for 1009.2 and 1010.3 doublet.                     
  70GA  L 1014.9    1  1+,2+,3+                                                  
  70GA cL J$|g(|q) consistent with J=1,2,3                                       
- 70GA  G 363.8     1  45        M1                               4.0      2     
+ 70GA  G 363.8     1  45        M1                                              
+ 70GA cG $I|g'=4.0 {I2}                                                         
  70GAX G EKC=2.2E-03 5 (1984Fe03)                                               
  70GA cG M$A{-2}=-0.05 {I3}, A{-4}=+0.03 {I3} (1973Na17).                       
- 70GA  G 1014.4    6  100                                        8.8      LT   ?
+ 70GA  G 1014.4    6  100                                                      ?
+ 70GA cG $I|g'=8.8 {ILT}                                                        
  70GAF G FLAG=n                                                                 
  70GA  L 1023.9    1  2+,3+                                                     
  70GA cL J$|g(|q) consistent with J=2,3                                         
- 70GA  G 515.7     1  100    6                                   6.2      13    
+ 70GA  G 515.7     1  100    6                                                  
+ 70GA cG $I|g'=6.2 {I13}                                                        
  70GA cG M$A{-2}=-0.22 {I3}, A{-4}=-0.02 {I3} (1973Na17).                       
- 70GA  G 1023.3    5  10     6                                   0.6      2     
+ 70GA  G 1023.3    5  10     6                                                  
+ 70GA cG $I|g'=0.6 {I2}                                                         
  70GA  L 1033.5    2  (5)-                                                      
- 70GA  G 154.9     1  100       D                                7.7      4  C  
+ 70GA  G 154.9     1  100       D                                            C  
+ 70GA cG $I|g'=7.7 {I4}                                                         
  70GAX G EKC=1.4E-02 5 (1984Fe03)                                               
  70GA  L 1101.5    2  2-,3-,4-                                                  
  70GA cL J$|g(|q) consistent with J=1-4                                         
- 70GA  G 410.6     2  100                                        3.5      2     
+ 70GA  G 410.6     2  100                                                       
+ 70GA cG $I|g'=3.5 {I2}                                                         
  70GA cG M$A{-2}=+0.21 {I16}, A{-4}=-0.11 {I15} (1973Na17).                     
  70GA  L 1135.4    1  1,2                                                       
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 444.3     4  12     5                                   2.6      2     
+ 70GA  G 444.3     4  12     5                                                  
+ 70GA cG $I|g'=2.6 {I2}                                                         
  70GA cG M$A{-2}=-0.03 {I8}, A{-4}=-0.16 {I9} (1973Na17).                       
- 70GA  G 1135.4    1  100    5                                   17.3     28    
+ 70GA  G 1135.4    1  100    5                                                  
+ 70GA cG $I|g'=17.3 {I28}                                                       
  70GA cG M$A{-2}=+0.08 {I1}, A{-4}=-0.03 {I2} (1973Na17).                       
  70GA  L 1140.4    1  1,2                                                       
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 632.3     2  49     5                                   4.5      4     
+ 70GA  G 632.3     2  49     5                                                  
+ 70GA cG $I|g'=4.5 {I4}                                                         
  70GA cG M$A{-2}=+0.06 {I8}, A{-4}=-0.06 {I7} (1973Na17).                       
- 70GA  G 1140.4    1  100    5                                   11.8     20    
+ 70GA  G 1140.4    1  100    5                                                  
+ 70GA cG $I|g'=11.8 {I20}                                                       
  70GA cG M$A{-2}=-0.03 {I2}, A{-4}=+0.01 {I2} (1973Na17).                       
  70GA  L 1203.8    2  2+                220 FS    GT                            
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 1203.8    2  100       D+Q       -0.10  7               8.2      LT    
+ 70GA  G 1203.8    2  100       D+Q       -0.10  7                              
+ 70GA cG $I|g'=8.2 {ILT}                                                        
  70GA cG M$A{-2}=-0.36 {I4}, A{-4}=-0.16 {I4} (1973Na17).                       
  70GA  L 1236.1       (6)-                                                      
- 70GA  G 203.2     2  100                                        1.1      1    ?
+ 70GA  G 203.2     2  100                                                      ?
+ 70GA cG $I|g'=1.1 {I1}                                                         
  70GA  L 1244.5       2                 500 FS    GT                            
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 1244.6    1  100       D+Q       -0.05  4               10.7     20    
+ 70GA  G 1244.6    1  100       D+Q       -0.05  4                              
+ 70GA cG $I|g'=10.7 {I20}                                                       
  70GA cG M$A{-2}=-0.37 {I6}, A{-4}=-0.05 {I5} (1973Na17).                       
  70GA  L 1253.1    2  3-,4-                                                     
  70GA cL J$|g(|q) consistent with J=1-4.                                        
- 70GA  G 374.5     1  100    6  M1                               9.3      6     
+ 70GA  G 374.5     1  100    6  M1                                              
+ 70GA cG $I|g'=9.3 {I6}                                                         
  70GAX G EKC=2.1E-03 5 (1984Fe03)                                               
  70GA cG M$A{-2}=-0.10 {I7}, A{-4}=-0.09 {I7} (1973Na17).                       
- 70GA  G 561.7     4  12     6                                   3.1      3     
+ 70GA  G 561.7     4  12     6                                                  
+ 70GA cG $I|g'=3.1 {I3}                                                         
  70GA  L 1258.7    2  1+ TO 4+                                                  
- 70GA  G 234.8     1  100       M1                               2.2      3     
+ 70GA  G 234.8     1  100       M1                                              
+ 70GA cG $I|g'=2.2 {I3}                                                         
  70GAX G EKC=7.3E-03 17 (1984Fe03)                                              
- 70GA  G 608.5     5                                             1.6      LT   ?
+ 70GA  G 608.5     5                                                           ?
+ 70GA cG $I|g'=1.6 {ILT}                                                        
  70GAF G FLAG=n                                                                 
  70GA  L 1305.8    2                                                            
  70GA cL J$|g(|q) consistent with J=1-4.                                        
- 70GA  G 426.8     2  72     7                                   3.4      3     
+ 70GA  G 426.8     2  72     7                                                  
+ 70GA cG $I|g'=3.4 {I3}                                                         
  70GA cG M$A{-2}=-0.24 {I9}, A{-4}=-0.08 {I9} (1973Na17).                       
- 70GA  G 798.6     3  100    7                                   5.1      6     
+ 70GA  G 798.6     3  100    7                                                  
+ 70GA cG $I|g'=5.1 {I6}                                                         
  70GA  L 1307.0    4                                                            
- 70GA  G 1307.0    4  100                                        3.4      4     
+ 70GA  G 1307.0    4  100                                                       
+ 70GA cG $I|g'=3.4 {I4}                                                         
  70GA  L 1312.1    3  1+,2+             170 FS   +50-25                         
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 1312.1    3  100                                        11.7     13    
+ 70GA  G 1312.1    3  100                                                       
+ 70GA cG $I|g'=11.7 {I13}                                                       
  70GA cG M$A{-2}=-0.02 {I3}, A{-4}=0.00 {I3} (1973Na17).                        
  70GA  L 1336.6    2  2-                                                        
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 645.7     2  100    4  D+Q       +1.8   3               11.0     10    
+ 70GA  G 645.7     2  100    4  D+Q       +1.8   3                              
+ 70GA cG $I|g'=11.0 {I10}                                                       
  70GA cG M$A{-2}=+0.25 {I4}, A{-4}=+0.06 {I3} (1973Na17).                       
- 70GA  G 1337.0    10 9      4  D+Q       +0.51  27              0.8      LT    
+ 70GA  G 1337.0    10 9      4  D+Q       +0.51  27                             
+ 70GA cG $I|g'=0.8 {ILT}                                                        
  70GA cG M$A{-2}=+0.28 {I9}, A{-4}=-0.15 {I10} (1973Na17).                      
  70GA  L 1359.4    2  2+                                                        
  70GA cL J$|g(|q) gives J=2                                                     
  70GA  G 708.6     10                                                          ?
  70GAF G FLAG=n                                                                 
- 70GA  G 851.1     2  100    13 D+Q       -0.19  2               4.5      6     
+ 70GA  G 851.1     2  100    13 D+Q       -0.19  2                              
+ 70GA cG $I|g'=4.5 {I6}                                                         
  70GA cG M$A{-2}=+0.10 {I1}, A{-4}=-0.01 {I1} (1973Na17).                       
- 70GA  G 1359.8    4  59     8  D+Q       +0.20  8               4.0      5     
+ 70GA  G 1359.8    4  59     8  D+Q       +0.20  8                              
+ 70GA cG $I|g'=4.0 {I5}                                                         
  70GA cG M$A{-2}=+0.03 {I4}, A{-4}=-0.07 {I5} (1973Na17).                       
  70GA  L 1413.0    3                                                            
- 70GA  G 904.9     3  100                                        1.5      3     
+ 70GA  G 904.9     3  100                                                       
+ 70GA cG $I|g'=1.5 {I3}                                                         
  70GA  L 1445.9    2  1+,2+             0.27 PS   +56-9                         
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 755.0     2  9      2                                   4.5      4     
- 70GA  G 794.6     10 2      2                                   1.0      3     
+ 70GA  G 755.0     2  9      2                                                  
+ 70GA cG $I|g'=4.5 {I4}                                                         
+ 70GA  G 794.6     10 2      2                                                  
+ 70GA cG $I|g'=1.0 {I3}                                                         
  70GA  G 1446.1    5  100    10                                                 
  70GAF G FLAG=n                                                                 
  70GA cG M$A{-2}=-0.01 {I2}, A{-4}=-0.02 {I2} (1973Na17).                       
  70GA  L 1456.4    2  1+,2+                                                     
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 432.3     8  25     7                                   1        LT    
+ 70GA  G 432.3     8  25     7                                                  
+ 70GA cG $I|g'=1 {ILT}                                                          
  70GAF G FLAG=n                                                                 
- 70GA  G 554.3     5                                             9.3      LT    
- 70GA  G 948.5     3  14     6                                   1.4      3     
+ 70GA  G 554.3     5                                                            
+ 70GA cG $I|g'=9.3 {ILT}                                                        
+ 70GA  G 948.5     3  14     6                                                  
+ 70GA cG $I|g'=1.4 {I3}                                                         
  70GA cG E$no placement given in Table 1 of 1973Na17, however, |g ray is        
  70GA2cG placed in Figure 2.                                                    
  70GA  G 1456.6    8  100    7                                                  
@@ -3987,7 +4041,8 @@
  70GA cG $A{-2}=+0.02 {I3}, A{-4}=-0.04 {I3} (1973Na17).                        
  70GA  L 1518.3    3  1+,2+                                                     
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 867.0     3  37     5                                   1.1      4     
+ 70GA  G 867.0     3  37     5                                                  
+ 70GA cG $I|g'=1.1 {I4}                                                         
  70GA cG E$no placement given in Table 1 of 1973Na17, however, |g ray is        
  70GA2cG placed in Figure 2.                                                    
  70GA  G 1518.7    6  100    10                                                 
@@ -4004,7 +4059,8 @@
  70GA cG M$A{-2}=+0.34 {I5}, A{-4}=-0.12 {I6} (1973Na17).                       
  70GA  L 1553.9    6  2+                                                        
  70GA cL J$|g(|q) gives J=2                                                     
- 70GA  G 1045.3    8  100    10 D+Q                              6.8      10    
+ 70GA  G 1045.3    8  100    10 D+Q                                             
+ 70GA cG $I|g'=6.8 {I10}                                                        
  70GAF G FLAG=n                                                                 
  70GA cG M$A{-2}=+0.17 {I3}, A{-4}=-0.01 {I3} (1973Na17).                       
  70GA cG MR$=0.12 {I6} or +2.93 {I3} from |g(|q) in 1973Na17                    
@@ -4013,7 +4069,8 @@
  70GA cG M$A{-2}=+0.00 {I7}, A{-4}=+0.10 {I7} (1973Na17).                       
  70GA  L 1621.0    5  1-,2-                                                     
  70GA cL J$|g(|q) consistent with J=1,2                                         
- 70GA  G 930.4     6  4      4                                   0.6      2     
+ 70GA  G 930.4     6  4      4                                                  
+ 70GA cG $I|g'=0.6 {I2}                                                         
  70GA  G 969.5     10 92     9                                                  
  70GAF G FLAG=n                                                                 
  70GA  G 1620.5    8  100    10                                                 
@@ -4021,9 +4078,11 @@
  70GA cG M$A{-2}=+0.09 {I4}, A{-4}=-0.07 {I5} (1973Na17).                       
  70GA  L 1633.5    2  1,2,3                                                     
  70GA cL J$|g(|q) consistent with J=1,2,3                                       
- 70GA  G 982.2     10 57     7                                   2.7      5     
+ 70GA  G 982.2     10 57     7                                                  
+ 70GA cG $I|g'=2.7 {I5}                                                         
  70GAF G FLAG=n                                                                 
- 70GA  G 1125.4    2  100    10                                  5.0      8     
+ 70GA  G 1125.4    2  100    10                                                 
+ 70GA cG $I|g'=5.0 {I8}                                                         
  70GA cG M$A{-2}=-0.09 {I4}, A{-4}=+0.01 {I4} (1973Na17).                       
  70GA  G 1633.1    10 28     6                                                  
  70GAF G FLAG=n                                                                 
@@ -5748,7 +5807,6 @@
  70GE cG RI$Relative photon intensity at E({+7}Li)=18 MeV with I|g(1040|g)=100  
  70GE2cG (1977Ro28)                                                             
  70GE cG MR$From |g(|q) in 1977Ro28                                             
- 70GE CG TI$LABEL=I|g'                                                          
  70GE cG TI$From 2010Su05, normalized to I|g(1040|g)=100.                       
  70GE cG M$From |g(|q) (1977Ro28) and linear polarization data (1978RoZS),      
  70GE2cG except where noted.                                                    
@@ -5773,209 +5831,269 @@
  70GE  L 0.0          0+                                                    C   
  70GE  L 1039.6    3  2+                5 PS      GT                        C   
  70GEF L FLAG=F                                                                 
- 70GE  G 1039.6    4  100       E2                               100      10    
+ 70GE  G 1039.6    4  100       E2                                              
+ 70GE cG $I|g'=100 {I10}                                                        
  70GE  L 1215.9    6  0+                                                    B   
  70GEF L FLAG=A                                                                 
- 70GE  G 176                                                     2.65     20    
+ 70GE  G 176                                                                    
+ 70GE cG $I|g'=2.65 {I20}                                                       
  70GEF G FLAG=A                                                                 
  70GE  L 1708.2    3  2+                7 PS      GT                        G   
  70GE cL J$J=2 from |g(|q).                                                     
- 70GE  G 492                                                     0.86     7     
+ 70GE  G 492                                                                    
+ 70GE cG $I|g'=0.86 {I7}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 668.1     4  5.1    5  Q                                26.8     23    
+ 70GE  G 668.1     4  5.1    5  Q                                               
+ 70GE cG $I|g'=26.8 {I23}                                                       
  70GE cG M$|DJ = 0 quadrupole transition based on ADO(1) = 1.01 {I5},           
  70GE2cG ADO(2)=0.84 {I4}, ADO(3) =0.93 {I5} (2010Su05)                         
- 70GE  G 1708.3    4  5.7    6  E2                               16.4     13    
+ 70GE  G 1708.3    4  5.7    6  E2                                              
+ 70GE cG $I|g'=16.4 {I13}                                                       
  70GE  L 2153.6    4  4+                4 PS      1                         C   
  70GEF L FLAG=Fp                                                                
- 70GE  G 1114.0    4  39     4  Q                                35       3     
+ 70GE  G 1114.0    4  39     4  Q                                               
+ 70GE cG $I|g'=35 {I3}                                                          
  70GE cG M$ADO(1) = 1.30 {I7}, ADO(2)=1.16 {I6}, ADO(3) =1.20 {I6} (2010Su05)   
  70GE  L 2156.9    4  2+                                                    B   
  70GEF L FLAG=A                                                                 
- 70GE  G 449                    D                                0.35     4     
+ 70GE  G 449                    D                                               
+ 70GE cG $I|g'=0.35 {I4}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$|DJ = 0 dipole transition based on ADO(1)=1.28 {I20}, ADO(2)=1.13    
  70GE2cG {I27}, ADO(3)=1.40 {I23} (2010Su05)                                    
- 70GE  G 941                                                     1.52     12    
+ 70GE  G 941                                                                    
+ 70GE cG $I|g'=1.52 {I12}                                                       
  70GEF G FLAG=A                                                                 
- 70GE  G 1117                                                    4.8      4     
+ 70GE  G 1117                                                                   
+ 70GE cG $I|g'=4.8 {I4}                                                         
  70GEF G FLAG=A                                                                 
- 70GE  G 2156                                                    0.60     6     
+ 70GE  G 2156                                                                   
+ 70GE cG $I|g'=0.60 {I6}                                                        
  70GEF G FLAG=A                                                                 
  70GE  L 2452.1    4  3+                                                        
  70GE cL J$J=1,2,3 from |g(|q).                                                 
- 70GE  G 295                                                     0.05     1     
+ 70GE  G 295                                                                    
+ 70GE cG $I|g'=0.05 {I1}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 298                                                     0.41     6     
+ 70GE  G 298                                                                    
+ 70GE cG $I|g'=0.41 {I6}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 743.8     4  4.5    4  D(+Q)     +0.04  8               22.3     18    
+ 70GE  G 743.8     4  4.5    4  D(+Q)     +0.04  8                              
+ 70GE cG $I|g'=22.3 {I18}                                                       
  70GE cG M$other: D from ADO(1)=1.01 {I5}, ADO(2)=0.85 {I4}, ADO(3)=0.91 {I5}   
  70GE2cG (2010Su05)                                                             
- 70GE  G 1412.6    4  1.4    3  D+Q                              10.6     9     
+ 70GE  G 1412.6    4  1.4    3  D+Q                                             
+ 70GE cG $I|g'=10.6 {I9}                                                        
  70GE cG M$ADO(1)=1.19 {I6}, ADO(2)=1.07 {I6}, ADO(3)=1.06 {I5} (2010Su05)      
  70GE  L 2562.6    4  3-                2.3 PS    5                         E   
  70GEF L FLAG=AG                                                                
  70GE cL J$J=1,2,3 from |g(|q).                                                 
- 70GE  G 405                                                     0.17     2     
+ 70GE  G 405                                                                    
+ 70GE cG $I|g'=0.17 {I2}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 408                                                     0.12     2     
+ 70GE  G 408                                                                    
+ 70GE cG $I|g'=0.12 {I2}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 854                                                     0.25     3     
+ 70GE  G 854                                                                    
+ 70GE cG $I|g'=0.25 {I3}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 1523.1    4  11     1  D(+Q)     +0.02  5               8.7      8     
+ 70GE  G 1523.1    4  11     1  D(+Q)     +0.02  5                              
+ 70GE cG $I|g'=8.7 {I8}                                                         
  70GE cG M$other: D from ADO(1)=0.98 {I5}, ADO(2)=0.99 {I5}, ADO(3)=0.97 {I5}   
  70GE2cG (2010Su05)                                                             
  70GE  L 2807.4    4  4+                                                        
  70GE cL J$J=1-4 from |g(|q).                                                   
- 70GE  G 653                    D                                0.98     11    
+ 70GE  G 653                    D                                               
+ 70GE cG $I|g'=0.98 {I11}                                                       
  70GEF G FLAG=A                                                                 
  70GE cG M$|DJ = 0 dipole transition based on ADO(1)=0.90 {I6}, ADO(2)=0.86     
  70GE2cG {I7}, ADO(3)=0.86 {I6} (2010Su05)                                      
- 70GE  G 1098.8    4  4.2    4  Q                                5.0      5     
+ 70GE  G 1098.8    4  4.2    4  Q                                               
+ 70GE cG $I|g'=5.0 {I5}                                                         
  70GE cG M$ADO(1)=1.37 {I8}, ADO(2)=1.29 {I8}, ADO(3)=1.32 {I8} (2010Su05)      
  70GE  L 3059.6    3  4+                1.0 PS    5                         B   
  70GEF L FLAG=G                                                                 
  70GE cL J$J=1-4 from |g(|q).                                                   
- 70GE  G 251.9     4  0.5    2                                   2.9      2     
- 70GE  G 496.7     4  0.3    1  D                                2.7      2     
+ 70GE  G 251.9     4  0.5    2                                                  
+ 70GE cG $I|g'=2.9 {I2}                                                         
+ 70GE  G 496.7     4  0.3    1  D                                               
+ 70GE cG $I|g'=2.7 {I2}                                                         
  70GE cG M$ADO(1)=0.91 {I5}, ADO(2)=0.74 {I5}, ADO(3)=0.83 {I5} (2010Su05)      
- 70GE  G 607.2     4  0.8    2  D                                4.8      4     
+ 70GE  G 607.2     4  0.8    2  D                                               
+ 70GE cG $I|g'=4.8 {I4}                                                         
  70GE cG M$ADO(1)=1.01 {I5}, ADO(2)=0.89 {I5}, ADO(3)=0.94 {I5} (2010Su05)      
- 70GE  G 902                                                     1.47     12    
+ 70GE  G 902                                                                    
+ 70GE cG $I|g'=1.47 {I12}                                                       
  70GEF G FLAG=A                                                                 
- 70GE  G 906.0     4  1.6    3  D                                7.5      7     
+ 70GE  G 906.0     4  1.6    3  D                                               
+ 70GE cG $I|g'=7.5 {I7}                                                         
  70GE cG M$|DJ = 0 dipole transition based on ADO(1)=1.22 {I6}, ADO(2)=1.10     
  70GE2cG {I6}, ADO(3)=1.14 {I6} (2010Su05)                                      
- 70GE  G 1351                                                    0.47     4     
+ 70GE  G 1351                                                                   
+ 70GE cG $I|g'=0.47 {I4}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 2020.5    4  2.2    4  Q                                11.9     10    
+ 70GE  G 2020.5    4  2.2    4  Q                                               
+ 70GE cG $I|g'=11.9 {I10}                                                       
  70GE cG M$ADO(1)=1.32 {I7}, ADO(2)=1.34 {I7}, ADO(3)=1.39 {I7} (2010Su05)      
  70GE  L 3298.0    5  6+                2.6 PS    6                         C   
  70GEF L FLAG=Gp                                                                
- 70GE  G 1144.5    4  18.0   18 E2                               9.4      9     
+ 70GE  G 1144.5    4  18.0   18 E2                                              
+ 70GE cG $I|g'=9.4 {I9}                                                         
  70GE cG M$other: Q from ADO(1)=1.40 {I7}, ADO(2)=1.53 {I8}, ADO(3)=1.48 {I8}   
  70GE2cG (2010Su05)                                                             
  70GE  L 3417.1    4  5-                14 PS     GT                        E   
  70GEF L FLAG=Gp                                                                
- 70GE  G 357.1     4  3.3    7  D(+Q)     +0.00  4               1.48     12    
+ 70GE  G 357.1     4  3.3    7  D(+Q)     +0.00  4                              
+ 70GE cG $I|g'=1.48 {I12}                                                       
  70GE cG M$other: D from ADO(1)=0.87 {I5}, ADO(2)=0.74 {I5}, ADO(3)=0.82 {I5}   
  70GE2cG (2010Su05)                                                             
- 70GE  G 854.6     4  6.7    7  Q                                2.76     22    
+ 70GE  G 854.6     4  6.7    7  Q                                               
+ 70GE cG $I|g'=2.76 {I22}                                                       
  70GE cG M$ADO(1)=1.25 {I7}, ADO(2)=1.33 {I8}, ADO(3)=1.30 {I8} (2010Su05)      
- 70GE  G 1263.9    4  8.1    8  E1(+M2)   +0.02  2               2.85     24    
+ 70GE  G 1263.9    4  8.1    8  E1(+M2)   +0.02  2                              
+ 70GE cG $I|g'=2.85 {I24}                                                       
  70GE cG M$other: D from ADO(1)=0.91 {I5}, ADO(2)=0.89 {I5}, ADO(3)=0.81 {I4}   
  70GE2cG (2010Su05)                                                             
  70GE  L 3667.6    5  6-                                                    p   
- 70GE  G 250.4     4  9.2    9  D+Q       +0.05  2               3.0      3     
+ 70GE  G 250.4     4  9.2    9  D+Q       +0.05  2                              
+ 70GE cG $I|g'=3.0 {I3}                                                         
  70GE cG M$other: D from ADO(1)=0.85 {I4}, ADO(2)=0.69 {I4}, ADO(3)=0.70 {I4}   
  70GE2cG (2010Su05)                                                             
  70GE  L 3754.0    5  (6)+                                                      
  70GE cL J$J=2-6 from |g(|q).                                                   
- 70GE  G 456                                                     0.19     2     
+ 70GE  G 456                                                                    
+ 70GE cG $I|g'=0.19 {I2}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 946.7     4  1.7    3  Q                                1.04     9     
+ 70GE  G 946.7     4  1.7    3  Q                                               
+ 70GE cG $I|g'=1.04 {I9}                                                        
  70GE cG M$other: Q from ADO(1)=1.46 {I17}, ADO(2)=1.67 {I23}, ADO(3)=1.81      
  70GE2cG {I21} (2010Su05). Other: D+Q from 1977Ro28 based on |d=+0.38 {I8}      
  70GE  L 3956.0    5  7-                                                        
  70GE cL J$J=5,6,7 from |g(|q)                                                  
- 70GE  G 288.2     4  6.4    6  D+Q       +0.13  1               2.65     22    
+ 70GE  G 288.2     4  6.4    6  D+Q       +0.13  1                              
+ 70GE cG $I|g'=2.65 {I22}                                                       
  70GE cG M$other: D from ADO(1)=0.97 {I5}, ADO(2)=0.83 {I4}, ADO(3)=0.84 {I4}   
  70GE2cG (2010Su05)                                                             
- 70GE  G 539                                                     0.09     2     
+ 70GE  G 539                                                                    
+ 70GE cG $I|g'=0.09 {I2}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 658.1     4  1.2    2  D(+Q)     +0.02  5               0.97     9     
+ 70GE  G 658.1     4  1.2    2  D(+Q)     +0.02  5                              
+ 70GE cG $I|g'=0.97 {I9}                                                        
  70GE cG M$other: D from ADO(1)=0.78 {I5}, ADO(2)=0.65 {I6}, ADO(3)=0.65 {I5}   
  70GE2cG (2010Su05)                                                             
  70GE  L 4104.3    6  6+                                                    B   
  70GEF L FLAG=A                                                                 
- 70GE  G 688                                                     0.24     2     
+ 70GE  G 688                                                                    
+ 70GE cG $I|g'=0.24 {I2}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 1045                                                    3.3      3     
+ 70GE  G 1045                                                                   
+ 70GE cG $I|g'=3.3 {I3}                                                         
  70GEF G FLAG=A                                                                 
- 70GE  G 1295                   Q                                0.49     4     
+ 70GE  G 1295                   Q                                               
+ 70GE cG $I|g'=0.49 {I4}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1)=1.27 {I12}, ADO(2)=1.78 {I23}, ADO(3)=1.28 {I14} (2010Su05)   
- 70GE  G 1948                                                    0.18     2     
+ 70GE  G 1948                                                                   
+ 70GE cG $I|g'=0.18 {I2}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG E$1948|g populates 2156.9 keV 2+ state according to level scheme.      
  70GE2cG Placement of 1948|g is questionable due to |DJ.                        
  70GE  L 4204.8    6  8+                                                    C   
  70GEF L FLAG=p                                                                 
- 70GE  G 250                                                     0.44     4     
+ 70GE  G 250                                                                    
+ 70GE cG $I|g'=0.44 {I4}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 451                                                     0.16     1     
+ 70GE  G 451                                                                    
+ 70GE cG $I|g'=0.16 {I1}                                                        
  70GEF G FLAG=A                                                                 
- 70GE  G 906.6     4  5.9    6  E2                               8.2      7     
+ 70GE  G 906.6     4  5.9    6  E2                                              
+ 70GE cG $I|g'=8.2 {I7}                                                         
  70GE cG M$other: Q from ADO(1)=1.27 {I6}, ADO(2)=1.17 {I6}, ADO(3)=1.24 {I6}   
  70GE2cG (2010Su05)                                                             
  70GE  L 4300.2    5  6-,7-,8-                                              E   
  70GE cL J$J=5-9 from |g(|q).                                                   
- 70GE  G 344.1     4  1.1    2  D(+Q)     +0.1   3               0.72     6     
+ 70GE  G 344.1     4  1.1    2  D(+Q)     +0.1   3                              
+ 70GE cG $I|g'=0.72 {I6}                                                        
  70GE cG M$other: |DJ=0 d from ADO(1)=1.27 {I9}, ADO(2)=1.39 {I11},             
  70GE2cG ADO(3)=1.40 {I10} (2010Su05)                                           
- 70GE  G 883                    Q                                0.77     6     
+ 70GE  G 883                    Q                                               
+ 70GE cG $I|g'=0.77 {I6}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1)=1.28 {I14}, ADO(2)=1.15 {I16}, ADO(3)=1.34 {I15} (2010Su05)   
- 70GE  G 1002.4    4  1.5    3  D+Q       +0.11  2               0.98     9     
+ 70GE  G 1002.4    4  1.5    3  D+Q       +0.11  2                              
+ 70GE cG $I|g'=0.98 {I9}                                                        
  70GE cG M$other: D from ADO(1)=0.86 {I6}, ADO(2)=0.90 {I8}, ADO(3)=0.76 {I6}   
  70GE2cG (2010Su05)                                                             
  70GE  L 4432.7    6  8+                                                        
  70GE cL J$J=4-8 from |g(|q). J=7-9 from yield function in 1977Ro28.            
- 70GE  G 679                                                     0.12     2     
- 70GE  G 1134.6    4  5.4    5  Q                                2.9      3     
+ 70GE  G 679                                                                    
+ 70GE cG $I|g'=0.12 {I2}                                                        
+ 70GE  G 1134.6    4  5.4    5  Q                                               
+ 70GE cG $I|g'=2.9 {I3}                                                         
  70GE cG M$ADO(1)=1.07 {I6}, ADO(2)=1.13 {I7}, ADO(3)=1.15 {I6} (2010Su05)      
  70GE  L 4852.8    6  8(-)                                                      
  70GE cL J$J=6,8 from |g(|q).                                                   
- 70GE  G 896.8     4  1.2    2  D+Q       +1.1   3               1.16     10    
+ 70GE  G 896.8     4  1.2    2  D+Q       +1.1   3                              
+ 70GE cG $I|g'=1.16 {I10}                                                       
  70GE cG M$other: D from ADO(1)=0.69 {I7}, ADO(2)=0.75 {I10}, ADO(3)=0.86 {I9}  
  70GE2cG (2010Su05)                                                             
  70GE  L 5244.8    11 10+                                                   C   
  70GEF L FLAG=A                                                                 
- 70GE  G 1040                   Q                                5.8      6     
+ 70GE  G 1040                   Q                                               
+ 70GE cG $I|g'=5.8 {I6}                                                         
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1) = 1.21 {I6}, ADO(2)=1.16 {I6}, ADO(3)=1.16 {I6} (2010Su05)    
  70GE  L 5300.1    6  9(-)                                                      
  70GE cL J$J|p=5,6-,7-,8- from |g(|q); J=6-8 from yield function in 1977Ro28.   
- 70GE  G 1344.1    4  0.6    2  Q                                0.88     8     
+ 70GE  G 1344.1    4  0.6    2  Q                                               
+ 70GE cG $I|g'=0.88 {I8}                                                        
  70GE cG M$ADO(1)=1.25 {I20}, ADO(2)=1.72 {I33}, ADO(3)=1.89 {I25} (2010Su05).  
  70GE  L 5436.3    12 8+                                                    B   
  70GEF L FLAG=A                                                                 
- 70GE  G 1332                   Q                                0.47     5     
+ 70GE  G 1332                   Q                                               
+ 70GE cG $I|g'=0.47 {I5}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1) =1.39 {I10}, ADO(2)=1.91 {I15}, ADO(3)=1.45 {I11} (2010Su05)  
  70GE  L 5541.0    7  9+                                                        
- 70GE  G 1108.3    4  1.7    3  D                                1.54     16    
+ 70GE  G 1108.3    4  1.7    3  D                                               
+ 70GE cG $I|g'=1.54 {I16}                                                       
  70GE cG M$ADO(1)=0.81 {I5}, ADO(2)=0.57 {I5}, ADO(3)=0.47 {I3} (2010Su05)      
  70GE  L 5553.4    6  9(-)                                                  E   
  70GEF L FLAG=A                                                                 
- 70GE  G 1253.2    4  0.4    1  Q                                1.16     10    
+ 70GE  G 1253.2    4  0.4    1  Q                                               
+ 70GE cG $I|g'=1.16 {I10}                                                       
  70GEF G FLAG=A                                                                 
  70GE cG E$placement from 2010Su05. 1253|g is placed from a 4551-keV, J=(8)     
  70GE2cG level in 1977Ro28.                                                     
  70GE cG M$ADO(1)=1.21 {I7}, ADO(2)=1.52 {I10}, ADO(3)=1.35 {I8} (2010Su05)     
  70GE  L 6506.5    12 11(-)                                                 E   
  70GEF L FLAG=A                                                                 
- 70GE  G 953                    Q                                1.02     9     
+ 70GE  G 953                    Q                                               
+ 70GE cG $I|g'=1.02 {I9}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1) =1.25 {I8}, ADO(2)=1.69 {I12}, ADO(3)=1.45 {I10} in 2010Su05. 
  70GE  L 6573.1    12 11(-)                                                 A   
- 70GE  G 1273                   Q                                0.42     4     
+ 70GE  G 1273                   Q                                               
+ 70GE cG $I|g'=0.42 {I4}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1)=1.39 {I8}, ADO(2)=1.26 {I10}, ADO(3)=1.17 {I8} for 1273 +     
  70GE2cG 1273 unresolved doublet (2010Su05)                                     
  70GE  L 6720.9    15 12+                                                   C   
  70GEF L FLAG=A                                                                 
- 70GE  G 1476                   Q                                0.26     2     
+ 70GE  G 1476                   Q                                               
+ 70GE cG $I|g'=0.26 {I2}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1) =1.39 {I9}, ADO(2)=1.90 {I14}, ADO(3)=1.66 {I11} (2010Su05)   
  70GE  L 7132.5    16 13(-)                                                 E   
  70GEF L FLAG=A                                                                 
- 70GE  G 626                    Q                                0.82     7     
+ 70GE  G 626                    Q                                               
+ 70GE cG $I|g'=0.82 {I7}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG M$ADO(1)=1.16 {I7}, ADO(2)=1.30 {I8}, ADO(3)=1.20 {I7} (2010Su05)      
  70GE  L 8404.5    18 15(-)                                                 E   
  70GEF L FLAG=A                                                                 
- 70GE  G 1272                                                    0.24     4     
+ 70GE  G 1272                                                                   
+ 70GE cG $I|g'=0.24 {I4}                                                        
  70GEF G FLAG=A                                                                 
  70GE cG $ADO(1)=1.39 {I8}, ADO(2)=1.26 {I10}, ADO(3)=1.17 {I8} for 1273 +      
  70GE2cG 1273 unresolved doublet (2010Su05)                                     
