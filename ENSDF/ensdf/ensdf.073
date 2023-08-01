@@ -790,13 +790,16 @@
  73ZN c  1984Be10: E=72 MeV. Measured |s(|q), average cross sections            
  73ZN cL J$From HFB (Hartree-Fock-Bogoliubov) calculations, the low-lying       
  73ZN2cL levels are expected to be 1/2-, 5/2+, 5/2- and 3/2+ (1984Be10)         
- 73ZN CL S$LABEL=d|s/d|W mb/sr                                                  
  73ZN cL S$for |q(c.m.)=11|'-17|'                                               
- 73ZN  L 0             (1/2)-                                    0.020    4     
+ 73ZN  L 0             (1/2)-                                                   
+ 73ZN cL $d|s/d|W=0.020 {I4}                                                    
  73ZN cL J$1/2- from Adopted Levels                                             
- 73ZN  L 280       40                                            0.028    3     
- 73ZN  L 500       40                                            0.026    3     
- 73ZN  L 1140      30                                            0.030    6     
+ 73ZN  L 280       40                                                           
+ 73ZN cL $d|s/d|W=0.028 {I3}                                                    
+ 73ZN  L 500       40                                                           
+ 73ZN cL $d|s/d|W=0.026 {I3}                                                    
+ 73ZN  L 1140      30                                                           
+ 73ZN cL $d|s/d|W=0.030 {I6}                                                    
 
  73ZN    74CU B-N DECAY (1.63 S):?     1991KR15                  19NDS    201908
  73ZN  H TYP=FUL$AUT=BALRAJ SINGH and JUN CHEN$CIT=NDS 158, 1 (2019)$           
@@ -3651,7 +3654,6 @@
  73GE2cL 1990Ko49 based on comparison of experimental yields with               
  73GE3cL Hauser-Feshbach-Moldauer calculations are given under comments if      
  73GE4cL different from Adopted Levels, unless otherwise noted.                 
- 73GE CL S$LABEL=population intensity                                           
  73GE cL S$From 1990Ko49                                                        
  73GE PN                                                                     5  
  73GE  L 0.0           9/2+                                                     
@@ -3665,14 +3667,17 @@
  73GE3cG no 286.8 gamma was reported in other studies.                          
  73GEF G FL=68.69                                                               
  73GE  G     340.5       9.1  2                                                 
- 73GE  L 363.96    17 3/2-                                        7.1     4     
+ 73GE  L 363.96    17 3/2-                                                      
+ 73GE cL $population=7.1 {I4}                                                   
  73GE  G     297.2      18.1  4                                                 
  73GEF G FL=66.72                                                               
  73GE  G     350.7       0.4  2                                                 
- 73GE  L 392.54    20 3/2-                                        7.3     3     
+ 73GE  L 392.54    20 3/2-                                                      
+ 73GE cL $population=7.3 {I3}                                                   
  73GE  G     325.8      15.8  3                                                 
  73GEF G FL=66.72                                                               
- 73GE  L 498.89    20 7/2+                                        18.2    4     
+ 73GE  L 498.89    20 7/2+                                                      
+ 73GE cL $population=18.2 {I4}                                                  
  73GE cL J$5/2 from 1990Ko49                                                    
  73GE  G     430.3      18.5  4                                                 
  73GEF G FL=68.69                                                               
@@ -3680,130 +3685,165 @@
  73GE  G     499.0       0.1                                                    
  73GE  L 501           5/2+                                                     
  73GE cL $Level introduced by evaluators                                        
- 73GE  L 554.82    23 1/2+                                         1.7    3     
+ 73GE  L 554.82    23 1/2+                                                      
+ 73GE cL $population=1.7 {I3}                                                   
  73GE  G     488.2       0.3  1                                                 
  73GEF G FL=66.72                                                               
  73GE  G     541.7       1.4  3                                                 
- 73GE  L 597.67    19 5/2-                                        15.21   4     
+ 73GE  L 597.67    19 5/2-                                                      
+ 73GE cL $population=15.21 {I4}                                                 
  73GE cL J$5/2 from 1990Ko49                                                    
  73GE  G     233.6      8.33 20                                             A   
  73GE  G     531.0     10.88 40                                             A   
  73GEF G FL=66.72                                                               
- 73GE  L 658.70    12 9/2+                                         49     3     
+ 73GE  L 658.70    12 9/2+                                                      
+ 73GE cL $population=49 {I3}                                                    
  73GE  G     590.0        13  3                                                 
  73GEF G FL=68.69                                                               
  73GE  G     645.9       6.0  3                                                 
  73GE  G     658.9      33.5  5                                                 
- 73GE  L 741.73    15  7/2(-)                                      20     GT    
+ 73GE  L 741.73    15  7/2(-)                                                   
+ 73GE cL $population=20 {IGT}                                                   
  73GE  G     377.8       4.5  3                                                 
  73GE  G     388.1      17.5  5                                                 
  73GE  G     741.7       1.0 GT                                                 
- 73GE  L 777.39    18 3/2+,5/2+                                    4.5    5     
+ 73GE  L 777.39    18 3/2+,5/2+                                                 
+ 73GE cL $population=4.5 {I5}                                                   
  73GE cL J$3/2 from 1990Ko49                                                    
  73GE  G     708.8       1.1  2                                                 
  73GEF G FL=68.69                                                               
  73GE  G     764.1       5.3  2                                                 
- 73GE  L 825.61    20  13/2+                                       44     2     
+ 73GE  L 825.61    20  13/2+                                                    
+ 73GE cL $population=44 {I2}                                                    
  73GE  G     825.6        50  2                                                 
- 73GE  L 867.98    14 11/2+                                        42     2     
+ 73GE  L 867.98    14 11/2+                                                     
+ 73GE cL $population=42 {I2}                                                    
  73GE  G     799.1      13.5  5                                                 
  73GEF G FL=68.69                                                               
  73GE  G     867.8        36  2                                                 
- 73GE  L 893.5     11 1/2-,3/2-                                    1.1    2     
+ 73GE  L 893.5     11 1/2-,3/2-                                                 
+ 73GE cL $population=1.1 {I2}                                                   
  73GE cL J$1/2 from 1990Ko49                                                    
  73GE  G       501       1.1  2                                                 
- 73GE  L 906.65    16 (5/2+)                                       8.7    6     
+ 73GE  L 906.65    16 (5/2+)                                                    
+ 73GE cL $population=8.7 {I6}                                                   
  73GE  G     837.9       4.0  5                                                 
  73GEF G FL=68.69                                                               
  73GE  G     906.7      10.4  2                                                 
- 73GE  L 916.04    23 5/2+                                         9.1    3     
+ 73GE  L 916.04    23 5/2+                                                      
+ 73GE cL $population=9.1 {I3}                                                   
  73GE  G     562.5       8.6  3                                                 
  73GE  G     915.8       0.7  1                                                 
- 73GE  L 929.9     11 (1/2+)                                       1      AP    
+ 73GE  L 929.9     11 (1/2+)                                                    
+ 73GE cL $population=1 {IAP}                                                    
  73GE  G       431         1 AP                                                 
  73GEF G FL=501                                                                 
- 73GE  L 993.97    14 (9/2)+                                      26.1    6     
+ 73GE  L 993.97    14 (9/2)+                                                    
+ 73GE cL $population=26.1 {I6}                                                  
  73GE  G     335.3       1.6  2                                                 
  73GE  G     925.3       1.4  1                                                 
  73GEF G FL=68.69                                                               
  73GE  G     993.9      23.1  6                                                 
- 73GE  L 1010.14   16 (5/2+)                                       7.9    4     
+ 73GE  L 1010.14   16 (5/2+)                                                    
+ 73GE cL $population=7.9 {I4}                                                   
  73GE  G     412.4       4.0  2                                                 
  73GE  G     617.6       2.5  2                                                 
  73GE  G    1010.2       1.5  3                                                 
- 73GE  L 1043.15   22 3/2-                                          2.6   3     
+ 73GE  L 1043.15   22 3/2-                                                      
+ 73GE cL $population=2.6 {I3}                                                   
  73GE  G     650.8       0.3  1                                                 
  73GE  G     679.3       0.3  1                                                 
  73GE  G    1030.0       2.0  3                                                 
- 73GE  L 1130.18   24 (9/2-)                                        20.5  4     
+ 73GE  L 1130.18   24 (9/2-)                                                    
+ 73GE cL $population=20.5 {I4}                                                  
  73GE  G     776.6      21.0  4                                                 
- 73GE  L 1131.50   24 (5/2,7/2,9/2)+                                13.2  4     
+ 73GE  L 1131.50   24 (5/2,7/2,9/2)+                                            
+ 73GE cL $population=13.2 {I4}                                                  
  73GE cL J$7/2 from 1990Ko49                                                    
  73GE  G    1062.8      14.9  3                                                 
  73GEF G FL=68.69                                                               
- 73GE  L 1131.9     5 1/2-                                         1.0    3     
+ 73GE  L 1131.9     5 1/2-                                                      
+ 73GE cL $population=1.0 {I3}                                                   
  73GE  G     739.4       0.5  2                                                 
  73GE  G       768       1.1  3                                                 
- 73GE  L 1262.71   25 3/2-                                         2.6    6     
+ 73GE  L 1262.71   25 3/2-                                                      
+ 73GE cL $population=2.6 {I6}                                                   
  73GE  G    1249.6       4.5  6                                                 
- 73GE  L 1312.7     3 1/2-,3/2-                                    2.2    5     
+ 73GE  L 1312.7     3 1/2-,3/2-                                                 
+ 73GE cL $population=2.2 {I5}                                                   
  73GE cL J$3/2 from 1990Ko49                                                    
  73GE  G     920.2       2.2  5                                                 
- 73GE  L 1339.3     4 (5/2)+                                       0.7    2     
+ 73GE  L 1339.3     4 (5/2)+                                                    
+ 73GE cL $population=0.7 {I2}                                                   
  73GE cL J$1/2 from 1990Ko49                                                    
  73GE  G     784.5       0.2  1                                                 
  73GE  G     975.4       0.5  2                                                 
- 73GE  L 1388.6     3 (3/2-)                                       1.8    3     
+ 73GE  L 1388.6     3 (3/2-)                                                    
+ 73GE cL $population=1.8 {I3}                                                   
  73GE  G     996.1       1.8  3                                                 
- 73GE  L 1525.58   23 11/2(-)                                      3.9    5     
+ 73GE  L 1525.58   23 11/2(-)                                                   
+ 73GE cL $population=3.9 {I5}                                                   
  73GE cL J$(5/2,7/2) from 1990Ko49                                              
  73GE  G     783.8       3.5  5                                                 
  73GE  G    1172.3       0.4  1  [M3]                                           
  73GE cG $This transition unlikely as it requires mult=M3                       
- 73GE  L 1609.96   17 9/2+                                        10.0    6     
+ 73GE  L 1609.96   17 9/2+                                                      
+ 73GE cL $population=10.0 {I6}                                                  
  73GE  G     741.6       8.4  5                                                 
  73GE  G     951.7       1.2  1                                                 
  73GEF G FL=658.70                                                              
  73GE  G    1609.4       0.4  3                                                 
- 73GE  L 1757.9    3  7/2+,9/2+                                    5.7    2     
+ 73GE  L 1757.9    3  7/2+,9/2+                                                 
+ 73GE cL $population=5.7 {I2}                                                   
  73GE cL J$7/2 from 1990Ko49                                                    
  73GE  G     851.2       5.7  2                                                 
- 73GE  L 1871.4    3  17/2(+)                                        6    1     
+ 73GE  L 1871.4    3  17/2(+)                                                   
+ 73GE cL $population=6 {I1}                                                     
  73GE  G    1045.8         6  1                                                 
  73GE  L 1912.2    6 5/2+                                                      ?
  73GE cL J$not given in 1990Ko49                                                
  73GE  G    1413.3      0.33 10                                                 
- 73GE  L 1992.5    4 3/2+,5/2+                                      1.9   2     
+ 73GE  L 1992.5    4 3/2+,5/2+                                                  
+ 73GE cL $population=1.9 {I2}                                                   
  73GE cL J$5/2 from 1990Ko49                                                    
  73GE  G     729.8       1.9  2                                                 
- 73GE  L 2003.8     3 (5/2+)                                        2.2   3     
+ 73GE  L 2003.8     3 (5/2+)                                                    
+ 73GE cL $population=2.2 {I3}                                                   
  73GE  G     873.6       0.5  1                                                 
  73GEF G FL=1130.18                                                             
  73GE  G    1610.9       0.7  2                                                 
  73GE  G    2004.1       1.0  2                                                 
- 73GE  L 2037.9    6  1/2-,3/2-                                     0.3   2     
+ 73GE  L 2037.9    6  1/2-,3/2-                                                 
+ 73GE cL $population=0.3 {I2}                                                   
  73GE cL J$1/2 from 1990Ko49                                                    
  73GE  G    2024.8       0.3  2                                                 
- 73GE  L 2066.1    7  1/2+                                          0.6   2     
+ 73GE  L 2066.1    7  1/2+                                                      
+ 73GE cL $population=0.6 {I2}                                                   
  73GE  G     934.1       0.6  2                                                 
  73GEF G FL=1131.9                                                              
- 73GE  L 2101.9    3  (5/2+)                                        1.5   3     
+ 73GE  L 2101.9    3  (5/2+)                                                    
+ 73GE cL $population=1.5 {I3}                                                   
  73GE  G    1324.5       1.5  3                                                 
- 73GE  L 2141.4    6  3/2+,5/2+                                     0.8   3     
+ 73GE  L 2141.4    6  3/2+,5/2+                                                 
+ 73GE cL $population=0.8 {I3}                                                   
  73GE cL J$3/2 from 1990Ko49                                                    
  73GE  G    2072.7       0.8  3                                                 
  73GEF G FL=68.69                                                               
- 73GE  L 2188.7    6  1/2-,3/2-                                     0.2   1     
+ 73GE  L 2188.7    6  1/2-,3/2-                                                 
+ 73GE cL $population=0.2 {I1}                                                   
  73GE cL J$1/2 from 1990Ko49                                                    
  73GE  G    1591.0       0.2  1                                                 
- 73GE  L 2217.0    3  5/2+                                          1.7   3     
+ 73GE  L 2217.0    3  5/2+                                                      
+ 73GE cL $population=1.7 {I3}                                                   
  73GE  G    1085.5       1.7  3                                                 
  73GEF G FL=1131.50                                                             
- 73GE  L 2319.6    4  3/2+                                          0.55  10    
+ 73GE  L 2319.6    4  3/2+                                                      
+ 73GE cL $population=0.55 {I10}                                                 
  73GE  G    1541.7       0.4  1                                                 
  73GE  G    1821.1      0.15  3                                                 
  73GEF G FL=498.89                                                              
- 73GE  L 2361.7     6 (1/2+)                                       0.20   5     
+ 73GE  L 2361.7     6 (1/2+)                                                    
+ 73GE cL $population=0.20 {I5}                                                  
  73GE  G    1445.6      0.20  5                                                 
 
  73GE    73GE(P,P')                    1969HE05                  19NDS    201908
@@ -3817,7 +3857,6 @@
  73GE5c  spectrograph and detected in nuclear emulsion plates. Measured |s(|q). 
  73GE6c  Deduced levels, L, deformation parameters from DWBA analysis.          
  73GE7c  1969He05 also report data on {+72}Ge(d,p){+73}Ge                       
- 73GE CL S$LABEL=(BL*R)**2                                                      
  73GE cL E$From 1969He05. No explicit uncertainties are given in 1969He05 for   
  73GE2cL levels with |DE(level)=10 keV which has been assigned by the evaluators
  73GE3cL based on authors' statement that uncertainty in excitation energy is   
@@ -3845,25 +3884,40 @@
  73GE t  $ 2454                   0.17                                          
  73GE t  $ -------------------------------------                                
  73GE  L 0                                                                      
- 73GE  L 67        2                                   2        1.92            
- 73GE  L 498       3                                   2        0.26            
- 73GE  L 551       10                                  2        0.10            
- 73GE  L 656       10                                  2        0.29            
+ 73GE  L 67        2                                   2                        
+ 73GE cL $(|b{-L}R){+2}=1.92                                                    
+ 73GE  L 498       3                                   2                        
+ 73GE cL $(|b{-L}R){+2}=0.26                                                    
+ 73GE  L 551       10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.10                                                    
+ 73GE  L 656       10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.29                                                    
  73GE  L 778       10                                                           
  73GE  L 825       10                                                           
- 73GE  L 867       3                                   2        0.40            
- 73GE  L 918       10                                  2        0.19            
- 73GE  L 997       10                                  2        0.88            
- 73GE  L 1039      4                                   2        0.21            
- 73GE  L 1132      10                                  2        0.16            
- 73GE  L 1318      10                                  2        0.09            
- 73GE  L 1338      10                                  2        0.05            
- 73GE  L 1614      10                                  2        0.09            
+ 73GE  L 867       3                                   2                        
+ 73GE cL $(|b{-L}R){+2}=0.40                                                    
+ 73GE  L 918       10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.19                                                    
+ 73GE  L 997       10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.88                                                    
+ 73GE  L 1039      4                                   2                        
+ 73GE cL $(|b{-L}R){+2}=0.21                                                    
+ 73GE  L 1132      10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.16                                                    
+ 73GE  L 1318      10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.09                                                    
+ 73GE  L 1338      10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.05                                                    
+ 73GE  L 1614      10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.09                                                    
  73GE  L 1659      10                                                           
- 73GE  L 1767      10                                  2        0.20            
+ 73GE  L 1767      10                                  2                        
+ 73GE cL $(|b{-L}R){+2}=0.20                                                    
  73GE  L 2088      10                                                           
- 73GE  L 2364      10                                  3        0.18            
- 73GE  L 2454      10                                  3        0.21            
+ 73GE  L 2364      10                                  3                        
+ 73GE cL $(|b{-L}R){+2}=0.18                                                    
+ 73GE  L 2454      10                                  3                        
+ 73GE cL $(|b{-L}R){+2}=0.21                                                    
 
  73GE    COULOMB EXCITATION            1972SA27,1974AN21         19NDS    201908
  73GE  H TYP=FUL$AUT=BALRAJ SINGH and JUN CHEN$CIT=NDS 158, 1 (2019)$           
@@ -6068,41 +6122,51 @@
  73AS cL L$From shape of |s(E(p),|q) (1969Be33), except as noted                
  73AS cL L(B)$From fitting elastic scattering excit curves with the three IAR   
  73AS cL E(A)$Observed by 1978Kl05 also.                                        
- 73AS CL S$LABEL=|s(p,p)(mb)                                                    
  73AS2cL S$ From 1972Be13                                                       
- 73AS  L 8994        5/2+                              2          0.084     A   
+ 73AS  L 8994        5/2+                              2                    A   
+ 73AS cL $|s(p,p)(mb)=0.084                                                     
  73AS cL E$IAS of 13 level in {+73}Ge                                           
  73AS cL $E(p)(lab)=3374                                                        
  73AS cL L$any L=4 component corresponding to IAS of {+73}Ge(g.s.) is           
  73AS2cL obscured by the L=2 component                                          
- 73AS  L 9045                                                     0.3           
+ 73AS  L 9045                                                                   
+ 73AS cL $|s(p,p)(mb)=0.3                                                       
  73AS cL $E(analog)=64; IAS of 65 level in {+73}Ge                              
  73AS cL $E(p)(lab)=3426                                                        
- 73AS  L 9346        3/2-                              1          0.456         
+ 73AS  L 9346        3/2-                              1                        
+ 73AS cL $|s(p,p)(mb)=0.456                                                     
  73AS cL $E(analog)=365; IAS of 364 level in {+73}Ge                            
  73AS cL $E(p)(lab)=3731                                                        
- 73AS  L 9375                                                     0.24          
+ 73AS  L 9375                                                                   
+ 73AS cL $|s(p,p)(mb)=0.24                                                      
  73AS cL $E(analog)=394                                                         
  73AS cL $E(p)(lab)=3761                                                        
- 73AS  L 9489                                                     0.174     A   
+ 73AS  L 9489                                                               A   
+ 73AS cL $|s(p,p)(mb)=0.174                                                     
  73AS cL E$E(analog)=508                                                        
  73AS cL $E(p)(lab)=3876                                                        
- 73AS  L 9543                                                     0.66          
+ 73AS  L 9543                                                                   
+ 73AS cL $|s(p,p)(mb)=0.66                                                      
  73AS cL $E(analog)=562                                                         
  73AS cL $E(p)(lab)=3931                                                        
- 73AS  L 9645                                                     0.09          
+ 73AS  L 9645                                                                   
+ 73AS cL $|s(p,p)(mb)=0.09                                                      
  73AS cL $E(analog)=664                                                         
  73AS cL $E(p)(lab)=4034                                                        
- 73AS  L 9696                                                     0.09          
+ 73AS  L 9696                                                                   
+ 73AS cL $|s(p,p)(mb)=0.09                                                      
  73AS cL $E(analog)=715                                                         
  73AS cL $E(p)(lab)=4086                                                        
- 73AS  L 9774                                                     0.624         
+ 73AS  L 9774                                                                   
+ 73AS cL $|s(p,p)(mb)=0.624                                                     
  73AS cL $E(analog)=793                                                         
  73AS cL $E(p)(lab)=4166                                                        
- 73AS  L 9829                                                     0.57          
+ 73AS  L 9829                                                                   
+ 73AS cL $|s(p,p)(mb)=0.57                                                      
  73AS cL $E(analog)=848                                                         
  73AS cL $E(p)(lab)=4221                                                        
- 73AS  L 9868                                                     0.816         
+ 73AS  L 9868                                                                   
+ 73AS cL $|s(p,p)(mb)=0.816                                                     
  73AS cL $E(analog)=887                                                         
  73AS cL $E(p)(lab)=4261                                                        
  73AS  L 9898                                                               A   
@@ -7349,7 +7413,6 @@
  73AS cG E(F)$Placed by evaluator; see {+73}Ge(p,n|g).                          
  73AS cG E(D)$Placed by evaluator from comparison with {+73}Ge(p,n|g)           
  73AS cG RI(H)$Probably overestimated by 1978Li23.                              
- 73AS CL S$LABEL=CROSS SECTION (UB) (1997Ra16)                                  
  73AS cL S$Values are for E(p)=2800. Population relative to g.s. are given      
  73AS2cL under comments                                                         
  73AS cL E(Y)$From 1997Ra16 only                                                
@@ -7359,83 +7422,103 @@
  73AS cL J$From Adopted Levels. Assignments from studies in this dataset are    
  73AS2cL given under comments                                                   
  73AS PN                                                                     7  
- 73AS  L    0.0      3/2-                                         31      7     
- 73AS  L     66.5  6 5/2-                                         11      3     
+ 73AS  L    0.0      3/2-                                                       
+ 73AS cL $CROSS=31 {I7}                                                         
+ 73AS  L     66.5  6 5/2-                                                       
+ 73AS cL $CROSS=11 {I3}                                                         
  73AS cL $Relative population=0.36 {I9} (1997Ra16), 0.53 {I4} (1979Sz06)        
- 73AS  L     85.3  6  (1/2)-                                      29      7     
+ 73AS  L     85.3  6  (1/2)-                                                    
+ 73AS cL $CROSS=29 {I7}                                                         
  73AS cL J$3/2- (1979Sz06,1997Ra16)                                             
  73AS cL $Relative population=0.93 {I9} (1997Ra16), 0.96 {I4} (1979Sz06)        
- 73AS  L    255.2  6  (1/2)-                                      20      5     
+ 73AS  L    255.2  6  (1/2)-                                                    
+ 73AS cL $CROSS=20 {I5}                                                         
  73AS cL $Relative population=0.65 {I6} (1997Ra16), 0.63 {I3} (1979Sz06)        
  73AS  G 255                                                                    
- 73AS  L    394.2  7  3/2-                                        25      6     
+ 73AS  L    394.2  7  3/2-                                                      
+ 73AS cL $CROSS=25 {I6}                                                         
  73AS cL $Relative population=0.80 {I6} (1997Ra16), 0.82 {I4} (1979Sz06)        
  73AS  G 308                                                                    
  73AS  G 393                                                                    
- 73AS  L    429.0  119/2+                                         2.1     5     
+ 73AS  L    429.0  119/2+                                                       
+ 73AS cL $CROSS=2.1 {I5}                                                        
  73AS cL $Relative population=0.07 {I4} (1997Ra16), 0.08 {I2} (1979Sz06)        
- 73AS  L    509.2  8  (5/2)+                                      12      3     
+ 73AS  L    509.2  8  (5/2)+                                                    
+ 73AS cL $CROSS=12 {I3}                                                         
  73AS cL $Relative population=0.38 {I7} (1997Ra16), 0.40 {I3} (1979Sz06)        
  73AS  G 443                                                                    
  73AS  G 510                                                                   S
- 73AS  L    575.6  7   (1/2)-                                     19      6     
+ 73AS  L    575.6  7   (1/2)-                                                   
+ 73AS cL $CROSS=19 {I6}                                                         
  73AS cL $Relative population=0.60 {I8} (1997Ra16), 0.86 {I4} for doublet       
  73ASxcL (1979Sz06)                                                             
  73AS  G 321                                                                    
- 73AS  L    576.2  8  5/2-                                         9      3     
+ 73AS  L    576.2  8  5/2-                                                      
+ 73AS cL $CROSS=9 {I3}                                                          
  73AS cL $Relative population=0.27 {I9} (1997Ra16)                              
  73AS  G 489                                                                    
  73AS  G 578                                                                F   
- 73AS  L    655.9  6 3/2-                                          15     3     
+ 73AS  L    655.9  6 3/2-                                                       
+ 73AS cL $CROSS=15 {I3}                                                         
  73AS cL J$1/2- (1979Sz06). J|p=5/2- in figure 3 of 1997Ra16 seems a misprint   
  73AS cL $Relative population=0.47 {I7} (1997Ra16), 0.50 {I3} (1979Sz06)        
  73AS  G 402                                                                    
  73AS  G 571                                                                    
  73AS  G 588                                                                    
  73AS  G 655                                                                    
- 73AS  L 674                                                       0.6    LEY  ?
+ 73AS  L 674                                                                Y  ?
+ 73AS cL $CROSS=0.6 {ILE}                                                       
  73AS cL $Relative population |<0.02 (1997Ra16)                                 
- 73AS  L    769.6  7    5/2-                                       6.1    14    
+ 73AS  L    769.6  7    5/2-                                                    
+ 73AS cL $CROSS=6.1 {I14}                                                       
  73AS cL $Relative population=0.20 {I7} (1997Ra16), 0.46 {I4} (1979Sz06)        
  73AS  G 704                                                                    
  73AS  G 768                                                                *   
  73ASF G FLAG=D                                                                 
- 73AS  L    851.6  8 (5/2)-                                        7.9    LE    
+ 73AS  L    851.6  8 (5/2)-                                                     
+ 73AS cL $CROSS=7.9 {ILE}                                                       
  73AS cL J$5/2+ (1997Ra16)                                                      
  73AS cL $Relative population |<0.25 (1997Ra16)                                 
  73AS  G 852                                                                    
- 73AS  L 860          7/2-                                         6.9    LE   ?
+ 73AS  L 860          7/2-                                                     ?
+ 73AS cL $CROSS=6.9 {ILE}                                                       
  73AS cL J$7/2- (1997Ra16)                                                      
  73AS cL $Relative population |<0.22 (1997Ra16), 0.54 {I4} for doublet          
  73ASxcL (1979Sz06)                                                             
  73AS  L 886       3 1/2+                                                   B   
  73AS cL $Relative population=0.49 {I3} (1979Sz06)                              
- 73AS  L 994       3 (7/2)-                                        5.5    13B   
+ 73AS  L 994       3 (7/2)-                                                 B   
+ 73AS cL $CROSS=5.5 {I13}                                                       
  73AS cL J$7/2- (1979Sz06,1997Ra16)                                             
  73AS cL $Relative population=0.18 {I7} (1997Ra16), 0.17 {I4} (1979Sz06)        
  73AS cL E$quoted as 894 in 1979Sz06                                            
- 73AS  L 1037                                                      3.6    7 Y   
+ 73AS  L 1037                                                               Y   
+ 73AS cL $CROSS=3.6 {I7}                                                        
  73AS cL J$7/2- (1997Ra16)                                                      
  73AS cL $Relative population=0.11 {I9} (1997Ra16)                              
- 73AS  L   1079.2  7 (3/2)-                                        15     5     
+ 73AS  L   1079.2  7 (3/2)-                                                     
+ 73AS cL $CROSS=15 {I5}                                                         
  73AS cL $Relative population=0.50 {I19} (1997Ra16), 0.73 {I4} for doublet      
  73ASxcL (1979Sz06)                                                             
  73AS  G 822                                                                    
  73AS  G 995                                                                    
  73AS  G 1080                                                                   
- 73AS  L 1087      3  5/2-                                           6    4     
+ 73AS  L 1087      3  5/2-                                                      
+ 73AS cL $CROSS=6 {I4}                                                          
  73AS cL           Decay mode not consistent with that observed in              
  73ASxcL {+73}Ge(p,n|g)                                                         
  73AS cL $Relative population<0.5 (1997Ra16)                                    
  73AS  G 1088                                                                  ?
- 73AS  L 1178                                                        1.6  LEY  ?
+ 73AS  L 1178                                                               Y  ?
+ 73AS cL $CROSS=1.6 {ILE}                                                       
  73AS cL J$7/2 (1997Ra16)                                                       
  73AS cL $Relative population |<0.03 (1997Ra16)                                 
  73AS  L 1190      3 (3/2-)                                                 B   
  73AS cL E$1178 (1997Ra16) is probably different from 1190 in 1979Sz06          
  73AS cL J$3/2- (1979Sz06)                                                      
  73AS cL $Relative population=0.40 {I3} (1979Sz06)                              
- 73AS  L   1216.8  7  (3/2)-                                         30   7     
+ 73AS  L   1216.8  7  (3/2)-                                                    
+ 73AS cL $CROSS=30 {I7}                                                         
  73AS cL E,J$1221, 5/2- in 1997Ra16                                             
  73AS cL $Relative population=0.98 {I3} (1997Ra16), 0.98 {I4} (1979Sz06)        
  73AS  G 356                                                                   ?
@@ -7444,33 +7527,41 @@
  73AS  G 789                                                                   ?
  73AS cG $This |g from (3/2)- to 9/2+, implying mult=E3, is unlikely            
  73AS  G 1151                                                                   
- 73AS  L   1276.1  11  (7/2)+                                       2.7   LE    
+ 73AS  L   1276.1  11  (7/2)+                                                   
+ 73AS cL $CROSS=2.7 {ILE}                                                       
  73AS cL $Relative population |<0.09 (1997Ra16)                                 
  73AS  G 768                                                                *   
  73AS  G 846                                                                    
- 73AS  L   1301.4  8 (1/2-,3/2)                                     19    4     
+ 73AS  L   1301.4  8 (1/2-,3/2)                                                 
+ 73AS cL $CROSS=19 {I4}                                                         
  73AS cL J$3/2- (1997Ra16)                                                      
  73AS cL $Relative population=0.61 {I25} (1997Ra16), 0.72 {I4} (1979Sz06)       
  73AS  G 726                                                                    
  73ASF G FL=575.6                                                               
  73AS  G 1217                                                                   
- 73AS  L 1324      3 (5/2+)                                         4.6   10B   
+ 73AS  L 1324      3 (5/2+)                                                 B   
+ 73AS cL $CROSS=4.6 {I10}                                                       
  73AS cL $Relative population=0.15 {I4} (1997Ra16), 0.35 {I3} (1979Sz06)        
- 73AS  L 1344      3  (7/2)-                                        3.1   10B   
+ 73AS  L 1344      3  (7/2)-                                                B   
+ 73AS cL $CROSS=3.1 {I10}                                                       
  73AS cL $Relative population=0.10 {I8} (1997Ra16), 0.18 {I4} (1979Sz06)        
  73AS  L 1399      5                                                           ?
  73AS cL E$primary |g to this level not seen by 1978WiZM.                       
  73AS  G 973                                                                   ?
- 73AS  L 1489                                                       2.8   LEY  ?
+ 73AS  L 1489                                                               Y  ?
+ 73AS cL $CROSS=2.8 {ILE}                                                       
  73AS cL J$5/2 (1997Ra16)                                                       
  73AS cL $Relative population |<0.09 (1997Ra16)                                 
- 73AS  L 1540      3                                                4.6   15B   
+ 73AS  L 1540      3                                                        B   
+ 73AS cL $CROSS=4.6 {I15}                                                       
  73AS cL E,J$1556, 5/2+ (1997Ra16)                                              
  73AS cL $Relative population=0.15 {I8} (1997Ra16), 0.25 {I2} (1979Sz06)        
- 73AS  L   1592.1  9  (3/2)-                                        10    3     
+ 73AS  L   1592.1  9  (3/2)-                                                    
+ 73AS cL $CROSS=10 {I3}                                                         
  73AS cL $Relative population=0.33 {I9} (1997Ra16)                              
  73AS  G 936                                                                    
- 73AS  L 1612                                                       6.1   14Y   
+ 73AS  L 1612                                                               Y   
+ 73AS cL $CROSS=6.1 {I14}                                                       
  73AS cL J$1/2 (1997Ra16)                                                       
  73AS cL $Relative population=0.20 {I8} (1997Ra16)                              
  73AS  L 1715.7    20                                                       C   
