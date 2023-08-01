@@ -1851,31 +1851,7 @@
  95SR  DN            0.8     LE                                             A   
  95SR cDNIP$|<1.5 to states of higher excitation energy                         
 
- 95SR    235U(N,FG), 239PU(N,FG)       1974Su04                  10NDS    201010
- 95SR  H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
- 95SR2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
- 95SR c  Thermal neutrons. Measured |g's and fragment-|g(t); Ge(Li). Compared   
- 95SR2c  with {+252}Cf SF decay data of 1970Jo20.                               
- 95SR c  The 204|g and 352|g were found to have similar half-lives and          
- 95SR2c  intensities indicating a cascade decay from 556 keV state              
- 95SR c  See {+252}Cf SF decay dataset for a far more comprehensive high-spin   
- 95SR2c  data.                                                                  
- 95SR cG E$From {+235}U(n,F|g). 204.2 {i4} and 352.1 {i4} from {+239}Pu(n,F|g)  
- 95SR cG RI$Photons per fission of {+235}U. 0.0238 {i15} and 0.0181 {i20},      
- 95SR2cG respectively, from {+239}Pu(n,F|g); |?15% systematic uncertainty       
- 95SR cL J$From the adopted levels                                              
- 95SR cL T(A)$From adopted levels.                                              
- 95SR cL T(B)$Weighted average of T{-1/2}(352|g)=21.8 ns {i11} and 22.6 ns      
- 95SR2cL {i12}, obtained from fragment-|g(t), in {+235}U(n,F|g) and             
- 95SR3cL {+239}Pu(n,F|g), respectively; fragment-|g(t)                          
- 95SR PN                                                                     5  
- 95SR  L 0.0          1/2+              23.90 S   14                        A   
- 95SR  L 352.1     4  (3/2+)                                                    
- 95SR  G 352.1     4  0.0326 66                                                 
- 95SR  L 556.3     6  (7/2+)            22.2 NS   8                         B   
- 95SR  G 204.2     4  0.0408 21                                                 
-
- 95SR    252CF FISSION                 2004HW04                  10NDS    201010
+ 95SR    252CF SF DECAY                2004HW04                  10NDS    201010
  95SR  H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
  95SR2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
  95SR c  Measured E|g, I|g, |g|g with the GAMMASPHERE array of 102 Compton-     
@@ -1893,6 +1869,7 @@
  95SR cL T$From Adopted Levels                                                  
  95SR CL BAND(A)$(7/2+) BAND                                                    
  95SR CL BAND(B)$(9/2+) BAND                                                    
+252CF  P 0.0          0+                2.645 Y   8                             
  95SR PN                                                                     5  
  95SR  G 129.2     2  30     4                                                  
  95SR  G 191.4     2  29     3                                                  
@@ -1937,19 +1914,45 @@
  95SR  L 6175.7    8  (31/2+)                                               A   
  95SR  G 754.4     3  0.30   9                                                  
 
- 95SR    254CF FISSION                 1981SEZW                  10NDS    201010
+ 95SR    254CF SF DECAY                1981SEZW                  10NDS    201010
  95SR  H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
  95SR2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
  95SR c  Measured fragment-fragment-|g(t); Ge detectors;                        
  95SR c  See {+252}Cf SF decay dataset for a far more comprehensive high-spin   
  95SR2c  data.                                                                  
  95SR cL J,T(A)$From the adopted levels                                         
+254CF  P 0.0          0+                60.5 D    2                             
+ 95SR  N 100                                                                    
  95SR PN                                                                     3  
  95SR  L 0.0          1/2+              23.90 S   14                        A   
  95SR  L 352          (3/2+)                                                    
  95SR  L 556          (7/2+)            26 NS     2                             
  95SR cL T$from fragment-204|g(t)                                               
  95SR  G 204.0        0.0017                                                    
+
+ 95SR    235U(N,FG), 239PU(N,FG)       1974Su04                  10NDS    201010
+ 95SR  H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
+ 95SR2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
+ 95SR c  Thermal neutrons. Measured |g's and fragment-|g(t); Ge(Li). Compared   
+ 95SR2c  with {+252}Cf SF decay data of 1970Jo20.                               
+ 95SR c  The 204|g and 352|g were found to have similar half-lives and          
+ 95SR2c  intensities indicating a cascade decay from 556 keV state              
+ 95SR c  See {+252}Cf SF decay dataset for a far more comprehensive high-spin   
+ 95SR2c  data.                                                                  
+ 95SR cG E$From {+235}U(n,F|g). 204.2 {i4} and 352.1 {i4} from {+239}Pu(n,F|g)  
+ 95SR cG RI$Photons per fission of {+235}U. 0.0238 {i15} and 0.0181 {i20},      
+ 95SR2cG respectively, from {+239}Pu(n,F|g); |?15% systematic uncertainty       
+ 95SR cL J$From the adopted levels                                              
+ 95SR cL T(A)$From adopted levels.                                              
+ 95SR cL T(B)$Weighted average of T{-1/2}(352|g)=21.8 ns {i11} and 22.6 ns      
+ 95SR2cL {i12}, obtained from fragment-|g(t), in {+235}U(n,F|g) and             
+ 95SR3cL {+239}Pu(n,F|g), respectively; fragment-|g(t)                          
+ 95SR PN                                                                     5  
+ 95SR  L 0.0          1/2+              23.90 S   14                        A   
+ 95SR  L 352.1     4  (3/2+)                                                    
+ 95SR  G 352.1     4  0.0326 66                                                 
+ 95SR  L 556.3     6  (7/2+)            22.2 NS   8                         B   
+ 95SR  G 204.2     4  0.0408 21                                                 
 
  95Y     ADOPTED LEVELS, GAMMAS                                  10NDS    201010
  95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
@@ -2537,6 +2540,98 @@
  95Y S B EAV=583.6 32                                                           
  95Y  cB $I(|b{+-})%=0.146 on simulation of TAGS spectrum                       
 
+ 95Y     248CM SF DECAY                2009Ur02                  10NDS    201010
+ 95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
+ 95Y 2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
+ 95Y  c  2009Ur02: {+248}Cm SF decay; measured prompt and delayed |g rays, E|g, 
+ 95Y 2c  I|g, |g|g, |g|g(|q), T{-1/2}; EUROGAM2 array, 15 large                 
+ 95Y 3c  escape-suppressed Ge detectors.                                        
+ 95Y  cL E$From least-squares fit to E|g's, assuming 0.3 keV uncertainty for    
+ 95Y 2cL each |g.                                                               
+248CM  P 0.0          0+                3.48E+5 Y 6                             
+ 95Y  PN                                                                     5  
+ 95Y   L 0.0          1/2-                                                      
+ 95Y   L 826.8     2  5/2-                                                      
+ 95Y   G 826.8                                                                  
+ 95Y   L 1087.5    3  9/2+              51.2 US   9                             
+ 95Y  cL T$from |g(t) in {+235}U(n,F|g) study (2009Ur02)                        
+ 95Y   G 260.7                                                                  
+ 95Y   L 1827.7    4  (11/2+)                                                   
+ 95Y   G 740.2        25     2                                                  
+ 95Y   L 2173.3    4  13/2+                                                     
+ 95Y   G 345.6        22     2                                                  
+ 95Y   G 1085.8       47     3  Q                                               
+ 95Y  cG M$from (969|g)(1086|g)(|q)                                             
+ 95Y   L 3142.4    5  17/2-             16 NS     3                             
+ 95Y  cL T$from |g(t) gated on 969.1|g (2009Ur02)                               
+ 95Y   G 969.1        50     4  (M2)                                            
+ 95Y  cG M$Q from (969|g)(1086|g)(|q), M2 from isomer half-life                 
+ 95Y   L 3314.2    6  (19/2+)                                                   
+ 95Y   G 171.8        30     3  D                                               
+ 95Y  cG M$|DJ=1, dipole from (172|g)(1086|g)(|q)                               
+ 95Y   L 3775.7    7  (21/2+)                                                   
+ 95Y   G 461.5        14     2                                                  
+ 95Y   L 4075.9    7  (21/2-)                                                   
+ 95Y   G 761.7        3      1                                                  
+ 95Y   L 4339.8    7  (23/2+)                                                   
+ 95Y   G 564.1        7      2                                                  
+ 95Y   L 4921.0    7  (23/2-)                                                   
+ 95Y   G 1145.3       4      1                                                  
+ 95Y   L 5022.1    7  (27/2-)           65 NS     4                             
+ 95Y  cL T$from |g(t) gated on 682.3|g in {+252}Cf SF decay                     
+ 95Y   G 682.3        2      1                                                  
+
+ 95Y     252CF SF DECAY                2009Ur02                  10NDS    201010
+ 95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
+ 95Y 2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
+ 95Y  c  2009Ur02: {+252}Cf SF decay; measured prompt and delayed |g rays, E|g, 
+ 95Y 2c  I|g, |g|g, T{-1/2}; EUROGAM 2 array; GAMMASPHERE array at ANL.         
+ 95Y  cL E$From least-squares fit to E|g's, assuming 0.3 keV uncertainty for    
+ 95Y 2cL each |g.                                                               
+252CF  P 0.0          0+                2.645 Y   8                             
+ 95Y  PN                                                                     5  
+ 95Y   L 0.0          1/2-                                                      
+ 95Y   L 826.8     2  5/2-                                                      
+ 95Y   G 826.8                                                                  
+ 95Y   L 1087.5    3  9/2+              51.2 US   9                             
+ 95Y  cL T$from |g(t) in {+235}U(n,F|g) study                                   
+ 95Y   G 260.7                                                                  
+ 95Y   L 1827.7    4  (11/2+)                                                   
+ 95Y   G 740.2                                                                  
+ 95Y   L 2173.3    4  13/2+                                                     
+ 95Y   G 345.6                                                                  
+ 95Y   G 1085.8                                                                 
+ 95Y   L 3142.4    5  17/2-             14.7 NS   5                             
+ 95Y  cL T$969|g(t) (2009Ur02); the authors also quote 14.9 ns {i5} in          
+ 95Y 2cL "summary" section as half-life determined in {+248}Cm SF decay, but    
+ 95Y 3cL in the text half-life from this SF decay is listed as 16 ns {i3}       
+ 95Y   G 969.1        50     3                                                  
+ 95Y   L 3314.2    6  (19/2+)                                                   
+ 95Y   G 171.8        25     2                                                  
+ 95Y   L 3775.7    7  (21/2+)                                                   
+ 95Y   G 461.5        13     1                                                  
+ 95Y   L 4075.9    7  (21/2-)                                                   
+ 95Y   G 761.7        2.3    3                                                  
+ 95Y   L 4272.7    7  (23/2-)                                                   
+ 95Y   G 196.8        2.9    4                                                  
+ 95Y   G 497.0        2.3    3                                                  
+ 95Y   L 4339.8    7  (23/2+)                                                   
+ 95Y   G 564.1        5      1                                                  
+ 95Y   L 4901.6    7  (25/2+)                                                   
+ 95Y   G 561.8        2      1                                                  
+ 95Y   L 4921.0    7  (23/2-)                                                   
+ 95Y   G 1145.3       3.1    3                                                  
+ 95Y   L 5022.1    7  (27/2-)           65 NS     4                             
+ 95Y  cL T$from |g(t) for 1145.3-461.5-171.8 |g cascade and 682.3+1246.3        
+ 95Y 2cL summed |g; weighted average of 71 ns {i6} and 62 ns {i4},              
+ 95Y 3cL respectively (2009Ur02)                                                
+ 95Y   G 101.2        1.3    2                                                  
+ 95Y   G 120.6        0.6    1                                                  
+ 95Y   G 682.3        2.3    3                                                  
+ 95Y   G 1246.3       1.3    2                                                  
+ 95Y   L 5810.1    8  (29/2,31/2-)                                              
+ 95Y   G 788.0        2.6    4                                                  
+
  95Y     96ZR(D,3HE),(POL T,A)         1983FL06,1968PR02         10NDS    201010
  95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
  95Y 2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
@@ -2609,96 +2704,6 @@
  95Y 3cL (1969Wa29), from |g(t).                                                
  95Y   G 260.7        100    3                                                  
  95Y   G 401.8        1.1    1                                                  
-
- 95Y     248CM FISSION                 2009Ur02                  10NDS    201010
- 95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
- 95Y 2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
- 95Y  c  2009Ur02: {+248}Cm SF decay; measured prompt and delayed |g rays, E|g, 
- 95Y 2c  I|g, |g|g, |g|g(|q), T{-1/2}; EUROGAM2 array, 15 large                 
- 95Y 3c  escape-suppressed Ge detectors.                                        
- 95Y  cL E$From least-squares fit to E|g's, assuming 0.3 keV uncertainty for    
- 95Y 2cL each |g.                                                               
- 95Y  PN                                                                     5  
- 95Y   L 0.0          1/2-                                                      
- 95Y   L 826.8     2  5/2-                                                      
- 95Y   G 826.8                                                                  
- 95Y   L 1087.5    3  9/2+              51.2 US   9                             
- 95Y  cL T$from |g(t) in {+235}U(n,F|g) study (2009Ur02)                        
- 95Y   G 260.7                                                                  
- 95Y   L 1827.7    4  (11/2+)                                                   
- 95Y   G 740.2        25     2                                                  
- 95Y   L 2173.3    4  13/2+                                                     
- 95Y   G 345.6        22     2                                                  
- 95Y   G 1085.8       47     3  Q                                               
- 95Y  cG M$from (969|g)(1086|g)(|q)                                             
- 95Y   L 3142.4    5  17/2-             16 NS     3                             
- 95Y  cL T$from |g(t) gated on 969.1|g (2009Ur02)                               
- 95Y   G 969.1        50     4  (M2)                                            
- 95Y  cG M$Q from (969|g)(1086|g)(|q), M2 from isomer half-life                 
- 95Y   L 3314.2    6  (19/2+)                                                   
- 95Y   G 171.8        30     3  D                                               
- 95Y  cG M$|DJ=1, dipole from (172|g)(1086|g)(|q)                               
- 95Y   L 3775.7    7  (21/2+)                                                   
- 95Y   G 461.5        14     2                                                  
- 95Y   L 4075.9    7  (21/2-)                                                   
- 95Y   G 761.7        3      1                                                  
- 95Y   L 4339.8    7  (23/2+)                                                   
- 95Y   G 564.1        7      2                                                  
- 95Y   L 4921.0    7  (23/2-)                                                   
- 95Y   G 1145.3       4      1                                                  
- 95Y   L 5022.1    7  (27/2-)           65 NS     4                             
- 95Y  cL T$from |g(t) gated on 682.3|g in {+252}Cf SF decay                     
- 95Y   G 682.3        2      1                                                  
-
- 95Y     252CF FISSION                 2009Ur02                  10NDS    201010
- 95Y   H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
- 95Y 2 H CIT=NDS 111, 2555 (2010)$CUT=30-Jun-2009$                              
- 95Y  c  2009Ur02: {+252}Cf SF decay; measured prompt and delayed |g rays, E|g, 
- 95Y 2c  I|g, |g|g, T{-1/2}; EUROGAM 2 array; GAMMASPHERE array at ANL.         
- 95Y  cL E$From least-squares fit to E|g's, assuming 0.3 keV uncertainty for    
- 95Y 2cL each |g.                                                               
- 95Y  PN                                                                     5  
- 95Y   L 0.0          1/2-                                                      
- 95Y   L 826.8     2  5/2-                                                      
- 95Y   G 826.8                                                                  
- 95Y   L 1087.5    3  9/2+              51.2 US   9                             
- 95Y  cL T$from |g(t) in {+235}U(n,F|g) study                                   
- 95Y   G 260.7                                                                  
- 95Y   L 1827.7    4  (11/2+)                                                   
- 95Y   G 740.2                                                                  
- 95Y   L 2173.3    4  13/2+                                                     
- 95Y   G 345.6                                                                  
- 95Y   G 1085.8                                                                 
- 95Y   L 3142.4    5  17/2-             14.7 NS   5                             
- 95Y  cL T$969|g(t) (2009Ur02); the authors also quote 14.9 ns {i5} in          
- 95Y 2cL "summary" section as half-life determined in {+248}Cm SF decay, but    
- 95Y 3cL in the text half-life from this SF decay is listed as 16 ns {i3}       
- 95Y   G 969.1        50     3                                                  
- 95Y   L 3314.2    6  (19/2+)                                                   
- 95Y   G 171.8        25     2                                                  
- 95Y   L 3775.7    7  (21/2+)                                                   
- 95Y   G 461.5        13     1                                                  
- 95Y   L 4075.9    7  (21/2-)                                                   
- 95Y   G 761.7        2.3    3                                                  
- 95Y   L 4272.7    7  (23/2-)                                                   
- 95Y   G 196.8        2.9    4                                                  
- 95Y   G 497.0        2.3    3                                                  
- 95Y   L 4339.8    7  (23/2+)                                                   
- 95Y   G 564.1        5      1                                                  
- 95Y   L 4901.6    7  (25/2+)                                                   
- 95Y   G 561.8        2      1                                                  
- 95Y   L 4921.0    7  (23/2-)                                                   
- 95Y   G 1145.3       3.1    3                                                  
- 95Y   L 5022.1    7  (27/2-)           65 NS     4                             
- 95Y  cL T$from |g(t) for 1145.3-461.5-171.8 |g cascade and 682.3+1246.3        
- 95Y 2cL summed |g; weighted average of 71 ns {i6} and 62 ns {i4},              
- 95Y 3cL respectively (2009Ur02)                                                
- 95Y   G 101.2        1.3    2                                                  
- 95Y   G 120.6        0.6    1                                                  
- 95Y   G 682.3        2.3    3                                                  
- 95Y   G 1246.3       1.3    2                                                  
- 95Y   L 5810.1    8  (29/2,31/2-)                                              
- 95Y   G 788.0        2.6    4                                                  
 
  95ZR    ADOPTED LEVELS, GAMMAS                                  10NDS    201010
  95ZR  H TYP=FUL$AUT=S. K. Basu, G. Mukherjee, A. A. Sonzogni$                  
@@ -7099,22 +7104,27 @@
  95MO cL J$From the adopted levels. Contributing arguments from this data set   
  95MOacL are given in the comments                                              
  95MO cL T$From |s(res)                                                         
- 95MO CL S$LABEL=SIGMA(RES)(MB)                                                 
  95MO  L 0.0         5/2+                                                       
- 95MO  L 765.8       7/2+              4.4 PS    7              34.9      17    
+ 95MO  L 765.8       7/2+              4.4 PS    7                              
+ 95MO cL $|s(RES)(mb)=34.9 {I17}                                                
  95MO cL J$7/2 from |g(|q) (1967La14)                                           
  95MO cL T,S$other: 2.0 ps {I+11-7} and 80 mb {i20} (1967La14)                  
  95MO  G 765.8                 D+Q       -0.14   9                              
  95MO cG MR$from |g-ray angular distribution; other: -0.35<|d<-0.10             
- 95MO  L 786.2       1/2+                                       5         LT    
+ 95MO  L 786.2       1/2+                                                       
+ 95MO cL $|s(RES)(mb)=5 {ILT}                                                   
  95MO  G 786.2                                                                  
- 95MO  L 820.6       3/2+              0.62 PS   14             59.8      80    
+ 95MO  L 820.6       3/2+              0.62 PS   14                             
+ 95MO cL $|s(RES)(mb)=59.8 {I80}                                                
  95MO  G 820.6                                                                  
- 95MO  L 947.8       9/2+                                       27.3      40    
+ 95MO  L 947.8       9/2+                                                       
+ 95MO cL $|s(RES)(mb)=27.3 {I40}                                                
  95MO  G 947.8                                                                  
- 95MO  L 1039.3      1/2+                                       19        13    
+ 95MO  L 1039.3      1/2+                                                       
+ 95MO cL $|s(RES)(mb)=19 {I13}                                                  
  95MO  G 1039.3                                                                 
- 95MO  L 1074.0      7/2+                                       29.3      35    
+ 95MO  L 1074.0      7/2+                                                       
+ 95MO cL $|s(RES)(mb)=29.3 {I35}                                                
  95MO cL S$other: <80 mb (1967La14)                                             
  95MO  G 1074.0                                                                 
 
@@ -9611,7 +9621,6 @@
  95TC cG E$Calculated by 1983Lu03 from excitation energies given by 1973Cl03,   
  95TC2cG except as noted                                                        
  95TC cG M$From |a(K)exp                                                        
- 95TC CG CC$LABEL=EKC                                                           
  95TC cG E(A),CC$From 1979Mi08 (E=4.4 MeV; Ge(Li), miniorange spect. {+241}Am,  
  95TC2cG {+109}Cd, {+139}Ge, {+57}Co, and {+137}Cs sources for |g-efficiency    
  95TC3cG calibration; {+133}Ba, {+207}Bi, {+109}Cd, and {+137}Cs sources for    
@@ -9625,7 +9634,8 @@
  95TC  L 0.0          9/2+                                                      
  95TC  L 38.9      10 1/2-                                                  A   
  95TC  L 336       2  7/2+                                                      
- 95TC  G 336.4                  M1                      0.009318                
+ 95TC  G 336.4                  M1                                              
+ 95TC cG $|a(K)exp=0.0093 {I18}                                                 
  95TCF G FLAG=A                                                                 
  95TC  L 626       3  5/2+                                                      
  95TC  G 626                                                                    
@@ -12700,7 +12710,7 @@
  95AG  L 77.40     20 (7/2+)                                                    
  95AG  G 77.4      2            (M1)                    0.868 14 100            
  95AGX G K/T=0.403 4$L/T=0.0503 9$M/T=0.00958 17$N/T=0.00166 3$O/T=7.60E-5 14$  
- 95AGX G NP/T=0.00173 3                                                         
+ 95AGX G N+/T=0.00173 3                                                         
  95AG cG M$from shell-model it is expected |D|p=0. The experimental value for   
  95AG2cG |g(77.4)/I|g(255.8)=15 {I8}/12 {I6}=1.25 {I91} favors M1 assignment    
  95AG3cG since this ratio will be equal to 0.638 for M1 and equal to 0.259 for  
@@ -12708,7 +12718,7 @@
  95AG  L 344.2     3  (1/2-)            500 MS    LT                            
  95AG  G 266.8     2            (E3)                    0.192    100            
  95AGX G K/T=0.1253 16$L/T=0.0291 5$M/T=0.00573 9$N/T=0.000935 14$              
- 95AGX G O/T=2.03E-5 3$NP/T=0.000955 14                                         
+ 95AGX G O/T=2.03E-5 3$N+/T=0.000955 14                                         
  95AG cG M$supported by shell-model calculations and by the fact that           
  95AG2cG B(E3)(W.u.)>0.039 if Mult.=(E3), B(E2)(W.u.)>2.7|*10{+-8} if Mult.=(E2)
 
