@@ -635,13 +635,14 @@
  36MG4c  E=83 MeV/nucleon. A1900 fragment separator and S800 spectrograph       
  36MG5c  used. |g rays were detected with Segmented Germanium Array of          
  36MG6c  32 HPGe detectors, with 14 detectors at 37|' and 18 at 90|'.           
- 36MG CL S$LABEL=|s (mb)                                                        
  36MG cL S$Partial cross section                                                
  36MG cL E(A)$ Partial cross sections and wave functions are found to be        
  36MG2cL dominated by intruder configurations as suggested by large-scale       
  36MG3cL Monte Carlo shell-model calculations in the island of inversion.       
- 36MG  L 0           0+                                         0.058     9 A   
- 36MG  L 660       6 (2+)                                       0.042     8 A   
+ 36MG  L 0           0+                                                     A   
+ 36MG cL $|s=0.058 {I9}                                                         
+ 36MG  L 660       6 (2+)                                                   A   
+ 36MG cL $|s=0.042 {I8}                                                         
  36MG cL J$systematics, shell-model predictions (2007Ga34)                      
  36MG  G 660       6                                                            
 
@@ -1099,16 +1100,22 @@
  36P   H TYP=FUL$AUT=NINEL NICA, JOHN CAMERON AND BALRAJ SINGH$                 
  36P 2 H CIT=NDS 113, 1 (2012)$CUT=31-Dec-2011$                                 
  36P  c  E({+13}C)=65.7 MeV; measured E({+36}P)                                 
- 36P  CL S$LABEL=DSIGMA/DOMEGA (UB/SR)                                          
  36P  cL S$At |q=8|' (from figure 4 in 1988Or01)                                
- 36P   L 0                                                      1.0             
- 36P   L 330       20                                           0.7             
+ 36P   L 0                                                                      
+ 36P  cL $d|s/d|W=1.0                                                           
+ 36P   L 330       20                                                           
+ 36P  cL $d|s/d|W=0.7                                                           
  36P  cL $Doublet                                                               
- 36P   L 2000      20                                           1.2             
- 36P   L 2300      30                                           0.5             
- 36P   L 2640      30                                           0.7             
- 36P   L 3060      30                                           0.4             
- 36P   L 3630      30                                           0.3             
+ 36P   L 2000      20                                                           
+ 36P  cL $d|s/d|W=1.2                                                           
+ 36P   L 2300      30                                                           
+ 36P  cL $d|s/d|W=0.5                                                           
+ 36P   L 2640      30                                                           
+ 36P  cL $d|s/d|W=0.7                                                           
+ 36P   L 3060      30                                                           
+ 36P  cL $d|s/d|W=0.4                                                           
+ 36P   L 3630      30                                                           
+ 36P  cL $d|s/d|W=0.3                                                           
 
  36P     176YB(36S,X):TENTATIVE        2005OL04                  12NDS    201201
  36P   H TYP=FUL$AUT=NINEL NICA, JOHN CAMERON AND BALRAJ SINGH$                 
@@ -1607,12 +1614,14 @@
  36S   H TYP=FUL$AUT=NINEL NICA, JOHN CAMERON AND BALRAJ SINGH$                 
  36S 2 H CIT=NDS 113, 1 (2012)$CUT=31-Dec-2011$                                 
  36S  c  E|g=9.17, 17.71 MeV                                                    
- 36S  CL S$LABEL=SIGMA (MB)                                                     
- 36S   L 0                                                      0.08      5     
+ 36S   L 0                                                                      
+ 36S  cL $|s=0.08 {I5}                                                          
  36S  cL $Q value=6.6 {I4} MeV                                                  
- 36S   L 3500                                                   0.35      6     
+ 36S   L 3500                                                                   
+ 36S  cL $|s=0.35 {I6}                                                          
  36S  cL $Q value=-10.1 {I1} MeV; includes 3290, 3340 levels                    
- 36S   L 4700                                                   0.40      8     
+ 36S   L 4700                                                                   
+ 36S  cL $|s=0.40 {I8}                                                          
  36S  cL $Q value=-11.3 {I1} MeV; includes 4520, 4575 levels                    
 
  36S     40AR(3HE,7BE)                 1971ZA06                  12NDS    201201
@@ -3472,7 +3481,6 @@
  36CL c  1973No03: E=7.1, 8.7 MeV, E|g, T{-1/2} (RDM)                           
  36CL cG E$From 1976No03 for |g's from levels up to E(level)<3700, and          
  36CL2cG from 1977No09 for |g's from levels above                               
- 36CL CG RI$LABEL=PHOTON BRANCHING (%)                                          
  36CL cG RI$From 1976No03, except when noted otherwise                          
  36CL cG M,MR$From 1976No03 based on |g(|q) and linear polarization             
  36CL2cG measurements, except when noted otherwise                              
@@ -3489,84 +3497,108 @@
  36CL  L 788          3+               20.8 PS   7                              
  36CL cL J$from adopted levels                                                  
  36CL cL T$mean lifetime |t in ps: 30 {I2} (1973No03)                           
- 36CL  G 788         100                                                        
+ 36CL  G 788                                                                    
+ 36CL cG $PHOTON=100                                                            
  36CL  L 1164         1+               4.9 PS    3                              
  36CL cL J$from adopted levels                                                  
  36CL cL T$mean lifetime |t in ps: 7.1 {I5} (1973No03)                          
- 36CL  G 1164        100                                                        
+ 36CL  G 1164                                                                   
+ 36CL cG $PHOTON=100                                                            
  36CL  L 1601.0     1 1+,(2+)                                                   
- 36CL  G 437           17     2 M1,E2                                           
+ 36CL  G 437                    M1,E2                                           
+ 36CL cG $PHOTON=17 {I2}                                                        
  36CL cG $A{-2}=-0.08 {I10}, A{-4}=+0.00 {I12}, p=-0.09 {I8} (1976No03)         
- 36CL  G 1601          83     2 M1,E2                                           
+ 36CL  G 1601                   M1,E2                                           
+ 36CL cG $PHOTON=83 {I2}                                                        
  36CL cG $A{-2}=0.00 {I2}, A{-4}=+0.02 {I3}, p=+0.09 {I7} (1976No03)            
  36CL  L 1950.8     3 2-               1.59 PS   14                             
  36CL cL T$mean lifetime |t in ps: 2.3 {I2} (1976No03)                          
- 36CL  G 787          32      2 E1,M2                                           
+ 36CL  G 787                    E1,M2                                           
+ 36CL cG $PHOTON=32 {I2}                                                        
  36CLF G FLAG=A                                                                 
- 36CL  G 1163          5      2 E1,M2                                           
+ 36CL  G 1163                   E1,M2                                           
+ 36CL cG $PHOTON=5 {I2}                                                         
  36CLF G FLAG=A                                                                 
- 36CL  G 1951         63      2 E1,M2                                           
+ 36CL  G 1951                   E1,M2                                           
+ 36CL cG $PHOTON=63 {I2}                                                        
  36CLF G FLAG=A                                                                 
  36CL cG $A{-2}=-0.31 {I21}, A{-4}=+0.20 {I10}, p=-0.08 {I10} (1976No03)        
  36CL  L 1959.8    11 2+                                                        
  36CL cL J$from adopted levels                                                  
  36CL  L 2470.2     3 3-               0.7 PS    LT                             
  36CL cL T$mean lifetime |t in ps: <1 (1976No03)                                
- 36CL  G 519          100       M1+E2     +0.03  1                              
+ 36CL  G 519                    M1+E2     +0.03  1                              
+ 36CL cG $PHOTON=100                                                            
  36CL cG $A{-2}=-0.19 {I1}, A{-4}=-0.02 {I1}, p=-0.37 {I3} (1976No03)           
  36CL  L 2491.8     3 2+                                                        
- 36CL  G 532           9      1 M1+E2    +2.7    GT                             
+ 36CL  G 532                    M1+E2    +2.7    GT                             
+ 36CL cG $PHOTON=9 {I1}                                                         
  36CL cG MR$or <-2.7                                                            
  36CL cG $A{-2}=+0.16 {I13}, A{-4}=+0.06 {I15} (1976No03)                       
- 36CL  G 1328         82      2 M1+E2     -0.10  7                              
+ 36CL  G 1328                   M1+E2     -0.10  7                              
+ 36CL cG $PHOTON=82 {I2}                                                        
  36CL cG $A{-2}=-0.23 {I2}, A{-4}=0.00 {I3}, p=-0.18 {I6} (1976No03)            
- 36CL  G 2492          9      2 M1,E2                                           
+ 36CL  G 2492                   M1,E2                                           
+ 36CL cG $PHOTON=9 {I2}                                                         
  36CL  L 2518.2     2 5-               1.64 NS   11                             
  36CL cL T$mean lifetime |t in ns: 2.36 {I16} (1973No03)                        
- 36CL  G 1730         95.6    5 M2+E3     -0.11  1                              
+ 36CL  G 1730                   M2+E3     -0.11  1                              
+ 36CL cG $PHOTON=95.6 {I5}                                                      
  36CL cG $A{-2}=+0.25 {I1}, A{-4}=+0.13 {I2}, p=-0.49 {I5} (1976No03)           
- 36CL  G 2518          4.4    5 E3                                              
+ 36CL  G 2518                   E3                                              
+ 36CL cG $PHOTON=4.4 {I5}                                                       
  36CL cG MR$0                                                                   
  36CL cG $A{-2}=+0.45 {I7}, A{-4}=+0.19 {I8}, p=+0.5 {I4} (1976No03)            
  36CL  L 2676.6     3 1+,(2+)                                                   
- 36CL  G 2677         100       M1+E2     -0.05  9                              
+ 36CL  G 2677                   M1+E2     -0.05  9                              
+ 36CL cG $PHOTON=100                                                            
  36CL cG MR$or -2.7 {I8}, both for decay from 1+; -0.35 {I18} for decay         
  36CL2cG from (2+)                                                              
  36CL cG $A{-2}=-0.01 {I4}, A{-4}=-0.01 {I5}, p=+0.07 {I36} (1976No03)          
  36CL  L 2810.4     2 4-               2.29 PS   21                             
  36CL cL T$mean lifetime |t in ps: 3.3 {I3} (1976No03)                          
- 36CL  G 292          39      1 M1(+E2)   +0.03  3                              
+ 36CL  G 292                    M1(+E2)   +0.03  3                              
+ 36CL cG $PHOTON=39 {I1}                                                        
  36CL cG $A{-2}=-0.15 {I2}, A{-4}=-0.04 {I3}, p=-0.14 {I4} (1976No03)           
- 36CL  G 860          10      2 E2                                              
+ 36CL  G 860                    E2                                              
+ 36CL cG $PHOTON=10 {I2}                                                        
  36CL cG MR$0                                                                   
  36CL cG $A{-2}=+0.17 {I6}, A{-4}=+0.05 {I7}, p=+0.46 {I19} (1976No03)          
- 36CL  G 2022         51      1 E1+M2     -0.14  3                              
+ 36CL  G 2022                   E1+M2     -0.14  3                              
+ 36CL cG $PHOTON=51 {I1}                                                        
  36CL cG $A{-2}=-0.53 {I2}, A{-4}=+0.06 {I2}, p=+0.31 {I9} (1976No03)           
  36CL  L 3102.4     3 4-                                                        
- 36CL  G 632          65        M1+E2     +0.07  2                              
+ 36CL  G 632                    M1+E2     +0.07  2                              
+ 36CL cG $PHOTON=65                                                             
  36CLF G FLAG=B                                                                 
  36CL cG $A{-2}=-0.12 {I3}, A{-4}=-0.10 {I4}, p=-0.43 {I6} (1976No03)           
- 36CL  G 2314         35        E1,M2                                           
+ 36CL  G 2314                   E1,M2                                           
+ 36CL cG $PHOTON=35                                                             
  36CLF G FLAG=B                                                                 
  36CL  L 3723.2     3 4-                                                        
- 36CL  G 913          100       M1+E2    -0.06   8                              
+ 36CL  G 913                    M1+E2    -0.06   8                              
+ 36CL cG $PHOTON=100                                                            
  36CLF G FLAG=CD                                                                
  36CL cG $A{-2}=+0.26 {I7}, A{-4}=-0.11 {I8}, p=+0.61 {I27} (1976No03)          
  36CL cG $A{-2}=+0.31 {I4}, A{-4}=-0.07 {I4}, p=+0,67 {I19} (1977No09)          
  36CL  L 4293.8     6 6-               0.27 PS   GT                             
  36CL cL T$mean lifetime |t in ps: >0.4 (1977No09)                              
- 36CL  G 1484           5.6   6 E2                                              
+ 36CL  G 1484                   E2                                              
+ 36CL cG $PHOTON=5.6 {I6}                                                       
  36CLF G FLAG=CE                                                                
  36CL cG MR$0 (1977No09)                                                        
  36CL cG $A{-2}=+0.12 {I9}, A{-4}=-0.30 {I10} (1977No09)                        
- 36CL  G 1776         94.4    6 M1+E2    +0.54   8                              
+ 36CL  G 1776                   M1+E2    +0.54   8                              
+ 36CL cG $PHOTON=94.4 {I6}                                                      
  36CLF G FLAG=CDE                                                               
  36CL cG $A{-2}=+0.46 {I2}, A{-4}=+0.11 {I2}, p=+0.77 {I13} (1977No09)          
  36CL  L 5313.1     7 7+                                                        
- 36CL  G 1019         56.2   11 E1+M2    -0.082  10                             
+ 36CL  G 1019                   E1+M2    -0.082  10                             
+ 36CL cG $PHOTON=56.2 {I11}                                                     
  36CLF G FLAG=CDE                                                               
  36CL cG $A{-2}=-0.11 {I2}, A{-4}=-0.02 {I2}, p=+0.51 {I7} (1977No09)           
- 36CL  G 2795         43.8   11 M2(+E3)  -0.01   3                              
+ 36CL  G 2795                   M2(+E3)  -0.01   3                              
+ 36CL cG $PHOTON=43.8 {I11}                                                     
  36CLF G FLAG=CDE                                                               
  36CL cG $A{-2}=+0.50 {I5}, A{-4}=-0.24 {I4}, p=-1.0 {I5} (1977No09)            
 
@@ -5754,7 +5786,6 @@
  36CL2c  the {+40}Ca(|m{+-},nuag) reaction                                      
  36CL cG E$ 2006Me08 list values from a database replaced by evaluators with    
  36CL2cG rounded-off values from Adopted Levels, Gammas dataset for {+36}Cl     
- 36CL CG RI$LABEL=Percent G-ray yield                                           
  36CL cL E,J$ 2006Me08 list values from a database replaced by evaluators with  
  36CL2cL those from Adopted Levels, Gammas dataset for {+36}Cl (for E(level)    
  36CL2cL rounded-off values were taken)                                         
@@ -5763,20 +5794,28 @@
  36CL2PN           PERCENT G-RAY YIELD PER MUON CAPTURE                         
  36CL  L 0.0          2+                                                        
  36CL  L 788.43       3+                                                        
- 36CL  G 788.42       2      LT                                                 
+ 36CL  G 788.42                                                                 
+ 36CL cG $Percent=2 {ILT}                                                       
  36CL  L 1164.88      1+                                                        
- 36CL  G 1164.86      0.4    4                                                  
+ 36CL  G 1164.86                                                                
+ 36CL cG $Percent=0.4 {I4}                                                      
  36CL  L 1601.10      1+                                                        
- 36CL  G 436.22       0.1    1                                                  
- 36CL  G 1601.07      0.1    2                                                  
+ 36CL  G 436.22                                                                 
+ 36CL cG $Percent=0.1 {I1}                                                      
+ 36CL  G 1601.07                                                                
+ 36CL cG $Percent=0.1 {I2}                                                      
  36CL  L 1951.19      2-                                                        
- 36CL  G 786.30       2      LT                                                 
- 36CL  G 1951.13      0.1    2                                                  
+ 36CL  G 786.30                                                                 
+ 36CL cG $Percent=2 {ILT}                                                       
+ 36CL  G 1951.13                                                                
+ 36CL cG $Percent=0.1 {I2}                                                      
  36CL cG RI$-0.1 {I2} in table XVI of 2006Me08 is probably a typographical error
  36CL  L 1959.39      2+                                                        
- 36CL  G 1959.34      0.1    2                                                  
+ 36CL  G 1959.34                                                                
+ 36CL cG $Percent=0.1 {I2}                                                      
  36CL  L 2863.93      (3)+                                                      
- 36CL  G 2863.81      0.3    LT                                                 
+ 36CL  G 2863.81                                                                
+ 36CL cG $Percent=0.3 {ILT}                                                     
 
  36AR    ADOPTED LEVELS, GAMMAS                                  12NDS    201201
  36AR  H TYP=ERR$AUT=Balraj Singh$DAT=12-Nov-2013$COM=Corrected some JPI$       
@@ -7868,17 +7907,18 @@
  36AR2cL the resolution is not sufficient to establish the correspondence       
  36AR2cL with known {+36}Ar levels. Consequently all these levels               
  36AR2cL are questioned (and not adopted)                                       
- 36AR CL S$LABEL=WIDTH(0) EV                                                    
  36AR cL S$From 1972Fa02 (uncertainties symmeterized by evaluators)             
  36AR cL E(A),J(A),S(A)$From 1977Fi09                                           
  36AR cL E(B),J(B),S(B)$From 1972Fa02                                           
  36AR cL E(C),J(C)$From 1994Fo03                                                
  36AR cL E(D)$From 1994Fo03                                                     
  36AR  L 0                                                                      
- 36AR  L 1970         2+               341 FS    20             1.34E-3    8    
+ 36AR  L 1970         2+               341 FS    20                             
+ 36AR cL $|G(0)=1.34|*10{+-3} {I8}                                              
  36ARF L FLAG=A                                                                 
  36AR cL T$from |G(0) and branching to g.s. (100 %)                             
- 36AR  L 4180         3-               2.30 PS   14             1.35E-5    8    
+ 36AR  L 4180         3-               2.30 PS   14                             
+ 36AR cL $|G(0)=1.35|*10{+-5} {I8}                                              
  36ARF L FLAG=A                                                                 
  36AR cL T$from |G(0) and branching to g.s. (6.5 {I4} %)                        
  36AR  L 7440      15 1+               1.5 FS    3                              
@@ -7886,7 +7926,8 @@
  36AR cL E$corresponds to adopted 7423 level                                    
  36AR cL T$from B(M1)|^                                                         
  36AR cL $B(M1)|^=0.126 {I24} |m{+2}{-N} (1994Fo03)                             
- 36AR  L 7460      50 (2-)                                      3.3E-3    20   ?
+ 36AR  L 7460      50 (2-)                                                     ?
+ 36AR cL $|G(0)=3.3|*10{+-3} {I20}                                              
  36ARF L FLAG=B                                                                 
  36AR  L 7719      15 2-                                                        
  36ARF L FLAG=C                                                                 
@@ -7905,7 +7946,8 @@
  36ARF L FLAG=C                                                                 
  36AR cL E$corresponds to adopted 8365 level                                    
  36AR cL $B(M2)|^=32.7 {I32} fm{+2}|*|m{+2}{-N} (1994Fo03)                      
- 36AR  L 8440      40 2-                                        10.6E-3   55   ?
+ 36AR  L 8440      40 2-                                                       ?
+ 36AR cL $|G(0)=10.6|*10{+-3} {I55}                                             
  36ARF L FLAG=B                                                                 
  36AR  L 8482      15 1+                                                        
  36ARF L FLAG=C                                                                 
@@ -7919,12 +7961,14 @@
  36ARF L FLAG=C                                                                 
  36AR cL E$corresponds to adopted 9219 level                                    
  36AR cL $B(M2)|^=31.7 {I32} fm{+2}|*|m{+2}{-N} (1994Fo03)                      
- 36AR  L 9270      40 (1+)                                      1.8E-3    8    ?
+ 36AR  L 9270      40 (1+)                                                     ?
+ 36AR cL $|G(0)=1.8|*10{+-3} {I8}                                               
  36ARF L FLAG=B                                                                 
  36AR  L 9995      15                                                          ?
  36ARF L FLAG=D                                                                 
  36AR cL $B(M1)|^=0.57 {I3} |m{+2}{-N} (1994Fo03)                               
- 36AR  L 10050     60 1+                                        6.2E-3    19   ?
+ 36AR  L 10050     60 1+                                                       ?
+ 36AR cL $|G(0)=6.2|*10{+-3} {I19}                                              
  36ARF L FLAG=B                                                                 
  36AR  L 10276     15                                                          ?
  36ARF L FLAG=D                                                                 
@@ -7932,7 +7976,8 @@
  36AR  L 10434     15                                                          ?
  36ARF L FLAG=D                                                                 
  36AR cL $B(M2)|^=21 {I3} fm{+2}|*|m{+2}{-N} (1994Fo03)                         
- 36AR  L 10550     60 (1+,2-)                                   2.2E-3    14   ?
+ 36AR  L 10550     60 (1+,2-)                                                  ?
+ 36AR cL $|G(0)=2.2|*10{+-3} {I14}                                              
  36ARF L FLAG=B                                                                 
  36AR cL S$for (1+), 0.051 {I32} for (2-)                                       
  36AR  L 10615     15                                                          ?
@@ -7947,7 +7992,8 @@
  36AR  L 11177     15                                                          ?
  36ARF L FLAG=D                                                                 
  36AR cL $B(M1)|^=0.310 {I25} |m{+2}{-N} (1994Fo03)                             
- 36AR  L 11250     60 1+                                        8.9E-3    35   ?
+ 36AR  L 11250     60 1+                                                       ?
+ 36AR cL $|G(0)=8.9|*10{+-3} {I35}                                              
  36ARF L FLAG=B                                                                 
  36AR  L 11384     15                                                          ?
  36ARF L FLAG=D                                                                 
@@ -7955,7 +8001,8 @@
  36AR  L 11515     15                                                          ?
  36ARF L FLAG=D                                                                 
  36AR cL $B(M2)|^=21 {I4} fm{+2}|*|m{+2}{-N} (1994Fo03)                         
- 36AR  L 11580     60 (2-)                                      6.9E-3    52   ?
+ 36AR  L 11580     60 (2-)                                                     ?
+ 36AR cL $|G(0)=6.9|*10{+-3} {I52}                                              
  36ARF L FLAG=B                                                                 
  36AR  L 11594     15                                                          ?
  36ARF L FLAG=D                                                                 
@@ -7969,7 +8016,8 @@
  36AR  L 12066     15                                                          ?
  36ARF L FLAG=D                                                                 
  36AR cL $B(M1)|^=0.16 {I3} |m{+2}{-N} (1994Fo03)                               
- 36AR  L 12090     70 (1+)                                      5.0E-3    33   ?
+ 36AR  L 12090     70 (1+)                                                     ?
+ 36AR cL $|G(0)=5.0|*10{+-3} {I33}                                              
  36ARF L FLAG=B                                                                 
  36AR  L 12801     15                                                          ?
  36ARF L FLAG=D                                                                 
@@ -10926,51 +10974,91 @@
  36AR c  1966Vo01: E=10.0-13.0 MeV; |s(E(p),E|a,|q); studied                    
  36AR2c  fluctuations with p energy (resolution 90 keV at levels 0 to 5 MeV)    
  36AR c  Other: 1960Cl02 (measured yields)                                      
- 36AR CL S$LABEL=RELATIVE YIELD                                                 
  36AR cL S$From Fig. 1 of 1965Al06 (at 55|') by evaluators                      
  36AR cL E(A)$Unresolved doublet                                                
- 36AR  L 0                                                      25              
- 36AR  L 1977      5                                            120             
- 36AR  L 4190      10                                           60              
- 36AR  L 4342      10                                           30              
- 36AR  L 4426      10                                           140             
- 36AR  L 4453      10                                           100             
- 36AR  L 4969      10                                           95              
- 36AR  L 4993      10                                           35              
- 36AR  L 5189      10                                           120             
- 36AR  L 5210      10                                           45              
- 36AR  L 5850      10                                           40              
- 36AR  L 5880      10                                           70              
- 36AR  L 5910      10                                           130             
- 36AR  L 6160      10                                           70              
- 36AR  L 6240      10                                           45              
- 36AR  L 6380      10                                           100             
- 36AR  L 6640      10                                           60              
- 36AR  L 6660      20                                           70              
- 36AR  L 6760      20                                           65              
- 36AR  L 6870      20                                           175             
- 36AR  L 6900      20                                           40              
- 36AR  L 7180      20                                           70              
- 36AR  L 7220      20                                           30              
- 36AR  L 7290      20                                           95              
- 36AR  L 7350      30                                           40              
- 36AR  L 7370      30                                           40              
- 36AR  L 7390      30                                           50              
- 36AR  L 7470      30                                           30              
- 36AR  L 7560      30                                           25              
- 36AR  L 7600      30                                           15              
- 36AR  L 7620      30                                           20              
- 36AR  L 7720      30                                           60              
- 36AR  L 7760      30                                           30              
- 36AR  L 7800      30                                           20          A   
+ 36AR  L 0                                                                      
+ 36AR cL $RELATIVE=25                                                           
+ 36AR  L 1977      5                                                            
+ 36AR cL $RELATIVE=120                                                          
+ 36AR  L 4190      10                                                           
+ 36AR cL $RELATIVE=60                                                           
+ 36AR  L 4342      10                                                           
+ 36AR cL $RELATIVE=30                                                           
+ 36AR  L 4426      10                                                           
+ 36AR cL $RELATIVE=140                                                          
+ 36AR  L 4453      10                                                           
+ 36AR cL $RELATIVE=100                                                          
+ 36AR  L 4969      10                                                           
+ 36AR cL $RELATIVE=95                                                           
+ 36AR  L 4993      10                                                           
+ 36AR cL $RELATIVE=35                                                           
+ 36AR  L 5189      10                                                           
+ 36AR cL $RELATIVE=120                                                          
+ 36AR  L 5210      10                                                           
+ 36AR cL $RELATIVE=45                                                           
+ 36AR  L 5850      10                                                           
+ 36AR cL $RELATIVE=40                                                           
+ 36AR  L 5880      10                                                           
+ 36AR cL $RELATIVE=70                                                           
+ 36AR  L 5910      10                                                           
+ 36AR cL $RELATIVE=130                                                          
+ 36AR  L 6160      10                                                           
+ 36AR cL $RELATIVE=70                                                           
+ 36AR  L 6240      10                                                           
+ 36AR cL $RELATIVE=45                                                           
+ 36AR  L 6380      10                                                           
+ 36AR cL $RELATIVE=100                                                          
+ 36AR  L 6640      10                                                           
+ 36AR cL $RELATIVE=60                                                           
+ 36AR  L 6660      20                                                           
+ 36AR cL $RELATIVE=70                                                           
+ 36AR  L 6760      20                                                           
+ 36AR cL $RELATIVE=65                                                           
+ 36AR  L 6870      20                                                           
+ 36AR cL $RELATIVE=175                                                          
+ 36AR  L 6900      20                                                           
+ 36AR cL $RELATIVE=40                                                           
+ 36AR  L 7180      20                                                           
+ 36AR cL $RELATIVE=70                                                           
+ 36AR  L 7220      20                                                           
+ 36AR cL $RELATIVE=30                                                           
+ 36AR  L 7290      20                                                           
+ 36AR cL $RELATIVE=95                                                           
+ 36AR  L 7350      30                                                           
+ 36AR cL $RELATIVE=40                                                           
+ 36AR  L 7370      30                                                           
+ 36AR cL $RELATIVE=40                                                           
+ 36AR  L 7390      30                                                           
+ 36AR cL $RELATIVE=50                                                           
+ 36AR  L 7470      30                                                           
+ 36AR cL $RELATIVE=30                                                           
+ 36AR  L 7560      30                                                           
+ 36AR cL $RELATIVE=25                                                           
+ 36AR  L 7600      30                                                           
+ 36AR cL $RELATIVE=15                                                           
+ 36AR  L 7620      30                                                           
+ 36AR cL $RELATIVE=20                                                           
+ 36AR  L 7720      30                                                           
+ 36AR cL $RELATIVE=60                                                           
+ 36AR  L 7760      30                                                           
+ 36AR cL $RELATIVE=30                                                           
+ 36AR  L 7800      30                                                       A   
+ 36AR cL $RELATIVE=20                                                           
  36AR  L 7820      30                                                       A   
- 36AR  L 7890      30                                           20              
- 36AR  L 7940      30                                           35              
- 36AR  L 8030      30                                           15              
- 36AR  L 8070      30                                           15              
- 36AR  L 8160      30                                           30              
- 36AR  L 8200      30                                           55              
- 36AR  L 8300      30                                           20              
+ 36AR  L 7890      30                                                           
+ 36AR cL $RELATIVE=20                                                           
+ 36AR  L 7940      30                                                           
+ 36AR cL $RELATIVE=35                                                           
+ 36AR  L 8030      30                                                           
+ 36AR cL $RELATIVE=15                                                           
+ 36AR  L 8070      30                                                           
+ 36AR cL $RELATIVE=15                                                           
+ 36AR  L 8160      30                                                           
+ 36AR cL $RELATIVE=30                                                           
+ 36AR  L 8200      30                                                           
+ 36AR cL $RELATIVE=55                                                           
+ 36AR  L 8300      30                                                           
+ 36AR cL $RELATIVE=20                                                           
 
  36AR    40CA(P,PA),(P,P'A)            1984CA09,1976BA38         12NDS    201201
  36AR  H TYP=FUL$AUT=NINEL NICA, JOHN CAMERON AND BALRAJ SINGH$                 
@@ -11452,31 +11540,41 @@
  36K 2cL value used as calibration point for the triton spectrum                
  36K  cL E(C)$ Tentative detection, not kinematically verified                  
  36K  cL E(D)$ Weak peak, low statistics                                        
- 36K  CL S$LABEL=RELATIVE INTENSITY                                             
  36K  cL S$At 30|' (from figure 1 of 1970Dz04)                                  
- 36K   L 0                                                      40          A   
- 36K   L 800       15                                           50          A   
- 36K   L 1112.35   45                                           45          B   
+ 36K   L 0                                                                  A   
+ 36K  cL $RELATIVE=40                                                           
+ 36K   L 800       15                                                       A   
+ 36K  cL $RELATIVE=50                                                           
+ 36K   L 1112.35   45                                                       B   
+ 36K  cL $RELATIVE=45                                                           
  36K  cL E$ 1115 {I15} (1970Dz04)                                               
- 36K   L 1618.64   72                                           30          B   
+ 36K   L 1618.64   72                                                       B   
+ 36K  cL $RELATIVE=30                                                           
  36K  cL E$ 1590 {I20} (1970Dz04), not well resolved from 1670 level            
- 36K   L 1706.8    6                                            40              
+ 36K   L 1706.8    6                                                            
+ 36K  cL $RELATIVE=40                                                           
  36K  cL E$ 1670 {I20} (1970Dz04)                                               
- 36K   L 1918.3    7                                            40              
+ 36K   L 1918.3    7                                                            
+ 36K  cL $RELATIVE=40                                                           
  36K 2 L ISPIN=1                                                                
  36K  cL E$ 1890 {I20} (1970Dz04)                                               
  36K   L 2196.9    7                                                            
- 36K   L 2281.8    7                                            110             
+ 36K   L 2281.8    7                                                            
+ 36K  cL $RELATIVE=110                                                          
  36K  cL E$ 2270 {I20} (1970Dz04)                                               
- 36K   L 2446.2    6                                            30              
+ 36K   L 2446.2    6                                                            
+ 36K  cL $RELATIVE=30                                                           
  36K  cL E$ 2410 {I30} (1970Dz04)                                               
- 36K   L 2578.7    17                                           50          C   
+ 36K   L 2578.7    17                                                       C   
+ 36K  cL $RELATIVE=50                                                           
  36K  cL E$ 2560 {I30} (1970Dz04)                                               
  36K   L 2628.4    30                                                       C  ?
  36K F L FLAG=D                                                                 
- 36K   L 2869.4    20                                           40          C   
+ 36K   L 2869.4    20                                                       C   
+ 36K  cL $RELATIVE=40                                                           
  36K  cL E$ 2850 {I30} (1970Dz04)                                               
- 36K   L 3383.0    31                                           10          C   
+ 36K   L 3383.0    31                                                       C   
+ 36K  cL $RELATIVE=10                                                           
  36K  cL E$ 3350 {I40} (1970Dz04)                                               
  36K   L 3627      6                                                        C  ?
  36K F L FLAG=D                                                                 
