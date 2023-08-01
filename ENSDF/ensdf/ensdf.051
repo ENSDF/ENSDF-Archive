@@ -3811,7 +3811,6 @@
  51V 3cL 1861|<E(p)|<7015. For IAR levels, E(level)=S(p)+(50/51)(E(p)(lab)),    
  51V 4cL S(p)=8061.2 keV {I4} (2017Wa10), E(p)(lab) are proton energy in lab    
  51V 5cL system; for adopted E(p) see footnotes.                                
- 51V  CL S$LABEL=WIDTH (keV)                                                    
  51V  cL J         Based on |s(E; E(p),E(p'),|q) measurements and               
  51V 2cL IAR analysis, and simple shell-model analysis.                         
  51V  cL E(A)      IAR of 3/2- g.s. in {+51}Ti; E(p) is from 1970Ma36. Other    
@@ -3851,18 +3850,21 @@
  51V 2 L WIDTHP=9 EV 2$ WIDTHG=0.36 EV 16$                                      
  51V  cL           Others: |G{-p}=5 eV {I3} (1973Pr18), 10 eV {I4} (1970Ma36).  
  51V 4 L FLAG=A                                                                 
- 51V   L SP+2496     1/2-                              1        4.1             
+ 51V   L SP+2496     1/2-                              1                        
+ 51V  cL $|G=4.1                                                                
  51V 2 L FLAG=B                                                                 
  51V  cL WIDTH     From 1973Pr18.                                               
  51V   L SP+2792     7/2-                                                       
  51V 2 L FLAG=L                                                                 
- 51V   L SP+3528     5/2-                              3        3.9       10    
+ 51V   L SP+3528     5/2-                              3                        
+ 51V  cL $|G=3.9 {I10}                                                          
  51V  cL WIDTH     From 1971Pr14.                                               
  51V 2 L WIDTHP0=3.78 KEV 11                                                    
  51V  cL $|G{-p'}=0.12 keV {I9}                                                 
  51V 3 L FLAG=CM                                                                
  51V  cL E         may correspond to 3588 in 1974No12.                          
- 51V   L SP+3546    53/2-                              1        4.1       10    
+ 51V   L SP+3546    53/2-                              1                        
+ 51V  cL $|G=4.1 {I10}                                                          
  51V  cL WIDTH     From 1972Mo43.                                               
  51V 2 L WIDTHP0=0.34 KEV 30                                                    
  51V  cL $|G{-p'}=3.8 keV {I13}                                                 
@@ -5407,7 +5409,6 @@
  51V  c  For post-form DWBA calculations of measured |s(|q n,|q p),             
  51V 2c  see 1989Sh06 (E=56 MeV) and 1986Ev03 (E=13.6,26,56 MeV).               
  51V  cL           All data from 1968Ha31, except as noted.                     
- 51V  CL S$LABEL=BETA                                                           
  51V  cL E(A)      From 1961Co07 (|DE not given).                               
  51V   L 0           7/2-                                                       
  51V   L 321       3                                                            
@@ -5415,7 +5416,8 @@
  51V   L 1190                                                                  ?
  51V 2 L FLAG=A                                                                 
  51V  cL E         not observed in other reactions (evaluator's notes).         
- 51V   L 1609      4                                   2        0.24            
+ 51V   L 1609      4                                   2                        
+ 51V  cL $|b=0.24                                                               
  51V  cL L         from DWBA analysis of measured |s(|q)                        
  51V   L 1813      4                                                            
  51V   L 2410      6                                                            
@@ -11859,21 +11861,21 @@
  51MN  G 2754          0.8     (M1)                                             
  51MN2 G FL=3554.1                                                              
  51MN3 G FLAG=w                                                                 
- 51MN2 G           RI=1 (1988Ca05)                                              
+ 51MN cG $I|g=1 (1988Ca05)                                                      
  51MN2 G           WIDTHG=0.0004 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.0009 (1974Sc17)                                       
  51MN  G 3323          4                                                        
  51MN2 G           WIDTHG=0.0022 EV (1974Sc17)                                  
  51MN  G 3394          6.1     M1+E2                                            
  51MN2 G FL=2913.5                                                              
- 51MN2 G           RI=5 (1988Ca05)                                              
+ 51MN cG $I|g=5 (1988Ca05)                                                      
  51MN2 G           WIDTHG=0.0034 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.0041 (1974Sc17)                                       
  51MN cG MR        -0.06 {I3} or +5.0 {I12} (1974Sc17)                          
  51MN cG           |g(|q): A{-2}=+0.31 {I4}, A{-4}=+0.02 {I4} (1974Sc17)        
  51MN  G 3467         12.8     M1+E2                                            
  51MN2 G FL=2893.0                                                              
- 51MN2 G           RI=13 (1988Ca05)                                             
+ 51MN cG $I|g=13 (1988Ca05)                                                     
  51MN2 G           WIDTHG=0.0071 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.0081 (1974Sc17)                                       
  51MN cG MR        -0.09 {I2} or -1.4 {I1} (1974Sc17)                           
@@ -11881,33 +11883,33 @@
  51MN  G 4032          1.2     E1+M2                                            
  51MN2 G FL=2275.9                                                              
  51MN3 G FLAG=w                                                                 
- 51MN2 G           RI=1 (1988Ca05)                                              
+ 51MN cG $I|g=1 (1988Ca05)                                                      
  51MN2 G           WIDTHG=0.0007 EV (1974Sc17)                                  
  51MN2 G           BE1W=0.00001 (1974Sc17)                                      
  51MN cG MR        -0.05 {I7} or -1.5 {I2} (1974Sc17)                           
  51MN cG           |g(|q): A{-2}=-0.59 {I12}, A{-4}=+0.13 {I15} (1974Sc17)      
  51MN  G 4052         11.2     (M1)                                             
  51MN2 G FL=2255.7                                                              
- 51MN2 G           RI=11 (1988Ca05)                                             
+ 51MN cG $I|g=11 (1988Ca05)                                                     
  51MN2 G           WIDTHG=0.0062 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.0044 (1974Sc17)                                       
  51MN  G 4168          2.5     M1+E2                                            
  51MN2 G FL=2140.4                                                              
- 51MN2 G           RI=3 (1988Ca05)                                              
+ 51MN cG $I|g=3 (1988Ca05)                                                      
  51MN3 G WIDTHG=0.0014 EV (1974Sc17)                                            
  51MN2 G           BM1W=0.00092 (1974Sc17)                                      
  51MN cG MR        +0.09 {I3} or +2.7 {I4} (1974Sc17)                           
  51MN cG           |g(|q): A{-2}=+0.54 {I6}, A{-4}=-0.08 {I6} (1974Sc17)        
  51MN  G 4349         27.1     M1+E2                                            
  51MN2 G FL=1959.1                                                              
- 51MN2 G           RI=32 (1988Ca05)                                             
+ 51MN cG $I|g=32 (1988Ca05)                                                     
  51MN2 G           WIDTHG=0.015 EV (1974Sc17)                                   
  51MN2 G           BM1W=0.0087 (1974Sc17)                                       
  51MN cG MR        -0.06 {I1} or -1.5 {I1} (1974Sc17)                           
  51MN cG           |g(|q): A{-2}=-0.61 {I1}, A{-4}=0.00 {I1} (1974Sc17)         
  51MN  G 4483         27.8     M1+E2                                            
  51MN2 G FL=1824.6                                                              
- 51MN2 G           RI=30 (1988Ca05)                                             
+ 51MN cG $I|g=30 (1988Ca05)                                                     
  51MN2 G           WIDTHG=0.0154 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.0082 (1974Sc17)                                       
  51MN cG MR        -0.13 {I2} or +8.2 {I8} (1974Sc17)                           
@@ -11918,14 +11920,14 @@
  51MN2 G           WIDTHG=0.0002 EV (1974Sc17)                                  
  51MN  G 6073          1.1     E2+M3                                            
  51MN2 G FL=237.3                                                               
- 51MN2 G           RI=1 (1988Ca05)                                              
+ 51MN cG $I|g=1 (1988Ca05)                                                      
  51MN2 G           WIDTHG=0.0006 EV (1974Sc17)                                  
  51MN2 G           BE2W=0.0079 (1974Sc17)                                       
  51MN cG MR        0.00 {I10} or -1.4 {I4} (1974Sc17)                           
  51MN cG           |g(|q): A{-2}=+0.15 {I12}, A{-4}=+0.13 {I15} (1974Sc17)      
  51MN  G 6308          2.0     M1+E2                                            
  51MN2 G FL=0.0                                                                 
- 51MN2 G           RI=3 (1988Ca05)                                              
+ 51MN cG $I|g=3 (1988Ca05)                                                      
  51MN2 G           WIDTHG=0.0011 EV (1974Sc17)                                  
  51MN2 G           BM1W=0.00021 (1974Sc17)                                      
  51MN cG MR        +0.18 {I2} or +7.1 {I15} (1974Sc17)                          
@@ -11933,34 +11935,34 @@
  51MN  L SP+1070.8 2                                                            
  51MN cL E         E(p)=1072 (1988Ca05)                                         
  51MN  G 1832          5                                                        
- 51MN2 G           RI=4 (1988Ca05)                                              
+ 51MN cG $I|g=4 (1988Ca05)                                                      
  51MN  G 1968          1                                                        
- 51MN2 G           RI=3 (1988Ca05)                                              
+ 51MN cG $I|g=3 (1988Ca05)                                                      
  51MN  G 2426         14                                                        
- 51MN2 G           RI=11 (1988Ca05)                                             
+ 51MN cG $I|g=11 (1988Ca05)                                                     
  51MN  G 2626         13                                                        
- 51MN2 G           RI=13 (1988Ca05)                                             
+ 51MN cG $I|g=13 (1988Ca05)                                                     
  51MN  G 2766          4                                                        
- 51MN2 G           RI=4 (1988Ca05)                                              
+ 51MN cG $I|g=4 (1988Ca05)                                                      
  51MN  G 3028          9                                                        
- 51MN2 G           RI=8 (1988Ca05)                                              
+ 51MN cG $I|g=8 (1988Ca05)                                                      
  51MN  G 3407          2                                                        
- 51MN2 G           RI=1 (1988Ca05)                                              
+ 51MN cG $I|g=1 (1988Ca05)                                                      
  51MN  G 3481                                                                  ?
  51MN3 G FLAG=V$                                                                
- 51MN2 G           RI=2 (1988Ca05)                                              
+ 51MN cG $I|g=2 (1988Ca05)                                                      
  51MN  G 4010          8                                                        
- 51MN2 G           RI=5 (1988Ca05)                                              
+ 51MN cG $I|g=5 (1988Ca05)                                                      
  51MN  G 4180          3                                                        
- 51MN2 G           RI=3 (1988Ca05)                                              
+ 51MN cG $I|g=3 (1988Ca05)                                                      
  51MN  G 4361          3                                                        
- 51MN2 G           RI=2 (1988Ca05)                                              
+ 51MN cG $I|g=2 (1988Ca05)                                                      
  51MN  G 4495          6                                                        
- 51MN2 G           RI=5 (1988Ca05)                                              
+ 51MN cG $I|g=5 (1988Ca05)                                                      
  51MN  G 4503          7                                                        
- 51MN2 G           RI=7 (1988Ca05)                                              
+ 51MN cG $I|g=7 (1988Ca05)                                                      
  51MN  G 6320         26                                                        
- 51MN2 G           RI=32 (1988Ca05)                                             
+ 51MN cG $I|g=32 (1988Ca05)                                                     
  51MN  L SP+1109.6 5                                                            
  51MN  G 2006         2                                                         
  51MN  G 2664         2                                                         
@@ -12000,22 +12002,22 @@
  51MN  G 1238        3                                                          
  51MN  G 1910        1                                                          
  51MN  G 3027        4                                                          
- 51MN2 G            RI=4 (1988Ca05)                                             
+ 51MN cG $I|g=4 (1988Ca05)                                                      
  51MN  G 3557        1                                                          
- 51MN2 G            RI=2 (1988Ca05)                                             
+ 51MN cG $I|g=2 (1988Ca05)                                                      
  51MN  G 3748        1       LT                                                 
- 51MN2 G            RI=1 (1988Ca05)                                             
+ 51MN cG $I|g=1 (1988Ca05)                                                      
  51MN  G 4140        3                                                          
- 51MN2 G            RI=3 (1988Ca05)                                             
+ 51MN cG $I|g=3 (1988Ca05)                                                      
  51MN  G 4194        2                                                          
  51MN  G 4633        18                                                         
  51MN cG           |g(|q): A{-2}=-0.73 {I6}, A{-4}=+0.05 {I7} (1988Ca05)        
- 51MN2 G            RI=21 (1988Ca05)                                            
+ 51MN cG $I|g=21 (1988Ca05)                                                     
  51MN  G 6212        38                                                         
  51MN cG           |g(|q): A{-2}=-0.50 {I5}, A{-4}=+0.04 {I5} (1988Ca05)        
- 51MN2 G            RI=41 (1988Ca05)                                            
+ 51MN cG $I|g=41 (1988Ca05)                                                     
  51MN  G 6450        30                                                         
- 51MN2 G            RI=28 (1988Ca05)                                            
+ 51MN cG $I|g=28 (1988Ca05)                                                     
  51MN cG           |g(|q): A{-2}=+0.08 {I6}, A{-4}=-0.06 {I6} (1988Ca05)        
  51MN  L SP+1219.6 5                                                            
  51MN  G 1583        5                                                          
