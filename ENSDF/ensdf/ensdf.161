@@ -1007,7 +1007,7 @@
 161GD4cL The authors' comments on the degree to which the data support          
 161GD5cL these band assignments are summarized in footnotes for each band.      
 161GD6cL These assignments agree with those in the {+161}Gd Adopted Levels.     
-161GD CL S         LABEL=d|s/d|W(|mb/sr)                                        
+161GD CL S$LABEL=d|s/d|W(|mb/sr)                                                
 161GD cL S         Measured at 90|'                                             
 161GD DL               Levels are 5/2(0), 7/2(73), 9/2(163), and 11/2(276).     
 161GD DL               Levels are 3/2(313) 7/2(part of 438), and 11/2(645).     
@@ -1963,7 +1963,7 @@
 161TB cL J(K)      Assignment of 1972Bo47 is 7/2+,1/2[411].                     
 161TB cL J(L)      Assignment of 1972Bo47 is 9/2-,1/2[541].                     
 161TB cL J(N)      Assignment of 1972Bo47 is 7/2-,1/2[541].                     
-161TB CL S         LABEL=d|s/d|W (|mb/sr)                                       
+161TB CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161TB cL S         From ({+3}He,d), measured at 50|' (1972Ti05)                 
 161TB CL BAND(A)     3/2[411] band                                              
 161TB CL BAND(B)     5/2[413] band                                              
@@ -2075,7 +2075,7 @@
 161TB DL           Level at 7/2(996 doublet)                                    
 161TB DL           Levels are 1/2(1210), 3/2+5/2(1281 doublet), and             
 161TB2DL 7/2+9/2(1436 doublet).                                                 
-161TB CL S         LABEL=d|s/d|W (|mb/sr)                                       
+161TB CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161TB cL S         Measured at 40|'                                             
 161TB CL BAND(A)   3/2[411] band                                                
 161TB CL BAND(B)   5/2[413] band                                                
@@ -5455,7 +5455,6 @@
 161DY2cL are based primarily on |g-decay modes and nuclear-model considerations.
 161DY3cL Instances where the adopted values differ from those of 1987Ra16       
 161DY4cL are pointed out.                                                       
-161DY CL S$LABEL=RELATIVE 3HE' INTENSITIES                                      
 161DY cL S         The intensity values for the inelastically scattered {+3}He  
 161DY2cL particles were reported only in graphical form by 1987Ra16. The        
 161DY3cL listed values were obtained by the evaluator from their graph. These   
@@ -5481,11 +5480,13 @@
 161DY  L  100.4      9/2+                                                       
 161DY  L  131.7      5/2-                                                       
 161DY  L  212.9      7/2-                                                       
-161DY  L  550.5      3/2+                                             45  APA   
+161DY  L  550.5      3/2+                                                   A   
+161DY cL $RELATIVE {+3}He' INTENSITIES=45 {IAP}                                 
 161DY  G  417.9    2    8     2                                                 
 161DY  G  475.5    2   13     2                                                 
 161DY  G  550.6    2   25     4                                                 
-161DY  L  607.5       1/2+                                            85  APB   
+161DY  L  607.5       1/2+                                                  B   
+161DY cL $RELATIVE {+3}He' INTENSITIES=85 {IAP}                                 
 161DY cL           Population of this level in ({+3}He,{+3}He') indicates the   
 161DY2cL presence of an admixture of the K-2 |g vibration built on the          
 161DY3cL {+161}Dy g.s.                                                          
@@ -5493,12 +5494,14 @@
 161DY  G  607.5    2   73     8                                                 
 161DY  L  679.4       3/2+                                                  C   
 161DY  G  679.4    9   12     4                                                 
-161DY  L  699.5       3/2+                                           110  APB   
+161DY  L  699.5       3/2+                                                  B   
+161DY cL $RELATIVE {+3}He' INTENSITIES=110 {IAP}                                
 161DY cL J         1987Ra16 assign this as J|p=1/2+ and consider it to be the   
 161DY2cL bandhead of the K-2 |g vibration built on the {+161}Dy g.s.            
 161DY  G  624.6    1   44     8                                                 
 161DY  G  699.6    1   75    10                                                 
-161DY  L  730.7       5/2+                                           170  APC   
+161DY  L  730.7       5/2+                                                  C   
+161DY cL $RELATIVE {+3}He' INTENSITIES=170 {IAP}                                
 161DY cL J         because of its strong population in ({+3}He,{+3}He'),        
 161DY2cL 1987Ra16 propose that it contains a significant component of the K-2 |g
 161DY3cL vibration built on the {+161}Dy g.s.                                   
@@ -5507,23 +5510,29 @@
 161DY  G  656.4    2   40     6                                                 
 161DY  G  686.9    1   58     6                                                 
 161DY  G  730.6    3   29     6                                                 
-161DY  L  772.0       1/2+                                            75  APD   
+161DY  L  772.0       1/2+                                                  D   
+161DY cL $RELATIVE {+3}He' INTENSITIES=75 {IAP}                                 
 161DY cL J         population in ({+3}He,{+3}He') indicates the presence of an  
 161DY2cL admixture of the K-2 |g vibration built on the {+161}Dy g.s.           
 161DY  G  772.0    1   79     8                                                 
-161DY  L  800.5       3/2+                                           270  AP    
+161DY  L  800.5       3/2+                                                      
+161DY cL $RELATIVE {+3}He' INTENSITIES=270 {IAP}                                
 161DY cL J         assigned by 1987Ra16 as the 3/2+ member of the               
 161DY2cL K-2 |g vibration built on the {+161}Dy g.s. (5/2[642]).                
 161DY  G  669.1    2   79    10                                                 
 161DY  G  756.6    1  100    10                                                 
 161DY  G  800.4    5  100    15                                                 
-161DY  L  899.0       9/2+                                           320  APE   
+161DY  L  899.0       9/2+                                                  E   
+161DY cL $RELATIVE {+3}He' INTENSITIES=320 {IAP}                                
 161DY  G  798.6    1  104    15                                                 
 161DY  G  855.2    1  154    11                                                 
 161DY  G  899.0    1   79     8                                                 
-161DY  L 1005.8                                                       25  AP    
-161DY  L 1026.0                                                       62  AP    
-161DY  L 1198.0                                                       15  AP    
+161DY  L 1005.8                                                                 
+161DY cL $RELATIVE {+3}He' INTENSITIES=25 {IAP}                                 
+161DY  L 1026.0                                                                 
+161DY cL $RELATIVE {+3}He' INTENSITIES=62 {IAP}                                 
+161DY  L 1198.0                                                                 
+161DY cL $RELATIVE {+3}He' INTENSITIES=15 {IAP}                                 
 
 161DY    COULOMB EXCITATION            1988OS01,1978BR20,1965ER0811NDS    201111
 161DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
@@ -8575,7 +8584,7 @@
 161HO4cL explicitly by authors in their angular distribution plots (fig. 7).    
 161HO5cL Others that are assigned from the cross-section-ratio data shown in    
 161HO6cL their fig. 11 are so identified.                                       
-161HO CL S         LABEL=d|s/d|W(|mb/sr)                                        
+161HO CL S$LABEL=d|s/d|W(|mb/sr)                                                
 161HO cL S         Measured for ({+3}He,d) at 45|'.                             
 161HO DL           Levels are 7/2(0), 9/2(100), and 11/2(212, 222 triplet).     
 161HO DL           Levels are 1/2(212, 222 triplet), 3/2(212, 222 triplet),     
@@ -8691,7 +8700,7 @@
 161HO3cL powers with calculated values, and rotational band considerations      
 161HO3cL including Coriolis mixing. These agree with those in {+161}Ho Adopted  
 161HO4cL Levels, unless noted otherwise.                                        
-161HO CL S         LABEL=d|s/d|W (|mb/sr)                                       
+161HO CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161HO cL S         Measured at 30|'                                             
 161HO DL             Levels are 7/2(0), 9/2(100), 11/2(222 in triplet), and     
 161HO2DL      15/2(529).                                                        
@@ -8783,7 +8792,7 @@
 161HO3cL agree with those of the Adopted Levels.                                
 161HO cL L         Values listed only in the angular-distribution graphs        
 161HO2cL (figs. 2-7) of 1982Ha17.                                               
-161HO CL S           LABEL=d|s/d|W (|mb/sr)                                     
+161HO CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161HO cL S           Measured at 30|'.                                          
 161HO DL             Levels are 7/2(0), 9/2(100), 11/2(222), and 15/2(536).     
 161HO DL             Levels are 5/2(317) and 9/2(521).                          
@@ -10714,7 +10723,7 @@
 161ER DL           Levels are 5/2(172), 7/2(part of 268 doublet),               
 161ER2DL      9/2(part of 388 doublet), and 11/2(540).                          
 161ER DL           Levels are 9/2(189) and 13/2(part of 268 doublet).           
-161ER CL S         LABEL=(d|s/d|W), |mb/sr at 90|'                              
+161ER CL S$LABEL=(d|s/d|W), |mb/sr at 90|'                                      
 161ER CL BAND(A)   3/2[521] band                                                
 161ER CL BAND(B)   5/2[523] band                                                
 161ER CL BAND(C)   Coriolis-mixed positive-parity band, including 5/2[642].     
