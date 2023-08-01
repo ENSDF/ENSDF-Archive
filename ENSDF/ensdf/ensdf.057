@@ -1549,7 +1549,6 @@
  57MN cL E         From 18-MeV data of 1978An10, except as noted.               
  57MN cL J         From adopted levels; supporting arguments from this data set 
  57MN2cL are indicated                                                          
- 57MN CL S$LABEL=DS/DW                                                          
  57MN cL E(Z)      From 1976Ma03                                                
  57MN cL E(X)      Observed only at 18 MeV                                      
  57MN cL E(W)      From 26 MeV data of 1978An10. Not observed at 18 MeV.        
@@ -1754,18 +1753,20 @@
  57MNAc  measurements, although in disagreement with the data of 1972Si31.      
  57MNBc  See {+57}Fe inelastic scattering: gammas for details                   
  57MN cL E(A),J    From adopted levels                                          
- 57MN CG RI$LABEL=SIGMAG                                                        
  57MN cG RI        In mb for E(n)=7.50-8.89 MeV bin.                            
  57MN  L 0           5/2-                                                       
  57MN2 L FLAG=A                                                                 
  57MN  L 850.07    23 3/2-                                                      
  57MN2 L FLAG=A                                                                 
- 57MN  G 850.6       14.5    46                                                ?
+ 57MN  G 850.6                                                                 ?
+ 57MN cG $|s{-|g}=14.5 {I46}                                                    
  57MN  L 1061.3    4 1/2-,3/2-,5/2-                                            ?
- 57MN  G 1061.3    4 199     10                                                ?
+ 57MN  G 1061.3    4                                                           ?
+ 57MN cG $|s{-|g}=199 {I10}                                                     
  57MN cG           A 1062.1|g was also tentatively assigned in {+62}Ni(p,X|g).  
  57MN  L 2741.7    14                                                          ?
- 57MN  G 1680.4    14 19.5   65                                                ?
+ 57MN  G 1680.4    14                                                          ?
+ 57MN cG $|s{-|g}=19.5 {I65}                                                    
  57MN cG           Observed definitely between E(n)=6.09 and 13.2 MeV and       
  57MN2cG possibly between E(n)=5.05 and 6.09 MeV. The threshold of |?5 to 6 MeV 
  57MN3cG is consistent with a 2742-1061 transition in {+57}Mn.                  
@@ -1841,17 +1842,19 @@
  57MN2c  that expected for transitions. Level scheme added by evaluators on the 
  57MN3c  basis of the adopted levels and the suggested 1061.3 state in (n,p|g)  
  57MN cL J$From adopted levels.                                                 
- 57MN CG RI$LABEL=SIGMAG, MB                                                    
  57MN  L 0.0         5/2-                                                       
  57MN  L 83.16     125/2-,7/2-                                                  
  57MN  L 850.07    233/2-                                                       
- 57MN  G 851.6       2.7     11                                                ?
+ 57MN  G 851.6                                                                 ?
+ 57MN cG $|s{-|g},=2.7 {I11}                                                    
  57MN2 G FL=0.0                                                                 
  57MN cG           Also possible identification with {+54}Mn                    
  57MN  L 1061.3    4 1/2-,3/2-,5/2-                                            ?
- 57MN  G 1062.1      5.9     15                                                ?
+ 57MN  G 1062.1                                                                ?
+ 57MN cG $|s{-|g},=5.9 {I15}                                                    
  57MN  L 1075.15   20-                                                          
- 57MN  G 991.5       4.6     16                                                ?
+ 57MN  G 991.5                                                                 ?
+ 57MN cG $|s{-|g},=4.6 {I16}                                                    
  57MN cG           Also definitely identified with {+54}Mn                      
 
  57FE    ADOPTED LEVELS, GAMMAS                                  98NDS    199812
@@ -3048,7 +3051,7 @@
  57FE  G 14.4129   6 9.16    15 M1+E2    0.00223 18    8.56   26             C  
  57FE3 G KC=7.76 23$LC=0.804 24 (1976Ba63)                                      
  57FE4 G EKC=7.35 19$ECC=8.18 11 (1985HaZA)                                     
- 57FE5 G K:L:M+=100:9.59 13:1.48 15 (1971Po05)                                  
+ 57FE cG $K:L:M+=100:9.59 {I13}:1.48 {I15} (1971Po05)                           
  57FE6 G L1/(L2+L3)=10.8 8 (1971Po05)                                           
  57FE7 G FLAG=D                                                                 
  57FE cG           See summary in comments above                                
@@ -3060,7 +3063,8 @@
  57FE3 G KC=0.0214 12$ LC=0.00224 20$ MC+=0.00037 5                             
  57FE DG KC,LC,MC+ KC FROM EKC; LC,MC+ FROM CC, K/L+, AND L/M+ (10% UNCERTAINTY 
  57FE2DG ASSUMED IN L/M+ BY EVALUATORS)                                         
- 57FE4 G K/L+=8.2 6$EKC=0.0214 12 (1967Ha06)$ K:L:M+=100:9.0:1.5 (1955Co31)     
+ 57FE4 G K/L+=8.2 6$EKC=0.0214 12 (1967Ha06)                                    
+ 57FE cG $K:L:M+=100:9.0:1.5 (1955Co31)                                         
  57FE5 G FLAG=AD                                                                
  57FE cG           See summary in comments above                                
  57FE cG M,MR      1996Me11 claim that E|g=122 keV is mostly E2 with a          
@@ -3073,7 +3077,8 @@
  57FE3 G KC=0.122 13$LC+=0.0143 13                                              
  57FE DG KC,LC+    KC FROM EKC; LC+, UNWEIGHTED AV FROM LC+(K/LC++1)=CC AND     
  57FE2DG (KC+L+)/K=K+/K                                                         
- 57FE4 G K/L+=8.6 5$EKC=0.122 13 (1967Ha06)$CC/K=1.118 5 (1967Ha06)             
+ 57FE4 G K/L+=8.6 5$EKC=0.122 13 (1967Ha06)                                     
+ 57FE cG $|a/K=1.118 {I5} (1967Ha06)                                            
  57FE5 G FLAG=AD                                                                
  57FE cG           See summary in comments above                                
  57FE cG M,MR      1996Me11 claim that the relative weight of the E2 component  
@@ -3373,7 +3378,7 @@
  57FE cL J         9/2(-)                                                       
  57FE  G 792                                                                 C  
  57FE  G 982.3     4 6.8       D+Q                                           C  
- 57FES G MR GT 0.18 LT 2.75                                                     
+ 57FE cG $0.18<|d<2.75                                                          
  57FE  G 1282                                                                C  
  57FE  L 2355.37   22(11/2)-           0.42 PS   AP                             
  57FE cL J         11/2-                                                        
@@ -4612,7 +4617,6 @@
  57FE5c  14.4-keV level excited by |g rays with the T{-1/2} for spontaneous     
  57FE6c  decay. 1985Da10 measured isomer shift for {+57}Fe.                     
  57FE cL E,J       From adopted levels, except as noted                         
- 57FE CL S$LABEL=SIGMA(0), CM2                                                  
  57FE cL S         From the evaluation of 1984HaZS based on the data of         
  57FE2cL 1965Ha34, 1965Ki03, 1965Nu01, and 1970Jo30                             
  57FE cL E(A)      From 14.413|g                                                
@@ -4861,22 +4865,26 @@
  57FE c  All data from 1980Sa13, except as noted. Level scheme added by         
  57FE3c  evaluators based on adopted values                                     
  57FE cL E,J       From adopted levels                                          
- 57FE CG RI$LABEL=SIGMAG, MB                                                    
  57FE cG RI        For 164-MeV protons on {+62}Ni                               
  57FE  L 0.0         1/2-                                                       
  57FE  L 14.41       3/2-                                                       
  57FE  L 136.47      5/2-                                                       
- 57FE  G 122.0       35.8    11                                                 
- 57FE  G 136.5        5.8    9                                                  
+ 57FE  G 122.0                                                                  
+ 57FE cG $|s{-|g},=35.8 {I11}                                                   
+ 57FE  G 136.5                                                                  
+ 57FE cG $|s{-|g},=5.8 {I9}                                                     
  57FE  L 366.76      3/2-                                                       
- 57FE  G 352.3        5.1    9                                                  
+ 57FE  G 352.3                                                                  
+ 57FE cG $|s{-|g},=5.1 {I9}                                                     
  57FE  L 706.43      5/2-                                                       
- 57FE  G 571.1        0.5    9                                                  
+ 57FE  G 571.1                                                                  
+ 57FE cG $|s{-|g},=0.5 {I9}                                                     
  57FE cG RI        11.7 mb {i4}, d|s/d|W(p,|g)=1.6 mb/sr {i3} for               
  57FExcG {+60}Ni(p,X|g) E=400 MeV                                               
  57FE2 G FL=136.47                                                              
  57FE  L 1265.36     1/2-                                                       
- 57FE  G 898.4        0.6    11                                                 
+ 57FE  G 898.4                                                                  
+ 57FE cG $|s{-|g},=0.6 {I11}                                                    
 
  57CO    ADOPTED LEVELS, GAMMAS                                  98NDS    199812
  57CO  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
@@ -6350,44 +6358,58 @@
  57COxcL {+57}Fe                                                                
  57CO cL E(F)      From 1991El01                                                
  57CO cL           S(p)=6027.5 {i5} (1985Wa02)                                  
- 57CO CL S$LABEL=(2J+1)|G{-p}|G{-|g}/WIDTH(EV)                                  
- 57CO  L SP+1248   2 3/2(-)                                     1.0         A   
+ 57CO  L SP+1248   2 3/2(-)                                                 A   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=1.0                                        
  57CO2 L WIDTHG=0.25 EV                                                         
  57CO cL J         3/2 from |g(|q) (1986Ra19)                                   
- 57CO  L SP+1262   2 3/2(-)                                     0.74        A   
+ 57CO  L SP+1262   2 3/2(-)                                                 A   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=0.74                                       
  57CO2 L WIDTHG=0.19 EV                                                         
- 57CO  L SP+1267   2 3/2(-)                                     0.90        A   
+ 57CO  L SP+1267   2 3/2(-)                                                 A   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=0.90                                       
  57CO2 L WIDTHG=0.23 EV                                                         
  57CO  L SP+1408   3 5/2                                                    E   
  57CO  L SP+1416   3 5/2                                                    E   
  57CO  L SP+1420   3 5/2                                                    E   
- 57CO  L SP+1599   2 3/2(-)                                     0.88            
- 57CO2 L WIDTHG=0.22 EV (1981EL05)                                              
- 57CO  L SP+1623   2 3/2(-)                                     1.33        B   
+ 57CO  L SP+1599   2 3/2(-)                                                     
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=0.88                                       
+ 57CO2 L WIDTHG=0.22 EV (1981El05)                                              
+ 57CO  L SP+1623   2 3/2(-)                                                 B   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=1.33                                       
  57CO2 L WIDTHG=0.33 EV                                                         
- 57CO  L SP+1643   2 3/2(-)                                     1.12        B   
+ 57CO  L SP+1643   2 3/2(-)                                                 B   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=1.12                                       
  57CO2 L WIDTHG=0.28 EV                                                         
- 57CO  L SP+1649   2 3/2(-)                                     2.30        B   
+ 57CO  L SP+1649   2 3/2(-)                                                 B   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=2.30                                       
  57CO2 L WIDTHG=0.58 EV                                                         
  57CO cL J         3/2 from |g(|q) for E(p)=1652 (1986Ra19)                     
- 57CO  L SP+1932   2 5/2                                        4.8       12F   
+ 57CO  L SP+1932   2 5/2                                                    F   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=4.8 {I12}                                  
  57CO2 L WIDTHG=0.81 EV 20                                                      
- 57CO  L SP+2060   2 (5/2-)                                     5.2       12F   
+ 57CO  L SP+2060   2 (5/2-)                                                 F   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=5.2 {I12}                                  
  57CO2 L WIDTHG=1.3 EV 3                                                        
  57CO cL J         from |g(|q) of primary |g rays (1991El01); however, a        
  57CO2cL resonance at 2065 was assigned J=3/2 from |g(|q) by 1986Ra19. Data of  
  57CO3cL 1991El01 give J=3/2,5/2, though J=5/2 is preferred grom |g decay       
  57COxcL pattern.                                                               
- 57CO  L SP+2204   2 5/2                                        5.9       14F   
+ 57CO  L SP+2204   2 5/2                                                    F   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=5.9 {I14}                                  
  57CO2 L WIDTHG=0.98 EV 24                                                      
- 57CO  L SP+2466   2 3/2(-)                                     2.2       7 F   
+ 57CO  L SP+2466   2 3/2(-)                                                 F   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=2.2 {I7}                                   
  57CO2 L WIDTHG=0.56 EV 17                                                      
- 57CO  L SP+3720   1 9/2(+)                                     3.1       5 C   
+ 57CO  L SP+3720   1 9/2(+)                                                 C   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=3.1 {I5}                                   
  57CO2 L WIDTHG=0.31 EV 5                                                       
- 57CO  L SP+3727   1 9/2(+)                                     2.7       5 C   
+ 57CO  L SP+3727   1 9/2(+)                                                 C   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=2.7 {I5}                                   
  57CO2 L WIDTHG=0.27 EV 5                                                       
- 57CO  L SP+3774   1 5/2(+)                                     1.6       4 D   
- 57CO  L SP+3794   1 5/2(+)                                     3.3       7 D   
+ 57CO  L SP+3774   1 5/2(+)                                                 D   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=1.6 {I4}                                   
+ 57CO  L SP+3794   1 5/2(+)                                                 D   
+ 57CO cL $(2J+1)|G{-p}|G{-|g}/|G(eV)=3.3 {I7}                                   
 
  57CO    56FE(D,N) E=6, 8, 10 MEV      1976AD05                  98NDS    199812
  57CO  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
@@ -6768,47 +6790,61 @@
  57CO2c  detector. Measured E|g, integrated cross-sections for populating final 
  57CO3c  levels.                                                                
  57CO cL J         From adopted levels                                          
- 57CO CL S$LABEL=INTEGRATED |s (^MeV.mb)                                        
- 57CO  L 0           7/2-                                       31        8     
+ 57CO  L 0           7/2-                                                       
+ 57CO cL $INTEGRATED=31 {I8}                                                    
  57CO  L 1224        9/2-                                                       
  57CO  G 1224                                                                   
- 57CO  L 1377        3/2-                                       30        8     
+ 57CO  L 1377        3/2-                                                       
+ 57CO cL $INTEGRATED=30 {I8}                                                    
  57CO  G 1377                                                                   
  57CO  L 1690        11/2-                                                      
  57CO  G 1690                                                                   
- 57CO  L 1757        3/2-                                       10        3     
+ 57CO  L 1757        3/2-                                                       
+ 57CO cL $INTEGRATED=10 {I3}                                                    
  57CO  G 1757                                                                   
- 57CO  L 1896        7/2-                                       7.7       20    
+ 57CO  L 1896        7/2-                                                       
+ 57CO cL $INTEGRATED=7.7 {I20}                                                  
  57CO  G 1896                                                                   
- 57CO  L 1919        5/2-                                       11        3     
+ 57CO  L 1919        5/2-                                                       
+ 57CO cL $INTEGRATED=11 {I3}                                                    
  57CO  G 1919                                                                   
- 57CO  L 2132        5/2-                                       12        3     
+ 57CO  L 2132        5/2-                                                       
+ 57CO cL $INTEGRATED=12 {I3}                                                    
  57CO  G 755                                                                    
  57CO  G 2132                                                                   
- 57CO  L 2311        7/2-                                       6.1       15    
+ 57CO  L 2311        7/2-                                                       
+ 57CO cL $INTEGRATED=6.1 {I15}                                                  
  57CO  G 934                                                                    
  57CO  G 1087                                                                   
  57CO  G 2311                                                                   
- 57CO  L 2730        3/2-,5/2                                   3.1       10    
+ 57CO  L 2730        3/2-,5/2                                                   
+ 57CO cL $INTEGRATED=3.1 {I10}                                                  
  57CO  G 2730                                                                   
- 57CO  L 2743        (9/2,11/2,13/2)                            5.3       15    
- 57CO  L 2804        (3/2-,5/2)                                 11        3     
+ 57CO  L 2743        (9/2,11/2,13/2)                                            
+ 57CO cL $INTEGRATED=5.3 {I15}                                                  
+ 57CO  L 2804        (3/2-,5/2)                                                 
+ 57CO cL $INTEGRATED=11 {I3}                                                    
  57CO  G 908                                                                    
  57CO  G 1047                                                                   
  57CO  G 2804                                                                   
- 57CO  L 2879        3/2-                                       12        3     
+ 57CO  L 2879        3/2-                                                       
+ 57CO cL $INTEGRATED=12 {I3}                                                    
  57CO  G 960                                                                    
  57CO  G 1122                                                                   
  57CO  G 2879                                                                   
- 57CO  L 2980        1/2+                                       10        3     
+ 57CO  L 2980        1/2+                                                       
+ 57CO cL $INTEGRATED=10 {I3}                                                    
  57CO  G 1084                                                                   
  57CO  G 1223                                                                   
- 57CO  L 3108        (3/2)-                                     5.8       15    
+ 57CO  L 3108        (3/2)-                                                     
+ 57CO cL $INTEGRATED=5.8 {I15}                                                  
  57CO  G 1731                                                                   
- 57CO  L 3176        5/2-,7/2-                                  2.5       8     
+ 57CO  L 3176        5/2-,7/2-                                                  
+ 57CO cL $INTEGRATED=2.5 {I8}                                                   
  57CO  G 1280                                                                   
  57CO  G 3176                                                                   
- 57CO  L 3262        (3/2-,5/2,7/2-)                            2.4       8     
+ 57CO  L 3262        (3/2-,5/2,7/2-)                                            
+ 57CO cL $INTEGRATED=2.4 {I8}                                                   
  57CO  G 1505                                                                   
  57CO  G 3262                                                                   
 
@@ -6816,14 +6852,17 @@
  57CO  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
  57CO c  Monoenergetic gammas produced from {+7}Li(p,|g) reaction; Si surface   
  57CO2c  barrier detectors; |s                                                  
- 57CO CL S$LABEL=SIGMA,MB                                                       
  57CO c  Others: 1977Is02 (isospin effects in decay of highly excited states in 
  57CO2c  Ni isotopes) and 1980Vo10 (|a decay of giant resonances of {+58}Ni,    
  57CO3c  {+60}Ni nuclei)                                                        
- 57CO  L 0                                                      2.5       2     
- 57CO  L 1760                                                   1.2       3     
- 57CO  L 1900                                                   0.9       2     
- 57CO  L 2310                                                   0.9       AP    
+ 57CO  L 0                                                                      
+ 57CO cL $|s,mb=2.5 {I2}                                                        
+ 57CO  L 1760                                                                   
+ 57CO cL $|s,mb=1.2 {I3}                                                        
+ 57CO  L 1900                                                                   
+ 57CO cL $|s,mb=0.9 {I2}                                                        
+ 57CO  L 2310                                                                   
+ 57CO cL $|s,mb=0.9 {IAP}                                                       
 
  57CO    58NI(D,3HE), 58NI(POL D,3HE)  1987RE10,1985MA23         98NDS    199812
  57CO  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
@@ -7855,27 +7894,36 @@
  57NI2c  detector. Measured E|g, integrated cross-sections for populating final 
  57NI3c  levels.                                                                
  57NI cL J         From adopted levels                                          
- 57NI CL S$LABEL=INTEGRATED |s (^MeV.mb)                                        
- 57NI  L 0.0         3/2-                                       35        9     
- 57NI  L 780         5/2-                                       40        10    
- 57NI  L 1110        1/2-                                       0.4       2     
+ 57NI  L 0.0         3/2-                                                       
+ 57NI cL $INTEGRATED=35 {I9}                                                    
+ 57NI  L 780         5/2-                                                       
+ 57NI cL $INTEGRATED=40 {I10}                                                   
+ 57NI  L 1110        1/2-                                                       
+ 57NI cL $INTEGRATED=0.4 {I2}                                                   
  57NI  G 1110                                                                   
- 57NI  L 2445        5/2-                                       22        6     
+ 57NI  L 2445        5/2-                                                       
+ 57NI cL $INTEGRATED=22 {I6}                                                    
  57NI  G 2445                                                                   
- 57NI  L 2580        7/2-                                       6.3       20    
+ 57NI  L 2580        7/2-                                                       
+ 57NI cL $INTEGRATED=6.3 {I20}                                                  
  57NI  G 2580                                                                   
- 57NI  L 3007        3/2-                                       6.4       20    
+ 57NI  L 3007        3/2-                                                       
+ 57NI cL $INTEGRATED=6.4 {I20}                                                  
  57NI  G 3007                                                                   
- 57NI  L 3230        7/2-                                       2.2       5     
+ 57NI  L 3230        7/2-                                                       
+ 57NI cL $INTEGRATED=2.2 {I5}                                                   
  57NI  G 2450                                                                   
  57NI  G 3230                                                                   
- 57NI  L 3850        3/2-                                       5.4       15    
+ 57NI  L 3850        3/2-                                                       
+ 57NI cL $INTEGRATED=5.4 {I15}                                                  
  57NI  G 2740                                                                   
  57NI  G 3850                                                                   
- 57NI  L 4230        7/2-                                       2.0       5     
+ 57NI  L 4230        7/2-                                                       
+ 57NI cL $INTEGRATED=2.0 {I5}                                                   
  57NI  G 1650                                                                   
  57NI  G 3450                                                                   
- 57NI  L 5580        1/2+                                       5.4       15    
+ 57NI  L 5580        1/2+                                                       
+ 57NI cL $INTEGRATED=5.4 {I15}                                                  
  57NI  G 1730                                                                   
  57NI  G 4470                                                                   
  57NI  G 5580                                                                   
