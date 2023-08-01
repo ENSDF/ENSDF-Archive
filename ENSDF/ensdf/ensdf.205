@@ -2012,7 +2012,6 @@
 205TL  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 166, 1 (2020)$CUT=20-Apr-2020$         
 205TL c  E(|a)=51 MeV, pulsed beam; Detectors: Ge(Li); Measured: E|g, I|g, |g|g 
 205TLxc  coin                                                                   
-205TL CG TI$LABEL=IG delayed                                                    
 205TL cL E,T$From 1976BeXF. The level scheme is that of 1976BeXF, except that   
 205TL2cL the ordering of the 569.6|g and 740.3|g is reversed and the 157.38|g,  
 205TL3cL depopulating the 2550.6-keV level, is included in accordance with the  
@@ -2023,19 +2022,24 @@
 205TL PN                                                                     5  
 205TL  L 0            1/2+                                                      
 205TL  L      203.7 5 3/2+                                                      
-205TL  G 203.7     5   100                                       100            
+205TL  G 203.7     5   100                                                      
+205TL cG $I|g(delayed)=100                                                      
 205TL  L      923.7 7 7/2+                                                      
-205TL  G 720.0     5   123                                       81             
+205TL  G 720.0     5   123                                                      
+205TL cG $I|g(delayed)=81                                                       
 205TL  L     1429.9 9 9/2+                                                      
-205TL  G 506.2     5   102                                       126            
+205TL  G 506.2     5   102                                                      
+205TL cG $I|g(delayed)=126                                                      
 205TL  L 1484.1    10 11/2-                                                     
 205TL cL CONF$|p(h{-11/2}{+-1})                                                 
 205TL  G 54.2      5                                                            
 205TL  L 2053.7    12 15/2-                                                     
 205TL cL CONF$|p(s{-1/2}{+-1})~#|n(p{-1/2}{+-1},i{-13/2}{+-1})                  
-205TL  G 569.6     5 41                                          120            
+205TL  G 569.6     5 41                                                         
+205TL cG $I|g(delayed)=120                                                      
 205TL  L 2393.2    13 17/2-                                                     
-205TL  G 339.5     5   43                                        88             
+205TL  G 339.5     5   43                                                       
+205TL cG $I|g(delayed)=88                                                       
 205TL  L 2550.6    13 19/2-                                                     
 205TL cL CONF$|p(s{-1/2}{+-1})~#|n(f{-5/2}{+-1},i{-13/2}{+-1})                  
 205TL  G  157.38   10                                                           
@@ -2043,7 +2047,8 @@
 205TL2cG coincidence with 203.7|g                                               
 205TL  L 3290.9    14 25/2+             3 US      GE                         M1 
 205TL cL CONF$|p(h{-11/2}{+-1})~#|n(p{-1/2}{+-1},i{-13/2}{+-1})                 
-205TL  G 740.3     5 85                                          95             
+205TL  G 740.3     5 85                                                         
+205TL cG $I|g(delayed)=95                                                       
 
 205TL    204HG(7LI,A2NG)               1977HAZJ,1977HEYT         20NDS    202006
 205TL  H TYP=FUL$AUT=F.G. KONDEV$CIT=NDS 166, 1 (2020)$CUT=20-Apr-2020$         
@@ -2739,14 +2744,14 @@
 205TL cL E,J,L$From 1974Gl03, unless otherwise stated. Level energy values are  
 205TL2cL accurate within |+ 10 keV                                              
 205TL cL E(A)$Observed in {+208}Pb(p,|a) in 1974Gl03.                           
-205TL CL S$LABEL=G(L)                                                           
-205TL cL S$Reduced transition probability is defined as                         
+205TL cL $Reduced transition probability is defined as                          
 205TL2cL |g(L)=(2J{-i}+1)|*' (L+3){+2}|*' Z{+2}|*' |b{-L}{+2}/(4|p|*'           
 205TL3cL (2J{-f}+1)), where |b{-L} is the deformation parameter. See 1974Gl03   
 205TLxcL for details.                                                           
 205TL  L 0            1/2+                                                      
 205TL cL J$From adopted levels.                                                 
-205TL  L 203.7        3/2+                              2         8.5           
+205TL  L 203.7        3/2+                              2                       
+205TL cL $|g(L)=8.5                                                             
 205TL cL E$From 203.7|g to g.s..                                                
 205TL  G 203.7                   M1+E2    1.18   19     0.46   4                
 205TL cG M$From |a(K)exp=0.29 {I4}, |a(L)exp=0.132 {I6} and |a(M+...)exp=0.0397 
@@ -2755,12 +2760,18 @@
 205TL cG CC$From the measured |a(K)exp, |a(L)exp and |a(M+...)exp values in     
 205TL2cG 1982Gi11. This is an anomalous value, due to penetration effect, with a
 205TL3cG penetration parameter |l=13.1 {I27}.                                   
-205TL  L 622          5/2+                              2         8.6           
-205TL  L 924          7/2+,9/2+                         4         2.7           
-205TL  L 1140         3/2+,5/2+                         2         0.96          
-205TL  L 1340         3/2+,5/2+                         2         0.8           
-205TL  L 1431         7/2+,9/2+                         4         4.2           
-205TL  L 1480         11/2-                             GE 5      2.5           
+205TL  L 622          5/2+                              2                       
+205TL cL $|g(L)=8.6                                                             
+205TL  L 924          7/2+,9/2+                         4                       
+205TL cL $|g(L)=2.7                                                             
+205TL  L 1140         3/2+,5/2+                         2                       
+205TL cL $|g(L)=0.96                                                            
+205TL  L 1340         3/2+,5/2+                         2                       
+205TL cL $|g(L)=0.8                                                             
+205TL  L 1431         7/2+,9/2+                         4                       
+205TL cL $|g(L)=4.2                                                             
+205TL  L 1480         11/2-                             GE 5                    
+205TL cL $|g(L)=2.5                                                             
 205TL  L 1860                                                               A   
 205TL  L 1920                                                               A   
 205TL  L 2040                                                               A   
@@ -2768,18 +2779,27 @@
 205TL  L 2180                                                               A   
 205TL  L 2300                                                               A   
 205TL  L 2400                                                               A   
-205TL  L 2487         5/2-,7/2-                         3         5.7           
+205TL  L 2487         5/2-,7/2-                         3                       
+205TL cL $|g(L)=5.7                                                             
 205TL  L 2550                                                               A   
-205TL  L 2625         5/2-,7/2-                         3        14.7           
-205TL  L 2716         5/2-,7/2-                         3        13.0           
+205TL  L 2625         5/2-,7/2-                         3                       
+205TL cL $|g(L)=14.7                                                            
+205TL  L 2716         5/2-,7/2-                         3                       
+205TL cL $|g(L)=13.0                                                            
 205TL  L 2900                                                               A   
-205TL  L 2970        (5/2-,7/2-)                       (3)        0.75          
-205TL  L 3180        (5/2-,7/2-)                       (3)        1.5           
-205TL  L 3213         5/2-,7/2-                         3         3.3           
-205TL  L 3256         5/2-,7/2-                         3         5.2           
-205TL  L 3414        (9/2-,11/2-)                      GE 5       2.2           
+205TL  L 2970        (5/2-,7/2-)                       (3)                      
+205TL cL $|g(L)=0.75                                                            
+205TL  L 3180        (5/2-,7/2-)                       (3)                      
+205TL cL $|g(L)=1.5                                                             
+205TL  L 3213         5/2-,7/2-                         3                       
+205TL cL $|g(L)=3.3                                                             
+205TL  L 3256         5/2-,7/2-                         3                       
+205TL cL $|g(L)=5.2                                                             
+205TL  L 3414        (9/2-,11/2-)                      GE 5                     
+205TL cL $|g(L)=2.2                                                             
 205TL  L 3480                                                               A   
-205TL  L 3540        (9/2-,11/2-)                      GE 5       6.9           
+205TL  L 3540        (9/2-,11/2-)                      GE 5                     
+205TL cL $|g(L)=6.9                                                             
 205TL  L 3660                                                               A   
 
 205TL    205TL(D,D')                   1971UN01                  20NDS    202006
@@ -5149,7 +5169,6 @@
 205PB c  1973Be32: Beam energy: 43-MeV; Target: {+204}Hg, enriched up to 84%;   
 205PB2c  Measured: E|g, I|g, |g|g coin, |g(t), |g(|q).                          
 205PB c  Others: 1983St15, 1977Go15 and 1971Ma59.                               
-205PB CG TI$LABEL=IG delayed                                                    
 205PB cG E,RI,TI$From 1976Li09, unless otherwise stated. |DE|g has been         
 205PB2cG estimated by the evaluator.                                            
 205PB cG M$From the measured |g(|q), |a(K)exp, |a(exp) and the observed multiple
@@ -5169,23 +5188,27 @@
 205PB  L 0             5/2-             1.70E+7 Y 9                         A   
 205PB cL T$From adopted levels.                                                 
 205PB  L      703.3 4  7/2-                                                 B   
-205PB  G 703.2     5  25     2 (E2+M1)                 0.01361   31        2    
+205PB  G 703.2     5  25     2 (E2+M1)                 0.01361                  
+205PB cG $I|g(delayed)=31 {I2}                                                  
 205PBS G  KC=0.01038 15$LC=0.00245 4$MC=0.000594 9                              
 205PBS G  NC=0.0001506 22$OC=2.90E-5 4$PC=2.56E-6 4                             
 205PB cG M$|a(K)exp=0.0104 (1976Li09).                                          
 205PB  L      987.5 4  9/2-                                                 B   
-205PB  G 284.1     5  14.2   8 [M1]                    0.495     24        2    
+205PB  G 284.1     5  14.2   8 [M1]                    0.495                    
+205PB cG $I|g(delayed)=24 {I2}                                                  
 205PBS G  KC=0.405 6$LC=0.0692 11$MC=0.01620 24                                 
 205PBS G  NC=0.00412 7$OC=0.000821 13$PC=8.78E-5 13                             
 205PB cG RI,TI$Doublet.                                                         
-205PB  G 987.5     5  112    7 [E2]                    0.00682   209      15    
+205PB  G 987.5     5  112    7 [E2]                    0.00682                  
+205PB cG $I|g(delayed)=209 {I15}                                                
 205PBS G  KC=0.00543 8$LC=0.001063 15$MC=0.000253 4                             
 205PBS G  NC=6.41E-5 9$OC=1.253E-5 18$PC=1.205E-6 17                            
 205PB  L     1013.7 4 13/2+              5.55 MS  2                         CM1 
 205PB cL T$From 987.5|g(t) in 1971Ma59.                                         
 205PB cL $|m=-0.975 {I40} (g=-0.150 {I6}) using differential perturbed angular  
 205PB2cL distributions technique (1971Ma59).                                    
-205PB  G 26.2      6  0.0033  9[M2]                    1.15E4 14 0.0118   16   S
+205PB  G 26.2      6  0.0033  9[M2]                    1.15E4 14               S
+205PB cG $I|g(delayed)=0.0118 {I16}                                             
 205PB cG E$From level energy differences                                        
 205PBS G  LC=8.4E3 10$MC=2.3E3 3                                                
 205PBS G  NC=6.1E2 7$OC=117 14$PC=8.8 10                                        
@@ -5194,39 +5217,47 @@
 205PB cG $I|g delayed: From I(|g+ce)(26.2|g)=I(|g+ce)(987.5|g) +                
 205PB2cG I(|g+ce)(703.2|g) - I(|g+ce)(310.3|g), I|g delayed for 987.5|g,        
 205PBxcG 703.2|g and 310.3|g, and CCs                                           
-205PB  G 310.3     5  0.5    1 [E3]                    0.549  9  1.8       2    
+205PB  G 310.3     5  0.5    1 [E3]                    0.549  9                 
+205PB cG $I|g(delayed)=1.8 {I2}                                                 
 205PBS G  KC=0.1610 24$LC=0.287 5$MC=0.0771 13                                  
 205PBS G  NC=0.0196 4$OC=0.00357 6$PC=0.000206 4                                
-205PB  G 1013.7    5  3.7    3 [M4]                    0.1475    1.5       2    
+205PB  G 1013.7    5  3.7    3 [M4]                    0.1475                   
+205PB cG $I|g(delayed)=1.5 {I2}                                                 
 205PBS G  KC=0.1099 16$LC=0.0284 4$MC=0.00706 10                                
 205PBS G  NC=0.00181 3$OC=0.000355 5$PC=3.41E-5 5                               
 205PB cG RI$Possibly doublet.                                                   
 205PB  L     1697.2 7  17/2+                                                D   
-205PB  G 683.5     5  100    5 E2                      0.01446   100       5    
+205PB  G 683.5     5  100    5 E2                      0.01446                  
+205PB cG $I|g(delayed)=100 {I5}                                                 
 205PBS G  KC=0.01098 16$LC=0.00264 4$MC=0.000642 9                              
 205PBS G  NC=0.0001627 23$OC=3.13E-5 5$PC=2.74E-6 4                             
 205PB cG M$A{-2}=+0.29 {I4}; A{-2}=+0.27 {I1} and A{-4}=-0.09 {I1};             
 205PB2cG |a(K)exp=0.011 {I2}; K/L=4.4 {I4} (1976Li09); A{-2}=0.29 {I4} and      
 205PBxcG A{-4}=0.003 {I4} (1973Be32).                                           
 205PB  L     2020.4 8  19/2+                                                D   
-205PB  G 323.2     5  60     4 M1                      0.348     87        6    
+205PB  G 323.2     5  60     4 M1                      0.348                    
+205PB cG $I|g(delayed)=87 {I6}                                                  
 205PBS G  KC=0.285 5$LC=0.0485 7$MC=0.01136 17                                  
 205PBS G  NC=0.00289 5$OC=0.000575 9$PC=6.16E-5 9                               
 205PB cG M$A{-2}=-0.22 {I5}; A{-2}=-0.24 {I1} and A{-4}|<0.001; |a(K)exp=0.28   
 205PB2cG {I5}; K/L=5.3 {I8} (1976Li09); A{-2}=-0.22 {I5} and A{-4}=-0.07 {I7}   
 205PBxcG (1973Be32).                                                            
 205PB  L     2555.4 8(21/2+)                                                E   
-205PB  G 534.9     5  1.2    2 [M1+E2]                 0.0903    1.1       2    
+205PB  G 534.9     5  1.2    2 [M1+E2]                 0.0903                   
+205PB cG $I|g(delayed)=1.1 {I2}                                                 
 205PBS G  KC=0.0741 11$LC=0.01245 18$MC=0.00291 5                               
 205PBS G  NC=0.000739 11$OC=0.0001475 21$PC=1.581E-5 23                         
-205PB  G 858.3     5  2.2    3 [E2]                    0.00901   2.8       4    
+205PB  G 858.3     5  2.2    3 [E2]                    0.00901                  
+205PB cG $I|g(delayed)=2.8 {I4}                                                 
 205PBS G  KC=0.00707 10$LC=0.001479 21$MC=0.000355 5                            
 205PBS G  NC=8.99E-5 13$OC=1.747E-5 25$PC=1.630E-6 23                           
 205PB  L     3167.7 8  21/2-                                                F   
-205PB  G 612.2     5  2.0    2 [E1]                    0.00633   4.3       4    
+205PB  G 612.2     5  2.0    2 [E1]                    0.00633                  
+205PB cG $I|g(delayed)=4.3 {I4}                                                 
 205PBS G  KC=0.00525 8$LC=0.000829 12$MC=0.000192 3                             
 205PBS G  NC=4.85E-5 7$OC=9.56E-6 14$PC=9.55E-7 14                              
-205PB  G 1147.4    5  44     2 E1                      0.00196   90        6    
+205PB  G 1147.4    5  44     2 E1                      0.00196                  
+205PB cG $I|g(delayed)=90 {I6}                                                  
 205PBS G  KC=0.001637 23$LC=0.000247 4$MC=5.70E-5 8                             
 205PBS G  NC=1.443E-5 21$OC=2.86E-6 4$PC=2.98E-7 5$IPC=4.18E-6 9                
 205PB cG M$A{-2}=-0.17 {I5}; |a(K)exp=0.0015 {I3} (1976Li09);                   
@@ -5236,7 +5267,8 @@
 205PB2cL 226 ns {I17} from |g(t) in 1973Be32.                                   
 205PB cL $|m=-0.845 {I14} (g=-0.0676 {I11}) using the perturbed angular         
 205PB2cL distribution technique (1976Li09).                                     
-205PB  G 27.8      12 0.016  5 [E2]                    2.9E3  7  0.031     8   S
+205PB  G 27.8      12 0.016  5 [E2]                    2.9E3  7                S
+205PB cG $I|g(delayed)=0.031 {I8}                                               
 205PB cG E$From level energy differences                                        
 205PBS G  LC=2.1E3 6$MC=5.6E2 14                                                
 205PBS G  NC=1.4E2 4$OC=25 6$PC=0.80 20                                         
@@ -5245,29 +5277,34 @@
 205PB cG $I|g delayed: From I(|g+ce)(27.8|g)=I(|g+ce)(612.2|g) +                
 205PB2cG I(|g+ce)(1147.4|g) - I(|g+ce)(430.4|g), I|g delayed for 612.2|g,       
 205PBxcG 1147.4|g and 430.4|g, and CCs                                          
-205PB  G 1175.1    5  6.8    4 E3                      0.0107716 13        1    
+205PB  G 1175.1    5  6.8    4 E3                      0.0107716                
+205PB cG $I|g(delayed)=13 {I1}                                                  
 205PBS G  KC=0.00821 12$LC=0.00194 3$MC=0.000473 7                              
 205PBS G  NC=0.0001201 17$OC=2.33E-5 4$PC=2.19E-6 3$IPC=6.21E-7 13              
 205PB cG M$A{-2}=+0.33 {I4}; |a(K)exp=0.0067 {I14} (1976Li09);                  
 205PB2cG A{-2}=0.33 {I4} and A{-4}=0.08 {I6} (1973Be32).                        
 205PB  L     3625.910  29/2-                                                G   
-205PB  G 430.4     5  33     2 E2                      0.0426    5.3       4    
+205PB  G 430.4     5  33     2 E2                      0.0426                   
+205PB cG $I|g(delayed)=5.3 {I4}                                                 
 205PBS G  KC=0.0287 4$LC=0.01049 16$MC=0.00263 4                                
 205PBS G  NC=0.000667 10$OC=0.0001249 19$PC=9.12E-6 14                          
 205PB cG M$A{-2}=+0.30 {I8}; A{-2}=+0.27 {I2} and A{-4}=-0.10 {I3};             
 205PB2cG |a(K)exp=0.032 {I4}; K/L=2.7 {I3} (1976Li09); A{-2}=0.30 {I8} and      
 205PBxcG A{-4}=-0.2 {I1} (1973Be32).                                            
 205PB  L     3909.911  27/2-                                                G   
-205PB  G 284.0     5           [M1]                    0.496     1.21     15    
+205PB  G 284.0     5           [M1]                    0.496                    
+205PB cG $I|g(delayed)=1.21 {I15}                                               
 205PBS G  KC=0.405 6$LC=0.0692 11$MC=0.01621 24                                 
 205PBS G  NC=0.00412 7$OC=0.000821 13$PC=8.78E-5 13                             
 205PB cG $I|g delayed: From I(|g+ce)(284.0|g)=I(|g+ce)(1154.4|g) +              
 205PB2cG I(|g+ce)(1251.7|g), I|g delayed for 1251.7|g and 1154.4|g and CCs      
 205PB  L     5064.311  29/2+                                                H   
-205PB  G 1154.4    5  0.9    5 [E1]                    0.00194   1.1       2    
+205PB  G 1154.4    5  0.9    5 [E1]                    0.00194                  
+205PB cG $I|g(delayed)=1.1 {I2}                                                 
 205PBS G  KC=0.001620 23$LC=0.000245 4$MC=5.64E-5 8                             
 205PBS G  NC=1.427E-5 20$OC=2.83E-6 4$PC=2.95E-7 5$IPC=5.15E-6 11               
-205PB  G 1438.4    5  2.6    3 [E1]                    1.45E-3   1.5       2    
+205PB  G 1438.4    5  2.6    3 [E1]                    1.45E-3                  
+205PB cG $I|g(delayed)=1.5 {I2}                                                 
 205PBS G  KC=0.001109 16$LC=0.0001659 24$MC=3.82E-5 6                           
 205PBS G  NC=9.66E-6 14$OC=1.92E-6 3$PC=2.02E-7 3$IPC=0.0001300 19              
 205PB  L     5161.511  33/2+           63 NS     3                          H   
@@ -5276,16 +5313,19 @@
 205PB cL $|m=-2.44 {I8} (g=-0.148 {I5}) using the perturbed angular distribution
 205PB2cL technique (1983St15). Others: -2.59 {I13} (g=-0.159 {I8}) using the    
 205PB3cL perturbed angular distributions technique (1976Li09).                  
-205PB  G 97.1      5  0.19   6 E2                      7.18   190.31       8    
+205PB  G 97.1      5  0.19   6 E2                      7.18   19                
+205PB cG $I|g(delayed)=0.31 {I8}                                                
 205PBS G  KC=0.514 8$LC=4.96 14$MC=1.31 4                                       
 205PBS G  NC=0.330 10$OC=0.0588 17$PC=0.00229 7                                 
 205PB cG RI$From I|g delayed(97.1|g)/I|g delayed (1535.6|g)=0.097 {I27} and     
 205PB2cG I|g(1535.6|g)=2.0 {I3}.                                                
 205PB cG M$|a(exp)=8 {I2}.                                                      
-205PB  G 1251.7    5  0.5    2 [E3]                    0.00939  0.7        1    
+205PB  G 1251.7    5  0.5    2 [E3]                    0.00939                  
+205PB cG $I|g(delayed)=0.7 {I1}                                                 
 205PBS G  KC=0.00722 11$LC=0.001641 23$MC=0.000398 6                            
 205PBS G  NC=0.0001010 15$OC=1.97E-5 3$PC=1.87E-6 3$IPC=3.11E-6 5               
-205PB  G 1535.6    5  2.0    3 [M2]                    0.01409  3.2        3    
+205PB  G 1535.6    5  2.0    3 [M2]                    0.01409                  
+205PB cG $I|g(delayed)=3.2 {I3}                                                 
 205PBS G  KC=0.01144 16$LC=0.00200 3$MC=0.000469 7                              
 205PBS G  NC=0.0001194 17$OC=2.38E-5 4$PC=2.54E-6 4$IPC=4.56E-5 7               
 
@@ -10049,7 +10089,6 @@
 205ATEc  Measured: E|g, I|g, |g(|q), |a(K)exp, |a(L)exp, |a(M)exp, |a(exp) and  
 205ATFc  T{-1/2}. Deduced: levels, J|p, transition multipolarities and          
 205ATxc  strengths, and configurations.                                         
-205AT CG TI$LABEL=RI (DELAYED)                                                  
 205AT cG E,RI,TI,MR$From 1984Da19. I|g correspond to in-beam values, while I|g  
 205AT2cG (delayed) is for transitions following the decay of the 7.76 |ms       
 205ATxcG isomer.                                                                
@@ -10119,7 +10158,8 @@
 205AT  L 0.0          9/2-              26.9 M    8                         A   
 205AT cL J,T$From adopted levels.                                               
 205AT  L     638.20 8 11/2-                                                 B   
-205AT  G 638.2     1  475    5 M1+E2     +0.20   5     0.0706 15   291    23    
+205AT  G 638.2     1  475    5 M1+E2     +0.20   5     0.0706 15                
+205AT cG $I|g(delayed)=291 {I23}                                                
 205ATS G  K/T=0.0536 11$L/T=0.00936 18$M/T=0.00221 5                            
 205ATS G  N/T=0.000572 11$O/T=0.0001224 24$P/T=1.69E-5 4                        
 205ATS G  KC=0.0574 13$LC=0.01002 19$MC=0.00236 5                               
@@ -10128,7 +10168,8 @@
 205ATxcG isomer).                                                               
 205AT cG M$|a(K)exp=0.023 {I4}, A{-2}=-0.35 {I3}, A{-4}=-0.06 {I4}.             
 205AT  L 664.25     9 13/2-                                                 B   
-205AT  G 664.3     1  1000   6 E2                      0.01770    1000    25    
+205AT  G 664.3     1  1000   6 E2                      0.01770                  
+205AT cG $I|g(delayed)=1000 {I25}                                               
 205ATS G  K/T=0.01283 18$L/T=0.00344 5$M/T=0.000852 12                          
 205ATS G  N/T=0.000220 3$O/T=4.57E-5 7$P/T=5.71E-6 8                            
 205ATS G  KC=0.01305 19$LC=0.00350 5$MC=0.000868 13                             
@@ -10137,7 +10178,8 @@
 205AT cG RI$I|g (delayed)=1000 {I17} (deduced from the decay of the 67.9 ns     
 205ATxcG isomer).                                                               
 205AT  L     969.8111  13/2+                                                C   
-205AT  G 331.6     1  239    8 E1                      0.0257      100    23    
+205AT  G 331.6     1  239    8 E1                      0.0257                   
+205AT cG $I|g(delayed)=100 {I23}                                                
 205ATS G  K/T=0.0204 3$L/T=0.00355 5$M/T=0.000836 12                            
 205ATS G  N/T=0.000215 3$O/T=4.51E-5 7$P/T=5.88E-6 9                            
 205ATS G  KC=0.0210 3$LC=0.00364 5$MC=0.000857 12                               
@@ -10145,7 +10187,8 @@
 205AT cG RI$I|g (delayed)=427 {I36} (deduced from the decay of the 67.9 ns      
 205ATxcG isomer).                                                               
 205AT cG M$A{-2}=-0.05 {I4}, A{-4}=-0.08 {I6}. Contaminated by the 332.9|g.     
-205AT  G 969.6     2   42    2 M2                      0.0588       27     4    
+205AT  G 969.6     2   42    2 M2                      0.0588                   
+205AT cG $I|g(delayed)=27 {I4}                                                  
 205ATS G  K/T=0.0442 6$L/T=0.00860 12$M/T=0.00206 3                             
 205ATS G  N/T=0.000536 8$O/T=0.0001146 16$P/T=1.574E-5 22                       
 205ATS G  KC=0.0468 7$LC=0.00911 13$MC=0.00219 3                                
@@ -10156,7 +10199,8 @@
 205ATxcG A{-4}=0.05 {I20}.                                                      
 205AT cG TI$Value inferred from the ns isomer decay intensity.                  
 205AT  L    1132.2810 15/2-                                                 D   
-205AT  G 468.0     1  339    2 M1+E2     -0.30   3     0.155  3   345     23    
+205AT  G 468.0     1  339    2 M1+E2     -0.30   3     0.155  3                 
+205AT cG $I|g(delayed)=345 {I23}                                                
 205ATS G  K/T=0.1086 19$L/T=0.0194 4$M/T=0.00459 8                              
 205ATS G  N/T=0.001189 20$O/T=0.000254 5$P/T=3.49E-5 7                          
 205ATS G  KC=0.1254 25$LC=0.0224 4$MC=0.00530 9                                 
@@ -10166,7 +10210,8 @@
 205AT cG M$|a(K)exp=0.12, |a(L)exp=0.027; A{-2}=-0.42 {I1}, A{-4}=0.05 {I2}.    
 205AT2cG Partially overlap with 471.5|g (A{-2}=-0.35 {I3}, A{-4}=-0.02 {I4})    
 205ATxcG (1984Da19).                                                            
-205AT  G 494.1     1  169    2 E2                      0.0346     192     19    
+205AT  G 494.1     1  169    2 E2                      0.0346                   
+205AT cG $I|g(delayed)=192 {I19}                                                
 205ATS G  K/T=0.0227 4$L/T=0.00807 12$M/T=0.00204 3                             
 205ATS G  N/T=0.000528 8$O/T=0.0001080 16$P/T=1.289E-5 18                       
 205ATS G  KC=0.0234 4$LC=0.00835 12$MC=0.00211 3                                
@@ -10176,14 +10221,16 @@
 205AT cG M$A{-2}=0.25 {I3}, A{-4}=0.03 {I4}. Conversion coefficient values are  
 205AT2cG contaminated by these for the 403.6|g.                                 
 205AT  L 1230.58   11 17/2-                                                 D   
-205AT  G 98.4      4   24    1 M1+E2                   12.58  22   28      3    
+205AT  G 98.4      4   24    1 M1+E2                   12.58  22                
+205AT cG $I|g(delayed)=28 {I3}                                                  
 205ATS G  K/T=0.747 8$L/T=0.137 3$M/T=0.0324 8                                  
 205ATS G  N/T=0.00839 21$O/T=0.00180 5$P/T=0.000248 6                           
 205ATS G  KC=10.14 18$LC=1.86 4$MC=0.440 8                                      
 205ATS G  NC=0.1139 21$OC=0.0244 5$PC=0.00337 7                                 
 205AT cG M$|a(exp)=17.0 {I30}; A{-2}=-0.10 {I13}, A{-4}=-0.15 {I20}.            
 205AT cG $I|g (delayed) inferred from the in-beam intensity.                    
-205AT  G 566.4     1    605  4 E2                      0.0251     707     36    
+205AT  G 566.4     1    605  4 E2                      0.0251                   
+205AT cG $I|g(delayed)=707 {I36}                                                
 205ATS G  K/T=0.01738 24$L/T=0.00537 8$M/T=0.001346 19                          
 205ATS G  N/T=0.000348 5$O/T=7.17E-5 10$P/T=8.74E-6 13                          
 205ATS G  KC=0.01782 25$LC=0.00551 8$MC=0.001380 20                             
@@ -10193,7 +10240,8 @@
 205AT cG M$|a(K)exp=0.020 {I2}, |a(L)exp=0.0060 {I15}, A{-2}=0.21 {I2},         
 205ATxcG A{-4}=0.02 {I2}                                                        
 205AT  L 1441.36   13  15/2+                                                J   
-205AT  G 471.5     1   143   3 M1+E2     -0.21   5     0.157  4    98     15    
+205AT  G 471.5     1   143   3 M1+E2     -0.21   5     0.157  4                 
+205AT cG $I|g(delayed)=98 {I15}                                                 
 205ATS G  K/T=0.1100 22$L/T=0.0194 4$M/T=0.00459 9                              
 205ATS G  N/T=0.001190 22$O/T=0.000255 5$P/T=3.51E-5 7                          
 205ATS G  KC=0.127 3$LC=0.0225 5$MC=0.00531 10                                  
@@ -10203,7 +10251,8 @@
 205AT cG M$|a(exp) values unresolved from that for 468.0|g, A{-2}=-0.35 {I3},   
 205ATxcG A{-4}=-0.02 {I4}.                                                      
 205AT  L 1563.53   22 21/2-                                                 M   
-205AT  G 332.9     2   708   5 E2                      0.0972    1073     33    
+205AT  G 332.9     2   708   5 E2                      0.0972                   
+205AT cG $I|g(delayed)=1073 {I33}                                               
 205ATS G  K/T=0.0493 7$L/T=0.0293 4$M/T=0.00761 11                              
 205ATS G  N/T=0.00197 3$O/T=0.000396 6$P/T=4.44E-5 7                            
 205ATS G  KC=0.0540 8$LC=0.0322 5$MC=0.00835 12                                 
@@ -10213,7 +10262,8 @@
 205AT cG M$|a(K)exp=0.052 {I5}, |a(L)exp=0.025 {I5} (deduced by assuming that   
 205AT2cG 331.6|g is E1), A{-2}=0.19 {I2}, A{-4}=-0.04 {I3}.                     
 205AT  L    1756.1016  17/2+                                                J   
-205AT  G 314.9     2  119    2 M1+E2                   0.482       77     12    
+205AT  G 314.9     2  119    2 M1+E2                   0.482                    
+205AT cG $I|g(delayed)=77 {I12}                                                 
 205ATS G  K/T=0.264 3$L/T=0.0466 7$M/T=0.01103 17                               
 205ATS G  N/T=0.00286 5$O/T=0.000612 9$P/T=8.45E-5 13                           
 205ATS G  KC=0.391 6$LC=0.0691 10$MC=0.01634 23                                 
@@ -10221,7 +10271,8 @@
 205AT cG RI$I|g (delayed)=198 {I21} (deduced from the decay of the 67.9 ns      
 205ATxcG isomer).                                                               
 205AT cG M$|a(L)exp=0.057 {I11}, A{-2}=-0.16 {I4}, A{-4}=0.04 {I7}              
-205AT  G 786.2     2   37    3 E2                      0.01246     23      4    
+205AT  G 786.2     2   37    3 E2                      0.01246                  
+205AT cG $I|g(delayed)=23 {I4}                                                  
 205ATS G  K/T=0.00936 13$L/T=0.00222 4$M/T=0.000544 8                           
 205ATS G  N/T=0.0001406 20$O/T=2.93E-5 5$P/T=3.74E-6 6                          
 205ATS G  KC=0.00948 14$LC=0.00225 4$MC=0.000550 8                              
@@ -10231,7 +10282,8 @@
 205AT cG M$A{-2}=0.47 {I21}, A{-4}=-0.60 {I40}                                  
 205AT cG TI$Value inferred from the ns isomer decay intensity.                  
 205AT  L    1862.2911  19/2-                                                    
-205AT  G 631.8     1    39   4 M1+E2                   0.0746      19      4    
+205AT  G 631.8     1    39   4 M1+E2                   0.0746                   
+205AT cG $I|g(delayed)=19 {I4}                                                  
 205ATS G  K/T=0.0565 8$L/T=0.00981 14$M/T=0.00231 4                             
 205ATS G  N/T=0.000599 9$O/T=0.0001283 18$P/T=1.775E-5 25                       
 205ATS G  KC=0.0607 9$LC=0.01054 15$MC=0.00249 4                                
@@ -10240,7 +10292,8 @@
 205ATxcG isomer).                                                               
 205AT cG M$A{-2}=0.04 {I26}, A{-4}=-0.06 {I42}                                  
 205AT cG TI$Value inferred from the ns isomer decay intensity.                  
-205AT  G 730.0     1   181   3 E2                      0.01451    116     25    
+205AT  G 730.0     1   181   3 E2                      0.01451                  
+205AT cG $I|g(delayed)=116 {I25}                                                
 205ATS G  K/T=0.01075 15$L/T=0.00268 4$M/T=0.000660 10                          
 205ATS G  N/T=0.0001707 24$O/T=3.55E-5 5$P/T=4.49E-6 7                          
 205ATS G  KC=0.01090 16$LC=0.00272 4$MC=0.000670 10                             
@@ -10249,7 +10302,8 @@
 205ATxcG isomer).                                                               
 205AT cG M$|a(K)exp=0.013 {I2}, A{-2}=0.19 {I5}, A{-4}=0.01 {I7}                
 205AT  L    1877.7413  17/2+                                                    
-205AT  G 121.7     3           [M1,E2]                 6.91   11   13.1   25    
+205AT  G 121.7     3           [M1,E2]                 6.91   11                
+205AT cG $I|g(delayed)=13.1 {I25}                                               
 205ATS G  K/T=0.707 7$L/T=0.1271 25$M/T=0.0301 7                                
 205ATS G  N/T=0.00780 17$O/T=0.00167 4$P/T=0.000231 5                           
 205ATS G  KC=5.59 9$LC=1.005 16$MC=0.238 4                                      
@@ -10258,7 +10312,8 @@
 205AT2cG I|g (delayed)<47 in 1984Da19                                           
 205AT cG RI$I|g (delayed)<75 (deduced from the decay of the 67.9 ns isomer).    
 205AT cG M$Unresolved from 121.7|g of unknown origin                            
-205AT  G 436.3     1  53     2 M1+E2                   0.199       30     14    
+205AT  G 436.3     1  53     2 M1+E2                   0.199                    
+205AT cG $I|g(delayed)=30 {I14}                                                 
 205ATS G  K/T=0.1351 17$L/T=0.0237 4$M/T=0.00559 8                              
 205ATS G  N/T=0.001449 21$O/T=0.000310 5$P/T=4.29E-5 6                          
 205ATS G  KC=0.1621 23$LC=0.0284 4$MC=0.00671 10                                
@@ -10267,7 +10322,8 @@
 205ATxcG isomer).                                                               
 205AT cG M$A{-2}=-0.22 {I8}, A{-4}=-0.10 {I12}                                  
 205AT  L 1935.94   23 23/2-                                                 E   
-205AT  G 372.4     1   478   3 M1+E2     -0.05   2     0.305      942     22    
+205AT  G 372.4     1   478   3 M1+E2     -0.05   2     0.305                    
+205AT cG $I|g(delayed)=942 {I22}                                                
 205ATS G  K/T=0.1898 22$L/T=0.0334 5$M/T=0.00790 12                             
 205ATS G  N/T=0.00205 3$O/T=0.000438 7$P/T=6.05E-5 9                            
 205ATS G  KC=0.248 4$LC=0.0436 7$MC=0.01031 15                                  
@@ -10277,14 +10333,16 @@
 205AT cG M$|a(K)exp=0.24 {I4}, |a(L)exp=0.043 {I4}, A{-2}=-0.19 {I2},           
 205ATxcG A{-4}=0.05 {I2}                                                        
 205AT  L 2054.32   13 21/2+                                                     
-205AT  G 118.1     5  8      1 (E1)                    0.306  6     6      1    
+205AT  G 118.1     5  8      1 (E1)                    0.306  6                 
+205AT cG $I|g(delayed)=6 {I1}                                                   
 205ATS G  K/T=0.185 3$L/T=0.0376 7$M/T=0.00897 17                               
 205ATS G  N/T=0.00229 5$O/T=0.000468 9$P/T=5.68E-5 11                           
 205ATS G  KC=0.241 5$LC=0.0491 9$MC=0.01171 21                                  
 205ATS G  NC=0.00299 6$OC=0.000611 11$PC=7.41E-5 13                             
 205AT cG M$A{-2}=0.06 {I18}, A{-4}=0.16 {I31}                                   
 205AT cG $I|g (delayed) inferred from the in-beam intensity.                    
-205AT  G 176.5     1  63     1 E2                      0.781       42      6    
+205AT  G 176.5     1  63     1 E2                      0.781                    
+205AT cG $I|g(delayed)=42 {I6}                                                  
 205ATS G  K/T=0.1205 17$L/T=0.235 3$M/T=0.0628 10                               
 205ATS G  N/T=0.01622 25$O/T=0.00320 5$P/T=0.000333 6                           
 205ATS G  KC=0.215 3$LC=0.419 6$MC=0.1118 16                                    
@@ -10292,7 +10350,8 @@
 205AT cG RI$I|g (delayed)=226 {I10} (deduced from the decay of the 67.9 ns      
 205ATxcG isomer).                                                               
 205AT cG M$A{-2}=0.14 {I4}, A{-4}=-0.01 {I6}                                    
-205AT  G 192.1     1  171    2 E1                      0.0927     143     11    
+205AT  G 192.1     1  171    2 E1                      0.0927                   
+205AT cG $I|g(delayed)=143 {I11}                                                
 205ATS G  K/T=0.0682 9$L/T=0.01268 18$M/T=0.00300 5                             
 205ATS G  N/T=0.000770 11$O/T=0.0001596 23$P/T=2.01E-5 3                        
 205ATS G  KC=0.0745 11$LC=0.01385 20$MC=0.00328 5                               
@@ -10300,7 +10359,8 @@
 205AT cG RI$I|g (delayed)=597 {I14} (deduced from the decay of the 67.9 ns      
 205ATxcG isomer).                                                               
 205AT cG M$|a(exp)<0.18; A{-2}=-0.04 {I2}, A{-4}=0.01 {I4}.                     
-205AT  G 298.3     3           [E2]                    0.1341      30      7    
+205AT  G 298.3     3           [E2]                    0.1341                   
+205AT cG $I|g(delayed)=30 {I7}                                                  
 205ATS G  K/T=0.0607 9$L/T=0.0428 6$M/T=0.01119 17                              
 205ATS G  N/T=0.00289 5$O/T=0.000580 9$P/T=6.40E-5 10                           
 205ATS G  KC=0.0688 10$LC=0.0486 7$MC=0.01269 19                                
@@ -10312,7 +10372,8 @@
 205AT cL T$From n|g(t). Note, that the absence of prompt peak in the            
 205AT2cL time spectrum gated on 126.7|g implies that this |g ray directly       
 205AT3cL depopulates the isomer                                                 
-205AT  G 8.30      13          [E2]                    3.8E5  4  7.2E-4   16   S
+205AT  G 8.30      13          [E2]                    3.8E5  4                S
+205AT cG $I|g(delayed)=7.2|*10{+-4} {I16}                                       
 205ATS G  M/T=0.76 11                                                           
 205ATS G  N/T=0.20 5$O/T=0.038 11$P/T=0.0037 11                                 
 205ATS G  MC=2.9E5 6                                                            
@@ -10320,7 +10381,8 @@
 205AT cG E$From adopted gammas. Not observed directly, but required by the      
 205AT2cG coincidence relationships                                              
 205AT cG $I|g (delayed) from intensity balance (by the evaluator)               
-205AT  G 126.7     1   168   2 E1                      0.257      142      7    
+205AT  G 126.7     1   168   2 E1                      0.257                    
+205AT cG $I|g(delayed)=142 {I7}                                                 
 205ATS G  K/T=0.1620 20$L/T=0.0325 5$M/T=0.00773 11                             
 205ATS G  N/T=0.00197 3$O/T=0.000404 6$P/T=4.94E-5 8                            
 205ATS G  KC=0.204 3$LC=0.0408 6$MC=0.00971 14                                  
@@ -10334,13 +10396,15 @@
 205AT3cL 1984Da19, owing to the contamination of 227.1|g with the strong 279|g, 
 205AT4cL {+197}Au Coulomb excitation line, and of 403.6|g with 402.6|g and      
 205ATxcL 404.8|g.                                                               
-205AT  G 277.1     1   62    2 E2                      0.1679     416     17    
+205AT  G 277.1     1   62    2 E2                      0.1679                   
+205AT cG $I|g(delayed)=416 {I17}                                                
 205ATS G  K/T=0.0694 10$L/T=0.0553 8$M/T=0.01451 21                             
 205ATS G  N/T=0.00375 6$O/T=0.000750 11$P/T=8.20E-5 12                          
 205ATS G  KC=0.0810 12$LC=0.0646 9$MC=0.01695 24                                
 205ATS G  NC=0.00438 7$OC=0.000876 13$PC=9.57E-5 14                             
 205AT cG M$|a(L)exp=0.064 {I8}; A{-2}=0.10 {I7}, A{-4}=0.01 {I10}.              
-205AT  G 403.6     1   158   4 E3                      0.240      756     29    
+205AT  G 403.6     1   158   4 E3                      0.240                    
+205AT cG $I|g(delayed)=756 {I29}                                                
 205ATS G  K/T=0.0744 10$L/T=0.0881 12$M/T=0.0237 4                              
 205ATS G  N/T=0.00616 9$O/T=0.001238 18$P/T=0.0001375 20                        
 205ATS G  KC=0.0923 13$LC=0.1093 16$MC=0.0294 5                                 
@@ -10833,7 +10897,8 @@
 205RN  L 2337.27   14(21/2+)                                                B   
 205RN  G     1180.0 1    7      (E2)                   0.00593 8   7            
 205RNS G  K/T=0.00468 7$L/T=0.000922 13$M/T=0.0002216 31                        
-205RNS G  N/T=5.76E-5 8$O/T=1.245E-5 17$P/T=1.755E-6 25$IPC/T=2.162E-6 31       
+205RNS G  N/T=5.76E-5 8$O/T=1.245E-5 17$P/T=1.755E-6 25                         
+205RN cG $|a(IPF)/T=2.162|*10{+-6} {I31}                                        
 205RNS G  KC=0.00471 7$LC=0.000928 13$MC=0.0002229 31                           
 205RNS G  NC=5.80E-5 8$OC=1.253E-5 18$PC=1.766E-6 25$IPC=2.175E-6 31            
 205RN cG M$DCO=1.4 {I4}.                                                        
