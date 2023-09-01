@@ -524,7 +524,7 @@
 114TC  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114TC  Q 1.145E4   SY4.03E3  SY1.33E4  SY-9.06E3 SY    2012WA38                 
 114TC cQ $Note: Current evaluation has used the following Q record              
-114TC cQ 1.136E+4  SY4.05E+3 SY1.32E+4 syst-9.0|*10{+3} syst    2011AuZZ        
+114TC2cQ 11360  SY4.05E+3 SY1.32E+4 syst-9.0|*10{+3} syst    2011AuZZ           
 114TC cQ $|DQ(|b{+-})=200, |DS(n)=220, |DS(p)=400, |DQ(|a)=400                  
 114TCxcQ (2011AuZZ),Q(|b{+-})=11785 {I12} (2011Ni01)                            
 114TC c  Produced in U(d,F) at 25 MeV beam energy at the IGISOL (2011Ni01)      
@@ -542,7 +542,7 @@
 114RU  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114RU  Q 5.49E3    8 6.42E3  4 14699   5 -8098   25    2012WA38                 
 114RU cQ $Note: Current evaluation has used the following Q record              
-114RU cQ 5.50E+3   7 {I6}.41|*10{+3} {I4} 1.463e{++}410-8.09|*10{+33}           
+114RU2cQ 5500   7 {I6}.41|*10{+3} {I4} 1.463e{++}410-8.09|*10{+33}              
 114RUxcQ 2011AuZZ                                                               
 114RU c  2007Ha20: Measured mass excess=-70213 {i13}, mismatched in -70215 {i12}
 114RUac  from 2011AuZZ, 1990AyZX                                                
@@ -882,7 +882,7 @@
 114RH  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114RH  Q 7.78E3    8 5.02E3  8 1.113E4 8 -7.11E3 8     2012WA38                 
 114RH cQ $Note: Current evaluation has used the following Q record              
-114RH cQ 7.86E+3   7 {I5}.02|*10{+3} {I7} 11130 {I80}-7110 {I70}    2011AuZZ    
+114RH2cQ 7860   7 {I5}.02|*10{+3} {I7} 11130 {I80}-7110 {I70}    2011AuZZ       
 114RH c  The nucleus was first identified from spontaneous                      
 114RH2c  fission of {+252}Cf. A and Z assignments are based on K x-ray and      
 114RH3c  conversion electrons (1970WiZN). Now                                   
@@ -1081,7 +1081,7 @@
 114PD  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114PD  Q 1440      9 7971    1012012   10-5845   12    2012WA38                 
 114PD cQ $Note: Current evaluation has used the following Q record              
-114PD cQ 1440      9 {I7971}    1012012   10-5846   12    2011AuZZ              
+114PD2cQ 1440      9 {I7971}    1012012   10-5846   12    2011AuZZ              
 114PD cG E,RI$From {+114}Rh |b{+-} decay                                        
 114PD CL BAND(A)$GS band                                                        
 114PD CL BAND(B)$BAND BASED ON (4-)                                             
@@ -1872,7 +1872,7 @@
 114AG  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114AG  Q 5084      5 5975    188628    9 -4527   19    2012WA38                 
 114AG cQ $Note: Current evaluation has used the following Q record              
-114AG cQ 5087      5 {I5972}    178629    9 -4512   19    2011AuZZ              
+114AG2cQ 5087      5 {I5972}    178629    9 -4512   19    2011AuZZ              
 114AG cL J$J without comments are based on band s assignments                   
 114AG cL E$From least-squares fit to E|g's                                      
 114AG cG E,RI$From {+114}Pd |b{+-} decay and {+208}Pb({+16}O,X|g)               
@@ -2046,7 +2046,7 @@
 114CD  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114CD  Q -1446.4   9 9042.91 1410277   17-4108.2 8     2012WA38                 
 114CD cQ $Note: Current evaluation has used the following Q record              
-114CD cQ -1447.2   9 {I9042}.98 {I1410277}   17-4095   7     2011AuZZ           
+114CD2cQ -1447.2   9 {I9042}.98 {I1410277}   17-4095   7     2011AuZZ           
 114CD c  1991De27 have compared the even-even isotopes {+106-116}Cd.            
 114CD cG E$From (n,|g). See also (n,n'|g) for additional |g's                   
 114CD cG M,MR$From (n,|g), unless otherwise noted.                              
@@ -3215,6 +3215,9 @@
 114CD  G 747.8     2 0.13    LT                                                 
 
 114CD    114IN EC DECAY (49.51 D)      1969CO04                  12NDS    201203
+114CD  H TYP=ERR$AUT=E.A. McCutchan$DAT=7-SEP-2023$COM=corrected J. Tuli's      
+114CD2 H correction so that decay scheme properly balances, also corrected      
+114CD3 H EC feeding to match EC+B+ branch                                       
 114CD  H TYP=ERR$AUT=J. Tuli$DAT=11-Jul-2014$COM=corrected NR to agree with PN$ 
 114CD  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114CD c  Measured: E|g, I|g (1969Co04); |e (1956Gr35); ce (1967El02); double ce 
@@ -3228,14 +3231,13 @@
 114CD2c  |b{+-} decay (71.9 s)                                                  
 114CD cG E         From 1969Co04, 1974HeYW                                      
 114IN  P 190.2682  8 5+                49.51 D   1              1447.2    9     
-114CD  N 4.7       5           0.0325  2422.7                                   
-114CD PN 0.154     10                    1.0                                 2  
+114CD  N 3.5       3           0.0325  2430.7                                   
 114CD  L 0.0         0+                STABLE                                   
 114CD  L 558.43    3 2+                                                         
 114CD  G 558.43    3  28.5   20[E2]                    0.00493               C  
 114CDS G KC=0.00421 $LC=0.00054                                                 
 114CD  L 1283.67   4 4+                                                         
-114CD  E      351   5             4.4   3  7.41   3                             
+114CD  E      351   5             3.3   3  7.41   3                             
 114CDS E CK=0.8481 2$CL=0.12118 13$CM+=0.03072 4                                
 114CD  G 725.24    3  28.5   20[E2]                    0.00247                  
 114CDS G KC=0.00212 $LC=0.00026                                                 
@@ -5089,7 +5091,6 @@
 114CD4cL authors, but many are unresolved multiplets with energies              
 114CD5cL taken from previous work.                                              
 114CD cL J$From adopted levels.                                                 
-114CD CL S$LABEL=S                                                              
 114CD  L 0           0+                                         0.028           
 114CD  L 558         2+                                         0.028           
 114CD  L 1135        0+                                         0.002           
@@ -5283,7 +5284,7 @@
 114IN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114IN  Q 1988.9    7 7273.9  3 6814.1  9 -3535.6 16    2012WA38                 
 114IN cQ $Note: Current evaluation has used the following Q record              
-114IN cQ 1988.6    6 {I7273}.8  {I3} 6813.4  {I9} -3538.4 {I18}    2011AuZZ     
+114IN2cQ 1988.6    6 {I7273}.8  {I3} 6813.4  {I9} -3538.4 {I18}    2011AuZZ     
 114IN c  Most of the levels correspond to p-n multiplets: configuration=(|p     
 114IN2c  1g){+-1} with n(s1/2, d3/2, g7/2, h11/2) see 1976Va13 and 2002SaZO for 
 114IN3c  comparison with calculated levels, using proton hole coupled to a      
@@ -7183,7 +7184,7 @@
 114SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114SN  Q -6062     2210300.4 188480.5  7 -2633.5 11    2012WA38                 
 114SN cQ $Note: Current evaluation has used the following Q record              
-114SN cQ -6063     2210300.5 {I188480}.1  {I7} -2634.1 {I12}    2011AuZZ        
+114SN2cQ -6063     2210300.5 {I188480}.1  {I7} -2634.1 {I12}    2011AuZZ        
 114SN cG M,MR$From |a(K)exp, |g(|q), and |g(pol) in {+112}Cd(|a,2n|g), except   
 114SNacG as noted.                                                              
 114SN cG E$From {+112}Cd(|a,2n|g) if available; otherwise, from                 
@@ -10149,75 +10150,135 @@
 114SN cL E(D)$E and L from 1989Ge03, 1982Ge06. See authors for suggested        
 114SN2cL configurations                                                         
 114SN cL J$ From |s(|q) and DWBA analysis                                       
-114SN CL S$LABEL=|s(integrated) |mb                                             
 114SN cL S$ Cross section integrated from 5|' to 60|'. The quoted uncertainties 
 114SN2cL are combination of statistical uncertainties and a general systematic  
 114SN3cL uncertainty of 15%                                                     
-114SN  L 0            0+                                 0      2492      32    
-114SN  L 1300      3  2+                                 2      520       10    
-114SN  L 1954      3  0+                                 0      17        1     
-114SN  L 2154      3  0+                                 0      1.7       3     
-114SN  L 2188      3  4+                                 4      190       4     
-114SN  L 2239      3  2+                                 2      1.0       2     
-114SN  L 2274      3  3-                                 3      137       3     
-114SN  L 2417      3  0+                                 0      8.7       8     
-114SN  L 2451      3  2+                                 2      6.8       7     
-114SN  L 2510      3  3-                                 3      2.3       4     
-114SN  L 2576      3  2+                                 2      1.2       2     
-114SN  L 2613      3  4+                                 4      4.9       5     
-114SN  L 2765      3  4+                                 4      3.3       5     
-114SN  L 2816      3  5-                                 5      22        1     
-114SN  L 2860      3  4+                                 4      51        2     
-114SN  L 2906      3  3-                                 3      5.7       5     
-114SN  L 2916      3  2+                                 2      85        3     
-114SN  L 2943      3  2+                                 2      125       3     
-114SN  L 3028      3  0+                                 0      24        2     
-114SN  L 3088      3  7-                                 7      10.2      7     
-114SN  L 3149      3  6+                                 6      48        2 A   
-114SN  L 3186      3  2+                                 2      19        1     
-114SN  L 3190      3  6+                                 6      2.0       3     
-114SN  L 3206      3  4+                                 4      14        1     
-114SN  L 3225      3  3-                                 3      4.7       6     
-114SN  L 3242      3  5-&6+                              5+6    4.6       6     
+114SN  L 0            0+                                 0                      
+114SN cL $|s(integrated)=2492 {I32}                                             
+114SN  L 1300      3  2+                                 2                      
+114SN cL $|s(integrated)=520 {I10}                                              
+114SN  L 1954      3  0+                                 0                      
+114SN cL $|s(integrated)=17 {I1}                                                
+114SN  L 2154      3  0+                                 0                      
+114SN cL $|s(integrated)=1.7 {I3}                                               
+114SN  L 2188      3  4+                                 4                      
+114SN cL $|s(integrated)=190 {I4}                                               
+114SN  L 2239      3  2+                                 2                      
+114SN cL $|s(integrated)=1.0 {I2}                                               
+114SN  L 2274      3  3-                                 3                      
+114SN cL $|s(integrated)=137 {I3}                                               
+114SN  L 2417      3  0+                                 0                      
+114SN cL $|s(integrated)=8.7 {I8}                                               
+114SN  L 2451      3  2+                                 2                      
+114SN cL $|s(integrated)=6.8 {I7}                                               
+114SN  L 2510      3  3-                                 3                      
+114SN cL $|s(integrated)=2.3 {I4}                                               
+114SN  L 2576      3  2+                                 2                      
+114SN cL $|s(integrated)=1.2 {I2}                                               
+114SN  L 2613      3  4+                                 4                      
+114SN cL $|s(integrated)=4.9 {I5}                                               
+114SN  L 2765      3  4+                                 4                      
+114SN cL $|s(integrated)=3.3 {I5}                                               
+114SN  L 2816      3  5-                                 5                      
+114SN cL $|s(integrated)=22 {I1}                                                
+114SN  L 2860      3  4+                                 4                      
+114SN cL $|s(integrated)=51 {I2}                                                
+114SN  L 2906      3  3-                                 3                      
+114SN cL $|s(integrated)=5.7 {I5}                                               
+114SN  L 2916      3  2+                                 2                      
+114SN cL $|s(integrated)=85 {I3}                                                
+114SN  L 2943      3  2+                                 2                      
+114SN cL $|s(integrated)=125 {I3}                                               
+114SN  L 3028      3  0+                                 0                      
+114SN cL $|s(integrated)=24 {I2}                                                
+114SN  L 3088      3  7-                                 7                      
+114SN cL $|s(integrated)=10.2 {I7}                                              
+114SN  L 3149      3  6+                                 6                  A   
+114SN cL $|s(integrated)=48 {I2}                                                
+114SN  L 3186      3  2+                                 2                      
+114SN cL $|s(integrated)=19 {I1}                                                
+114SN  L 3190      3  6+                                 6                      
+114SN cL $|s(integrated)=2.0 {I3}                                               
+114SN  L 3206      3  4+                                 4                      
+114SN cL $|s(integrated)=14 {I1}                                                
+114SN  L 3225      3  3-                                 3                      
+114SN cL $|s(integrated)=4.7 {I6}                                               
+114SN  L 3242      3  5-&6+                              5+6                    
+114SN cL $|s(integrated)=4.6 {I6}                                               
 114SN cL E,L$ doublet with mixture of 95% L=6, 5% L=5                           
-114SN  L 3309      3  0+                                 0      8.7       9     
-114SN  L 3325      3  2+                                 2      17        1     
-114SN  L 3358      3  4+                                 4      114       3     
+114SN  L 3309      3  0+                                 0                      
+114SN cL $|s(integrated)=8.7 {I9}                                               
+114SN  L 3325      3  2+                                 2                      
+114SN cL $|s(integrated)=17 {I1}                                                
+114SN  L 3358      3  4+                                 4                      
+114SN cL $|s(integrated)=114 {I3}                                               
 114SN cL L$ |s(|q) pattern and L value not shown in figure 5 of 2004Gu01        
-114SN  L 3363      3  5-                                 5      1.4       2     
-114SN  L 3397      3  6+                                 6      4.4       3     
-114SN  L 3422      3  0+                                 0      51        2     
-114SN  L 3448      3  4+                                 4      9.6       9     
-114SN  L 3452      3  0+                                 0      1.4       2     
-114SN  L 3473      3  6+                                 6      52        2     
-114SN  L 3477      3  2+                                 2      10.2      3     
-114SN  L 3486      3  5-                                 5      17        1     
-114SN  L 3515      3  3-&9-                              3+9    20        2     
+114SN  L 3363      3  5-                                 5                      
+114SN cL $|s(integrated)=1.4 {I2}                                               
+114SN  L 3397      3  6+                                 6                      
+114SN cL $|s(integrated)=4.4 {I3}                                               
+114SN  L 3422      3  0+                                 0                      
+114SN cL $|s(integrated)=51 {I2}                                                
+114SN  L 3448      3  4+                                 4                      
+114SN cL $|s(integrated)=9.6 {I9}                                               
+114SN  L 3452      3  0+                                 0                      
+114SN cL $|s(integrated)=1.4 {I2}                                               
+114SN  L 3473      3  6+                                 6                      
+114SN cL $|s(integrated)=52 {I2}                                                
+114SN  L 3477      3  2+                                 2                      
+114SN cL $|s(integrated)=10.2 {I3}                                              
+114SN  L 3486      3  5-                                 5                      
+114SN cL $|s(integrated)=17 {I1}                                                
+114SN  L 3515      3  3-&9-                              3+9                    
+114SN cL $|s(integrated)=20 {I2}                                                
 114SN cL E,L$ doublet with mixture of 95% L=9, 5% L=3                           
-114SN  L 3526      3  3-                                 3      7.6       8     
-114SN  L 3549      3  0+                                 0      40        2     
-114SN  L 3561      3  2+&7-                              2+7    32        2     
+114SN  L 3526      3  3-                                 3                      
+114SN cL $|s(integrated)=7.6 {I8}                                               
+114SN  L 3549      3  0+                                 0                      
+114SN cL $|s(integrated)=40 {I2}                                                
+114SN  L 3561      3  2+&7-                              2+7                    
+114SN cL $|s(integrated)=32 {I2}                                                
 114SN cL E,L$ doublet with mixture of 93% L=7, 7% L=2                           
-114SN  L 3587      3  4+                                 4      4.3       7     
-114SN  L 3654      3  4+                                 4      3.5       6     
-114SN  L 3680      3  4+                                 4      3.2       6     
-114SN  L 3696      3  2+                                 2      8.9       8     
-114SN  L 3727      3  2+                                 2      33        2     
-114SN  L 3740      3  0+                                 0      14        1     
-114SN  L 3765      3  0+                                 0      23        1     
-114SN  L 3786      3  4+                                 4      8.0       8     
-114SN  L 3800      3  2+                                 2      15        1     
-114SN  L 3871      3  5-                                 5      5.9       6     
-114SN  L 3876      3  2+                                 2      1.6       2     
-114SN  L 3939      3  3-                                 3      9.7       9     
-114SN  L 3971      3  2+                                 2      34        2     
-114SN  L 3988      3  3-                                 3      7.3       8     
-114SN  L 4000      3  4+                                 4      77.0      8     
-114SN  L 4044      3  5-                                 5      5.4       6     
-114SN  L 4057      3  6+                                 6      11        1     
-114SN  L 4095      3  2+                                 2      4.5       5     
-114SN  L 4118      3  4+                                 4      9.3       9     
-114SN  L 4136      3  4+                                 4      38        2     
+114SN  L 3587      3  4+                                 4                      
+114SN cL $|s(integrated)=4.3 {I7}                                               
+114SN  L 3654      3  4+                                 4                      
+114SN cL $|s(integrated)=3.5 {I6}                                               
+114SN  L 3680      3  4+                                 4                      
+114SN cL $|s(integrated)=3.2 {I6}                                               
+114SN  L 3696      3  2+                                 2                      
+114SN cL $|s(integrated)=8.9 {I8}                                               
+114SN  L 3727      3  2+                                 2                      
+114SN cL $|s(integrated)=33 {I2}                                                
+114SN  L 3740      3  0+                                 0                      
+114SN cL $|s(integrated)=14 {I1}                                                
+114SN  L 3765      3  0+                                 0                      
+114SN cL $|s(integrated)=23 {I1}                                                
+114SN  L 3786      3  4+                                 4                      
+114SN cL $|s(integrated)=8.0 {I8}                                               
+114SN  L 3800      3  2+                                 2                      
+114SN cL $|s(integrated)=15 {I1}                                                
+114SN  L 3871      3  5-                                 5                      
+114SN cL $|s(integrated)=5.9 {I6}                                               
+114SN  L 3876      3  2+                                 2                      
+114SN cL $|s(integrated)=1.6 {I2}                                               
+114SN  L 3939      3  3-                                 3                      
+114SN cL $|s(integrated)=9.7 {I9}                                               
+114SN  L 3971      3  2+                                 2                      
+114SN cL $|s(integrated)=34 {I2}                                                
+114SN  L 3988      3  3-                                 3                      
+114SN cL $|s(integrated)=7.3 {I8}                                               
+114SN  L 4000      3  4+                                 4                      
+114SN cL $|s(integrated)=77.0 {I8}                                              
+114SN  L 4044      3  5-                                 5                      
+114SN cL $|s(integrated)=5.4 {I6}                                               
+114SN  L 4057      3  6+                                 6                      
+114SN cL $|s(integrated)=11 {I1}                                                
+114SN  L 4095      3  2+                                 2                      
+114SN cL $|s(integrated)=4.5 {I5}                                               
+114SN  L 4118      3  4+                                 4                      
+114SN cL $|s(integrated)=9.3 {I9}                                               
+114SN  L 4136      3  4+                                 4                      
+114SN cL $|s(integrated)=38 {I2}                                                
 114SN cL L$ |s(|q) pattern and L value not shown in figure 5 of 2004Gu01        
 114SN  L 4160      30                                  GE 8                 B   
 114SN  L 4177      6                                                            
@@ -10580,7 +10641,7 @@
 114SB  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114SB  Q -2.61E3   4 8.15E3  3 3456    22-450    25    2012WA38                 
 114SB cQ $Note: Current evaluation has used the following Q record              
-114SB cQ -2.61E+3  4 {I8}.15|*10{+3} {I3} 3455    22-449    25    2011AuZZ      
+114SB2cQ -2610  {I40} {I8}.15|*10{+3} {I3} 3455    22-449    25    2011AuZZ     
 114SB c  The 90.0|g and the 45.6|g in (p,n|g) and |e decay are placed           
 114SB2c  deexciting the 144.9-keV and 45.8-keV levels. This is different from   
 114SB3c  IT decay (1976Ka19) where they are deexciting a 90-keV and a 136-keV   
@@ -12334,7 +12395,7 @@
 114TE  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114TE  Q -9.1E3    SY1.161E4 4 4.76E3  4 1.53E3  4     2012WA38                 
 114TE cQ $Note: Current evaluation has used the following Q record              
-114TE cQ -9.1E+3   SY1.161E+44 {I4}.76|*10{+3} {I3} 1530 {I30}     2011AuZZ     
+114TE2cQ -9.1|*10{+3}   SY1.161E+44 {I4}.76|*10{+3} {I3} 1530 {I30}     2011AuZZ
 114TE cQ $|DQ(|b{+-})=300 (2011AuZZ)                                            
 114TE c  The yrast band at high spin involves 4p2h, configuration=((|p          
 114TEac  h{-11/2}){+2}(|p g{-7/2}){+2}(|p g{-9/2}){+-2}) proton configuration   
@@ -13237,7 +13298,7 @@
 114I   H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114I   Q -5.7E3    SY9.7E3   SY1.7E3   SY2.2E3   SY    2012WA38                 
 114I  cQ $Note: Current evaluation has used the following Q record              
-114I  cQ -5.7E+3   SY9.7E+3  SY1.7E+3  SY2.2E+3  syst    2011AuZZ               
+114I 2cQ -5.7|*10{+3}   SY9.7E+3  SY1.7E+3  SY2.2E+3  syst    2011AuZZ          
 114I  cQ $|DQ(|b{+-})=300, |DS(n)=300, |DS(p)=300, |DQ(|a)=300 (2011AuZZ)       
 114I  c  {+115}Cs decays by delayed-proton emission to {+114}I. The level       
 114I 2c  population in {+114}I is not known                                     
@@ -13539,7 +13600,7 @@
 114XE  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114XE  Q -1.240E4  8 12954   143255    142719    13    2012WA38                 
 114XE cQ $Note: Current evaluation has used the following Q record              
-114XE cQ -1.240E+4 SY12954   133255    142719    13    2011AuZZ                 
+114XE2cQ -12400 SY12954   133255    142719    13    2011AuZZ                    
 114XE cQ $|DQ(|b{+-})=700 (2011AuZZ)                                            
 114XE c  The observed structure suggests a broken reflection symmetry           
 114XE cG M$From (HI,xn|g) with |g(|q)(DCO)                                      
@@ -14166,7 +14227,7 @@
 114CS  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114CS  Q -8.72E3   131.099E4 8 -2.3E2  8 3.36E3  5     2012WA38                 
 114CS cQ $Note: Current evaluation has used the following Q record              
-114CS cQ -8.72E+3  SY1.099E+4syst-230 SY3.36E+3 {I5}     2011AuZZ               
+114CS2cQ -8720  SY1.099E+4syst-230 SY3.36E+3 {I5}     2011AuZZ                  
 114CS cQ $|DQ(|b{+-})=130, |DS(n)=70, |DS(p)=70 (2011AuZZ)                      
 114CS c  The following activities from {+114}Cs have been observed by           
 114CS2c  1978Da07, 1978Ro19, 1979Sc22, 1980Ro04, 1985Ti02                       
@@ -14299,7 +14360,7 @@
 114BA  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 113, 515 (2012)$CUT=1-Jan-2012$       
 114BA  Q                       1.48E3  113.53E3  5     2012WA38                 
 114BA cQ $Note: Current evaluation has used the following Q record              
-114BA cQ              1.42e{++}4SY1.48E+3 {I113}.53|*10{+3} {I4}     2011AuZZ   
+114BA2cQ              1.42e{++}4SY1.48E+3 {I113}.53|*10{+3} {I4}     2011AuZZ   
 114BA c  1994Og02, 1994Og03: {+12}C decay mode investigated, only upper limits  
 114BAac  were established for this decay mode                                   
 114BA c  1997Gu22, 1995Gu10 (also 1995Gu01): first identified {+114}Ba from     
