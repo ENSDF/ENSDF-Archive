@@ -197,7 +197,7 @@
 200OS  H TYP=FUL$AUT=F.G. KONDEV$DAT=7-Apr-2008$CUT=2-Apr-2008$CIT=ENSDF$       
 200OS  Q 2.8E3     SY6.4E3   SY                        2012WA38                 
 200OS cQ $Note: Current evaluation has used the following Q record              
-200OS cQ 2600      syst                                                         
+200OS2cQ 2600      syst                                                         
 200OS cQ $Q(|b{+-}) from 1997Mo25                                               
 200OS c  2007KuZW: {+200}Os was produced by the in-flight fragmentation of      
 200OS2c  relativistic heavy projectiles. The beam was {+208}Pb at 1 GeV/A       
@@ -228,7 +228,7 @@
 200IR  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=31-MAY-2011$  
 200IR  Q 4.99E3    SY5.28E3  SY8.4E3   SY-1.5E3  SY    2012WA38                 
 200IR cQ $Note: Current evaluation has used the following Q record              
-200IR cQ 4990      syst 5280   syst 8350   syst -1490  calc    2011AuZZ         
+200IR2cQ 4990      syst 5280   syst 8350   syst -1490  calc    2011AuZZ         
 200IR cQ $Estimated uncertainties in 2011AuZZ: 200 for Q(|b{+-}) and S(n),      
 200IR2cQ 450 for S(p), 540 for Q(|a)                                            
 200IR cQ $S(2n)=11930 {I280} (syst,2011AuZZ), S(2p)=18940 (1997Mo25,calculated) 
@@ -264,7 +264,7 @@
 200PT2 H CUT=1-Aug-2006$                                                        
 200PT  Q 6.4E2     4 7282    209.49E3  5 -7.5E2  5     2012WA38                 
 200PT cQ $Note: Current evaluation has used the following Q record              
-200PT cQ 6.7E+2    5 {I7282}    209490 {I50} -750 {I40}     2003Au03            
+200PT2cQ 670    5 {I7282}    209490 {I50} -750 {I40}     2003Au03               
 200PT  XA198PT(T,P)                                                             
 200PT  XB198PT(T,PG)                                                            
 200PT  XC9BE(208PB,XG)                                                          
@@ -345,6 +345,7 @@
 200PT2cL 14.0 ns 6 in {+9}Be({+208}Pb,X|g) (2005Ca02)                           
 200PT cL $Possible configuration=((|p h{-11/2}){+-1}(|p d{-3/2}){+-1})          
 200PT  G 90        LT                                                          S
+200PT2 G FL=1566.9                                                              
 200PT cG E$This is an upper limit assumed in {+9}Be({+208}Pb,X|g) (2005Ca02);   
 200PT  L 1583.1    5 0+                                                         
 200PTX L XREF=A(1579)B                                                          
@@ -703,7 +704,7 @@
 200AU2 H CUT=1-Aug-2006$                                                        
 200AU  Q 2.26E3    3 6.22E3  3 7.14E3  3 -2.3E2  5     2012WA38                 
 200AU cQ $Note: Current evaluation has used the following Q record              
-200AU cQ 2.24E+3   5 {I6}.25|*10{+3} {I5} 7170 {I50} -260 {I60}     2003Au03    
+200AU2cQ 2240   5 {I6}.25|*10{+3} {I5} 7170 {I50} -260 {I60}     2003Au03       
 200AU  XA200PT B- DECAY                                                         
 200AU  XB200AU IT DECAY                                                         
 200AU cL E$From a least squares fit to E|g, unless otherwise specified          
@@ -893,7 +894,7 @@
 200HG2 H CUT=1-Aug-2006$                                                        
 200HG  Q -2456     6 8028.52 117697.6  7 718.4   10    2012WA38                 
 200HG cQ $Note: Current evaluation has used the following Q record              
-200HG cQ -2456     6 {I8028}.40 {I127698}.1  {I6} 718.4   9     2003Au03        
+200HG2cQ -2456     6 {I8028}.40 {I127698}.1  {I6} 718.4   9     2003Au03        
 200HG  XA200AU B- DECAY (48.4 M)                                                
 200HG  XB200AU B- DECAY (18.7 H)                                                
 200HG  XC200TL EC DECAY                                                         
@@ -5762,7 +5763,7 @@
 200TL2 H CUT=1-Aug-2006$                                                        
 200TL  Q -797      137.06E3  3 4790    6 1667    7     2012WA38                 
 200TL cQ $Note: Current evaluation has used the following Q record              
-200TL cQ -805      127060 {I30} 4790    6 {I1667}    6     2003Au03             
+200TL2cQ -805      127060 {I30} 4790    6 {I1667}    6     2003Au03             
 200TL  XA200TL IT DECAY                                                         
 200TL  XB200PB EC DECAY                                                         
 200TL  XC198PT(6LI,4NG)                                                         
@@ -6264,7 +6265,7 @@
 200PB2 H CUT=1-Aug-2006$                                                        
 200PB  Q -5880     259090    155.48E3  3 3151    12    2012WA38                 
 200PB cQ $Note: Current evaluation has used the following Q record              
-200PB cQ -5873     26 {I9090}   30 547E1  30 {I3158}   11    2003Au03           
+200PB2cQ -5873     26 {I9090}   30 547E1  30 {I3158}   11    2003Au03           
 200PB cG E,RI,M$From {+200}Bi |e decay (36.4 min), unless otherwise specified.  
 200PB cG E(a),RI(a)$From (HI,xn|g)                                              
 200PB cG E(b),RI(b)$From {+200}Hg(|a,4n|g)                                      
@@ -7646,7 +7647,7 @@
 200BI2 H CUT=1-Aug-2006$                                                        
 200BI  Q -3.42E3   3 7645    252428    254.70E3  3     2012WA38                 
 200BI cQ $Note: Current evaluation has used the following Q record              
-200BI cQ -3416     28 {I7643}   27 {I2430}   40 {I4702}   27    2003Au03        
+200BI2cQ -3416     28 {I7643}   27 {I2430}   40 {I4702}   27    2003Au03        
 200BI cG E,RI$From {+200}Po |e decay, unless otherwise specified                
 200BI cG E(a),RI(a)$From {+186}W({+19}F,5n|g)                                   
 200BI cG M$From DCO ratios in {+186}W({+19}F,5n|g) (1994Da17), unless otherwise 
@@ -8020,7 +8021,7 @@
 200PO2 H CUT=1-Aug-2006$                                                        
 200PO  Q -7.97E3   3 9.81E3  3 3446    185981.4  19    2012WA38                 
 200PO cQ $Note: Current evaluation has used the following Q record              
-200PO cQ -7967     28 {I9811}   28 {I3445}   19 {I5981}.4 {I20}    2003Au03     
+200PO2cQ -7967     28 {I9811}   28 {I3445}   19 {I5981}.4 {I20}    2003Au03     
 200PO cG E,RI$From {+184}W({+20}Ne,4n|g),{+183}W({+22}Ne,5n|g), unless          
 200POxcG otherwise specified                                                    
 200PO cG E(a),RI(a)$From {+200}At |e decay (43 s+47 s)                          
@@ -8903,7 +8904,7 @@
 200AT2 H CUT=1-Aug-2006$                                                        
 200AT  Q -4.97E3   3 8.24E3  3 1.06E3  4 6596.1  14    2012WA38                 
 200AT cQ $Note: Current evaluation has used the following Q record              
-200AT cQ -4982     28 {I8}.24E3  6 {I1}.06E3  3 {I6596}.4 {I14}    2003Au03     
+200AT2cQ -4982     28 {I8}.24E3  6 {I1}.06E3  3 {I6596}.4 {I14}    2003Au03     
 200AT  XA204FR A DECAY (1.9 S)                                                  
 200AT  XB204FR A DECAY (1.6 S)                                                  
 200AT  XC204FR A DECAY (0.8 S)                                                  
@@ -9051,7 +9052,7 @@
 200RN  H TYP=UPD$AUT=E.A. MCCUTCHAN$DAT=14-Jun-2022$COM=updated cut off date    
 200RN  Q -1.013E4  3 1.0512E49 2466    8 7043.4  21    2021WA16                 
 200RN cQ $Note: Current evaluation has used the following Q record              
-200RN cQ $ -10128   79 {I10559}  65 {I2476}   52 {I7043}.5 {I26}    2003Au03    
+200RN2cQ $ -10128   79 {I10559}  65 {I2476}   52 {I7043}.5 {I26}    2003Au03    
 200RN cG E,RI$From (HI,xn|g) (2002Do19).                                        
 200RN cG M$From three points |g(|q) in (HI,xn|g) (2002Do19)                     
 200RN cL E$From a least-squares fit to E|g.                                     
@@ -9214,7 +9215,7 @@
 200FR2 H CUT=1-Aug-2006$                                                        
 200FR  Q             8.70E3  8 -3.5E2  9 7.62E3  5     2012WA38                 
 200FR cQ $Note: Current evaluation has used the following Q record              
-200FR cQ              8.71E3  9 -3.5E2 10 {I7621}   50    2003Au03              
+200FR2cQ              8.71E3  9 -3.5E2 10 {I7621}   50    2003Au03              
 200FR c  Identification:                                                        
 200FR c  2005De01: produced in a bombardment with a 1.4 GeV pulsed proton beam  
 200FR2c  on 51 g/cm{+2} thorium/graphite target; Detectors: on-line mass        
