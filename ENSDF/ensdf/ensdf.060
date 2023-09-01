@@ -2340,40 +2340,68 @@
  60FE c  Other: 1971Ca19                                                        
  60FE cL E$For levels below 3 MeV, 1978No05 values are about 10 keV higher      
  60FE cL L         From comparison of |s(|q) with DWBA calculations.            
- 60FE CL S$ LABEL=EPSILON                                                       
  60FE cL S$The enhancement factor is defined as                                 
  60FExcL (d|s/d|W)(exp)/(d|s/d|W)(DWBA)/230                                     
  60FE cL           See 1986Wa03 for configurations used in DWBA                 
  60FE2cL calculations.                                                          
- 60FE  L 0.0                                           0        1.05            
- 60FE  L 824       4                                   2        0.13            
- 60FE  L 1974      6                                   0        0.08            
- 60FE  L 2112      8                                   4        0.05            
- 60FE  L 2294      6                                   2        0.16            
- 60FE  L 2348      9                                   0        0.16            
- 60FE  L 2664      4                                   2        0.59            
- 60FE  L 2745      7                                   2        0.24            
- 60FE  L 3027      3                                   2        0.25            
- 60FE  L 3062      4                                   4        0.29            
- 60FE  L 3293      4                                   3        8.77            
- 60FE  L 3502      4                                   4        0.17            
- 60FE  L 3562      5                                   (3)      1.94            
- 60FE  L 3635      4                                   2        0.33            
- 60FE  L 3698      5                                   0        0.20            
- 60FE  L 3867      5                                   3        7.53            
- 60FE  L 3929      10                                  2        0.15            
- 60FE  L 4053      8                                   3        9.18            
- 60FE  L 4176      8                                   2        0.15            
- 60FE  L 4280      8                                   3        1.19            
- 60FE  L 4352      8                                   5        2.04            
- 60FE  L 4440      10                                  3        7.51            
- 60FE  L 4503      10                                  4        0.04            
- 60FE  L 4650      10                                  2        0.14            
- 60FE  L 4755      9                                   (3)      5.25            
- 60FE  L 4958      9                                   4        0.11            
- 60FE  L 5029      10                                  4        0.09            
- 60FE  L 5103      10                                  2        0.35            
- 60FE  L 5218      16                                  3        13.04           
+ 60FE  L 0.0                                           0                        
+ 60FE cL $S$ =1.05                                                              
+ 60FE  L 824       4                                   2                        
+ 60FE cL $S$ =0.13                                                              
+ 60FE  L 1974      6                                   0                        
+ 60FE cL $S$ =0.08                                                              
+ 60FE  L 2112      8                                   4                        
+ 60FE cL $S$ =0.05                                                              
+ 60FE  L 2294      6                                   2                        
+ 60FE cL $S$ =0.16                                                              
+ 60FE  L 2348      9                                   0                        
+ 60FE cL $S$ =0.16                                                              
+ 60FE  L 2664      4                                   2                        
+ 60FE cL $S$ =0.59                                                              
+ 60FE  L 2745      7                                   2                        
+ 60FE cL $S$ =0.24                                                              
+ 60FE  L 3027      3                                   2                        
+ 60FE cL $S$ =0.25                                                              
+ 60FE  L 3062      4                                   4                        
+ 60FE cL $S$ =0.29                                                              
+ 60FE  L 3293      4                                   3                        
+ 60FE cL $S$ =8.77                                                              
+ 60FE  L 3502      4                                   4                        
+ 60FE cL $S$ =0.17                                                              
+ 60FE  L 3562      5                                   (3)                      
+ 60FE cL $S$ =1.94                                                              
+ 60FE  L 3635      4                                   2                        
+ 60FE cL $S$ =0.33                                                              
+ 60FE  L 3698      5                                   0                        
+ 60FE cL $S$ =0.20                                                              
+ 60FE  L 3867      5                                   3                        
+ 60FE cL $S$ =7.53                                                              
+ 60FE  L 3929      10                                  2                        
+ 60FE cL $S$ =0.15                                                              
+ 60FE  L 4053      8                                   3                        
+ 60FE cL $S$ =9.18                                                              
+ 60FE  L 4176      8                                   2                        
+ 60FE cL $S$ =0.15                                                              
+ 60FE  L 4280      8                                   3                        
+ 60FE cL $S$ =1.19                                                              
+ 60FE  L 4352      8                                   5                        
+ 60FE cL $S$ =2.04                                                              
+ 60FE  L 4440      10                                  3                        
+ 60FE cL $S$ =7.51                                                              
+ 60FE  L 4503      10                                  4                        
+ 60FE cL $S$ =0.04                                                              
+ 60FE  L 4650      10                                  2                        
+ 60FE cL $S$ =0.14                                                              
+ 60FE  L 4755      9                                   (3)                      
+ 60FE cL $S$ =5.25                                                              
+ 60FE  L 4958      9                                   4                        
+ 60FE cL $S$ =0.11                                                              
+ 60FE  L 5029      10                                  4                        
+ 60FE cL $S$ =0.09                                                              
+ 60FE  L 5103      10                                  2                        
+ 60FE cL $S$ =0.35                                                              
+ 60FE  L 5218      16                                  3                        
+ 60FE cL $S$ =13.04                                                             
  60FE  L 5434      17                                                           
  60FE  L 5596      18                                                           
 
@@ -2429,11 +2457,12 @@
  60FE c  E=55.7 MeV. FWHM=200-300 keV. |s(|q) from 17.5|' to                    
  60FE2c  40|' (lab). DWBA calculations for two-neutron configurations.          
  60FE cL L$From comparison of |s(|q) with DWBA calculations.                    
- 60FE CL S$ LABEL=N                                                             
  60FE cL S$The normalization factor N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)           
- 60FE  L 0.0                                           0        2.6E+2    10    
+ 60FE  L 0.0                                           0                        
+ 60FE cL $S$ =260 {I10}                                                         
  60FE cL           Configuration (p3/2){+2}0+                                   
- 60FE  L 3080      50                                  4        60        20    
+ 60FE  L 3080      50                                  4                        
+ 60FE cL $S$ =60 {I20}                                                          
  60FE cL           Configuration ((p3/2)(f5/2))4+                               
  60FE  L 3520      50                                  4,5                      
  60FE cL S         N=60 {I30} for L=4; N=40 {I20} for L=5.                      
@@ -2441,7 +2470,8 @@
  60FE2cL comparison to DWBA computations for both L=4 and L=5. The 4+           
  60FE3cL configuration results in a more reasonable normalization constant.     
  60FE cL           Configuration ((p3/2)(f5/2))4+, ((p1/2)(g9/2))5-             
- 60FE  L 4350      50                                  7        70        10    
+ 60FE  L 4350      50                                  7                        
+ 60FE cL $S$ =70 {I10}                                                          
  60FE cL           Configuration ((f5/2)(g9/2))7-                               
  60FE  L 5310      50                                  5,7                      
  60FE cL S         N=60 {I20} for L=5; N=30 {I15} for L=7.                      
@@ -2453,7 +2483,8 @@
  60FE  L 5620      50                                  7,5                      
  60FE cL S         N=20 {I5} for L=7; N=40 {I10} for L=5.                       
  60FE cL           Configuration ((f5/2)(g9/2))7-, ((f5/2)(d5/2))5-             
- 60FE  L 6620      50                                  8+6      70        20    
+ 60FE  L 6620      50                                  8+6                      
+ 60FE cL $S$ =70 {I20}                                                          
  60FE cL           Unresolved doublet, can be fitted with a pure L=6            
  60FExcL configuration.                                                         
  60FE cL           N=70 {I20} for configuration (g9/2){+2}8+ +                  
@@ -3912,7 +3943,7 @@
  60CO2 L           %IT=99.75 3                                                  
  60CO  B             100                 12.3                                   
  60COS B EAV=    50.2 10                                                        
- 60CO  G 58.603    7           M3+(E4)   0.02    LT    47.3     99.75     3     
+ 60CO  G 58.603    7 2.07    3 M3+(E4)   0.02    LT    47.3     99.75     3     
  60COS G KC=39.4 6$LC=6.86 12$MC=0.966 16$NC+=0.0310 5                          
  60COS G NC=0.0310 5                                                            
  60COS G N/T=0.000641 13                                                        
@@ -5065,7 +5096,7 @@
  60CO cL E         From 1975Jo08 for E(level)<3220, from 1978Ro18 for           
  60CO2cL higher-energy levels, except as noted otherwise.                       
  60CO cL E(E)      From 1978Ro18.                                               
- 60CO CL S$ LABEL=C2S'                                                          
+ 60CO CL S$LABEL=C2S'                                                           
  60CO cL S,L       From 1978Ta02.                                               
  60CO cL S(C),L(C) From 1975Ue01.                                               
  60CO  L 0.0                                           1        0.54            
@@ -8877,20 +8908,23 @@
  60NI cL L         From comparison of |s(|q) with DWBA calculations             
  60NI2cL (1990Fi07), except as noted.                                           
  60NI cL E(A),L(A) From 1980Va17                                                
- 60NI CL S$ LABEL=N                                                             
  60NI cL S         The normalization constant N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA) 
- 60NI  L 0.0                                           0        5.9E2     25    
+ 60NI  L 0.0                                           0                        
+ 60NI cL $S$ =5.9E2 {I25}                                                       
  60NI cL           Configuration=(|n p{-3/2}){+2}                               
  60NI  L 1330      50                                                           
- 60NI  L 2510      50                                  4        130       25    
+ 60NI  L 2510      50                                  4                        
+ 60NI cL $S$ =130 {I25}                                                         
  60NI cL           Configuration ((p3/2)(f5/2))4+                               
  60NI  L 4030      50                                                           
- 60NI  L 5270      50                                  7+5      130       25    
+ 60NI  L 5270      50                                  7+5                      
+ 60NI cL $S$ =130 {I25}                                                         
  60NI cL           Unresolved doublet at 5.00 MeV (5-) and 5.31 MeV (7-)        
  60NI cL           Configuration ((f5/2)(g9/2))7- + ((p1/2)(g9/2))5             
  60NI cL           N=190 {I40} for pure L=7; N=440 {I80} for pure L=5           
  60NI  L 5.52E3    10                                                       A   
- 60NI  L 6560      50                                  5        110       20    
+ 60NI  L 6560      50                                  5                        
+ 60NI cL $S$ =110 {I20}                                                         
  60NI cL           Configuration((f5/2)(d5/2))5-                                
  60NI  L 7770      50                                                           
  60NI  L 8150      50                                                           
@@ -9313,7 +9347,7 @@
  60NI2c  to 55|'. Semi telescope, FWHM|?60 keV. N=3.85 MeV (1968Ba14).          
  60NI c  J|p({+59}Co)=7/2-                                                      
  60NI cL E         From 1968Ba01, except as noted.                              
- 60NI CL S$ LABEL=C2S'                                                          
+ 60NI CL S$LABEL=C2S'                                                           
  60NI cL L,S       From comparison of |s(|q) with DWBA calculations.            
  60NI2cL From 1968Ba01, except as noted.                                        
  60NI cL E(A),L(B),S(B)$From 1968Ba14.                                          
@@ -9468,8 +9502,7 @@
  60NI c  Others: 1967Ar05, 1977To10, 1978Le08.                                  
  60NI c  Data for E(level) below 7.5 MeV are from 1971Ma52, above 7.5 MeV       
  60NI2c  all data are from 1987Pe03 and 1989Pe06.                               
- 60NI CL S$ LABEL=C2S'                                                          
- 60NI CL T$ LABEL=WIDTH                                                         
+ 60NI CL S$LABEL=C2S'                                                           
  60NI cL J         From (e,e') data.                                            
  60NI cL T         From subtracting in quadrature the instrumental resolution   
  60NI2cL of 90 keV from the observed peak widths (1987Pe03).                    
@@ -10349,7 +10382,7 @@
  60NI cL E(D)      Complex level (1967Te02).                                    
  60NI cL L         From |s(|q) and analyzing power fits to DWBA and             
  60NI2cL coupled-channels calculations (1989Va02).                              
- 60NI CL S$ LABEL=BL                                                            
+ 60NI CL S$LABEL=BL                                                             
  60NI cL S         Deformation parameter from 1989Va02.                         
  60NI cL E(F)      configuration (f7/2){+-1}(f5/2)                              
  60NI cL           Tentative J|p and configuration from comparison of |s(|q)    
@@ -10722,7 +10755,7 @@
  60NI c  For optical-model parameters from analyzing power(|q), see 1980Ha14,   
  60NI2c  and 1987Nu03.                                                          
  60NI c  Others: 1965Di09, 1971Ka32, 1974Ba78.                                  
- 60NI CL S$ LABEL=BL                                                            
+ 60NI CL S$LABEL=BL                                                             
  60NI cL E,L,S$From 1965Jo11, except as noted.                                  
  60NI cL E(A)      Probable multiplet.                                          
  60NI cL S(B)      From 1969Jo01.                                               
@@ -10773,7 +10806,7 @@
  60NI t  ({+3}He,{+3}He)   E=29.5, 35.1 MeV. Measured |s(|q) (1969Lu03).        
  60NI c  For theoretical analysis of the elastic scattering data, see 1987Tr01  
  60NI cL L         From comparison with DWBA.                                   
- 60NI CL S$ LABEL=BL                                                            
+ 60NI CL S$LABEL=BL                                                             
  60NI  L 0                                                                      
  60NI  L 1330                                          2        0.16            
  60NI  L 4040                                          3        0.10            
@@ -10801,7 +10834,7 @@
  60NI cL L         From comparison with DWBA (1982Ku18). For E(level)>3 MeV     
  60NI2cL the peaks contain more than one level and the L-value                  
  60NI3cL given is for the dominating one.                                       
- 60NI CL S$ LABEL=BL                                                            
+ 60NI CL S$LABEL=BL                                                             
  60NI cL S$Determined by normalizing d|s/d|W(DWBA) to d|s/d|W(expt)             
  60NI2cL (1982Ku18). See also other values in comments.                         
  60NI  L 0                                                                      
@@ -10854,7 +10887,7 @@
  60NI2c  1986Da17, 1986Ch20, and 1986Ch38                                       
  60NI cL E(A)      Multiplet.                                                   
  60NI cL L         From comparison with DWBA.                                   
- 60NI CL S$ LABEL=BL*R                                                          
+ 60NI CL S$LABEL=BL*R                                                           
  60NI  L 0                                                                      
  60NI  L 1330                                          2        1.13            
  60NI cL           |b{-2}=0.21 {I3} (1994Sa33)                                  
@@ -10933,7 +10966,7 @@
  60NIxc  (1971Ma58).                                                            
  60NI c  Other: 1974Ko32                                                        
  60NI c  All data are from 1976Ko06, except as noted.                           
- 60NI CL S$ LABEL=C2S                                                           
+ 60NI CL S$LABEL=C2S                                                            
  60NI cL L,S       From comparison of |s(|q) with DWBA calculation.             
  60NI cL L(A)      J of transferred neutron=3/2 from comparison of |s(|q)       
  60NI2cL and asymmetry(|q) to DWBA calculation (1971Ma58).                      
