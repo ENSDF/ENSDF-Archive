@@ -424,7 +424,7 @@
 178YB2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178YB  Q 646       116780    109.5E3   SY-2.E2   SY    2012WA38                 
 178YB cQ $Note: Current evaluation has used the following Q record              
-178YB cQ 645       10 {I6780}   10 {I9520}   syst -170   syst    2003Au03       
+178YB2cQ 645       10 {I6780}   10 {I9520}   syst -170   syst    2003Au03       
 178YB cQ           |DS(p)=300, |DQ(|a)=300 (2003Au03)                           
 178YB cG E         |g-ray data from (HI,X|g) deep inelastic reaction dataset.   
 178YB cL           Level energies derived from proton spectra in {+176}Yb(t,p)  
@@ -662,7 +662,7 @@
 178LU2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178LU  Q 2097.9    216025.3  196644.0  251.10E3  5     2012WA38                 
 178LU cQ $Note: Current evaluation has used the following Q record              
-178LU cQ 2101.3    20 {I6025}.3 {I19} 6642.8 {I25} 1100   40    2003Au03        
+178LU2cQ 2101.3    20 {I6025}.3 {I19} 6642.8 {I25} 1100   40    2003Au03        
 178LU c  Early investigations of this nuclide (1951Bu25,1960At01,1964Ba22)      
 178LUxc  suggested the existence of a short lived activity with T|?5 min,       
 178LUxc  besides the 23 and 28 min half-lives described in the sections below.  
@@ -970,7 +970,7 @@
 178HF2 H 3100-keV level.                                                        
 178HF  Q -1.84E3   SY7625.95 187340.9  8 2082.9  15    2012WA38                 
 178HF cQ $Note: Current evaluation has used the following Q record              
-178HF cQ -1937     15 {I7625}.9618 {I7344}.2  {I7} 2080.4 {I15}    2003Au03     
+178HF2cQ -1937     15 {I7625}.9618 {I7344}.2  {I7} 2080.4 {I15}    2003Au03     
 178HF cG E,RI      From {+177}Hf(n,|g) E=thermal, unless otherwise specified.   
 178HF cG E(AC),RI(C)$From {+178}Hf IT decay (31 y).                             
 178HF cG E(B)      From Coulomb excitation.                                     
@@ -2431,148 +2431,180 @@
 
 178HF    178HF IT DECAY (31 Y)         2003SM05,1980VA04,1976DE2009NDS    200907
 178HF  H TYP=FUL$AUT=E. Achterberg, O.A. Capurro, G.V. Marti$                   
-178HF2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
+178HF2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008                               
+178HF  H TYP=ERR$AUT=E.MCCUtchan$DAT=7-SEP-2023$COM=ran BrIcc to add sub-shells 
 178HF c  1968He10: Measured E|g, I|g, |g|g coin. Detectors: Ge(Li), scin.       
 178HF c  1976De20: Measured |g singles, ce spectra, |g|g, X|g and |e|g coin,    
-178HFxc  Detectors: Ge(Li) anti-Compton, scin, Si(Li). Provided |g intensities, 
-178HFxc  determined conversion coefficients.                                    
-178HF c  1980Va04: Measured E|g, I|g, ce, |g|g coin.                            
-178HFxc  Detectors: Ge(Li) high purity, Ge(Li) anti-Compton, Si(Li).            
-178HFxc  Deduced reduced transitions probabilities B(QL).                       
-178HF c  1993Tl01: Measured |g|g(|q), detector: array of seven Ge(Li) detectors.
-178HFxc  Determined mixing ratios for several transitions in the K|p=8- isomeric
-178HFxc  band.                                                                  
+178HF2c  Detectors: Ge(Li) anti-Compton, scin, Si(Li). Provided |g              
+178HF3c  intensities, determined conversion coefficients.                       
+178HF c  1980Va04: Measured E|g, I|g, ce, |g|g coin. Detectors: Ge(Li) high     
+178HF2c  purity, Ge(Li) anti-Compton, Si(Li). Deduced reduced transitions       
+178HF3c  probabilities B(QL).                                                   
+178HF c  1993Tl01: Measured |g|g(|q), detector: array of seven Ge(Li)           
+178HF2c  detectors. Determined mixing ratios for several transitions in the     
+178HF3c  K|p=8- isomeric band.                                                  
 178HF c  2003Sm05: Measured E|g, I|g, |g|g using an array of 20                 
-178HFxc  Compton-suppressed HPGe detectors.                                     
+178HF2c  Compton-suppressed HPGe detectors.                                     
 178HF c  Others: 1973He19                                                       
-178HF cG E         Weighted averages of data from 2003Sm05, 1980Va04,           
-178HFxcG and 1968He10, unless noted otherwise                                   
-178HF cG RI        Weighted averages of data from 2003Sm05, 1980Va04, 1976De20, 
-178HFxcG and 1968He10, unless noted otherwise                                   
-178HF cG MR(X)     From |g|g(|q) (1993Tl01)                                     
-178HF cL E         From a least-squares fit to |g-ray energies.                 
-178HF CL BAND(A)   K|p=0+ g.s. rotational band                                  
-178HF CL BAND(B)   K|p=8- isomeric band                                         
-178HF CL BAND(C)   K|p=8{+-}{-2} band                                           
-178HF CL BAND(D)   K|p=16+ isomeric band                                        
-178HF  P  2445.69  11  16+               31 Y     1                             
-178HF cP           E(ex) from 2003Au02; T{-1/2} from 1973He19.                  
-178HF  N   0.941   12              1.00                                         
-178HF DN           NR: calculated by evaluators assuming I(|g+ce)(325|g)=       
-178HFxDN 100%, and using theoretical conversion coefficients                    
+178HF cG E$Weighted averages of data from 2003Sm05, 1980Va04, and 1968He10,     
+178HF2cG unless noted otherwise                                                 
+178HF cG RI$Weighted averages of data from 2003Sm05, 1980Va04, 1976De20, and    
+178HF2cG 1968He10, unless noted otherwise                                       
+178HF cG MR(X)$From |g|g(|q) (1993Tl01)                                         
+178HF cL E$From a least-squares fit to |g-ray energies.                         
+178HF CL BAND(A)$K|p=0+ g.s. rotational band                                    
+178HF CL BAND(B)$K|p=8- isomeric band                                           
+178HF CL BAND(C)$K|p=8{+-}{-2} band                                             
+178HF CL BAND(D)$K|p=16+ isomeric band                                          
+178HF D  NR: calculated by evaluators assuming I(|g+ce)(325|g)=        100%,    
+178HF2D  and using theoretical conversion coefficients                          
+178HF D  CC$FROM BrIcc v2.3e (17-Jun-2020) 2008Ki07, "Frozen Orbitals" appr.    
+178HF  P 2445.69   11 16+               31 Y      1                             
+178HF cP $E(ex) from 2003Au02; T{-1/2} from 1973He19.                           
+178HF  N 0.941     12           1.00                                            
+178HF cN NR$From decay scheme if I(|g+ce)(325.6|g)=100%.                        
 178HF PN                                                                     3  
-178HF cN NR        From decay scheme if I(|g+ce)(325.6|g)=100%.                 
-178HF  L     0.0       0+                                                   A   
-178HF  L 93.193     7  2+                                                   A   
-178HF  G 93.193    7   18.7   3E2                      4.66                     
-178HF cG M         Experiment: |a(K)=0.93 {i23}, |a(L)=2.68 {i16},              
-178HFxcG |a(M)=0.85 {i6} (1976De20). Theory: |a(K)=1.08, |a(L)=2.72,            
-178HFxcG |a(M)=0.68.                                                            
-178HF  L 306.627   10  4+                                                   A   
-178HF  G 213.434   6   85.8  11E2                      0.232                    
-178HF cG M         Experiment: |a(K)=0.148 {i7}, |a(L)=0.071 {i4},              
-178HFxcG |a(M)=0.0195 {i10} (1976De20). Theory: |a(K)(E2)=0.140,                
-178HFxcG |a(K)(M3)=6.63, |a(L)(E2)=0.070, |a(L)(M3)=2.79, |a(M)(E2)=0.0172,     
-178HFxcG |a(M)(M3)=0.708.                                                       
-178HF  L 632.187   15  6+                                                   A   
-178HF  G 325.560   11 100.0  11E2                      0.0622                   
-178HF cG M         |a(K)(exp)=0.0443 {i20}, |a(L)(exp)=0.0124 {i8},             
-178HFxcG |a(M)(exp)=0.0050 {i8} (1976De20). Theory: |a(K)(E2)=0.0441,           
-178HFxcG |a(K)(M3)=1.381, |a(L)(E2)=0.0138, |a(L)(M3)=0.412,                    
-178HFxcG |a(M)(E2)=0.0033, |a(M)(M3)=0.101.                                     
-178HF  L 1058.548  17  8+                                                   A   
-178HF  G 426.360   8  102.6  13E2                      0.0292                   
-178HF cG M         |a(K)(exp)=0.0217 {i10}, |a(L)(exp)=0.0056 {i7},             
-178HFxcG |a(M)(exp)=0.0015 {i4} (1976De20). Theory: |a(K)(E2)=0.0221,           
-178HFxcG |a(L)(E2)=0.0055, |a(M)(E2)=0.0013.                                    
-178HF  L 1147.421  20  8-                4.0 S    2                         BM1 
-178HF cL T         From adopted levels                                          
-178HF  G 88.873    11  67.9   9  E1                    0.487                    
+178HF  L 0.0          0+                                                    A   
+178HF  L 93.193    7  2+                                                    A   
+178HF  G 93.193    7  18.7   3  E2                      4.66  7                 
+178HFS G KC=1.084 15$LC=2.72 4$MC=0.679 10$NC=0.1573 22$OC=0.01985 28$          
+178HFS G PC=6.98E-5 10                                                          
+178HF cG M$Experiment: |a(K)=0.93 {i23}, |a(L)=2.68 {i16}, |a(M)=0.85 {i6}      
+178HF2cG (1976De20). Theory: |a(K)=1.08, |a(L)=2.72, |a(M)=0.68.                
+178HF  L 306.627   10 4+                                                    A   
+178HF  G 213.434   6  85.8   11 E2                      0.231532                
+178HFS G KC=0.1396 20$LC=0.0702 10$MC=0.01717 24$NC=0.00400 6$OC=0.000528 7$    
+178HFS G PC=9.29E-6 13                                                          
+178HF cG M$Experiment: |a(K)=0.148 {i7}, |a(L)=0.071 {i4}, |a(M)=0.0195 {i10}   
+178HF2cG (1976De20). Theory: |a(K)(E2)=0.140, |a(K)(M3)=6.63, |a(L)(E2)=0.070,  
+178HF3cG |a(L)(M3)=2.79, |a(M)(E2)=0.0172, |a(M)(M3)=0.708.                     
+178HF  L 632.187   15 6+                                                    A   
+178HF  G 325.560   11 100.0  11 E2                      0.06229                 
+178HFS G KC=0.0441 6$LC=0.01383 19$MC=0.00332 5$NC=0.000776 11$OC=0.0001064 15$ 
+178HFS G PC=3.20E-6 4                                                           
+178HF cG M$|a(K)(exp)=0.0443 {i20}, |a(L)(exp)=0.0124 {i8}, |a(M)(exp)=0.0050   
+178HF2cG {i8} (1976De20). Theory: |a(K)(E2)=0.0441, |a(K)(M3)=1.381,            
+178HF3cG |a(L)(E2)=0.0138, |a(L)(M3)=0.412, |a(M)(E2)=0.0033, |a(M)(M3)=0.101.  
+178HF  L 1058.548  17 8+                                                    A   
+178HF  G 426.360   8  102.6  13 E2                      0.02924                 
+178HFS G KC=0.02208 31$LC=0.00550 8$MC=0.001300 18$NC=0.000305 4$OC=4.30E-5 6$  
+178HFS G PC=1.663E-6 23                                                         
+178HF cG M$|a(K)(exp)=0.0217 {i10}, |a(L)(exp)=0.0056 {i7}, |a(M)(exp)=0.0015   
+178HF2cG {i4} (1976De20). Theory: |a(K)(E2)=0.0221, |a(L)(E2)=0.0055,           
+178HF3cG |a(M)(E2)=0.0013.                                                      
+178HF  L 1147.421  20 8-                4.0 S     2                         BM1 
+178HF cL T$From adopted levels                                                  
+178HF  G 88.873    11 67.9   9  E1                      0.487 7                 
+178HFS G KC=0.398 6$LC=0.0691 10$MC=0.01564 22$NC=0.00364 5$OC=0.000511 7$      
+178HFS G PC=2.376E-5 33                                                         
 178HFB G BE1W=5.1E-14 3                                                         
-178HF cG M         Experiment: |a(tot)=0.52 {i3}, |a(L1+L2)=0.058 {i13},        
-178HFxcG |a(M)=0.019 {i6} (1980Va04); |a(K)=0.59 {i9}, |a(L)=0.089 {i21},       
-178HFxcG |a(M)=0.030 {i7} (1976De20). Theory: |a(tot)(E1)=0.487,                
-178HFxcG |a(tot)(M2)=57.4, |a(K)(E1)=0.4, |a(K)(M2)=39.8, |a(L)(E1)=0.069,      
-178HFxcG |a(L)(M2)=13.4, |a(L1+L2)(E1)=0.054, |a(L1+L2)(M2)=11.0,               
-178HFxcG |a(M)(E1)=0.016, |a(M)(M2)=3.3. The evaluators deduce an average       
-178HFxcG value for the mixing ratio of |d=0.042 {i9}, indicating an upper       
-178HFxcG limit of |?0.3% for any M2 admixture.                                  
-178HF  G 515.1        0.0008 LT  M2                    0.1365                  ?
+178HF cG M$Experiment: |a(tot)=0.52 {i3}, |a(L1+L2)=0.058 {i13}, |a(M)=0.019    
+178HF2cG {i6} (1980Va04); |a(K)=0.59 {i9}, |a(L)=0.089 {i21}, |a(M)=0.030 {i7}  
+178HF3cG (1976De20). Theory: |a(tot)(E1)=0.487, |a(tot)(M2)=57.4,               
+178HF4cG |a(K)(E1)=0.4, |a(K)(M2)=39.8, |a(L)(E1)=0.069, |a(L)(M2)=13.4,        
+178HF5cG |a(L1+L2)(E1)=0.054, |a(L1+L2)(M2)=11.0, |a(M)(E1)=0.016,              
+178HF6cG |a(M)(M2)=3.3. The evaluators deduce an average value for the mixing   
+178HF7cG ratio of |d=0.042 {i9}, indicating an upper limit of |?0.3% for any    
+178HF8cG M2 admixture.                                                          
+178HF  G 515.1        0.0008 LT M2                      0.136519               ?
+178HFS G KC=0.1108 16$LC=0.01986 28$MC=0.00458 6$NC=0.001091 15$                
+178HFS G OC=0.0001662 23$PC=1.063E-5 15                                         
 178HFB G BM2W=3.E-14 3                                                          
-178HF cG E,RI,M    from 2003Sm05                                                
-178HF  L 1364.083  21  9-                                                   B   
-178HF  G 216.668   7   69.0   9 M1+E2    1.63    +22-180.284  12            X   
-178HF cG M         |a(K)(exp)=0.207 {i11}, |a(L)(exp)=0.069 {i4},               
-178HFxcG |a(M)(exp)=0.022 {i1} (1976De20). Theory: |a(K)(M1)=0.376,             
-178HFxcG |a(K)(E2)=0.134, |a(L)(M1)=0.058, |a(L)(E2)=0.066,                     
-178HFxcG |a(M)(M1)=0.013, |a(M)(E2)=0.016.                                      
-178HF  L 1601.488  22  10-                                                  B   
-178HF  G 237.430   10   9.73 15M1+E2     1.57    +31-240.218  14            X   
-178HF cG M         |a(K)(exp)=0.165 {i14}, |a(L)(exp)=0.060 {i7}                
-178HFxcG (1976De20)l theory: |a(K)(M1)=0.293, |a(K)(E2)=0.104,                  
-178HFxcG |a(L)(M1)=0.045, |a(L)(E2)=0.046.                                      
-178HF  G 454.048   12  17.60 25E2                      0.0248                   
-178HF cG M         |a(K)(exp)=0.026 {i5} (1976De20);                            
-178HFxcG theory: |a(K)(E2)=0.0189, |a(K)(M3)=0.423.                             
-178HF  L 1859.123  23  (11)-                                                B   
-178HF  G 257.645   10  17.7   3 M1+E2    4.3     +26-120.134  7             X   
-178HF cG M         |a(K)(exp)=0.095 {i6}, |a(L)(exp)=0.037 {i6},                
-178HFxcG |a(M)(exp)=0.009 {i3} (1976De20). Theory: |a(K)(M1)=0.234,             
-178HFxcG |a(K)(E2)=0.083, |a(L)(M1)=0.036, |a(L)(E2)=0.033,                     
-178HFxcG |a(M)(M1)=0.0081, |a(M)(E2)=0.0080.                                    
-178HF  G 495.013   15  74.5  14E2                      0.0198                   
-178HF cG M         |a(K)(exp)=0.0174 {i14}, |a(L)(exp)=0.0032 {i7},             
-178HFxcG |a(M)(exp)=0.0014 {i5} (1976De20). Theory: |a(K)(E2)=0.0154,           
-178HFxcG |a(K)(M3)=0.314, |a(L)(E2)=0.0034, |a(L)(M3)=0.074,                    
-178HFxcG |a(M)(E2)=0.00081, |a(M)(M3)=0.0176.                                   
-178HF  L 2136.527  25  (12)-                                                B   
-178HF  G 277.402   18   1.58 10(M1+E2)   1.13    GT    0.13   3             X   
-178HF cG M         |a(K)(exp)|<0.13 (1976De20); theory: |a(K)(M1)=0.192,        
-178HFxcG |a(K)(E2)=0.068.                                                       
-178HF  G 535.038   18   9.8   3E2                      0.01635                  
-178HF cG M         |a(K)(exp)=0.018 {i4} (1976De20).                            
-178HFxcG Theory: |a(K)(E2)=0.0128, |a(K)(M3)=0.241                              
-178HF  L 2202.52    7  11-                                                  C   
-178HF cL E,J       from 2003Sm05                                                
-178HF  G 343.3     1   0.0018 3                                                 
-178HF cG E,RI      from 2003Sm05                                                
-178HF  G 601.1     1   0.0026 3                                                 
-178HF cG E,RI      from 2003Sm05                                                
-178HF  L 2433.34    3  (13)-                                                B   
-178HF  G 230.8     1   0.006  1                                                 
-178HF cG E,RI      from 2003Sm05                                                
-178HF  G 296.812   10  10.64 18M1+E2     -3.8    +12-280.089  8             X   
-178HF cG M         |a(K)(exp)=0.058 {i8}, |a(L)(exp)=0.024 {i7} (1976De20).     
-178HFxcG Theory: |a(K)(M1)=0.160, |a(K)(E2)=0.056, |a(L)(M1)=0.0244,            
-178HFxcG |a(L)(E2)=0.0194.                                                      
-178HF  G 574.219   21  94.2  19E2                      0.01378                  
-178HF cG M         |a(K)(exp)=0.0122 {i10}, |a(L)(exp)=0.0023 {i4},             
-178HFxcG |a(M)(exp)=8.4|*10{+-4} {i23} (1976De20). Theory: |a(K)(E2)=0.0109,    
-178HFxcG |a(K)(M3)=0.191, |a(L)(E2)=0.00223, |a(L)(M3)=0.0418,                  
-178HFxcG |a(M)(E2)=5.2|*10{+-4}, |a(M)(M3)=0.0099.                              
-178HF  L 2446.07    7  16+               31 Y     1                         DM2 
-178HF cL T         from 1973He19. Long lived isomer identified in 1968He10.     
-178HF cL           Limits on alternate decay modes: |b{+-}<0.3%, |e<1%,         
-178HFxcL |a<5|*10{+-6}%, SF<3|*10{+-6}% (1980Va04,2007Ka27).                    
-178HF  G 12.7      2  7.2E-6   E3                      1.47E7 15               S
-178HFB G BE3W<4.5E-10                                                           
-178HF cG E         from adjusted level energy differences.                      
-178HF cG RI        Estimated by evaluators based on intensity balance at the    
-178HFxcG isomeric level, using theoretical total conversion coefficients, and   
-178HFxcG assuming a pure E3 multipolarity for the 12.7 keV transition.          
-178HF cG M         |a(M)/|a(L)(exp)=0.44 {I+31-23},                             
-178HFxcG 0.3|<|a(L2)/|a(L3)(exp)|<0.7 (1976De20). Note that the range of the    
-178HFxcG measured conversion coefficients allows a significant M4 admixture.    
-178HF  G 309.40    21  0.015  1M4(+E5)   0.12    10    8.44   13                
-178HFB G BM4W=3.7E-8 5$BE5W=8.E-6 +13-8                                         
-178HF DG E,RI      from 2003Sm05. Other: E|g=309.50 {I15}, I|g=0.020 {I21}      
-178HFxDG (1980Va04), E|g=308.54 {I25}, I|g=0.020 {I7} (1976De20).               
-178HF cG M         |a(L)/|a(K)(exp)=0.55 {i8}, |a(K)(exp)>2.5                   
-178HFxcG (1980Va04); theory: |a(L)/|a(K)=0.50, |a(K)=5.06. These values are     
-178HFxcG consistent with an |d(M4/E5)=0.12 {i10} mixing ratio.                  
-178HF  G 587.0     1   0.0062 5  E5                    0.284                    
+178HF cG E,RI,M$from 2003Sm05                                                   
+178HF  L 1364.083  21 9-                                                    B   
+178HF  G 216.668   7  69.0   9  M1+E2     1.63   +22-18 0.284 12                
+178HFF G FLAG=X                                                                 
+178HFS G KC=0.200 12$LC=0.0638 10$MC=0.01532 26$NC=0.00358 6$OC=0.000492 7$     
+178HFS G PC=1.52E-5 11                                                          
+178HF cG M$|a(K)(exp)=0.207 {i11}, |a(L)(exp)=0.069 {i4}, |a(M)(exp)=0.022      
+178HF2cG {i1} (1976De20). Theory: |a(K)(M1)=0.376, |a(K)(E2)=0.134,             
+178HF3cG |a(L)(M1)=0.058, |a(L)(E2)=0.066, |a(M)(M1)=0.013, |a(M)(E2)=0.016.    
+178HF  L 1601.488  22 10-                                                   B   
+178HF  G 237.430   10 9.73   15 M1+E2     1.57   +31-24 0.218 14                
+178HFF G FLAG=X                                                                 
+178HFS G KC=0.159 14$LC=0.0455 6$MC=0.01086 17$NC=0.00254 4$OC=0.000353 5$      
+178HFS G PC=1.22E-5 13                                                          
+178HF cG M$|a(K)(exp)=0.165 {i14}, |a(L)(exp)=0.060 {i7} (1976De20)l theory:    
+178HF2cG |a(K)(M1)=0.293, |a(K)(E2)=0.104, |a(L)(M1)=0.045, |a(L)(E2)=0.046.    
+178HF  G 454.048   12 17.60  25 E2                     0.0247735                
+178HFS G KC=0.01892 26$LC=0.00450 6$MC=0.001060 15$NC=0.0002490 35$             
+178HFS G OC=3.53E-5 5$PC=1.435E-6 20                                            
+178HF cG M$|a(K)(exp)=0.026 {i5} (1976De20); theory: |a(K)(E2)=0.0189,          
+178HF2cG |a(K)(M3)=0.423.                                                       
+178HF  L 1859.123  23 (11)-                                                 B   
+178HF  G 257.645   10 17.7   3  M1+E2     4.3    +26-12 0.134 7                 
+178HFF G FLAG=X                                                                 
+178HFS G KC=0.091 7$LC=0.0333 5$MC=0.00805 11$NC=0.001881 26$OC=0.000254 4$     
+178HFS G PC=6.5E-6 6                                                            
+178HF cG M$|a(K)(exp)=0.095 {i6}, |a(L)(exp)=0.037 {i6}, |a(M)(exp)=0.009 {i3}  
+178HF2cG (1976De20). Theory: |a(K)(M1)=0.234, |a(K)(E2)=0.083,                  
+178HF3cG |a(L)(M1)=0.036, |a(L)(E2)=0.033, |a(M)(M1)=0.0081, |a(M)(E2)=0.0080.  
+178HF  G 495.013   15 74.5   14 E2                     0.0198428                
+178HFS G KC=0.01537 22$LC=0.00345 5$MC=0.000808 11$NC=0.0001899 27$             
+178HFS G OC=2.71E-5 4$PC=1.175E-6 16                                            
+178HF cG M$|a(K)(exp)=0.0174 {i14}, |a(L)(exp)=0.0032 {i7}, |a(M)(exp)=0.0014   
+178HF2cG {i5} (1976De20). Theory: |a(K)(E2)=0.0154, |a(K)(M3)=0.314,            
+178HF3cG |a(L)(E2)=0.0034, |a(L)(M3)=0.074, |a(M)(E2)=0.00081,                  
+178HF4cG |a(M)(M3)=0.0176.                                                      
+178HF  L 2136.527  25 (12)-                                                 B   
+178HF  G 277.402   18 1.58   10 (M1+E2)   1.13   GT     0.129 28                
+178HFF G FLAG=X                                                                 
+178HFS G KC=0.095 27$LC=0.0260 10$MC=0.00617 16$NC=0.00145 4$OC=0.000202 12$    
+178HFS G PC=7.3E-6 25                                                           
+178HF cG M$|a(K)(exp)|<0.13 (1976De20); theory: |a(K)(M1)=0.192,                
+178HF2cG |a(K)(E2)=0.068.                                                       
+178HF  G 535.038   18 9.8    3  E2                     0.0163523                
+178HFS G KC=0.01281 18$LC=0.00273 4$MC=0.000638 9$NC=0.0001501 21$              
+178HFS G OC=2.158E-5 30$PC=9.84E-7 14                                           
+178HF cG M$|a(K)(exp)=0.018 {i4} (1976De20). Theory: |a(K)(E2)=0.0128,          
+178HF2cG |a(K)(M3)=0.241                                                        
+178HF  L 2202.52   7  11-                                                   C   
+178HF cL E,J$from 2003Sm05                                                      
+178HF  G 343.3     1  0.0018 3                                                  
+178HF cG E,RI$from 2003Sm05                                                     
+178HF  G 601.1     1  0.0026 3                                                  
+178HF cG E,RI$from 2003Sm05                                                     
+178HF  L 2433.34   3  (13)-                                                 B   
+178HF  G 230.8     1  0.006  1                                                  
+178HF cG E,RI$from 2003Sm05                                                     
+178HF  G 296.812   10 10.64  18 M1+E2     -3.8   +12-28 0.089 7                 
+178HFF G FLAG=X                                                                 
+178HFS G KC=0.063 7$LC=0.0197 4$MC=0.00473 9$NC=0.001106 21$OC=0.000152 4$      
+178HFS G PC=4.6E-6 6                                                            
+178HF cG M$|a(K)(exp)=0.058 {i8}, |a(L)(exp)=0.024 {i7} (1976De20). Theory:     
+178HF2cG |a(K)(M1)=0.160, |a(K)(E2)=0.056, |a(L)(M1)=0.0244, |a(L)(E2)=0.0194.  
+178HF  G 574.219   21 94.2   19 E2                     0.0137819                
+178HFS G KC=0.01089 15$LC=0.002229 31$MC=0.000518 7$NC=0.0001221 17$            
+178HFS G OC=1.766E-5 25$PC=8.41E-7 12                                           
+178HF cG M$|a(K)(exp)=0.0122 {i10}, |a(L)(exp)=0.0023 {i4},                     
+178HF2cG |a(M)(exp)=8.4|*10{+-4} {i23} (1976De20). Theory: |a(K)(E2)=0.0109,    
+178HF3cG |a(K)(M3)=0.191, |a(L)(E2)=0.00223, |a(L)(M3)=0.0418,                  
+178HF4cG |a(M)(E2)=5.2|*10{+-4}, |a(M)(M3)=0.0099.                              
+178HF  L 2446.07   7  16+               31 Y      1                         DM2 
+178HF cL T$from 1973He19. Long lived isomer identified in 1968He10.             
+178HF cL $Limits on alternate decay modes: |b{+-}<0.3%, |e<1%, |a<5|*10{+-6}%,  
+178HF2cL SF<3|*10{+-6}% (1980Va04,2007Ka27).                                    
+178HF  G 12.7      2  7.2E-6    E3                      1.47E715               S
+178HFS G LC=9.7E6 10$MC=3.9E6 4$NC=9.6E5 10$OC=1.03E5 11$PC=30.7 25             
+178HFB G BE3W < 4.5E-10                                                         
+178HF cG E$from adjusted level energy differences.                              
+178HF cG RI$Estimated by evaluators based on intensity balance at the isomeric  
+178HF2cG level, using theoretical total conversion coefficients, and assuming   
+178HF3cG a pure E3 multipolarity for the 12.7 keV transition.                   
+178HF cG M$|a(M)/|a(L)(exp)=0.44 {I+31-23}, 0.3|<|a(L2)/|a(L3)(exp)|<0.7        
+178HF2cG (1976De20). Note that the range of the measured conversion             
+178HF3cG coefficients allows a significant M4 admixture.                        
+178HF  G 309.40    21 0.015  1  M4(+E5)   0.12   10     8.44  12                
+178HFS G KC=5.01 14$LC=2.57 8$MC=0.670 24$NC=0.160 6$OC=0.0225 6$PC=0.000926 25 
+178HFB G BE5W=8.E-6 +13-8$BM4W=3.7E-8 5                                         
+178HF cG M$|a(L)/|a(K)(exp)=0.55 {i8}, |a(K)(exp)>2.5 (1980Va04); theory:       
+178HF2cG |a(L)/|a(K)=0.50, |a(K)=5.06. These values are consistent with an      
+178HF3cG |d(M4/E5)=0.12 {i10} mixing ratio.                                     
+178HF  G 587.0     1  0.0062 5  E5                      0.284 4                 
+178HFS G KC=0.1366 19$LC=0.1114 16$MC=0.0286 4$NC=0.00674 9$OC=0.000900 13$     
+178HFS G PC=1.805E-5 25                                                         
 178HFB G BE5W=1.9E-7 3                                                          
-178HF cG E,RI,M    from 2003Sm05                                                
+178HF cG E,RI,M$from 2003Sm05                                                   
 
 178HF    178TA EC DECAY (9.31 M)       1974HA63,1972LI03,1972SI2609NDS    200907
 178HF  H TYP=FMT$AUT=J. TULI$DAT=28-Jun-2011$COM=e(lev) on P record$            
@@ -5521,7 +5553,7 @@
 178TA2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178TA  Q -1.9E2    SY6.96E3  SY5.01E3  SY2.55E3  SY    2012WA38                 
 178TA cQ $Note: Current evaluation has used the following Q record              
-178TA cQ $   -91.3  {I20} 6855   15 {I4907}   15  {I2643}  15    2003Au03       
+178TA2cQ $   -91.3  {I20} 6855   15 {I4907}   15  {I2643}  15    2003Au03       
 178TA cQ           Q(|b{++})=1937 {i15} keV (2003Au03)                          
 178TA cG E,RI      |g ray data are from 1998Ko09 in {+176}Yb({+7}Li,5n|g),      
 178TAxcG except as noted. See that dataset also for differences in in-beam and  
@@ -6996,7 +7028,6 @@
 178TA cL           Band assignments have been obtained by 2006Bu19 from         
 178TAxcL comparison of experimental                                             
 178TA2cL cross sections to predicted values from DWBA calculations.             
-178TA CL S$LABEL=d|s/d|W (|a,t)                                                 
 178TA cL T$At 30|', in (|mb/sr)                                                 
 178TA cL S$At 60|', in (|mb/sr)                                                 
 178TA cL E$Values rounded to nearest keV. Unweighted averages from the two      
@@ -7028,118 +7059,162 @@
 178TA CL BAND(D)$ |p1/2-[530]-|n7/2-[514], K|p=3+                               
 178TAxcL based on the 1223+x level.                                             
 178TAxcL Tentative band proposal in 2006Bu19.                                   
-178TA  L 0.0+X        7-                                         16       2 G   
+178TA  L 0.0+X        7-                                                    G   
+178TA cL $d|s/d|W=16 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=8 {I2}                                             
 178TAF L FLAG=Y                                                                 
 178TA cL           It is experimentally unknown whether the 7- is the ground    
 178TAxcL state for {+178}Ta (see extensive discussion of this issue in          
 178TAxcL 2006Bu19; see also adopted levels dataset).                            
-178TA  L  24+X     3                                              4       1     
+178TA  L  24+X     3                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TAF L FLAG=X                                                                 
-178TA  L 101+X     1  1-                                         23       2 A   
+178TA  L 101+X     1  1-                                                    A   
+178TA cL $d|s/d|W=23 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=35 {I6}                                            
-178TA  L 128+X     3                                              4       1     
+178TA  L 128+X     3                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TAF L FLAG=X                                                                 
-178TA  L 151+X     2  2-                                         16       2 A   
+178TA  L 151+X     2  2-                                                    A   
+178TA cL $d|s/d|W=16 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=26 {I4}                                            
-178TA  L 180+X     2                                              9       2     
+178TA  L 180+X     2                                                            
+178TA cL $d|s/d|W=9 {I2}                                                        
 178TAF L FLAG=X                                                                 
-178TA  L 220+X     2  8+                                         18       2 B   
+178TA  L 220+X     2  8+                                                    B   
+178TA cL $d|s/d|W=18 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=21 {I3}                                            
 178TAX L FLAG=K                                                                 
 178TA cL           Bandhead of the K|p=8+ band. Member of unresolved multiplet  
 178TAxcL in 2006Bu19, overlapping with the 225+x keV state.                     
-178TA  L 225+X     2  3-                                         18       2 A   
+178TA  L 225+X     2  3-                                                    A   
+178TA cL $d|s/d|W=18 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=21 {I3}                                            
 178TAX L FLAG=K                                                                 
 178TA cL           Third member of the K|p=1- band. Member of unresolved        
 178TAxcL multiplet in 2006Bu19. See comment for the 220+x level.                
-178TA  L 250+X     3                                              4       1     
+178TA  L 250+X     3                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TAF L FLAG=X                                                                 
-178TA  L 289.1+X      6-                                         45       3 H   
+178TA  L 289.1+X      6-                                                    H   
+178TA cL $d|s/d|W=45 {I3}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=88 {I7}                                            
 178TAF L FLAG=Y                                                                 
 178TA cL E         Adopted as energy calibration reference in 2006Bu19 from     
 178TAxcL 1998Ko09 (see {+176}Yb({+7}Li,5n|g) dataset).                          
-178TA  L 382+X     3                                              4       1     
+178TA  L 382+X     3                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=4 {I3}                                             
-178TA  L 420+X     3   4+                                        33       4 C   
+178TA  L 420+X     3   4+                                                   C   
+178TA cL $d|s/d|W=33 {I4}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=74 {I8}                                            
 178TAX L FLAG=LM                                                                
 178TA cL           Bandhead of the K|p=4+ band. Member of unresolved multiplet  
 178TAxcL in 2006Bu19. See comments for levels at 422+x and 434+x keV            
-178TA  L 422+X     3   9+                                        33       4 B   
+178TA  L 422+X     3   9+                                                   B   
+178TA cL $d|s/d|W=33 {I4}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=74 {I8}                                            
 178TAX L FLAG=LM                                                                
 178TA cL           Member of the K|p=8+ band. Member of unresolved multiplet in 
 178TAxcL 2006Bu19. See comments for levels at 420+x and 434+x keV               
-178TA  L 434+X     4  (5+)                                       24       4 C   
+178TA  L 434+X     4  (5+)                                                  C   
+178TA cL $d|s/d|W=24 {I4}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=74 {I8}                                            
 178TAX L FLAG=L                                                                 
-178TA  L 485+X     2  (6+)                                       20       2 C   
+178TA  L 485+X     2  (6+)                                                  C   
+178TA cL $d|s/d|W=20 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=12 {I3}                                            
-178TA  L 525+X     2                                             10       2     
+178TA  L 525+X     2                                                            
+178TA cL $d|s/d|W=10 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=41 {I5}                                            
-178TA  L 564+X     2  (7+)                                       12       2 C   
+178TA  L 564+X     2  (7+)                                                  C   
+178TA cL $d|s/d|W=12 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=21 {I3}                                            
-178TA  L 584+X     2                                              4       1     
+178TA  L 584+X     2                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TA  L 631+X     5                                                            
 178TA cL $d|s/d|W ({+3}He,d)=5 {I2}                                             
-178TA  L 671+X     2  (8+)                                       11       2 C   
+178TA  L 671+X     2  (8+)                                                  C   
+178TA cL $d|s/d|W=11 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=38 {I5}                                            
-178TA  L 712+X     4                                              4       1     
+178TA  L 712+X     4                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=8 {I2}                                             
-178TA  L 770+X     3                                              7       2     
+178TA  L 770+X     3                                                            
+178TA cL $d|s/d|W=7 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=38 {I5}                                            
-178TA  L 812+X     4                                              4       1     
+178TA  L 812+X     4                                                            
+178TA cL $d|s/d|W=4 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=11 {I3}                                            
-178TA  L 881+X     3                                              6       2     
+178TA  L 881+X     3                                                            
+178TA cL $d|s/d|W=6 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=19 {I5}                                            
-178TA  L 901+X     4                                              2       1     
+178TA  L 901+X     4                                                            
+178TA cL $d|s/d|W=2 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=15 {I5}                                            
 178TA  L 925+X     5                                                            
 178TA cL $d|s/d|W ({+3}He,d)=13 {I3}                                            
-178TA  L 1005+X    3                                              5       1     
+178TA  L 1005+X    3                                                            
+178TA cL $d|s/d|W=5 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=17 {I6}                                            
-178TA  L 1032+X    3                                              7       2     
+178TA  L 1032+X    3                                                            
+178TA cL $d|s/d|W=7 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=27 {I6}                                            
-178TA  L 1054+X    4                                              2       1     
+178TA  L 1054+X    4                                                            
+178TA cL $d|s/d|W=2 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=16 {I5}                                            
-178TA  L 1098+X    4                                              3       1     
+178TA  L 1098+X    4                                                            
+178TA cL $d|s/d|W=3 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=11 {I3}                                            
-178TA  L 1132+X    4                                              3       1     
+178TA  L 1132+X    4                                                            
+178TA cL $d|s/d|W=3 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=18 {I5}                                            
-178TA  L 1173+X    4                                             11       2     
+178TA  L 1173+X    4                                                            
+178TA cL $d|s/d|W=11 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=79 {I8}                                            
-178TA  L 1203+X    4                                              5       2     
-178TA  L 1223+X    3  (3+)                                       12       2 D   
+178TA  L 1203+X    4                                                            
+178TA cL $d|s/d|W=5 {I2}                                                        
+178TA  L 1223+X    3  (3+)                                                  D   
+178TA cL $d|s/d|W=12 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=119 {I5}                                           
-178TA  L 1281+X    4  (4+)                                       20       3 D   
+178TA  L 1281+X    4  (4+)                                                  D   
+178TA cL $d|s/d|W=20 {I3}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=96 {I10}                                           
-178TA  L 1311+X    5                                              5       1     
-178TA  L 1328+X    5                                              7       2     
+178TA  L 1311+X    5                                                            
+178TA cL $d|s/d|W=5 {I1}                                                        
+178TA  L 1328+X    5                                                            
+178TA cL $d|s/d|W=7 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=66 {I10}                                           
-178TA  L 1390+X    4  (5+)                                       15       2 D   
+178TA  L 1390+X    4  (5+)                                                  D   
+178TA cL $d|s/d|W=15 {I2}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=97 {I10}                                           
-178TA  L 1430+X    4                                              5       1     
+178TA  L 1430+X    4                                                            
+178TA cL $d|s/d|W=5 {I1}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=29 {I8}                                            
-178TA  L 1460+X    4                                             18       3     
+178TA  L 1460+X    4                                                            
+178TA cL $d|s/d|W=18 {I3}                                                       
 178TA cL $d|s/d|W ({+3}He,d)=78 {I8}                                            
-178TA  L 1494+X    4                                              8       2     
+178TA  L 1494+X    4                                                            
+178TA cL $d|s/d|W=8 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=45 {I5}                                            
-178TA  L 1519+X    3                                             11       2     
+178TA  L 1519+X    3                                                            
+178TA cL $d|s/d|W=11 {I2}                                                       
 178TA DL           From {+177}Hf(|a,t)                                          
 178TA  L 1531+X    4                                                           ?
 178TA cL $d|s/d|W ({+3}He,d)=145 {I10}                                          
 178TA cL           Unresolved multiplet in ({+3}He,d) (2006Bu19)                
 178TA cL T         Peak shows multiplet structure, not resolved in 2006Bu19.    
-178TA  L 1540+X    3                                             22       3     
+178TA  L 1540+X    3                                                            
+178TA cL $d|s/d|W=22 {I3}                                                       
 178TA DL           From {+177}Hf(|a,t)                                          
-178TA  L 1602+X    5                                              4       2     
+178TA  L 1602+X    5                                                            
+178TA cL $d|s/d|W=4 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=41 {I10}                                           
-178TA  L 1621+X    4                                              7       2     
+178TA  L 1621+X    4                                                            
+178TA cL $d|s/d|W=7 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=38 {I10}                                           
-178TA  L 1705+X    6                                              5       2     
+178TA  L 1705+X    6                                                            
+178TA cL $d|s/d|W=5 {I2}                                                        
 178TA cL $d|s/d|W ({+3}He,d)=20 {I4}                                            
 
 178TA    178HF(P,NG)                   1979DU02                  09NDS    200907
@@ -7290,7 +7365,7 @@
 178W   XH181TA(P,4NG)                                                           
 178W   Q -4.76E3   4 8.78E3  4 5981    163012    16    2012WA38                 
 178W  cQ $Note: Current evaluation has used the following Q record              
-178W  cQ -4760     308790    305981    153006     15   2003Au03                 
+178W 2cQ -4760     308790    305981    153006     15   2003Au03                 
 178W  cG E,RI$From {+170}Er({+13}C,5n|g), unless otherwise stated               
 178W  cG E(A),RI(N)$From {+178}Re |e decay.                                     
 178W  cG M$From |g-ray angular distribution coefficients in                     
@@ -10796,7 +10871,7 @@
 178RE2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178RE  Q -2.11E3   4 7.46E3  4 3.24E3  4 3.66E3  4     2012WA38                 
 178RE cQ $Note: Current evaluation has used the following Q record              
-178RE cQ -2110     30 {I7460}   40  {I3240}  40 {I3660}   40    2003Au03        
+178RE2cQ -2110     30 {I7460}   40  {I3240}  40 {I3660}   40    2003Au03        
 178RE cQ           Q(|b{++})=4760 {i30} keV (2003Au03)                          
 178RE cG E         From {+165}Ho({+18}O,5n|g) (1989Kr06). No uncertainties are  
 178RE2cG reported by the authors.                                               
@@ -11396,7 +11471,7 @@
 178OS2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178OS  Q -7292     249666    214.56E3  4 4.26E3  4     2012WA38                 
 178OS cQ $Note: Current evaluation has used the following Q record              
-178OS cQ -7294     26 {I9668}   23 {I4570}   30 {I4260}   30    2003Au03        
+178OS2cQ -7294     26 {I9668}   23 {I4570}   30 {I4260}   30    2003Au03        
 178OS cQ           Q(|b{++})=2110 {i30} keV (2003Au03)                          
 178OS c  Theoretical references: 2005Mc08, 1997Es01, 1997De21,                  
 178OSxc  1995Ch01, 1991Ba31                                                     
@@ -12432,7 +12507,7 @@
 178IR2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178IR  Q -4255     238.28E3  3 1.59E3  3 5.00E3  4     2012WA38                 
 178IR cQ $Note: Current evaluation has used the following Q record              
-178IR cQ -4254     23 {I8276}   28 {I1591}   25 {I5000}   30    2003Au03        
+178IR2cQ -4254     23 {I8276}   28 {I1591}   25 {I5000}   30    2003Au03        
 178IR cQ           Q(|b{++})=7294 {i26} (2003Au03)                              
 178IR cG           Mixing ratios and DCO values from 2003Ho03 (see (HI,xn|g)    
 178IRxcG dataset for definition).                                               
@@ -15017,7 +15092,7 @@
 178PT2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178PT  Q -9.67E3   6 10698   183239    235572.9  22    2012WA38                 
 178PT cQ $Note: Current evaluation has used the following Q record              
-178PT cQ $  -9670   60  {I10699} 18  {I3240}  23  {I5573}.4  {I26}  2003Au03    
+178PT2cQ $  -9670   60  {I10699} 18  {I3240}  23  {I5573}.4  {I26}  2003Au03    
 178PT cQ           Q(|b{++})=4254 {i23} keV (2003Au03)                          
 178PT cG E         Unless otherwise noted, the energy values are from 2000Ko16. 
 178PTxcG Uncertainties of |D(E|g)=0.8 for I|g<1, |D(E|g)=0.4 for 1|<I|g|<10     
@@ -15645,7 +15720,7 @@
 178AU2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178AU  Q -6.01E3   6 8.85E3  6 2.4E2   6 6.12E3  5     2012WA38                 
 178AU cQ $Note: Current evaluation has used the following Q record              
-178AU cQ -6010     60 {I8850}   60 {I240}    60 {I6120}   50    2003Au03        
+178AU2cQ -6010     60 {I8850}   60 {I240}    60 {I6120}   50    2003Au03        
 178AU cQ           Q(|b{++})=9670 {i60} keV (2003Au03)                          
 178AU c  Other references:                                                      
 178AUxc  2004La04 (theory) relativistic HFB calculation of proton drip line     
@@ -15703,7 +15778,7 @@
 178HG2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178HG  Q -1.152E4  SY1.160E4 8 2060    156577    3     2012WA38                 
 178HG cQ $Note: Current evaluation has used the following Q record              
-178HG cQ -11560    syst 11610  {I80} 2056   18 {I6577}    5    2003Au03         
+178HG2cQ -11560    syst 11610  {I80} 2056   18 {I6577}    5    2003Au03         
 178HG cQ           |DQ(|b)(est)=110 keV (2003Au03)                              
 178HG cQ           Q(|b{++})=6010 {i60} keV (2003Au03)                          
 178HG c  Theory references:                                                     
@@ -16061,7 +16136,7 @@
 178TL2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178TL  Q -8.36E3   SY9.54E3  SY-7.0E2  SY7.02E3  5     2012WA38                 
 178TL cQ $Note: Current evaluation has used the following Q record              
-178TL cQ -8320     syst 9500   syst -740   syst 7020   50    2003Au03           
+178TL2cQ -8320     syst 9500   syst -740   syst 7020   50    2003Au03           
 178TL cQ           |DQ(|b)=120, |DS(n)=120, |DS(p)=140 2003Au03                 
 178TL cQ           Q(|b{++})=11560 {i110} keV (estimated by 2003Au03            
 178TLxcQ from systematics)                                                      
@@ -16087,7 +16162,7 @@
 178PB2 H CIT=NDS 110, 1473 (2009)$CUT=31-May-2008$                              
 178PB  Q                       4.0E2   4 7790    15    2012WA38                 
 178PB cQ $Note: Current evaluation has used the following Q record              
-178PB cQ                        390    30 {I7790}   14    2003Au03              
+178PB2cQ                        390    30 {I7790}   14    2003Au03              
 178PB cQ           Q(|b{++})=8320 {i120} keV (2003Au03)                         
 178PB c  {+178}Pb activity produced by {+102}Pd({+78}Kr,2n), E(lab)=355 MeV     
 178PBxc  (340 MeV at mid-target). Reaction product separation in the Berkeley   
