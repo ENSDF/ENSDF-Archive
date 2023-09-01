@@ -268,7 +268,7 @@
  96BR2 H CUT=1-Apr-2008$                                                        
  96BR  Q 1.49E4    SY2.5E3   SY1.50E4  SY-9.6E3  SY    2012WA38                 
  96BR cQ $Note: Current evaluation has used the following Q record              
- 96BR cQ 14400     SY2799.0  syst          -10128.0syst    2003Au03             
+ 96BR2cQ 14400     SY2799.0  syst          -10128.0syst    2003Au03             
  96BR cQ $|DQ(|b{+-})=860, |DS(n)=861, |DQ(|a)=1140, Q(|b{+-}n)=9.3E3 8 syst    
  96BRxcQ (2003Au03)                                                             
  96BR c  1997Be70: Observed {+96}Br nuclides using the Be({+238}U,f) reaction   
@@ -302,7 +302,7 @@
  96KR2 H CUT=1-Apr-2008$                                                        
  96KR  Q 8275      214.99E3  3 1.660E4 SY-8.8E3  SY    2012WA38                 
  96KR cQ $Note: Current evaluation has used the following Q record              
- 96KR cQ 8275      21 {I4992}   28 {I16467}  syst-8781   syst    2011AuZZ       
+ 96KR2cQ 8275      21 {I4992}   28 {I16467}  syst-8781   syst    2011AuZZ       
  96KR cQ $ |DS(p)=503, |DQ(|a)=597 (2011AuZZ)                                   
  96KR cQ $Q(|b{+-}n)=4743 {I29}, S(2n)=7875 {I24}, S(2p)=30854 {I801} (syst)    
  96KRxcQ (2011AuZZ)                                                             
@@ -407,7 +407,7 @@
  96RB2 H CUT=1-Apr-2008$                                                        
  96RB  Q 11575     103532    2112484   19-7546   8     2012WA38                 
  96RB cQ $Note: Current evaluation has used the following Q record              
- 96RB cQ 11571     113491    6 {I12485}   19-7547   8     2007Ra23              
+ 96RB2cQ 11571     113491    6 {I12485}   19-7547   8     2007Ra23              
  96RB cQ $Q(|b{+-})=11571 {I11}, from mass excess ({+96}Sr)=-72926 {I10}        
  96RBacQ (2006Ha03) and mass excess ({+96}Rb)=-61355 {I4} (2007Ra23). Sn=3491   
  96RBacQ {I6}, from mass excess ({+95}Rb)=-65935 {I4} (2007Ra23).               
@@ -648,7 +648,7 @@
  96SR2 H CUT=1-Apr-2008$                                                        
  96SR  Q 5412      105879    1114325   22-6585   10    2012WA38                 
  96SR cQ $Note: Current evaluation has used the following Q record              
- 96SR cQ 5415      125874    1414280   11-6582   10    2006Ha03                 
+ 96SR2cQ 5415      125874    1414280   11-6582   10    2006Ha03                 
  96SR cQ $Q(|b{+-})=5415 {I12}, from mass excess ({+96}Sr)=-72926 {I10}         
  96SRacQ (2006Ha03) and mass excess ({+96}Y)=-78341 {I7} (2006Ha03). Sn=5874    
  96SRacQ {I14}, from mass excess ({+95}Sr)=-75123 {I10} (2006Ha03).             
@@ -1592,7 +1592,7 @@
  96Y 2 H CUT=1-Apr-2008$                                                        
  96Y   Q 7103      6 5202    1010508   9 -5994   9     2012WA38                 
  96Y  cQ $Note: Current evaluation has used the following Q record              
- 96Y  cQ 7096      235211    2410519   24-6000   24    2003Au03                 
+ 96Y 2cQ 7096      235211    2410519   24-6000   24    2003Au03                 
  96Y  cG M(B)$From |a(K)exp, |g|g(|q) and the observation that |g feeds the     
  96Y acG level with J=0                                                         
  96Y  cG M(D)$From |a(K)exp and RUL                                             
@@ -1772,7 +1772,7 @@
  96ZR2 H CUT=1-Apr-2008$                                                        
  96ZR  Q 162       4 7854.4  2111522   7 -5002   4     2012WA38                 
  96ZR cQ $Note: Current evaluation has used the following Q record              
- 96ZR cQ 161       4 {I7856}.3  {I2211525}   7 -5000   4     2003Au03           
+ 96ZR2cQ 161       4 {I7856}.3  {I2211525}   7 -5000   4     2003Au03           
  96ZR cQ $Q(2|b{+-})=3347.7 keV 22 (2003Au03).                                  
  96ZR c  Symbols and Abbreviations:                                             
  96ZR c  X{-ijk}=B(E0; 0{++}{-i} |) 0{++}{-j})/|b(E2; 0{++}{-i} |) 2{++}{-k})   
@@ -4057,7 +4057,7 @@
  96NB2 H CUT=1-Apr-2008$                                                        
  96NB  Q 3187      4 6893    4 7234    4 -3215   10    2012WA38                 
  96NB cQ $Note: Current evaluation has used the following Q record              
- 96NB cQ 3187      3 {I6893}    3 {I7235}    4 -3215   10    2003Au03           
+ 96NB2cQ 3187      3 {I6893}    3 {I7235}    4 -3215   10    2003Au03           
  96NB cL E$From least-squares fit to E|g, unless otherwise noted.               
  96NB cL E(C)$From ({+3}He,t).                                                  
  96NB cL J$From Hauser-Feshbach analysis and mult of |g's. Additionally,        
@@ -4351,16 +4351,23 @@
  96NB c  J|p({+97}Mo)=5/2+                                                      
  96NB c  E=17 MeV; FWHM|?18 keV                                                 
  96NB c  Measured: |s(E, |q); DWBA analysis                                     
- 96NB CL S$LABEL=d|s/d|W(50|')(|mb/sr)                                          
  96NB cL J$Adopted values                                                       
- 96NB  L 0.0         6+                                4        102             
- 96NB  L 40        8 (5+)                              4        92              
- 96NB  L 147       8 (4+)                              4        56              
- 96NB  L 192       8 (3+)                              4        44              
- 96NB  L 230       8 (7+)                              4        62              
- 96NB  L 521       8 (2-)                              1        177             
- 96NB  L 644       8 (2+)                              4        18              
- 96NB  L 876       8 (3-)                              1        258             
+ 96NB  L 0.0         6+                                4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=102                                             
+ 96NB  L 40        8 (5+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=92                                              
+ 96NB  L 147       8 (4+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=56                                              
+ 96NB  L 192       8 (3+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=44                                              
+ 96NB  L 230       8 (7+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=62                                              
+ 96NB  L 521       8 (2-)                              1                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=177                                             
+ 96NB  L 644       8 (2+)                              4                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=18                                              
+ 96NB  L 876       8 (3-)                              1                        
+ 96NB cL $d|s/d|W(50|')(|mb/sr)=258                                             
  96NB cL J$from DWBA analysis in 1984Cl01                                       
 
  96NB    98MO(D,A)                     1974SCYV                  08NDS    200810
@@ -4373,40 +4380,64 @@
  96NBacL large by |?10 keV.                                                     
  96NB cL J$Adopted values                                                       
  96NB cL L$From DWBA.                                                           
- 96NB CL S$LABEL=|s(45|')(mb/sr)                                                
  96NB  L 0           6+                                                         
- 96NB  L 49        10(5+)                              5        12.6      11    
- 96NB  L 152       10(4+)                              3        2.2       6     
- 96NB  L 192       10(3+)                              3        5.4       9     
- 96NB  L 233       5 (7+)                              6        30.3      16    
- 96NB  L 521       5 (2-)                              2        61.0      22    
- 96NB  L 644       10(2+)                              3        4.6       7     
- 96NB  L 696       10(3-)                              2        3.3       8     
- 96NB  L 874       5                                            24.9      14    
- 96NB  L 1001      10                                           3.2       6     
- 96NB  L 1041      10                                           3.1       6     
- 96NB  L 1116      10                                           2.3       8     
- 96NB  L 1159      10                                           2.2       7     
- 96NB  L 1250      10                                           3.8       7     
- 96NB  L 1321      10                                           8.0       14    
- 96NB  L 1368      10                                           5.2       10    
- 96NB  L 1427      5                                            76.6      31    
- 96NB  L 1488      10                                           9.0       15    
- 96NB  L 1537      10                                           6.0       13    
- 96NB  L 1607      10                                           8.7       14    
- 96NB  L 1652      10                                           13.0      28    
- 96NB  L 1720      10                                           21.3      19    
- 96NB  L 1810      10                                           21.3      18    
- 96NB  L 1872      10                                           13.1      15    
- 96NB  L 1937      10                                           9.9       21    
- 96NB  L 1973      10                                           4.5       15    
+ 96NB  L 49        10(5+)                              5                        
+ 96NB cL $|s(45|')(mb/sr)=12.6 {I11}                                            
+ 96NB  L 152       10(4+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=2.2 {I6}                                              
+ 96NB  L 192       10(3+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=5.4 {I9}                                              
+ 96NB  L 233       5 (7+)                              6                        
+ 96NB cL $|s(45|')(mb/sr)=30.3 {I16}                                            
+ 96NB  L 521       5 (2-)                              2                        
+ 96NB cL $|s(45|')(mb/sr)=61.0 {I22}                                            
+ 96NB  L 644       10(2+)                              3                        
+ 96NB cL $|s(45|')(mb/sr)=4.6 {I7}                                              
+ 96NB  L 696       10(3-)                              2                        
+ 96NB cL $|s(45|')(mb/sr)=3.3 {I8}                                              
+ 96NB  L 874       5                                                            
+ 96NB cL $|s(45|')(mb/sr)=24.9 {I14}                                            
+ 96NB  L 1001      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.2 {I6}                                              
+ 96NB  L 1041      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.1 {I6}                                              
+ 96NB  L 1116      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=2.3 {I8}                                              
+ 96NB  L 1159      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=2.2 {I7}                                              
+ 96NB  L 1250      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=3.8 {I7}                                              
+ 96NB  L 1321      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=8.0 {I14}                                             
+ 96NB  L 1368      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=5.2 {I10}                                             
+ 96NB  L 1427      5                                                            
+ 96NB cL $|s(45|')(mb/sr)=76.6 {I31}                                            
+ 96NB  L 1488      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=9.0 {I15}                                             
+ 96NB  L 1537      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=6.0 {I13}                                             
+ 96NB  L 1607      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=8.7 {I14}                                             
+ 96NB  L 1652      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=13.0 {I28}                                            
+ 96NB  L 1720      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=21.3 {I19}                                            
+ 96NB  L 1810      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=21.3 {I18}                                            
+ 96NB  L 1872      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=13.1 {I15}                                            
+ 96NB  L 1937      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=9.9 {I21}                                             
+ 96NB  L 1973      10                                                           
+ 96NB cL $|s(45|')(mb/sr)=4.5 {I15}                                             
 
  96MO    ADOPTED LEVELS, GAMMAS                                  08NDS    200810
  96MO  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 109, 2501 (2008)$     
  96MO2 H CUT=1-Apr-2008$                                                        
  96MO  Q -2973     6 9154.32 5 9297.5  5 -2758.9 19    2012WA38                 
  96MO cQ $Note: Current evaluation has used the following Q record              
- 96MO cQ -2973     5 {I9154}.32 {I5} 9297.6  {I5} -2761.5 {I20}    2003Au03     
+ 96MO2cQ -2973     5 {I9154}.32 {I5} 9297.6  {I5} -2761.5 {I20}    2003Au03     
  96MO CL BAND(A)$GS sequence                                                    
  96MO cL T(I)$From DSAM in (n,n'|g)                                             
  96MO cG M(J)$From (n,n'|g)                                                     
@@ -6568,10 +6599,12 @@
  96MO c  E=24.4 MeV; FWHM|?400 keV                                              
  96MO c  Measured: |s(E,|q); DWBA analysis                                      
  96MO cL L$From DWBA.                                                           
- 96MO CL S$LABEL=|s(0|') (mb/sr)                                                
- 96MO  L 0                                             0        0.56            
- 96MO  L 1330      50                                  0        0.09            
- 96MO  L 6300      50                                  0        0.08            
+ 96MO  L 0                                             0                        
+ 96MO cL $|s(0|')=0.56                                                          
+ 96MO  L 1330      50                                  0                        
+ 96MO cL $|s(0|')=0.09                                                          
+ 96MO  L 6300      50                                  0                        
+ 96MO cL $|s(0|')=0.08                                                          
 
  96MO    94ZR(A,2NG)                   1971LE19                  08NDS    200810
  96MO  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 109, 2501 (2008)$     
@@ -7688,18 +7721,27 @@
  96MO c  Measured: |s(E,|q) (1972Mo35); analyzing power for first 2+ level      
  96MOac  (1987Na20)                                                             
  96MO cL L$From DWBA.                                                           
- 96MO CL S$LABEL=|s(|mb)                                                        
  96MO cL S$Uncertainty|?20%.                                                    
- 96MO  L 0                                             0        290             
- 96MO  L 780                                           2        33              
- 96MO  L 1490      25                                  2        16              
- 96MO  L 1630      25                                  2        23              
- 96MO  L 1870      25                                  4        74              
- 96MO  L 2090      25                                  2        11              
- 96MO  L 2230      25                                  3        22              
- 96MO  L 2490      25                                  2        15              
- 96MO  L 2610      25                                  4        20              
- 96MO  L 2750      25                                  0        22              
+ 96MO  L 0                                             0                        
+ 96MO cL $|s(|mb)=290                                                           
+ 96MO  L 780                                           2                        
+ 96MO cL $|s(|mb)=33                                                            
+ 96MO  L 1490      25                                  2                        
+ 96MO cL $|s(|mb)=16                                                            
+ 96MO  L 1630      25                                  2                        
+ 96MO cL $|s(|mb)=23                                                            
+ 96MO  L 1870      25                                  4                        
+ 96MO cL $|s(|mb)=74                                                            
+ 96MO  L 2090      25                                  2                        
+ 96MO cL $|s(|mb)=11                                                            
+ 96MO  L 2230      25                                  3                        
+ 96MO cL $|s(|mb)=22                                                            
+ 96MO  L 2490      25                                  2                        
+ 96MO cL $|s(|mb)=15                                                            
+ 96MO  L 2610      25                                  4                        
+ 96MO cL $|s(|mb)=20                                                            
+ 96MO  L 2750      25                                  0                        
+ 96MO cL $|s(|mb)=22                                                            
 
  96MO    100RU(D,6LI)                  1984VA14                  08NDS    200810
  96MO  H TYP=FUL$AUT=D. Abriola(a), A.A. Sonzogni$CIT=NDS 109, 2501 (2008)$     
@@ -9965,7 +10007,7 @@
  96RU2 H CUT=1-Apr-2008$                                                        
  96RU  Q -6393     1010694   107348    5 -1696.2 9     2012WA38                 
  96RU cQ $Note: Current evaluation has used the following Q record              
- 96RU cQ -6393     1010694   107344    9 -1692   9     2003Au03                 
+ 96RU2cQ -6393     1010694   107344    9 -1692   9     2003Au03                 
  96RU cL J$From |s(|q) and |g decay patterns, except as noted.                  
  96RU cL T$From (p,p'|g), except where noted                                    
  96RU cG RI(S)$From {+65}Cu({+36}S,p4n|g)                                       
@@ -11952,7 +11994,7 @@
  96RH2 H CUT=1-Apr-2008$                                                        
  96RH  Q -3504     119417    113519    14-3186   11    2012WA38                 
  96RH cQ $Note: Current evaluation has used the following Q record              
- 96RH cQ -3.45E+3  159410 {I1535190}    14-3.17|*10{+33}     2003Au03           
+ 96RH2cQ -3450  {I1594100} {I1535190}    14-3.17|*10{+33}     2003Au03          
  96RH cL J(C)$J|p=1+ from log| {Ift}<5.9 via 0+ parent for |D~T Ne 0; other     
  96RHacL values of J|p from |g(|q), shell model and syst (1990Pi01)             
  96RH cL J$Mainly from from |g(|q), shell model and syst (1990Pi01), unless     
@@ -12485,7 +12527,7 @@
  96PD2 H CUT=1-Apr-2008$                                                        
  96PD  Q -1.167E4  9 14289   6 5131    6 -4306   5     2012WA38                 
  96PD cQ $Note: Current evaluation has used the following Q record              
- 96PD cQ -11660    SY14150   SY5.18E+3 {I21}-4250   syst    2003Au03            
+ 96PD2cQ -11660    SY14150   SY5.18E+3 {I21}-4250   syst    2003Au03            
  96PD cQ $|DQ(|b{+-})=430, |DS(n)=430, |DQ(|a)=330 (2003Au03)                   
  96PD cL J$From excit, |g(|q), mult, syst                                       
  96PD CL BAND(A)$GS cascade                                                     
@@ -12819,7 +12861,7 @@
  96AG2 H CUT=1-Apr-2008$                                                        
  96AG  Q -8.9E3    SY1.30E4  SY1.84E3  9 -3.94E3 9     2012WA38                 
  96AG cQ $Note: Current evaluation has used the following Q record              
- 96AG cQ -8470     SY12540   SY1710    syst-3640   syst    2003Au03             
+ 96AG2cQ -8470     SY12540   SY1710    syst-3640   syst    2003Au03             
  96AG cQ $|DQ(|b{+-})=640, |DS(n)=570, |DS(p)=570, |DQ(|a)=570 (2003Au03)       
  96AG  XA60NI(40CA,P3N)                                                         
  96AG  XBNI(112SN,X)                                                            
@@ -12892,7 +12934,7 @@
  96CD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=15-FEB-2010$                    
  96CD  Q             1.70E4  SY3.3E3   SY-2.9E3  SY    2012WA38                 
  96CD cQ $Note: Current evaluation has used the following Q record              
- 96CD cQ              16967  syst 3041   syst -3207  syst    2009AuZZ           
+ 96CD2cQ              16967  syst 3041   syst -3207  syst    2009AuZZ           
  96CD cQ $Estimated uncertainties: 780 for S(n), 643 for S(p), 711 for Q(|a).   
  96CD cQ $Q(|ep)=6823 {I503} (syst,2009AuZZ), 6760 {I640} (syst,2003Au03)       
  96CD cQ $S(2p)=4329 {I503} (syst,2009AuZZ), 4330 {I640} (syst,2003Au03)        
