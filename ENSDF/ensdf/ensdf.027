@@ -253,10 +253,11 @@
  27F bc  The unbound states in {+27}F was deduced from the measured relative    
  27F cc  energy spectrum for 26f+n coincidences. No |g-ray events were          
  27F dc  recorded in the Caesium Iodide detector array in the coincidence mode. 
- 27F  CL T$LABEL=|G{-0}                                                         
- 27F   L 0.0          (5/2+)           5.0 MS    2                              
+ 27F   L 0.0          (5/2+)                                                    
+ 27F  cL $|G{-0}=5.0 ms {I2}                                                    
  27F  cL J,T$From Adopted Levels                                                
- 27F   L 2.50E3    22                  10 KEV                                   
+ 27F   L 2.50E3    22                                                           
+ 27F  cL $|G{-0}=10 keV                                                         
  27F  cL E$resonance energy=380 keV 60 from fit of energy spectrum for          
  27F 2cL 26f+n coincidence spectrum with Maxwellian distribution and L=2        
  27F 3cL Breit-Wigner resonance. Comparisons with shell-model calculations.     
@@ -269,7 +270,7 @@
  27F 2 H CUT=30-Nov-2010$                                                       
  27F   Q 1.759E4   202.11E3  211.739E4 25-1.61E4 SY    2012WA38                 
  27F  cQ $Note: Current evaluation has used the following Q record              
- 27F  cQ 17.6E3    2 {I2}.1E3   2 {I17802}   syst -16238 syst    2011AuZZ       
+ 27F 2cQ 17.6E3    2 {I2}.1E3   2 {I17802}   syst -16238 syst    2011AuZZ       
  27F  cQ           |DS(p)=241 (syst); |DQ(|a)=353 (syst) (2011AuZZ)             
  27F  cQ $Q(|b{+-})=17900 {I400}, S(n)=1400 {I400}, S(p)=18100 {I500}(syst),    
  27F 2cQ Q(|a)=-15900 {I500}(syst) 2003Au03                                     
@@ -341,7 +342,7 @@
  27NE2 H CUT=30-Nov-2010$                                                       
  27NE  Q 1.255E4   7 1.51E3  7 1.892E4 11-1.001E412    2012WA38                 
  27NE cQ $Note: Current evaluation has used the following Q record              
- 27NE cQ 12553     65 {I1515}   6818.92E3 10-10.01E3 11   2011AuZZ              
+ 27NE2cQ 12553     65 {I1515}   6818.92E3 10-10.01E3 11   2011AuZZ              
  27NE cQ $Q(|b{+-})=12590 {I110}, S(n)=1430 {I110}, S(p)=18490 {I200}           
  27NExcQ Q(|a)=-9970 {I160} (2003Au03)                                          
  27NE c  Some recent nuclear structure calculations: 2006Ko02, 2004Ge02,        
@@ -424,14 +425,16 @@
  27NE c                                                                         
  27NE cL J$From comparison of experimental level energies with shell model      
  27NE2cL calculated values.                                                     
- 27NE CL S$LABEL=C2S                                                            
- 27NE  L 0.0           (3/2+)                                   0.2       2     
- 27NE  L 765       1   (1/2,3/2,5/2)-                           0.6       2     
+ 27NE  L 0.0           (3/2+)                                                   
+ 27NE cL $C{+2}S=0.2 {I2}                                                       
+ 27NE  L 765       1   (1/2,3/2,5/2)-                                           
+ 27NE cL $C{+2}S=0.6 {I2}                                                       
  27NE cL J$from shell model calculation and multipolarity constraints for 765|g,
  27NE2cL 120|g, and 885|g to the g.s. J|p=(3/2+). J|p=(1/2,3/2,5/2)- has been   
  27NE3cL proposed in 2006Ob01.                                                  
  27NE  G 765       1                                                            
- 27NE  L 885       2   (1/2+)                                   0.3       1     
+ 27NE  L 885       2   (1/2+)                                                   
+ 27NE cL $C{+2}S=0.3 {I1}                                                       
  27NE  G 120                                                                   ?
  27NE  G 885       2                                                            
 
@@ -460,18 +463,19 @@
  27NE cG M$Proposed in 2006Te04, on the basis of 119|g and 885|g branching ratio
  27NE2cG from the 885-keV level and the upper limit of the level half-life.     
  27NE cL J$From Adopted Levels                                                  
- 27NE CL S$LABEL=C2S                                                            
  27NE cL S,L$From 2006Te04. L-values are deduced from the measured longitudinal 
  27NE2cL momentum distributions of the {+27}Ne knockout residues (2006Te04).    
  27NE PN                                                                     7  
  27NE  L 0           (3/2+)                                                     
  27NE cL $|s=21 mb 2 ({+9}Be({+28}Ne,{+27}Ne)), this value may include cross    
  27NE2cL section for the population of a 7/2- isomer (2006Te04)                 
- 27NE  L 765       10(3/2-)                            (0,1)    0.32      4     
+ 27NE  L 765       10(3/2-)                            (0,1)                    
+ 27NE cL $C{+2}S=0.32 {I4}                                                      
  27NE cL $|s=10 mb 1 ({+9}Be({+28}Ne,{+27}Ne)-2006Te04)                         
  27NE  G 765       10                                                        C  
  27NE cG E         765 {I20} (2006Do09)                                         
- 27NE  L 885       10(1/2+)             10 PS    LT    (0,1)    1.07      7     
+ 27NE  L 885       10(1/2+)             10 PS    LT    (0,1)                    
+ 27NE cL $C{+2}S=1.07 {I7}                                                      
  27NE cL T$the upper limit of T{-1/2} for this state is proposed in 2006Te04    
  27NE2cL based on the symmetric shape of the 885-keV photopeak.                 
  27NE cL $|s=35 mb 2 ({+9}Be({+28}Ne,{+27}Ne)-2006Te04)                         
@@ -484,7 +488,7 @@
  27NA2 H CUT=30-Nov-2010$                                                       
  27NA  Q 9069      4 6728    6 13286   19-1.126E45     2012WA38                 
  27NA cQ $Note: Current evaluation has used the following Q record              
- 27NA cQ 9068      4  {I6728}   5 {I13286}   19-112.5E210    2011AuZZ           
+ 27NA2cQ 9068      4  {I6728}   5 {I13286}   19-112.5E210    2011AuZZ           
  27NA cQ $S(p)=13240 {I30}, Q(|a)=-11270 {I80} 2003Au03                         
  27NA c  Some recent nuclear structure calculations: 2006Ko02, 2004Ge02,        
  27NA2c  2004La24.                                                              
@@ -880,7 +884,7 @@
  27MG2 H CUT=30-Nov-2010$                                                       
  27MG  Q 2610.13   126443.39 4 15015   4 -11857.51     2012WA38                 
  27MG cQ $Note: Current evaluation has used the following Q record              
- 27MG cQ 2610.09   116443.39 {I4} 15015   4 -11857.4912   2011AuZZ,2003Au03     
+ 27MG2cQ 2610.09   116443.39 {I4} 15015   4 -11857.4912   2011AuZZ,2003Au03     
  27MG c                                                                         
  27MG c  1999Wa21: Fragmentation of {+50}Ti on {+9}Be, E=330 MeV/u, at GSI;     
  27MG2c  secondary beam of {+27}Mg bombarded Pb and C targets; deduced          
@@ -1734,7 +1738,8 @@
  27AL2 H CUT=30-Nov-2010$                                                       
  27AL  Q -4812.36  1013057.95128271.17 11-10091.81     2012WA38                 
  27AL cQ $Note: Current evaluation has used the following Q record              
- 27AL cQ -4812.36  1013057.91128271.13 {I11}-10091.8 {I1}    2011AuZZ,2003Au03  
+ 27AL2cQ -4812.36  {I1013057}.91128271.13 {I11}-10091.8 {I1}                    
+ 27ALxcQ 2011AuZZ,2003Au03                                                      
  27AL c  2008Ra27: {+24}Mg({+6}Li,2pn) - Identified 1014|g of {+27}Al.          
  27AL c  2007Be19: Measured elastic scattering cross-section of {+6}He+{+27}Al  
  27ALxc  system                                                                 
@@ -3982,7 +3987,6 @@
  27AL cL E(B)$From 1987Ra26                                                     
  27AL cL J$From Adopted Levels                                                  
  27AL cL T$Deduced by the evaluator using reported (2J+1)|G{-|g} (1987Ra26).    
- 27AL CL S$LABEL=(2J+1)|G{-|g}                                                  
  27AL cL S         In units of eV (1987Ra26)                                    
  27AL  L 0            5/2+                                                      
  27AL  L 844          1/2+                                                      
@@ -4018,9 +4022,11 @@
  27AL  L 6948         11/2+                                                     
  27AL  L 6993         5/2 TO 9/2                                            A   
  27AL  L 7227.2    8  9/2-                                                  A   
- 27AL  L 7413      1  7/2+                0.52 FS 6             5.8       6 B   
+ 27AL  L 7413      1  7/2+                0.52 FS 6                         B   
+ 27AL cL $(2J+1)|G{-|g}=5.8 {I6}                                                
  27AL  L 7477.1    9  7/2-                                                  A   
- 27AL  L 7578      2  5/2+               0.29 FS  4             4.4       6 B   
+ 27AL  L 7578      2  5/2+               0.29 FS  4                         B   
+ 27AL cL $(2J+1)|G{-|g}=4.4 {I6}                                                
 
  27AL    27AL(P,P')                    1972KA46,1976MO09,1968SM0211NDS    201108
  27AL  H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 112, 1875 (2011)$           
@@ -4324,7 +4330,7 @@
  27SI2 H CUT=30-Nov-2010$                                                       
  27SI  Q -1.166E4  3 13314.73187463.25 16-9336.0 7     2012WA38                 
  27SI cQ $Note: Current evaluation has used the following Q record              
- 27SI cQ -11669    2613314.69187463.20 {I16}-9336.0 {I7}     2011AuZZ,2003Au03  
+ 27SI2cQ -11669    2613314.69187463.20 {I16}-9336.0 {I7}     2011AuZZ,2003Au03  
  27SI c                                                                         
  27SI c  2004Va22: Measured |g-ray transition cross-section from 1.1. GeV proton
  27SI2c  spallation on {+28}Si; 5.0(9) and 2.5(8) mb for 782.7(3) and 960.3(7)  
@@ -4908,7 +4914,6 @@
  27SI cL T$From 1986Ti02 for levels up to 5282-keV, and from 2009Lo05 for       
  27SI2cL 7531-keV level and above. The meanlife reported in 2009Lo05 was        
  27SI3cL measured using the fractional Doppler shift method.                    
- 27SI CL S$LABEL=E{-p}                                                          
  27SI cL S$In keV (c.m.). Proton resonance energy deduced from level excitation 
  27SI2cL energies and S(p)=7463.0 {I2} (2003Au03) for {+27}Si.                  
  27SI  L 0           5/2+                                                   A   
@@ -4944,34 +4949,41 @@
  27SI2 L FLAG=C                                                                 
  27SI  L 5316.7    5                                                        B   
  27SI  L 5501.6    9                                                        B   
- 27SI  L 7469.3     6  5/2+                                         6.0   6     
+ 27SI  L 7469.3     6  5/2+                                                     
+ 27SI cL $E{-p}=6.0 {I6}                                                        
  27SI  G 6511.1    6            D+Q                                             
  27SI2 G A2=-0.64 25 $ A4=+0.4 3                                                
- 27SI  L 7531.6     5  5/2+              4.2 FS  LT                68.3   7     
+ 27SI  L 7531.6     5  5/2+              4.2 FS  LT                             
+ 27SI cL $E{-p}=68.3 {I7}                                                       
  27SI cL J         L(p)=2 resonance                                             
  27SI  G 4883.5    5                                                            
  27SI  G 6573.5    9            D+Q                                             
  27SI2 G A2=-0.85 9 $ A4=+0.20 13                                               
- 27SI  L 7590.1    1   9/2+             13.9 FS  21               126.7   8     
+ 27SI  L 7590.1    1   9/2+             13.9 FS  21                             
+ 27SI cL $E{-p}=126.7 {I8}                                                      
  27SI cL J         L(p)=0 resonance                                             
  27SI  G 3115.6    14                                                           
  27SI  G 3142.6    27                                                           
  27SI  G 5425.9    1                                                            
  27SI2 G A2=-0.52 2 $ A4=+0.01 3                                                
- 27SI  L 7651.6    1   11/2+              8.3 FS 21               188.6   4     
+ 27SI  L 7651.6    1   11/2+              8.3 FS 21                             
+ 27SI cL $E{-p}=188.6 {I4}                                                      
  27SI  G 2371      4                                                            
  27SI  G 3204.1    1            D+Q                                             
  27SI2 G A2=+0.40 3 $ A4=-0.01 4                                                
- 27SI  L 7694.3     9  5/2+               3.5 FS LT               230.8   9     
+ 27SI  L 7694.3     9  5/2+               3.5 FS LT                             
+ 27SI cL $E{-p}=230.8 {I9}                                                      
  27SI  G 5530.1    9            D+Q                                             
  27SI2 G A2=+0.50 7 $ A4=+0.24 9                                                
- 27SI  L 7704.8    1   7/2-              0.7 FS  LT               241.3   3     
+ 27SI  L 7704.8    1   7/2-              0.7 FS  LT                             
+ 27SI cL $E{-p}=241.3 {I3}                                                      
  27SI cL J$positive parity quoted in 2009Lo01 is a misprint as per e-mail       
  27SI2cL reply from P.J. Woods on November 16, 2009 (an XUNDL database          
  27SI3cL communication)                                                         
  27SI  G 5056.7    1            D                                               
  27SI2 G A2=-0.21 7 $ A4=+0.09 9                                                
- 27SI  L 7738.8    1   9/2+             15 FS    3                276.3   4     
+ 27SI  L 7738.8    1   9/2+             15 FS    3                              
+ 27SI cL $E{-p}=276.3 {I4}                                                      
  27SI  G 2421.6    4                                                            
  27SI  G 2455.9    4                                                            
  27SI  G 3291.3    1                                                            
@@ -4980,56 +4992,71 @@
  27SI  G 5575.7    2                                                            
  27SI2 G FL=2163.6                                                              
  27SI2 G A2=-0.10 4 $ A4=+0.11 5                                                
- 27SI  L 7795.2    19  7/2+                                       331.8   19    
+ 27SI  L 7795.2    19  7/2+                                                     
+ 27SI cL $E{-p}=331.8 {I19}                                                     
  27SI  G 5631.0    19           D+Q                                             
  27SI2 G A2=+0.9 3 $ A4=-0.3 3                                                  
- 27SI  L 7831.5    2   9/2-               6 FS   4                368.5   4     
+ 27SI  L 7831.5    2   9/2-               6 FS   4                              
+ 27SI cL $E{-p}=368.5 {I4}                                                      
  27SI  G 2329.8    8                                                            
  27SI  G 3383.8    2                                                            
  27SI  G 4921.0    4                                                            
  27SI2 G A2=+0.18 7 $ A4=+0.05 9                                                
  27SI  G 5668.0    3                                                            
- 27SI  L 7837.9    2   1/2+             0.7 FS   LT               374.6   3     
+ 27SI  L 7837.9    2   1/2+             0.7 FS   LT                             
+ 27SI cL $E{-p}=374.6 {I3}                                                      
  27SI  G 6879.6    2            D+Q                                             
  27SI2 G A2=-0.29 3 $ A4=+0.03 1                                                
- 27SI  L 7899.7     6  5/2+             10 FS    7                436.0   8     
+ 27SI  L 7899.7     6  5/2+             10 FS    7                              
+ 27SI cL $E{-p}=436.0 {I8}                                                      
  27SI  G 3424.9    8                                                            
  27SI  G 6941.1    8            D+Q                                             
  27SI2 G A2=-0.14 9 $ A4=-0.02 12                                               
- 27SI  L 7909.0     7  3/2+                                       446.1   7     
+ 27SI  L 7909.0     7  3/2+                                                     
+ 27SI cL $E{-p}=446.1 {I7}                                                      
  27SI  G 7127.1    7            D+Q                                             
  27SI2 G A2=-0.14 16 $ A4=+0.46 19                                              
- 27SI  L 7966.6     8  5/2+             8 FS     6                503.3   8     
+ 27SI  L 7966.6     8  5/2+             8 FS     6                              
+ 27SI cL $E{-p}=503.3 {I8}                                                      
  27SI  G 7008.2    8                                                            
  27SI2 G A2=-0.08 10 $ A4=-0.03 13                                              
- 27SI  L 8031.9     9  5/2+                                       568.5   11    
+ 27SI  L 8031.9     9  5/2+                                                     
+ 27SI cL $E{-p}=568.5 {I11}                                                     
  27SI  G 5384.2    9                                                            
  27SI  G 7071.6    19           D+Q                                             
  27SI2 G A2=-0.18 17 $ A4=+0.12 21                                              
- 27SI  L 8070       3  3/2-                                       606.6   30    
+ 27SI  L 8070       3  3/2-                                                     
+ 27SI cL $E{-p}=606.6 {I30}                                                     
  27SI  G 7112      3            D+Q                                             
  27SI2 G A2=+0.5 5 $ A4=+0.3 5                                                  
- 27SI  L 8139.3     6  1/2               0.7 FS  LT               676.0   6     
+ 27SI  L 8139.3     6  1/2               0.7 FS  LT                             
+ 27SI cL $E{-p}=676.0 {I6}                                                      
  27SI cL $Estimated |G{-p}=0.054 eV +41-25                                      
  27SI  G 7180.9    6            D+Q                                             
  27SI2 G A2=-0.05 7 $ A4=+0.20 9                                                
- 27SI  L 8167.3    12 11/2+                                       705.2   20    
+ 27SI  L 8167.3    12 11/2+                                                     
+ 27SI cL $E{-p}=705.2 {I20}                                                     
  27SI  G 3719.4    12           D+Q                                             
  27SI2 G A2=+0.21 7 $ A4=+0.04 9                                                
  27SI  G 5261      4                                                            
- 27SI  L 8183.7     4  3/2-              2.8 FS  21               720.5   4     
+ 27SI  L 8183.7     4  3/2-              2.8 FS  21                             
+ 27SI cL $E{-p}=720.5 {I4}                                                      
  27SI  G 7401.7    4            D                                               
  27SI2 G A2=-0.04 9 $ A4=0.00 12                                                
- 27SI  L 8200.1     7 (1/2,5/2)          9 FS    5                736.8   7     
+ 27SI  L 8200.1     7 (1/2,5/2)          9 FS    5                              
+ 27SI cL $E{-p}=736.8 {I7}                                                      
  27SI  G 7241.7    7                                                            
  27SI2 G A2=-0.27 9 $ A4=-0.09 11                                               
- 27SI  L 8208.1    22 (7/2-)                                      746.0   22    
+ 27SI  L 8208.1    22 (7/2-)                                                    
+ 27SI cL $E{-p}=746.0 {I22}                                                     
  27SI  G 5298.3    22                                                           
- 27SI  L 8344.8     7 (7/2)                                       881.5   10    
+ 27SI  L 8344.8     7 (7/2)                                                     
+ 27SI cL $E{-p}=881.5 {I10}                                                     
  27SI  G 5434.0    19                                                           
  27SI  G 6180.6    7                                                            
  27SI2 G A2=+0.33 9 $ A4=-0.11 13                                               
- 27SI  L 8375.8     9  5/2+              2.1 FS  14               912.5   9     
+ 27SI  L 8375.8     9  5/2+              2.1 FS  14                             
+ 27SI cL $E{-p}=912.5 {I9}                                                      
  27SI cL           Estimated |G{-p}=0.10 eV +27-5                               
  27SI  G 7417.3    9            D+Q                                             
  27SI2 G A2=+0.52 16 $ A4=+0.22 17                                              
@@ -5104,7 +5131,6 @@
  27SI8c  strength.                                                              
  27SI cL E$Deduced by the evaluator using E{-p} reported in 1984Bu09 and        
  27SI2cL Q{-p}=7463.20(16) keV (2011AuZZ). E{-p} are quoted in keV (lab).       
- 27SI CL T$LABEL=|G (keV)                                                       
  27SI cL S$S(p,|g) in units of eV, except otherwise noted.                      
  27SI cL S(A)$S(p,p{-2}) in units of eV from {+26}Al(p,p{-2}|g){+26}Al reaction 
  27SI  L 0                                                                      
@@ -5535,7 +5561,7 @@
  27P 2 H CUT=30-Nov-2010$                                                       
  27P   Q -1.78E4   SY1.977E4 SY8.7E2   3 -9.90E3 3     2012WA38                 
  27P  cQ $Note: Current evaluation has used the following Q record              
- 27P  cQ -17750    SY19760   SY864     26-9889   26    2011AuZZ                 
+ 27P 2cQ -17750    SY19760   SY864     26-9889   26    2011AuZZ                 
  27P  cQ $|DQ(|b{+-})=400(syst), |DS(n)=197(syst) (2011AuZZ)                    
  27P  cQ $Q(|b{+-})=-18260 {I200}(syst), Q(|a)=-9910 {I30} (2003Au03)           
  27P  c  2005Mo28 reported two excitation energies, 3095 keV and 3339 keV, in   
@@ -5648,7 +5674,7 @@
  27S 2 H CUT=30-Nov-2010$                                                       
  27S   Q             1.81E4  SY1.2E3   SY-9.1E3  SY    2012WA38                 
  27S  cQ $Note: Current evaluation has used the following Q record              
- 27S  cQ             18116   syst 1228   syst-8464   syst    2011AuZZ           
+ 27S 2cQ             18116   syst 1228   syst-8464   syst    2011AuZZ           
  27S  cQ $|DS(n)=718(syst), |DS(p)=446(syst), DSA=567(syst) (2011AuZZ)          
  27S  cQ $S(n)=16500 {I400}(syst), S(p)=700 {I300}(syst), Q(|a)=-8700           
  27S xcQ {I300}(syst) 2003Au03                                                  
