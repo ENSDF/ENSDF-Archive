@@ -548,7 +548,7 @@
 130CD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130CD  Q 8.35E3    166.1E3   SY1.66E4  SY-1.19E4 SY    2012WA38                 
 130CD cQ $Note: Current evaluation has used the following Q record              
-130CD cQ 8.34E3    16 {I6440}   syst 16410  syst -12180 calc                    
+130CD2cQ 8.34E3    16 {I6440}   syst 16410  syst -12180 calc                    
 130CDxcQ 2003Au03,1997Mo25                                                      
 130CD cQ Q-$8344 {I+165-157} from |b end-point energy of 6224 {I+165-157}       
 130CD2cQ (2003Di06) to 2120 level. 2003Au03 give 8320 {i280}                    
@@ -672,7 +672,7 @@
 130IN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130IN  Q 1.025E4   4 5.12E3  4 1.366E4 SY-1.153E4SY    2012WA38                 
 130IN cQ $Note: Current evaluation has used the following Q record              
-130IN cQ 10250     40 {I5020}   60 {I13980}  syst -11300 syst    2003Au03       
+130IN2cQ 10250     40 {I5020}   60 {I13980}  syst -11300 syst    2003Au03       
 130IN cQ           |DS(p)=|DQ(|a)=300 (syst,2003Au03)                           
 130IN cQ           Q(|b{+-}n)=2630 {I50} (2003Au03)                             
 130IN  XA130CD B- DECAY (162 MS)                                                
@@ -919,7 +919,7 @@
 130SN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130SN  Q 2153      157597    2014584   4 -10301  4     2012WA38                 
 130SN cQ $Note: Current evaluation has used the following Q record              
-130SN cQ 2148      15 {I7}.69E3 13 {I14}.56E313-9.70E3 14    1995Au04           
+130SN2cQ 2148      15 {I7}.69E3 13 {I14}.56E313-9.70E3 14    1995Au04           
 130SN  XA130IN B- DECAY (0.29 S)                                                
 130SN  XB130IN B- DECAY (0.54 S):(10-)                                          
 130SN  XC130IN B- DECAY (0.54 S):(5+)                                           
@@ -1309,7 +1309,7 @@
 130SB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130SB  Q 5067      155.73E3  3 8968    24-6.94E3 3     2012WA38                 
 130SB cQ $Note: Current evaluation has used the following Q record              
-130SB cQ 4959      25 {I5839}   33 {I9}.05E3 12 -7006  {I48}    1995Au04        
+130SB2cQ 4959      25 {I5839}   33 {I9}.05E3 12 -7006  {I48}    1995Au04        
 130SB  XA130SN B- DECAY (3.72 M)                                                
 130SB  XB130SN B- DECAY (1.7 M)                                                 
 130SB D  YIELD IN 237NP(N,F) AND 241AM(N,F): 2000Na07                           
@@ -2025,7 +2025,7 @@
 130TE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130TE  Q -417      4 8419.4  9 10013   22-3763   11    2012WA38                 
 130TE cQ $Note: Current evaluation has used the following Q record              
-130TE cQ -420       4 {I8419}   3 {I10016}   21 -3758  {I11}    1995Au04        
+130TE2cQ -420       4 {I8419}   3 {I10016}   21 -3758  {I11}    1995Au04        
 130TE  XA130SB B- DECAY (39.5 M)                                                
 130TE  XB130SB B- DECAY (6.3 M)                                                 
 130TE  XC130TE(G,G')                                                            
@@ -3424,7 +3424,7 @@
 130I   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130I   Q 2944      4 6500.33 4 7220    4 -2.97E3 4     2012WA38                 
 130I  cQ $Note: Current evaluation has used the following Q record              
-130I  cQ 2949      3  {I6500}.33 {I4} 7216   3 -2960   32    1995Au04           
+130I 2cQ 2949      3  {I6500}.33 {I4} 7216   3 -2960   32    1995Au04           
 130I   XA130I IT DECAY (8.84 M)                                                 
 130I   XB129I(N,G) E=TH                                                         
 130I   XC129I(D,P)                                                              
@@ -4352,34 +4352,57 @@
 130I  c  E=22 MeV, FWHM=4.5 keV, |q=40|'. J|p({+129}I)=7/2+                     
 130I  cL E(B)$L=2, d3/2 transfer assumed by 1989Sa11                            
 130I  cL E(C)$L=5, h11/2 transfer assumed by 1989Sa11                           
-130I  CL S$LABEL=RELATIVE I(P)                                                  
-130I   L 0.0                                                    186       13B   
-130I   L 45.50     18                                           196       18    
+130I   L 0.0                                                                B   
+130I  cL $RELATIVE=186 {I13}                                                    
+130I   L 45.50     18                                                           
+130I  cL $RELATIVE=196 {I18}                                                    
 130I  cL E$43.2+43.9+44.3 multiplet, assumed L=2+5+2                            
-130I   L 48.91     13                                           326       16    
+130I   L 48.91     13                                                           
+130I  cL $RELATIVE=326 {I16}                                                    
 130I  cL L$assumed L=0, s1/2 transfer                                           
-130I   L 62.2      6                                            26        5     
-130I   L 70.1      6                                            23        4 C   
-130I   L 82.03     19                                           117       13C   
-130I   L 93.77     9                                            331       19    
+130I   L 62.2      6                                                            
+130I  cL $RELATIVE=26 {I5}                                                      
+130I   L 70.1      6                                                        C   
+130I  cL $RELATIVE=23 {I4}                                                      
+130I   L 82.03     19                                                       C   
+130I  cL $RELATIVE=117 {I13}                                                    
+130I   L 93.77     9                                                            
+130I  cL $RELATIVE=331 {I19}                                                    
 130I  cL E$91.8+93.7 multiplet; assumed L=0+5                                   
-130I   L 110.8     6                                            20        5 C   
-130I   L 180.22    24                                           19        5 C   
-130I   L 211.3     5                                            18        5 B   
-130I   L 224.1     9                                            17        5 B   
-130I   L 245.3     6                                            24        5 C   
-130I   L 249.5     7                                            65        7 B   
-130I   L 259.5     8                                            96        15B   
-130I   L 264.7     5                                            18        5     
-130I   L 352.4     8                                            11        3 C   
-130I   L 378.9     7                                            12        4 C   
-130I   L 428.6     7                                            12        4     
-130I   L 461.4     6                                            18        4 C   
-130I   L 480.5     6                                            18        4 C   
-130I   L 531.6     7                                            12        4     
-130I   L 593.8     15                                           6         2     
-130I   L 605.8     11                                           7         3     
-130I   L 642.0     7                                            24        6     
+130I   L 110.8     6                                                        C   
+130I  cL $RELATIVE=20 {I5}                                                      
+130I   L 180.22    24                                                       C   
+130I  cL $RELATIVE=19 {I5}                                                      
+130I   L 211.3     5                                                        B   
+130I  cL $RELATIVE=18 {I5}                                                      
+130I   L 224.1     9                                                        B   
+130I  cL $RELATIVE=17 {I5}                                                      
+130I   L 245.3     6                                                        C   
+130I  cL $RELATIVE=24 {I5}                                                      
+130I   L 249.5     7                                                        B   
+130I  cL $RELATIVE=65 {I7}                                                      
+130I   L 259.5     8                                                        B   
+130I  cL $RELATIVE=96 {I15}                                                     
+130I   L 264.7     5                                                            
+130I  cL $RELATIVE=18 {I5}                                                      
+130I   L 352.4     8                                                        C   
+130I  cL $RELATIVE=11 {I3}                                                      
+130I   L 378.9     7                                                        C   
+130I  cL $RELATIVE=12 {I4}                                                      
+130I   L 428.6     7                                                            
+130I  cL $RELATIVE=12 {I4}                                                      
+130I   L 461.4     6                                                        C   
+130I  cL $RELATIVE=18 {I4}                                                      
+130I   L 480.5     6                                                        C   
+130I  cL $RELATIVE=18 {I4}                                                      
+130I   L 531.6     7                                                            
+130I  cL $RELATIVE=12 {I4}                                                      
+130I   L 593.8     15                                                           
+130I  cL $RELATIVE=6 {I2}                                                       
+130I   L 605.8     11                                                           
+130I  cL $RELATIVE=7 {I3}                                                       
+130I   L 642.0     7                                                            
+130I  cL $RELATIVE=24 {I6}                                                      
 
 130I     130TE(P,N)                    1989MA35                  01NDS    200107
 130I   H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
@@ -4575,7 +4598,7 @@
 130XE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130XE  Q -2981     9 9255.720108662    4 -2240.1 15    2012WA38                 
 130XE cQ $Note: Current evaluation has used the following Q record              
-130XE cQ -2979     8 {I9255}.8  {I9}  8667   3 -2236.4 {I21}    1995Au04        
+130XE2cQ -2979     8 {I9255}.8  {I9}  8667   3 -2236.4 {I21}    1995Au04        
 130XE  XA130I B- DECAY (12.36 H)                                                
 130XE  XB130I B- DECAY (8.84 M)                                                 
 130XE  XC130CS EC DECAY (29.21 M)                                               
@@ -5516,13 +5539,15 @@
 130XE    128TE(3HE,N)                  1979AL14                  01NDS    200107
 130XE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130XE c  1979Al14: E=25.4 MeV. Measured |s(|q), DWBA analysis                   
-130XE CL S$LABEL=ENHANCEMENT                                                    
-130XE  L 0.0           0+                              0         2.55           
+130XE  L 0.0           0+                              0                        
+130XE cL $ENHANCEMENT=2.55                                                      
 130XE cL           d|s/d|W=244 |mb/sr (0|')                                     
-130XE  L 2.13E3    10  0+&2+                           0+2       0.84,2.02      
+130XE  L 2.13E3    10  0+&2+                           0+2                      
+130XE cL $ENHANCEMENT=0.84,2.02                                                 
 130XE cL           d|s/d|W=95 |mb/sr (0|') for L=0, 45 (at 14|')                
 130XE2cL for L=2                                                                
-130XE  L 3.23E3    20  2+                              2         1.16           
+130XE  L 3.23E3    20  2+                              2                        
+130XE cL $ENHANCEMENT=1.16                                                      
 130XE cL           d|s/d|W=45 |mb/sr (14|')                                     
 
 130XE    128TE(A,2NG)                  1981GO04                  01NDS    200107
@@ -6388,7 +6413,7 @@
 130CS  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130CS  Q 362       9 7472    105493    9 -1413   10    2012WA38                 
 130CS cQ $Note: Current evaluation has used the following Q record              
-130CS cQ 369       11 {I7473}   10 {I5494}   8 -1413   9     1995Au04           
+130CS2cQ 369       11 {I7473}   10 {I5494}   8 -1413   9     1995Au04           
 130CS  XA130CS IT DECAY (3.46 M)                                                
 130CS  XB124SN(10B,4NG),128TE(6LI,4NG)                                          
 130CS  XC127I(A,NG)                                                             
@@ -6994,7 +7019,7 @@
 130BA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130BA  Q -5.63E3   3 10270   117051    6 -541    5     2012WA38                 
 130BA cQ $Note: Current evaluation has used the following Q record              
-130BA cQ -5666     70 {I10273}  11 {I7059}   8 -523    9     1995Au04           
+130BA2cQ -5666     70 {I10273}  11 {I7059}   8 -523    9     1995Au04           
 130BA cQ Q-$from |b|g coin (1998Ko66). Systematics value=5698 {I205} (1995Au04) 
 130BA  XA130CS B- DECAY (29.21 M)                                               
 130BA  XB130BA IT DECAY (9.4 MS)                                                
@@ -8115,7 +8140,7 @@
 130LA  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130LA  Q -2.20E3   4 8.37E3  4 3.85E3  3 3.0E2   3     2012WA38                 
 130LA cQ $Note: Current evaluation has used the following Q record              
-130LA cQ -2211     syst 8395   syst 3893   syst 250    syst    1995Au04         
+130LA2cQ -2211     syst 8395   syst 3893   syst 250    syst    1995Au04         
 130LA cQ           |D(Q(|b{+-}))=646, |D(S(n))=211, |D(S(p))=|D(Q(|a))=205      
 130LA  XA130CE EC DECAY (22.9 M)                                                
 130LA  XB51V(82SE,3NG)                                                          
@@ -9419,7 +9444,7 @@
 130CE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130CE  Q -8.25E3   7 1.121E4 4 5.39E3  4 8.2E2   3     2012WA38                 
 130CE cQ $Note: Current evaluation has used the following Q record              
-130CE cQ -8091     syst 11234  syst 5401   syst 788    syst    1995Au04         
+130CE2cQ -8091     syst 11234  syst 5401   syst 788    syst    1995Au04         
 130CE cQ $|D(Q(|b{+-}))=681, |D(S(n))=646, |D(S(p))=615, |D(Q(|a))=613          
 130CExcQ (1995Au04)                                                             
 130CE  XA130PR EC DECAY:HIGH J + Low J                                          
@@ -10738,7 +10763,7 @@
 130PR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130PR  Q -4.58E3   7 9.47E3  7 2.18E3  7 1.37E3  12    2012WA38                 
 130PR cQ $Note: Current evaluation has used the following Q record              
-130PR cQ -5030     syst 9450   syst 2360   syst 1310   syst    1995Au04         
+130PR2cQ -5030     syst 9450   syst 2360   syst 1310   syst    1995Au04         
 130PR cQ           |D(Q(|b{+-}))=585, |D(S(n))=|D(Q(|a))=422, |D(S(p))=363      
 130PRxcQ (1995Au04)                                                             
 130PR cQ           Q(|ep)=2690 {I302} (syst,1995Au04)                           
@@ -12351,7 +12376,7 @@
 130ND  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130ND  Q -1.120E4  SY1.235E4 SY4.11E3  4 1.80E3  4     2012WA38                 
 130ND cQ $Note: Current evaluation has used the following Q record              
-130ND cQ -10871    syst 12239  syst 3638   syst 1934   syst    1995Au04         
+130ND2cQ -10871    syst 12239  syst 3638   syst 1934   syst    1995Au04         
 130ND cQ           |D(Q(|b{+-}))=861, |D(S(n))=618, |D(S(p))=585, |D(Q(|a))=643 
 130NDxcQ (1995Au04)                                                             
 130ND cQ           Q(|ep)=2670 {I544} (syst,1995Au04)                           
@@ -12798,7 +12823,7 @@
 130PM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130PM  Q -7.9E3    SY1.06E4  SY4.E2    SY2.5E3   SY    2012WA38                 
 130PM cQ $Note: Current evaluation has used the following Q record              
-130PM cQ -7620     syst 10596  syst  586   syst 2363   syst    1995Au04         
+130PM2cQ -7620     syst 10596  syst  586   syst 2363   syst    1995Au04         
 130PM cQ           |D(Q(|b{+-}))=1142, |D(S(n))=1063, |D(S(p))=785,             
 130PMxcQ |D(Q(|a))=861 (1995Au04)                                               
 130PM cQ           Q(|ep)=7233 {I760} (syst,1995Au04)                           
@@ -12818,7 +12843,7 @@
 130SM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 93, 33 (2001)$CUT=11-May-2001$        
 130SM  Q -1.37E4   SY1.34E4  SY1.9E3   SY3.1E3   SY    2012WA38                 
 130SM cQ $Note: Current evaluation has used the following Q record              
-130SM cQ                        2194   syst 2754   syst    1995Au04             
+130SM2cQ                        2194   syst 2754   syst    1995Au04             
 130SM cQ           |D(S(p))=1208, |D(Q(|a))=1142 (1995Au04)                     
 130SM cQ           Q(|ep)=7033 {I972} (syst,1995Au04)                           
 130SM c  Existence of {+130}Sm implied from {+131}Eu p decay (1999So17,1998Da03)
@@ -12878,7 +12903,7 @@
 130EU  H TYP=FUL$AUT=BALRAJ SINGH$CUT=31-MAY-2008$CIT=ENSDF$                    
 130EU  Q                       -1028   152.9E3   SY    2012WA38                 
 130EU cQ $Note: Current evaluation has used the following Q record              
-130EU cQ              11990  calc -1028  {I15} 3210   syst    2003Au03,1997Mo25 
+130EU2cQ              11990  calc -1028  {I15} 3210   syst    2003Au03,1997Mo25 
 130EU cQ $ |DQ(|a)=710 (syst,2003Au03)                                          
 130EU cQ $ Q(|ep)=11730 {I640} (syst,2003Au03)                                  
 130EU cQ $ S(n) from 1997Mo25, S(p) and Q(|a) from 2003Au03                     
