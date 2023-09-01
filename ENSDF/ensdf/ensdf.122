@@ -566,7 +566,7 @@
 122AG  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122AG  Q 9.51E3    4 4.77E3  4 1.221E4 4 -8.64E3 5     2012WA38                 
 122AG cQ $Note: Current evaluation has used the following Q record              
-122AG cQ 9500      syst 4640   SY12260   syst-8520   syst    2003Au03           
+122AG2cQ 9500      syst 4640   SY12260   syst-8520   syst    2003Au03           
 122AG cQ $ |DQ{-|b-}=210 keV, |DS(n)=250 keV, |DS(p)=540 keV, |DQ(|a)=540 keV   
 122AG2cQ from atomic mass systematics (2003Au03)                                
 122AG c  1971Fo22: {+235}U(n,f), on-line ms; T{-1/2}=1.5 s {I5}, |g spectra     
@@ -622,7 +622,7 @@
 122CD  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122CD  Q 2.96E3    5 7610    3 13499   13-7648   4     2012WA38                 
 122CD cQ $Note: Current evaluation has used the following Q record              
-122CD cQ 2850      707740    9013.36e{++}315-7.69e{++}321    2003Au03           
+122CD2cQ 2850      707740    9013.36e{++}315-7.69e{++}321    2003Au03           
 122CD cG E,RI      From {+122}Ag |b{+-} decay (0.529 s), {+122}Ag |b{+-} decay: 
 122CD2cG mixed source                                                           
 122CD cL E         From a least-squares fit to the E|g's (evaluator)            
@@ -917,7 +917,7 @@
 122IN  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122IN  Q 6.37E3    5 5.81E3  6 9.79E3  5 -6.44E3 5     2012WA38                 
 122IN cQ $Note: Current evaluation has used the following Q record              
-122IN cQ 6370      505810    609810 {I100}-6440   80    2003Au03                
+122IN2cQ 6370      505810    609810 {I100}-6440   80    2003Au03                
 122IN  XA122CD B- DECAY (5.24 S)                                                
 122IN  XB122SN(T,3HE)                                                           
 122IN  L 0.0         1+                1.5 S     3                              
@@ -1034,7 +1034,7 @@
 122SN  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122SN  Q -1608     4 8815.4  241.139E4 3 -5665   21    2012WA38                 
 122SN cQ $Note: Current evaluation has used the following Q record              
-122SN cQ -1615.8   288813.2  {I2511394}   27-5662   20    2003Au03              
+122SN2cQ -1615.8   288813.2  {I2511394}   27-5662   20    2003Au03              
 122SN cG E,RI      Weighted average of data from                                
 122SN2cG {+122}In |b{+-} decay (1.5 s, 10.3 s, 10.8 s), {+122}Sb |e decay       
 122SN3cG and {+122}Sn(n,n'|g) wherever data are available                       
@@ -2677,7 +2677,6 @@
 122SN2cL cannot be excluded. E=2670 probably corresponds to                     
 122SN3cL 2657 and 2679 in 1983Ma22                                              
 122SN cL L         From DWBA analysis (1983Ma22). Others: 1970Fl08, 1979Ku17    
-122SN CL S$LABEL=Enhancement factor                                             
 122SN cL S$Enhancement factor at E(p)=45 MeV (1983Ma22)                         
 122SN cL E(A)      From 1979Ku17. No uncertainty was given by authors           
 122SN  L 0.0                                           0                        
@@ -2686,24 +2685,30 @@
 122SN  L 2146      5                                   4                        
 122SN cL S$6.11 if |ph{-11/2}-|nh{-11/2},                                       
 122SN2cL 0.62 if |pg{-7/2}-|nd{-3/2}                                            
-122SN  L 2252      5                                   5        0.51            
+122SN  L 2252      5                                   5                        
+122SN cL $Enhancement=0.51                                                      
 122SN cL S$configuration assumed |ph{-11/2}-|ns{-1/2}                           
 122SN  L 2337      5                                   4                        
 122SN cL S$0.77 if |pg{-7/2}-|nd{-3/2},                                         
 122SN2cL 0.25 if |pd{-5/2}-|nd{-3/2}                                            
-122SN  L 2417      5                                   7        0.64            
+122SN  L 2417      5                                   7                        
+122SN cL $Enhancement=0.64                                                      
 122SN cL S$configuration assumed |ph{-11/2}-|nd{-3/2}                           
-122SN  L 2499      5                                   3        0.81            
+122SN  L 2499      5                                   3                        
+122SN cL $Enhancement=0.81                                                      
 122SN cL S$configuration assumed |ph{-11/2}-|nd{-5/2}                           
-122SN  L 2560      5                                   6        1.98            
+122SN  L 2560      5                                   6                        
+122SN cL $Enhancement=1.98                                                      
 122SN  L 2657      10                                                       F   
 122SN  L 2679      10                                  0                    F   
-122SN  L 2695      10                                  8        0.79            
+122SN  L 2695      10                                  8                        
+122SN cL $Enhancement=0.79                                                      
 122SN cL S$configuration assumed |ph{-11/2}-|nh{-11/2}                          
 122SN  L 2752      10                                  5,6                      
 122SN cL E         unresolved states correspond to 2750 and 2780                
 122SN2cL levels in (p,p')                                                       
-122SN  L 2775      10                                  10       0.57            
+122SN  L 2775      10                                  10                       
+122SN cL $Enhancement=0.57                                                      
 122SN cL S$configuration assumed |ph{-11/2}-|nh{-11/2}                          
 122SN  L 3710                                          9                    A   
 
@@ -2738,7 +2743,7 @@
 122SB  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122SB  Q 1980.8    256806.37 136425    3 -3530   9     2012WA38                 
 122SB cQ $Note: Current evaluation has used the following Q record              
-122SB cQ 1983.9    196806.38 {I156415}.1  {I21}-3525   8     2003Au03           
+122SB2cQ 1983.9    196806.38 {I156415}.1  {I21}-3525   8     2003Au03           
 122SB cL E         Least-squares fit to E|g's from {+121}Sb(n,|g) E=th          
 122SB2cL secondary, primary; E(levels) with |DE(levels)=2 keV are from          
 122SB3cL {+121}Sb(n,|g) E=res.; E(levels) with |DE(level)>2 keV are mainly      
@@ -3850,7 +3855,6 @@
 122SB cG RI        |G{-|g} (meV) (partial |g width) from 1970Bh01, unless noted 
 122SB2cG otherwise; Upper limit of |G{-|g} for undetected |g's (1970Bh01) are   
 122SB3cG omitted (evaluator)                                                    
-122SB CG RI$LABEL=|G{-|g} (meV)                                                 
 122SB cG E(M)      From 1971Lo26.                                               
 122SB cG RI(A)     From 1971Lo26. The value is multiplied by 2.37 of 1971Lo26   
 122SB2cG because 1971Lo26 values are smaller (average of strong |g's) than      
@@ -3965,204 +3969,356 @@
 122SB  L 2464.1    20                                                           
 122SB  L 2475.3    20                                                           
 122SB  L SN+0.00624  3+                                                     C   
-122SB  G 4331.1    200.42    9                                                  
-122SB  G 4369.8    200.30    8                                                  
-122SB  G 4459.1    200.35    8                                                  
-122SB  G 4621.0    200.21    7                                                  
-122SB  G 4649.3    200.40    8                                                  
-122SB  G 4685.1    200.62    6                                                  
-122SB  G 4727.5    200.13    2                                                  
-122SB  G 4776.9    200.36    4                                                  
-122SB  G 4788.4    200.33    4                                                  
-122SB  G 4845.3    200.15    6                                                  
-122SB  G 4861.4    200.40    9                                                  
-122SB  G 4927.4    200.38    6                                                  
-122SB  G 4971.0    200.48    10                                                 
-122SB  G 4998.1    200.47    6                                                  
-122SB  G 5130      5 0.21    4                                              M   
+122SB  G 4331.1    20                                                           
+122SB cG $|G{-|g}=0.42 {I9}                                                     
+122SB  G 4369.8    20                                                           
+122SB cG $|G{-|g}=0.30 {I8}                                                     
+122SB  G 4459.1    20                                                           
+122SB cG $|G{-|g}=0.35 {I8}                                                     
+122SB  G 4621.0    20                                                           
+122SB cG $|G{-|g}=0.21 {I7}                                                     
+122SB  G 4649.3    20                                                           
+122SB cG $|G{-|g}=0.40 {I8}                                                     
+122SB  G 4685.1    20                                                           
+122SB cG $|G{-|g}=0.62 {I6}                                                     
+122SB  G 4727.5    20                                                           
+122SB cG $|G{-|g}=0.13 {I2}                                                     
+122SB  G 4776.9    20                                                           
+122SB cG $|G{-|g}=0.36 {I4}                                                     
+122SB  G 4788.4    20                                                           
+122SB cG $|G{-|g}=0.33 {I4}                                                     
+122SB  G 4845.3    20                                                           
+122SB cG $|G{-|g}=0.15 {I6}                                                     
+122SB  G 4861.4    20                                                           
+122SB cG $|G{-|g}=0.40 {I9}                                                     
+122SB  G 4927.4    20                                                           
+122SB cG $|G{-|g}=0.38 {I6}                                                     
+122SB  G 4971.0    20                                                           
+122SB cG $|G{-|g}=0.48 {I10}                                                    
+122SB  G 4998.1    20                                                           
+122SB cG $|G{-|g}=0.47 {I6}                                                     
+122SB  G 5130      5                                                        M   
+122SB cG $|G{-|g}=0.21 {I4}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5154.8    200.40    6                                                  
-122SB  G 5202.9    200.18    6                                                  
-122SB  G 5217.6    200.20    6                                                  
-122SB  G 5309.2    200.13    5                                                  
-122SB  G 5425      5 0.12    2                                              M   
+122SB  G 5154.8    20                                                           
+122SB cG $|G{-|g}=0.40 {I6}                                                     
+122SB  G 5202.9    20                                                           
+122SB cG $|G{-|g}=0.18 {I6}                                                     
+122SB  G 5217.6    20                                                           
+122SB cG $|G{-|g}=0.20 {I6}                                                     
+122SB  G 5309.2    20                                                           
+122SB cG $|G{-|g}=0.13 {I5}                                                     
+122SB  G 5425      5                                                        M   
+122SB cG $|G{-|g}=0.12 {I2}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5560.6    200.83    6                                                  
-122SB  G 5616.7    200.25    5                                                  
-122SB  G 5626.6    200.12    4                                                  
-122SB  G 5645.8    200.28    3                                                  
-122SB  G 5675.0    200.26    3                                                  
-122SB  G 5688.1    200.19    2 (E1)                                             
-122SB  G 5763      5 0.07    1                                              M   
+122SB  G 5560.6    20                                                           
+122SB cG $|G{-|g}=0.83 {I6}                                                     
+122SB  G 5616.7    20                                                           
+122SB cG $|G{-|g}=0.25 {I5}                                                     
+122SB  G 5626.6    20                                                           
+122SB cG $|G{-|g}=0.12 {I4}                                                     
+122SB  G 5645.8    20                                                           
+122SB cG $|G{-|g}=0.28 {I3}                                                     
+122SB  G 5675.0    20                                                           
+122SB cG $|G{-|g}=0.26 {I3}                                                     
+122SB  G 5688.1    20          (E1)                                             
+122SB cG $|G{-|g}=0.19 {I2}                                                     
+122SB  G 5763      5                                                        M   
+122SB cG $|G{-|g}=0.07 {I1}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5774.1    200.31    4                                                  
-122SB  G 5786.2    200.64    5                                                  
-122SB  G 5799.6    200.53    4                                                  
-122SB  G 5883.9    201.91    8 (E1)                                             
-122SB  G 5979.2    200.12    3 (E1)                                             
-122SB  G 6007.9    200.44    4 (E1)                                             
-122SB  G 6161.9    200.16    3 (M1)                                             
-122SB  G 6396.3    200.20    4                                                  
-122SB  G 6408.8    200.05    20(M1)                                             
-122SB  G 6522.9    202.05    10(E1)                                             
-122SB  G 6597.5    200.13    2                                                  
-122SB  G 6613.0    200.32    3                                                  
-122SB  G 6744.8    200.24    3 (M1)                                             
+122SB  G 5774.1    20                                                           
+122SB cG $|G{-|g}=0.31 {I4}                                                     
+122SB  G 5786.2    20                                                           
+122SB cG $|G{-|g}=0.64 {I5}                                                     
+122SB  G 5799.6    20                                                           
+122SB cG $|G{-|g}=0.53 {I4}                                                     
+122SB  G 5883.9    20          (E1)                                             
+122SB cG $|G{-|g}=1.91 {I8}                                                     
+122SB  G 5979.2    20          (E1)                                             
+122SB cG $|G{-|g}=0.12 {I3}                                                     
+122SB  G 6007.9    20          (E1)                                             
+122SB cG $|G{-|g}=0.44 {I4}                                                     
+122SB  G 6161.9    20          (M1)                                             
+122SB cG $|G{-|g}=0.16 {I3}                                                     
+122SB  G 6396.3    20                                                           
+122SB cG $|G{-|g}=0.20 {I4}                                                     
+122SB  G 6408.8    20          (M1)                                             
+122SB cG $|G{-|g}=0.05 {I20}                                                    
+122SB  G 6522.9    20          (E1)                                             
+122SB cG $|G{-|g}=2.05 {I10}                                                    
+122SB  G 6597.5    20                                                           
+122SB cG $|G{-|g}=0.13 {I2}                                                     
+122SB  G 6613.0    20                                                           
+122SB cG $|G{-|g}=0.32 {I3}                                                     
+122SB  G 6744.8    20          (M1)                                             
+122SB cG $|G{-|g}=0.24 {I3}                                                     
 122SB  L SN+0.0154   2+                                                     C   
-122SB  G 4331.1    200.38    11                                                 
-122SB  G 4342.3    200.28    10                                                 
-122SB  G 4560.4    200.24    4                                                  
-122SB  G 4601.4    200.47    8                                                  
-122SB  G 4655.7    200.32    8                                                  
-122SB  G 5019.6    200.57    9                                                  
-122SB  G 5047      5 0.17    3                                              M   
+122SB  G 4331.1    20                                                           
+122SB cG $|G{-|g}=0.38 {I11}                                                    
+122SB  G 4342.3    20                                                           
+122SB cG $|G{-|g}=0.28 {I10}                                                    
+122SB  G 4560.4    20                                                           
+122SB cG $|G{-|g}=0.24 {I4}                                                     
+122SB  G 4601.4    20                                                           
+122SB cG $|G{-|g}=0.47 {I8}                                                     
+122SB  G 4655.7    20                                                           
+122SB cG $|G{-|g}=0.32 {I8}                                                     
+122SB  G 5019.6    20                                                           
+122SB cG $|G{-|g}=0.57 {I9}                                                     
+122SB  G 5047      5                                                        M   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5202.9    200.58    10                                                 
-122SB  G 5245.1    200.49    3                                                  
-122SB  G 5258.9    200.21    2                                                  
-122SB  G 5306.0    200.18    4                                                  
-122SB  G 5532.5    200.25    8                                                  
-122SB  G 5555.5    201.13    5 (E1)                                             
-122SB  G 5573.6    200.38    7                                                  
-122SB  G 5598.6    200.23    5                                                  
-122SB  G 5619.6    200.18    4                                                  
-122SB  G 5683.0    200.43    6                                                  
-122SB  G 5774.1    200.35    7                                                  
-122SB  G 5840      5 0.14    2                                              M   
+122SB  G 5202.9    20                                                           
+122SB cG $|G{-|g}=0.58 {I10}                                                    
+122SB  G 5245.1    20                                                           
+122SB cG $|G{-|g}=0.49 {I3}                                                     
+122SB  G 5258.9    20                                                           
+122SB cG $|G{-|g}=0.21 {I2}                                                     
+122SB  G 5306.0    20                                                           
+122SB cG $|G{-|g}=0.18 {I4}                                                     
+122SB  G 5532.5    20                                                           
+122SB cG $|G{-|g}=0.25 {I8}                                                     
+122SB  G 5555.5    20          (E1)                                             
+122SB cG $|G{-|g}=1.13 {I5}                                                     
+122SB  G 5573.6    20                                                           
+122SB cG $|G{-|g}=0.38 {I7}                                                     
+122SB  G 5598.6    20                                                           
+122SB cG $|G{-|g}=0.23 {I5}                                                     
+122SB  G 5619.6    20                                                           
+122SB cG $|G{-|g}=0.18 {I4}                                                     
+122SB  G 5683.0    20                                                           
+122SB cG $|G{-|g}=0.43 {I6}                                                     
+122SB  G 5774.1    20                                                           
+122SB cG $|G{-|g}=0.35 {I7}                                                     
+122SB  G 5840      5                                                        M   
+122SB cG $|G{-|g}=0.14 {I2}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5868.8    200.25    3                                                  
-122SB  G 5883.9    201.28    6 (E1)                                             
-122SB  G 5979.2    200.23    5 (E1)                                             
-122SB  G 6007.9    201.22    7 (E1)                                             
-122SB  G 6173.5    200.89    5 (E1)                                             
-122SB  G 6408.8    200.18    7 (M1)                                             
-122SB  G 6522.9    200.46    6 (E1)                                             
-122SB  G 6728.2    202.58    11(E1)                                             
-122SB  G 6806.4    201.37    7  E1                                              
+122SB  G 5868.8    20                                                           
+122SB cG $|G{-|g}=0.25 {I3}                                                     
+122SB  G 5883.9    20          (E1)                                             
+122SB cG $|G{-|g}=1.28 {I6}                                                     
+122SB  G 5979.2    20          (E1)                                             
+122SB cG $|G{-|g}=0.23 {I5}                                                     
+122SB  G 6007.9    20          (E1)                                             
+122SB cG $|G{-|g}=1.22 {I7}                                                     
+122SB  G 6173.5    20          (E1)                                             
+122SB cG $|G{-|g}=0.89 {I5}                                                     
+122SB  G 6408.8    20          (M1)                                             
+122SB cG $|G{-|g}=0.18 {I7}                                                     
+122SB  G 6522.9    20          (E1)                                             
+122SB cG $|G{-|g}=0.46 {I6}                                                     
+122SB  G 6728.2    20          (E1)                                             
+122SB cG $|G{-|g}=2.58 {I11}                                                    
+122SB  G 6806.4    20           E1                                              
+122SB cG $|G{-|g}=1.37 {I7}                                                     
 122SB  L SN+0.0297    3+                                                    C   
-122SB  G 4845.3    200.24    11                                                 
-122SB  G 4990.1    200.70    17                                                 
-122SB  G 5019.6    200.62    19                                                 
-122SB  G 5202.9    200.79    12                                                 
-122SB  G 5217.6    200.40    9                                                  
-122SB  G 5235.4    200.51    1                                                  
-122SB  G 5245.1    200.21    9                                                  
-122SB  G 5279.3    200.43    8                                                  
-122SB  G 5505.4    201.46    14(E1)                                             
-122SB  G 5547.9    200.20    5                                                  
-122SB  G 5560.6    200.23    5                                                  
-122SB  G 5616.7    200.24    6                                                  
-122SB  G 5675.0    200.50    9                                                  
-122SB  G 5688.1    200.09    2 (E1)                                         A   
+122SB  G 4845.3    20                                                           
+122SB cG $|G{-|g}=0.24 {I11}                                                    
+122SB  G 4990.1    20                                                           
+122SB cG $|G{-|g}=0.70 {I17}                                                    
+122SB  G 5019.6    20                                                           
+122SB cG $|G{-|g}=0.62 {I19}                                                    
+122SB  G 5202.9    20                                                           
+122SB cG $|G{-|g}=0.79 {I12}                                                    
+122SB  G 5217.6    20                                                           
+122SB cG $|G{-|g}=0.40 {I9}                                                     
+122SB  G 5235.4    20                                                           
+122SB cG $|G{-|g}=0.51 {I1}                                                     
+122SB  G 5245.1    20                                                           
+122SB cG $|G{-|g}=0.21 {I9}                                                     
+122SB  G 5279.3    20                                                           
+122SB cG $|G{-|g}=0.43 {I8}                                                     
+122SB  G 5505.4    20          (E1)                                             
+122SB cG $|G{-|g}=1.46 {I14}                                                    
+122SB  G 5547.9    20                                                           
+122SB cG $|G{-|g}=0.20 {I5}                                                     
+122SB  G 5560.6    20                                                           
+122SB cG $|G{-|g}=0.23 {I5}                                                     
+122SB  G 5616.7    20                                                           
+122SB cG $|G{-|g}=0.24 {I6}                                                     
+122SB  G 5675.0    20                                                           
+122SB cG $|G{-|g}=0.50 {I9}                                                     
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.09 {I2}                                                     
 122SB cG RI$for 5688|g (1971Lo26), 5688|g corresponds to either 5688.1|g or     
 122SB2cG 5683.0|g in 1970Bh01                                                   
-122SB  G 5786.2    200.72    9                                                  
-122SB  G 5802.7    200.16    5                                                  
-122SB  G 5995.5    200.23    10                                                 
-122SB  G 6007.9    200.14    2 (E1)                                         A   
-122SB  G 6015.7    200.27    13                                                 
-122SB  G 6161.9    200.68    6 (M1)                                             
-122SB  G 6332      2 0.07    1                                              M   
+122SB  G 5786.2    20                                                           
+122SB cG $|G{-|g}=0.72 {I9}                                                     
+122SB  G 5802.7    20                                                           
+122SB cG $|G{-|g}=0.16 {I5}                                                     
+122SB  G 5995.5    20                                                           
+122SB cG $|G{-|g}=0.23 {I10}                                                    
+122SB  G 6007.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.14 {I2}                                                     
+122SB  G 6015.7    20                                                           
+122SB cG $|G{-|g}=0.27 {I13}                                                    
+122SB  G 6161.9    20          (M1)                                             
+122SB cG $|G{-|g}=0.68 {I6}                                                     
+122SB  G 6332      2                                                        M   
+122SB cG $|G{-|g}=0.07 {I1}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 6493.1    200.38    14                                                 
-122SB  G 6522.9    200.22    7 (E1)                                             
-122SB  G 6613.0    200.28    4                                                  
-122SB  G 6728.2    200.75    7 (E1)                                             
-122SB  G 6806.4    200.13    5  E1                                              
+122SB  G 6493.1    20                                                           
+122SB cG $|G{-|g}=0.38 {I14}                                                    
+122SB  G 6522.9    20          (E1)                                             
+122SB cG $|G{-|g}=0.22 {I7}                                                     
+122SB  G 6613.0    20                                                           
+122SB cG $|G{-|g}=0.28 {I4}                                                     
+122SB  G 6728.2    20          (E1)                                             
+122SB cG $|G{-|g}=0.75 {I7}                                                     
+122SB  G 6806.4    20           E1                                              
+122SB cG $|G{-|g}=0.13 {I5}                                                     
 122SB  L SN+0.0535   2+                                                     C   
-122SB  G 5130      5 0.40    8                                              M   
+122SB  G 5130      5                                                        M   
+122SB cG $|G{-|g}=0.40 {I8}                                                     
 122SB2 G FLAG=A                                                                 
-122SB  G 5154.8    200.59    12                                             A   
+122SB  G 5154.8    20                                                       A   
+122SB cG $|G{-|g}=0.59 {I12}                                                    
 122SB cG RI$for 5160|g (1971Lo26)                                               
-122SB  G 5217.6    200.31    6                                              A   
+122SB  G 5217.6    20                                                       A   
+122SB cG $|G{-|g}=0.31 {I6}                                                     
 122SB cG RI$for 5222|g (1971Lo26)                                               
-122SB  G 5258.9    200.50    10                                             A   
+122SB  G 5258.9    20                                                       A   
+122SB cG $|G{-|g}=0.50 {I10}                                                    
 122SB cG RI$for 5260|g (1971Lo26)                                               
-122SB  G 5532.5    200.55    11                                             A   
+122SB  G 5532.5    20                                                       A   
+122SB cG $|G{-|g}=0.55 {I11}                                                    
 122SB cG RI$for 5536|g (1971Lo26)                                               
-122SB  G 5547.9    200.43    8                                              A   
+122SB  G 5547.9    20                                                       A   
+122SB cG $|G{-|g}=0.43 {I8}                                                     
 122SB cG RI$for 5550|g (1971Lo26)                                               
-122SB  G 6173.5    201.30    26(E1)                                         A   
+122SB  G 6173.5    20          (E1)                                         A   
+122SB cG $|G{-|g}=1.30 {I26}                                                    
 122SB cG RI$for 6176|g (1971Lo26)                                               
-122SB  G 6728.2    200.23    5 (E1)                                         A   
+122SB  G 6728.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.23 {I5}                                                     
 122SB cG RI$for 6729|g (1971Lo26)                                               
-122SB  G 6744.8    200.26    3 (M1)                                         A   
+122SB  G 6744.8    20          (M1)                                         A   
+122SB cG $|G{-|g}=0.26 {I3}                                                     
 122SB cG RI$for 6746|g (1971Lo26)                                               
-122SB  G 6806.4    200.66    13 E1                                          A   
+122SB  G 6806.4    20           E1                                          A   
+122SB cG $|G{-|g}=0.66 {I13}                                                    
 122SB  L SN+0.0645   3+                                                     C   
-122SB  G 5019.6    2 0.55    11                                             A   
+122SB  G 5019.6    2                                                        A   
+122SB cG $|G{-|g}=0.55 {I11}                                                    
 122SB cG RI$for 5027|g (1971Lo26)                                               
-122SB  G 5047      5 0.66    13                                             M   
+122SB  G 5047      5                                                        M   
+122SB cG $|G{-|g}=0.66 {I13}                                                    
 122SB2 G FLAG=A                                                                 
-122SB  G 5154.8    200.47    10                                             A   
-122SB  G 5505.4    200.71    14(E1)                                         A   
+122SB  G 5154.8    20                                                       A   
+122SB cG $|G{-|g}=0.47 {I10}                                                    
+122SB  G 5505.4    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.71 {I14}                                                    
 122SB cG RI$for 5510|g (1971Lo26)                                               
-122SB  G 5619.6    200.47    10                                             A   
+122SB  G 5619.6    20                                                       A   
+122SB cG $|G{-|g}=0.47 {I10}                                                    
 122SB cG RI$for 5621|g (1971Lo26), 5621|g corresponds to either 5616.7|g or     
 122SB2cG 5619.6|g in 1970Bh01                                                   
-122SB  G 5979.2    200.69    14(E1)                                         A   
+122SB  G 5979.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.69 {I14}                                                    
 122SB cG RI$for 5982|g (1971Lo26)                                               
-122SB  G 6161.9    200.59    12(M1)                                         A   
+122SB  G 6161.9    20          (M1)                                         A   
+122SB cG $|G{-|g}=0.59 {I12}                                                    
 122SB cG RI$for 6161|g (1971Lo26)                                               
-122SB  G 6522.9    200.57    12(E1)                                         A   
+122SB  G 6522.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.57 {I12}                                                    
 122SB cG RI$for 6523|g (1971Lo26)                                               
 122SB  L SN+0.0738   2+                                                     C   
-122SB  G 5786.2    200.31    6                                              A   
+122SB  G 5786.2    20                                                       A   
+122SB cG $|G{-|g}=0.31 {I6}                                                     
 122SB cG RI$for 5789|g (1971Lo26)                                               
-122SB  G 6007.9    200.26    5 (E1)                                         A   
+122SB  G 6007.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.26 {I5}                                                     
 122SB cG RI$for 6011|g (1971Lo26)                                               
-122SB  G 6173.5    202.4     5 (E1)                                         A   
-122SB  G 6522.9    200.45    9 (E1)                                         A   
-122SB  G 6744.8    200.31    6 (M1)                                         A   
+122SB  G 6173.5    20          (E1)                                         A   
+122SB cG $|G{-|g}=2.4 {I5}                                                      
+122SB  G 6522.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.45 {I9}                                                     
+122SB  G 6744.8    20          (M1)                                         A   
+122SB cG $|G{-|g}=0.31 {I6}                                                     
 122SB  L SN+0.090  AP(3)+                                                   C   
-122SB  G 5555.5    200.90    18(E1)                                         A   
+122SB  G 5555.5    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.90 {I18}                                                    
 122SB cG RI$for 5561|g (1971Lo26)                                               
-122SB  G 5573.6    200.31    6                                              A   
+122SB  G 5573.6    20                                                       A   
+122SB cG $|G{-|g}=0.31 {I6}                                                     
 122SB cG RI$for 5578|g (1971Lo26)                                               
-122SB  G 5688.1    200.52    10(E1)                                         A   
-122SB  G 5786.2    200.47    10                                             A   
-122SB  G 5883.9    200.38    8 (E1)                                         A   
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.52 {I10}                                                    
+122SB  G 5786.2    20                                                       A   
+122SB cG $|G{-|g}=0.47 {I10}                                                    
+122SB  G 5883.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.38 {I8}                                                     
 122SB cG RI$for 5886|g (1971Lo26)                                               
-122SB  G 6173.5    200.52    10(E1)                                         A   
-122SB  G 6493.1    202.3     5                                              A   
+122SB  G 6173.5    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.52 {I10}                                                    
+122SB  G 6493.1    20                                                       A   
+122SB cG $|G{-|g}=2.3 {I5}                                                      
 122SB cG RI$for 6497|g (1971Lo26)                                               
 122SB  L SN+0.111    2+                                                     C   
-122SB  G 5688.1    200.71    15(E1)                                         A   
-122SB  G 5979.2    201.18    20(E1)                                         A   
-122SB  G 6007.9    200.62    12(E1)                                         A   
-122SB  G 6744.8    200.62    12(M1)                                         A   
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.71 {I15}                                                    
+122SB  G 5979.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=1.18 {I20}                                                    
+122SB  G 6007.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.62 {I12}                                                    
+122SB  G 6744.8    20          (M1)                                         A   
+122SB cG $|G{-|g}=0.62 {I12}                                                    
 122SB  L SN+0.127    3+                                                     C   
-122SB  G 5532.5    200.59    12                                             A   
-122SB  G 5688.1    200.17    3 (E1)                                         A   
-122SB  G 5802.7    200.17    3                                              A   
+122SB  G 5532.5    20                                                       A   
+122SB cG $|G{-|g}=0.59 {I12}                                                    
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
+122SB  G 5802.7    20                                                       A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
 122SB cG RI$for 5803|g (1971Lo26)                                               
-122SB  G 5883.9    200.78    16(E1)                                         A   
-122SB  G 6613.0    200.88    18                                             A   
+122SB  G 5883.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.78 {I16}                                                    
+122SB  G 6613.0    20                                                       A   
+122SB cG $|G{-|g}=0.88 {I18}                                                    
 122SB cG RI$for 6612|g (1971Lo26)                                               
-122SB  G 6728.2    200.83    17(E1)                                         A   
+122SB  G 6728.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.83 {I17}                                                    
 122SB  L SN+0.132    3+                                                     C   
-122SB  G 5688.1    200.31    6 (E1)                                         A   
-122SB  G 5802.7    200.17    3                                              A   
-122SB  G 6332      2 1.07    20                                             M   
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.31 {I6}                                                     
+122SB  G 5802.7    20                                                       A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
+122SB  G 6332      2                                                        M   
+122SB cG $|G{-|g}=1.07 {I20}                                                    
 122SB2 G FLAG=A                                                                 
-122SB  G 6522.9    200.17    3 (E1)                                         A   
-122SB  G 6613.0    200.90    18                                             A   
+122SB  G 6522.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
+122SB  G 6613.0    20                                                       A   
+122SB cG $|G{-|g}=0.90 {I18}                                                    
 122SB  L SN+0.144    2+                                                     C   
-122SB  G 5245.1    200.47    10                                             A   
+122SB  G 5245.1    20                                                       A   
+122SB cG $|G{-|g}=0.47 {I10}                                                    
 122SB cG RI$for 5250|g (1971Lo26)                                               
-122SB  G 5979.2    203.0     6 (E1)                                         A   
-122SB  G 6173.5    201.61    30(E1)                                         A   
-122SB  G 6522.9    202.3     5 (E1)                                         A   
-122SB  G 6806.4    201.9     4  E1                                          A   
+122SB  G 5979.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=3.0 {I6}                                                      
+122SB  G 6173.5    20          (E1)                                         A   
+122SB cG $|G{-|g}=1.61 {I30}                                                    
+122SB  G 6522.9    20          (E1)                                         A   
+122SB cG $|G{-|g}=2.3 {I5}                                                      
+122SB  G 6806.4    20           E1                                          A   
+122SB cG $|G{-|g}=1.9 {I4}                                                      
 122SB  L SN+0.150    3+                                                     C   
-122SB  G 4998.1    200.50    10                                             A   
-122SB  G 5573.6    200.74    15                                             A   
-122SB  G 5619.6    200.17    3                                              A   
-122SB  G 5688.1    200.17    3 (E1)                                         A   
-122SB  G 5802.7    200.50    10                                             A   
-122SB  G 6493.1    200.57    11                                             A   
-122SB  G 6728.2    201.01    20(E1)                                         A   
-122SB  G 6806.4    201.3     3  E1                                          A   
+122SB  G 4998.1    20                                                       A   
+122SB cG $|G{-|g}=0.50 {I10}                                                    
+122SB  G 5573.6    20                                                       A   
+122SB cG $|G{-|g}=0.74 {I15}                                                    
+122SB  G 5619.6    20                                                       A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
+122SB  G 5688.1    20          (E1)                                         A   
+122SB cG $|G{-|g}=0.17 {I3}                                                     
+122SB  G 5802.7    20                                                       A   
+122SB cG $|G{-|g}=0.50 {I10}                                                    
+122SB  G 6493.1    20                                                       A   
+122SB cG $|G{-|g}=0.57 {I11}                                                    
+122SB  G 6728.2    20          (E1)                                         A   
+122SB cG $|G{-|g}=1.01 {I20}                                                    
+122SB  G 6806.4    20           E1                                          A   
+122SB cG $|G{-|g}=1.3 {I3}                                                      
 
 122SB    121SB(D,P)                    1972EL01,1967HJ04         07NDS    200704
 122SB  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
@@ -4392,7 +4548,7 @@
 122TE  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122TE  Q -4234     5 9.84E3  3 8004.8  25-1086.5 16    2012WA38                 
 122TE cQ $Note: Current evaluation has used the following Q record              
-122TE cQ -4234     5 {I9834}    268007.9  {I19}-1082.9 {I29}    2003Au03        
+122TE2cQ -4234     5 {I9834}    268007.9  {I19}-1082.9 {I29}    2003Au03        
 122TE cG E,RI      Weighted average of all available |g data from               
 122TE2cG {+122}Sb |b{+-} decay, {+122}I |e decay, {+122}Te(n,n'|g)              
 122TE3cG E=1.7,2.8,3.4 MeV, {+122}Te(n,n'|g) E=fast, {+116}Cd({+9}Be,3n|g),     
@@ -8597,7 +8753,7 @@
 122I   H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122I   Q -725      137900    8 4.83E3  3 -509    6     2012WA38                 
 122I  cQ $Note: Current evaluation has used the following Q record              
-122I  cQ -725      127864    114818    26-506    6     2003Au03                 
+122I 2cQ -725      127864    114818    26-506    6     2003Au03                 
 122I  cG E$From {+122}Xe |e decay and (HI,xn|g)                                 
 122I  cG RI$From {+122}Xe |e decay and partially available data compiled in     
 122I 2cG (HI,xn|g)                                                              
@@ -9527,7 +9683,7 @@
 122XE  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122XE  Q -7.21E3   4 10945   166392    13-83     22    2012WA38                 
 122XE cQ $Note: Current evaluation has used the following Q record              
-122XE cQ -7220     3010954   166357    15-59     18    2003Au03                 
+122XE2cQ -7220     3010954   166357    15-59     18    2003Au03                 
 122XE cL E         Combined fit to levels, gammas adopted from                  
 122XE2cL {+122}Cs |b{++} decay (21.18 s), {+122}Cs |b{++} decay (3.70 min),     
 122XE3cL {+122}Te({+3}He,3n|g) and {+110}Pd({+16}O,4n|g),                       
@@ -11718,7 +11874,7 @@
 122CS  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122CS  Q -3.54E3   5 9.11E3  4 2.95E3  4 4.0E2   4     2012WA38                 
 122CS cQ $Note: Current evaluation has used the following Q record              
-122CS cQ -3530     409110    302960    30410     40    2003Au03                 
+122CS2cQ -3530     409110    302960    30410     40    2003Au03                 
 122CS cL E$Least-squares fit to |g rays compiled from all reactions and {+122}Cs
 122CS2cL IT decay, {+122}Ba |e decay.                                           
 122CS3cL All the level associated with the band 1 through band 7 are            
@@ -13089,7 +13245,7 @@
 122BA  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122BA  Q -1.01E4   SY1.194E4 154.80E3  4 1.05E3  3     2012WA38                 
 122BA cQ $Note: Current evaluation has used the following Q record              
-122BA cQ -10070    SY11.94E+3144800    301045    30    2003Au03                 
+122BA2cQ -10070    SY11.94E+3144800    301045    30    2003Au03                 
 122BA cQ $|DQ{-|b}=300 keV                                                      
 122BA2cQ from atomic mass systematics (2003Au03)                                
 122BA cG E$From (HI,xn|g) and {+122}La |e decay                                 
@@ -13826,7 +13982,7 @@
 122LA  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122LA  Q -6.7E3    SY1.03E4  SY1.1E3   SY1.4E3   SY    2012WA38                 
 122LA cQ $Note: Current evaluation has used the following Q record              
-122LA cQ -6710     SY10210   SY1090    SY1440    syst    2003Au03               
+122LA2cQ -6710     SY10210   SY1090    SY1440    syst    2003Au03               
 122LA cQ $|DQ{-|b}=500 keV, |DS(n)=590 keV, |DS(p)=330 keV,|DQ(|a)=300 keV      
 122LA2cQ from atomic mass systematics (2003Au03)                                
 122LA c  |b-delayed proton precursor.                                           
@@ -13845,7 +14001,7 @@
 122CE  H TYP=FUL$AUT=T. TAMURA$CIT=NDS 108, 455 (2007)$CUT=30-Sep-2006$         
 122CE  Q -1.29E4   SY1.32E4  SY2.9E3   SY2.1E3   SY    2012WA38                 
 122CE cQ $Note: Current evaluation has used the following Q record              
-122CE cQ -12950    SY13200   SY2730    SY2110    syst    2003Au03               
+122CE2cQ -12950    SY13200   SY2730    SY2110    syst    2003Au03               
 122CE cQ $|DQ{-|b}=640 keV, |DS(n)=640 keV, |DS(p)=640 keV,|DQ(|a)=450 keV      
 122CE2cQ from atomic mass systematics (2003Au03)                                
 122CE c  Assignment: Observation of the band structures of {+122}Ce and         
