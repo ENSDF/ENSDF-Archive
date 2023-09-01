@@ -1387,10 +1387,11 @@
  52TI c  E=32 MeV, FWHM=50-125 keV, measured d|s/d|W, the reaction products     
  52TI2c  were analyzed with a magnetic spectrometer, DWBA analysis.             
  52TI cL S         Reduced cross section s defined S=Ds(exp)/Ds(DWBA).          
- 52TI CL S$LABEL=SIGMA                                                          
  52TI cL J         From DWBA analysis of |s(|q).                                
- 52TI  L 0.0         0+                                         0.17            
- 52TI  L 1050      202+                                         0.13            
+ 52TI  L 0.0         0+                                                         
+ 52TI cL $|s=0.17                                                               
+ 52TI  L 1050      202+                                                         
+ 52TI cL $|s=0.13                                                               
  52TI cL S         from |s(2+)/|s(g.s.)=0.76                                    
  52TI  L 2260      20                                                           
 
@@ -2477,90 +2478,166 @@
  52V 3cL distinguishing L=0 from L=0+2. See 1975Ca07 for details.               
  52V  cL E(E)      T=4.                                                         
  52V 2cL Identified as IAS {+52}Ti g.s.                                         
- 52V  CL S$LABEL=DS/DW(UB/SR)MAX                                                
- 52V   L 0           1+,2+,3+                            2       54             
- 52V   L 19        10                                  (2+4)    109             
- 52V   L 142       101+                                0+2      279             
- 52V   L 442       10                                             9             
- 52V   L 853       10(3+,4+,5+)                        (4)       17             
- 52V   L 1297      10(1+)                              (0+2)    157             
- 52V   L 1423      10                                            18             
- 52V   L 1665      101+                                0+2      580             
- 52V   L 1766      101+,2+,3+                           2       115             
- 52V   L 1802      10                                            19             
- 52V   L 2108      10                                            21             
- 52V   L 2152      101+                                0+2      129             
- 52V   L 2325      10                                            11             
- 52V   L 2396      100+,(1+)                           0+(2)    233         A   
+ 52V   L 0           1+,2+,3+                            2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=54                                                 
+ 52V   L 19        10                                  (2+4)                    
+ 52V  cL $d|s/d|W(|mb/sr)MAX=109                                                
+ 52V   L 142       101+                                0+2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=279                                                
+ 52V   L 442       10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=9                                                  
+ 52V   L 853       10(3+,4+,5+)                        (4)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=17                                                 
+ 52V   L 1297      10(1+)                              (0+2)                    
+ 52V  cL $d|s/d|W(|mb/sr)MAX=157                                                
+ 52V   L 1423      10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=18                                                 
+ 52V   L 1665      101+                                0+2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=580                                                
+ 52V   L 1766      101+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=115                                                
+ 52V   L 1802      10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=19                                                 
+ 52V   L 2108      10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=21                                                 
+ 52V   L 2152      101+                                0+2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=129                                                
+ 52V   L 2325      10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=11                                                 
+ 52V   L 2396      100+,(1+)                           0+(2)                A   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=233                                                
  52V  cL           Identified as possible fragment of AAS. See footnote.        
- 52V   L 2435      101+,2+,3+                           2        42             
- 52V   L 2591      101+                                0+2      913             
- 52V   L 2697      100+,(1+)                           0+(2)     68         A   
+ 52V   L 2435      101+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=42                                                 
+ 52V   L 2591      101+                                0+2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=913                                                
+ 52V   L 2697      100+,(1+)                           0+(2)                A   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=68                                                 
  52V  cL           Identified as possible fragment of AAS. See footnote.        
- 52V   L 2785      10                                            28             
- 52V   L 2881      101+,2+,3+                           2        82             
- 52V   L 3066      15(1+,2+,3+)                        (2)       22             
- 52V   L 3149      15(1+,2+,3+)                        (2)       68             
- 52V   L 3249      15                                            17             
- 52V   L 3342      15                                            21             
- 52V   L 3550      15                                            79             
+ 52V   L 2785      10                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=28                                                 
+ 52V   L 2881      101+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=82                                                 
+ 52V   L 3066      15(1+,2+,3+)                        (2)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=22                                                 
+ 52V   L 3149      15(1+,2+,3+)                        (2)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=68                                                 
+ 52V   L 3249      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=17                                                 
+ 52V   L 3342      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=21                                                 
+ 52V   L 3550      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=79                                                 
  52V  cL L         L=1 or L=0+2 with L=2 dominant.                              
- 52V   L 3579      153+                                2+4       21             
+ 52V   L 3579      153+                                2+4                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=21                                                 
  52V  cL L         data can be fit by either L=3 or L=4 dominated 2+4.          
  52V 2cL Exclusion of L=3, and hence assignment of J|p=3+, are                  
  52V 3cL based on consideration of (d,p) results.                               
- 52V   L 3693      15                                            53             
- 52V   L 3726      15                                            33             
- 52V   L 3781      15                                            23             
- 52V   L 3822      151+,2+,3+                           2        65             
- 52V   L 3894      15                                            13             
- 52V   L 4107      15                                            46             
- 52V   L 4276      15                                            80         D   
- 52V   L 4327      15                                            62             
- 52V   L 4419      15                                            41             
- 52V   L 4455      15                                            19             
- 52V   L 4496      15                                            61             
- 52V   L 4557      151+,2+,3+                           2       156             
- 52V   L 4622      151+                                0+2      147             
- 52V   L 4721      15                                            93             
- 52V   L 4910      15                                            29             
- 52V   L 4951      15                                            62             
- 52V   L 5000      15(1+,2+,3+)                        (2)       27             
- 52V   L 5070      15                                             8             
- 52V   L 5096      15                                           108             
- 52V   L 5233      15                                            22             
- 52V   L 5273      15                                            30             
- 52V   L 5360      15                                            32             
- 52V   L 5410      15(1+,2+,3+)                        (2)       57             
- 52V   L 5506      15                                            39             
- 52V   L 5549      15                                            56             
- 52V   L 5600      15                                            78             
- 52V   L 5646      15                                           106             
- 52V   L 5711      15                                            65             
- 52V   L 5745      15(1+,2+,3+)                        (2)      142             
- 52V   L 5813      15                                            76             
- 52V   L 5863      15                                            39             
- 52V   L 5936      15                                           162         D   
- 52V   L 6021      15                                            89             
- 52V   L 6084      15                                           185             
- 52V   L 6169      15                                            98             
- 52V   L 6225      15                                           119             
- 52V   L 6292      15                                            64             
- 52V   L 6326      15                                            29             
- 52V   L 6374      15                                            53             
- 52V   L 6414      15                                            23             
- 52V   L 6472      15                                            23             
- 52V   L 6524      15                                            61             
- 52V   L 6557      15                                           174             
- 52V   L 6590      15                                            60             
- 52V   L 6640      151+,2+,3+                           2        63             
- 52V   L 6675      15                                            74             
- 52V   L 6744      15                                           248         D   
- 52V   L 6809      15                                            45             
- 52V   L 6844      15                                            90             
- 52V   L 6886      15                                            81             
- 52V   L 6919      15                                            63             
- 52V   L 8838      150+                                 0       615         E   
+ 52V   L 3693      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=53                                                 
+ 52V   L 3726      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=33                                                 
+ 52V   L 3781      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=23                                                 
+ 52V   L 3822      151+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=65                                                 
+ 52V   L 3894      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=13                                                 
+ 52V   L 4107      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=46                                                 
+ 52V   L 4276      15                                                       D   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=80                                                 
+ 52V   L 4327      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=62                                                 
+ 52V   L 4419      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=41                                                 
+ 52V   L 4455      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=19                                                 
+ 52V   L 4496      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=61                                                 
+ 52V   L 4557      151+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=156                                                
+ 52V   L 4622      151+                                0+2                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=147                                                
+ 52V   L 4721      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=93                                                 
+ 52V   L 4910      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=29                                                 
+ 52V   L 4951      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=62                                                 
+ 52V   L 5000      15(1+,2+,3+)                        (2)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=27                                                 
+ 52V   L 5070      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=8                                                  
+ 52V   L 5096      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=108                                                
+ 52V   L 5233      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=22                                                 
+ 52V   L 5273      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=30                                                 
+ 52V   L 5360      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=32                                                 
+ 52V   L 5410      15(1+,2+,3+)                        (2)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=57                                                 
+ 52V   L 5506      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=39                                                 
+ 52V   L 5549      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=56                                                 
+ 52V   L 5600      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=78                                                 
+ 52V   L 5646      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=106                                                
+ 52V   L 5711      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=65                                                 
+ 52V   L 5745      15(1+,2+,3+)                        (2)                      
+ 52V  cL $d|s/d|W(|mb/sr)MAX=142                                                
+ 52V   L 5813      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=76                                                 
+ 52V   L 5863      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=39                                                 
+ 52V   L 5936      15                                                       D   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=162                                                
+ 52V   L 6021      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=89                                                 
+ 52V   L 6084      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=185                                                
+ 52V   L 6169      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=98                                                 
+ 52V   L 6225      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=119                                                
+ 52V   L 6292      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=64                                                 
+ 52V   L 6326      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=29                                                 
+ 52V   L 6374      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=53                                                 
+ 52V   L 6414      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=23                                                 
+ 52V   L 6472      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=23                                                 
+ 52V   L 6524      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=61                                                 
+ 52V   L 6557      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=174                                                
+ 52V   L 6590      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=60                                                 
+ 52V   L 6640      151+,2+,3+                           2                       
+ 52V  cL $d|s/d|W(|mb/sr)MAX=63                                                 
+ 52V   L 6675      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=74                                                 
+ 52V   L 6744      15                                                       D   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=248                                                
+ 52V   L 6809      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=45                                                 
+ 52V   L 6844      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=90                                                 
+ 52V   L 6886      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=81                                                 
+ 52V   L 6919      15                                                           
+ 52V  cL $d|s/d|W(|mb/sr)MAX=63                                                 
+ 52V   L 8838      150+                                 0                   E   
+ 52V  cL $d|s/d|W(|mb/sr)MAX=615                                                
 
  52V     50TI(A,D)                     1980OK03                  15NDS    201509
  52V   H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
@@ -3064,7 +3141,6 @@
  52V   H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
  52V 2 H CUT=10-Jul-2015$                                                       
  52V  c  E=0.75-11.3 MeV. White neutron source and standard tof.                
- 52V  CL T$LABEL=WIDTH                                                          
  52V   L  8.20E3                       3.7 KEV   4                              
  52V   L  8.62E3                       3.3 KEV   4                              
  52V   L  9.60E3                       11.7 KEV  12                             
@@ -4794,30 +4870,39 @@
  52CR2c  |= 213 liquid scintillators of thickness 2.5 cm or 3.8 cm mounted      
  52CR3c  on 12.7 cm photomultipliers, flight path of 4 m.                       
  52CR c  All data are from 1975Bo14, except as noted.                           
- 52CR CL S$LABEL=|s                                                             
  52CR cL S         Cross section (|mb/sr c.m.) at |q=0|' for L=0,               
  52CR2cL at |q=20|' for L=2. From 1975Bo14.                                     
  52CR cL L         From DWBA analysis, 1975Bo14, except as noted.               
  52CR cL E(D)      Pair of close-lying levels, unresolved in energy spectra     
  52CR2cL but contributions separated in DWBA fits due to different              
  52CR3cL angular distributions.                                                 
- 52CR  L 0.0                                            0       410       30    
- 52CR  L 1400      30                                   2        54       7     
- 52CR  L 3700      50                                  (2)       30       7     
- 52CR  L 4710      30                                   2        70       10    
- 52CR  L 5650      20                                   0       133       15    
+ 52CR  L 0.0                                            0                       
+ 52CR cL $|s=410 {I30}                                                          
+ 52CR  L 1400      30                                   2                       
+ 52CR cL $|s=54 {I7}                                                            
+ 52CR  L 3700      50                                  (2)                      
+ 52CR cL $|s=30 {I7}                                                            
+ 52CR  L 4710      30                                   2                       
+ 52CR cL $|s=70 {I10}                                                           
+ 52CR  L 5650      20                                   0                       
+ 52CR cL $|s=133 {I15}                                                          
  52CR cL           E: Doublet. |s consistent with composite of 5600 and 5755    
  52CR2cL 0+ levels.                                                             
- 52CR  L 6100      30                                   0        38       4     
- 52CR  L 6670      20                                   0        47       7     
+ 52CR  L 6100      30                                   0                       
+ 52CR cL $|s=38 {I4}                                                            
+ 52CR  L 6670      20                                   0                       
+ 52CR cL $|s=47 {I7}                                                            
  52CR  L 7450      50                                   0+2                 D   
  52CR  L 7930      50                                   0                       
  52CR cL           E: Seen only by 1975Al05. Probably 7450+8710.                
  52CR cL L         from 1975Al05, |q=0|'.                                       
- 52CR  L 8710      50                                   0+2      96       5 D   
- 52CR  L 9580      20                                   0        67       7     
+ 52CR  L 8710      50                                   0+2                 D   
+ 52CR cL $|s=96 {I5}                                                            
+ 52CR  L 9580      20                                   0                       
+ 52CR cL $|s=67 {I7}                                                            
  52CR  L 9870      50                                                           
- 52CR  L 11280     20                                            86       7     
+ 52CR  L 11280     20                                                           
+ 52CR cL $|s=86 {I7}                                                            
  52CR2 L ISPIN=3                                                                
  52CR cL S         |q at 35|'.                                                  
  52CR cL           E: Identified as unresolved triplet of IAS of the three      
@@ -4825,14 +4910,17 @@
  52CR3cL Angular distribution can be well fit by L=2+4 (can also be             
  52CR4cL fit with L=3, but existence of an additional state with                
  52CR5cL J|p=3- seems unlikely).                                                
- 52CR  L 13420     10                                   0       230       20    
+ 52CR  L 13420     10                                   0                       
+ 52CR cL $|s=230 {I20}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2170 keV)?                         
- 52CR  L 13630     10                                   0       220       20    
+ 52CR  L 13630     10                                   0                       
+ 52CR cL $|s=220 {I20}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2390 keV)?                         
  52CR  L 13950     50                                                           
- 52CR  L 14110     20                                   2       102       15    
+ 52CR  L 14110     20                                   2                       
+ 52CR cL $|s=102 {I15}                                                          
  52CR2 L ISPIN=3                                                                
  52CR cL           Identified as IAS ({+52}V 2880 keV)?                         
 
@@ -4904,26 +4992,43 @@
  52CR cL E(A)      From 1971Ca19.                                               
  52CR cL L         Deduced by 1968Ch20 by comparison of |s(|q) with             
  52CR2cL those for states of known J|p in {+52}Cr, {+54}Cr, {+56}Cr.            
- 52CR CL S$LABEL=DS/DW                                                          
  52CR cL S$arbitrary units.                                                     
- 52CR  L 0.0                                            0        550            
- 52CR  L 1442      20                                   2          7            
- 52CR  L 2660      10                                   0        646        A   
- 52CR  L 2974      20                                              6            
- 52CR  L 3175      15                                   2        117            
- 52CR  L 3781      20                                   2         15            
- 52CR  L 3957      20                                              4            
- 52CR  L 4572      20                                  (3,4)      11            
- 52CR  L 4745      10                                   0        150        A   
- 52CR  L 5423      15                                  (2)        97            
- 52CR  L 5443      20                                             14            
- 52CR  L 5600      15                                   0         43            
- 52CR  L 5755      15                                   0         82            
- 52CR  L 5869      20                                  (2)         8            
- 52CR  L 5973      15                                  (2)        49            
- 52CR  L 6028      20                                             22            
- 52CR  L 6069      20                                             12            
- 52CR  L 6154      20                                   2         44            
+ 52CR  L 0.0                                            0                       
+ 52CR cL $d|s/d|W=550                                                           
+ 52CR  L 1442      20                                   2                       
+ 52CR cL $d|s/d|W=7                                                             
+ 52CR  L 2660      10                                   0                   A   
+ 52CR cL $d|s/d|W=646                                                           
+ 52CR  L 2974      20                                                           
+ 52CR cL $d|s/d|W=6                                                             
+ 52CR  L 3175      15                                   2                       
+ 52CR cL $d|s/d|W=117                                                           
+ 52CR  L 3781      20                                   2                       
+ 52CR cL $d|s/d|W=15                                                            
+ 52CR  L 3957      20                                                           
+ 52CR cL $d|s/d|W=4                                                             
+ 52CR  L 4572      20                                  (3,4)                    
+ 52CR cL $d|s/d|W=11                                                            
+ 52CR  L 4745      10                                   0                   A   
+ 52CR cL $d|s/d|W=150                                                           
+ 52CR  L 5423      15                                  (2)                      
+ 52CR cL $d|s/d|W=97                                                            
+ 52CR  L 5443      20                                                           
+ 52CR cL $d|s/d|W=14                                                            
+ 52CR  L 5600      15                                   0                       
+ 52CR cL $d|s/d|W=43                                                            
+ 52CR  L 5755      15                                   0                       
+ 52CR cL $d|s/d|W=82                                                            
+ 52CR  L 5869      20                                  (2)                      
+ 52CR cL $d|s/d|W=8                                                             
+ 52CR  L 5973      15                                  (2)                      
+ 52CR cL $d|s/d|W=49                                                            
+ 52CR  L 6028      20                                                           
+ 52CR cL $d|s/d|W=22                                                            
+ 52CR  L 6069      20                                                           
+ 52CR cL $d|s/d|W=12                                                            
+ 52CR  L 6154      20                                   2                       
+ 52CR cL $d|s/d|W=44                                                            
 
  52CR    50CR(A,2HE)                   1990FI07                  15NDS    201509
  52CR  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
@@ -7438,7 +7543,6 @@
  52MN cL E(Q)      Level reported by 1973Gu14 only.                             
  52MN cL E(D)      Doublet.                                                     
  52MN cL S         Peak differential cross section (arbitrary units) (1971Ha24).
- 52MN CL S$LABEL=DS/DW                                                          
  52MN cL L         From DWBA analyses. Values reported in more than one work    
  52MN2cL without contradiction are given without comment                        
  52MN cL L(R)      Reported by 1968Ra05 only.                                   
@@ -7449,74 +7553,121 @@
  52MN cL J         Based on the L value and ({+3}He,p) selection rule for a 0+  
  52MN2cL target by 1971Ha24, except as noted.                                   
  52MN cL J(U)      From 1973Gu14 based on L value.                              
- 52MN  L 381       10                                             52            
- 52MN  L 554       10                                            122            
- 52MN  L 828       10                                             60            
+ 52MN  L 381       10                                                           
+ 52MN cL $d|s/d|W=52                                                            
+ 52MN  L 554       10                                                           
+ 52MN cL $d|s/d|W=122                                                           
+ 52MN  L 828       10                                                           
+ 52MN cL $d|s/d|W=60                                                            
  52MN  L 850       30                                  2,(6)                    
  52MN2 L FLAG=QG                                                                
- 52MN  L 881       10                                             95            
+ 52MN  L 881       10                                                           
+ 52MN cL $d|s/d|W=95                                                            
  52MN  L 1240      30                                   6                       
  52MN2 L FLAG=QG                                                                
  52MN  L 1680      30                                   2                       
  52MN2 L FLAG=QG                                                                
  52MN  L 2130      30                                                       Q   
- 52MN  L 2345      10 (1+,2+,3+)                       (2)        74        H   
- 52MN  L 2471      10 0+,(1+)                           0       1149            
- 52MN  L 2634      10 1+                                0+2     3663            
+ 52MN  L 2345      10 (1+,2+,3+)                       (2)                  H   
+ 52MN cL $d|s/d|W=74                                                            
+ 52MN  L 2471      10 0+,(1+)                           0                       
+ 52MN cL $d|s/d|W=1149                                                          
+ 52MN  L 2634      10 1+                                0+2                     
+ 52MN cL $d|s/d|W=3663                                                          
  52MN cL L         from 1971Ha24, but 1968Ra05 report L=0, 1973Gu14 report      
  52MNxcL           L=2.                                                         
- 52MN  L 2677      10                                             69            
- 52MN  L 2714      10                                             39            
+ 52MN  L 2677      10                                                           
+ 52MN cL $d|s/d|W=69                                                            
+ 52MN  L 2714      10                                                           
+ 52MN cL $d|s/d|W=39                                                            
  52MN  L 2788      10                                                       A   
  52MN  L 2803      10                                                       A   
- 52MN  L 2859      10                                            180            
- 52MN  L 2873      10                                            180            
- 52MN  L 2903      10 0+,1+                             0        218        H   
- 52MN  L 2929      10 0+,1+                             0       1520            
+ 52MN  L 2859      10                                                           
+ 52MN cL $d|s/d|W=180                                                           
+ 52MN  L 2873      10                                                           
+ 52MN cL $d|s/d|W=180                                                           
+ 52MN  L 2903      10 0+,1+                             0                   H   
+ 52MN cL $d|s/d|W=218                                                           
+ 52MN  L 2929      10 0+,1+                             0                       
+ 52MN cL $d|s/d|W=1520                                                          
  52MN cL           T=2                                                          
  52MN cL           IAS ({+52}Cr g.s.) (1968Ra05,1971Ha24).                      
- 52MN  L 2972      10 6+,(5+,7+)                        6         47            
+ 52MN  L 2972      10 6+,(5+,7+)                        6                       
+ 52MN cL $d|s/d|W=47                                                            
  52MN2 L FLAG=GU                                                                
- 52MN  L 3213      10 0+,1+                             0        228        H   
- 52MN  L 3245      10                                  (0+2)     312        R   
- 52MN  L 3296      10                                  (2)        74        H   
- 52MN  L 3337      10                                             70            
- 52MN  L 3418      10 1+,2+,3+                           2        184       H   
- 52MN  L 3480      10                                            244            
- 52MN  L 3575      10 0+,1+                             0        497        D   
- 52MN  L 3776      10 1+,2+,3+                          2        315            
- 52MN  L 3885      10                                             85            
+ 52MN  L 3213      10 0+,1+                             0                   H   
+ 52MN cL $d|s/d|W=228                                                           
+ 52MN  L 3245      10                                  (0+2)                R   
+ 52MN cL $d|s/d|W=312                                                           
+ 52MN  L 3296      10                                  (2)                  H   
+ 52MN cL $d|s/d|W=74                                                            
+ 52MN  L 3337      10                                                           
+ 52MN cL $d|s/d|W=70                                                            
+ 52MN  L 3418      10 1+,2+,3+                           2                  H   
+ 52MN cL $d|s/d|W=184                                                           
+ 52MN  L 3480      10                                                           
+ 52MN cL $d|s/d|W=244                                                           
+ 52MN  L 3575      10 0+,1+                             0                   D   
+ 52MN cL $d|s/d|W=497                                                           
+ 52MN  L 3776      10 1+,2+,3+                          2                       
+ 52MN cL $d|s/d|W=315                                                           
+ 52MN  L 3885      10                                                           
+ 52MN cL $d|s/d|W=85                                                            
  52MN cL           1971Ha24 report L=(4), 1973Gu14 report L=0+2.                
- 52MN  L 3975      10 1+                                0+2      169            
+ 52MN  L 3975      10 1+                                0+2                     
+ 52MN cL $d|s/d|W=169                                                           
  52MN2 L FLAG=GU                                                                
- 52MN  L 4136      10 (3+)                              2        135            
+ 52MN  L 4136      10 (3+)                              2                       
+ 52MN cL $d|s/d|W=135                                                           
  52MN2 L FLAG=GU                                                                
- 52MN  L 4237      10                                            258            
- 52MN  L 4281      10 1+,2+,3+                          2        245        H   
- 52MN  L 4314      10                                            146        D   
- 52MN  L 4375      10 1+                                0+2     1224            
- 52MN  L 4439      10 1+,2+,3+                           2       204        H   
- 52MN  L 4461      10                                             51            
- 52MN  L 4500      10 1+                                0+2      418        H   
- 52MN  L 4679      10                                            109            
- 52MN  L 4704      10                                            185            
- 52MN  L 4837      10 0+,1+                              0       250            
- 52MN  L 4953      10 1+                                0+2      259            
+ 52MN  L 4237      10                                                           
+ 52MN cL $d|s/d|W=258                                                           
+ 52MN  L 4281      10 1+,2+,3+                          2                   H   
+ 52MN cL $d|s/d|W=245                                                           
+ 52MN  L 4314      10                                                       D   
+ 52MN cL $d|s/d|W=146                                                           
+ 52MN  L 4375      10 1+                                0+2                     
+ 52MN cL $d|s/d|W=1224                                                          
+ 52MN  L 4439      10 1+,2+,3+                           2                  H   
+ 52MN cL $d|s/d|W=204                                                           
+ 52MN  L 4461      10                                                           
+ 52MN cL $d|s/d|W=51                                                            
+ 52MN  L 4500      10 1+                                0+2                 H   
+ 52MN cL $d|s/d|W=418                                                           
+ 52MN  L 4679      10                                                           
+ 52MN cL $d|s/d|W=109                                                           
+ 52MN  L 4704      10                                                           
+ 52MN cL $d|s/d|W=185                                                           
+ 52MN  L 4837      10 0+,1+                              0                      
+ 52MN cL $d|s/d|W=250                                                           
+ 52MN  L 4953      10 1+                                0+2                     
+ 52MN cL $d|s/d|W=259                                                           
  52MN2 L FLAG=DGU                                                               
- 52MN  L 5043      10                                            175            
- 52MN  L 5069      10                                            172            
- 52MN  L 5313      10                                            149            
- 52MN  L 5403      10                                            268            
+ 52MN  L 5043      10                                                           
+ 52MN cL $d|s/d|W=175                                                           
+ 52MN  L 5069      10                                                           
+ 52MN cL $d|s/d|W=172                                                           
+ 52MN  L 5313      10                                                           
+ 52MN cL $d|s/d|W=149                                                           
+ 52MN  L 5403      10                                                           
+ 52MN cL $d|s/d|W=268                                                           
  52MN cL           1968Ra05 report L=(0+2), 1973Gu14 report L=2.                
- 52MN  L 5466      10                                            463            
- 52MN  L 5491      10 0+,1+                               0      2169           
+ 52MN  L 5466      10                                                           
+ 52MN cL $d|s/d|W=463                                                           
+ 52MN  L 5491      10 0+,1+                               0                     
+ 52MN cL $d|s/d|W=2169                                                          
  52MN cL           T=(2)                                                        
  52MN cL           IAS( {+52}Cr 2647 keV level) (1971Ha24)?.                    
- 52MN  L 5751      10                                            650            
- 52MN  L 5782      10                                            783            
- 52MN  L 5809      10                                            345            
- 52MN  L 5840      10                                            746            
- 52MN  L 5874      10 1+,2+,3+                           2       311            
+ 52MN  L 5751      10                                                           
+ 52MN cL $d|s/d|W=650                                                           
+ 52MN  L 5782      10                                                           
+ 52MN cL $d|s/d|W=783                                                           
+ 52MN  L 5809      10                                                           
+ 52MN cL $d|s/d|W=345                                                           
+ 52MN  L 5840      10                                                           
+ 52MN cL $d|s/d|W=746                                                           
+ 52MN  L 5874      10 1+,2+,3+                           2                      
+ 52MN cL $d|s/d|W=311                                                           
 
  52MN    50CR(A,PNG),51V(A,3NG)        1977EV03,1987BA72         15NDS    201509
  52MN  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
@@ -7886,48 +8037,80 @@
  52MN cL J         Identified by 1975Gu05 as having wavefunction dominated      
  52MN2cL by configuration=(1f{-7/2}){+-4}                                       
  52MN cL S         Peak cross section, |mb/sr. |D|s|?|+20%.                     
- 52MN CL S$LABEL=DS/DW                                                          
- 52MN  L 0           6+                                 6         3             
+ 52MN  L 0           6+                                 6                       
+ 52MN cL $d|s/d|W=3                                                             
  52MN2 L ISPIN=1                                                                
  52MN cL           IAS ({+52}Fe 5659-keV level)                                 
- 52MN  L 374         2+                                 2        31             
+ 52MN  L 374         2+                                 2                       
+ 52MN cL $d|s/d|W=31                                                            
  52MN2 L ISPIN=1                                                                
  52MN cL           IAS ({+52}Fe 6047-keV level)                                 
- 52MN  L 541         1+                                0+2        9.5           
- 52MN  L 728         4+                                 4         9             
+ 52MN  L 541         1+                                0+2                      
+ 52MN cL $d|s/d|W=9.5                                                           
+ 52MN  L 728         4+                                 4                       
+ 52MN cL $d|s/d|W=9                                                             
  52MN2 L ISPIN=1                                                                
  52MN cL           IAS ({+52}Fe 6422-keV level)                                 
- 52MN  L 820         3+                                2+4       14.5           
- 52MN  L 867         7+                                 6        25             
- 52MN  L 1252        5+                                 4        11.5           
- 52MN  L 1680                                           4         1.4           
- 52MN  L 1953        6+                                 6         1.2           
- 52MN  L 2047        4+                                 4         1.3           
- 52MN  L 2130                                           4         1.9           
- 52MN  L 2248                                           4         2.2           
- 52MN  L 2337                                          (2)        1             
- 52MN  L 2476                                                    29             
- 52MN  L 2629                                          0+2       34             
- 52MN  L 2712                                           6         5.5           
- 52MN  L 2787                                          (4)       20             
- 52MN  L 2850                                                    33             
- 52MN  L 2923                                           0        80             
+ 52MN  L 820         3+                                2+4                      
+ 52MN cL $d|s/d|W=14.5                                                          
+ 52MN  L 867         7+                                 6                       
+ 52MN cL $d|s/d|W=25                                                            
+ 52MN  L 1252        5+                                 4                       
+ 52MN cL $d|s/d|W=11.5                                                          
+ 52MN  L 1680                                           4                       
+ 52MN cL $d|s/d|W=1.4                                                           
+ 52MN  L 1953        6+                                 6                       
+ 52MN cL $d|s/d|W=1.2                                                           
+ 52MN  L 2047        4+                                 4                       
+ 52MN cL $d|s/d|W=1.3                                                           
+ 52MN  L 2130                                           4                       
+ 52MN cL $d|s/d|W=1.9                                                           
+ 52MN  L 2248                                           4                       
+ 52MN cL $d|s/d|W=2.2                                                           
+ 52MN  L 2337                                          (2)                      
+ 52MN cL $d|s/d|W=1                                                             
+ 52MN  L 2476                                                                   
+ 52MN cL $d|s/d|W=29                                                            
+ 52MN  L 2629                                          0+2                      
+ 52MN cL $d|s/d|W=34                                                            
+ 52MN  L 2712                                           6                       
+ 52MN cL $d|s/d|W=5.5                                                           
+ 52MN  L 2787                                          (4)                      
+ 52MN cL $d|s/d|W=20                                                            
+ 52MN  L 2850                                                                   
+ 52MN cL $d|s/d|W=33                                                            
+ 52MN  L 2923                                           0                       
+ 52MN cL $d|s/d|W=80                                                            
  52MN2 L ISPIN=2                                                                
  52MN cL           IAS ({+52}Cr g.s.) (1975Gu05).                               
- 52MN  L 2968                                          (1)       36             
- 52MN  L 3022                                           4        50             
- 52MN  L 3097                                           4         3             
- 52MN  L 3196                                           6         3.3           
- 52MN  L 3228                                           4         1.8           
- 52MN  L 3330                                          (3)       22             
- 52MN  L 3380                                          (2+4)      8.8           
- 52MN  L 3420                                           4        27             
- 52MN  L 3500                                           4        11             
- 52MN  L 3567                                          0+2       10             
- 52MN  L 3635                                                     4.7           
- 52MN  L 3660                                                     6.5           
- 52MN  L 3711                                          (3)        3.2           
- 52MN  L 3742                                                     3.2           
+ 52MN  L 2968                                          (1)                      
+ 52MN cL $d|s/d|W=36                                                            
+ 52MN  L 3022                                           4                       
+ 52MN cL $d|s/d|W=50                                                            
+ 52MN  L 3097                                           4                       
+ 52MN cL $d|s/d|W=3                                                             
+ 52MN  L 3196                                           6                       
+ 52MN cL $d|s/d|W=3.3                                                           
+ 52MN  L 3228                                           4                       
+ 52MN cL $d|s/d|W=1.8                                                           
+ 52MN  L 3330                                          (3)                      
+ 52MN cL $d|s/d|W=22                                                            
+ 52MN  L 3380                                          (2+4)                    
+ 52MN cL $d|s/d|W=8.8                                                           
+ 52MN  L 3420                                           4                       
+ 52MN cL $d|s/d|W=27                                                            
+ 52MN  L 3500                                           4                       
+ 52MN cL $d|s/d|W=11                                                            
+ 52MN  L 3567                                          0+2                      
+ 52MN cL $d|s/d|W=10                                                            
+ 52MN  L 3635                                                                   
+ 52MN cL $d|s/d|W=4.7                                                           
+ 52MN  L 3660                                                                   
+ 52MN cL $d|s/d|W=6.5                                                           
+ 52MN  L 3711                                          (3)                      
+ 52MN cL $d|s/d|W=3.2                                                           
+ 52MN  L 3742                                                                   
+ 52MN cL $d|s/d|W=3.2                                                           
 
  52MN    54FE(D,A)                     1973DE03,1973GA07         15NDS    201509
  52MN  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
@@ -7953,7 +8136,6 @@
  52MN cL E(E),L(F)$From 1973Ga07.                                               
  52MN cL S         Cross section (30|') in |mb/sr, from 1973De03.               
  52MN2cL |D(d|s/d|W)|?25%                                                       
- 52MN CL S$LABEL=DS/DW                                                          
  52MN cL L         From 1973De03, except as noted.  L-value assignments         
  52MN2cL are from DWBA analysis.                                                
  52MN cL L(H)      1973Ga07 report L=5,6 for E=3647.                            
@@ -7961,75 +8143,112 @@
  52MN2cL Also see comments above on even-odd effects in                         
  52MN3cL configuration=({+1}f{-7/2}){+-4}, seniority=2 states                   
  52MNxcL (1973De03,1973Ga07).                                                   
- 52MN  L 0           (6+)                              (6)        3.0           
- 52MN  L 378        1(2+)                              (2)        1.6           
- 52MN  L 546        1(1+)                              0+2        10            
+ 52MN  L 0           (6+)                              (6)                      
+ 52MN cL $d|s/d|W=3.0                                                           
+ 52MN  L 378        1(2+)                              (2)                      
+ 52MN cL $d|s/d|W=1.6                                                           
+ 52MN  L 546        1(1+)                              0+2                      
+ 52MN cL $d|s/d|W=10                                                            
  52MN cL L         From 1972Ke04. 1973De03 reported L=(2).                      
- 52MN  L 732        1 4+                                4         2.3           
- 52MN  L 826        1 3+                               2+4       27             
+ 52MN  L 732        1 4+                                4                       
+ 52MN cL $d|s/d|W=2.3                                                           
+ 52MN  L 826        1 3+                               2+4                      
+ 52MN cL $d|s/d|W=27                                                            
  52MN cL L         From 1973Ga07 and 1972Ke04. 1973De03 reported L=2.           
- 52MN  L 870        1 7+                                6       250             
- 52MN  L 1252       1 5+                               4+6       82             
+ 52MN  L 870        1 7+                                6                       
+ 52MN cL $d|s/d|W=250                                                           
+ 52MN  L 1252       1 5+                               4+6                      
+ 52MN cL $d|s/d|W=82                                                            
  52MN cL L         from 1973De03 and 1972Ke04. 1973Ga07 and 1971Gu03 reported   
  52MNxcL L=4.                                                                   
- 52MN  L 1646       2                                             1.3     AP    
- 52MN  L 1683       13+,4+,5+                           4         8.5           
+ 52MN  L 1646       2                                                           
+ 52MN cL $d|s/d|W=1.3 {IAP}                                                     
+ 52MN  L 1683       13+,4+,5+                           4                       
+ 52MN cL $d|s/d|W=8.5                                                           
  52MN cL L         from 1973De03, 1973Ga07 and 1971Gu03. 1972Ke04 reported      
  52MNxcL L=2+4.                                                                 
- 52MN  L 1954       25+,6+,7+                           6         3.4           
- 52MN  L 2046      4                                              2.5     AP    
- 52MN  L 2130      5                                             11             
+ 52MN  L 1954       25+,6+,7+                           6                       
+ 52MN cL $d|s/d|W=3.4                                                           
+ 52MN  L 2046      4                                                            
+ 52MN cL $d|s/d|W=2.5 {IAP}                                                     
+ 52MN  L 2130      5                                                            
+ 52MN cL $d|s/d|W=11                                                            
  52MN cL L         1973De03 assigned L=4. 1973Ga07 assigned L=0+2,              
  52MN2cL 1971Gu03 assigned L=(2).                                               
- 52MN  L 2252      2 3+,4+,5+                           4         9.8           
- 52MN  L 2285      5                                              2.5     AP    
- 52MN  L 2338      2                                              5.0           
+ 52MN  L 2252      2 3+,4+,5+                           4                       
+ 52MN cL $d|s/d|W=9.8                                                           
+ 52MN  L 2285      5                                                            
+ 52MN cL $d|s/d|W=2.5 {IAP}                                                     
+ 52MN  L 2338      2                                                            
+ 52MN cL $d|s/d|W=5.0                                                           
  52MN cL L         1973De03 assigned L=2,3. 1973Ga07 assigned L=0+2.            
- 52MN  L 2475      2                                             22             
+ 52MN  L 2475      2                                                            
+ 52MN cL $d|s/d|W=22                                                            
  52MN cL L         1973De03 assigned L=0+2 or L=1. 1973Ga07 assigned L=3.       
  52MN2cL 1971Gu03 assigned L=0, 1972Ke04 assigned L=1+3.                        
- 52MN  L 2629      3  1+                               0+2       40             
- 52MN  L 2711      3                                   (5)       56             
+ 52MN  L 2629      3  1+                               0+2                      
+ 52MN cL $d|s/d|W=40                                                            
+ 52MN  L 2711      3                                   (5)                      
+ 52MN cL $d|s/d|W=56                                                            
  52MN cL L         1973Ga07 and 1972Ke04 assigned L=5, 1971Gu03                 
  52MN2cL assigned L=(3)                                                         
- 52MN  L 2796      3 1+,2+,3+                           2        21             
+ 52MN  L 2796      3 1+,2+,3+                           2                       
+ 52MN cL $d|s/d|W=21                                                            
  52MN  L 2848      3                                                            
  52MN  L 2858      5                                                            
  52MN cL S         1973De03 reported combined d|s/d|W=97 (|mb/sr) for           
  52MNxcL unresolved 2848+2858 pair.                                             
- 52MN  L 2903      5                                             21             
+ 52MN  L 2903      5                                                            
+ 52MN cL $d|s/d|W=21                                                            
  52MN cL           1973Ga07 assigned L=5. 1972Ke04 assigned L=(2).              
- 52MN  L 2955      5                                              2.5           
+ 52MN  L 2955      5                                                            
+ 52MN cL $d|s/d|W=2.5                                                           
  52MN  L 2973      4                                                            
  52MN  L 2982      3                                                            
  52MN cL S         1973De03 reported d|s/d|W=4.4 for unresolved 2973+2982 pair. 
- 52MN  L 3106      4                                              5.0           
+ 52MN  L 3106      4                                                            
+ 52MN cL $d|s/d|W=5.0                                                           
  52MN cL           1973De03 reported L=(2) and 1973Ga07 report L=(5)            
  52MN2cL           for E=3080.                                                  
- 52MN  L 3199      3                                             11             
+ 52MN  L 3199      3                                                            
+ 52MN cL $d|s/d|W=11                                                            
  52MN cL L         1973De03 assigned L=4. 1972Ke04 assigned L=0.                
- 52MN  L 3226      4                                   4(+6)     12             
- 52MN  L 3297      5                                   (2)        3.0     AP    
+ 52MN  L 3226      4                                   4(+6)                    
+ 52MN cL $d|s/d|W=12                                                            
+ 52MN  L 3297      5                                   (2)                      
+ 52MN cL $d|s/d|W=3.0 {IAP}                                                     
  52MN cL L         from 1972Ke04.                                               
- 52MN  L 3333      3                                             26             
+ 52MN  L 3333      3                                                            
+ 52MN cL $d|s/d|W=26                                                            
  52MN cL L         1973De03 assigned L=(2+4). 1973Ga07 assigned L=3.            
- 52MN  L 3386      3                                   (2+4)     11             
- 52MN  L 3423      3                                    3       110             
+ 52MN  L 3386      3                                   (2+4)                    
+ 52MN cL $d|s/d|W=11                                                            
+ 52MN  L 3423      3                                    3                       
+ 52MN cL $d|s/d|W=110                                                           
  52MN cL L         from 1973Ga07.                                               
- 52MN  L 3506      3                                   4,5       46         F   
+ 52MN  L 3506      3                                   4,5                  F   
+ 52MN cL $d|s/d|W=46                                                            
  52MN cL L         1973De07 assigned L=4.                                       
- 52MN  L 3573      5  1+                                0        17             
+ 52MN  L 3573      5  1+                                0                       
+ 52MN cL $d|s/d|W=17                                                            
  52MN cL L         from 1973De03, 1972Ke04. 1973Ga07 assigned L=0+2. 1971Gu03   
  52MNxcL assigned L=(3).                                                        
- 52MN  L 3620      6                                              3.9           
- 52MN  L 3640      6                                             15         H   
- 52MN  L 3655      6                                             15         H   
- 52MN  L 3706      6                                              5.6           
- 52MN  L 3738      4                                   4         16             
+ 52MN  L 3620      6                                                            
+ 52MN cL $d|s/d|W=3.9                                                           
+ 52MN  L 3640      6                                                        H   
+ 52MN cL $d|s/d|W=15                                                            
+ 52MN  L 3655      6                                                        H   
+ 52MN cL $d|s/d|W=15                                                            
+ 52MN  L 3706      6                                                            
+ 52MN cL $d|s/d|W=5.6                                                           
+ 52MN  L 3738      4                                   4                        
+ 52MN cL $d|s/d|W=16                                                            
  52MN cL L         from 1973De03, 1971Gu03. 1973Ga07 assigned L=2.              
- 52MN  L 3898      4                                             12             
+ 52MN  L 3898      4                                                            
+ 52MN cL $d|s/d|W=12                                                            
  52MN cL L         1973De03 assigned L=(2). 1973Ga07 assigned L=5.              
- 52MN  L 3936      4                                              3.7           
+ 52MN  L 3936      4                                                            
+ 52MN cL $d|s/d|W=3.7                                                           
  52MN  L 3973      6                                                            
  52MN  L 3987      6                                                            
  52MN cL S         1973De03 reported d|s/d|W=10 (|mb/sr) for unresolved pair    
@@ -8037,10 +8256,13 @@
  52MN cL L         1973Ga07 assigned L=0+2 to level at 3984 {I10}.              
  52MN  L 4061      4                                                            
  52MN  L 4129      8 3+,4+,5+                          4                        
- 52MN  L 4235      8                                   6,5        19        F   
- 52MN  L 4281      8                                              18            
+ 52MN  L 4235      8                                   6,5                  F   
+ 52MN cL $d|s/d|W=19                                                            
+ 52MN  L 4281      8                                                            
+ 52MN cL $d|s/d|W=18                                                            
  52MN cL           1973De03 assigned L=(2). 1973Ga07 assigned L=5.              
- 52MN  L 4377      8  1+                               0+2        20            
+ 52MN  L 4377      8  1+                               0+2                      
+ 52MN cL $d|s/d|W=20                                                            
  52MN  L 4450      10                                   4                       
  52MN2 L FLAG=EF                                                                
  52MN  L 4500      10                                   3                       
@@ -8954,53 +9176,74 @@
  52FE2c  and classification of 0+ states in terms of pairing-vibration model    
  52FE3c  also undertaken by 1972Ev02. See these works for details.              
  52FE c  All data are from 1975Bo14, except as noted.                           
- 52FE CL S$LABEL=DS/DW                                                          
  52FE cL S         d|s/d|W (|mb/sr c.m.) at |q=0|' for L=0, |q=20|'             
  52FE2cL for L=2, |q=25|' for L=3, |q=35|' for L=4.                             
- 52FE  L 0.0                                            0       620       20    
- 52FE  L 840       30                                   2        70       10    
- 52FE  L 2360      50                                   4        14        3    
- 52FE  L 2750      30                                   2        28        5    
- 52FE  L 3590      30                                   4        40        5    
- 52FE  L 4160      20                                   0       230       15    
- 52FE  L 4430      30                                   2        54       15    
- 52FE  L 5360      30                                   0        19        5    
- 52FE  L 5760      20                                   0       180       20    
- 52FE  L 5820      30                                   2        28       10    
- 52FE  L 6070      30                                  (2)       30        7    
- 52FE  L 6520      30                                   3        52        7    
- 52FE  L 6700      30                                   2        75       10    
+ 52FE  L 0.0                                            0                       
+ 52FE cL $d|s/d|W=620 {I20}                                                     
+ 52FE  L 840       30                                   2                       
+ 52FE cL $d|s/d|W=70 {I10}                                                      
+ 52FE  L 2360      50                                   4                       
+ 52FE cL $d|s/d|W=14 {I3}                                                       
+ 52FE  L 2750      30                                   2                       
+ 52FE cL $d|s/d|W=28 {I5}                                                       
+ 52FE  L 3590      30                                   4                       
+ 52FE cL $d|s/d|W=40 {I5}                                                       
+ 52FE  L 4160      20                                   0                       
+ 52FE cL $d|s/d|W=230 {I15}                                                     
+ 52FE  L 4430      30                                   2                       
+ 52FE cL $d|s/d|W=54 {I15}                                                      
+ 52FE  L 5360      30                                   0                       
+ 52FE cL $d|s/d|W=19 {I5}                                                       
+ 52FE  L 5760      20                                   0                       
+ 52FE cL $d|s/d|W=180 {I20}                                                     
+ 52FE  L 5820      30                                   2                       
+ 52FE cL $d|s/d|W=28 {I10}                                                      
+ 52FE  L 6070      30                                  (2)                      
+ 52FE cL $d|s/d|W=30 {I7}                                                       
+ 52FE  L 6520      30                                   3                       
+ 52FE cL $d|s/d|W=52 {I7}                                                       
+ 52FE  L 6700      30                                   2                       
+ 52FE cL $d|s/d|W=75 {I10}                                                      
  52FE  L 7120      50                                                           
  52FE  L 7280      50                                                           
- 52FE  L 7470      30                                   2        25        5    
+ 52FE  L 7470      30                                   2                       
+ 52FE cL $d|s/d|W=25 {I5}                                                       
  52FE  L 7640      50                                                           
  52FE  L 7820      50                                                           
- 52FE  L 8050      20                                   0       690       40    
+ 52FE  L 8050      20                                   0                       
+ 52FE cL $d|s/d|W=690 {I40}                                                     
  52FE2 L ISPIN=1                                                                
  52FE cL           Identified as IAS ({+52}Mn 2474 keV), see 1975Bo14 and       
  52FExcL 1975Al05.                                                              
- 52FE  L 8360      20                                   2       140       15    
+ 52FE  L 8360      20                                   2                       
+ 52FE cL $d|s/d|W=140 {I15}                                                     
  52FE2 L ISPIN=1                                                                
  52FE cL           Identified as IAS ({+52}Mn 2796 keV)                         
- 52FE  L 8570      20                                   0       420       50    
+ 52FE  L 8570      20                                   0                       
+ 52FE cL $d|s/d|W=420 {I50}                                                     
  52FE2 L ISPIN=2                                                                
  52FE cL           Identified as IAS ({+52}Mn 2926 keV, {+52}Cr g.s.)           
- 52FE  L 9010      30                                   2        68       10    
+ 52FE  L 9010      30                                   2                       
+ 52FE cL $d|s/d|W=68 {I10}                                                      
  52FE  L 9130      50                                                           
  52FE  L 9250      50                                                           
  52FE  L 9470      50                                                           
  52FE  L 9770      50                                                           
- 52FE  L 10060     30                                   2        55        7    
+ 52FE  L 10060     30                                   2                       
+ 52FE cL $d|s/d|W=55 {I7}                                                       
  52FE2 L ISPIN=2                                                                
  52FE cL           Identified as IAS ({+52}Mn 4439 keV, {+52}Cr 1434 keV)       
- 52FE  L 10310     20                                   0        95        7    
+ 52FE  L 10310     20                                   0                       
+ 52FE cL $d|s/d|W=95 {I7}                                                       
  52FE  L 10810     50                                                           
- 52FE  L 10990     20                                   0       185       15    
+ 52FE  L 10990     20                                   0                       
+ 52FE cL $d|s/d|W=185 {I15}                                                     
  52FE2 L ISPIN=2                                                                
  52FE cL           Identified as IAS ({+52}Mn 5491 keV, {+52}Cr 2647 keV)       
  52FE  L 11440     50                                                           
  52FE  L 11640     50                                                           
- 52FE  L 11780     30                                   2        60       10    
+ 52FE  L 11780     30                                   2                       
+ 52FE cL $d|s/d|W=60 {I10}                                                      
  52FE2 L ISPIN=2                                                                
  52FE cL           Identified as IAS ({+52}Cr 3162 keV)                         
 
@@ -9099,123 +9342,205 @@
  52FE cL L         Assignments based on analysis of angular distribution data   
  52FE2cL of 1977Su01 and 1978De18. Both works also include DWBA fits with       
  52FE3cL assumed shell-model configurations.                                    
- 52FE CL S$LABEL=(SIGMA/2PI)(UB)                                                
  52FE cL S$From 1978De18.                                                       
- 52FE  L 0                                              0        13.4           
- 52FE  L 850       5                                    2         6.0           
- 52FE  L 2385      5                                    4         1.5           
- 52FE  L 2762      5                                    (2)       0.27          
- 52FE  L 3583      5                                    4         1.3           
+ 52FE  L 0                                              0                       
+ 52FE cL $(|s/2|p)(|mb)=13.4                                                    
+ 52FE  L 850       5                                    2                       
+ 52FE cL $(|s/2|p)(|mb)=6.0                                                     
+ 52FE  L 2385      5                                    4                       
+ 52FE cL $(|s/2|p)(|mb)=1.5                                                     
+ 52FE  L 2762      5                                    (2)                     
+ 52FE cL $(|s/2|p)(|mb)=0.27                                                    
+ 52FE  L 3583      5                                    4                       
+ 52FE cL $(|s/2|p)(|mb)=1.3                                                     
  52FE cL L         from 1978De18 and 1977Su01. 1971Vi03 assigned L=2.           
- 52FE  L 4142      10                                   0         0.57          
- 52FE  L 4326      8                                              0.55          
- 52FE  L 4400      5                                    3         6.7           
+ 52FE  L 4142      10                                   0                       
+ 52FE cL $(|s/2|p)(|mb)=0.57                                                    
+ 52FE  L 4326      8                                                            
+ 52FE cL $(|s/2|p)(|mb)=0.55                                                    
+ 52FE  L 4400      5                                    3                       
+ 52FE cL $(|s/2|p)(|mb)=6.7                                                     
  52FE cL L         from 1978De18 and 1977Su01. 1971Vi03 assigned L=4.           
- 52FE  L 4456      8                                    2         0.44          
- 52FE  L 4869      15                                  (5,6)      0.44          
+ 52FE  L 4456      8                                    2                       
+ 52FE cL $(|s/2|p)(|mb)=0.44                                                    
+ 52FE  L 4869      15                                  (5,6)                    
+ 52FE cL $(|s/2|p)(|mb)=0.44                                                    
  52FE cL L$1971Vi03 assigned L=(5), 1977Su01 assigned L=(5,6).                  
- 52FE  L 4896      15                                             0.11          
- 52FE  L 5134      8                                    5         2.7           
+ 52FE  L 4896      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.11                                                    
+ 52FE  L 5134      8                                    5                       
+ 52FE cL $(|s/2|p)(|mb)=2.7                                                     
  52FE cL L         from 1978De18. 1971Vi03 assigned L=(3).                      
- 52FE  L 5328      8                                    4         0.92          
- 52FE  L 5363      5                                    0         3.1           
- 52FE  L 5439      15                                             0.32          
- 52FE  L 5483      20                                   4         0.11          
- 52FE  L 5529      20                                   4         0.10          
- 52FE  L 5563      8                                   (3)        0.25          
- 52FE  L 5652      8                                    6         1.6           
+ 52FE  L 5328      8                                    4                       
+ 52FE cL $(|s/2|p)(|mb)=0.92                                                    
+ 52FE  L 5363      5                                    0                       
+ 52FE cL $(|s/2|p)(|mb)=3.1                                                     
+ 52FE  L 5439      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.32                                                    
+ 52FE  L 5483      20                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=0.11                                                    
+ 52FE  L 5529      20                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=0.10                                                    
+ 52FE  L 5563      8                                   (3)                      
+ 52FE cL $(|s/2|p)(|mb)=0.25                                                    
+ 52FE  L 5652      8                                    6                       
+ 52FE cL $(|s/2|p)(|mb)=1.6                                                     
  52FE2 L ISPIN=1 (1978De18)                                                     
  52FE cL           Identified as IAS ({+52}Mn g.s.), see 1978De18, 1977Su01,    
  52FExcL 1971Vi03.                                                              
- 52FE  L 5718       8                                   0         0.66          
- 52FE  L 5792      10                                             0.48          
- 52FE  L 5829       5                                   2         0.88          
- 52FE  L 5965      15                                   4         0.26          
- 52FE  L 6034      5                                    2         3.9       Q   
+ 52FE  L 5718       8                                   0                       
+ 52FE cL $(|s/2|p)(|mb)=0.66                                                    
+ 52FE  L 5792      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.48                                                    
+ 52FE  L 5829       5                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=0.88                                                    
+ 52FE  L 5965      15                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=0.26                                                    
+ 52FE  L 6034      5                                    2                   Q   
+ 52FE cL $(|s/2|p)(|mb)=3.9                                                     
  52FE2 L ISPIN=1 (1978De18)                                                     
- 52FE  L 6044      5                                    2         2.6       Q   
+ 52FE  L 6044      5                                    2                   Q   
+ 52FE cL $(|s/2|p)(|mb)=2.6                                                     
  52FE2 L ISPIN=1 (1978De18)                                                     
- 52FE  L 6174      15                                  (6)        0.23          
- 52FE  L 6231      15                                             0.15          
- 52FE  L 6416      5                                    4         4.7           
+ 52FE  L 6174      15                                  (6)                      
+ 52FE cL $(|s/2|p)(|mb)=0.23                                                    
+ 52FE  L 6231      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.15                                                    
+ 52FE  L 6416      5                                    4                       
+ 52FE cL $(|s/2|p)(|mb)=4.7                                                     
  52FE2 L ISPIN=1 (1978De18,1977Su01,1978Ko27)                                   
  52FE cL           This level appears to correspond to 6390 keV {I20} level     
  52FE2cL of 1977Su01 and 6380 keV {I30} level of 1971Vi03. 1977Su01 and         
  52FE3cL 1978De18 assigned L=4. 1971Vi03 assigned L=5.                          
- 52FE  L 6454      15                                             0.49          
- 52FE  L 6483       5                                   2         0.85          
- 52FE  L 6531      10                                             0.27          
- 52FE  L 6564       8                                             0.39          
- 52FE  L 6634      10                                  (0)        0.25          
- 52FE  L 6714       8                                             0.65          
+ 52FE  L 6454      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.49                                                    
+ 52FE  L 6483       5                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=0.85                                                    
+ 52FE  L 6531      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.27                                                    
+ 52FE  L 6564       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.39                                                    
+ 52FE  L 6634      10                                  (0)                      
+ 52FE cL $(|s/2|p)(|mb)=0.25                                                    
+ 52FE  L 6714       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.65                                                    
  52FE cL L         L=2 for E=6670 (1971Vi03).                                   
  52FE  L 6744      15                                                           
- 52FE  L 6772      8                                    2         0.19          
- 52FE  L 6882      5                                    1         0.25          
- 52FE  L 6927      15                                   0         2.0           
- 52FE  L 7013       5                                   3         0.95          
- 52FE  L 7124      10                                  (4)        0.31          
- 52FE  L 7261      15                                  (6)        0.32          
- 52FE  L 7289       8                                             0.61          
- 52FE  L 7338      10                                             0.13          
- 52FE  L 7463       8                                   2         0.60          
- 52FE  L 7510      15                                             0.20          
- 52FE  L 7611      10                                   6         0.84          
+ 52FE  L 6772      8                                    2                       
+ 52FE cL $(|s/2|p)(|mb)=0.19                                                    
+ 52FE  L 6882      5                                    1                       
+ 52FE cL $(|s/2|p)(|mb)=0.25                                                    
+ 52FE  L 6927      15                                   0                       
+ 52FE cL $(|s/2|p)(|mb)=2.0                                                     
+ 52FE  L 7013       5                                   3                       
+ 52FE cL $(|s/2|p)(|mb)=0.95                                                    
+ 52FE  L 7124      10                                  (4)                      
+ 52FE cL $(|s/2|p)(|mb)=0.31                                                    
+ 52FE  L 7261      15                                  (6)                      
+ 52FE cL $(|s/2|p)(|mb)=0.32                                                    
+ 52FE  L 7289       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.61                                                    
+ 52FE  L 7338      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.13                                                    
+ 52FE  L 7463       8                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=0.60                                                    
+ 52FE  L 7510      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.20                                                    
+ 52FE  L 7611      10                                   6                       
+ 52FE cL $(|s/2|p)(|mb)=0.84                                                    
  52FE2 L ISPIN=1 (1978De18)                                                     
- 52FE  L 7636      15                                   4         0.73          
+ 52FE  L 7636      15                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=0.73                                                    
  52FE2 L ISPIN=1 (1978De18)                                                     
- 52FE  L 7787      10                                             0.26          
- 52FE  L 7817      15                                             0.16          
- 52FE  L 7935      10                                   2         0.60          
- 52FE  L 8037      15                                   0         0.17          
- 52FE  L 8067       8                                             0.23          
- 52FE  L 8097      10                                             0.32          
- 52FE  L 8122      15                                             0.13          
- 52FE  L 8146      10                                   3         0.18          
- 52FE  L 8184      10                                             0.27          
- 52FE  L 8207       8                                  (3)        0.54          
- 52FE  L 8240      10                                             0.72          
- 52FE  L 8327      10                                  (3)        0.64          
- 52FE  L 8354       5                                   2         1.6           
+ 52FE  L 7787      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.26                                                    
+ 52FE  L 7817      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.16                                                    
+ 52FE  L 7935      10                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=0.60                                                    
+ 52FE  L 8037      15                                   0                       
+ 52FE cL $(|s/2|p)(|mb)=0.17                                                    
+ 52FE  L 8067       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.23                                                    
+ 52FE  L 8097      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.32                                                    
+ 52FE  L 8122      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.13                                                    
+ 52FE  L 8146      10                                   3                       
+ 52FE cL $(|s/2|p)(|mb)=0.18                                                    
+ 52FE  L 8184      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.27                                                    
+ 52FE  L 8207       8                                  (3)                      
+ 52FE cL $(|s/2|p)(|mb)=0.54                                                    
+ 52FE  L 8240      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.72                                                    
+ 52FE  L 8327      10                                  (3)                      
+ 52FE cL $(|s/2|p)(|mb)=0.64                                                    
+ 52FE  L 8354       5                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=1.6                                                     
  52FE2 L ISPIN=(1) (1978De18)                                                   
- 52FE  L 8401       8                                   2         0.55          
- 52FE  L 8425      15                                             0.25          
+ 52FE  L 8401       8                                   2                       
+ 52FE cL $(|s/2|p)(|mb)=0.55                                                    
+ 52FE  L 8425      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.25                                                    
  52FE  L 8461      10                                                           
- 52FE  L 8511       8                                   4         0.76          
- 52FE  L 8535       5                                   4         2.7           
- 52FE  L 8561       5                                   0         7.3       D   
+ 52FE  L 8511       8                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=0.76                                                    
+ 52FE  L 8535       5                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=2.7                                                     
+ 52FE  L 8561       5                                   0                   D   
+ 52FE cL $(|s/2|p)(|mb)=7.3                                                     
  52FE2 L ISPIN=2 (1978De18)                                                     
  52FE cL           Identified as IAS ({+52}Cr g.s., {+52}Mn 2926 level). See    
  52FE2cL 1978De18, 1971Vi03, 1978Ko27.                                          
- 52FE  L 8618       8                                             0.55          
- 52FE  L 8661      15                                   (4)       0.27          
- 52FE  L 8677      10                                             0.34          
+ 52FE  L 8618       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.55                                                    
+ 52FE  L 8661      15                                   (4)                     
+ 52FE cL $(|s/2|p)(|mb)=0.27                                                    
+ 52FE  L 8677      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.34                                                    
  52FE  L 8727      15                                                           
- 52FE  L 8748      10                                    4        1.3           
+ 52FE  L 8748      10                                    4                      
+ 52FE cL $(|s/2|p)(|mb)=1.3                                                     
  52FE2 L ISPIN=(1) (1978De18)                                                   
- 52FE  L 8770      10                                   (3)       0.87          
- 52FE  L 8832      10                                             0.31          
+ 52FE  L 8770      10                                   (3)                     
+ 52FE cL $(|s/2|p)(|mb)=0.87                                                    
+ 52FE  L 8832      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.31                                                    
  52FE  L 8872      10                                                           
- 52FE  L 8900       8                                   (2)       0.44          
- 52FE  L 8936      10                                             0.35          
- 52FE  L 8962      10                                   (6)       2.2       E   
+ 52FE  L 8900       8                                   (2)                     
+ 52FE cL $(|s/2|p)(|mb)=0.44                                                    
+ 52FE  L 8936      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.35                                                    
+ 52FE  L 8962      10                                   (6)                 E   
+ 52FE cL $(|s/2|p)(|mb)=2.2                                                     
  52FE2 L ISPIN=(1) (1978De18)                                                   
  52FE  L 8985      10                                                           
- 52FE  L 9044      15                                             0.29          
- 52FE  L 9059      15                                             0.46          
- 52FE  L 9213       8                                             0.56          
- 52FE  L 9279       8                                   4         1.3           
+ 52FE  L 9044      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.29                                                    
+ 52FE  L 9059      15                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.46                                                    
+ 52FE  L 9213       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.56                                                    
+ 52FE  L 9279       8                                   4                       
+ 52FE cL $(|s/2|p)(|mb)=1.3                                                     
  52FE  L 9311       8                                                           
- 52FE  L 9338      10                                             0.76          
+ 52FE  L 9338      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.76                                                    
  52FE  L 9357      15                                                           
- 52FE  L 9458      10                                             0.36          
- 52FE  L 9497       8                                             0.57          
- 52FE  L 10006      5                                  (2)        1.4           
+ 52FE  L 9458      10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.36                                                    
+ 52FE  L 9497       8                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.57                                                    
+ 52FE  L 10006      5                                  (2)                      
+ 52FE cL $(|s/2|p)(|mb)=1.4                                                     
  52FE2 L ISPIN=(2) (1978De18)                                                   
  52FE cL           Identified as IAS ({+52}Cr 1434 keV, {+52}Mn 4390 keV), see  
  52FE2cL 1978De18 and 1971Vi03.                                                 
- 52FE  L 10049     10                                             0.56          
- 52FE  L 10332      5                                   0         1.5           
+ 52FE  L 10049     10                                                           
+ 52FE cL $(|s/2|p)(|mb)=0.56                                                    
+ 52FE  L 10332      5                                   0                       
+ 52FE cL $(|s/2|p)(|mb)=1.5                                                     
 
  52CO    52NI EC DECAY                 2007DO17,2013SU07,1994FA0615NDS    201509
  52CO  H TYP=FUL$AUT=YANG DONG, HUO JUNDE$CIT=NDS 128, 185 (2015)$              
