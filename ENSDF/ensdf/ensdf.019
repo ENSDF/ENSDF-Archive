@@ -1443,7 +1443,7 @@
  19O 2 H CUT=31-OCT-1994$                                                       
  19O   Q 4820      3 3956    3 17069   19-8965   3     2012WA38                 
  19O  cQ $Note: Current evaluation has used the following Q record              
- 19O  cQ $4819.6    293957.1  {I2817074}   20              1993Au05             
+ 19O 2cQ $ 4819.6    293957.1  {I2817074}   20              1993Au05            
  19O   XA19O B- DECAY                                                           
  19O   XB9BE(18O,8BE)                                                           
  19O   XC13C(7LI,P)                                                             
@@ -1852,17 +1852,26 @@
  19O   H TYP=FUL$AUT=TILLEY, WELLER, CHEVES, CHASTELER$CIT=NP A595, 1 (1995)$   
  19O 2 H CUT=31-OCT-1994$                                                       
  19O  c  Projectile: a energy: 65 MeV DWBA analysis                             
- 19O  CL S$LABEL=SIGMA INTEGRATED (mb)                                          
- 19O   L 0           5/2+                              2        2.60            
- 19O   L 100         3/2+                              2        0.19            
- 19O   L 1470        1/2+                              0        0.08            
- 19O   L 3070        3/2+                              2        0.03            
- 19O   L 3150        5/2+                              2        0.06            
- 19O   L 3240        3/2+                              2        0.05            
- 19O   L 4700        5/2+                              2        0.09            
- 19O   L 5330        3/2+                              2        0.18            
- 19O   L 5700        7/2-                              3        0.14            
- 19O   L 6270        7/2-                              3        0.31            
+ 19O   L 0           5/2+                              2                        
+ 19O  cL $|s=2.60                                                               
+ 19O   L 100         3/2+                              2                        
+ 19O  cL $|s=0.19                                                               
+ 19O   L 1470        1/2+                              0                        
+ 19O  cL $|s=0.08                                                               
+ 19O   L 3070        3/2+                              2                        
+ 19O  cL $|s=0.03                                                               
+ 19O   L 3150        5/2+                              2                        
+ 19O  cL $|s=0.06                                                               
+ 19O   L 3240        3/2+                              2                        
+ 19O  cL $|s=0.05                                                               
+ 19O   L 4700        5/2+                              2                        
+ 19O  cL $|s=0.09                                                               
+ 19O   L 5330        3/2+                              2                        
+ 19O  cL $|s=0.18                                                               
+ 19O   L 5700        7/2-                              3                        
+ 19O  cL $|s=0.14                                                               
+ 19O   L 6270        7/2-                              3                        
+ 19O  cL $|s=0.31                                                               
 
  19O     20N B-N DECAY                 1988Mu08,1991Re02,2006Su12         201308
  19O   H TYP=UPD$AUT=J. Kelley and J. Shuman$CUT=19-JUNE-2013$CIT=ENSDF$        
@@ -1946,7 +1955,7 @@
  19F 2 H CUT=31-OCT-1994$                                                       
  19F   Q -3239.50  1610431.9 5 7994      -4014         2012WA38                 
  19F  cQ $Note: Current evaluation has used the following Q record              
- 19F  cQ $-3238.36  {I5710432}.16607994.30 {I79}              1993Au05          
+ 19F 2cQ $ -3238.36  {I5710432}.16607994.30 {I79}              1993Au05         
  19F   XA12C(9BE,D)                                                             
  19F   XB12C(11B,A), 12C(12C,AP)                                                
  19F   XC13C(9BE,T)                                                             
@@ -3996,7 +4005,7 @@
  19NE2 H CUT=31-OCT-1994$                                                       
  19NE  Q -11177    1111636.9 4 6410.0  5 -3528.5 6     2012WA38                 
  19NE cQ $Note: Current evaluation has used the following Q record              
- 19NE cQ -11178    1211639.5 {I476411}.45 {I82}              1993Au05           
+ 19NE2cQ -11178    1211639.5 {I476411}.45 {I82}              1993Au05           
  19NE  XA19NE B+ DECAY                                                          
  19NE  XB15O(A,G)                                                               
  19NE  XC16O(3HE,X)                                                             
