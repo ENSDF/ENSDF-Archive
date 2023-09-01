@@ -732,7 +732,7 @@
 116RH  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116RH  Q 9.09E3    8 4.58E3  8 1.172E4 10-7.91E3 7     2012WA38                 
 116RH cQ $Note: Current evaluation has used the following Q record              
-116RH cQ 9.19E+3   154600 {I1610}.160e{++}419-7.16e{++}318    2003Au03,2009AuZZ 
+116RH2cQ 9190   154600 {I1610}.160e{++}419-7.16e{++}318    2003Au03,2009AuZZ    
 116RH c  The nuclide was first produced from spontaneous fission                
 116RH2c  of {+252}Cf with A and Z assignment based on K x-rays and conversion   
 116RH3c  electrons; see 1970Wa05, 1971Ho29                                      
@@ -767,7 +767,7 @@
 116PD  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116PD  Q 2711      8 7477    1612892   11-6628   12    2012WA38                 
 116PD cQ $Note: Current evaluation has used the following Q record              
-116PD cQ 2.61E+3   3 {I7}.61|*10{+3} {I8} 1.301e{++}410-6.87|*10{+39}           
+116PD2cQ 2610   3 {I7}.61|*10{+3} {I8} 1.301e{++}410-6.87|*10{+39}              
 116PDxcQ 2003Au03,2009AuZZ                                                      
 116PD c  See 1977Sa26, 1970Ch11, 1990DuZW for E(level) syst of g.s. bands in    
 116PD2c  lighter even palladium isotopes                                        
@@ -1304,7 +1304,7 @@
 116AG  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116AG  Q 6170      4 5631    199405    14-5.23E3 5     2012WA38                 
 116AG cQ $Note: Current evaluation has used the following Q record              
-116AG cQ 6176      4 {I5634}    209440 {I80} -5.21|*10{+35}                     
+116AG2cQ 6176      4 {I5634}    209440 {I80} -5.21|*10{+35}                     
 116AGxcQ 2003Au03,2009AuZZ                                                      
 116AG cL E$From least-squares fit to E|g's                                      
 116AG cG E$From 2003Po11, otherwise noted                                       
@@ -4391,7 +4391,7 @@
 116IN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116IN  Q 3276.25   246784.72 227454.3  8 -4090.9 25    2012WA38                 
 116IN cQ $Note: Current evaluation has used the following Q record              
-116IN cQ 3279      4 {I6784}.72 {I227450}    4 -4092   5     2003Au03,2009AuZZ  
+116IN2cQ 3279      4 {I6784}.72 {I227450}    4 -4092   5     2003Au03,2009AuZZ  
 116IN c  Level energies are from (n,|g) decay scheme. Some levels correspond to 
 116INac  p-n multiplets: |p(g{-9/2}){+-1} with                                  
 116INac  |n(h{-11/2},g{-7/2},d{-5/2}){+-1} or |n(s{-1/2},d{-3/2},1)             
@@ -5476,7 +5476,7 @@
 116SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116SN  Q -4704     6 9563.48 9 9278.62 10-3375.1 6     2012WA38                 
 116SN cQ $Note: Current evaluation has used the following Q record              
-116SN cQ -4707     5 {I9563}.45 {I109281}    4 -3374.9 {I20}                    
+116SN2cQ -4707     5 {I9563}.45 {I109281}    4 -3374.9 {I20}                    
 116SNxcQ 2003Au03,2009AuZZ                                                      
 116SN cG E,RI$Average of all available data; otherwise noted.                   
 116SN cG M(B)$From ce data in {+116}Sb decay and (|a,2n|g)                      
@@ -7109,73 +7109,74 @@
 116SN3 G FLAG=S                                                                 
 
 116SN    116SB EC DECAY (60.3 M)       1994GA14                  10NDS    201004
-116SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
+116SN  H TYP=ERR$AUT=E.McCutchan$DAT=7-SEP-2023$COM=corrected intensities       
+116SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009        
 116SN c  Activity: {+113}In(|a,n),{+116}Sn(p,n) (1994Ga14)                      
 116SN c  Measured: E|g,I|g (1972GeZF,1994Ga14); |b (1964Bo21); |g|g(t),         
 116SN2c  |g|g(|q), |g|g(|q,H,t) (1966Rg02), ce (1960Je03,1968Ra23,1970KiZW).    
 116SN3c  Others: 1954At34, 1958Ni24, 1968Ra14                                   
 116SN c  See 1975Ca10 for discrepancy between I|g of 1968Ra14 and others        
 116SN c  The level scheme is as given by 1994Ga14                               
-116SN cE           Exp |e/|b{++}=4.22 {I20} (1964Bo21) scin                     
-116SN cE           E(|b{++})=1160 {I40} (1960Je03) mag spect                    
+116SN cE $Exp |e/|b{++}=4.22 {I20} (1964Bo21) scin                              
+116SN cE $E(|b{++})=1160 {I40} (1960Je03) mag spect                             
 116SN cG E,RI$From 1994Ga14                                                     
 116SN cG M$|a(K)exp are from ce(K)/I|g, normalized to |a(K)(1293|g,E2)=0.00065  
-116SB  P 383       40 8-                60.3 M    6             4707      5     
-116SN  N  1.00     4            1.0       1.0                                   
+116SB  P 383       40 8-                60.3 M    6              4707     5     
+116SN  N 1.00      4            1.0       1.0                                   
 116SN PN                                                                     5  
 116SN  G 1315.53   4  0.40   4                                                  
 116SN  G 1501.03   17 0.57   15                                                 
-116SN  L    0.0        0+               STABLE                                  
-116SN  L   1293.56411 2+                                                        
-116SN  G 1293.557  11100.0   9 E2                                               
-116SNS G CC=0.00075$KC=0.00065                                                  
-116SN  L   2266.14118 3-                                                        
-116SN  G 972.573   1674.2    7 E1                      0.00058                  
+116SN  L 0.0          0+                STABLE                                  
+116SN  L 1293.564  11 2+                                                        
+116SN  G 1293.557  11 100.0  9  E2                     0.00075                  
+116SNS G KC=0.00065                                                             
+116SN  L 2266.141  18 3-                                                        
+116SN  G 972.573   16 74.2   7  E1                     0.00058                  
 116SNS G KC=0.00050                                                             
-116SN  L   2365.943185-                 0.35 US  2                              
-116SN cL T         from 1966Rg02. Other: 0.23 |ms {I2} (1964Bo21)               
+116SN  L 2365.943  18 5-                0.35 US   2                             
 116SN2 L G=-0.065 5 (1966Rg02)                                                  
-116SN  G 99.802    11100       E2                      1.607                    
-116SNS G KC=1.165 17$LC=0.356 5$MC=0.0726 11$NC+=0.01341 19                     
-116SNS G NC=0.01285 18$OC=0.000558 8                                            
-116SN3 G EKC=1.4 $ K/L=2.8 (1960Je03) $ ECC=1.5 2 (1964Bo21)                    
-116SN  G 1072.373  2025.5    3 E3                      0.00229                  
+116SN cL T$from 1966Rg02. Other: 0.23 |ms {I2} (1964Bo21)                       
+116SN  G 99.802    11 28.3   4  E2                      1.607                   
+116SNX G ECC=1.5 2 (1964Bo21) $EKC=1.4                                          
+116SNS G KC=1.165 17$LC=0.356 5$MC=0.0726 11$NC=0.01285 18$OC=0.000558 8$       
+116SNS G NC+=0.01341 19                                                         
+116SN  G 1072.373  20 25.5   3  E3                     0.00229                  
 116SNS G KC=0.00195$LC=0.00026                                                  
-116SN  L   2773.29521 6-                                                        
-116SN  G 407.351   15100       M1(+E2)   +0.02   2     0.01314                  
-116SNS G KC=0.01141 16$LC=0.001400 20$MC=0.000274 4$NC+=5.61E-5 8               
-116SNS G NC=5.16E-5 8$OC=4.52E-6 7                                              
-116SN3 G EKC=0.012 2 (1970KiZW) $ ECC=0.0123 7 (1964Bo21)                       
-116SN cG MR        from |g|g(|q) of 1966Rg02, 1977Kr17                          
-116SN  L   2908.80821 7-                0.5 NS    LE                            
-116SN cL T         from 1966Rg02                                                
-116SN  E                24   2    58   4   5.00   4             82        4     
-116SNS E EAV=619 23 $CK=0.613 21 $CL=0.080 3 $CM+=0.0204 7                      
-116SN  G 135.511   1028.5    3 M1(+E2)    -0.04  3     0.242                    
-116SN cG MR        from 1964Bo21, 1966Rg02, 1977Kr17                            
+116SN  L 2773.295  21 6-                                                        
+116SN  G 407.351   15 38.8   3  M1(+E2)   +0.02  2     0.01314                  
+116SNX G ECC=0.0123 7 (1964Bo21) $EKC=0.012 2 (1970KiZW)                        
+116SNS G KC=0.01141 16$LC=0.001400 20$MC=0.000274 4$NC=5.16E-5 8$OC=4.52E-6 7$  
+116SNS G NC+=5.61E-5 8                                                          
+116SN cG MR$from |g|g(|q) of 1966Rg02, 1977Kr17                                 
+116SN  L 2908.808  21 7-                0.5 NS    LE                            
+116SN cL T$from 1966Rg02                                                        
+116SN  G 135.511   10 28.5   3  M1(+E2)   -0.04  3      0.242                   
 116SNS G KC=0.209 1$LC=0.0266 2$MC=0.00520 5$NC+=0.00117 1                      
-116SN  G 542.867   1548.1    4 E2                                               
-116SNS G CC=0.00593$KC=0.00504$LC=0.00067                                       
-116SN  L   3209.953247-                 0.5 NS    LE                            
-116SN cL T         from 1966Rg02                                                
-116SN  E                2.2  3   12.6  7   5.55   4              14.8     7     
-116SNS E EAV=485 23 $CK=0.729 18 $CL=0.0949 24 $CM+=0.0244 6                    
-116SN  G 436.666   21 3.58   7 M1,E2                   0.0110                   
-116SN3 G  EKC=0.012 3 (1970KiZW)                                                
-116SN  G 844.001   1911.2    2 E2                                               
-116SNS G CC=0.00191$KC=0.00164$LC=0.00020                                       
-116SN  L    3228.0513  8-                                                       
-116SN  E               0.035 10  0.21  5   7.33  12              0.24     6     
-116SNS E EAV=477 23 $CK=0.735 18 $CL=0.0957 23 $CM+=0.0246 6                    
+116SN cG MR$from 1964Bo21, 1966Rg02, 1977Kr17                                   
+116SN  G 542.867   15 48.1   4  E2                     0.00593                  
+116SNS G KC=0.00504$LC=0.00067                                                  
+116SN  E             24      2 58      4 5.00    4              82        4     
+116SNS E EAV=619 23$CK=0.613 21$CL=0.080 3$CM+=0.0204 7                         
+116SN  L 3209.953  24 7-                0.5 NS    LE                            
+116SN cL T$from 1966Rg02                                                        
+116SN  G 436.666   21 3.58   7  M1,E2                   0.0110                  
+116SNX G EKC=0.012 3 (1970KiZW)                                                 
+116SN  G 844.001   19 11.2   2  E2                     0.00191                  
+116SNS G KC=0.00164$LC=0.00020                                                  
+116SN  E             2.2     3 12.6    7 5.55    4              14.8      7     
+116SNS E EAV=485 23$CK=0.729 18$CL=0.0949 24$CM+=0.0244 6                       
+116SN  L 3228.05   13 8-                                                        
 116SN  G 319.24    12 0.33   3                                                  
-116SN  L    3522.6913  9-                                                       
-116SN  E               0.005 3   0.09  5   7.58  25              0.09     5     
-116SNS E EAV=348 22 $CK=0.814 11 $CL=0.1064 15 $CM+=0.0274 4                    
+116SN  E             0.035   100.21    5 7.33    12             0.24      6     
+116SNS E EAV=477 23$CK=0.735 18$CL=0.0957 23$CM+=0.0246 6                       
+116SN  L 3522.69   13 9-                                                        
 116SN  G 294.6     2  0.09   5                                                  
-116SN  L    3985.5314                                                           
-116SN  E               0.001 1    0.9  3   6.29  15              0.9      3     
-116SNS E EAV=147 23 $CK=0.8563 11 $CL=0.1130 3 $CM+=0.02909 8                   
+116SN  E             0.005   3 0.09    5 7.58    25             0.09      5     
+116SNS E EAV=348 22$CK=0.814 11$CL=0.1064 15$CM+=0.0274 4                       
+116SN  L 3985.53   14                                                           
 116SN  G 1076.72   13 0.9    3                                                  
+116SN  E             0.001   1 0.9     3 6.29    15             0.9       3     
+116SNS E EAV=147 23$CK=0.8563 11$CL=0.1130 3$CM+=0.02909 8                      
 
 116SN    104RU(18O,A2NG)               1998SA30                  10NDS    201004
 116SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
@@ -7353,12 +7354,16 @@
 116SN c  E({+3}He)=25.4 MeV, FWHM|?400 keV                                      
 116SN c  Measured: |s(E(n),|q), 8 angles (0|' to 22|')                          
 116SN cL S         |s(0|') in mb/sr, all |+20%                                  
-116SN CL S$LABEL=SIGMA(0 DEG)                                                   
-116SN  L 0                                              0       0.139           
-116SN  L 1840                                           0       0.138           
-116SN  L 3420                                           0       0.037           
-116SN  L 4230                                           0       0.010           
-116SN  L 4940                                           0       0.051           
+116SN  L 0                                              0                       
+116SN cL $|s(0=0.139                                                            
+116SN  L 1840                                           0                       
+116SN cL $|s(0=0.138                                                            
+116SN  L 3420                                           0                       
+116SN cL $|s(0=0.037                                                            
+116SN  L 4230                                           0                       
+116SN cL $|s(0=0.010                                                            
+116SN  L 4940                                           0                       
+116SN cL $|s(0=0.051                                                            
 
 116SN    114CD(A,2NG)                  1980VA13,1979BR07         10NDS    201004
 116SN  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
@@ -9252,7 +9257,7 @@
 116SB  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116SB  Q -1.55E3   3 7890    174077    6 -1256   7     2012WA38                 
 116SB cQ $Note: Current evaluation has used the following Q record              
-116SB cQ -1.55E+3  3 {I7891}    174074    5 -1251   7     2003Au03,2009AuZZ     
+116SB2cQ -1550  {I30} {I7891}    174074    5 -1251   7     2003Au03,2009AuZZ    
 116SB cG MR$From 1982Du11 in ({+7}Li,4n|g)                                      
 116SB cG E,M$From (p,n|g), (|a,n|g)                                             
 116SB cL T(C)$From |g(t) with pulsed protons in (p,n|g) (1976Ka19). Authors     
@@ -10619,7 +10624,7 @@
 116TE  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116TE  Q -7.78E3   101.128E4 4 5.55E3  4 9.6E2   3     2012WA38                 
 116TE cQ $Note: Current evaluation has used the following Q record              
-116TE cQ -7.78E+3  101.128|*10{+44} {I5}.55|*10{+3} {I3} 970  {I30}             
+116TE2cQ -7780  {I1010}.128|*10{+44} {I5}.55|*10{+3} {I3} 970  {I30}            
 116TExcQ 2003Au03,2009AuZZ                                                      
 116TE c  Band structure shown here is from 1997Se04. The study by 1997Mo23      
 116TE2c  seems much less complete and their assignments not in full agreement   
@@ -11756,7 +11761,7 @@
 116I   H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116I   Q -4.45E3   109.23E3  102.72E3  101.68E3  10    2012WA38                 
 116I  cQ $Note: Current evaluation has used the following Q record              
-116I  cQ -4.45E+3  109230 {I1020}.72|*10{+3} {I101}.68|*10{+3} {I10}            
+116I 2cQ -4450  {I1092300} {I1020}.72|*10{+3} {I101}.68|*10{+3} {I10}           
 116I xcQ 2003Au03,2009AuZZ                                                      
 116I  cG M$From ({+12}C,pn|g),(HI,xn|g) and {+103}Rh({+16}O,3n|g)               
 116I  cG E,RI$From {+103}Rh({+16}O,3n|g)                                        
@@ -12584,7 +12589,7 @@
 116XE  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116XE  Q -1.098E4  SY12461   184.00E3  4 2096    16    2012WA38                 
 116XE cQ $Note: Current evaluation has used the following Q record              
-116XE cQ -10979.0  SY12461   184000 {I30} 2096    16    2003Au03,2009AuZZ       
+116XE2cQ -10979.0  SY12461   184000 {I30} 2096    16    2003Au03,2009AuZZ       
 116XE cL T$From RDM (1998De29)                                                  
 116XE cL J$Based on |g|g(|q)(DCO) data and band assignments                     
 116XE cL E$From least-squares fit (by compiler) to E|g's                        
@@ -13534,7 +13539,7 @@
 116CS  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116CS  Q -7.4E3    SY1.04E4  SY7.0E2   SY2.58E3  SY    2012WA38                 
 116CS cQ $Note: Current evaluation has used the following Q record              
-116CS cQ -7460     syst 10440  syst 700    syst 2570   syst    2003Au03,2009AuZZ
+116CS2cQ -7460     syst 10440  syst 700    syst 2570   syst    2003Au03,2009AuZZ
 116CS cQ $Estimated uncertainties from 2003Au03: |DQ-=410, |DSN=320,            
 116CS2cQ |DSP=100, |DQA=230                                                     
 116CS cQ $Q(|ep)=6980 {I110} (syst,2003Au03)                                    
@@ -13805,7 +13810,7 @@
 116BA  H TYP=FUL$AUT=Jean Blachot$CIT=NDS 111, 717 (2010)$CUT=1-Dec-2009$       
 116BA  Q -1.40E4   SY1.37E4  SY2.3E3   SY2.9E3   SY    2012WA38                 
 116BA cQ $Note: Current evaluation has used the following Q record              
-116BA cQ             1.37|*10{+4} SY2.2E+3  SY2.9E+3  syst    2003Au03,2009AuZZ 
+116BA2cQ             1.37|*10{+4} SY2.2E+3  SY2.9E+3  syst    2003Au03,2009AuZZ 
 116BA cQ $|DS(n)=718, |DS(p)=499, |DQ(|a)=414 (2003Au03)                        
 116BA c  Source produced by {+58}Ni({+58}Ni,X), {+63}Cu({+58}Ni,X) 1995Gu01.    
 116BA2c  Measured |b delayed gammas. Mass separation.                           
