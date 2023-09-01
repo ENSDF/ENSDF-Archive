@@ -4120,11 +4120,12 @@
  51V 2 H CUT=1-Mar-2016$                                                        
  51V  c  E=48,53 MeV; measured |s(E,|q), DWBA analysis, discussed               
  51V 2c  S factors                                                              
- 51V  CL S$LABEL=C2S'                                                           
  51V  cL S$At 48 MeV, except as noted.                                          
- 51V   L 0                                             4        5.5             
+ 51V   L 0                                             4                        
+ 51V  cL $C{+2}S'=5.5                                                           
  51V  cL           C{+2}S': 4.4 at 53 MeV                                       
- 51V   L 2410                                          2        1.5             
+ 51V   L 2410                                          2                        
+ 51V  cL $C{+2}S'=1.5                                                           
 
  51V     50V(N,G) E=THERMAL            1991MI08,1978RO03,1973HAWJ17NDS    201709
  51V   H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
@@ -7517,11 +7518,14 @@
  51CR  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51CR2 H CUT=1-Mar-2016$                                                        
  51CR c  E=10.5, 15 MeV; measured |s(E(n)).                                     
- 51CR CL S$LABEL=DSIGMA/DOMEGA (3 DEG), MB/SR                                   
- 51CR  L 0.0                                                    1.5             
- 51CR  L 2500                                                   0.9             
- 51CR  L 6700                                                   0.8             
- 51CR  L 9000                                                   0.6             
+ 51CR  L 0.0                                                                    
+ 51CR cL $d|s/d|W=1.5                                                           
+ 51CR  L 2500                                                                   
+ 51CR cL $d|s/d|W=0.9                                                           
+ 51CR  L 6700                                                                   
+ 51CR cL $d|s/d|W=0.8                                                           
+ 51CR  L 9000                                                                   
+ 51CR cL $d|s/d|W=0.6                                                           
 
  51CR    50V(3HE,D)                    1969DO01                  17NDS    201709
  51CR  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
@@ -14393,9 +14397,10 @@
  51FE  DP 2815     23 0.9    4                                                  
  51FE  L 0           5/2-                                                       
  51FE cL J$From Adopted Levels                                                  
- 51FE  DP 1057     11 2.9    3   X                                             ?
- 51FE cDPEI$x is a 1+ state in {+52}Mn, mirror nucleus of {+52}Co, mentioned by 
- 51FE2cDP2007Do17 from an unpublished work {+52}Cr({+3}He,t){+52}Mn             
+ 51FE  DP 1057     11 2.9    3                                                 ?
+ 51FE cDP$The intermediate state is a 1+ state in {+52}Mn, mirror nucleus of    
+ 51FE2cDP{+52}Co, mentioned by2007Do17 from an unpublished work                 
+ 51FE3cDP{+52}Cr({+3}He,t){+52}Mn                                               
  51FE  DP 1349     10 9.4    13 2931                                            
  51FE cDPEI$IAS, 0+ in {+52}Co                                                  
 
