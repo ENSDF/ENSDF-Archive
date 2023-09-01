@@ -470,7 +470,7 @@
 174ER  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174ER  Q 1.9E3     SY6.4E3   SY9.9E3   SY-7.E2   SY    2012WA38                 
 174ER cQ $Note: Current evaluation has used the following Q record              
-174ER cQ $  2.0E3   SY6.3E3   SY1.00E4  syst-9E3    syst    1995Au04            
+174ER2cQ $  2.0E3   SY6.3E3   SY1.00E4  syst-9E3    syst    1995Au04            
 174ER c  Activity produced by bombarding targets of tungsten and tantalum with  
 174ER2c  1.5-GeV {+176}Yb projectiles. Activity assigned to {+174}Er by mass    
 174ER3c  separation and Tm K-x rays observed in the |b{+-} decay of this isotope
@@ -484,7 +484,7 @@
 174TM  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174TM  Q 3.08E3    5 5.68E3  5 7.50E3  SY-5.E1   7     2012WA38                 
 174TM cQ $Note: Current evaluation has used the following Q record              
-174TM cQ 3.08E3    5 {I5}.68E3  5 {I7510}    syst -50    70    1995Au04         
+174TM2cQ 3.08E3    5 {I5}.68E3  5 {I7510}    syst -50    70    1995Au04         
 174TM cL E         From {+174}Er |b{+-} decay.                                  
 174TM cG E,RI,M,MR$From {+174}Er |b{+-} decay.                                  
 174TM  XA174ER B- DECAY                                                         
@@ -603,7 +603,7 @@
 174YB  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174YB  Q -1373.4   167464.63 6 7980    5 738.6   16    2012WA38                 
 174YB cQ $Note: Current evaluation has used the following Q record              
-174YB cQ -1374.3   167464.60 {I107980}    5 {I740}.1   16    1995Au04           
+174YB2cQ -1374.3   167464.60 {I107980}    5 {I740}.1   16    1995Au04           
 174YB cL           Values of the rotational parameters shown for each           
 174YB2cL band were obtained from least-squares fits to the adopted              
 174YB3cL experimental energies. See 1981Gr01 for additional rotational          
@@ -2663,7 +2663,6 @@
 174YB2cL for all primary |g rays.                                               
 174YB cG RI        Average absolute intensity (per 100 neutron captures) for    
 174YB2cG primary |g rays from J|p=3- neutron resonances.                        
-174YB CG MR$LABEL=RI                                                            
 174YB cG MR        Average absolute intensity (per 100 neutron captures) for    
 174YB2cG primary |g rays from J|p=2- neutron resonances.                        
 174YB  N 1.0         1.0                                                        
@@ -2704,32 +2703,49 @@
 174YB cL E         from 1987Ge01.                                               
 174YB cL J         resonances with J|p=2- and 3-.                               
 174YB  G 5128.9       0.322  28                                                 
-174YB  G 5169.6       0.454  36          0.378   39                             
-174YB  G 5208.5       0.504  34          0.260   35                             
-174YB  G 5218.1       0.301  27          0.387   39                             
+174YB  G 5169.6       0.454  36                                                 
+174YB cG $I|g=0.378 {I39}                                                       
+174YB  G 5208.5       0.504  34                                                 
+174YB cG $I|g=0.260 {I35}                                                       
+174YB  G 5218.1       0.301  27                                                 
+174YB cG $I|g=0.387 {I39}                                                       
 174YB  G 5227.3       0.489  35                                                 
-174YB  G 5292.3       0.462  34          0.507   47                             
-174YB  G 5301.5       0.258  42          0.642   67                             
+174YB  G 5292.3       0.462  34                                                 
+174YB cG $I|g=0.507 {I47}                                                       
+174YB  G 5301.5       0.258  42                                                 
+174YB cG $I|g=0.642 {I67}                                                       
 174YB  G 5303.7       0.186  42                                                 
 174YB  G 5341.8       0.547  35                                                 
 174YB  G 5353.9       0.153  24                                                 
-174YB  G 5362.9       0.231  26          0.336   36                             
-174YB  G 5397.0                           0.264  33                             
-174YB  G 5448.6       0.408  30          0.273   33                             
-174YB  G 5506.5       0.253  27          0.096   26                             
+174YB  G 5362.9       0.231  26                                                 
+174YB cG $I|g=0.336 {I36}                                                       
+174YB  G 5397.0                                                                 
+174YB cG $I|g=0.264 {I33}                                                       
+174YB  G 5448.6       0.408  30                                                 
+174YB cG $I|g=0.273 {I33}                                                       
+174YB  G 5506.5       0.253  27                                                 
+174YB cG $I|g=0.096 {I26}                                                       
 174YB  G 5606.1       0.597  36                                                 
 174YB  G 5659.5       0.842  44                                                 
-174YB  G 5731.1       0.321  27          0.940   68                             
+174YB  G 5731.1       0.321  27                                                 
+174YB cG $I|g=0.940 {I68}                                                       
 174YB  G 5749.6       0.687  40                                                 
-174YB  G 5755.4       1.10   6           1.85    13                             
+174YB  G 5755.4       1.10   6                                                  
+174YB cG $I|g=1.85 {I13}                                                        
 174YB  G 5764.4       0.137  22                                                 
-174YB  G 5790.1       0.525  34          0.565   71                             
-174YB  G 5831.0       0.872  47          2.36    16                             
-174YB  G 5840.6                          0.765   56                             
-174YB  G 5858.3       0.467  39          0.257   29                             
-174YB  G 5903.6       0.890  47          0.833   58                             
+174YB  G 5790.1       0.525  34                                                 
+174YB cG $I|g=0.565 {I71}                                                       
+174YB  G 5831.0       0.872  47                                                 
+174YB cG $I|g=2.36 {I16}                                                        
+174YB  G 5840.6                                                                 
+174YB cG $I|g=0.765 {I56}                                                       
+174YB  G 5858.3       0.467  39                                                 
+174YB cG $I|g=0.257 {I29}                                                       
+174YB  G 5903.6       0.890  47                                                 
+174YB cG $I|g=0.833 {I58}                                                       
 174YB  G 7211.1       1.62   8                                                  
-174YB  G 7387.7       2.06   10          1.15    8                              
+174YB  G 7387.7       2.06   10                                                 
+174YB cG $I|g=1.15 {I8}                                                         
 
 174YB    173YB(N,G) E=4.53 EV          1973CA22                  99NDS    199908
 174YB  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
@@ -3774,7 +3790,7 @@
 174LU  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174LU  Q 274.5     226760.9  155308.9  171799.2  19    2012WA38                 
 174LU cQ $Note: Current evaluation has used the following Q record              
-174LU cQ $   273.3  {I226761}.1  {I155307}.9  {I161800}    2     1995Au04       
+174LU2cQ $   273.3  {I226761}.1  {I155307}.9  {I161800}    2     1995Au04       
 174LU c  Other reactions: {+174}Yb({+3}He,t){+174}Lu, IAS (1983Ja03)            
 174LU c  {+175}Lu(|g,n), E=11-25 MeV (1994BaZX)                                 
 174LU cL J         J|p assignments are based on rotational structure, |g(|q)    
@@ -5615,7 +5631,7 @@
 174HF2D  DATA FROM 2003Dj01                                                     
 174HF  Q -4.11E3   3 8.51E3  3 6253.0  222493.1  24    2012WA38                 
 174HF cQ $Note: Current evaluation has used the following Q record              
-174HF cQ -3844     808640    SY6252.0  222494.8  {I25}    1995Au04              
+174HF2cQ -3844     808640    SY6252.0  222494.8  {I25}    1995Au04              
 174HF cQ Q-$from E|b+=2525 {I80} to 297 level from {+174}Ta |e+|b{++}           
 174HF2cQ decay (1971Ch26).                                                      
 174HF  XA174TA EC DECAY                                                         
@@ -8514,7 +8530,7 @@
 174TA  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174TA  Q -1.51E3   4 7.42E3  4 3.62E3  4 3.14E3  4     2012WA38                 
 174TA cQ $Note: Current evaluation has used the following Q record              
-174TA cQ $  -1856   syst 7484   syst  4012  SY2.88E3  9     1995Au04            
+174TA2cQ $  -1856   syst 7484   syst  4012  SY2.88E3  9     1995Au04            
 174TA  XA160GD(19F,5NG)                                                         
 174TA  XB169TM(9BE,4NG)                                                         
 174TA  XC174W EC DECAY                                                          
@@ -9773,7 +9789,7 @@
 174W  D  JUNDE DID NOT ADD ANY NEW REFERENCE (E. BROWNE, 1998).                 
 174W   Q -6.55E3   4 9.57E3  4 5.12E3  4 3.60E3  4     2012WA38                 
 174W  cQ $Note: Current evaluation has used the following Q record              
-174W  cQ -6.5E3    SY9.6E3   SY4.8E3   SY3.6E3   syst    1995Au04               
+174W 2cQ -6.5E3    SY9.6E3   SY4.8E3   SY3.6E3   syst    1995Au04               
 174W  c  Other reaction: {+150}Nd({+30}Si,6n|g), E=178 MeV. Measured |g|g coin. 
 174W 2c  Detector: 8 |p array of 20 hyperpure germanium detectors.              
 174W 3c  Measured |g rays from high-spin members of rotational bands, as well as
@@ -10280,7 +10296,7 @@
 174RE  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174RE  Q -3.68E3   3 8.19E3  4 2.23E3  4 4.04E3  4     2012WA38                 
 174RE cQ $Note: Current evaluation has used the following Q record              
-174RE cQ -3.7E3    SY8.0E3   SY2.4E3   SY4.1E3   syst    1995Au04               
+174RE2cQ -3.7E3    SY8.0E3   SY2.4E3   SY4.1E3   syst    1995Au04               
 174RE D  JUNDE DID NOT ADD ANY NEW REFERENCE.  HE CHANGED THE ENERGY OF THE     
 174RE2D  (19+) STATE, AND ADDED LEVELS WITH JPI=(21+ TO 27+) (E. BROWNE, 1998). 
 174RE c  All data from {+159}Tb({+20}Ne,5n|g)                                   
@@ -10531,7 +10547,7 @@
 174OS  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174OS  Q -9.13E3   3 10628   193.73E3  3 4870    10    2012WA38                 
 174OS cQ $Note: Current evaluation has used the following Q record              
-174OS cQ -9.0E3    SY1.06E4  SY3.5E3   SY4872    10    1995Au04                 
+174OS2cQ -9.0E3    SY1.06E4  SY3.5E3   SY4872    10    1995Au04                 
 174OS c  Other reactions: {+120}Sn({+58}Ni,a) (1987Da15); {+89}Y({+90}Zr,p|a)   
 174OSxc  (1988Go03).                                                            
 174OS cL J         Spin/parity values are evaluator's assignments based on      
@@ -11461,7 +11477,7 @@
 174IR  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174IR  Q -5.55E3   3 8.67E3  3 7.2E2   4 5624    10    2012WA38                 
 174IR cQ $Note: Current evaluation has used the following Q record              
-174IR cQ $ -5.6E3   syst 8.9E3  SY8E2     SY5624    10    1995Au04              
+174IR2cQ $ -5.6E3   syst 8.9E3  SY8E2     SY5624    10    1995Au04              
 174IR c  Activity produced by {+169}Tm({+16}O,11n), {+166}Er({+19}F,{+11}N)     
 174IR2c  (1967Si02); {+141}Pr({+36}Ar,3n), E=234 MeV (1992Sc16);                
 174IR3c  {+144}Sm({+32}S,pn), E=210 MeV (1992Bo21); {+144}Sm({+32}S,pn), E=153  
@@ -11503,7 +11519,7 @@
 174PT  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174PT  Q -1.108E4  SY1.145E4 6 2339    166183    4     2012WA38                 
 174PT cQ $Note: Current evaluation has used the following Q record              
-174PT cQ -1.128E4  SY1.151E4 112.5E3   SY6184    5     1995Au04                 
+174PT2cQ -1.128E4  SY1.151E4 112.5E3   SY6184    5     1995Au04                 
 174PT cL J$Based on rotational structure. DCO ratios are consistent with        
 174PT2cL stretched Q for transitions deexciting these levels.                   
 174PT CL BAND(A)   KPI=0+ GS ROTATIONAL BAND                                    
@@ -11630,7 +11646,7 @@
 174AU  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174AU  Q -7.59E3   SY9.49E3  SY-4.2E2  SY6699    8     2012WA38                 
 174AU cQ $Note: Current evaluation has used the following Q record              
-174AU cQ             9450    syst-5.5E2  SY6782    10    1995Au04               
+174AU2cQ             9450    syst-5.5E2  SY6782    10    1995Au04               
 174AU  L 0.0                           120 MS    20                             
 174AU cL T$from 1983Sc24. Other value: 171 ms {I29} (1996Pa01).                 
 174AU cL           {+174}Au was identified by 1983Sc24 from excitation-function 
@@ -11646,7 +11662,7 @@
 174HG  H TYP=FUL$AUT=E. BROWNE, HUO JUNDE$CIT=NDS 87, 15 (1999)$CUT=1-Nov-1998$ 
 174HG  Q             1.201E4 SY1.12E3  4 7233    6     2012WA38                 
 174HG cQ $Note: Current evaluation has used the following Q record              
-174HG cQ                                  7235   11                             
+174HG2cQ                                  7235   11                             
 174HG cQ QA        From E|a=7069 keV {I11} (1997Uu01)                           
 174HG c  {+174}Hg activity was produced by {+144}Sm({+36}Ar,6n), E=180-230 MeV. 
 174HG2c  This activity was separated with a gas-filled mass recoil separator,   
