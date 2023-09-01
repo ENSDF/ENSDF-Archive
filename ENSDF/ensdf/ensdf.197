@@ -593,7 +593,7 @@
 197OS  H TYP=FUL$AUT=BALRAJ SINGH$CUT=14-MAY-2009$CIT=ENSDF$                    
 197OS  Q 2.96E3    SY5.10E3  SY1.01E4  SY-1.4E3  SY    2012WA38                 
 197OS cQ $Note: Current evaluation has used the following Q record              
-197OS cQ $ 2830     calc 5190   calc 10040  calc -1340  calc    1997Mo25        
+197OS2cQ $ 2830     calc 5190   calc 10040  calc -1340  calc    1997Mo25        
 197OS cQ $ No Q values are available from 2009AuZZ or 2003Au03                  
 197OS c  2003Xu08: {+197}Os formed in Pt(n,2p) reaction at E(n)=14 MeV and      
 197OS2c  natural Pt target. Measured |g rays in singles and coincidence from    
@@ -650,7 +650,7 @@
 197IR2 H CUT=1-Jan-2002$                                                        
 197IR  Q 2156      216.90E3  5 7.28E3  5 -4.6E2  5     2012WA38                 
 197IR cQ $Note: Current evaluation has used the following Q record              
-197IR cQ 2155      206901    437276    45              2003Au03                 
+197IR2cQ 2155      206901    437276    45              2003Au03                 
 197IR c  Identification: sources from {+198}Pt(|g,p) chem (1978PeZJ); from      
 197IR2c  {+198}Pt(p,2p) E=100 MeV, chem (1976PeZW); semi |g-decay curves        
 197IRxc  measured.                                                              
@@ -709,7 +709,7 @@
 197PT2 H CUT=1-Jan-2002$                                                        
 197PT  Q 719.0     6 5846.4  3 8.27E3  4 549     3     2012WA38                 
 197PT cQ $Note: Current evaluation has used the following Q record              
-197PT cQ 718.7     6 {I5846}.29 {I278273}    38   545.326    2003Au03           
+197PT2cQ 718.7     6 {I5846}.29 {I278273}    38   545.326    2003Au03           
 197PT cG           For the unplaced |g rays, see {+197}Ir |b{+-} decay          
 197PT cG E         From {+196}Pt(n,|g), E=thermal, except for 53|g which is from
 197PT2cG {+197}Ir |b{+-} decay.                                                 
@@ -1455,7 +1455,6 @@
 197PT3cL 810-keV level, a weak peak is observed. Except for these two levels,   
 197PT4cL the uncertainties on excitation energies are those of the corresponding
 197PT5cL |g-ray energies.                                                       
-197PT CL S$LABEL=IG(r)(2 KEV)/IG(r)(24 KEV)                                     
 197PT cL S         I|g(r)(2 keV)/I|g(r)(24 keV)                                 
 197PT2cL ratio of the reduced primary |g-ray                                    
 197PT3cL intensities for 2- and 24-keV average resonance capture (ARC),         
@@ -1499,48 +1498,67 @@
 197PT7tL     iS used as the parity indicator.                                   
 197PT tL                                                                        
 197PT tL                                                                        
-197PT  L 0           1/2-,3/2-                                  1               
+197PT  L 0           1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=1                                                            
 197PT cL           I|g(r)(2 keV)=100, I|g(r)(24 keV)=100                        
-197PT  L       71.45 1/2-,3/2-                                  0.35            
+197PT  L       71.45 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.35                                                         
 197PT cL           I|g(r)(2 keV)=37.6 {I18}, I|g(r)(24 keV)=108.10              
-197PT  L       98.65 1/2-,3/2-                                  0.34            
+197PT  L       98.65 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.34                                                         
 197PT cL           I|g(r)(2 keV)=58.9 {I24}, I|g(r)(24 keV)=174 {I13}           
-197PT  L      131.25 1/2-,3/2-                                  0.32            
+197PT  L      131.25 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.32                                                         
 197PT cL           I|g(r)(2 keV)=48.7 {I21}, I|g(r)(24 keV)=152 {I11}           
-197PT  L      268.95 1/2-,3/2-                                  0.24            
+197PT  L      268.95 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.24                                                         
 197PT cL           I|g(r)(2 keV)=30.9 {I18}, I|g(r)(24 keV)=128 {I9}            
 197PT  L 297.0       (1/2+,3/2+),5/2                                            
 197PT3 L FLAG=A$                                                                
 197PT cL           I|g(r)(2 keV)=0, I|g(r)(24 keV)=57 {I14}                     
-197PT  L      502.75 1/2-,3/2-                                  0.46            
+197PT  L      502.75 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.46                                                         
 197PT cL           I|g(r)(2 keV)=53.8 {I26}, I|g(r)(24 keV)=117 {I16}           
-197PT  L      708.45 1/2-,3/2-                                  0.35            
+197PT  L      708.45 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.35                                                         
 197PT cL           I|g(r)(2 keV)=32.0 {I24}, I|g(r)(24 keV)=91 {I19}            
-197PT  L      747.45 1/2-,3/2-                                  0.39            
+197PT  L      747.45 1/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.39                                                         
 197PT cL           I|g(r)(2 keV)=50.0 {I34}, I|g(r)(24 keV)=130 {I18}           
-197PT  L 810.3       1/2+,3/2+,5/2                              0.05      AP    
+197PT  L 810.3       1/2+,3/2+,5/2                                              
+197PT cL $I|g(r)(2=0.05 {IAP}                                                   
 197PT cL           I|g(r)(2 keV)|?5 {I2}, I|g(r)(24 keV)=104 {I18}              
 197PT2 L FLAG=A$                                                                
-197PT  L      894.8 51/2-,3/2-                                  0.32            
+197PT  L      894.8 51/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.32                                                         
 197PT cL           I|g(r)(2 keV)=51.0 {I60}, I|g(r)(24 keV)=158 {I21}           
-197PT  L      955.914                                           0.12           ?
+197PT  L      955.914                                                          ?
+197PT cL $I|g(r)(2=0.12                                                         
 197PT cL           I|g(r)(2 keV)=6.5 {I27}, I|g(r)(24 keV)=56 {I17}             
 197PT3 L FLAG=C$                                                                
-197PT  L      970.7 51/2,3/2                                    0.24            
+197PT  L      970.7 51/2,3/2                                                    
+197PT cL $I|g(r)(2=0.24                                                         
 197PT cL           I|g(r)(2 keV)=27.9 {I60}, I|g(r)(24 keV)=113 {I21}           
-197PT  L      977.9 51/2-,3/2-                                  0.38            
+197PT  L      977.9 51/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.38                                                         
 197PT cL           I|g(r)(2 keV)=63.6 {I60}, I|g(r)(24 keV)=165 {I23}           
-197PT  L     1060.5 51/2,3/2                                    0.20            
+197PT  L     1060.5 51/2,3/2                                                    
+197PT cL $I|g(r)(2=0.20                                                         
 197PT cL           I|g(r)(2 keV)=29.6 {I32}, I|g(r)(24 keV)=150 {I25}           
-197PT  L     1081.0 51/2-,3/2-                                  0.38            
+197PT  L     1081.0 51/2-,3/2-                                                  
+197PT cL $I|g(r)(2=0.38                                                         
 197PT cL           I|g(r)(2 keV)=43.4 {I35}, I|g(r)(24 keV)=113 {I25}           
-197PT  L     1107.7 81/2,3/2                                    0.11            
+197PT  L     1107.7 81/2,3/2                                                    
+197PT cL $I|g(r)(2=0.11                                                         
 197PT cL           I|g(r)(2 keV)=12.3 {I28}, I|g(r)(24 keV)=115 {I23}           
-197PT  L     1135.3 71/2,3/2                                    0.24            
+197PT  L     1135.3 71/2,3/2                                                    
+197PT cL $I|g(r)(2=0.24                                                         
 197PT cL           I|g(r)(2 keV)=14.1 {I27}, I|g(r)(24 keV)=56 {I20}            
-197PT  L     1158.7 51/2,3/2                                    0.09            
+197PT  L     1158.7 51/2,3/2                                                    
+197PT cL $I|g(r)(2=0.09                                                         
 197PT cL           I|g(r)(2 keV)=15.7 {I40}, I|g(r)(24 keV)=178 {I27}           
-197PT  L     1297.0 61/2,3/2                                    0.18            
+197PT  L     1297.0 61/2,3/2                                                    
+197PT cL $I|g(r)(2=0.18                                                         
 197PT cL           I|g(r)(2 keV)=27.0 {I43}, I|g(r)(24 keV)=146 {I34}           
 197PT  L     5848.8 3                                                           
 197PT  G 4551.7    5                                                            
@@ -1882,7 +1900,7 @@
 197AU2 H CUT=1-Jan-2002$                                                        
 197AU  Q -600      4 8072    3 5783.0  7 972.4   20    2012WA38                 
 197AU cQ $Note: Current evaluation has used the following Q record              
-197AU cQ -600      3 {I8072}.4  {I295782}.6  {I6} 967.8   17    2003Au03        
+197AU2cQ -600      3 {I8072}.4  {I295782}.6  {I6} 967.8   17    2003Au03        
 197AU cG E         From {+197}Au(n,n'|g), except where noted otherwise          
 197AU cG E(A),RI(Z)$From {+197}Hg |e decay (64.14 h)                            
 197AU cG E(B)$From {+197}Pt |b{+-} decay (19.8915 h)                            
@@ -3112,7 +3130,7 @@
 197HG2 H CUT=1-Jan-2002$                                                        
 197HG  Q -2201     176785.6  156690    4 1516    4     2012WA38                 
 197HG cQ $Note: Current evaluation has used the following Q record              
-197HG cQ -2200     17 {I6785}.6 {I15} 6689.9 {I34} 1511.1 {I36}    2003Au03     
+197HG2cQ -2200     17 {I6785}.6 {I15} 6689.9 {I34} 1511.1 {I36}    2003Au03     
 197HG cG           All data are from {+197}Tl |e decay (2.84 h), except as      
 197HGxcG noted.                                                                 
 197HG cG RI        Relative photon branching from each level.                   
@@ -4293,7 +4311,7 @@
 197TL2 H CUT=1-Jan-2002$                                                        
 197TL  Q -3591     188915    213802    172641    19    2012WA38                 
 197TL cQ $Note: Current evaluation has used the following Q record              
-197TL cQ -3592     17 {I8916}   20 {I3804}   17 {I2628}   20    2003Au03        
+197TL2cQ -3592     17 {I8916}   20 {I3804}   17 {I2628}   20    2003Au03        
 197TL cG E,RI,M,MR$From {+197}Pb |e decay (43 min), except as noted.            
 197TL cG E(A),RI(B),M(C),MR(D)$From {+197}Pb |e decay (8 min).                  
 197TL cG E(E),RI(F),M(G)$From {+197}Tl IT decay (0.54 s)                        
@@ -9509,7 +9527,7 @@
 197BI2 H CUT=1-Jan-2002$                                                        
 197BI  Q -6.33E3   5 9.75E3  3 1615    175365    11    2012WA38                 
 197BI cQ $Note: Current evaluation has used the following Q record              
-197BI cQ -6330     51 {I9750}   26 {I1616}   17 {I5}.21E3 11    2003Au03        
+197BI2cQ -6330     51 {I9750}   26 {I1616}   17 {I5}.21E3 11    2003Au03        
 197BI cG RI        Relative photon branching from each level                    
 197BI cG           All data are from {+192}Pt({+10}B,5n|g),                     
 197BI2cG {+187}Re({+16}O,5n|g)                                                  
@@ -9993,7 +10011,7 @@
 197PO2 H CUT=1-Jan-2002$                                                        
 197PO  Q -7.01E3   8 7.95E3  6 2.64E3  6 6412    4     2012WA38                 
 197PO cQ $Note: Current evaluation has used the following Q record              
-197PO cQ -7014     71 {I7955}   51 {I2638}   55 {I6412}   4     2003Au03        
+197PO2cQ -7014     71 {I7955}   51 {I2638}   55 {I6412}   4     2003Au03        
 197PO cQ QA        If 6282|a is g.s. to g.s.                                    
 197PO CL BAND(A)   REGULAR QUADRUPOLE BAND                                      
 197PO cL J         From systematics of the odd-mass polonium isotopes.          
@@ -10139,7 +10157,7 @@
 197AT2 H CUT=1-Jan-2002$                                                        
 197AT  Q -7.82E3   7 1.050E4 6 1.5E2   6 7.10E3  5     2012WA38                 
 197AT cQ $Note: Current evaluation has used the following Q record              
-197AT cQ -7820     79 {I1}.049E48  159    53 {I7104}   50    2003Au03           
+197AT2cQ -7820     79 {I1}.049E48  159    53 {I7104}   50    2003Au03           
 197AT c  Identification: {+185}Re({+20}Ne,8n) E=100-200 MeV (1967Tr06) excit;   
 197AT2c  populated by E|a=7388 {I15} (1980Ew03) via 48-ms {+201}Fr decay        
 197AT cL T         From 1986Co12 and 1985HuZY.                                  
@@ -10204,7 +10222,7 @@
 197RN2 H CUT=1-Jan-2002$                                                        
 197RN  Q             8.57E3  4 1.90E3  5 7411    8     2012WA38                 
 197RN cQ $Note: Current evaluation has used the following Q record              
-197RN cQ              8566   63 {I1890}   85  {I7411}  50    2003Au03           
+197RN2cQ              8566   63 {I1890}   85  {I7411}  50    2003Au03           
 197RN c  Isotope produced by {+169}Tm({+35}Cl,7n) (1996En02) and by             
 197RN2c  {+166}Er({+36}Ar,5n) E=208 MeV (1995Mo14,1997Pu01). Identified by      
 197RN2c  position correlation of |a decay chain.                                
