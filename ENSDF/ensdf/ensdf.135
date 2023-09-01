@@ -1208,7 +1208,7 @@
 135TE2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135TE  Q 6061      6 3263    4 10996   4 -2881   7     2012WA38                 
 135TE cQ $Note: Current evaluation has used the following Q record              
-135TE cQ 5888      13 {I3340}   90 {I10}.95E310 -2940  {I90}                    
+135TE2cQ 5888      13 {I3340}   90 {I10}.95E310 -2940  {I90}                    
 135TExcQ 2003Au03,2007Fo02                                                      
 135TE cQ $ Q(|b{+-}): from |b(870|g) coin (2007Fo02). 2003Au03 give             
 135TExcQ Q(|b{+-})=5960 {I90}.                                                  
@@ -2053,7 +2053,7 @@
 135I 2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135I   Q 2628      5 7801    8 8542    6 -4232   6     2012WA38                 
 135I  cQ $Note: Current evaluation has used the following Q record              
-135I  cQ 2627      6  {I7788}   11 {I8519}   13-4227   22    2003Au03           
+135I 2cQ 2627      6  {I7788}   11 {I8519}   13-4227   22    2003Au03           
 135I  c  Nuclear structure calculations (levels, moments, shell model):         
 135I 2c  2002Ma44, 2000Yo08 (IBF model), 1998Su03, 1997An10, 1988Lo12,          
 135I 3c  1982Di07, 1978Ba40, 1971Wi25                                           
@@ -2522,7 +2522,7 @@
 135XE2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135XE  Q 1165      4 6364    5 9647    7 -3631   5     2012WA38                 
 135XE cQ $Note: Current evaluation has used the following Q record              
-135XE cQ 1165      4  {I6364}   5  {I9634}   9 -3632   5     2003Au03           
+135XE2cQ 1165      4  {I6364}   5  {I9634}   9 -3632   5     2003Au03           
 135XE c  {+136}Xe(d,{+3}He) E=500 MeV: 2005Ba34: search for deeply-bound pionic 
 135XE2c  states. The peak observed at |?363 MeV with d|s/d|W=40 |mb/sr          
 135XE3c  is ascribed to deeply-bound pionic 1s state in {+135}Xe                
@@ -3172,20 +3172,23 @@
 135XE cL E$ Excitation energy=S(n)+E(n), where S(n)=6364 {I5}} (2003Au03), E(n)=
 135XE2cL neutron energy in the c.m. system. The E(n) listed here is in the lab  
 135XE3cL system.                                                                
-135XE CL S$LABEL=g|G{-n}|G{-|g}/|G (EV)                                         
 135XE cL S$g=statistical weight factor                                          
 135XE cL L$ From 2006MuZX                                                       
 135XE  L SN-0.100       1/2+                             0                      
 135XE cL E$interpreted as a "fictitious" level; |G{-|g}}=(78 eV)                
 135XE  L SN+0.3390 4    (1/2-,3/2-)                      (1)                    
-135XE cL $g|G{-n}}=0.0024 eV {I12}                                              
+135XE cL $g|G{-n}=0.0024 eV {I12}                                               
 135XE  L SN+1.0006 10   (1/2-,3/2-)                      (1)                    
-135XE cL $g|G{-n}}=0.046 eV {I7}                                                
-135XE  L SN+2.1860 21   (1/2-,3/2-)                      (1)     0.188    10    
-135XE cL $g|G{-n}}=0.26 eV {I4}                                                 
-135XE  L SN+6.315  6                                             0.385    19    
-135XE  L SN+7.260  7                                             0.201    14    
-135XE  L SN+9.383  9                                             0.385    20    
+135XE cL $g|G{-n}=0.046 eV {I7}                                                 
+135XE  L SN+2.1860 21   (1/2-,3/2-)                      (1)                    
+135XE cL $g|G{-n}|G{-|g}/|G=0.188 {I10}                                         
+135XE cL $g|G{-n}=0.26 eV {I4}                                                  
+135XE  L SN+6.315  6                                                            
+135XE cL $g|G{-n}|G{-|g}/|G=0.385 {I19}                                         
+135XE  L SN+7.260  7                                                            
+135XE cL $g|G{-n}|G{-|g}/|G=0.201 {I14}                                         
+135XE  L SN+9.383  9                                                            
+135XE cL $g|G{-n}|G{-|g}/|G=0.385 {I20}                                         
 
 135XE    136XE(P,D)                    1972SE17                  08NDS    200803
 135XE  H TYP=FUL$AUT=BALRAJ SINGH, ALEXANDER A. RODIONOV and YURI L. KHAZOV$    
@@ -3285,7 +3288,7 @@
 135CS2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135CS  Q 268.9     118762.0  106746.5  13-2563.9 12    2012WA38                 
 135CS cQ $Note: Current evaluation has used the following Q record              
-135CS cQ 268.7     11 {I8762}.0 {I10} 6746.3 {I13}-2562.4 {I15}    2003Au03     
+135CS2cQ 268.7     11 {I8762}.0 {I10} 6746.3 {I13}-2562.4 {I15}    2003Au03     
 135CS c  Isotope shift measurements: 1986Bo45, 1986Ba59, 1978Ge15, 1975Ul02,    
 135CSxc  1967Hu01                                                               
 135CS D  1986Ba45 IS THE SAME AS 1986Ba59                                       
@@ -3656,21 +3659,26 @@
 135CS cL E$ Excitation energy=S(n)+E(n), where S(n)=6364 {I5}} (2003Au03), E(n)=
 135CS2cL neutron energy in the c.m. system. The E(n) listed here is in the lab  
 135CS3cL system.                                                                
-135CS CL T$LABEL=|G                                                             
-135CS CL S$LABEL=2g|G{-n} (me^V)                                                
 135CS cL S$g=statistical weight factor                                          
 135CS cL J$From 2006MuZX                                                        
 135CS  L SN-0.014     (7/2+,9/2+)                       (0)                     
 135CS cL $|G{-|g}}=(78)                                                         
 135CS cL E$fictitious level                                                     
-135CS  L SN+0.01225 6 (7/2+,9/2+)      0.170 EV  6      (0)      0.66     3     
+135CS  L SN+0.01225 6 (7/2+,9/2+)      0.170 EV  6      (0)                     
+135CS cL $2g|G{-n}=0.66 {I3}                                                    
 135CS cL $|G{-|g}}=0.169 eV {I6}                                                
-135CS  L SN+0.0391514 (7/2+,9/2+)                       (0)      0.57     6     
-135CS  L SN+0.0572014 (7/2+,9/2+)                       (0)      0.38     6     
-135CS  L SN+0.1068 5  (7/2+,9/2+)                       (0)      6.3      2     
-135CS  L SN+0.1533 7  (7/2+,9/2+)                       (0)      3.1      6     
-135CS  L SN+0.170  1  (7/2+,9/2+)                       (0)      17       6     
-135CS  L SN+0.263  2  (7/2+,9/2+)                       (0)      24       12    
+135CS  L SN+0.0391514 (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=0.57 {I6}                                                    
+135CS  L SN+0.0572014 (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=0.38 {I6}                                                    
+135CS  L SN+0.1068 5  (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=6.3 {I2}                                                     
+135CS  L SN+0.1533 7  (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=3.1 {I6}                                                     
+135CS  L SN+0.170  1  (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=17 {I6}                                                      
+135CS  L SN+0.263  2  (7/2+,9/2+)                       (0)                     
+135CS cL $2g|G{-n}=24 {I12}                                                     
 
 135CS    138BA(MU-,3NG)                1973LU01                  08NDS    200803
 135CS  H TYP=FUL$AUT=BALRAJ SINGH, ALEXANDER A. RODIONOV and YURI L. KHAZOV$    
@@ -3689,7 +3697,7 @@
 135BA2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135BA  Q -1207     106971.97 108248.5  3 -1862.0 4     2012WA38                 
 135BA cQ $Note: Current evaluation has used the following Q record              
-135BA cQ -1200     10 {I6971}.9610 {I8248}.3 {I4}  -1860.210    2003Au03        
+135BA2cQ -1200     10 {I6971}.9610 {I8248}.3 {I4}  -1860.210    2003Au03        
 135BA c  Isotope shifts, hyperfine structure, moments, etc. measurements:       
 135BA2c  2000Tr07, 1995Va36, 1993Vi10, 1988Ya13, 1988We07, 1987Va16, 1986Si03,  
 135BA3c  1986Ca25, 1985Si24, 1985Va04, 1985Si24, 1985Ca40,                      
@@ -6225,7 +6233,7 @@
 135LA2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135LA  Q -2027     5 9496    224982    10-1010   11    2012WA38                 
 135LA cQ $Note: Current evaluation has used the following Q record              
-135LA cQ -2026     5  {I9503}   22 {I4990}   10 -1016  {I11}    2003Au03        
+135LA2cQ -2026     5  {I9503}   22 {I4990}   10 -1016  {I11}    2003Au03        
 135LA c  Nuclear structure calculations: 1987Al21 (levels, transition rates,    
 135LA2c  magnetic moment, Q, IBF model), 1986Do17 and 1985Do05 (levels, B(M1)), 
 135LA2c  1975Ku11 (B(E2) rates), 1974De54 (levels), 1971De49 (levels, magnetic  
@@ -7843,7 +7851,7 @@
 135CE2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135CE  Q -3680     167855    236687    23-357    11    2012WA38                 
 135CE cQ $Note: Current evaluation has used the following Q record              
-135CE cQ -3689     16 {I7860}   23 {I6695}   23 -366   11    2003Au03           
+135CE2cQ -3689     16 {I7860}   23 {I6695}   23 -366   11    2003Au03           
 135CE c  Nuclear structure calculations: 2004Yo04 (levels, transition rates),   
 135CE2c  1996Gr03 (analyzed band structures), 1992Zh10 (identical bands),       
 135CE3c  1985Jo03 (levels, transition rates IBA model), 1983Ch46 (yrast and     
@@ -9198,7 +9206,7 @@
 135PR2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135PR  Q -4722     2310479   243392    244.1E2   3     2012WA38                 
 135PR cQ $Note: Current evaluation has used the following Q record              
-135PR cQ -4722     23 {I10490}  40 {I3389}   24 {I410}    30    2003Au03        
+135PR2cQ -4722     23 {I10490}  40 {I3389}   24 {I410}    30    2003Au03        
 135PR c  Mass measurement by penning trap: 1997Be63                             
 135PR c  Nuclear structure calculations: 1993We05 (levels, cranked-shell-model),
 135PR2c  1992Zh10 (identical bands), 1988Go01 (levels), 1983Ch46 (yrast,near-   
@@ -10638,7 +10646,7 @@
 135ND2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135ND  Q -6.19E3   7 8638    234.97E3  3 1.07E3  4     2012WA38                 
 135ND cQ $Note: Current evaluation has used the following Q record              
-135ND cQ -6240     60 {I8639}   23 {I4990}   40 {I1080}   40    2003Au03        
+135ND2cQ -6240     60 {I8639}   23 {I4990}   40 {I1080}   40    2003Au03        
 135ND cQ $ Q(|ep)=1333 {i28} (2003Au03)                                         
 135ND c  Mass measurements: 2000Be42 and 1997Be63 (penning-trap method),        
 135ND2c  2000Ra23 (Schottky mass spectrometry)                                  
@@ -12221,7 +12229,7 @@
 135PM2 H CIT=NDS 109, 517 (2008)$CUT=22-Jan-2008$                               
 135PM  Q -7.17E3   171.136E4 9 1.67E3  7 1.85E3  8     2012WA38                 
 135PM cQ $Note: Current evaluation has used the following Q record              
-135PM cQ -7.12E3   17 {I11310}  80 {I1620}   60 {I1880}   80    2003Au03        
+135PM2cQ -7.12E3   17 {I11310}  80 {I1620}   60 {I1880}   80    2003Au03        
 135PM cQ $Q(|ep)=1250 {I70} (2003Au03)                                          
 135PM c  Identical bands (systematics): 1992Zh10                                
 135PM cG E$For high-spin levels, energies quoted with uncertainties are         
