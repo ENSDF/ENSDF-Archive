@@ -568,7 +568,7 @@
   9HE2 H CIT=NP A745 155 (2004)$CUT=31-Mar-2004$                                
   9HE  Q 1.598E4   5 -1.25E3 5                         2012WA38                 
   9HE cQ $Note: Current evaluation has used the following Q record              
-  9HE cQ 14816     60-100    60                        2003Au03                 
+  9HE2cQ 14816     60-100    60                        2003Au03                 
   9HE c  The ground state of {+9}He is poorly defined.                          
   9HE2c  At present the description of the ground state is dominated by         
   9HE3c  observations reported in {+9}Be({+11}Be,{+8}He+n) (2001Ch31) which     
@@ -665,7 +665,7 @@
   9LI2 H CIT=NP A745 155 (2004)$CUT=31-Mar-2004$                                
   9LI  Q 13606.45  214062.22 1913943.7521-1.036E49     2012WA38                 
   9LI cQ $Note: Current evaluation has used the following Q record              
-  9LI cQ 13606.7   194063.9  {I1913933}   7               2003Au03              
+  9LI2cQ 13606.7   194063.9  {I1913933}   7               2003Au03              
   9LI c  See other reaction references in (1988Aj01).                           
   9LI cG E         From level energy difference; recoil correction applied.     
   9LI cL E(A)$Decay mode not specified                                          
@@ -834,7 +834,7 @@
   9BE2 H CIT=NP A745 155 (2004)$CUT=31-Mar-2004$                                
   9BE  Q -1068.0   9 1664.54 8 16886.329 -2308   20    2012WA38                 
   9BE cQ $Note: Current evaluation has used the following Q record              
-  9BE cQ -1068.1   11 {I1665}.4  {I4} 16888.2 {I4} -2467  {I50}    2003Au03     
+  9BE2cQ -1068.1   11 {I1665}.4  {I4} 16888.2 {I4} -2467  {I50}    2003Au03     
   9BE c  See other reaction references in (1988Aj01).                           
   9BE c  For states belonging to                                                
   9BE2c  E1 and E2 giant resonances see footnote j in Table 9.8 of (1984Aj01).  
@@ -2306,15 +2306,19 @@
   9BE c  1993De02: analyzed level |G{-|g} data. Deduced need for Coulomb breakup
   9BE2c  description improvement.                                               
   9BE c  2004Ti06: Table 9.12 includes comments from unpublished thesis work.   
-  9BE CL S$LABEL= ^C{+2}^S{-REL}                                                
-  9BE  L 0            3/2-                                      1.000     25    
-  9BE  L 2.41E3     2 5/2-                                      0.958     25    
+  9BE  L 0            3/2-                                                      
+  9BE cL $=1.000 {I25}                                                          
+  9BE  L 2.41E3     2 5/2-                                                      
+  9BE cL $=0.958 {I25}                                                          
   9BE  L 5.72E3    26                                                           
-  9BE  L 6.67E3    14(7/2-)                                     0.668     28    
+  9BE  L 6.67E3    14(7/2-)                                                     
+  9BE cL $=0.668 {I28}                                                          
   9BE  L 7.81E3    18                                                           
   9BE  L 10.56E3   23                                                          ?
-  9BE  L 11.17E3    3(7/2-)                                     1.299     36    
-  9BE  L 14.48E3    9(5/2-)                                     0.260     25    
+  9BE  L 11.17E3    3(7/2-)                                                     
+  9BE cL $=1.299 {I36}                                                          
+  9BE  L 14.48E3    9(5/2-)                                                     
+  9BE cL $=0.260 {I25}                                                          
   9BE  L 17.5E3                                        1                        
 
   9BE    10B(D,3HE)                    1975SC41                  04NP     200602
@@ -2483,7 +2487,7 @@
   9B 2 H CIT=NP A745 155 (2004)$CUT=31-Mar-2004$                                
   9B   Q -16494.5  2418576.4 14-185.9  9 -1.69E3 5     2012WA38                 
   9B  cQ $Note: Current evaluation has used the following Q record              
-  9B  cQ -16494.8  2318577.1 {I14}-185.6  {I10}-1689   50    2003Au03           
+  9B 2cQ -16494.8  {I2318577}.1 {I14}-185.6  {I10}-1689   50    2003Au03        
   9B  c  See other reaction references in (1988Aj01).                           
   9B  cG E         From level energy difference; recoil correction applied.     
   9B  cL E(A)$Decay mode not specified                                          
@@ -3985,8 +3989,8 @@
   9C 2c  model, were used to calculate                                          
   9C 3c  the reaction cross sections of {+9}C and other carbon                  
   9C 4c  isotopes at E{-p}=71-800 MeV.                                          
-  9C  CL S$LABEL=C{+2}S                                                         
-  9C   L 0                                                          0.94        
+  9C   L 0                                                                      
+  9C  cL $C{+2}S=0.94                                                           
   9C  cL $r{+m}{-r.m.s.}=2.42 fm {I3} (1996Oz01), see also                      
   9C 2cL r{+m}{-r.m.s.}=2.71 fm {I32} (2006Wa18).                               
   9C  cL S$for ({+9}C,{+8}B) from (2003En05); they also deduced the             
