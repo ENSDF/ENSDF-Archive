@@ -789,7 +789,7 @@
 125CD  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CD  Q 7.13E3    3 4718    5 1.44E4  3 -9591   5     2012WA38                 
 125CD cQ $Note: Current evaluation has used the following Q record              
-125CD cQ 7122      624733    70 {I14176}  syst -9526  syst    2009AuZZ          
+125CD2cQ 7122      624733    70 {I14176}  syst -9526  syst    2009AuZZ          
 125CD cQ $|DS(p)=207, |DQ(|a)=508 (syst,2009AuZZ).                              
 125CD2cQ From a reanalysis of data of 1987Sp09, the evaluators suggest that the 
 125CD3cQ gs Q value might be too large, by an amount X, the energy of the       
@@ -921,7 +921,7 @@
 125IN  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125IN  Q 5.42E3    3 7.68E3  4 1.106E4 3 -8.50E3 3     2012WA38                 
 125IN cQ $Note: Current evaluation has used the following Q record              
-125IN cQ 5418      307683    43 {I11072}  31-8514   30    2009AuZZ              
+125IN2cQ 5418      307683    43 {I11072}  31-8514   30    2009AuZZ              
 125IN cG E         From {+125}Cd |b{+-} decay (0.48 s), unless otherwise noted  
 125IN cG E(A)      From {+125}Cd |b{+-} decay (0.65 s)                          
 125IN cG M         From {+125}In IT Decay                                       
@@ -1485,7 +1485,7 @@
 125SN  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125SN  Q 2360      3 5733.50 201.232E4 3 -7247.5 22    2012WA38                 
 125SN cQ $Note: Current evaluation has used the following Q record              
-125SN cQ 2357.0    275733.1   6 {I12319}  31 -7262  {I85}    2009AuZZ           
+125SN2cQ 2357.0    275733.1   6 {I12319}  31 -7262  {I85}    2009AuZZ           
 125SN cG E,RI      From {+125}In |b{+-} decay (2.36 s), unless otherwise noted  
 125SN cG E(A)      From {+125}In |b{+-} decay (12.2 s)                          
 125SN cG E(B),RI(I)$From {+124}Sn(d,p|g)                                        
@@ -2125,7 +2125,7 @@
 125SN c  1977St33: E=5-8 MeV, enriched target 95.3%, FWHM=15 keV, deduced C{+2}S
 125SN c  2004Jo19,2005Jo23: Inverse kinematics, {+2}H({+124}Sn,p), E=562 MeV;   
 125SN2c  measured angular momentum transfers, spectroscopic factors             
-125SN CL S$ LABEL=C2S                                                           
+125SN CL S$LABEL=C2S                                                            
 125SN cL S$From DWBA analysis by 1973Bi09. Assignments for L=0, 1, 2, 3, 4,     
 125SN2cL and 5 are, respectively, 3s1/2, 3p3/2, 2d5/2, 2f7/2, 1g7/2, and        
 125SN3cL 1h9/2 except for 2d3/2 (26) and 1h11/2 (g.s.)                          
@@ -2326,7 +2326,7 @@
 125SB  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125SB  Q 766.7     228707    3 7311    3 -4.84E3 3     2012WA38                 
 125SB cQ $Note: Current evaluation has used the following Q record              
-125SB cQ 766.7     218706.7  {I267307}.7  {I26} -4839  {I28}    2009AuZZ        
+125SB2cQ 766.7     218706.7  {I267307}.7  {I26} -4839  {I28}    2009AuZZ        
 125SB c  Other reaction: 1992NiZZ; heavy ion reaction, but no data are available
 125SB cG E         From {+125}Sn |b{+-} decay (9.64 d), unless otherwise noted  
 125SB cG M,MR      From |g|g(|q), (pol |g)|g(|q) in {+125}Sn |b{+-} decay       
@@ -3091,25 +3091,33 @@
 125SB cL E         Resonance energies are given in the c.m. system.             
 125SB2cL The uncertainties are 5-20 keV.                                        
 125SB cL J         From angular momentum and analyzing power measurements.      
-125SB CL S$LABEL=WIDTH (KEV)                                                    
 125SB cL S         Total width                                                  
-125SB  L SP+7864     3/2+                              2        46        5     
+125SB  L SP+7864     3/2+                              2                        
+125SB cL $|G=46 {I5}                                                            
 125SB cL           IAR of 27.5 keV, 3/2+ state in {+125}Sn. |G{-p}=6.0 keV.     
-125SB  L SP+8071     1/2+                              0        51        5     
+125SB  L SP+8071     1/2+                              0                        
+125SB cL $|G=51 {I5}                                                            
 125SB cL           IAR of 215.1 keV, 1/2+ state in {+125}Sn. |G{-p}=13.1 keV.   
-125SB  L SP+9109     (5/2)+                            2        58        12    
+125SB  L SP+9109     (5/2)+                            2                        
+125SB cL $|G=58 {I12}                                                           
 125SB cL           IAR of 1258-keV level in {+125}Sn. |G{-p}=1.9 keV.           
-125SB  L SP+9393     (5/2)+                            2        33        7     
+125SB  L SP+9393     (5/2)+                            2                        
+125SB cL $|G=33 {I7}                                                            
 125SB cL           IAR of 1540-keV level in {+125}Sn. |G{-p}=0.7 keV            
-125SB  L SP+10561    7/2-                              3        80        4     
+125SB  L SP+10561    7/2-                              3                        
+125SB cL $|G=80 {I4}                                                            
 125SB cL           IAR of 2767-keV level in {+125}Sn. |G{-p}=22.4 keV           
-125SB  L SP+11160    (3/2-)                            (1)      2.1E+2    11    
+125SB  L SP+11160    (3/2-)                            (1)                      
+125SB cL $|G=210 {I11}                                                          
 125SB cL           IAR of 3349-keV level in {+125}Sn. |G{-p}=42.6 keV           
-125SB  L SP+11229    (3/2-)                            (1)      29        15    
+125SB  L SP+11229    (3/2-)                            (1)                      
+125SB cL $|G=29 {I15}                                                           
 125SB cL           IAR of 3421-keV level in {+125}Sn. |G{-p}=1.7 keV            
-125SB  L SP+11651    (1/2)-                            1        84        42    
+125SB  L SP+11651    (1/2)-                            1                        
+125SB cL $|G=84 {I42}                                                           
 125SB cL           IAR of 3830-keV level in {+125}Sn. |G{-p}=16 keV             
-125SB  L SP+11810    (1/2)-                            1        136       68    
+125SB  L SP+11810    (1/2)-                            1                        
+125SB cL $|G=136 {I68}                                                          
 125SB cL           The closest level of L=(1) is observed at 4060 keV           
 125SB2cL in {+124}Sn(d,p). Energy difference is too large. |G{-p}=33 keV        
 
@@ -3334,7 +3342,7 @@
 125TE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125TE  Q -185.77   6 6568.97 3 8690.9  16-2250.4 17    2012WA38                 
 125TE cQ $Note: Current evaluation has used the following Q record              
-125TE cQ -185.77   6 {I6568}.97  {I3} 8691.0 {I16}-2242.2 {I24}    2009AuZZ     
+125TE2cQ -185.77   6 {I6568}.97  {I3} 8691.0 {I16}-2242.2 {I24}    2009AuZZ     
 125TE DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 125TE cG E         From {+125}Sb |b-decay, {+125}Te IT decay, {+124}Sn(|a,3n|g),
 125TE2cG {+124}Te(n,|g) and Coulomb Excitation, unless otherwise noted          
@@ -8711,7 +8719,7 @@
 125XE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125XE  Q -3105     8 7603.3  4 7116    3 -1.07E3 3     2012WA38                 
 125XE cQ $Note: Current evaluation has used the following Q record              
-125XE cQ -3104      8 {I7603}.3  {I4} 7116.0 {I29} -1076  {I26}    2009AuZZ     
+125XE2cQ -3104      8 {I7603}.3  {I4} 7116.0 {I29} -1076  {I26}    2009AuZZ     
 125XE cG E         From {+116}Cd({+13}C,4nx) and                                
 125XE2cG {+122}Te(|a,n|g),{+123}Te(|a,2n|g) data set, unless otherwise noted.   
 125XE cG E(W)      Weak |g-ray in {+127}Cs |e decay                             
@@ -12913,7 +12921,7 @@
 125CS  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CS  Q -4419     1410428   123716    8 -261    10    2012WA38                 
 125CS cQ $Note: Current evaluation has used the following Q record              
-125CS cQ -4420     1410428   11 {I3716}   8 -263    10    2009AuZZ              
+125CS2cQ -4420     1410428   11 {I3716}   8 -263    10    2009AuZZ              
 125CS DG CC$ FROM BrIcc v2.2 (31-Mar-2008) 2008KiAA, "Frozen Orbitals" appr.    
 125CS cG E,RI      From {+110}Pd({+19}F,4n|g) except for |g's observed only     
 125CS2cG in {+125}Ba |e decay. I|g for transitions from the 253-keV level are   
@@ -13782,7 +13790,7 @@
 125BA  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125BA  Q -5.91E3   3 8651    175227    14387     15    2012WA38                 
 125BA cQ $Note: Current evaluation has used the following Q record              
-125BA cQ -5909     288649    175226    14380     16    2009AuZZ                 
+125BA2cQ -5909     288649    175226    14380     16    2009AuZZ                 
 125BA cQ $Q(|ep)=703 {I11} (2009AuZZ)                                           
 125BA c  An isomer with |b{++} endpoint energy of 4.5 MeV {I3} and half-life of 
 125BA2c  8 min {I1} was observed (1968Da09). But no 8 min component was observed
@@ -14620,7 +14628,7 @@
 125LA  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125LA  Q -7.10E3   SY1.157E4 7 1.96E3  3 9.2E2   3     2012WA38                 
 125LA cQ $Note: Current evaluation has used the following Q record              
-125LA cQ -7102     SY11572   62 {I1959}   29   916  {I29}    2009AuZZ           
+125LA2cQ -7102     SY11572   62 {I1959}   29   916  {I29}    2009AuZZ           
 125LA cQ $|DQ(|b{+-})=197 (syst,2009AuZZ)                                       
 125LA cQ $Q(|ep)=683 {I27} (2009AuZZ)                                           
 125LA cG E         Weighted average of those in {+112}Sn({+16}O,2np|g) and      
@@ -15499,7 +15507,7 @@
 125CE  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125CE  Q -8.6E3    SY9.8E3   SY3.69E3  SY1.66E3  SY    2012WA38                 
 125CE cQ $Note: Current evaluation has used the following Q record              
-125CE cQ -8747     SY9906    syst 3688   syst  1660  syst    2009AuZZ           
+125CE2cQ -8747     SY9906    syst 3688   syst  1660  syst    2009AuZZ           
 125CE cQ $|DQ(|b{+-})=446, |DS(n)=357, |DS(p)=204, |DQ(|a)=242 (syst,2009AuZZ)  
 125CE cQ $Q(|ep)=5143 {I196} (syst,2009AuZZ)                                    
 125CE cG E,RI$Weighted average of {+125}Pr |e decay, {+92}Mo({+40}Ca,|a2pn|g)   
@@ -16863,7 +16871,7 @@
 125PR  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125PR  Q -1.04E4   SY1.30E4  SY4.E2    SY1.8E3   SY    2012WA38                 
 125PR cQ $Note: Current evaluation has used the following Q record              
-125PR cQ -10293    SY12850   syst 377    syst 2065   syst    2009AuZZ           
+125PR2cQ -10293    SY12850   syst 377    syst 2065   syst    2009AuZZ           
 125PR cQ $|DQ(|b{+-})=566, |DS(n)=718, |DS(p)=499, |DQ(|a)=643 (syst,2009AuZZ)  
 125PR cQ $Q(|ep)=5059 {I405} (syst,2009AuZZ)                                    
 125PR c  {+125}Pr isotope produced and identified by 1995Os03 in                
@@ -17317,7 +17325,7 @@
 125ND  H TYP=FUL$AUT=J. KATAKURA$CIT=NDS 112, 495 (2011)$CUT=1-Jan-2010$        
 125ND  Q             1.11E4  SY1.7E3   SY2.7E3   SY    2012WA38                 
 125ND cQ $Note: Current evaluation has used the following Q record              
-125ND cQ -11100      11192   syst 1775   syst 2661   syst    2009AuZZ,2001Go20  
+125ND2cQ -11100      11192   syst 1775   syst 2661   syst    2009AuZZ,2001Go20  
 125ND cQ $Q(|b{+-}) (2001Go20)                                                  
 125ND2cQ $ |DS(n)=718, |DS(p)=718, |DQ(|a)=643 (syst,2009AuZZ)                  
 125ND3cQ $ Q(|ep)=9916 {I499} (sys,2009AuZZ)                                    
