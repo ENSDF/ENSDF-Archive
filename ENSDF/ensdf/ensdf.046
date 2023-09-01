@@ -298,7 +298,7 @@
  46P   H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=15-Jul-2000$            
  46P   Q 2.27E4    SY6.E2    SY2.17E4  SY-2.05E4 SY    2012WA38                 
  46P  cQ $Note: Current evaluation has used the following Q record              
- 46P  cQ 22598     syst-23     syst                        1995Au04             
+ 46P 2cQ 22598     syst-23     syst                        1995Au04             
  46P  c  {+46}P observed from interaction of a {+48}Ca beam of                  
  46P 2c  44 MeV/u with {+64}Ni target using magnetic separation                 
  46P 3c  and identification through time-of-flight and                          
@@ -329,7 +329,7 @@
  46S   H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=15-Jul-2000$            
  46S   Q 1.38E4    SY4.0E3   SY2.26E4  SY-1.90E4 SY    2012WA38                 
  46S  cQ $Note: Current evaluation has used the following Q record              
- 46S  cQ 15410     syst 4120   SY24490   syst-20160  syst    2003Au03,2009AuZZ  
+ 46S 2cQ 15410     syst 4120   SY24490   syst-20160  syst    2003Au03,2009AuZZ  
  46S  cQ $Estimated uncertainties (2009AuZZ,2003Au03): |DQ(|b{+-})=1000,        
  46S 2cQ |DS(n)=1880, |DS(p)=1060, DSA=860 (2003Au03,2009AuZZ)                  
  46S  cQ $Q(|b{+-}n)=10990 {I710} (syst,2003Au03,2009AuZZ)                      
@@ -397,7 +397,7 @@
  46CL  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=15-Jul-2000$            
  46CL  Q 1.592E4   173.52E3  191.71E4  7 -1.72E4 3     2012WA38                 
  46CL cQ $Note: Current evaluation has used the following Q record              
- 46CL cQ 15.92E3   17 {I3}.52E3 19 {I17}.11E371-17.24E326    2011AuZZ           
+ 46CL2cQ 15.92E3   17 {I3}.52E3 19 {I17}.11E371-17.24E326    2011AuZZ           
  46CL cQ $Q(|b{+-}n)=7889 {I160}, S(2n)=9348 {I211}, S(2p)=38830 {I817} (syst)  
  46CLxcQ (2011AuZZ)                                                             
  46CL c  {+46}Cl observed from interaction of a {+48}Ca beam of                 
@@ -483,7 +483,7 @@
  46AR  XE48CA(48CA,50TI)                                                        
  46AR  Q 5.68E3    4 8.03E3  4 1.866E4 11-1.452E44     2012WA38                 
  46AR cQ $Note: Current evaluation has used the following Q record              
- 46AR cQ $   5698   43  {I8073}  72 {I18100}                  1995Au04          
+ 46AR2cQ $   5698   43  {I8073}  72 {I18100}                  1995Au04          
  46AR c  Isotope shifts: 1996Kl04.                                              
  46AR  L    0.0              0+        8.4 S     6                              
  46ARX L XREF=ABCDE                                                             
@@ -559,7 +559,7 @@
  46K   XD48CA(POL D,A)                                                          
  46K   Q 7724.5    246869.6  9 12932.1 9 -1.293E415    2012WA38                 
  46K  cQ $Note: Current evaluation has used the following Q record              
- 46K  cQ $   7716   16  {I6882}  19 {I12989}  62              1995Au04          
+ 46K 2cQ $   7716   16  {I6882}  19 {I12989}  62              1995Au04          
  46K  c  Isotope shifts: 1990Ma52.                                              
  46K  cL E$From least-squares fit to |g data, except as noted                   
  46K  cL J$Based on analysis of |s(|q) in (p,{+3}He), (d,|a) and tensor         
@@ -731,15 +731,21 @@
  46K 2cL levels at 587, 886, and 1370 are of natural                            
  46K 3cL parity, all others are of unnatural parity (1980An15).                 
  46K  cL E(A),J(A)$From 1980An15                                                
- 46K  CL S$LABEL=T20                                                            
  46K  cL S$T20: Tensor analyzing power at |q=4|' (1980An15).                    
- 46K   L    0.0             (2-)                                  -0.44         
- 46K   L    587             (3-)                                  +0.89   11    
- 46K   L    691             (4-)                                  -0.43         
- 46K   L    886              5-                                   +0.71   5     
- 46K   L    1370            (3-)                                  +0.54   12    
- 46K   L    1738           0-,4-                                  -1.12         
- 46K   L    1941             1+                                   +0.03         
+ 46K   L    0.0             (2-)                                                
+ 46K  cL $T20=-0.44                                                             
+ 46K   L    587             (3-)                                                
+ 46K  cL $T20=+0.89 {I11}                                                       
+ 46K   L    691             (4-)                                                
+ 46K  cL $T20=-0.43                                                             
+ 46K   L    886              5-                                                 
+ 46K  cL $T20=+0.71 {I5}                                                        
+ 46K   L    1370            (3-)                                                
+ 46K  cL $T20=+0.54 {I12}                                                       
+ 46K   L    1738           0-,4-                                                
+ 46K  cL $T20=-1.12                                                             
+ 46K   L    1941             1+                                                 
+ 46K  cL $T20=+0.03                                                             
  46K   L    4540             7+                                             A   
  46K   L    5950             7+                                             A   
 
@@ -760,7 +766,7 @@
  46CA  XK48TI(14C,16O)                                                          
  46CA  Q -1377.9   2410397.6 2313811.7 24-11141  7     2012WA38                 
  46CA cQ $Note: Current evaluation has used the following Q record              
- 46CA cQ $ -1376.3  {I24} 10393.724 {I13816}  10              1995Au04          
+ 46CA2cQ $ -1376.3  {I24} 10393.724 {I13816}  10              1995Au04          
  46CA c  Isotope shifts: 1993Si20.                                              
  46CA cL E(A)$Proposed T=4 analog state from (p,t).                             
  46CA cL E(G)$Weighted average of values from (t,p) and (p,t).                  
@@ -1476,7 +1482,7 @@
  46SC  XMTI(MU-,XNG)                                                            
  46SC  Q 2366.5    7 8760.64 108237.3  8 -9163.4 8     2012WA38                 
  46SC cQ $Note: Current evaluation has used the following Q record              
- 46SC cQ $  2366.7  {I7} 8760.62 {I11} 8235.1 {I10}              1995Au04       
+ 46SC2cQ $  2366.7  {I7} 8760.62 {I11} 8235.1 {I10}              1995Au04       
  46SC c  Other reactions:                                                       
  46SC c  {+46}Ti(n,p): 1994Si01, 1993Sa41, 1992Mo12, 1992Be60.                  
  46SC c  {+47}Ti(n,np): 1996Un01.                                               
@@ -4122,7 +4128,7 @@
  46TI  Xd48TI(P,T)                                                              
  46TI  Q -7052.39  1013189.2 9 10344.8 7 -8004.7 4     2012WA38                 
  46TI cQ $Note: Current evaluation has used the following Q record              
- 46TI cQ $ -7051.4  {I10} 13189.8 {I8} 10345.0 {I7}              1995Au04       
+ 46TI2cQ $ -7051.4  {I10} 13189.8 {I8} 10345.0 {I7}              1995Au04       
  46TI c  Data from (p,|g) are often inconsistent with data from other           
  46TI2c  experiments. The evaluator has excluded part of the (p,|g)             
  46TI3c  data from the adopted levels, gammas file                              
@@ -6489,18 +6495,24 @@
  46TI2c  induced reactions.                                                     
  46TI c  J|p({+45}Sc)=7/2-.                                                     
  46TI cL E$From ({+3}He,d) results (1968Br07).                                  
- 46TI CL S$LABEL=C2S'                                                           
  46TI cL L$Indicates assumed configuration of transferred proton:               
  46TI2cL L=3 is 1f7/2, L=1 is 2p3/2.                                            
- 46TI  L    0.0                                            3       0.25         
- 46TI  L    891                                           3+1   0.19+0.01       
- 46TI  L    2014                                          3+1   0.11+0.02       
- 46TI  L    3300   AP                                      3       0.56         
+ 46TI  L    0.0                                            3                    
+ 46TI cL $C{+2}S'=0.25                                                          
+ 46TI  L    891                                           3+1                   
+ 46TI cL $C{+2}S'=0.19+0.01                                                     
+ 46TI  L    2014                                          3+1                   
+ 46TI cL $C{+2}S'=0.11+0.02                                                     
+ 46TI  L    3300   AP                                      3                    
+ 46TI cL $C{+2}S'=0.56                                                          
  46TI cL E$unresolved levels, 3247+3310.                                        
- 46TI  L    3900   AP                                     3+1   0.40+0.04       
+ 46TI  L    3900   AP                                     3+1                   
+ 46TI cL $C{+2}S'=0.40+0.04                                                     
  46TI cL E$unresolved levels, 3861+3955.                                        
- 46TI  L    4533                                           3       0.84         
- 46TI  L    5187                                           3       0.6          
+ 46TI  L    4533                                           3                    
+ 46TI cL $C{+2}S'=0.84                                                          
+ 46TI  L    5187                                           3                    
+ 46TI cL $C{+2}S'=0.6                                                           
 
  46TI    46TI(G,G')                    1976RA03                  00NDS    200011
  46TI  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=15-Jul-2000$            
@@ -7117,7 +7129,7 @@
  46V   XG46TI(3HE,T)                                                            
  46V   Q -7601     2013265   8 5354.5  9 -7378.4 4     2012WA38                 
  46V  cQ $Note: Current evaluation has used the following Q record              
- 46V  cQ $  -7603   20 {I13271}  17 {I5356}.0 {I13}              1995Au04       
+ 46V 2cQ $  -7603   20 {I13271}  17 {I5356}.0 {I13}              1995Au04       
  46V  c  See (p,n) for possible J|p=0- isomer in weak neutral current           
  46V 2c  investigation.                                                         
  46V  cL E$From a least-squares fit to |g data, except as noted                 
@@ -7909,7 +7921,7 @@
  46CR c  Mass excess=-29.472 {I20} MeV (1992Bo37).                              
  46CR  Q -1.65E4   SY1.803E4 4 4882    22-6794   20    2012WA38                 
  46CR cQ $Note: Current evaluation has used the following Q record              
- 46CR cQ $  -17100  syst 18.58E350  4883  {I26} -6777  {I21}                    
+ 46CR2cQ $  -17100  syst 18.58E350  4883  {I26} -6777  {I21}                    
  46CRxcQ 2009AuZZ,2003Au03                                                      
  46CR cQ $Estimated uncertainty=110 for Q(|b{+-}) (2009AuZZ,2003Au03)           
  46CR cQ $Q(|ep)=2243 {I20} (2009AuZZ,2003Au03)                                 
@@ -8280,7 +8292,7 @@
  46MN  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=15-Jul-2000$            
  46MN  Q -1.35E4   SY1.59E4  SY7.E2    SY-7.8E3  SY    2012WA38                 
  46MN cQ $Note: Current evaluation has used the following Q record              
- 46MN cQ -13130    syst 15330  syst  690   syst -6630  syst    2009AuZZ,2003Au03
+ 46MN2cQ -13130    syst 15330  syst  690   syst -6630  syst    2009AuZZ,2003Au03
  46MN cQ $Estimated uncertainties: 370 for Q(|b{+-}), 320 for S(n), 520 for     
  46MN2cQ S(p), 230 for Q(|a) (2009AuZZ,2003Au03).                               
  46MN cQ $Q(|ep)=12220 {I110} (syst,2009AuZZ,2003Au03)                          
@@ -8417,7 +8429,7 @@
  46FE  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 91, 1 (2000)$CUT=20-Jul-2000$            
  46FE  Q             2.09E4  SY1.6E3   SY-8.1E3  SY    2012WA38                 
  46FE cQ $Note: Current evaluation has used the following Q record              
- 46FE cQ              20900  syst 1420   syst-7660   syst    2009AuZZ,2003Au03  
+ 46FE2cQ              20900  syst 1420   syst-7660   syst    2009AuZZ,2003Au03  
  46FE cQ $Estimated uncertainties: 420 for S(n), 460 for S(p) and Q(|a)         
  46FE2cQ (2009AuZZ, 2003Au03).                                                  
  46FE cQ $Q(|ep)=12430 {I620} (syst,2009AuZZ,2003Au03), S(2p)=360 {I360}        
