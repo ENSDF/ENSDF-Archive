@@ -620,7 +620,7 @@
 161SM2D  AND APPROPRIATELY MODIFIED COMMENTS.                                   
 161SM  Q 5120      134508    9 1.10E4  SY-2.64E3 3     2012WA38                 
 161SM cQ $Note: Current evaluation has used the following Q record              
-161SM cQ $  5060 {I130}  4634  syst  11164 syst  -2611 syst                     
+161SM2cQ $  5060 {I130}  4634  syst  11164 syst  -2611 syst                     
 161SM cQ Q-        Value from 2007Ha57, total-absorption |g spectroscopy using  
 161SM2cQ a BGO detector. (The value actually given is 5065 {i130}.)             
 161SM3cQ 2003ShZU, with many of the same authors as 2007Ha57, report            
@@ -649,7 +649,7 @@
 161EU  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161EU  Q 3714      116382    148846    12-1919   13    2012WA38                 
 161EU cQ $Note: Current evaluation has used the following Q record              
-161EU cQ $     3705 {I60}   6479 syst   8649 syst  -1828 syst                   
+161EU2cQ $     3705 {I60}   6479 syst   8649 syst  -1828 syst                   
 161EU cQ Q-        From 2007Ha57, from total-absorption |g spectroscopy using a 
 161EU2cQ BGO detector. From systematics, 2009AuZZ list Q(|b{+-})=3736 {i298};   
 161EU3cQ and 2003Au03 list Q(|b{+-})=3740 {i300}, also from systematics.        
@@ -697,7 +697,7 @@
 161GD  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161GD  Q 1955.8    155635.4  109314    10-1252   5     2012WA38                 
 161GD cQ $Note: Current evaluation has used the following Q record              
-161GD cQ $  1955.5  {I14} 5635.4 {I10}  9433  syst -1204  {I50}    2009AuZZ     
+161GD2cQ $  1955.5  {I14} 5635.4 {I10}  9433  syst -1204  {I50}    2009AuZZ     
 161GD cQ SP        The uncertainty to be associated with this estimated value   
 161GD2cQ is 200 keV (2009AuZZ).                                                 
 161GD cQ           2003Au03 report the same values for Q(|b{+-}) and S(n). For  
@@ -1007,7 +1007,6 @@
 161GD4cL The authors' comments on the degree to which the data support          
 161GD5cL these band assignments are summarized in footnotes for each band.      
 161GD6cL These assignments agree with those in the {+161}Gd Adopted Levels.     
-161GD CL S$LABEL=d|s/d|W(|mb/sr)                                                
 161GD cL S         Measured at 90|'                                             
 161GD DL               Levels are 5/2(0), 7/2(73), 9/2(163), and 11/2(276).     
 161GD DL               Levels are 3/2(313) 7/2(part of 438), and 11/2(645).     
@@ -1049,54 +1048,91 @@
 161GD CL BAND(E)   5/2[512] band                                                
 161GD CL BAND(F)   1/2[510] band                                                
 161GD CL BAND(G)   1/2[651] band                                                
-161GD  L  0          5/2-                                        20         A   
-161GD  L 73        3 7/2-                                        20       APA   
-161GD  L 163       3 9/2-                                        22         A   
-161GD  L 276       3 11/2-                                        7         A   
-161GD  L 313       3 3/2-                                        52         B   
-161GD  L 356       3 1/2-                                       168         C   
-161GD  L 397       3 3/2-                                        15         C   
-161GD  L 438       3                                            195         M   
+161GD  L  0          5/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=20                                                    
+161GD  L 73        3 7/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=20 {IAP}                                              
+161GD  L 163       3 9/2-                                                   A   
+161GD cL $d|s/d|W(|mb/sr)=22                                                    
+161GD  L 276       3 11/2-                                                  A   
+161GD cL $d|s/d|W(|mb/sr)=7                                                     
+161GD  L 313       3 3/2-                                                   B   
+161GD cL $d|s/d|W(|mb/sr)=52                                                    
+161GD  L 356       3 1/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=168                                                   
+161GD  L 397       3 3/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=15                                                    
+161GD  L 438       3                                                        M   
+161GD cL $d|s/d|W(|mb/sr)=195                                                   
 161GD3 L FLAG=H                                                                 
-161GD  L 510       3 9/2+                                        24         D   
+161GD  L 510       3 9/2+                                                   D   
+161GD cL $d|s/d|W(|mb/sr)=24                                                    
 161GD3 L FLAG=H                                                                 
-161GD  L 529       3 7/2-                                        67         C   
+161GD  L 529       3 7/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=67                                                    
 161GD3 L FLAG=K                                                                 
 161GD  L 585       AP11/2+                                                  D   
-161GD  L 604       3 9/2-                                        13         C   
-161GD  L 645       3 11/2-                                       15         B   
-161GD  L 681       3 13/2+                                       51         D   
-161GD  L 753       AP11/2-                                        2       APC   
-161GD  L 809       AP5/2-                                         3       APE   
-161GD  L 834       3 (1/2,3/2)-                                  82         Q   
+161GD  L 604       3 9/2-                                                   C   
+161GD cL $d|s/d|W(|mb/sr)=13                                                    
+161GD  L 645       3 11/2-                                                  B   
+161GD cL $d|s/d|W(|mb/sr)=15                                                    
+161GD  L 681       3 13/2+                                                  D   
+161GD cL $d|s/d|W(|mb/sr)=51                                                    
+161GD  L 753       AP11/2-                                                  C   
+161GD cL $d|s/d|W(|mb/sr)=2 {IAP}                                               
+161GD  L 809       AP5/2-                                                   E   
+161GD cL $d|s/d|W(|mb/sr)=3 {IAP}                                               
+161GD  L 834       3 (1/2,3/2)-                                             Q   
+161GD cL $d|s/d|W(|mb/sr)=82                                                    
 161GD  L 889       3 7/2-                                                   E   
-161GD  L 925       3                                             28             
-161GD  L 972       3 13/2+                                       64         L   
-161GD  L 994       3 9/2-                                        16         E   
-161GD  L 1049      5                                             16             
-161GD  L 1097      5                                              9             
-161GD  L 1123      5 11/2-                                       11         E   
-161GD  L 1177      5                                             35             
-161GD  L 1309      5 1/2-                                         5         F   
-161GD  L 1339      5 3/2-                                       300         F   
-161GD  L 1378      5                                             79             
-161GD  L 1403      5 5/2-                                        98         F   
-161GD  L 1413      5                                             93             
-161GD  L 1466      5 7/2-                                        46         F   
-161GD  L 1489      5 1/2+                                       157         G   
-161GD  L 1501      5 3/2+                                       137         G   
-161GD  L 1520      5                                             33             
-161GD  L 1556      5 5/2+                                       309         G   
-161GD  L 1591      5 7/2+                                        37         G   
-161GD  L 1615      5                                             50             
-161GD  L 1643      5                                             19             
-161GD  L 1664      5                                             27             
+161GD  L 925       3                                                            
+161GD cL $d|s/d|W(|mb/sr)=28                                                    
+161GD  L 972       3 13/2+                                                  L   
+161GD cL $d|s/d|W(|mb/sr)=64                                                    
+161GD  L 994       3 9/2-                                                   E   
+161GD cL $d|s/d|W(|mb/sr)=16                                                    
+161GD  L 1049      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=16                                                    
+161GD  L 1097      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=9                                                     
+161GD  L 1123      5 11/2-                                                  E   
+161GD cL $d|s/d|W(|mb/sr)=11                                                    
+161GD  L 1177      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=35                                                    
+161GD  L 1309      5 1/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=5                                                     
+161GD  L 1339      5 3/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=300                                                   
+161GD  L 1378      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=79                                                    
+161GD  L 1403      5 5/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=98                                                    
+161GD  L 1413      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=93                                                    
+161GD  L 1466      5 7/2-                                                   F   
+161GD cL $d|s/d|W(|mb/sr)=46                                                    
+161GD  L 1489      5 1/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=157                                                   
+161GD  L 1501      5 3/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=137                                                   
+161GD  L 1520      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=33                                                    
+161GD  L 1556      5 5/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=309                                                   
+161GD  L 1591      5 7/2+                                                   G   
+161GD cL $d|s/d|W(|mb/sr)=37                                                    
+161GD  L 1615      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=50                                                    
+161GD  L 1643      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=19                                                    
+161GD  L 1664      5                                                            
+161GD cL $d|s/d|W(|mb/sr)=27                                                    
 
 161TB    ADOPTED LEVELS, GAMMAS                                  11NDS    201111
 161TB  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161TB  Q 593.7     147696.6  6 6808.9  11-427    5     2012WA38                 
 161TB cQ $Note: Current evaluation has used the following Q record              
-161TB cQ $   593.0  {I13} 7696.6  {I6} 6808.6 {I10}  -426  {I5}     2009AuZZ    
+161TB2cQ $   593.0  {I13} 7696.6  {I6} 6808.6 {I10}  -426  {I5}     2009AuZZ    
 161TB cQ           Values are essentially the same as those of 2003Au03.        
 161TB cQ SP        other: 6815.9 {I17}, as measured by 1975Bu02.                
 161TB D  DATA SET UPDATED (OCTOBER, 2009) BY CW REICH TO INCLUDE REVISED Q      
@@ -1963,7 +1999,6 @@
 161TB cL J(K)      Assignment of 1972Bo47 is 7/2+,1/2[411].                     
 161TB cL J(L)      Assignment of 1972Bo47 is 9/2-,1/2[541].                     
 161TB cL J(N)      Assignment of 1972Bo47 is 7/2-,1/2[541].                     
-161TB CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161TB cL S         From ({+3}He,d), measured at 50|' (1972Ti05)                 
 161TB CL BAND(A)     3/2[411] band                                              
 161TB CL BAND(B)     5/2[413] band                                              
@@ -1973,81 +2008,120 @@
 161TB CL BAND(F)     1/2[541] band                                              
 161TB CL BAND(G)     7/2[404] bandhead                                          
 161TB CL BAND(H)     5/2[402] bandhead                                          
-161TB  L  0           3/2+                                         3.3      A   
-161TB  L 57        3  5/2+                                        61        A   
-161TB  L 134       3  7/2+                                         1.9      A   
-161TB  L 236       3  9/2+                                         3.1      A   
-161TB  L 316       3  5/2+                                         1.2      B   
-161TB  L 394       3  7/2+                                         5        B   
-161TB  L 417       3  7/2-                                         3.1      C   
-161TB  L 489       AP 9/2-                                         0.8    APC   
+161TB  L  0           3/2+                                                  A   
+161TB cL $d|s/d|W=3.3                                                           
+161TB  L 57        3  5/2+                                                  A   
+161TB cL $d|s/d|W=61                                                            
+161TB  L 134       3  7/2+                                                  A   
+161TB cL $d|s/d|W=1.9                                                           
+161TB  L 236       3  9/2+                                                  A   
+161TB cL $d|s/d|W=3.1                                                           
+161TB  L 316       3  5/2+                                                  B   
+161TB cL $d|s/d|W=1.2                                                           
+161TB  L 394       3  7/2+                                                  B   
+161TB cL $d|s/d|W=5                                                             
+161TB  L 417       3  7/2-                                                  C   
+161TB cL $d|s/d|W=3.1                                                           
+161TB  L 489       AP 9/2-                                                  C   
+161TB cL $d|s/d|W=0.8 {IAP}                                                     
 161TB2 L FLAG=S                                                                 
 161TB cL S         Value is for the composite peak (489+499)                    
-161TB  L 499       AP 9/2+                                         0.8    APB   
+161TB  L 499       AP 9/2+                                                  B   
+161TB cL $d|s/d|W=0.8 {IAP}                                                     
 161TB2 L FLAG=S                                                                 
 161TB cL S         Value is for the composite peak (489+499)                    
-161TB  L 518       3  1/2+                                         3.2      D   
+161TB  L 518       3  1/2+                                                  D   
+161TB cL $d|s/d|W=3.2                                                           
 161TB2 L FLAG=M                                                                 
-161TB  L 558       3  3/2+                                        16.5      D   
-161TB  L 584       3  11/2-                                       30        C   
-161TB  L 603       3  5/2+                                        14        D   
+161TB  L 558       3  3/2+                                                  D   
+161TB cL $d|s/d|W=16.5                                                          
+161TB  L 584       3  11/2-                                                 C   
+161TB cL $d|s/d|W=30                                                            
+161TB  L 603       3  5/2+                                                  D   
+161TB cL $d|s/d|W=14                                                            
 161TB2 L FLAG=M                                                                 
 161TB  L 638       4                                                            
 161TB2 L FLAG=P                                                                 
-161TB  L 698       3  7/2+                                         1.6      D   
-161TB  L 743       3                                               0.8          
+161TB  L 698       3  7/2+                                                  D   
+161TB cL $d|s/d|W=1.6                                                           
+161TB  L 743       3                                                            
+161TB cL $d|s/d|W=0.8                                                           
 161TB  L 772       5                                                            
 161TB2 L FLAG=P                                                                 
-161TB  L 847       3  11/2-                                        0.8      E   
-161TB  L 922       3  1/2-                                        17        F   
-161TB  L 952       3  5/2-                                        32        F   
+161TB  L 847       3  11/2-                                                 E   
+161TB cL $d|s/d|W=0.8                                                           
+161TB  L 922       3  1/2-                                                  F   
+161TB cL $d|s/d|W=17                                                            
+161TB  L 952       3  5/2-                                                  F   
+161TB cL $d|s/d|W=32                                                            
 161TB2 L FLAG=W                                                                 
-161TB  L 998       3  7/2+                                        24        G   
+161TB  L 998       3  7/2+                                                  G   
+161TB cL $d|s/d|W=24                                                            
 161TB2 L FLAG=X                                                                 
-161TB  L 1020      3  3/2-                                        22        F   
+161TB  L 1020      3  3/2-                                                  F   
+161TB cL $d|s/d|W=22                                                            
 161TB2 L FLAG=M                                                                 
-161TB  L 1064      3  9/2-                                        14        F   
+161TB  L 1064      3  9/2-                                                  F   
+161TB cL $d|s/d|W=14                                                            
 161TB2 L FLAG=Y                                                                 
-161TB  L 1082      3                                              21            
+161TB  L 1082      3                                                            
+161TB cL $d|s/d|W=21                                                            
 161TB2 L FLAG=Z                                                                 
-161TB  L 1113      3                                               6.7          
+161TB  L 1113      3                                                            
+161TB cL $d|s/d|W=6.7                                                           
 161TB2 L FLAG=J                                                                 
 161TB cL S         Value is for the composite peak (1113+1128)                  
-161TB  L 1128      3                                               6.7          
+161TB  L 1128      3                                                            
+161TB cL $d|s/d|W=6.7                                                           
 161TB2 L FLAG=K                                                                 
 161TB cL S         Value is for the composite peak (1113+1128)                  
 161TB  L 1141      4                                                            
-161TB  L 1176      3 7/2-                                          5.9      F   
+161TB  L 1176      3 7/2-                                                   F   
+161TB cL $d|s/d|W=5.9                                                           
 161TB2 L FLAG=L                                                                 
 161TB  L 1212      3                                                            
 161TB2 L FLAG=P                                                                 
 161TB  L 1232      3                                                            
 161TB2 L FLAG=T                                                                 
-161TB  L 1255      3 5/2+                                         52        H   
-161TB  L 1302      3                                               4.7          
-161TB  L 1352      3                                              34            
-161TB  L 1386      3                                              13      AP    
-161TB  L 1402      3                                               1      LT    
+161TB  L 1255      3 5/2+                                                   H   
+161TB cL $d|s/d|W=52                                                            
+161TB  L 1302      3                                                            
+161TB cL $d|s/d|W=4.7                                                           
+161TB  L 1352      3                                                            
+161TB cL $d|s/d|W=34                                                            
+161TB  L 1386      3                                                            
+161TB cL $d|s/d|W=13 {IAP}                                                      
+161TB  L 1402      3                                                            
+161TB cL $d|s/d|W=1 {ILT}                                                       
 161TB2 L FLAG=U                                                                 
 161TB  L 1419      3                                                            
-161TB  L 1433      3                                               3            
+161TB  L 1433      3                                                            
+161TB cL $d|s/d|W=3                                                             
 161TB2 L FLAG=N                                                                 
-161TB  L 1498      3                                               1.9          
+161TB  L 1498      3                                                            
+161TB cL $d|s/d|W=1.9                                                           
 161TB2 L FLAG=M                                                                 
-161TB  L 1530      3                                               2.5          
+161TB  L 1530      3                                                            
+161TB cL $d|s/d|W=2.5                                                           
 161TB2 L FLAG=V                                                                 
-161TB  L 1560      3                                               2            
+161TB  L 1560      3                                                            
+161TB cL $d|s/d|W=2                                                             
 161TB2 L FLAG=M                                                                 
-161TB  L 1605      3                                              12            
-161TB  L 1680      3                                               1            
+161TB  L 1605      3                                                            
+161TB cL $d|s/d|W=12                                                            
+161TB  L 1680      3                                                            
+161TB cL $d|s/d|W=1                                                             
 161TB2 L FLAG=M                                                                 
-161TB  L 1718      8                                               4.4          
-161TB  L 1756      3                                              14.5          
+161TB  L 1718      8                                                            
+161TB cL $d|s/d|W=4.4                                                           
+161TB  L 1756      3                                                            
+161TB cL $d|s/d|W=14.5                                                          
 161TB  L 1782      5                                                            
 161TB2 L FLAG=P                                                                 
 161TB  L 1813      3                                                            
 161TB2 L FLAG=P                                                                 
-161TB  L 1851      3                                              23            
+161TB  L 1851      3                                                            
+161TB cL $d|s/d|W=23                                                            
 161TB2 L FLAG=V                                                                 
 
 161TB    162DY(T,A)                    1992GA15                  11NDS    201111
@@ -2075,7 +2149,6 @@
 161TB DL           Level at 7/2(996 doublet)                                    
 161TB DL           Levels are 1/2(1210), 3/2+5/2(1281 doublet), and             
 161TB2DL 7/2+9/2(1436 doublet).                                                 
-161TB CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161TB cL S         Measured at 40|'                                             
 161TB CL BAND(A)   3/2[411] band                                                
 161TB CL BAND(B)   5/2[413] band                                                
@@ -2087,72 +2160,112 @@
 161TB CL BAND(G)   fragment of 1/2[411]                                         
 161TB CL BAND(H)   7/2[404] bandhead                                            
 161TB CL BAND(I)   1/2[420] band                                                
-161TB  L   0         3/2+                                        20         A   
-161TB  L  57       2 5/2+                                       250         A   
-161TB  L 133         7/2+                                        14         A   
-161TB  L 237         9/2+                                        15         A   
-161TB  L 315         5/2+                                        12         B   
-161TB  L 395       2 7/2+                                       150         B   
-161TB  L 421         7/2-                                        14         D   
-161TB  L 486       2                                             36             
+161TB  L   0         3/2+                                                   A   
+161TB cL $d|s/d|W=20                                                            
+161TB  L  57       2 5/2+                                                   A   
+161TB cL $d|s/d|W=250                                                           
+161TB  L 133         7/2+                                                   A   
+161TB cL $d|s/d|W=14                                                            
+161TB  L 237         9/2+                                                   A   
+161TB cL $d|s/d|W=15                                                            
+161TB  L 315         5/2+                                                   B   
+161TB cL $d|s/d|W=12                                                            
+161TB  L 395       2 7/2+                                                   B   
+161TB cL $d|s/d|W=150                                                           
+161TB  L 421         7/2-                                                   D   
+161TB cL $d|s/d|W=14                                                            
+161TB  L 486       2                                                            
+161TB cL $d|s/d|W=36                                                            
 161TB2 L FLAG=CD                                                                
 161TB cL J         doublet assignment: 5/2-,5/2[532] and 9/2-,7/2[523];         
 161TB2cL Adopted Levels are at 480 (5/2-) and 488 (9/2-) keV.                   
-161TB  L 498         9/2+                                         3         B   
-161TB  L 521         1/2+                                         2.8       E   
-161TB  L 558       2 3/2+                                        31         E   
-161TB  L 584       2                                            215             
+161TB  L 498         9/2+                                                   B   
+161TB cL $d|s/d|W=3                                                             
+161TB  L 521         1/2+                                                   E   
+161TB cL $d|s/d|W=2.8                                                           
+161TB  L 558       2 3/2+                                                   E   
+161TB cL $d|s/d|W=31                                                            
+161TB  L 584       2                                                            
+161TB cL $d|s/d|W=215                                                           
 161TB2 L FLAG=CD                                                                
 161TB cL J         doublet assignment: 7/2-,5/2[532] and 11/2-,7/2[523];        
 161TB2cL Adopted Levels are at 584 (11/2-) and 585 (7/2-) keV.                  
-161TB  L 600         5/2+                                        18         E   
-161TB  L 690         7/2+                                         3.3       E   
-161TB  L 705         9/2-                                        13         C   
-161TB  L 847       2 11/2-                                       64         C   
-161TB  L 919         1/2-                                         3.2       F   
-161TB  L 948         5/2-                                         7.3       F   
-161TB  L 980         1/2+                                         7         G   
-161TB  L 996       2                                             37             
+161TB  L 600         5/2+                                                   E   
+161TB cL $d|s/d|W=18                                                            
+161TB  L 690         7/2+                                                   E   
+161TB cL $d|s/d|W=3.3                                                           
+161TB  L 705         9/2-                                                   C   
+161TB cL $d|s/d|W=13                                                            
+161TB  L 847       2 11/2-                                                  C   
+161TB cL $d|s/d|W=64                                                            
+161TB  L 919         1/2-                                                   F   
+161TB cL $d|s/d|W=3.2                                                           
+161TB  L 948         5/2-                                                   F   
+161TB cL $d|s/d|W=7.3                                                           
+161TB  L 980         1/2+                                                   G   
+161TB cL $d|s/d|W=7                                                             
+161TB  L 996       2                                                            
+161TB cL $d|s/d|W=37                                                            
 161TB2 L FLAG=GH                                                                
 161TB cL J         doublet assignment: 7/2+,7/2[404] and 3/2+,1/2[411].         
-161TB  L 1078      2                                             30             
+161TB  L 1078      2                                                            
+161TB cL $d|s/d|W=30                                                            
 161TB2 L FLAG=FG                                                                
 161TB cL J         doublet assignment: 9/2-,1/2[541] and 5/2+,1/2[411]. In the  
 161TB2cL  Adopted Levels this 9/2- level is at 1064 keV and the 5/2+ state is   
 161TB3cL  associated with a 1080 level.                                         
-161TB  L 1109                                                     6.7           
-161TB  L 1131                                                     5.3           
-161TB  L 1179        7/2-                                         5.9       F   
-161TB  L 1210      2 1/2+                                        56         I   
+161TB  L 1109                                                                   
+161TB cL $d|s/d|W=6.7                                                           
+161TB  L 1131                                                                   
+161TB cL $d|s/d|W=5.3                                                           
+161TB  L 1179        7/2-                                                   F   
+161TB cL $d|s/d|W=5.9                                                           
+161TB  L 1210      2 1/2+                                                   I   
+161TB cL $d|s/d|W=56                                                            
 161TB cL J         this J{+|p} and band assignment is not included in the       
 161TB2cL      {+161}Tb Adopted Levels.                                          
-161TB  L 1231                                                    13             
-161TB  L 1253                                                    17             
-161TB  L 1281      2                                            114             
+161TB  L 1231                                                                   
+161TB cL $d|s/d|W=13                                                            
+161TB  L 1253                                                                   
+161TB cL $d|s/d|W=17                                                            
+161TB  L 1281      2                                                            
+161TB cL $d|s/d|W=114                                                           
 161TB2 L FLAG=I                                                                 
 161TB cL J         doublet assignment: 3/2+,1/2[420] and 5/2+,1/2[420]; this    
 161TB2cL      band assignment is not included in {+161}Tb Adopted Levels.       
-161TB  L 1333                                                     6.6           
-161TB  L 1352                                                    11             
-161TB  L 1387                                                     3.5           
-161TB  L 1436      2                                             45             
+161TB  L 1333                                                                   
+161TB cL $d|s/d|W=6.6                                                           
+161TB  L 1352                                                                   
+161TB cL $d|s/d|W=11                                                            
+161TB  L 1387                                                                   
+161TB cL $d|s/d|W=3.5                                                           
+161TB  L 1436      2                                                            
+161TB cL $d|s/d|W=45                                                            
 161TB2 L FLAG=I                                                                 
 161TB cL J         doublet assignment: 7/2+,1/2[420] and 9/2+,1/2[420]; this    
 161TB2cL      band assignment is not included in {+161}Tb Adopted Levels.       
-161TB  L 1524                                                     3.9           
-161TB  L 1550                                                     8.9           
-161TB  L 1655                                                     6.8           
-161TB  L 1826                                                    15             
-161TB  L 1845                                                    21             
-161TB  L 1900      2 11/2-                                       40         F   
-161TB  L 1946                                                    26             
-161TB  L 1979                                                    16             
+161TB  L 1524                                                                   
+161TB cL $d|s/d|W=3.9                                                           
+161TB  L 1550                                                                   
+161TB cL $d|s/d|W=8.9                                                           
+161TB  L 1655                                                                   
+161TB cL $d|s/d|W=6.8                                                           
+161TB  L 1826                                                                   
+161TB cL $d|s/d|W=15                                                            
+161TB  L 1845                                                                   
+161TB cL $d|s/d|W=21                                                            
+161TB  L 1900      2 11/2-                                                  F   
+161TB cL $d|s/d|W=40                                                            
+161TB  L 1946                                                                   
+161TB cL $d|s/d|W=26                                                            
+161TB  L 1979                                                                   
+161TB cL $d|s/d|W=16                                                            
 
 161DY    ADOPTED LEVELS, GAMMAS                                  11NDS    201111
 161DY  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161DY  Q -858.0    226454.39 8 7507.9  13343.4   13    2012WA38                 
 161DY cQ $Note: Current evaluation has used the following Q record              
-161DY cQ $   -858.3 {I22} 6454.39 {I8} 7507.2 {I13}  344.6 {I12}                
+161DY2cQ $   -858.3 {I22} 6454.39 {I8} 7507.2 {I13}  344.6 {I12}                
 161DYxcQ 2009AuZZ,2003Au03                                                      
 161DY cQ SN        From (n,|g) studies, 1986Sc16 measure S(n)=6454.47 {I9},     
 161DY2cQ based on a value of 45.9984 keV for the K|a{-1}| x ray energy.         
@@ -5129,7 +5242,6 @@
 161DY cL E         Values are from 1986Sc16, unless otherwise noted. Values are 
 161DY2cL authors' average from (d,t) and (d,p) reactions.                       
 161DY cL J         From adopted values.                                         
-161DY CL S$LABEL=RELATIVE I{-p} AT THETA=35 DEG                                 
 161DY cL S         Values are those of 1986Sc16 for E(d)=22 MeV.                
 161DY DL           Levels are 5/2(0), 7/2(43), 9/2(100), 11/2(183), 13/2(267).  
 161DY DL           Levels are 5/2(25), 7/2(105), 9/2(201), and 11/2(319).       
@@ -5168,88 +5280,146 @@
 161DY CL BAND(M)   1/2[530] band                                                
 161DY CL BAND(N)   1/2[510] band                                                
 161DY CL BAND(P)   3/2[512] band                                                
-161DY  L   0.0        5/2+                                         18      3A   
-161DY  L  25.69    24 5/2-                                        142      8B   
-161DY  L  43.1     4  7/2+                                         10.0   25A   
-161DY  L  74.56    14 3/2-                                        283     14C   
-161DY  L 100.7     3  9/2+                                        358     23A   
-161DY  L 105.7     8  7/2-                                         61      9B   
-161DY  L 132.10    21 5/2-                                         39      6C   
-161DY  L 183.3     7  11/2+                                        21      5A   
-161DY  L 201.06    15 9/2-                                        275     13B   
-161DY  L 213.08    13 7/2-                                       1000       C   
-161DY  L 267.74    17 13/2+                                       496     18A   
-161DY  L 313.9     5  9/2-                                         14      4C   
-161DY  L 319.9     3  11/2-                                        31      6B   
-161DY  L 367.08    12 1/2-                                        8.5E+2   6D   
-161DY  L 418.16    17 3/2-                                        151     19D   
-161DY  L 443.40    18 11/2-                                       122      7C   
-161DY  L 451.56    15 5/2-                                        352     16D   
-161DY  L 485.56    16 11/2-                                        73      7E   
+161DY  L   0.0        5/2+                                                  A   
+161DY cL $RELATIVE=18 {I3}                                                      
+161DY  L  25.69    24 5/2-                                                  B   
+161DY cL $RELATIVE=142 {I8}                                                     
+161DY  L  43.1     4  7/2+                                                  A   
+161DY cL $RELATIVE=10.0 {I25}                                                   
+161DY  L  74.56    14 3/2-                                                  C   
+161DY cL $RELATIVE=283 {I14}                                                    
+161DY  L 100.7     3  9/2+                                                  A   
+161DY cL $RELATIVE=358 {I23}                                                    
+161DY  L 105.7     8  7/2-                                                  B   
+161DY cL $RELATIVE=61 {I9}                                                      
+161DY  L 132.10    21 5/2-                                                  C   
+161DY cL $RELATIVE=39 {I6}                                                      
+161DY  L 183.3     7  11/2+                                                 A   
+161DY cL $RELATIVE=21 {I5}                                                      
+161DY  L 201.06    15 9/2-                                                  B   
+161DY cL $RELATIVE=275 {I13}                                                    
+161DY  L 213.08    13 7/2-                                                  C   
+161DY cL $RELATIVE=1000                                                         
+161DY  L 267.74    17 13/2+                                                 A   
+161DY cL $RELATIVE=496 {I18}                                                    
+161DY  L 313.9     5  9/2-                                                  C   
+161DY cL $RELATIVE=14 {I4}                                                      
+161DY  L 319.9     3  11/2-                                                 B   
+161DY cL $RELATIVE=31 {I6}                                                      
+161DY  L 367.08    12 1/2-                                                  D   
+161DY cL $RELATIVE=850 {I6}                                                     
+161DY  L 418.16    17 3/2-                                                  D   
+161DY cL $RELATIVE=151 {I19}                                                    
+161DY  L 443.40    18 11/2-                                                 C   
+161DY cL $RELATIVE=122 {I7}                                                     
+161DY  L 451.56    15 5/2-                                                  D   
+161DY cL $RELATIVE=352 {I16}                                                    
+161DY  L 485.56    16 11/2-                                                 E   
+161DY cL $RELATIVE=73 {I7}                                                      
 161DY  L 512                                                                X   
-161DY  L 534.2     3                                               13      4    
-161DY  L 550       1  3/2+                                        195     12F   
+161DY  L 534.2     3                                                            
+161DY cL $RELATIVE=13 {I4}                                                      
+161DY  L 550       1  3/2+                                                  F   
+161DY cL $RELATIVE=195 {I12}                                                    
 161DY cL E         energy given as 550 {I13} in 1986Sc16, but evaluator assumes 
 161DY2cL that this is a misprint and that the uncertainty should actually       
 161DY3cL be 1.3 keV.                                                            
-161DY  L 568.4     3  7/2-                                        5.9E+2   4D   
-161DY  L 607.61    18 1/2+                                        236     20G   
+161DY  L 568.4     3  7/2-                                                  D   
+161DY cL $RELATIVE=590 {I4}                                                     
+161DY  L 607.61    18 1/2+                                                  G   
+161DY cL $RELATIVE=236 {I20}                                                    
 161DY cL E         doublet with the 609 level (1986Sc16).                       
 161DY  L 609          5/2+                                                  F   
 161DY cL E         doublet with the 607.6 level (1986Sc16).                     
-161DY  L 626.4     3  9/2-                                        101     29D   
-161DY  L 632.6     3  5/2+                                         64     29G   
-161DY  L 678.65    18 3/2+                                         48      6H   
+161DY  L 626.4     3  9/2-                                                  D   
+161DY cL $RELATIVE=101 {I29}                                                    
+161DY  L 632.6     3  5/2+                                                  G   
+161DY cL $RELATIVE=64 {I29}                                                     
+161DY  L 678.65    18 3/2+                                                  H   
+161DY cL $RELATIVE=48 {I6}                                                      
 161DY cL J         assigned as (7/2-) by 1977Be03 and 3/2+ by 1970Gr46.         
-161DY  L 688.3     3                                               17      4    
-161DY  L 696.5     3  7/2+                                         42      6F   
-161DY  L 717.05    22                                              44      6    
+161DY  L 688.3     3                                                            
+161DY cL $RELATIVE=17 {I4}                                                      
+161DY  L 696.5     3  7/2+                                                  F   
+161DY cL $RELATIVE=42 {I6}                                                      
+161DY  L 717.05    22                                                           
+161DY cL $RELATIVE=44 {I6}                                                      
 161DY cL J         assigned as 5/2-,7/2+ by 1977Be03 from L=(1). L=2,3 from     
 161DY2cL 1975Ho21, and L=4 from 1976Pe02 (d,t).                                 
-161DY  L 731.24    18 5/2+                                         30      6H   
-161DY  L 773.34    14 1/2+                                         29      7J   
+161DY  L 731.24    18 5/2+                                                  H   
+161DY cL $RELATIVE=30 {I6}                                                      
+161DY  L 773.34    14 1/2+                                                  J   
+161DY cL $RELATIVE=29 {I7}                                                      
 161DY cL           In 1977Be03, this level is assigned as 5/2-,3/2[532], and    
 161DY2cL the 1/2+ state is placed at 777 keV.                                   
-161DY  L 777.7     4  1/2-                                        105     22K   
-161DY  L 790.2     5  5/2-                                         91     21L   
-161DY  L 803.93    22 3/2-                                         29      7K   
+161DY  L 777.7     4  1/2-                                                  K   
+161DY cL $RELATIVE=105 {I22}                                                    
+161DY  L 790.2     5  5/2-                                                  L   
+161DY cL $RELATIVE=91 {I21}                                                     
+161DY  L 803.93    22 3/2-                                                  K   
+161DY cL $RELATIVE=29 {I7}                                                      
 161DY  L 808         (11/2-)                                                D   
 161DY2 L FLAG=X                                                                 
-161DY  L 825.91    16 3/2+                                         26     11G   
-161DY  L 847.7     3                                               61      7    
+161DY  L 825.91    16 3/2+                                                  G   
+161DY cL $RELATIVE=26 {I11}                                                     
+161DY  L 847.7     3                                                            
+161DY cL $RELATIVE=61 {I7}                                                      
 161DY cL E         probably the same level as the 849.44, 5/2+ level in (d,t).  
 161DY  L 857          (7/2)+                                                H   
 161DY cL E         doublet with the 858.4 level (1986Sc16).                     
-161DY  L 858.39    20 3/2-                                        135     11M   
+161DY  L 858.39    20 3/2-                                                  M   
+161DY cL $RELATIVE=135 {I11}                                                    
 161DY cL E         doublet with the 857 level (1986Sc16).                       
-161DY  L 866.9     5  5/2-                                        105     10K   
-161DY  L 878.51    15 7/2-                                       1.67E+3   8L   
-161DY  L 898.87    22                                              62      6    
-161DY  L 923.01    20 5/2-,7/2-                                   104      9    
-161DY  L 957.0     3  7/2-                                         16      3M   
+161DY  L 866.9     5  5/2-                                                  K   
+161DY cL $RELATIVE=105 {I10}                                                    
+161DY  L 878.51    15 7/2-                                                  L   
+161DY cL $RELATIVE=1670 {I8}                                                    
+161DY  L 898.87    22                                                           
+161DY cL $RELATIVE=62 {I6}                                                      
+161DY  L 923.01    20 5/2-,7/2-                                                 
+161DY cL $RELATIVE=104 {I9}                                                     
+161DY  L 957.0     3  7/2-                                                  M   
+161DY cL $RELATIVE=16 {I3}                                                      
 161DY cL E         level and assignment are shown as tentative by 1986Sc16.     
-161DY  L 972.8     9                                               36      5    
-161DY  L 988.0     10 9/2-                                        250     24L   
+161DY  L 972.8     9                                                            
+161DY cL $RELATIVE=36 {I5}                                                      
+161DY  L 988.0     10 9/2-                                                  L   
+161DY cL $RELATIVE=250 {I24}                                                    
 161DY cL J         assigned by 1970Gr46 (at 995 keV) and 1977Be03 (at 990 keV). 
-161DY  L 1005.29   24 1/2+,3/2+                                    18      3    
-161DY  L 1027.3    6                                               35      5    
+161DY  L 1005.29   24 1/2+,3/2+                                                 
+161DY cL $RELATIVE=18 {I3}                                                      
+161DY  L 1027.3    6                                                            
+161DY cL $RELATIVE=35 {I5}                                                      
 161DY  L 1038      2                                                        Y   
-161DY  L 1062.1    6                                               17      6    
-161DY  L 1098.3    6  3/2+                                         48      6    
-161DY  L 1111.2    4                                               40      6    
-161DY  L 1125.4    3                                               22      4    
-161DY  L 1142.3    7                                               83     17    
-161DY  L 1146.8    7                                               32     14    
-161DY  L 1163.0    5                                              173      5    
-161DY  L 1210.9    5                                               20      6    
+161DY  L 1062.1    6                                                            
+161DY cL $RELATIVE=17 {I6}                                                      
+161DY  L 1098.3    6  3/2+                                                      
+161DY cL $RELATIVE=48 {I6}                                                      
+161DY  L 1111.2    4                                                            
+161DY cL $RELATIVE=40 {I6}                                                      
+161DY  L 1125.4    3                                                            
+161DY cL $RELATIVE=22 {I4}                                                      
+161DY  L 1142.3    7                                                            
+161DY cL $RELATIVE=83 {I17}                                                     
+161DY  L 1146.8    7                                                            
+161DY cL $RELATIVE=32 {I14}                                                     
+161DY  L 1163.0    5                                                            
+161DY cL $RELATIVE=173 {I5}                                                     
+161DY  L 1210.9    5                                                            
+161DY cL $RELATIVE=20 {I6}                                                      
 161DY  L 1240      2                                                        Y   
-161DY  L 1271.9    6                                               44      5    
-161DY  L 1287.5    6                                               36      5    
-161DY  L 1302.9    3  3/2-                                        7.7E+2   5N   
-161DY  L 1359.7    4  1/2-,3/2-                                   305     23    
+161DY  L 1271.9    6                                                            
+161DY cL $RELATIVE=44 {I5}                                                      
+161DY  L 1287.5    6                                                            
+161DY cL $RELATIVE=36 {I5}                                                      
+161DY  L 1302.9    3  3/2-                                                  N   
+161DY cL $RELATIVE=770 {I5}                                                     
+161DY  L 1359.7    4  1/2-,3/2-                                                 
+161DY cL $RELATIVE=305 {I23}                                                    
 161DY  L 1363         5/2-                                                  N   
 161DY2 L FLAG=W                                                                 
-161DY  L 1378.8    5  3/2-                                        146     12    
+161DY  L 1378.8    5  3/2-                                                      
+161DY cL $RELATIVE=146 {I12}                                                    
 161DY cL J         assigned as 3/2+ by 1977Be03.                                
 161DY  L 1446        7/2-                                                   N   
 161DY2 L FLAG=W                                                                 
@@ -5706,7 +5876,6 @@
 161DY cL J         From adopted values.                                         
 161DY cL L         From 1976Pe02, unless otherwise noted; conflicting values are
 161DY2cL noted.                                                                 
-161DY CL S$LABEL=RELATIVE I{-t} AT THETA=35 DEG                                 
 161DY cL S         Values are those of 1986Sc16 for E(d)=22 MeV.                
 161DY DL           Levels are 5/2(0), 7/2(43), 9/2(100), 11/2(183), 13/2(267).  
 161DY DL           Levels are 5/2(25), 9/2(201), and 11/2(319).                 
@@ -5746,130 +5915,188 @@
 161DY CL BAND(M)   1/2[530] band                                                
 161DY CL BAND(O)   BANDHEAD OF 7/2[404].                                        
 161DY DL           3/2[512] band not seen here.                                 
-161DY  L   0          5/2+                             (2)           3.6  11A   
+161DY  L   0          5/2+                             (2)                  A   
+161DY cL $RELATIVE=3.6 {I11}                                                    
 161DY cL L         from 1975Ho21.                                               
-161DY  L  25.69    24 5/2-                             3            80     4B   
-161DY  L  43.1     4  7/2+                                          13     2A   
-161DY  L  74.56    14 3/2-                             1           588    12C   
-161DY  L 100.7     3  9/2+                             4           258     8A   
+161DY  L  25.69    24 5/2-                             3                    B   
+161DY cL $RELATIVE=80 {I4}                                                      
+161DY  L  43.1     4  7/2+                                                  A   
+161DY cL $RELATIVE=13 {I2}                                                      
+161DY  L  74.56    14 3/2-                             1                    C   
+161DY cL $RELATIVE=588 {I12}                                                    
+161DY  L 100.7     3  9/2+                             4                    A   
+161DY cL $RELATIVE=258 {I8}                                                     
 161DY cL L         1977Be03 have L=3, which applies to the 7/2- level at 103.   
-161DY  L 132.10    21 5/2-                             (3)          30     3C   
+161DY  L 132.10    21 5/2-                             (3)                  C   
+161DY cL $RELATIVE=30 {I3}                                                      
 161DY cL L         from 1977Be03. L=(2) of 1976Pe02 is not consistent with |p.  
-161DY  L 183.3     7 11/2+                                           5.7  10A   
-161DY  L 201.06    15 9/2-                                         108     4B   
-161DY  L 213.08    13 7/2-                             3          1000      C   
-161DY  L 267.74    17 13/2+                            6           316    13A   
-161DY  L 313.9     5  9/2-                                          14     3C   
-161DY  L 319.9     3 11/2-                             (5)          25     9B   
+161DY  L 183.3     7 11/2+                                                  A   
+161DY cL $RELATIVE=5.7 {I10}                                                    
+161DY  L 201.06    15 9/2-                                                  B   
+161DY cL $RELATIVE=108 {I4}                                                     
+161DY  L 213.08    13 7/2-                             3                    C   
+161DY cL $RELATIVE=1000                                                         
+161DY  L 267.74    17 13/2+                            6                    A   
+161DY cL $RELATIVE=316 {I13}                                                    
+161DY  L 313.9     5  9/2-                                                  C   
+161DY cL $RELATIVE=14 {I3}                                                      
+161DY  L 319.9     3 11/2-                             (5)                  B   
+161DY cL $RELATIVE=25 {I9}                                                      
 161DY cL L         from 1977Be03.                                               
-161DY  L 367.08    12 1/2-                             1           3.5E+2  3D   
-161DY  L 418.16    17 3/2-                             1            50     9D   
-161DY  L 443.40    18 11/2-                            (5)         123     7C   
+161DY  L 367.08    12 1/2-                             1                    D   
+161DY cL $RELATIVE=350 {I3}                                                     
+161DY  L 418.16    17 3/2-                             1                    D   
+161DY cL $RELATIVE=50 {I9}                                                      
+161DY  L 443.40    18 11/2-                            (5)                  C   
+161DY cL $RELATIVE=123 {I7}                                                     
 161DY cL L         from 1975Ho21.                                               
-161DY  L 451.56    15 5/2-                             (3)          60     5D   
-161DY  L 485.56    16 11/2-                            (5)         301    16E   
+161DY  L 451.56    15 5/2-                             (3)                  D   
+161DY cL $RELATIVE=60 {I5}                                                      
+161DY  L 485.56    16 11/2-                            (5)                  E   
+161DY cL $RELATIVE=301 {I16}                                                    
 161DY cL L         from 1977Be03; also L=5 from 1975Ho21.                       
 161DY  L 512                                                                R   
 161DY  L 521                                                                S   
-161DY  L 550       1  3/2+                             2          1.65E+3 20F   
+161DY  L 550       1  3/2+                             2                    F   
+161DY cL $RELATIVE=1650 {I20}                                                   
 161DY cL E         energy given as 550 {I13} in 1986Sc16, but evaluator assumes 
 161DY2cL that this is a misprint and that the uncertainty should actually be    
 161DY3cL 1.3 keV. The value in 1970Gr46 is 551.                                 
-161DY  L 568.4     3  7/2-                             (3)         113     7D   
+161DY  L 568.4     3  7/2-                             (3)                  D   
+161DY cL $RELATIVE=113 {I7}                                                     
 161DY cL L         also L=3 from 1975Ho21.                                      
-161DY  L 607.61    18 1/2+                             0          1.16E+3  4G   
+161DY  L 607.61    18 1/2+                             0                    G   
+161DY cL $RELATIVE=1160 {I4}                                                    
 161DY cL E         doublet with the 609 level (1986Sc16).                       
 161DY  L 609          5/2+                                                  F   
 161DY cL E         doublet with the 607.6 level (1986Sc16).                     
-161DY  L 626.4     3  9/2-                             (5)          23     7D   
+161DY  L 626.4     3  9/2-                             (5)                  D   
+161DY cL $RELATIVE=23 {I7}                                                      
 161DY cL L         from 1975Ho21.                                               
-161DY  L 632.6     3  5/2+                             (2)          47     8G   
+161DY  L 632.6     3  5/2+                             (2)                  G   
+161DY cL $RELATIVE=47 {I8}                                                      
 161DY  L 642                                                                T   
-161DY  L 678.65       3/2+                             2           385    18H   
+161DY  L 678.65       3/2+                             2                    H   
+161DY cL $RELATIVE=385 {I18}                                                    
 161DY cL J         others: Assigned (9/2+) by 1975Ho21 and (7/2-) by 1977Be03.  
 161DY cL L         others: L=4 from 1975Ho21 and (4) from 1977Be03.             
-161DY  L 688.3     3                                   2,3          40     5    
+161DY  L 688.3     3                                   2,3                      
+161DY cL $RELATIVE=40 {I5}                                                      
 161DY cL L         from 1986Sc16.                                               
-161DY  L 701.1     5  3/2+                                          12     3J   
-161DY  L 717.05    22                                  4           120     7    
+161DY  L 701.1     5  3/2+                                                  J   
+161DY cL $RELATIVE=12 {I3}                                                      
+161DY  L 717.05    22                                  4                        
+161DY cL $RELATIVE=120 {I7}                                                     
 161DY cL J         assignment of 1977Be03 is 3/2-,3/2[532], based on L=(1).     
 161DY cL L         others: L=2,3 from 1975Ho21 and (1) from 1977Be03.           
-161DY  L 731.24    18 5/2+                                          97     6H   
-161DY  L 773.34    14 1/2+                             0          1.11E+3  4J   
-161DY  L 790.2     5  5/2-                                          29     4L   
-161DY  L 803.93    22 3/2-                             (1)          40    11K   
+161DY  L 731.24    18 5/2+                                                  H   
+161DY cL $RELATIVE=97 {I6}                                                      
+161DY  L 773.34    14 1/2+                             0                    J   
+161DY cL $RELATIVE=1110 {I4}                                                    
+161DY  L 790.2     5  5/2-                                                  L   
+161DY cL $RELATIVE=29 {I4}                                                      
+161DY  L 803.93    22 3/2-                             (1)                  K   
+161DY cL $RELATIVE=40 {I11}                                                     
 161DY cL J         assigned as 11/2-,1/2[521] by 1970Gr46.                      
-161DY  L 825.91    16 3/2+                             2            98     6G   
+161DY  L 825.91    16 3/2+                             2                    G   
+161DY cL $RELATIVE=98 {I6}                                                      
 161DY cL J         J|p=5/2-,7/2- from 1977Be03, but conf=1/2-,1/2[530], from    
 161DY2cL 1975Ho21.                                                              
-161DY  L 849.44    19 5/2+                             2           416    30J   
+161DY  L 849.44    19 5/2+                             2                    J   
+161DY cL $RELATIVE=416 {I30}                                                    
 161DY cL E         doublet level (1986Sc16).                                    
 161DY cL J         assigned as 5/2-,3/2[532] by 1975Ho21.                       
 161DY cL L         others: L=3 from 1975Ho21 and 1 from 1977Be03.               
 161DY  L 857          (7/2)+                                                H   
 161DY cL E         doublet with 858.39 level (1986Sc16).                        
-161DY  L 858.39    20 3/2-                             1           7.0E+2  5M   
-161DY  L 872.5     3  1/2-                                          41     6M   
+161DY  L 858.39    20 3/2-                             1                    M   
+161DY cL $RELATIVE=700 {I5}                                                     
+161DY  L 872.5     3  1/2-                                                  M   
+161DY cL $RELATIVE=41 {I6}                                                      
 161DY cL J         assigned as 5/2-,1/2[530] by 1977Be03.                       
 161DY cL L         L=(3) given by 1977Be03.                                     
-161DY  L 878.51    15 7/2-                             3            66     7L   
+161DY  L 878.51    15 7/2-                             3                    L   
+161DY cL $RELATIVE=66 {I7}                                                      
 161DY cL J         assignment of 1977Be03 is 5/2-,5/2[512] and that of 1970Gr46 
 161DY2cL is 5/2-,1/2[530].                                                      
 161DY cL L         from 1975Ho21.                                               
-161DY  L 898.87    22 9/2+                                          12.9  12    
-161DY  L 923.01    20 5/2-,7/2-                        3            44     2    
-161DY  L 941.6     4                                                 6     3    
-161DY  L 957.0     3  7/2-                             3           101     5M   
+161DY  L 898.87    22 9/2+                                                      
+161DY cL $RELATIVE=12.9 {I12}                                                   
+161DY  L 923.01    20 5/2-,7/2-                        3                        
+161DY cL $RELATIVE=44 {I2}                                                      
+161DY  L 941.6     4                                                            
+161DY cL $RELATIVE=6 {I3}                                                       
+161DY  L 957.0     3  7/2-                             3                    M   
+161DY cL $RELATIVE=101 {I5}                                                     
 161DY cL E         level and assignment are shown as tentative by 1986Sc16.     
 161DY cL L         from 1975Ho21.                                               
-161DY  L 970.2     3  5/2-                                          54     3M   
+161DY  L 970.2     3  5/2-                                                  M   
+161DY cL $RELATIVE=54 {I3}                                                      
 161DY  L 972.8     9                                                            
 161DY cL J         assignment of 1977Be03 is 9/2-,3/2[532].                     
-161DY  L 988.0     10 9/2-                                           8.3  17L   
+161DY  L 988.0     10 9/2-                                                  L   
+161DY cL $RELATIVE=8.3 {I17}                                                    
 161DY3 L FLAG=R                                                                 
 161DY cL L         L=(5) from 1975Ho21 for a peak at 999 keV.                   
-161DY  L 1005.29   24 1/2+,3/2+                                     30     6    
+161DY  L 1005.29   24 1/2+,3/2+                                                 
+161DY cL $RELATIVE=30 {I6}                                                      
 161DY cL J         assignment of 1977Be03 is 5/2-.                              
-161DY  L 1024.8    3                                   2           110    24    
+161DY  L 1024.8    3                                   2                        
+161DY cL $RELATIVE=110 {I24}                                                    
 161DY cL J         assignment of 1977Be03 is 5/2-, 7/2- and of 1975Ho21 is      
 161DY2cL 9/2-,3/2[532].                                                         
 161DY cL L         other: L=3 from 1977Be03.                                    
 161DY  L 1043      4                                                        Q   
-161DY  L 1062.1    6                                                10.1  16    
-161DY  L 1098.3    6  3/2+                                          10.0  21    
-161DY  L 1111.2    4                                                12.2  15    
-161DY  L 1125.4    3                                   (5)          71     5    
+161DY  L 1062.1    6                                                            
+161DY cL $RELATIVE=10.1 {I16}                                                   
+161DY  L 1098.3    6  3/2+                                                      
+161DY cL $RELATIVE=10.0 {I21}                                                   
+161DY  L 1111.2    4                                                            
+161DY cL $RELATIVE=12.2 {I15}                                                   
+161DY  L 1125.4    3                                   (5)                      
+161DY cL $RELATIVE=71 {I5}                                                      
 161DY cL J         assignment of 1975Ho21 is 11/2-,3/2[532] and 11/2-,1/2[530]. 
 161DY cL L         from 1975Ho21.                                               
-161DY  L 1136.1    4                                   3            71     5    
+161DY  L 1136.1    4                                   3                        
+161DY cL $RELATIVE=71 {I5}                                                      
 161DY cL J         assignment of 1977Be03 is 7/2+,9/2+.                         
 161DY cL L         other: L=4 from 1977Be03.                                    
-161DY  L 1146.8    7                                   3            13     4    
+161DY  L 1146.8    7                                   3                        
+161DY cL $RELATIVE=13 {I4}                                                      
 161DY cL L         from 1976Pe02.                                               
-161DY  L 1154.2    11 1/2(-),3/2(-)                    1            43     3    
-161DY  L 1163.0    5                                                21.3  19    
-161DY  L 1178.6    3   5/2,7/2-                                     57     4    
+161DY  L 1154.2    11 1/2(-),3/2(-)                    1                        
+161DY cL $RELATIVE=43 {I3}                                                      
+161DY  L 1163.0    5                                                            
+161DY cL $RELATIVE=21.3 {I19}                                                   
+161DY  L 1178.6    3   5/2,7/2-                                                 
+161DY cL $RELATIVE=57 {I4}                                                      
 161DY cL L         L=0 from 1976Pe02 conflicts with J|p assignment.             
-161DY  L 1204.6    6                                   3            88     6    
+161DY  L 1204.6    6                                   3                        
+161DY cL $RELATIVE=88 {I6}                                                      
 161DY cL J         assignment of 1977Be03 is 5/2+. 1980St31 assigns 11/2-.      
-161DY  L 1271.9    6                                   3            33     5    
+161DY  L 1271.9    6                                   3                        
+161DY cL $RELATIVE=33 {I5}                                                      
 161DY cL J         1977Be03 assign this as 1/2-,1/2[510].                       
 161DY cL L         other: L=(1), from 1977Be03, which would appear to agree     
 161DY2cL with the J|p=1/2- assignment for the 1268.9 level. However,            
 161DY3cL interpreted as the bandhead of 1/2[510], the 1268.9 level is not       
 161DY4cL expected to be observed in this single-nucleon transfer reaction.      
-161DY  L 1287.5    6                                                21     3    
-161DY  L 1302.9    3  3/2-                                          13.4  20    
+161DY  L 1287.5    6                                                            
+161DY cL $RELATIVE=21 {I3}                                                      
+161DY  L 1302.9    3  3/2-                                                      
+161DY cL $RELATIVE=13.4 {I20}                                                   
 161DY cL E         assigned as the 3/2- member of the 1/2[510] band. The other  
 161DY2cL band members are not observed in (d,t) because their smaller           
 161DY3cL relative cross sections imply that they will not be appreciably        
 161DY4cL populated in this reaction (1/2[510] is a high-lying particle state    
 161DY5cL in {+161}Dy).                                                          
 161DY  L 1313                                                               U   
-161DY  L 1359.7    4  1/2-,3/2-                                     21     3    
+161DY  L 1359.7    4  1/2-,3/2-                                                 
+161DY cL $RELATIVE=21 {I3}                                                      
 161DY cL E         reported by 1975Ho21 and 1976Pe02 in (d,t) and by 1975Gr37 in
 161DY2cL ({+3}He,|a).                                                           
-161DY  L 1378.8    5  3/2-                             1           115    10    
+161DY  L 1378.8    5  3/2-                             1                        
+161DY cL $RELATIVE=115 {I10}                                                    
 161DY cL J         assignment of 1977Be03 is 3/2+.                              
 161DY cL L         other: L=2 from 1977Be03.                                    
 161DY  L 1402         5/2,7/2+                                              U   
@@ -6219,7 +6446,7 @@
 161HO  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161HO  Q -1996     9 8886    164814.1  221141.3  25    2012WA38                 
 161HO cQ $Note: Current evaluation has used the following Q record              
-161HO cQ $  -1994   9   8886  {I15} 4813.8 {I22} 1142.8 {I25}                   
+161HO2cQ $  -1994   9   8886  {I15} 4813.8 {I22} 1142.8 {I25}                   
 161HOxcQ 2003Au03,2009AuZZ                                                      
 161HO D  Data set updated (January, 2010) by CW Reich to include new data       
 161HO2D   from the other data sets, revised comments and band designations,     
@@ -8584,7 +8811,6 @@
 161HO4cL explicitly by authors in their angular distribution plots (fig. 7).    
 161HO5cL Others that are assigned from the cross-section-ratio data shown in    
 161HO6cL their fig. 11 are so identified.                                       
-161HO CL S$LABEL=d|s/d|W(|mb/sr)                                                
 161HO cL S         Measured for ({+3}He,d) at 45|'.                             
 161HO DL           Levels are 7/2(0), 9/2(100), and 11/2(212, 222 triplet).     
 161HO DL           Levels are 1/2(212, 222 triplet), 3/2(212, 222 triplet),     
@@ -8612,76 +8838,106 @@
 161HO CL BAND(K)   bandhead of the K-2 G-vibrational based on 5/2[402],         
 161HO2cL      mixed with 1/2[400]                                               
 161HO CL BAND(L)   9/2[514] band member                                         
-161HO  L    0         7/2-                                      7.8         A   
+161HO  L    0         7/2-                                                  A   
+161HO cL $d|s/d|W(|mb/sr)=7.8                                                   
 161HO cL           S=0.07                                                       
 161HO  L  100         (9/2-)                                                A   
 161HO  L  212      2                                                            
 161HO cL J         see comment for 222 level.                                   
 161HO cL L         see comment for 222 level.                                   
-161HO  L  222      2                                    2+5     90              
+161HO  L  222      2                                    2+5                     
+161HO cL $d|s/d|W(|mb/sr)=90                                                    
 161HO cL J         this level and the 211 levels are assigned as the            
 161HO2cL 11/2-,7/2[523], 1/2+,1/2[411], and 3/2+,1/2[411] states.               
 161HO cL L         value applies to 212 and 222 levels.                         
 161HO cL           Cross-section value includes 211, 221, and 222 levels.       
-161HO  L  253      2  7/2+                               4      26          C   
+161HO  L  253      2  7/2+                               4                  C   
+161HO cL $d|s/d|W(|mb/sr)=26                                                    
 161HO cL           S=1.03                                                       
 161HO  L  282                                                                   
-161HO  L  298      2  3/2+                               2      24          D   
+161HO  L  298      2  3/2+                               2                  D   
+161HO cL $d|s/d|W(|mb/sr)=24                                                    
 161HO cL           S=0.19                                                       
-161HO  L  316      2  5/2+                               2      116         B   
+161HO  L  316      2  5/2+                               2                  B   
+161HO cL $d|s/d|W(|mb/sr)=116                                                   
 161HO cL           S=0.81                                                       
-161HO  L  353         7/2+                                        5.7       B   
+161HO  L  353         7/2+                                                  B   
+161HO cL $d|s/d|W(|mb/sr)=5.7                                                   
 161HO cL           S=0.27                                                       
-161HO  L  372      2  5/2+                               2       31         D   
+161HO  L  372      2  5/2+                               2                  D   
+161HO cL $d|s/d|W(|mb/sr)=31                                                    
 161HO cL           S=0.21                                                       
-161HO  L  424      2  1/2-                               1       29         E   
+161HO  L  424      2  1/2-                               1                  E   
+161HO cL $d|s/d|W(|mb/sr)=29                                                    
 161HO cL           S=0.09                                                       
-161HO  L  446      2  5/2+                               2      102         F   
+161HO  L  446      2  5/2+                               2                  F   
+161HO cL $d|s/d|W(|mb/sr)=102                                                   
 161HO cL           S=0.67                                                       
-161HO  L  459      2                                     2       44         W   
+161HO  L  459      2                                     2                  W   
+161HO cL $d|s/d|W(|mb/sr)=44                                                    
 161HO cL           S=0.41                                                       
 161HO cL J         assigned as a doublet, 5/2-,1/2[541] and 7/2+,3/2[411].      
 161HO cL S         value is for the 459,463 doublet.                            
-161HO  L  526      2  3/2-                               1       56         E   
+161HO  L  526      2  3/2-                               1                  E   
+161HO cL $d|s/d|W(|mb/sr)=56                                                    
 161HO cL           S=0.17                                                       
-161HO  L  578      2  9/2-                               5       14         E   
+161HO  L  578      2  9/2-                               5                  E   
+161HO cL $d|s/d|W(|mb/sr)=14                                                    
 161HO cL           S=0.86                                                       
 161HO  L  646                                                                   
-161HO  L  694      2  7/2-                              3,4      13         E   
+161HO  L  694      2  7/2-                              3,4                 E   
+161HO cL $d|s/d|W(|mb/sr)=13                                                    
 161HO2 L FLAG=W                                                                 
 161HO cL           S=0.11                                                       
-161HO  L  725                                           GE 2      6.1           
+161HO  L  725                                           GE 2                    
+161HO cL $d|s/d|W(|mb/sr)=6.1                                                   
 161HO2 L FLAG=W                                                                 
 161HO  L  824         5/2-                                                  I   
-161HO  L  904                                           GE 2      6.1           
+161HO  L  904                                           GE 2                    
+161HO cL $d|s/d|W(|mb/sr)=6.1                                                   
 161HO2 L FLAG=W                                                                 
 161HO  L  933                                                                   
-161HO  L  940                                                     8.6           
-161HO  L  955      2  3/2+                               2       32         J   
+161HO  L  940                                                                   
+161HO cL $d|s/d|W(|mb/sr)=8.6                                                   
+161HO  L  955      2  3/2+                               2                  J   
+161HO cL $d|s/d|W(|mb/sr)=32                                                    
 161HO2 L FLAG=W                                                                 
 161HO cL           S=0.23                                                       
-161HO  L 1100      2  1/2+                               0       74         K   
+161HO  L 1100      2  1/2+                               0                  K   
+161HO cL $d|s/d|W(|mb/sr)=74                                                    
 161HO cL           S=0.23                                                       
-161HO  L 1177      2                                             10             
-161HO  L 1214      2                                              8.0           
-161HO  L 1280      2  11/2-                              5       13         L   
+161HO  L 1177      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=10                                                    
+161HO  L 1214      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=8.0                                                   
+161HO  L 1280      2  11/2-                              5                  L   
+161HO cL $d|s/d|W(|mb/sr)=13                                                    
 161HO2 L FLAG=W                                                                 
 161HO cL           S=0.73                                                       
-161HO  L 1392      2                                             32             
-161HO  L 1438                                            3        7.2           
+161HO  L 1392      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=32                                                    
+161HO  L 1438                                            3                      
+161HO cL $d|s/d|W(|mb/sr)=7.2                                                   
 161HO2 L FLAG=W                                                                 
-161HO  L 1462      2                                    GE 2     19             
+161HO  L 1462      2                                    GE 2                    
+161HO cL $d|s/d|W(|mb/sr)=19                                                    
 161HO2 L FLAG=W                                                                 
-161HO  L 1487                                                     9.5           
-161HO  L 1519      2                                             11             
-161HO  L 1592      2                                             14             
-161HO  L 1635                                                    32             
+161HO  L 1487                                                                   
+161HO cL $d|s/d|W(|mb/sr)=9.5                                                   
+161HO  L 1519      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=11                                                    
+161HO  L 1592      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=14                                                    
+161HO  L 1635                                                                   
+161HO cL $d|s/d|W(|mb/sr)=32                                                    
 161HO cL           Value includes 1635 and 1644 levels.                         
 161HO  L 1644                                                                   
-161HO  L 1665                                                    30             
+161HO  L 1665                                                                   
+161HO cL $d|s/d|W(|mb/sr)=30                                                    
 161HO cL           Value includes 1644 and 1665 levels.                         
 161HO  L 1674                                                                   
-161HO  L 1725      2                                             41             
+161HO  L 1725      2                                                            
+161HO cL $d|s/d|W(|mb/sr)=41                                                    
 
 161HO    162ER(POL T,A)                1981BU03                  11NDS    201111
 161HO  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
@@ -8700,7 +8956,6 @@
 161HO3cL powers with calculated values, and rotational band considerations      
 161HO3cL including Coriolis mixing. These agree with those in {+161}Ho Adopted  
 161HO4cL Levels, unless noted otherwise.                                        
-161HO CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161HO cL S         Measured at 30|'                                             
 161HO DL             Levels are 7/2(0), 9/2(100), 11/2(222 in triplet), and     
 161HO2DL      15/2(529).                                                        
@@ -8721,55 +8976,76 @@
 161HO CL BAND(H)     5/2[413] band                                              
 161HO CL BAND(I)     5/2[532] band                                              
 161HO CL BAND(M)     1/2[420] band                                              
-161HO  L    0         7/2-                                       10         A   
+161HO  L    0         7/2-                                                  A   
+161HO cL $d|s/d|W=10                                                            
 161HO cL           S=0.03                                                       
-161HO  L  100      AP 9/2-                                       12         A   
+161HO  L  100      AP 9/2-                                                  A   
+161HO cL $d|s/d|W=12                                                            
 161HO cL           S=0.10                                                       
-161HO  L  222      4                                            230             
+161HO  L  222      4                                                            
+161HO cL $d|s/d|W=230                                                           
 161HO cL J         assigned as triplet composed of: 11/2-,7/2[523];             
 161HO2cL 1/2+,1/2[411]; and 3/2+,1/2[411].                                      
 161HO cL S         value includes 211, 221, and 222 levels.                     
 161HO cL           From analysis of cross-section and analyzing-power data,     
 161HO2cL 1981Bu03 deduce S=1.40 {I10} and S=0.15 {I5}, respectively, for the    
 161HO3cL 11/2- and 3/2+ levels.                                                 
-161HO  L  253      4  7/2+                                       77         C   
+161HO  L  253      4  7/2+                                                  C   
+161HO cL $d|s/d|W=77                                                            
 161HO cL           S=0.58                                                       
-161HO  L  296      AP 3/2+                                       44         D   
+161HO  L  296      AP 3/2+                                                  D   
+161HO cL $d|s/d|W=44                                                            
 161HO cL           S=0.20                                                       
-161HO  L  317      4  5/2+                                      190         B   
+161HO  L  317      4  5/2+                                                  B   
+161HO cL $d|s/d|W=190                                                           
 161HO cL           S=0.79                                                       
-161HO  L  373      4  5/2+                                      125         D   
+161HO  L  373      4  5/2+                                                  D   
+161HO cL $d|s/d|W=125                                                           
 161HO cL           S=0.52                                                       
-161HO  L  458      4                                             47             
+161HO  L  458      4                                                            
+161HO cL $d|s/d|W=47                                                            
 161HO cL J         assigned as doublet composed of 5/2+,5/2[402] and            
 161HO2cL 7/2+,3/2[411].                                                         
 161HO cL           If all the cross section is due to the 7/2+ level, S=0.36.   
-161HO  L  529      AP 15/2-                                      30         A   
-161HO  L  585      AP 9/2-                                       15         E   
+161HO  L  529      AP 15/2-                                                 A   
+161HO cL $d|s/d|W=30                                                            
+161HO  L  585      AP 9/2-                                                  E   
+161HO cL $d|s/d|W=15                                                            
 161HO cL           S|?0.15                                                      
-161HO  L  760      AP 5/2+                                       17         H   
+161HO  L  760      AP 5/2+                                                  H   
+161HO cL $d|s/d|W=17                                                            
 161HO cL           S=0.07                                                       
-161HO  L  859      4  7/2+                                      140         H   
+161HO  L  859      4  7/2+                                                  H   
+161HO cL $d|s/d|W=140                                                           
 161HO cL           S=1.11                                                       
-161HO  L  906      4  7/2-                                       53         I   
+161HO  L  906      4  7/2-                                                  I   
+161HO cL $d|s/d|W=53                                                            
 161HO cL           S=0.14                                                       
-161HO  L  988      AP                                            20             
+161HO  L  988      AP                                                           
+161HO cL $d|s/d|W=20                                                            
 161HO cL J         assigned as doublet composed of 9/2+,5/2[413] and            
 161HO2cL 9/2-,5/2[532].                                                         
 161HO cL           If all the cross section is due to the 9/2+ level,           
 161HO2cL S|?0.13. If it is due to 9/2-, S|?0.19 (1981Bu03).                     
-161HO  L 1128      4  11/2-                                     175         I   
+161HO  L 1128      4  11/2-                                                 I   
+161HO cL $d|s/d|W=175                                                           
 161HO cL           S=1.3                                                        
-161HO  L 1291      4                                              9             
-161HO  L 1356      4                                             21             
-161HO  L 1436      4 (1/2+)                                      41         M   
+161HO  L 1291      4                                                            
+161HO cL $d|s/d|W=9                                                             
+161HO  L 1356      4                                                            
+161HO cL $d|s/d|W=21                                                            
+161HO  L 1436      4 (1/2+)                                                 M   
+161HO cL $d|s/d|W=41                                                            
 161HO cL           S=(0.27)                                                     
-161HO  L 1490      4                                             26             
-161HO  L 1530      4                                             94         M   
+161HO  L 1490      4                                                            
+161HO cL $d|s/d|W=26                                                            
+161HO  L 1530      4                                                        M   
+161HO cL $d|s/d|W=94                                                            
 161HO cL J         assigned as doublet composed of 3/2+,1/2[420] and            
 161HO2cL 5/2+,1/2[420].                                          46             
 161HO cL           If all the cross section is due to the 5/2+ level, S=0.32.   
-161HO  L 1767      4                                             37             
+161HO  L 1767      4                                                            
+161HO cL $d|s/d|W=37                                                            
 161HO  L 1980      4 (5/2+)                                                     
 161HO cL J         assignment not included in Adopted Levels.                   
 161HO cL           S=(0.12).                                                    
@@ -8792,7 +9068,6 @@
 161HO3cL agree with those of the Adopted Levels.                                
 161HO cL L         Values listed only in the angular-distribution graphs        
 161HO2cL (figs. 2-7) of 1982Ha17.                                               
-161HO CL S$LABEL=d|s/d|W (|mb/sr)                                               
 161HO cL S           Measured at 30|'.                                          
 161HO DL             Levels are 7/2(0), 9/2(100), 11/2(222), and 15/2(536).     
 161HO DL             Levels are 5/2(317) and 9/2(521).                          
@@ -8809,36 +9084,62 @@
 161HO CL BAND(H)     5/2[413] band                                              
 161HO CL BAND(I)     5/2[532] band                                              
 161HO CL BAND(M)     1/2[420] band                                              
-161HO  L    0         7/2-                               3       1.1        A   
-161HO  L  100      3  9/2-                               5       3.5        A   
-161HO  L  222      3  11/2-                              5      22          A   
+161HO  L    0         7/2-                               3                  A   
+161HO cL $d|s/d|W=1.1                                                           
+161HO  L  100      3  9/2-                               5                  A   
+161HO cL $d|s/d|W=3.5                                                           
+161HO  L  222      3  11/2-                              5                  A   
+161HO cL $d|s/d|W=22                                                            
 161HO cL J         The observed peak also contains contributions from the       
 161HO2cL 1/2+ and 3/2+ levels of the 1/2[411] band, which are                   
 161HO3cL at 211 and 222 keV in the Adopted Levels.                              
 161HO cL           Cross-section includes 211, 221, and 222 levels.             
-161HO  L  251         7/2+                                       1.5        C   
-161HO  L  299      3  3/2+                                       6.5        D   
-161HO  L  317      3  5/2+                               2      14          B   
-161HO  L  373      3  5/2+                               2      10          D   
-161HO  L  463         7/2+                               4,(2)   4.0        D   
-161HO  L  521         9/2+                                       3.1        B   
-161HO  L  536      3  15/2-                                      6.2        A   
-161HO  L  597         9/2+                                       1.0        D   
-161HO  L  730         11/2+                                      1.0        D   
-161HO  L  762         5/2+                              (2)      2.4        H   
-161HO  L  825         5/2-                                       1.1        I   
-161HO  L  862      3  7/2+                               4       5.3        H   
-161HO  L  909         7/2-                               3       1.6        I   
-161HO  L  939                                                    0.8            
-161HO  L  994        (9/2+)                                      1.3        H   
-161HO  L 1030        (9/2-)                                      1.0        I   
-161HO  L 1108                                                    2.3            
-161HO  L 1128      3  11/2-                              5       8.5        I   
-161HO  L 1353                                                    1.1            
-161HO  L 1435      3  (1/2+)                             0       9.3        M   
-161HO  L 1495      AP                                            1.8            
-161HO  L 1529        (5/2+)                              2       5.0        M   
-161HO  L 1545        (3/2+)                                      0.5        M   
+161HO  L  251         7/2+                                                  C   
+161HO cL $d|s/d|W=1.5                                                           
+161HO  L  299      3  3/2+                                                  D   
+161HO cL $d|s/d|W=6.5                                                           
+161HO  L  317      3  5/2+                               2                  B   
+161HO cL $d|s/d|W=14                                                            
+161HO  L  373      3  5/2+                               2                  D   
+161HO cL $d|s/d|W=10                                                            
+161HO  L  463         7/2+                               4,(2)              D   
+161HO cL $d|s/d|W=4.0                                                           
+161HO  L  521         9/2+                                                  B   
+161HO cL $d|s/d|W=3.1                                                           
+161HO  L  536      3  15/2-                                                 A   
+161HO cL $d|s/d|W=6.2                                                           
+161HO  L  597         9/2+                                                  D   
+161HO cL $d|s/d|W=1.0                                                           
+161HO  L  730         11/2+                                                 D   
+161HO cL $d|s/d|W=1.0                                                           
+161HO  L  762         5/2+                              (2)                 H   
+161HO cL $d|s/d|W=2.4                                                           
+161HO  L  825         5/2-                                                  I   
+161HO cL $d|s/d|W=1.1                                                           
+161HO  L  862      3  7/2+                               4                  H   
+161HO cL $d|s/d|W=5.3                                                           
+161HO  L  909         7/2-                               3                  I   
+161HO cL $d|s/d|W=1.6                                                           
+161HO  L  939                                                                   
+161HO cL $d|s/d|W=0.8                                                           
+161HO  L  994        (9/2+)                                                 H   
+161HO cL $d|s/d|W=1.3                                                           
+161HO  L 1030        (9/2-)                                                 I   
+161HO cL $d|s/d|W=1.0                                                           
+161HO  L 1108                                                                   
+161HO cL $d|s/d|W=2.3                                                           
+161HO  L 1128      3  11/2-                              5                  I   
+161HO cL $d|s/d|W=8.5                                                           
+161HO  L 1353                                                                   
+161HO cL $d|s/d|W=1.1                                                           
+161HO  L 1435      3  (1/2+)                             0                  M   
+161HO cL $d|s/d|W=9.3                                                           
+161HO  L 1495      AP                                                           
+161HO cL $d|s/d|W=1.8                                                           
+161HO  L 1529        (5/2+)                              2                  M   
+161HO cL $d|s/d|W=5.0                                                           
+161HO  L 1545        (3/2+)                                                 M   
+161HO cL $d|s/d|W=0.5                                                           
 
 161HO    160GD(7LI,6NG)                2004ES01                  11NDS    201111
 161HO  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
@@ -9133,7 +9434,7 @@
 161ER  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161ER  Q -3.30E3   3 7.21E3  3 6108    181798    11    2012WA38                 
 161ER cQ $Note: Current evaluation has used the following Q record              
-161ER cQ $   -3310  {I24}  7222  {I27}  6110  {I18}  1794  {I11}    2009AuZZ    
+161ER2cQ $   -3310  {I24}  7222  {I27}  6110  {I18}  1794  {I11}    2009AuZZ    
 161ER cQ           2003Au03 report the following: for Q(|b{+-}), 3310 {I29};    
 161ER2cQ for S(n), 7222 {I26}; for S(p), 6110 {I18}; and, for Q(|a), 1794 {I11}.
 161ER D  DATA SET REVISED (APRIL, 2011) BY CW REICH TO INCLUDE HIGH-SPIN DATA   
@@ -10723,7 +11024,6 @@
 161ER DL           Levels are 5/2(172), 7/2(part of 268 doublet),               
 161ER2DL      9/2(part of 388 doublet), and 11/2(540).                          
 161ER DL           Levels are 9/2(189) and 13/2(part of 268 doublet).           
-161ER CL S$LABEL=(d|s/d|W), |mb/sr at 90|'                                      
 161ER CL BAND(A)   3/2[521] band                                                
 161ER CL BAND(B)   5/2[523] band                                                
 161ER CL BAND(C)   Coriolis-mixed positive-parity band, including 5/2[642].     
@@ -10731,40 +11031,64 @@
 161ER CL BAND(E)   bandhead of 11/2[505]                                        
 161ER CL BAND(F)   bandhead of 3/2[402] mixed with 3/2[651]                     
 161ER CL BAND(G)   bandhead of 1/2[400]                                         
-161ER  L    0         3/2-                                      55          A   
-161ER  L  144         7/2-                                      77          A   
-161ER  L  172         5/2-                                       9          B   
-161ER  L  189        (9/2+)                                     34          C   
-161ER  L  212                                                    5              
+161ER  L    0         3/2-                                                  A   
+161ER cL $(d|s/d|W),=55                                                         
+161ER  L  144         7/2-                                                  A   
+161ER cL $(d|s/d|W),=77                                                         
+161ER  L  172         5/2-                                                  B   
+161ER cL $(d|s/d|W),=9                                                          
+161ER  L  189        (9/2+)                                                 C   
+161ER cL $(d|s/d|W),=34                                                         
+161ER  L  212                                                                   
+161ER cL $(d|s/d|W),=5                                                          
 161ER cL J         levels at 212 and 217 are assigned as 5/2+ and 7/2+ members  
 161ER2cL of the mixed positive-parity band in Adopted Levels.                   
-161ER  L  250         9/2-                                       7          A   
-161ER  L  268                                                   50              
+161ER  L  250         9/2-                                                  A   
+161ER cL $(d|s/d|W),=7                                                          
+161ER  L  268                                                                   
+161ER cL $(d|s/d|W),=50                                                         
 161ER cL J         assigned as 7/2,5/2[523] plus the 13/2 member of the         
 161ER2cL positive-parity band by 1969Tj01 and in Adopted Levels.                
-161ER  L  369         3/2+                                      79          D   
-161ER  L  388                                                    5              
+161ER  L  369         3/2+                                                  D   
+161ER cL $(d|s/d|W),=79                                                         
+161ER  L  388                                                                   
+161ER cL $(d|s/d|W),=5                                                          
 161ER cL J         assigned as 11/2,3/2[521] + 9/2-,5/2[523] by 1969Tj01        
 161ER2cL and in Adopted Levels.                                                 
-161ER  L  396         11/2-                                     20          E   
-161ER  L  463         3/2+                                      85          F   
-161ER  L  481         1/2+                                      143         G   
-161ER  L  495                                                   10              
+161ER  L  396         11/2-                                                 E   
+161ER cL $(d|s/d|W),=20                                                         
+161ER  L  463         3/2+                                                  F   
+161ER cL $(d|s/d|W),=85                                                         
+161ER  L  481         1/2+                                                  G   
+161ER cL $(d|s/d|W),=143                                                        
+161ER  L  495                                                                   
+161ER cL $(d|s/d|W),=10                                                         
 161ER cL J         assigned as 5/2+,3/2[402] in Adopted Levels.                 
-161ER  L  522                                                    4              
-161ER  L  540        (11/2-)                                     3          B   
-161ER  L  563                                                   13              
+161ER  L  522                                                                   
+161ER cL $(d|s/d|W),=4                                                          
+161ER  L  540        (11/2-)                                                B   
+161ER cL $(d|s/d|W),=3                                                          
+161ER  L  563                                                                   
+161ER cL $(d|s/d|W),=13                                                         
 161ER  L  588                                                                   
 161ER cL J         assigned as 7/2+,3/2[402] in Adopted Levels.                 
-161ER  L  621                                                   21              
-161ER  L  635                                                   27              
-161ER  L  665                                                    4              
-161ER  L  704                                                   10              
-161ER  L  712                                                   23              
-161ER  L  724                                                   10              
+161ER  L  621                                                                   
+161ER cL $(d|s/d|W),=21                                                         
+161ER  L  635                                                                   
+161ER cL $(d|s/d|W),=27                                                         
+161ER  L  665                                                                   
+161ER cL $(d|s/d|W),=4                                                          
+161ER  L  704                                                                   
+161ER cL $(d|s/d|W),=10                                                         
+161ER  L  712                                                                   
+161ER cL $(d|s/d|W),=23                                                         
+161ER  L  724                                                                   
+161ER cL $(d|s/d|W),=10                                                         
 161ER cL J         assigned as 3/2-,3/2[532] in Adopted Levels.                 
-161ER  L  738                                                    8              
-161ER  L  842                                                    7              
+161ER  L  738                                                                   
+161ER cL $(d|s/d|W),=8                                                          
+161ER  L  842                                                                   
+161ER cL $(d|s/d|W),=7                                                          
 161ER cL J         assigned as 5/2-,5/2[512] in Adopted Levels.                 
 
 161ER    160DY(A,3NG)                  1970HJ02                  11NDS    201111
@@ -11363,7 +11687,7 @@
 161TM  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161TM  Q -4.06E3   4 9.67E3  5 3.12E3  4 2.51E3  4     2012WA38                 
 161TM cQ $Note: Current evaluation has used the following Q record              
-161TM cQ $   -4056  {I32}  9668  {I44}  3129  {I37}   2506 {I36}    2009AuZZ    
+161TM2cQ $   -4056  {I32}  9668  {I44}  3129  {I37}   2506 {I36}    2009AuZZ    
 161TM cQ           2003Au03 report the following: Q(|b{+-})=-4050 {i30};        
 161TM2cQ S(n)=9670 {i40}; 3130 {i40}; and Q(|a)=2510 {i40}.                     
 161TM D  DATA SET FURTHER REVISED (MAY, 2011) BY CW REICH IN LIGHT OF THE       
@@ -13042,7 +13366,7 @@
 161YB  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161YB  Q -5.28E3   4 7746    224.83E3  4 3.13E3  3     2012WA38                 
 161YB cQ $Note: Current evaluation has used the following Q record              
-161YB cQ $   -5280  {I32}   7746 {I22}   4829 {I38}   3146 {I31}    2009AuZZ    
+161YB2cQ $   -5280  {I32}   7746 {I22}   4829 {I38}   3146 {I31}    2009AuZZ    
 161YB cQ Q-        Essentially the same value is listed in 2003Au03.            
 161YB cQ           S(n),S(p),Q(|a) 2003Au03 report: S(n)=7798; S(p)=4716;       
 161YB2cQ Q(|a)=3078; all from systematics.                                      
@@ -13779,7 +14103,7 @@
 161LU  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161LU  Q -6.25E3   4 1.036E4 7 1.69E3  4 3.75E3  4     2012WA38                 
 161LU cQ $Note: Current evaluation has used the following Q record              
-161LU cQ $  -6244   36 {I10364}  63  {I1683}  32  {I3722}  39    2009AuZZ       
+161LU2cQ $  -6244   36 {I10364}  63  {I1683}  32  {I3722}  39    2009AuZZ       
 161LU cQ           2003Au03 report the following values: for Q(|b{+-}), 6240    
 161LU2cQ {I40}; for S(n), 10360 {I60}; for S(p), 1680 {I30}; and, for Q(|a),    
 161LUxcQ 3720 {I40}.                                                            
@@ -16294,7 +16618,7 @@
 161TA7c  known for this (1/2+) state.                                           
 161TA  Q -8.15E3   SY1.090E4 8 59      245.33E3  3     2012WA38                 
 161TA cQ $Note: Current evaluation has used the following Q record              
-161TA cQ $    -8339 syst  10941 syst   94   syst  5305  {I56}    2009AuZZ       
+161TA2cQ $    -8339 syst  10941 syst   94   syst  5305  {I56}    2009AuZZ       
 161TA cQ           The uncertainties assigned to these estimated values by      
 161TA2cQ 2009AuZZ are as follows: for Q(|b{+-}), 203; for S(n), 104; and, for   
 161TAxcQ S(p), 53.                                                              
@@ -16944,7 +17268,7 @@
 161W 2D   ASSOCIATED COMMENTS.                                                  
 161W   Q -9.7E3    SY9.3E3   SY1.97E3  SY5923    4     2012WA38                 
 161W  cQ $Note: Current evaluation has used the following Q record              
-161W  cQ $   -9531  syst  9116  syst  1820  syst 5922.8 {I36}    2009AuZZ       
+161W 2cQ $   -9531  syst  9116  syst  1820  syst 5922.8 {I36}    2009AuZZ       
 161W  cQ           Q(|b{+-}),S(n),S(p): the uncertainties assigned to these     
 161W 2cQ estimated values by 2009AuZZ are as follows: for Q(|b{+-}), 286; for   
 161W 3cQ S(n), 286; and, for S(p), 215.                                         
@@ -17029,7 +17353,7 @@
 161RE  H TYP=FUL$AUT=C. W. Reich$CIT=NDS 112,2497 (2011)$CUT=1-Jun-2011$        
 161RE  Q -1.07E4   SY1.20E4  SY-1197   6 6328    7     2012WA38                 
 161RE cQ $Note: Current evaluation has used the following Q record              
-161RE cQ              12287  syst  -1197 {I5}   6328  {I7}     2009AuZZ         
+161RE2cQ              12287  syst  -1197 {I5}   6328  {I7}     2009AuZZ         
 161RE cQ SN        |DS(n)=452 (2009AuZZ).                                       
 161RE cQ           2003Au03 list S(n)=12290 {i450}, from systematics, and the   
 161RE2cQ same values as given here for S(p) and Q(|a).                          
@@ -17305,7 +17629,7 @@
 161OS2D   (FEBRUARY, 2011)                                                      
 161OS  Q                       6.E2    SY7066    13    2012WA38                 
 161OS cQ $Note: Current evaluation has used the following Q record              
-161OS cQ                                   7066  {I12}                          
+161OS2cQ                                   7066  {I12}                          
 161OS cQ QA        Computed from E|a=6890 {i12}, as reported by 2010Bi03,       
 161OS2cQ assuming that the |a transition connects the two ground states.        
 161OS3cQ Note that 2003Au03 (and 2009AuZZ) list no Q values for {+161}Os.       
