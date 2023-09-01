@@ -456,7 +456,7 @@
 199OS  H TYP=MOD$AUT=F.G. KONDEV$DAT=28-MAR-2008$COM=GS T1/2$                   
 199OS  Q 3.92E3    SY4.7E3   SY1.06E4  SY              2012WA38                 
 199OS cQ $Note: Current evaluation has used the following Q record              
-199OS cQ $ 3666     calc  5020  calc 10620  calc -2240  calc    1997Mo25        
+199OS2cQ $ 3666     calc  5020  calc 10620  calc -2240  calc    1997Mo25        
 199OS c  2007KuZW,2005KuZU: {+199}Os was produced by the in-flight fragmentation
 199OS2c  of relativistic heavy projectiles. The beam was {+208}Pb at 1 GeV/A    
 199OS3c  impinging on a {+9}Be target. Fragment Recoil Separator (FRS) was used 
@@ -476,7 +476,7 @@
 199IR  H TYP=MOD$AUT=F.G. KONDEV$DAT=28-MAR-2008$COM=GS T1/2$                   
 199IR  Q 2.99E3    5 6.65E3  SY7.85E3  SY-1.2E3  SY    2012WA38                 
 199IR cQ $Note: Current evaluation has used the following Q record              
-199IR cQ $ 2990     40 {I6650}   syst 7900   calc -1530  calc    2003Au03       
+199IR2cQ $ 2990     40 {I6650}   syst 7900   calc -1530  calc    2003Au03       
 199IR cQ $|D(S(n))=200 (syst,2003Au03)                                          
 199IR cQ $S(p) and Q(|a) from 1997Mo25                                          
 199IR c  1976Di14: structure calculations, systematics of 9/2- states           
@@ -558,7 +558,7 @@
 199PT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199PT  Q 1704.6    225556.0  5 8.86E3  SY-3.0E2  6     2012WA38                 
 199PT cQ $Note: Current evaluation has used the following Q record              
-199PT cQ $ 1703     3  {I5556}.0 {I5}  8860   syst -1.3e{++}250    2003Au03     
+199PT2cQ $ 1703     3  {I5556}.0 {I5}  8860   syst -1.3e{++}250    2003Au03     
 199PT cQ $|D(S(p))=200 (syst,2003Au03)                                          
 199PT c  1985Ma50: L1 subshell fluorescence yield, Coster Kronig yield          
 199PT2c  determined                                                             
@@ -834,7 +834,6 @@
 199PT2D  1981He03 (E=0.5-1.3 MEV), 1981Ga03 (E=475 KEV), 1976Sc16 (E=14.6 MEV), 
 199PT3D  1975Ve11 (E=THERMAL AND RES), 1960Bi04 (E=KEV REGION, 1953Hu86 (E=fast)
 199PT cG E(A)$From level energy difference (evaluator)                          
-199PT CG RI$LABEL=IG/EG{+5}                                                     
 199PT cL E$Observed at both resonances, unless otherwise noted                  
 199PT cL J$From 1983Ca04 based on the following criterion for reduced           
 199PT2cL gamma-ray intensities: 1/2-,3/2- if I(reduced) at 2 keV>100 and        
@@ -876,32 +875,54 @@
 199PT cL E$5558.0, S(n)=5556.0 {I5} (2003Au03)                                  
 199PT cL J$at 2 keV, s-wave capture predominates (capturing state               
 199PT2cL J|p=1/2+)                                                              
-199PT  G 4597.4    4  190    25                                                 
-199PT  G 4620.2    4  301    25                                                 
-199PT  G 4648.6    5   99    22                                                 
-199PT  G 4670.2    7  83     18                                                 
-199PT  G 5083.5    4  362    21                                                 
-199PT  G 5174.6    3  375    20                                                 
-199PT  G 5425.6    3  173    13                                                 
-199PT  G 5470.0    3  676    30                                                 
-199PT  G 5516.1    3  205    15                                                 
-199PT  G 5522.6    4  100    5                                                  
+199PT  G 4597.4    4                                                            
+199PT cG $I|g/E|g{+5}=190 {I25}                                                 
+199PT  G 4620.2    4                                                            
+199PT cG $I|g/E|g{+5}=301 {I25}                                                 
+199PT  G 4648.6    5                                                            
+199PT cG $I|g/E|g{+5}=99 {I22}                                                  
+199PT  G 4670.2    7                                                            
+199PT cG $I|g/E|g{+5}=83 {I18}                                                  
+199PT  G 5083.5    4                                                            
+199PT cG $I|g/E|g{+5}=362 {I21}                                                 
+199PT  G 5174.6    3                                                            
+199PT cG $I|g/E|g{+5}=375 {I20}                                                 
+199PT  G 5425.6    3                                                            
+199PT cG $I|g/E|g{+5}=173 {I13}                                                 
+199PT  G 5470.0    3                                                            
+199PT cG $I|g/E|g{+5}=676 {I30}                                                 
+199PT  G 5516.1    3                                                            
+199PT cG $I|g/E|g{+5}=205 {I15}                                                 
+199PT  G 5522.6    4                                                            
+199PT cG $I|g/E|g{+5}=100 {I5}                                                  
 199PT  L SN+24         (1/2,3/2-)                                              S
 199PT cL E$5580.0, S(n)=5556.0 {I5} (2003Au03). 1983Ca04 give S(n)=5556.1 {I5}  
 199PT cL J$at 24 keV, both s-wave and p-wave captures contribute, but the latter
 199PT2cL contributing more strongly (capturing states J|p=1/2-,3/2- and 1/2+)   
-199PT  G 4619         146    37                                             A   
-199PT  G 4642         200    40                                             A   
-199PT  G 4671         185    37                                             A   
-199PT  G 4692         125    AP                                             A   
-199PT  G 4933         103    29                                             A   
-199PT  G 5105         129    26                                             A   
-199PT  G 5197         287    26                                             A   
-199PT  G 5448         236    20                                             A   
-199PT  G 5492         277    20                                             A   
-199PT  G 5538         142    18                                             A   
-199PT  G 5545.6       100                                                       
-199PT  G 5580         85     22                                             A  ?
+199PT  G 4619                                                               A   
+199PT cG $I|g/E|g{+5}=146 {I37}                                                 
+199PT  G 4642                                                               A   
+199PT cG $I|g/E|g{+5}=200 {I40}                                                 
+199PT  G 4671                                                               A   
+199PT cG $I|g/E|g{+5}=185 {I37}                                                 
+199PT  G 4692                                                               A   
+199PT cG $I|g/E|g{+5}=125 {IAP}                                                 
+199PT  G 4933                                                               A   
+199PT cG $I|g/E|g{+5}=103 {I29}                                                 
+199PT  G 5105                                                               A   
+199PT cG $I|g/E|g{+5}=129 {I26}                                                 
+199PT  G 5197                                                               A   
+199PT cG $I|g/E|g{+5}=287 {I26}                                                 
+199PT  G 5448                                                               A   
+199PT cG $I|g/E|g{+5}=236 {I20}                                                 
+199PT  G 5492                                                               A   
+199PT cG $I|g/E|g{+5}=277 {I20}                                                 
+199PT  G 5538                                                               A   
+199PT cG $I|g/E|g{+5}=142 {I18}                                                 
+199PT  G 5545.6                                                                 
+199PT cG $I|g/E|g{+5}=100                                                       
+199PT  G 5580                                                               A  ?
+199PT cG $I|g/E|g{+5}=85 {I22}                                                  
 
 199PT    198PT(POL D,P),(D,P)          1990BU26,1965MU05,1980ATZZ07NDS    200703
 199PT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
@@ -1067,7 +1088,7 @@
 199AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199AU  Q 451.4     7 7584.27 6 6478.2  21174.5   20    2012WA38                 
 199AU cQ $Note: Current evaluation has used the following Q record              
-199AU cQ $ 452.0    6 {I7584}.25 {I15} 6476   3   169.9 {I17}    2003Au03       
+199AU2cQ $ 452.0    6 {I7584}.25 {I15} 6476   3   169.9 {I17}    2003Au03       
 199AU c  1991Ma65: Interacting Boson-Fermion Model used to interpret            
 199AU2c  levels in {+199}Au                                                     
 199AU d  Pt(d,n): 2006Di01: measured cross section                              
@@ -1709,48 +1730,87 @@
 199AU3c  (|n3p{-1/2})(|n2f{-7/2}) transfer centered around 1.6 MeV.             
 199AU cL L(A)$|s(|q) distribution shown by 1983Ci15, but no L value             
 199AU2cL could be deduced                                                       
-199AU CL S$LABEL=d|s/d|W |mb/sr                                                 
 199AU cL S$At 50|'                                                              
-199AU  L 0                                              0         154     2     
-199AU  L 78        5                                               0.4    2 A   
-199AU  L 325       5                                               1.2    2 A   
-199AU  L 498       5                                    2          4.7    5     
-199AU  L 791       5                                    0          6.1    5     
-199AU  L 822       5                                    2          1.4    3     
-199AU  L 905       5                                    0          0.8    2     
-199AU  L 968       5                                    2          0.6    2     
-199AU  L 1070      5                                    2          1.7    3     
-199AU  L 1102      5                                    (2)        2.0    3     
-199AU  L 1158      5                                    (2)        1.7    2     
-199AU  L 1185      5                                    2          0.9    2     
-199AU  L 1244      5                                    2          0.9    2     
-199AU  L 1312      5                                               0.8    3 A   
-199AU  L 1344      5                                               0.4    3 A   
-199AU  L 1396      5                                    4          4.5    5     
-199AU  L 1432      5                                               2.2    4 A   
-199AU  L 1454      5                                    4          3.0    4     
-199AU  L 1489      5                                    4          5.8    5     
-199AU  L 1539      5                                               2.6    4 A   
-199AU  L 1568      5                                    4          3.0    4     
-199AU  L 1602      5                                    4          2.7    4     
-199AU  L 1635      5                                               1.0    3 A   
-199AU  L 1660      7                                               1.3    3 A   
-199AU  L 1709      5                                    4          16     1     
-199AU  L 1765      5                                    4          2.5    5     
-199AU  L 1801      5                                    0          4.5    6     
-199AU  L 1849      5                                               2.6    5 A   
-199AU  L 1908      5                                               1.9    4 A   
-199AU  L 1926      5                                               1.0    4 A   
-199AU  L 1948      5                                    2          4.5    5     
-199AU  L 1967      5                                               2.1    4 A   
-199AU  L 1994      5                                               2.7    5 A   
-199AU  L 2008      7                                               1.1    4 A   
-199AU  L 2038      5                                               2.4    5 A   
-199AU  L 2073      5                                               1.2    3 A   
-199AU  L 2107      5                                               2.2    4 A   
-199AU  L 2139      5                                               1.5    4 A   
-199AU  L 2174      5                                               1.5    4 A   
-199AU  L 2205      5                                               2.4    4 A   
+199AU  L 0                                              0                       
+199AU cL $d|s/d|W=154 {I2}                                                      
+199AU  L 78        5                                                        A   
+199AU cL $d|s/d|W=0.4 {I2}                                                      
+199AU  L 325       5                                                        A   
+199AU cL $d|s/d|W=1.2 {I2}                                                      
+199AU  L 498       5                                    2                       
+199AU cL $d|s/d|W=4.7 {I5}                                                      
+199AU  L 791       5                                    0                       
+199AU cL $d|s/d|W=6.1 {I5}                                                      
+199AU  L 822       5                                    2                       
+199AU cL $d|s/d|W=1.4 {I3}                                                      
+199AU  L 905       5                                    0                       
+199AU cL $d|s/d|W=0.8 {I2}                                                      
+199AU  L 968       5                                    2                       
+199AU cL $d|s/d|W=0.6 {I2}                                                      
+199AU  L 1070      5                                    2                       
+199AU cL $d|s/d|W=1.7 {I3}                                                      
+199AU  L 1102      5                                    (2)                     
+199AU cL $d|s/d|W=2.0 {I3}                                                      
+199AU  L 1158      5                                    (2)                     
+199AU cL $d|s/d|W=1.7 {I2}                                                      
+199AU  L 1185      5                                    2                       
+199AU cL $d|s/d|W=0.9 {I2}                                                      
+199AU  L 1244      5                                    2                       
+199AU cL $d|s/d|W=0.9 {I2}                                                      
+199AU  L 1312      5                                                        A   
+199AU cL $d|s/d|W=0.8 {I3}                                                      
+199AU  L 1344      5                                                        A   
+199AU cL $d|s/d|W=0.4 {I3}                                                      
+199AU  L 1396      5                                    4                       
+199AU cL $d|s/d|W=4.5 {I5}                                                      
+199AU  L 1432      5                                                        A   
+199AU cL $d|s/d|W=2.2 {I4}                                                      
+199AU  L 1454      5                                    4                       
+199AU cL $d|s/d|W=3.0 {I4}                                                      
+199AU  L 1489      5                                    4                       
+199AU cL $d|s/d|W=5.8 {I5}                                                      
+199AU  L 1539      5                                                        A   
+199AU cL $d|s/d|W=2.6 {I4}                                                      
+199AU  L 1568      5                                    4                       
+199AU cL $d|s/d|W=3.0 {I4}                                                      
+199AU  L 1602      5                                    4                       
+199AU cL $d|s/d|W=2.7 {I4}                                                      
+199AU  L 1635      5                                                        A   
+199AU cL $d|s/d|W=1.0 {I3}                                                      
+199AU  L 1660      7                                                        A   
+199AU cL $d|s/d|W=1.3 {I3}                                                      
+199AU  L 1709      5                                    4                       
+199AU cL $d|s/d|W=16 {I1}                                                       
+199AU  L 1765      5                                    4                       
+199AU cL $d|s/d|W=2.5 {I5}                                                      
+199AU  L 1801      5                                    0                       
+199AU cL $d|s/d|W=4.5 {I6}                                                      
+199AU  L 1849      5                                                        A   
+199AU cL $d|s/d|W=2.6 {I5}                                                      
+199AU  L 1908      5                                                        A   
+199AU cL $d|s/d|W=1.9 {I4}                                                      
+199AU  L 1926      5                                                        A   
+199AU cL $d|s/d|W=1.0 {I4}                                                      
+199AU  L 1948      5                                    2                       
+199AU cL $d|s/d|W=4.5 {I5}                                                      
+199AU  L 1967      5                                                        A   
+199AU cL $d|s/d|W=2.1 {I4}                                                      
+199AU  L 1994      5                                                        A   
+199AU cL $d|s/d|W=2.7 {I5}                                                      
+199AU  L 2008      7                                                        A   
+199AU cL $d|s/d|W=1.1 {I4}                                                      
+199AU  L 2038      5                                                        A   
+199AU cL $d|s/d|W=2.4 {I5}                                                      
+199AU  L 2073      5                                                        A   
+199AU cL $d|s/d|W=1.2 {I3}                                                      
+199AU  L 2107      5                                                        A   
+199AU cL $d|s/d|W=2.2 {I4}                                                      
+199AU  L 2139      5                                                        A   
+199AU cL $d|s/d|W=1.5 {I4}                                                      
+199AU  L 2174      5                                                        A   
+199AU cL $d|s/d|W=1.5 {I4}                                                      
+199AU  L 2205      5                                                        A   
+199AU cL $d|s/d|W=2.4 {I4}                                                      
 
 199AU    198PT(3HE,D)                  1978MU08,1980ATZZ         07NDS    200703
 199AU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
@@ -2016,7 +2076,6 @@
 199AU7cL and a larger number of groups is seen; 2. 1980AtZZ state that they     
 199AU8cL measured energies at two different facilities (McMaster and            
 199AU9cL Rochester) and essentially obtained the same energies.                 
-199AU CL S$LABEL=|s(A,T)/|s(3HE,D)                                              
 199AU cL S$From 1978Mu08 at 20|', unless otherwise stated. Corresponding        
 199AU2cL values from 1980AtZZ are listed under comments                         
 199AU cL S(B)$From 1980AtZZ; ratio for (|a,t) at 45|', ({+3}He,d) at 30|'       
@@ -2026,75 +2085,99 @@
 199AU cL E(D)$From 1978Mu08 only. Due to possible calibration problems          
 199AU2cL in 1978Mu08, the quoted energy may be too high by as much as 100 keV   
 199AU cL E(F)$From 1980AtZZ only                                                
-199AU  L    0                                           (2)         0.91        
+199AU  L    0                                           (2)                     
+199AU cL $|s(|a,t)/|s({+3}He,d)=0.91                                            
 199AU cL $d|s/d|W(20|')=73 |mb/sr 9 (1977MuZD)                                  
 199AU cL $|s(|a,t)(45|')/|s({+3}He,d)(30|')=10 (1980AtZZ)                       
-199AU  L   79                                           0           0.16        
+199AU  L   79                                           0                       
+199AU cL $|s(|a,t)/|s({+3}He,d)=0.16                                            
 199AU DL E$ 76 (1978Mu08)                                                       
 199AU cL $d|s/d|W(20|')=23 |mb/sr 5 (1977MuZD)                                  
-199AU  L  319                                           (2)         1.13        
+199AU  L  319                                           (2)                     
+199AU cL $|s(|a,t)/|s({+3}He,d)=1.13                                            
 199AU DL E$ 320 (1978Mu08)                                                      
 199AU cL $d|s/d|W(20|')=26 |mb/sr 5 (1977MuZD)                                  
-199AU  L  543                                           (2+5)       2.0         
+199AU  L  543                                           (2+5)                   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.0                                             
 199AU DL E$ 545 (1978Mu08)                                                      
 199AU cL E$doublet: 5/2[543] and 11/2[549] states                               
 199AU cL $d|s/d|W(20|')=210 |mb/sr 15 (1977MuZD)                                
 199AU cL $|s(|a,t)(60|')/|s({+3}He,d)(30|')=10 (1980AtZZ)                       
-199AU  L 733                                                        2.2     B   
+199AU  L 733                                                                B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.2                                             
 199AUF L FLAG=F                                                                 
-199AU  L 787                                                        10      B   
+199AU  L 787                                                                B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=10                                              
 199AUF L FLAG=F                                                                 
-199AU  L  815                                            0          0.34        
+199AU  L  815                                            0                      
+199AU cL $|s(|a,t)/|s({+3}He,d)=0.34                                            
 199AU DL E$ 821 (1978Mu08)                                                      
 199AU cL $d|s/d|W(20|')=73 |mb/sr 15 (1977MuZD)                                 
 199AU cL $|s(|a,t)(45|')/|s({+3}He,d)(30|')=3.2 (1980AtZZ)                      
 199AU  L 1159                                                               F   
-199AU  L 1183                                                       1.7     B   
+199AU  L 1183                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=1.7                                             
 199AUF L FLAG=F                                                                 
-199AU  L 1245                                                       6.2     B   
+199AU  L 1245                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=6.2                                             
 199AUF L FLAG=F                                                                 
-199AU  L 1314                                                       3.2     B   
+199AU  L 1314                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=3.2                                             
 199AU cL E$1335 in 1978Mu08 probably the same level as 1314 in 1980AtZZ         
 199AU cL $|s(|a,t)(20|')/|s({+3}He,d)(20|')=0.8 (1978Mu08)                      
-199AU  L 1542                                                       1.4     B   
+199AU  L 1542                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=1.4                                             
 199AU cL E$see comment for 1563 level                                           
-199AU  L 1563                                                       1.7     B   
+199AU  L 1563                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=1.7                                             
 199AU cL E$1580 in 1978Mu08 probably the same level as 1542+1563 in 1980AtZZ    
 199AU cL $|s(|a,t)(20|')/|s({+3}He,d)(20|')=0.8 (1978Mu08)                      
-199AU  L 1696                                                       2.8     B   
+199AU  L 1696                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.8                                             
 199AUF L FLAG=F                                                                 
 199AU  L 1729                                                               F   
 199AU  L 1803                                                               F   
-199AU  L 1861                                            (5)        14      B   
+199AU  L 1861                                            (5)                B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=14                                              
 199AU cL E$1910 in 1978Mu08 corresponds to 1861 (and possibly 1890 also)        
 199AU2cL in 1980AtZZ                                                            
 199AU cL $d|s/d|W(20|')=581 |mb/sr 24 (1977MuZD)                                
 199AU cL $|s(|a,t)/|s({+3}He,d)=5.0 (1978Mu08)                                  
 199AU  L 1890                                                                   
 199AU cL E$see comment for 1861 level                                           
-199AU  L 2112                                                       3.0     B   
+199AU  L 2112                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=3.0                                             
 199AUF L FLAG=F                                                                 
-199AU  L 2221                                                       2.6     B   
+199AU  L 2221                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.6                                             
 199AUF L FLAG=F                                                                 
-199AU  L 2324                                                       5.0     B   
+199AU  L 2324                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=5.0                                             
 199AUF L FLAG=F                                                                 
-199AU  L 2374                                                       2.2     B   
+199AU  L 2374                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.2                                             
 199AU cL E$2390 in 1978Mu08 probably the same level as 2374 in 1980AtZZ         
 199AU  L 2412                                                               F   
 199AU  L 2484                                                               F   
-199AU  L 2512                                            (3)        1.19        
+199AU  L 2512                                            (3)                    
+199AU cL $|s(|a,t)/|s({+3}He,d)=1.19                                            
 199AU cL E$2540 in 1978Mu08 probably the same level as 2512 in 1980AtZZ         
 199AU cL L$for 2540+2650 (1977MuZD)                                             
 199AU cL $d|s/d|W(20|')=157 |mb/sr 44 (1977MuZD) for 2540+2650                  
 199AU  L 2592                                                                   
 199AU cL E$2650 in 1978Mu08 possibly the same level as 2592 in 1980AtZZ         
-199AU  L 2734                                                       2.4     B   
-199AU  L 2795                                                       2.9     B   
+199AU  L 2734                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.4                                             
+199AU  L 2795                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.9                                             
 199AU cL E$2940 in 1978Mu08 probably the same level as 2795 in 1980AtZZ         
-199AU  L 2863                                                       2.6     B   
-199AU  L 3130                                            (3)        0.64    D   
+199AU  L 2863                                                               B   
+199AU cL $|s(|a,t)/|s({+3}He,d)=2.6                                             
+199AU  L 3130                                            (3)                D   
+199AU cL $|s(|a,t)/|s({+3}He,d)=0.64                                            
 199AU cL $d|s/d|W(20|')=128 |mb/sr 35 (1977MuZD)                                
-199AU  L 3400                                            (6)        5.6     D   
+199AU  L 3400                                            (6)                D   
+199AU cL $|s(|a,t)/|s({+3}He,d)=5.6                                             
 199AU cL $d|s/d|W(20|')=128 |mb/sr 33 (1977MuZD)                                
 199AU  L 3570                                                               D   
 
@@ -2241,7 +2324,7 @@
 199HG  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199HG  Q -1.49E3   3 6662.9  6 7253.4  7 825.0   10    2012WA38                 
 199HG cQ $Note: Current evaluation has used the following Q record              
-199HG cQ -1488     28 {I6663}.9  {I3} 7253.9 {I6}   824.9 {I9}     2003Au03     
+199HG2cQ -1488     28 {I6663}.9  {I3} 7253.9 {I6}   824.9 {I9}     2003Au03     
 199HG c  Nuclear structure calculations:                                        
 199HG c  Particle-core coupling: 1983Gu02, 1979St04                             
 199HG c  Supersymmetries: 2004Jo11 (1/2-,3/2-,5/2- states interpreted           
@@ -3147,8 +3230,6 @@
 199HG2c  (five resonances at 23.0,89.7,302.0,344.0 and 417 eV and parameters),  
 199HG3c  1959Bi09, Levin et al., Phys Rev 101, 1328 (1956), Reynolds et al.,    
 199HG4c  Phys Rev 102, 237 (1956).                                              
-199HG CL T$LABEL=|G                                                             
-199HG CL S$LABEL=g|G{-n}|G{-|g}/|G (EV)                                         
 199HG cL S$g=statistical factor=[spin(resonance)+(1/2)] for target spin=0       
 199HG cL E$From 1985Be32 unless otherwise stated, S(n)=6663.9 {I3} (2003Au03).  
 199HG2cL Excitation energies are from 6663.92 to 6675.63 keV (S(n)+E(n)(c.m.)). 
@@ -3166,74 +3247,142 @@
 199HG cL $|G{-|g}=0.17 eV {I4}, |G{-n}=0.054 eV {I5} (1969Ju01)                 
 199HG  L SN+0.4174       1/2            0.30 EV  5                          A   
 199HG cL $|G{-|g}=0.15 eV {I5}, |G{-n}=0.152 eV {I10} (1969Ju01)                
-199HG  L SN+3.122                                                 0.0134  18    
-199HG  L SN+3.131                                                 0.033   3     
-199HG  L SN+3.138                                                 0.0463  16    
-199HG  L SN+3.271                                                 0.0615  16    
-199HG  L SN+3.294                                                 0.0071  16    
-199HG  L SN+3.383                                                 0.1087  20    
-199HG  L SN+3.626                                                 0.0103  16    
-199HG  L SN+3.638                                                 0.036   3     
-199HG  L SN+3.797                                                 0.0955  20    
-199HG  L SN+3.911                                                 0.0083  15    
-199HG  L SN+4.152                                                 0.079   5     
-199HG  L SN+4.282                                                 0.0108  25    
-199HG  L SN+4.313                                                 0.076   5     
-199HG  L SN+4.359                                                 0.015   3     
-199HG  L SN+4.553                                                 0.093   6     
-199HG  L SN+4.673                                                 0.107   5     
-199HG  L SN+4.703                                                 0.0097  22    
-199HG  L SN+4.769                                                 0.024   3     
-199HG  L SN+4.878                                                 0.0134  21    
-199HG  L SN+4.963                                                 0.054   4     
-199HG  L SN+5.183                                                 0.110   5     
-199HG  L SN+5.488                                                 0.096   6     
-199HG  L SN+5.641                                                 0.111   6     
-199HG  L SN+5.763                                                 0.098   6     
-199HG  L SN+5.889                                                 0.034   7     
-199HG  L SN+6.174                                                 0.066   6     
-199HG  L SN+6.201                                                 0.022   4     
-199HG  L SN+6.343                                                 0.065   7     
-199HG  L SN+6.452                                                 0.020   4     
-199HG  L SN+6.528                                                 0.022   4     
-199HG  L SN+6.561                                                 0.100   8     
-199HG  L SN+6.645                                                 0.030   4     
-199HG  L SN+6.689                                                 0.094   7     
-199HG  L SN+6.982                                                 0.015   5     
-199HG  L SN+7.055                                                 0.078   9     
-199HG  L SN+7.157                                                 0.032   5     
-199HG  L SN+7.253                                                 0.024   6     
-199HG  L SN+7.485                                                 0.025   7     
-199HG  L SN+7.518                                                 0.144   11    
-199HG  L SN+7.557                                                 0.024   7     
-199HG  L SN+7.613                                                 0.133   12    
-199HG  L SN+7.846                                                 0.060   9     
-199HG  L SN+7.865                                                 0.081   9     
-199HG  L SN+8.100                                                 0.137   11    
-199HG  L SN+8.146                                                 0.026   7     
-199HG  L SN+8.296                                                 0.025   6     
-199HG  L SN+8.411                                                 0.111   10    
-199HG  L SN+8.467                                                 0.115   12    
-199HG  L SN+8.584                                                 0.063   13    
-199HG  L SN+8.598                                                 0.077   10    
-199HG  L SN+8.777                                                 0.061   9     
-199HG  L SN+8.796                                                 0.071   9     
-199HG  L SN+8.843                                                 0.163   13    
-199HG  L SN+9.082                                                 0.087   11    
-199HG  L SN+9.670                                                 0.041   10    
-199HG  L SN+9.698                                                 0.080   14    
-199HG  L SN+9.719                                                 0.071   12    
-199HG  L SN+9.928                                                 0.100   12    
-199HG  L SN+10.278                                                0.075   11    
-199HG  L SN+10.477                                                0.089   10    
-199HG  L SN+10.497                                                0.083   12    
-199HG  L SN+10.786                                                0.110   12    
-199HG  L SN+10.877                                                0.075   10    
-199HG  L SN+11.111                                                0.068   15    
-199HG  L SN+11.127                                                0.084   12    
-199HG  L SN+11.462                                                0.110   14    
-199HG  L SN+11.616                                                0.076   12    
-199HG  L SN+11.734                                                0.024   9     
+199HG  L SN+3.122                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0134 {I18}                                        
+199HG  L SN+3.131                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.033 {I3}                                          
+199HG  L SN+3.138                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0463 {I16}                                        
+199HG  L SN+3.271                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0615 {I16}                                        
+199HG  L SN+3.294                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0071 {I16}                                        
+199HG  L SN+3.383                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.1087 {I20}                                        
+199HG  L SN+3.626                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0103 {I16}                                        
+199HG  L SN+3.638                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.036 {I3}                                          
+199HG  L SN+3.797                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0955 {I20}                                        
+199HG  L SN+3.911                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0083 {I15}                                        
+199HG  L SN+4.152                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.079 {I5}                                          
+199HG  L SN+4.282                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0108 {I25}                                        
+199HG  L SN+4.313                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.076 {I5}                                          
+199HG  L SN+4.359                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.015 {I3}                                          
+199HG  L SN+4.553                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.093 {I6}                                          
+199HG  L SN+4.673                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.107 {I5}                                          
+199HG  L SN+4.703                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0097 {I22}                                        
+199HG  L SN+4.769                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.024 {I3}                                          
+199HG  L SN+4.878                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.0134 {I21}                                        
+199HG  L SN+4.963                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.054 {I4}                                          
+199HG  L SN+5.183                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.110 {I5}                                          
+199HG  L SN+5.488                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.096 {I6}                                          
+199HG  L SN+5.641                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.111 {I6}                                          
+199HG  L SN+5.763                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.098 {I6}                                          
+199HG  L SN+5.889                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.034 {I7}                                          
+199HG  L SN+6.174                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.066 {I6}                                          
+199HG  L SN+6.201                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.022 {I4}                                          
+199HG  L SN+6.343                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.065 {I7}                                          
+199HG  L SN+6.452                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.020 {I4}                                          
+199HG  L SN+6.528                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.022 {I4}                                          
+199HG  L SN+6.561                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.100 {I8}                                          
+199HG  L SN+6.645                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.030 {I4}                                          
+199HG  L SN+6.689                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.094 {I7}                                          
+199HG  L SN+6.982                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.015 {I5}                                          
+199HG  L SN+7.055                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.078 {I9}                                          
+199HG  L SN+7.157                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.032 {I5}                                          
+199HG  L SN+7.253                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.024 {I6}                                          
+199HG  L SN+7.485                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.025 {I7}                                          
+199HG  L SN+7.518                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.144 {I11}                                         
+199HG  L SN+7.557                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.024 {I7}                                          
+199HG  L SN+7.613                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.133 {I12}                                         
+199HG  L SN+7.846                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.060 {I9}                                          
+199HG  L SN+7.865                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.081 {I9}                                          
+199HG  L SN+8.100                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.137 {I11}                                         
+199HG  L SN+8.146                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.026 {I7}                                          
+199HG  L SN+8.296                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.025 {I6}                                          
+199HG  L SN+8.411                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.111 {I10}                                         
+199HG  L SN+8.467                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.115 {I12}                                         
+199HG  L SN+8.584                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.063 {I13}                                         
+199HG  L SN+8.598                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.077 {I10}                                         
+199HG  L SN+8.777                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.061 {I9}                                          
+199HG  L SN+8.796                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.071 {I9}                                          
+199HG  L SN+8.843                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.163 {I13}                                         
+199HG  L SN+9.082                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.087 {I11}                                         
+199HG  L SN+9.670                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.041 {I10}                                         
+199HG  L SN+9.698                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.080 {I14}                                         
+199HG  L SN+9.719                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.071 {I12}                                         
+199HG  L SN+9.928                                                               
+199HG cL $g|G{-n}|G{-|g}/|G=0.100 {I12}                                         
+199HG  L SN+10.278                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.075 {I11}                                         
+199HG  L SN+10.477                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.089 {I10}                                         
+199HG  L SN+10.497                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.083 {I12}                                         
+199HG  L SN+10.786                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.110 {I12}                                         
+199HG  L SN+10.877                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.075 {I10}                                         
+199HG  L SN+11.111                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.068 {I15}                                         
+199HG  L SN+11.127                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.084 {I12}                                         
+199HG  L SN+11.462                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.110 {I14}                                         
+199HG  L SN+11.616                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.076 {I12}                                         
+199HG  L SN+11.734                                                              
+199HG cL $g|G{-n}|G{-|g}/|G=0.024 {I9}                                          
 
 199HG    198HG(N,G) E=23.1 EV          1975LO03                  07NDS    200703
 199HG  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
@@ -3841,7 +3990,7 @@
 199TL  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199TL  Q -2.83E3   3 8.64E3  9 4.39E3  3 2.09E3  3     2012WA38                 
 199TL cQ $Note: Current evaluation has used the following Q record              
-199TL cQ -2830     40 {I8640}   80 {I4394}   28 {I2086}   28    2003Au03        
+199TL2cQ -2830     40 {I8640}   80 {I4394}   28 {I2086}   28    2003Au03        
 199TL D  CROSS SECTION MEASUREMENTS IN DIFFERENT REACTIONS: 2006Ti06,           
 199TL2D  1998Ch02, 1998Is08, 1997Ne03, 1995Ku09, 1995Mu13, 1995Sh37, 1993Ok02,  
 199TL3D  1989Ch46, 1989Ma59, 1989Za08, 1988Si10, 1987Bi06, 1986Bh06, 1985Ca02,  
@@ -4713,7 +4862,7 @@
 199PB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199PB  Q -4434     157253    185.03E3  8 3.34E3  3     2012WA38                 
 199PB cQ $Note: Current evaluation has used the following Q record              
-199PB cQ -4430     29 {I7250}   30 {I5020}   80 {I3350}   40    2003Au03        
+199PB2cQ -4430     29 {I7250}   30 {I5020}   80 {I3350}   40    2003Au03        
 199PB c  Nuclear structure calculations and systematics: 2001Xu01 (level        
 199PB2c  systematics and configurations), 1993Sa04 (three-quasiparticle states) 
 199PB d  Other theory reference: 2005Gu38                                       
@@ -6995,7 +7144,7 @@
 199BI  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199BI  Q -5.58E3   3 9.50E3  3 2036    184933    7     2012WA38                 
 199BI cQ $Note: Current evaluation has used the following Q record              
-199BI cQ -5583     26 {I9500}   30 {I2037}   19 {I4932}   7     2003Au03        
+199BI2cQ -5583     26 {I9500}   30 {I2037}   19 {I4932}   7     2003Au03        
 199BI c  1985Pi05 interpreted the high-spin states as h{-9/2} proton            
 199BI2c  coupling to even-even core.                                            
 199BI cG M$Based on |a(K)exp in {+199}Po |e decay and on |g(|q) in (HI,xn|g)    
@@ -8269,7 +8418,7 @@
 199AT  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199AT  Q -7.32E3   7 1.017E4 SY639     196777.2  12    2012WA38                 
 199AT cQ $Note: Current evaluation has used the following Q record              
-199AT cQ -7300     80 {I10220}  70  {I630}   50 {I6780}   50    2003Au03        
+199AT2cQ -7300     80 {I10220}  70  {I630}   50 {I6780}   50    2003Au03        
 199AT cQ $Q(|ep)=3260 {I60} (2003Au03)                                          
 199AT c  {+199}At first identified by 1967Tr06 in {+185}Re({+20}Ne,6n) and      
 199AT2c  {+187}Re({+20}Ne,8n) reactions at E=100-200 MeV                        
@@ -8397,7 +8546,7 @@
 199RN  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199RN  Q -8.26E3   8 8.34E3  7 2.07E3  SY7.14E3  5     2012WA38                 
 199RN cQ $Note: Current evaluation has used the following Q record              
-199RN cQ $ -8280    80 {I8360}   60 {I2130}   80 {I7130}   50    2003Au03       
+199RN2cQ $ -8280    80 {I8360}   60 {I2130}   80 {I7130}   50    2003Au03       
 199RN cQ $Q(|ep)=6670 {I70} (2003Au03)                                          
 199RN c  {+199}Rn isotope identified (1980Di07,1981En02) in {+169}Tm({+35}Cl,5n)
 199RN2c  reaction at E({+35}Cl)=15-185 MeV. Others: 1982Hi14, 1984Ca32,         
@@ -8463,7 +8612,7 @@
 199FR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 108, 79 (2007)$CUT=15-Oct-2006$       
 199FR  Q                       -7.0E2  5 7.81E3  4     2012WA38                 
 199FR cQ $Note: Current evaluation has used the following Q record              
-199FR cQ              10590  calc -700   40 {I7810}   40    2003Au03            
+199FR2cQ              10590  calc -700   40 {I7810}   40    2003Au03            
 199FR cQ $Q(|ep)=6140 {I60} (2003Au03)                                          
 199FR cQ $S(n) from 1997Mo25                                                    
 199FR c  {+199}Fr produced and identified in {+169}Tm({+36}Ar,6n) reaction at   
