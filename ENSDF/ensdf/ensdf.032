@@ -537,7 +537,7 @@
  32NE2 H CUT=24-Aug-2011$                                                       
  32NE  Q 1.82E4    SY1.9E3   SY2.59E4  SY-1.75E4 SY    2012WA38                 
  32NE cQ $Note: Current evaluation has used the following Q record              
- 32NE cQ $ 18190    syst 1890   syst 26230  syst -18330 syst    2011AuZZ        
+ 32NE2cQ $ 18190    syst 1890   syst 26230  syst -18330 syst    2011AuZZ        
  32NE cQ $ Estimated uncertainties (2011AuZZ): |DQ(|b{+-})=520, |DS(n)=1700,    
  32NE2cQ |DS(p)=780, |DQ(|a)=860                                                
  32NE cQ $Q(|b{+-}n)=16390 {I510}, S(2n)=2180 {I580} (syst,2011AuZZ).           
@@ -607,7 +607,7 @@
  32NA2 H CUT=24-Aug-2011$                                                       
  32NA  Q 1.964E4   121.52E3  131.93E4  17-1.654E423    2012WA38                 
  32NA cQ $Note: Current evaluation has used the following Q record              
- 32NA cQ 1.972E4   12 {I1}.80E3 16 {I19}.3E3 16-16730  syst    2011AuZZ         
+ 32NA2cQ 1.972E4   12 {I1}.80E3 16 {I19}.3E3 16-16730  syst    2011AuZZ         
  32NA cQ $ Estimated uncertainty: |DQ(|a)=530 (2011AuZZ)                        
  32NA cQ $Q(|b{+-}n)=13930 {I120}, S(2n)=5710 {I120}, S(2p)=44170 {I610} (syst) 
  32NAxcQ (2011AuZZ)                                                             
@@ -689,7 +689,7 @@
  32MG2 H CUT=24-Aug-2011$                                                       
  32MG  Q 10270     135778    5 20379   24-1.455E410    2012WA38                 
  32MG cQ $Note: Current evaluation has used the following Q record              
- 32MG cQ 10150     90 {I5793}   24 {I20}.74E310-14.63E310    2011AuZZ           
+ 32MG2cQ 10150     90 {I5793}   24 {I20}.74E310-14.63E310    2011AuZZ           
  32MG cQ $Q(|b{+-}n)=5972 {I27}, S(2n)=8162 {I22}, S(2p)=38530 {I280} (2011AuZZ)
  32MG cQ $Values in 2003Au03: Q(|b{+-})=10110 {I90}, S(n)=5809 {I21},           
  32MG2cQ S(p)=20900 {I210}, Q(|a)=-14620 {I150}, Q(|b{+-}n)=5928 {I27},         
@@ -1267,7 +1267,7 @@
  32AL2 H CUT=24-Aug-2011$                                                       
  32AL  Q 12979     134215    2415265   13-12535  16    2012WA38                 
  32AL cQ $Note: Current evaluation has used the following Q record              
- 32AL cQ 13020     90 {I4180}   90 {I15160}  90 -12500 {I90}    2011AuZZ        
+ 32AL2cQ 13020     90 {I4180}   90 {I15160}  90 -12500 {I90}    2011AuZZ        
  32AL cQ $S(p)=15130 {I90} in 2003Au03, Q(|b{+-}), S(n) and Q(|a) are same as   
  32ALxcQ in 2011AuZZ                                                            
  32AL cQ $Q(|b{+-}n)=3820 {I90}, S(2n)=11330 {I90}, S(2p)=34010 {I90}           
@@ -1874,42 +1874,70 @@
  32SI2c  multiangle spectrograph, FWHM=19 keV, DWBA analysis                    
  32SI c  Other: 1972Pr18: {+30}Si(t,p): 2.8 MeV. Spectrum shown at 173|' with   
  32SI2c  15 groups from 1942 to 6385. FWHM=100 keV                              
- 32SI CL S$LABEL=|s{-max} (mb/sr)                                               
  32SI cL E(A)$Doublet                                                           
  32SI cL E(B)$5229 and 5893 are possibly unnatural states with J|p=1+ and 3+,   
  32SI2cL respectively                                                           
- 32SI  L 0                                             0        3.97            
- 32SI  L 1943      5                                   2        0.31            
- 32SI  L 4239      8                                   2        0.029           
- 32SI  L 4996      9                                   0        0.23            
- 32SI  L 5229      3  (1+)                                      0.023       B   
- 32SI  L 5295      5                                   3        0.88            
- 32SI  L 5427      14                                  2        0.075           
- 32SI  L 5509      5                                   4,5      0.38            
+ 32SI  L 0                                             0                        
+ 32SI cL $|s{-max}=3.97                                                         
+ 32SI  L 1943      5                                   2                        
+ 32SI cL $|s{-max}=0.31                                                         
+ 32SI  L 4239      8                                   2                        
+ 32SI cL $|s{-max}=0.029                                                        
+ 32SI  L 4996      9                                   0                        
+ 32SI cL $|s{-max}=0.23                                                         
+ 32SI  L 5229      3  (1+)                                                  B   
+ 32SI cL $|s{-max}=0.023                                                        
+ 32SI  L 5295      5                                   3                        
+ 32SI cL $|s{-max}=0.88                                                         
+ 32SI  L 5427      14                                  2                        
+ 32SI cL $|s{-max}=0.075                                                        
+ 32SI  L 5509      5                                   4,5                      
+ 32SI cL $|s{-max}=0.38                                                         
  32SI cL L$4 or 5 with some preference for L=5                                  
- 32SI  L 5786      6                                   (0)      0.59        A   
- 32SI  L 5893      8   (3+)                                     0.073       B   
+ 32SI  L 5786      6                                   (0)                  A   
+ 32SI cL $|s{-max}=0.59                                                         
+ 32SI  L 5893      8   (3+)                                                 B   
+ 32SI cL $|s{-max}=0.073                                                        
  32SI cL E$possibly a doublet                                                   
- 32SI  L 5967      4                                   3        0.25            
- 32SI  L 6208      9                                   1+2      0.25        A   
- 32SI  L 6256      8                                   0        0.29            
- 32SI  L 6394      6                                   2        2.20            
- 32SI  L 6477      6                                   3        0.50            
- 32SI  L 6734      9                                   1        1.4             
- 32SI  L 6860      5                                   3        0.29            
- 32SI  L 7083      5                                   2        0.23            
- 32SI  L 7482      9                                            0.73            
- 32SI  L 7743      6                                            0.10            
- 32SI  L 7793      9                                   3,4      1.3             
- 32SI  L 7887      18                                           0.084           
- 32SI  L 7978      14                                  3        0.082           
- 32SI  L 8066      9                                   2        0.92            
- 32SI  L 8321      8                                   5        0.19            
- 32SI  L 8361      10                                  2        1.1             
+ 32SI  L 5967      4                                   3                        
+ 32SI cL $|s{-max}=0.25                                                         
+ 32SI  L 6208      9                                   1+2                  A   
+ 32SI cL $|s{-max}=0.25                                                         
+ 32SI  L 6256      8                                   0                        
+ 32SI cL $|s{-max}=0.29                                                         
+ 32SI  L 6394      6                                   2                        
+ 32SI cL $|s{-max}=2.20                                                         
+ 32SI  L 6477      6                                   3                        
+ 32SI cL $|s{-max}=0.50                                                         
+ 32SI  L 6734      9                                   1                        
+ 32SI cL $|s{-max}=1.4                                                          
+ 32SI  L 6860      5                                   3                        
+ 32SI cL $|s{-max}=0.29                                                         
+ 32SI  L 7083      5                                   2                        
+ 32SI cL $|s{-max}=0.23                                                         
+ 32SI  L 7482      9                                                            
+ 32SI cL $|s{-max}=0.73                                                         
+ 32SI  L 7743      6                                                            
+ 32SI cL $|s{-max}=0.10                                                         
+ 32SI  L 7793      9                                   3,4                      
+ 32SI cL $|s{-max}=1.3                                                          
+ 32SI  L 7887      18                                                           
+ 32SI cL $|s{-max}=0.084                                                        
+ 32SI  L 7978      14                                  3                        
+ 32SI cL $|s{-max}=0.082                                                        
+ 32SI  L 8066      9                                   2                        
+ 32SI cL $|s{-max}=0.92                                                         
+ 32SI  L 8321      8                                   5                        
+ 32SI cL $|s{-max}=0.19                                                         
+ 32SI  L 8361      10                                  2                        
+ 32SI cL $|s{-max}=1.1                                                          
  32SI  L 8422      10                                                           
- 32SI  L 8567      8                                   3        0.29            
- 32SI  L 8650      15                                  2        0.20            
- 32SI  L 8758      9                                   3,4      0.67            
+ 32SI  L 8567      8                                   3                        
+ 32SI cL $|s{-max}=0.29                                                         
+ 32SI  L 8650      15                                  2                        
+ 32SI cL $|s{-max}=0.20                                                         
+ 32SI  L 8758      9                                   3,4                      
+ 32SI cL $|s{-max}=0.67                                                         
  32SI  L 8842      13                                                           
  32SI  L 8877      8                                                            
  32SI  L 8971      9                                                            
@@ -2210,7 +2238,7 @@
  32P 2 H CUT=24-Aug-2011$                                                       
  32P   Q 1710.66   4 7935.65 4 8644.81 6 -9879.2613    2012WA38                 
  32P  cQ $Note: Current evaluation has used the following Q record              
- 32P  cQ 1710.66   4  {I7935}.65 {I4} 8644.81 {I6}-9879.30 {I13}   2011AuZZ     
+ 32P 2cQ 1710.66   4  {I7935}.65 {I4} 8644.81 {I6}-9879.30 {I13}   2011AuZZ     
  32P  cQ $Values in 2003Au03: Q(|b{+-})=1710.48 {I22}, S(n)=7935.65 {I4},       
  32P 2cQ S(p)=8645.18 {I19}, Q(|a)=-9879.69 {I23}                               
  32P  cQ $S(2n)=20246.9 {I3}, S(2p)=23010 {I14} (2011AuZZ); same                
@@ -3396,7 +3424,7 @@
  32P 5c  analysis.                                                              
  32P  c  1986So01: (d,p) E=3 MeV, measured proton spectra and cross sections    
  32P  c  1968Me05: (d,p) E=2.5 MeV deuterons from the University of Iowa        
- 32P 2c  type-CN Van de Graaff accelerator. GaP target. Silicon surface         
+ 32P 2c  type-|eN Van de Graaff accelerator. GaP target. Silicon surface        
  32P 3c  barrier detector. Lifetime of first excited state determined using the 
  32P 4c  third moment about the centroid of the photopeak.                      
  32P  c  1962Ho09: (d,p) E=7.8 MeV deuterons from the University of Michigan    
@@ -3408,195 +3436,298 @@
  32P  cL E,J$From 1989Ec03, unless otherwise noted                              
  32P  cL E(D)$From 1986So01                                                     
  32P  cL L$From 1989Ec03, in good agreement with 1973Va13                       
- 32P  CL S$LABEL=DSIGMA/DOMEGA (UB/SR)                                          
  32P  cL S$At 30|', unless otherwise stated                                     
  32P  cL S(A)$At 20|'                                                           
  32P  cL S(B)$At 10|'                                                           
  32P  cL S(C)$At 50|'                                                           
- 32P   L 0            1+                               0+2       474            
- 32P   L 78.1      12 2+               0.52 NS   -5+9  2         664            
+ 32P   L 0            1+                               0+2                      
+ 32P  cL $d|s/d|W=474                                                           
+ 32P   L 78.1      12 2+               0.52 NS   -5+9  2                        
+ 32P  cL $d|s/d|W=664                                                           
  32P  DL E$ 77 3 (1960Pi05), 77  (1962Ho09)                                     
- 32P   L 511.6     12 0+                               0         360            
+ 32P   L 511.6     12 0+                               0                        
+ 32P  cL $d|s/d|W=360                                                           
  32P  DL E$ 516 3 (1960Pi05), 516 (1962Ho09)                                    
- 32P   L 1151.2    17 1+                               0         659            
+ 32P   L 1151.2    17 1+                               0                        
+ 32P  cL $d|s/d|W=659                                                           
  32P  DL E$ 1149 3 (1960Pi05), 1149 (1962Ho09)                                  
  32P  cL L$1973Va13 found pure l=0 versus 0+2 for 1989Ec03                      
- 32P   L 1327.6    15                                             8             
+ 32P   L 1327.6    15                                                           
+ 32P  cL $d|s/d|W=8                                                             
  32P  DL E$ 1322 4 (1960Pi05), 1322 (1962Ho09)                                  
  32P   L 1510                                                                  ?
  32P  cL E$from 1962Ho09                                                        
- 32P   L 1756      3  3+                               2          22            
+ 32P   L 1756      3  3+                               2                        
+ 32P  cL $d|s/d|W=22                                                            
  32P  DL E$ 1755 4 (1960Pi05), 1755 (1962Ho09)                                  
  32P  cL L$1973Va13 found pure l=2 versus 2+4 for 1989Ec03                      
- 32P   L 2175.8    20 (3)+                             2+4        12            
+ 32P   L 2175.8    20 (3)+                             2+4                      
+ 32P  cL $d|s/d|W=12                                                            
  32P  DL E$ 2177 4 (1960Pi05), 2177 (1962Ho09)                                  
- 32P   L 2221.9    13 2+                               2          46            
+ 32P   L 2221.9    13 2+                               2                        
+ 32P  cL $d|s/d|W=46                                                            
  32P  DL E$ 2223 4 (1960Pi05), 2223 (1962Ho09)                                  
- 32P   L 2230      3  (1)+                             0+2        241           
- 32P   L 2658.0    6  2+                               2           49           
+ 32P   L 2230      3  (1)+                             0+2                      
+ 32P  cL $d|s/d|W=241                                                           
+ 32P   L 2658.0    6  2+                               2                        
+ 32P  cL $d|s/d|W=49                                                            
  32P  DL E$ 2657 5 (1960Pi05), 2657 (1962Ho09)                                  
- 32P   L 2738.3    12 (1,2)+                           2           13       A   
+ 32P   L 2738.3    12 (1,2)+                           2                    A   
+ 32P  cL $d|s/d|W=13                                                            
  32P  DL E$ 2743 5 (1960Pi05), 2743 (1962Ho09)                                  
- 32P   L 3001.7    12 (3)+                             2(+4)       52           
+ 32P   L 3001.7    12 (3)+                             2(+4)                    
+ 32P  cL $d|s/d|W=52                                                            
  32P  DL E$ 3007 5 (1960Pi05), 3007 (1962Ho09)                                  
- 32P   L 3144.4    11                                               2       A   
+ 32P   L 3144.4    11                                                       A   
+ 32P  cL $d|s/d|W=2                                                             
  32P  DL E$ 3148 (1962Ho09)                                                     
- 32P   L 3263.9    7  (1,2)-                           1           647          
+ 32P   L 3263.9    7  (1,2)-                           1                        
+ 32P  cL $d|s/d|W=647                                                           
  32P  DL E$ 3265 5 (1960Pi05), 3265 (1962Ho09)                                  
- 32P   L 3319.1    6  (2,4)-                           3           1807         
+ 32P   L 3319.1    6  (2,4)-                           3                        
+ 32P  cL $d|s/d|W=1807                                                          
  32P  DL E$ 3324 5 (1960Pi05), 3324 (1962Ho09)                                  
- 32P   L 3443.5    7  4-                               3(+5)       4044     A   
+ 32P   L 3443.5    7  4-                               3(+5)                A   
+ 32P  cL $d|s/d|W=4044                                                          
  32P  DL E$ 3447 5 (1960Pi05), 3447 (1962Ho09)                                  
  32P  cL L$1973Va13 found pure l=3 versus 3(+5) for 1989Ec03                    
- 32P   L 3795.0    12 (1)+                             0+2          7           
+ 32P   L 3795.0    12 (1)+                             0+2                      
+ 32P  cL $d|s/d|W=7                                                             
  32P  DL E$ 3798 6 (1960Pi05), 3798 (1962Ho09)                                  
  32P  cL L$1973Va13 found pure l=3 in disagreement with 0+2 for 1989Ec03        
- 32P   L 3880.9    6  2+                               2            86          
+ 32P   L 3880.9    6  2+                               2                        
+ 32P  cL $d|s/d|W=86                                                            
  32P  DL E$ 3879.6 6 (1986So01), 3890 6 (1960Pi05), 3890 (1962Ho09)             
- 32P   L 3989.9    7  (1,3)+                           (0)+2         94     B   
+ 32P   L 3989.9    7  (1,3)+                           (0)+2                B   
+ 32P  cL $d|s/d|W=94                                                            
  32P  cL J$ 1989Ec03 point out that 3+ gives a better agreement with            
  32P 2cL theoretical spectroscopic factors                                      
  32P  DL E$ 3994 6 (1960Pi05), 3994 (1962Ho09)                                  
- 32P   L 4010.0    20 (2)-                             1+3         1488     B   
+ 32P   L 4010.0    20 (2)-                             1+3                  B   
+ 32P  cL $d|s/d|W=1488                                                          
  32P  DL E$ 4010 6 (1960Pi05), 4010 (1962Ho09)                                  
- 32P   L 4035.1    12 (1,2)-                           1           6060     B   
+ 32P   L 4035.1    12 (1,2)-                           1                    B   
+ 32P  cL $d|s/d|W=6060                                                          
  32P  DL E$ 4040 6 (1960Pi05), 4040 (1962Ho09)                                  
- 32P   L 4149.8    14 4-                               3            121     A   
+ 32P   L 4149.8    14 4-                               3                    A   
+ 32P  cL $d|s/d|W=121                                                           
  32P  DL E$ 4158 6 (1960Pi05), 4158 (1962Ho09)                                  
  32P  cL L$1973Va13 found pure l=3 versus 3(+5) for 1989Ec03                    
- 32P   L 4204.3    6  1+                               0+2          113         
+ 32P   L 4204.3    6  1+                               0+2                      
+ 32P  cL $d|s/d|W=113                                                           
  32P  DL E$ 4204.9 7 (1986So01), 4209 6 (1960Pi05), 4209 (1962Ho09)             
- 32P   L 4275      3                                                 22         
+ 32P   L 4275      3                                                            
+ 32P  cL $d|s/d|W=22                                                            
  32P  DL E$ 4280 6 (1960Pi05), 4280 (1962Ho09)                                  
- 32P   L 4316.6    14 (3)+                             2(+4)         13         
+ 32P   L 4316.6    14 (3)+                             2(+4)                    
+ 32P  cL $d|s/d|W=13                                                            
  32P  DL E$ 4316 6 (1960Pi05), 4316 (1962Ho09)                                  
- 32P   L 4409.8    12 (0,1)-                           1             36         
+ 32P   L 4409.8    12 (0,1)-                           1                        
+ 32P  cL $d|s/d|W=36                                                            
  32P  DL E$ 4409.1 7 (1986So01), 4412 6 (1960Pi05), 4412 (1962Ho09)             
- 32P   L 4554.7    6  2+                               2             29         
+ 32P   L 4554.7    6  2+                               2                        
+ 32P  cL $d|s/d|W=29                                                            
  32P  DL E$ 4560 (1962Ho09)                                                     
- 32P   L 4613.1    18 (3)+                             2+4           20         
+ 32P   L 4613.1    18 (3)+                             2+4                      
+ 32P  cL $d|s/d|W=20                                                            
  32P  DL E$ 4608.6 18 (1986So01), 615 7 (1960Pi05), 4615 (1962Ho09)             
- 32P   L 4661.4    14 (1,2)-                           1             2533   B   
+ 32P   L 4661.4    14 (1,2)-                           1                    B   
+ 32P  cL $d|s/d|W=2533                                                          
  32P  DL E$ 4664 7 (1960Pi05), 4664 (1962Ho09)                                  
- 32P   L 4697.0    17 (3)+                             (2)+4         14         
- 32P   L 4710.2    19 (1)+                             0+2           40         
+ 32P   L 4697.0    17 (3)+                             (2)+4                    
+ 32P  cL $d|s/d|W=14                                                            
+ 32P   L 4710.2    19 (1)+                             0+2                      
+ 32P  cL $d|s/d|W=40                                                            
  32P  DL E$ 4709.4 6 (1986So01)                                                 
- 32P   L 4743      4  (3+)                             (2)+4         5      C   
- 32P   L 4847.5    11                                                3      C   
+ 32P   L 4743      4  (3+)                             (2)+4                C   
+ 32P  cL $d|s/d|W=5                                                             
+ 32P   L 4847.5    11                                                       C   
+ 32P  cL $d|s/d|W=3                                                             
  32P  DL E$ 4849.4 7 (1986So01)                                                 
- 32P   L 4874      3  (1,2)-                           1             267        
+ 32P   L 4874      3  (1,2)-                           1                        
+ 32P  cL $d|s/d|W=267                                                           
  32P  DL E$ 4878 7 (1960Pi05), 4878 (1962Ho09)                                  
- 32P   L 4940.7    25                                                3      C   
+ 32P   L 4940.7    25                                                       C   
+ 32P  cL $d|s/d|W=3                                                             
  32P  DL E$ 4942.5 9 (1986So01), 4944 7 (1960Pi05), 4944 (1962Ho09)             
- 32P   L 5012      3                                                 23     A   
+ 32P   L 5012      3                                                        A   
+ 32P  cL $d|s/d|W=23                                                            
  32P  DL E$ 5006.2 10 (1986So01), 5010 7 (1960Pi05), 5010 (1962Ho09)            
- 32P   L 5080.5    13 (4-)                             3(+5)         715    A   
+ 32P   L 5080.5    13 (4-)                             3(+5)                A   
+ 32P  cL $d|s/d|W=715                                                           
  32P  DL E$ 5077 7 (1960Pi05), 5077 (1962Ho09)                                  
- 32P   L 5129.4    15                                                10     A   
+ 32P   L 5129.4    15                                                       A   
+ 32P  cL $d|s/d|W=10                                                            
  32P  DL E$ 5124.5 10 (1986So01), 5129 7 (1960Pi05), 5129 (1962Ho09)            
- 32P   L 5233.5    14 (2-)                             1(+3)         16         
+ 32P   L 5233.5    14 (2-)                             1(+3)                    
+ 32P  cL $d|s/d|W=16                                                            
  32P  DL E$ 5234.8 11 (1986So01), 5232 7 (1960Pi05), 5237 (1962Ho09)            
- 32P   L 5350.3    6  (1,2)-                           1             558        
+ 32P   L 5350.3    6  (1,2)-                           1                        
+ 32P  cL $d|s/d|W=558                                                           
  32P  DL E$ 5346 7 (1960Pi05), 5346 (1962Ho09)                                  
- 32P   L 5396.4    12                                                2      C   
+ 32P   L 5396.4    12                                                       C   
+ 32P  cL $d|s/d|W=2                                                             
  32P  DL E$ 5395.6 14 (1986So01), 5394 7 (1960Pi05), 5394 (1962Ho09)            
- 32P   L 5498      3                                   >2            219    A   
+ 32P   L 5498      3                                   >2                   A   
+ 32P  cL $d|s/d|W=219                                                           
  32P  DL E$ 5493.2 7 (1986So01)                                                 
- 32P   L 5510.0    9  (0,1)-                           1             448    A   
+ 32P   L 5510.0    9  (0,1)-                           1                    A   
+ 32P  cL $d|s/d|W=448                                                           
  32P  DL E$ 5510 6 (1960Pi05), 5510 (1962Ho09)                                  
- 32P   L 5554.4    12                                                 10    A   
+ 32P   L 5554.4    12                                                       A   
+ 32P  cL $d|s/d|W=10                                                            
  32P  DL E$ 5554.2 18 (1986So01), 5550 8 (1960Pi05), 5550 (1962Ho09)            
  32P   L 5588      2                                                        D   
- 32P   L 5663.4    15                                                 30    A   
+ 32P   L 5663.4    15                                                       A   
+ 32P  cL $d|s/d|W=30                                                            
  32P  DL E$ 5661.6 11 (1986So01), 5657 8 (1960Pi05), 5657 (1962Ho09)            
- 32P   L 5673.5    15  (1,2)+                          2              8     C   
+ 32P   L 5673.5    15  (1,2)+                          2                    C   
+ 32P  cL $d|s/d|W=8                                                             
  32P  DL E$ 5673.6 10 (1986So01)                                                
- 32P   L 5704.3    20  (1,2)-                          1              13    C   
+ 32P   L 5704.3    20  (1,2)-                          1                    C   
+ 32P  cL $d|s/d|W=13                                                            
  32P  DL E$ 5703.4 7 (1986So01), 5700 8 (1960Pi05), 5700 (1962Ho09)             
- 32P   L 5724.8    9   (4-)                            3(+5)          12    C   
+ 32P   L 5724.8    9   (4-)                            3(+5)                C   
+ 32P  cL $d|s/d|W=12                                                            
  32P  DL E$ 5725.7 8 (1986So01), 5724 8 (1960Pi05), 5724 (1962Ho09)             
- 32P   L 5778.2    10  1-                              1              65    C   
+ 32P   L 5778.2    10  1-                              1                    C   
+ 32P  cL $d|s/d|W=65                                                            
  32P  DL E$ 5775 8 (1960Pi05), 5775 (1962Ho09)                                  
- 32P   L 5815.2    16  (3,4)-                          3              170   B   
+ 32P   L 5815.2    16  (3,4)-                          3                    B   
+ 32P  cL $d|s/d|W=170                                                           
  32P  DL E$ 5816 3 (1986So01), 5813 8 (1960Pi05), 5813 (1962Ho09)               
  32P   L 5830.1    9                                                        D   
  32P  DL E$ 5835 8 (1960Pi05), ALSO seen in 1962Ho09                            
- 32P   L 5860.2    11  (2-)                            1(+3)          252   B   
+ 32P   L 5860.2    11  (2-)                            1(+3)                B   
+ 32P  cL $d|s/d|W=252                                                           
  32P  DL E$ 5858 8 (1960Pi05), 5858 (1962Ho09)                                  
- 32P   L 5968.7    22                                                 25        
+ 32P   L 5968.7    22                                                           
+ 32P  cL $d|s/d|W=25                                                            
  32P  DL E$ 5968.0 14 (1986So01), 5964 8 (1960Pi05), 5964 (1962Ho09)            
- 32P   L 5971.8    21                                                 68        
+ 32P   L 5971.8    21                                                           
+ 32P  cL $d|s/d|W=68                                                            
  32P   L 5989      8                                                           ?
  32P  cL E$from 1960Pi05, also seen in 1962Ho09                                 
- 32P   L 6026.2    10  (2,3,4)-                        3              43        
+ 32P   L 6026.2    10  (2,3,4)-                        3                        
+ 32P  cL $d|s/d|W=43                                                            
  32P  DL E$ 6024 8 (1960Pi05), 6024 (1962Ho09)                                  
- 32P   L 6062.7    9   1-                              1              244       
+ 32P   L 6062.7    9   1-                              1                        
+ 32P  cL $d|s/d|W=244                                                           
  32P  DL E$ 6062 8 (1960Pi05), 6062 (1962Ho09)                                  
- 32P   L 6104.8    8   (3)+                            2+4            22        
+ 32P   L 6104.8    8   (3)+                            2+4                      
+ 32P  cL $d|s/d|W=22                                                            
  32P  DL E$ 6103.4 15 (1986So01), 6096 8 (1960Pi05), 6096 (1962Ho09)            
- 32P   L 6147.2    22  (1,2,3)+                        2              19    A   
+ 32P   L 6147.2    22  (1,2,3)+                        2                    A   
+ 32P  cL $d|s/d|W=19                                                            
  32P  DL E$ 6131 8 (1960Pi05), 6131 (1962Ho09)                                  
  32P   L 6160      8                                                           ?
  32P  cL E$from 1960Pi05 also seen in 1962Ho09                                  
- 32P   L 6197.2    10  (0,1)-                          1              168       
+ 32P   L 6197.2    10  (0,1)-                          1                        
+ 32P  cL $d|s/d|W=168                                                           
  32P  DL E$ 6195.2 14 (1986So01), 6196 8 (1960Pi05), 6196 (1962Ho09)            
- 32P   L 6278.7    23                                                 9     C   
+ 32P   L 6278.7    23                                                       C   
+ 32P  cL $d|s/d|W=9                                                             
  32P  DL E$ 6275.0 14 (1986So01)                                                
  32P   L 6298.1    14                                                       D   
- 32P   L 6310.7    19                                  >1             22    C   
+ 32P   L 6310.7    19                                  >1                   C   
+ 32P  cL $d|s/d|W=22                                                            
  32P  DL E$ 6310.9 14 (1986So01)                                                
- 32P   L 6332.9    15                                                 11    C   
+ 32P   L 6332.9    15                                                       C   
+ 32P  cL $d|s/d|W=11                                                            
  32P  DL E$ 6329.3 14 (1986So01), 6340 20 (1962Ho09)                            
  32P   L 6378.0    15                                                       D   
- 32P   L 6396      3                                                  8         
+ 32P   L 6396      3                                                            
+ 32P  cL $d|s/d|W=8                                                             
  32P  DL E$ 6393.1 18 (1986So01)                                                
- 32P   L 6413.0    6                                                  4         
- 32P   L 6434      3                                                  15        
- 32P   L 6477      3  (4-)                             3(+5)          24        
- 32P   L 6530.7    22                                  <3             357   B   
+ 32P   L 6413.0    6                                                            
+ 32P  cL $d|s/d|W=4                                                             
+ 32P   L 6434      3                                                            
+ 32P  cL $d|s/d|W=15                                                            
+ 32P   L 6477      3  (4-)                             3(+5)                    
+ 32P  cL $d|s/d|W=24                                                            
+ 32P   L 6530.7    22                                  <3                   B   
+ 32P  cL $d|s/d|W=357                                                           
  32P  DL E$ 6531.7 15 (1986So01), 6530 20 (1962Ho09)                            
- 32P   L 6553      3                                   <3             255   A   
- 32P   L 6581.9    5                                   <3             984   B   
+ 32P   L 6553      3                                   <3                   A   
+ 32P  cL $d|s/d|W=255                                                           
+ 32P   L 6581.9    5                                   <3                   B   
+ 32P  cL $d|s/d|W=984                                                           
  32P  DL E$ 6583.5 17 (1986So01), 6580 20 (1962Ho09)                            
- 32P   L 6682      3                                   (2+3)          83    A   
- 32P   L 6685.0    20                                                 40    A   
- 32P   L 6705.3    12                                                 153   A   
- 32P   L 6707.8    15                                                 138   A   
+ 32P   L 6682      3                                   (2+3)                A   
+ 32P  cL $d|s/d|W=83                                                            
+ 32P   L 6685.0    20                                                       A   
+ 32P  cL $d|s/d|W=40                                                            
+ 32P   L 6705.3    12                                                       A   
+ 32P  cL $d|s/d|W=153                                                           
+ 32P   L 6707.8    15                                                       A   
+ 32P  cL $d|s/d|W=138                                                           
  32P  DL E$ 6710 20 (1962Ho09)                                                  
- 32P   L 6733.8    10                                                 18    A   
- 32P   L 6738.1    11                                                 9     A   
+ 32P   L 6733.8    10                                                       A   
+ 32P  cL $d|s/d|W=18                                                            
+ 32P   L 6738.1    11                                                       A   
+ 32P  cL $d|s/d|W=9                                                             
  32P   L 6781      2                                                        D   
- 32P   L 6858.0    12                                                399    A   
+ 32P   L 6858.0    12                                                       A   
+ 32P  cL $d|s/d|W=399                                                           
  32P  DL E$ 6857 2 (1986So01)                                                   
- 32P   L 6997      3                                                  37        
- 32P   L 7067      3                                                  52        
- 32P   L 7339.8    20                                                 70    A   
- 32P   L 7343.1    18                                                122    A   
- 32P   L 7392.7    23                                  >1            247    A   
- 32P   L 7655      3                                                  11        
- 32P   L 7679.0    14                                                 23        
- 32P   L 7767.2    25                                                 75        
- 32P   L 7807      3  (2,3,4)-                         3              63        
- 32P   L 7810      3  (4-)                             3(+5)          77        
- 32P   L 7852      2  (2,3,4)-                         3              36        
- 32P   L 7875      4  (3,4,5)-                         4              131       
- 32P   L 7925.5    20                                                 17        
- 32P   L 7939.6    20                                                 17        
- 32P   L 7958      3                                   >2             65        
- 32P   L 7963      3                                                  44        
- 32P   L 7991      3                                   >2             35        
- 32P   L 8018      3  (2,3,4)-                         3             109        
- 32P   L 8037      3  (1,2)+                           2              29        
- 32P   L 8042      3                                                  32        
- 32P   L 8077      4                                                  22        
- 32P   L 8082.6    18                                                 21        
- 32P   L 8098.7    21                                  >3             95        
- 32P   L 8158      3   (2,3,4)-                        3              74        
- 32P   L 8166      3                                                  33        
- 32P   L 8203      3   (2,3,4)-                        3              68        
- 32P   L 8247      3                                                  15        
- 32P   L 8337      3   (1,2)+                          2              37        
- 32P   L 8363      3                                                  30    A   
+ 32P   L 6997      3                                                            
+ 32P  cL $d|s/d|W=37                                                            
+ 32P   L 7067      3                                                            
+ 32P  cL $d|s/d|W=52                                                            
+ 32P   L 7339.8    20                                                       A   
+ 32P  cL $d|s/d|W=70                                                            
+ 32P   L 7343.1    18                                                       A   
+ 32P  cL $d|s/d|W=122                                                           
+ 32P   L 7392.7    23                                  >1                   A   
+ 32P  cL $d|s/d|W=247                                                           
+ 32P   L 7655      3                                                            
+ 32P  cL $d|s/d|W=11                                                            
+ 32P   L 7679.0    14                                                           
+ 32P  cL $d|s/d|W=23                                                            
+ 32P   L 7767.2    25                                                           
+ 32P  cL $d|s/d|W=75                                                            
+ 32P   L 7807      3  (2,3,4)-                         3                        
+ 32P  cL $d|s/d|W=63                                                            
+ 32P   L 7810      3  (4-)                             3(+5)                    
+ 32P  cL $d|s/d|W=77                                                            
+ 32P   L 7852      2  (2,3,4)-                         3                        
+ 32P  cL $d|s/d|W=36                                                            
+ 32P   L 7875      4  (3,4,5)-                         4                        
+ 32P  cL $d|s/d|W=131                                                           
+ 32P   L 7925.5    20                                                           
+ 32P  cL $d|s/d|W=17                                                            
+ 32P   L 7939.6    20                                                           
+ 32P  cL $d|s/d|W=17                                                            
+ 32P   L 7958      3                                   >2                       
+ 32P  cL $d|s/d|W=65                                                            
+ 32P   L 7963      3                                                            
+ 32P  cL $d|s/d|W=44                                                            
+ 32P   L 7991      3                                   >2                       
+ 32P  cL $d|s/d|W=35                                                            
+ 32P   L 8018      3  (2,3,4)-                         3                        
+ 32P  cL $d|s/d|W=109                                                           
+ 32P   L 8037      3  (1,2)+                           2                        
+ 32P  cL $d|s/d|W=29                                                            
+ 32P   L 8042      3                                                            
+ 32P  cL $d|s/d|W=32                                                            
+ 32P   L 8077      4                                                            
+ 32P  cL $d|s/d|W=22                                                            
+ 32P   L 8082.6    18                                                           
+ 32P  cL $d|s/d|W=21                                                            
+ 32P   L 8098.7    21                                  >3                       
+ 32P  cL $d|s/d|W=95                                                            
+ 32P   L 8158      3   (2,3,4)-                        3                        
+ 32P  cL $d|s/d|W=74                                                            
+ 32P   L 8166      3                                                            
+ 32P  cL $d|s/d|W=33                                                            
+ 32P   L 8203      3   (2,3,4)-                        3                        
+ 32P  cL $d|s/d|W=68                                                            
+ 32P   L 8247      3                                                            
+ 32P  cL $d|s/d|W=15                                                            
+ 32P   L 8337      3   (1,2)+                          2                        
+ 32P  cL $d|s/d|W=37                                                            
+ 32P   L 8363      3                                                        A   
+ 32P  cL $d|s/d|W=30                                                            
 
  32P     32SI B- DECAY (153 Y)                                   11NDS    201109
  32P   H TYP=FUL$AUT=CHRISTIAN OUELLET, BALRAJ SINGH$CIT=NDS 112, 2199 (2011)$  
@@ -4272,90 +4403,118 @@
  32P  cL E$ Deduced by the evaluators from E(n)(c.m.) in 2006MuZX and           
  32P 2cL S(n)({+32}P)=7935.65 {I4} (2011AuZZ,2003Au03). The E(n)(lab)           
  32P 3cL is multiplied by a factor of 0.9684619 to obtain E(n)(c.m.)            
- 32P  CL T$LABEL=|G                                                             
- 32P  CL S$LABEL=g|G{-n}|G{-|g}/|G (EV)                                         
  32P  cL E(A),T(A)$From 2000Ab40                                                
  32P   L 7929.9       0+                                0                      ?
  32P  cL E$ fictitious level, not included in Adopted Levels                    
  32P  cL $ E(n)(lab)=-5.9 keV, |G{-|g}=2 eV                                     
- 32P   L 7961.56   4  [-]              0.003 KEV LT     [1]     0.455     5     
+ 32P   L 7961.56   4  [-]              0.003 KEV LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.455 {I5}                                          
  32P  cL $ E(n)(lab)=26.75 keV {I2}, 2g|G{-n}<4.5 eV, |G{-|g}=0.610 eV {I7}     
- 32P   L 8017.0    1  (0-)             0.03 KEV  LT     [1]     0.141     8     
+ 32P   L 8017.0    1  (0-)             0.03 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.141 {I8}                                          
  32P  cL $ E(n)(lab)=84.0 keV {I1}, 2g|G{-n}<4.5 eV, |G{-|g}=0.56 eV {I3}       
- 32P   L 8025.47   11 [-]              0.03 KEV  LT     [1]     0.575     20    
+ 32P   L 8025.47   11 [-]              0.03 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.575 {I20}                                         
  32P  cL $ E(n)(lab)=92.74 keV {I10}, 2g|G{-n}<4.5 eV, |G{-|g}=0.77 eV {I3}     
- 32P   L 8037.45   11 [-]              0.04 KEV  LT     [1]     0.649     25    
+ 32P   L 8037.45   11 [-]              0.04 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.649 {I25}                                         
  32P  cL $ E(n)(lab)=105.11 keV {I10}, 2g|G{-n}<0.060 keV, |G{-|g}=0.87 eV {I3} 
- 32P   L 8039.8    1  [-]              0.04 KEV  LT     [1]     0.73      3     
+ 32P   L 8039.8    1  [-]              0.04 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.73 {I3}                                           
  32P  cL $ E(n)(lab)=107.5 keV {I1}, 2g|G{-n}<0.060 keV, |G{-|g}=0.97eV {I4}    
- 32P   L 8045.5    1  [-]              0.04 KEV  LT     [1]     0.488     24    
+ 32P   L 8045.5    1  [-]              0.04 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.488 {I24}                                         
  32P  cL $ E(n)(lab)=113.4 keV {I1}, 2g|G{-n}<0.060 keV, |G{-|g}=0.65 eV {I3}   
- 32P   L 8078.6    1  (0-)             0.06 KEV  LT     [1]     0.238     21    
+ 32P   L 8078.6    1  (0-)             0.06 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.238 {I21}                                         
  32P  cL $ E(n)(lab)=147.6 keV {I1}, 2g|G{-n}<0.030 keV, |G{-|g}=0.840 eV {I14} 
- 32P   L 8086.8    1  (1-)             0.06 KEV  LT     [1]     0.50      4     
+ 32P   L 8086.8    1  (1-)             0.06 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.50 {I4}                                           
  32P  cL $ E(n)(lab)=156.1 keV {I1}, 2g|G{-n}<0.090 keV, |G{-|g}=0.66 eV {I6}   
- 32P   L 8087.6    1  1+               2.03 KEV  14     0       2.50      21    
+ 32P   L 8087.6    1  1+               2.03 KEV  14     0                       
+ 32P  cL $g|G{-n}|G{-|g}/|G=2.50 {I21}                                          
  32P  cL $ E(n)(lab)=156.9 keV {I1}, 2g|G{-n}=3.05 keV {I21},                   
  32P 2cL |G{-|g}=3.3 eV {I3}                                                    
- 32P   L 8092.1    2  (0+)             1.7 KEV   6      [0]     0.35      9     
+ 32P   L 8092.1    2  (0+)             1.7 KEV   6      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.35 {I9}                                           
  32P  cL $ E(n)(lab)=161.5 keV {I2}, 2g|G{-n}=0.85 keV {I30},                   
  32P 2cL |G{-|g}=1.4 eV {I4}                                                    
- 32P   L 8113.4    2  [1+]             1.3 KEV   2      [0]     0.92      10    
+ 32P   L 8113.4    2  [1+]             1.3 KEV   2      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.92 {I10}                                          
  32P  cL $ E(n)(lab)=183.5 keV {I2}, 2g|G{-n}=1.95 keV {I30},                   
  32P 2cL |G{-|g}=1.22 eV {I13}                                                  
- 32P   L 8148.5    2  (1+)             0.91 KEV  7      [0]     3.10      14    
+ 32P   L 8148.5    2  (1+)             0.91 KEV  7      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=3.10 {I14}                                          
  32P  cL $ E(n)(lab)=219.8 keV {I2}, 2g|G{-n}=1.37 keV {I11},                   
  32P 2cL |G{-|g}=4.2 eV {I4}                                                    
- 32P   L 8153.4    2  (1-)             0.1 KEV   LT     [1]     1.17      8     
+ 32P   L 8153.4    2  (1-)             0.1 KEV   LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.17 {I8}                                           
  32P  cL $ E(n)(lab)=224.8 keV {I2}, 2g|G{-n}<0.150 keV, |G{-|g}=1.56 eV {I11}  
- 32P   L 8156.7    2  (1-)             0.65 KEV  7      [1]     1.16      9     
+ 32P   L 8156.7    2  (1-)             0.65 KEV  7      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.16 {I9}                                           
  32P  cL $ E(n)(lab)=228.2 keV {I2}, 2g|G{-n}=0.98 keV {I11},                   
  32P 2cL |G{-|g}=1.55 eV {I12}                                                  
- 32P   L 8166.3    2  (1+)             0.41 KEV  3      [0]     1.63      9     
+ 32P   L 8166.3    2  (1+)             0.41 KEV  3      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.63 {I9}                                           
  32P  cL $ E(n)(lab)=238.2 keV {I2}, 2g|G{-n}=0.62 keV {I5},                    
  32P 2cL |G{-|g}=2.17 eV {I24}                                                  
- 32P   L 8182.4    2  (1+)             0.21 KEV  2      [0]     2.15      12    
+ 32P   L 8182.4    2  (1+)             0.21 KEV  2      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=2.15 {I12}                                          
  32P  cL $ E(n)(lab)=254.8 keV {I2}, 2g|G{-n}=0.32 keV {I3}, |G{-|g}=2.9 eV {I3}
- 32P   L 8196.5    2  (1-)             0.31 KEV  3      [1]     1.31      9     
+ 32P   L 8196.5    2  (1-)             0.31 KEV  3      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.31 {I9}                                           
  32P  cL $ E(n)(lab)=269.3 keV {I2}, 2g|G{-n}=0.47 keV {I5},                    
  32P 2cL |G{-|g}=1.75 eV {I12}                                                  
- 32P   L 8201.6    2  (1-)             0.13 KEV  LT     [1]     1.11      7     
+ 32P   L 8201.6    2  (1-)             0.13 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.11 {I7}                                           
  32P  cL $ E(n)(lab)=274.6 keV {I2}, 2g|G{-n}<0.195 keV, |G{-|g}=1.48 eV {I9}   
- 32P   L 8241.3    3  (0-)             0.15 KEV  LT     [1]     0.45      5     
+ 32P   L 8241.3    3  (0-)             0.15 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.45 {I5}                                           
  32P  cL $ E(n)(lab)=315.6 keV {I3}, 2g|G{-n}<0.075 keV, |G{-|g}=1.80 eV {I2}   
- 32P   L 8279.1    3  (1-)             0.18 KEV  LT     [1]     1.29      9     
+ 32P   L 8279.1    3  (1-)             0.18 KEV  LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.29 {I9}                                           
  32P  cL $ E(n)(lab)=354.6 keV {I3}, 2g|G{-n}<0.090 keV                         
- 32P   L 8284.8    3  (0+)             1.2 KEV   3      [0]     0.74      12    
+ 32P   L 8284.8    3  (0+)             1.2 KEV   3      [0]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.74 {I12}                                          
  32P  cL $ E(n)(lab)=360.5 keV {I3}, 2g|G{-n}=0.60 keV {I15},                   
  32P 2cL |G{-|g}=3.0 eV {I5}                                                    
  32P   L 8291.1    3  (1+)             25 KEV           [0]                     
  32P  cL $ E(n)(lab)=367.0 keV {I3}, 2g|G{-n}=5 keV                             
- 32P   L 8292.0    3  (1-)             0.46 KEV  8      [1]     0.95      1     
+ 32P   L 8292.0    3  (1-)             0.46 KEV  8      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=0.95 {I1}                                           
  32P  cL $ E(n)(lab)=368.0 keV {I3}, 2g|G{-n}=0.69 keV {I12},                   
  32P 2cL |G{-|g}=1.27 eV {I13}                                                  
- 32P   L 8300.0    3  (2-)             0.64 KEV  10     [1]     1.34      13    
+ 32P   L 8300.0    3  (2-)             0.64 KEV  10     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.34 {I13}                                          
  32P  cL $ E(n)(lab)=376.2 keV {I3}, 2g|G{-n}=1.60 keV {I25}                    
  32P  cL $ |G{-|g}=1.07 eV {I20}                                                
- 32P   L 8329.8    3  (2-)             0.2 KEV   LT     [1]     2.19      12    
+ 32P   L 8329.8    3  (2-)             0.2 KEV   LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=2.19 {I12}                                          
  32P  cL $ E(n)(lab)=407.0 keV {I3}, 2g|G{-n}<0.50 keV                          
  32P  cL $ |G{-|g}=1.75 eV {I10}                                                
- 32P   L 8336.8    3  (1-)             1.2 KEV   2      [1]     1.00      12    
+ 32P   L 8336.8    3  (1-)             1.2 KEV   2      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.00 {I12}                                          
  32P  cL $ E(n)(lab)=414.2 keV {I3}, 2g|G{-n}=1.8 keV {I3},                     
  32P 2cL |G{-|g}=1.33 eV {I15}                                                  
- 32P   L 8353.8    4  (2-)             0.58 KEV  7      [1]     2.19      18    
+ 32P   L 8353.8    4  (2-)             0.58 KEV  7      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=2.19 {I18}                                          
  32P  cL $ E(n)(lab)=431.8 keV {I4}, 2g|G{-n}=1.45 keV {I18},                   
  32P 2cL |G{-|g}=1.75 eV {I14}                                                  
- 32P   L 8356.8    4  (1-)             0.2 KEV   LT     [1]     1.18      13    
+ 32P   L 8356.8    4  (1-)             0.2 KEV   LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.18 {I13}                                          
  32P  cL $ E(n)(lab)=434.9 keV {I4}, 2g|G{-n}=0.30 keV, |G{-|g}=1.57 eV {I17}   
  32P   L 8357.9       (1+)             20 KEV    LT     [0]                     
  32P  cL $ E(n)(lab)=436 keV, 2g|G{-n}<30 keV                                   
- 32P   L 8383.1    5  (1-)             1.3 KEV   3      [1]     1.28      16    
+ 32P   L 8383.1    5  (1-)             1.3 KEV   3      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.28 {I16}                                          
  32P  cL $ E(n)(lab)=462.0 keV {I5}, 2g|G{-n}=2.0 keV {I5},                     
  32P 2cL |G{-|g}=1.70 eV {I21}                                                  
- 32P   L 8406.0    5  (1-)             1.3 KEV   3      [1]     1.4       3     
+ 32P   L 8406.0    5  (1-)             1.3 KEV   3      [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.4 {I3}                                            
  32P  cL $ E(n)(lab)=485.7 keV {I5}, 2g|G{-n}=2.0 keV {I5},                     
  32P 2cL |G{-|g}=1.80 eV {I23}                                                  
- 32P   L 8414.2    5  (2-)             0.3 KEV   LT     [1]     1.70      16    
+ 32P   L 8414.2    5  (2-)             0.3 KEV   LT     [1]                     
+ 32P  cL $g|G{-n}|G{-|g}/|G=1.70 {I16}                                          
  32P  cL $ E(n)(lab)=494.1 keV {I5}, 2g|G{-n}=<0.45 keV, |G{-|g}=1.36 eV {I24}  
  32P   L 8815                          8.3 KEV   7                          A   
  32P   L 9226                          9.8 KEV   6                          A   
@@ -4601,7 +4760,7 @@
  32S  c  --------------------------------------------------------------------   
  32S   Q -12680.9  6 15044.3323 8864      -6948        2012WA38                 
  32S  cQ $Note: Current evaluation has used the following Q record              
- 32S  cQ -12680.4  9 {I15043}.8 {I10} 8863.96 {I1}-6947.65 {I1}    2011AuZZ     
+ 32S 2cQ -12680.4  {I9} {I15043}.8 {I10} 8863.96 {I1}-6947.65 {I1}    2011AuZZ  
  32S  cQ $S(2n)=28096 {I3}, S(2p)=16160.51 {I2} (2011AuZZ)                      
  32S  cQ $Values in 2003Au03: Q(|b{+-})=-12686 {I7}, S(n)=15042.4 {I15}         
  32S 2cQ S(p)=8863.78 {I21}, Q(|a)=-6947.82 {I14}, S(2n)=28096 {I3},            
@@ -8740,52 +8899,84 @@
  32S 2c  cyclotron. Q3D magnetic spectrometer with plastic scintillators and    
  32S 3c  NaI detectors. Measured particle decay branching ratios.               
  32S  cL E,J,L$From 1976Na07, unless otherwise noted                            
- 32S  CL S$LABEL=d|s/d|W(max) (|mb/sr)                                          
- 32S   L 0         5  0+                               0        2200            
- 32S   L 2230      5  2+                               2        375             
- 32S   L 3778      5  0+                               0        88              
- 32S   L 4280      5  2+                               2        90              
- 32S   L 4459      5  4+                               4        121             
- 32S   L 4696      5                                            4.9             
- 32S   L 5007      5                                            62              
- 32S   L 5415      5                                            4.0             
- 32S   L 5553      5  2+                               2        4.6             
- 32S   L 5797      5                                            8.8             
- 32S   L 6230      5                                            7.5             
- 32S   L 6417      5  4+                               4        32              
+ 32S   L 0         5  0+                               0                        
+ 32S  cL $d|s/d|W(max)=2200                                                     
+ 32S   L 2230      5  2+                               2                        
+ 32S  cL $d|s/d|W(max)=375                                                      
+ 32S   L 3778      5  0+                               0                        
+ 32S  cL $d|s/d|W(max)=88                                                       
+ 32S   L 4280      5  2+                               2                        
+ 32S  cL $d|s/d|W(max)=90                                                       
+ 32S   L 4459      5  4+                               4                        
+ 32S  cL $d|s/d|W(max)=121                                                      
+ 32S   L 4696      5                                                            
+ 32S  cL $d|s/d|W(max)=4.9                                                      
+ 32S   L 5007      5                                                            
+ 32S  cL $d|s/d|W(max)=62                                                       
+ 32S   L 5415      5                                                            
+ 32S  cL $d|s/d|W(max)=4.0                                                      
+ 32S   L 5553      5  2+                               2                        
+ 32S  cL $d|s/d|W(max)=4.6                                                      
+ 32S   L 5797      5                                                            
+ 32S  cL $d|s/d|W(max)=8.8                                                      
+ 32S   L 6230      5                                                            
+ 32S  cL $d|s/d|W(max)=7.5                                                      
+ 32S   L 6417      5  4+                               4                        
+ 32S  cL $d|s/d|W(max)=32                                                       
  32S   L 6584      5                                                            
- 32S   L 6662      5  2+                               2        12              
+ 32S   L 6662      5  2+                               2                        
+ 32S  cL $d|s/d|W(max)=12                                                       
  32S   L 6769      5                                                            
- 32S   L 6851      5  (4+)                             (4)      5.4             
- 32S   L 7000      5                                            7.2             
- 32S   L 7116      5  2+                               2        145             
+ 32S   L 6851      5  (4+)                             (4)                      
+ 32S  cL $d|s/d|W(max)=5.4                                                      
+ 32S   L 7000      5                                                            
+ 32S  cL $d|s/d|W(max)=7.2                                                      
+ 32S   L 7116      5  2+                               2                        
+ 32S  cL $d|s/d|W(max)=145                                                      
  32S   L 7349      5                                                            
- 32S   L 7536      5  0+                               0        160             
+ 32S   L 7536      5  0+                               0                        
+ 32S  cL $d|s/d|W(max)=160                                                      
  32S   L 7637      5                                                            
  32S   L 7702      5                                                            
  32S   L 7914      5                                                            
- 32S   L 7966      5  4                                4        22              
+ 32S   L 7966      5  4                                4                        
+ 32S  cL $d|s/d|W(max)=22                                                       
  32S  cL J$assigned positive parity likely in error                             
  32S   L 8121      8                                                            
  32S   L 8266      8                                                            
- 32S   L 8336      8  2+                               2        57              
- 32S   L 8507      8                                   0        11.0            
+ 32S   L 8336      8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=57                                                       
+ 32S   L 8507      8                                   0                        
+ 32S  cL $d|s/d|W(max)=11.0                                                     
  32S  cL J$assigned 0+ likely in error                                          
- 32S   L 8725      8                                            12.0            
+ 32S   L 8725      8                                                            
+ 32S  cL $d|s/d|W(max)=12.0                                                     
  32S   L 8848      8                                                            
- 32S   L 9025      8                                            15.0            
- 32S   L 9196      8  2+                               2        42              
- 32S   L 9468      8                                            5.7             
- 32S   L 9650      8  2+                               2        14.5            
- 32S   L 9704      8                                            9.1             
- 32S   L 9820      8                                            18.5            
- 32S   L 9920      8  2+                               2        29              
- 32S   L 10276     8  4+                               4        28              
- 32S   L 10370     8  2+                               2        60              
+ 32S   L 9025      8                                                            
+ 32S  cL $d|s/d|W(max)=15.0                                                     
+ 32S   L 9196      8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=42                                                       
+ 32S   L 9468      8                                                            
+ 32S  cL $d|s/d|W(max)=5.7                                                      
+ 32S   L 9650      8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=14.5                                                     
+ 32S   L 9704      8                                                            
+ 32S  cL $d|s/d|W(max)=9.1                                                      
+ 32S   L 9820      8                                                            
+ 32S  cL $d|s/d|W(max)=18.5                                                     
+ 32S   L 9920      8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=29                                                       
+ 32S   L 10276     8  4+                               4                        
+ 32S  cL $d|s/d|W(max)=28                                                       
+ 32S   L 10370     8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=60                                                       
  32S   L 10530     8                                                            
- 32S   L 10779     8  2+                               2        41              
- 32S   L 10823     8  2+                               2        84              
- 32S   L 12034     40 0+                                        0.19      4     
+ 32S   L 10779     8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=41                                                       
+ 32S   L 10823     8  2+                               2                        
+ 32S  cL $d|s/d|W(max)=84                                                       
+ 32S   L 12034     40 0+                                                        
+ 32S  cL $d|s/d|W(max)=0.19 {I4}                                                
  32S  cL E,J$from 1970Ha10, also seen by 1979Fr04                               
  32S  cL $Proton decays 100% {I13} to {+31}P, and possibly 4% {I4} to {+28}Si   
 
@@ -12738,7 +12929,7 @@
  32CL2 H CUT=24-Aug-2011$                                                       
  32CL  Q -11134.3  191.434E4 5 1581.1  6 -8611.8 13    2012WA38                 
  32CL cQ $Note: Current evaluation has used the following Q record              
- 32CL cQ -11134.7  20 {I14340}  50 {I1581}.1 {I6} -8611.0 {I14}    2011AuZZ     
+ 32CL2cQ -11134.7  {I20} {I14340}  50 {I1581}.1 {I6} -8611.0 {I14}    2011AuZZ  
  32CL cQ $Q(|ep)=3816.5 {I9}, S(2n)=33920 {I200} (syst), S(2p)=7712.4 {I10}     
  32CLxcQ (2011AuZZ)                                                             
  32CL cQ $Values in 2003Au03: Q(|b{+-})=-11130 {I7}, S(n)=14330 {I50},          
@@ -13229,48 +13420,63 @@
  32CL cL E$ From 1987An13, unless otherwise stated. Uncertainties estimated in  
  32CL2cL the evaluation of 1990En08                                             
  32CL cL J$ Levels in 1987An13 are mostly interpreted as 1+ states from |s(|q)  
- 32CL CL S$LABEL=GT strength                                                    
  32CL cL E(A),J(A)$ From DWIA analysis of |s(|q) distributions (1992Ta04)       
- 32CL  L 0                                                        0.014         
+ 32CL  L 0                                                                      
+ 32CL cL $>=0.014                                                               
  32CL cL $ |s=0.07 mb/sr {I4}                                                   
- 32CL  L 1150      30                                             0.344         
+ 32CL  L 1150      30                                                           
+ 32CL cL $>=0.344                                                               
  32CL cL $ |s=1.64 mb/sr {I2}                                                   
- 32CL  L 2790      50                                             0.071         
+ 32CL  L 2790      50                                                           
+ 32CL cL $>=0.071                                                               
  32CL cL $ |s=0.34 mb/sr {I1}                                                   
- 32CL  L 373E1     10                                             0.025         
+ 32CL  L 373E1     10                                                           
+ 32CL cL $>=0.025                                                               
  32CL cL $ |s=0.12 mb/sr {I3}                                                   
  32CL  L 3.8E3           (6-)                                               A   
- 32CL  L 4060      30                                             1.005         
+ 32CL  L 4060      30                                                           
+ 32CL cL $>=1.005                                                               
  32CL cL $ |s=4.78 mb/sr {I3}                                                   
- 32CL  L 4580      30                                             0.310         
+ 32CL  L 4580      30                                                           
+ 32CL cL $>=0.310                                                               
  32CL cL $ |s=1.47 mb/sr {I2}                                                   
  32CL  L 4.7E3           (6-)                                               A   
- 32CL  L 5410      50                                             0.087         
+ 32CL  L 5410      50                                                           
+ 32CL cL $>=0.087                                                               
  32CL cL $ |s=0.41 mb/sr {I1}                                                   
  32CL  L 5.6E3           (6-)                                               A   
- 32CL  L 606E1     10                                             0.033         
+ 32CL  L 606E1     10                                                           
+ 32CL cL $>=0.033                                                               
  32CL cL $ |s=0.16 mb/sr {I1}                                                   
- 32CL  L 629E1     10                                             0.021         
+ 32CL  L 629E1     10                                                           
+ 32CL cL $>=0.021                                                               
  32CL cL $ |s=0.10 mb/sr {I3}                                                   
  32CL  L 6.3E3           (6-)                                               A   
- 32CL  L 665E1     10                                             0.068         
+ 32CL  L 665E1     10                                                           
+ 32CL cL $>=0.068                                                               
  32CL cL $ |s=0.32 mb/sr {I11}                                                  
  32CL  L 6.8E3           (6-)                                               A   
- 32CL  L 736E1     10                                             0.058         
+ 32CL  L 736E1     10                                                           
+ 32CL cL $>=0.058                                                               
  32CL cL $ |s=0.28 mb/sr {I9}                                                   
  32CL  L 7.4E3           (6-)                                               A   
- 32CL  L 772E1     10                                             0.055         
+ 32CL  L 772E1     10                                                           
+ 32CL cL $>=0.055                                                               
  32CL cL $ |s=0.26 mb/sr {I9}                                                   
- 32CL  L 830E1     10                                             0.030         
+ 32CL  L 830E1     10                                                           
+ 32CL cL $>=0.030                                                               
  32CL cL $ |s=0.14 mb/sr {I4}                                                   
  32CL  L 8.4E3           (6-)                                               A   
- 32CL  L 860E1     10                                             0.032         
+ 32CL  L 860E1     10                                                           
+ 32CL cL $>=0.032                                                               
  32CL cL $ |s=0.15 mb/sr {I5}                                                   
  32CL  L 9.2E3           (6-)                                               A   
  32CL  L 9.8E3           (6-)                                               A   
- 32CL  L 1000E1    10                                             0.032         
+ 32CL  L 1000E1    10                                                           
+ 32CL cL $>=0.032                                                               
  32CL cL $ |s=0.15 mb/sr {I5}                                                   
- 32CL  L 1030E1    10                                             0.027         
+ 32CL  L 1030E1    10                                                           
+ 32CL cL $>=0.027                                                               
  32CL cL $ |s=0.13 mb/sr {I4}                                                   
 
  32CL    32S(3HE,T),(3HE,TG)           1989JE07,2011MAZY,1994VO1211NDS    201109
@@ -13427,7 +13633,7 @@
  32AR2 H CUT=24-Aug-2011$                                                       
  32AR  Q -2.33E4   SY2.157E4 SY2.42E3  5 -8.70E3 16    2012WA38                 
  32AR cQ $Note: Current evaluation has used the following Q record              
- 32AR cQ              21570  syst  2420  {I50}-8.70E3 16    2011AuZZ            
+ 32AR2cQ              21570  syst  2420  {I50}-8.70E3 16    2011AuZZ            
  32AR cQ $Estimated uncertainty: |D(S(n))=210 (2011AuZZ)                        
  32AR cQ $Q(|ep)=9553.7 {I20}, S(2n)=39830 {I500} (syst), S(2p)=2716 {I3}       
  32ARxcQ (2011AuZZ)                                                             
