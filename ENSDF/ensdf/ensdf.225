@@ -186,7 +186,7 @@
 225PO  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=15-MAY-2011$  
 225PO  Q 4.1E3     SY3.5E3   SY9.5E3   SY              2012WA38                 
 225PO cQ $Note: Current evaluation has used the following Q record              
-225PO cQ $ 4130     syst 3500   syst  9460  syst  1960  calc                    
+225PO2cQ $ 4130     syst 3500   syst  9460  syst  1960  calc                    
 225POxcQ 2011AuZZ,1997Mo25                                                      
 225PO cQ $Estimated uncertainties in 2011AuZZ: 500 for Q(|b{+-}) and S(p), 420  
 225POxcQ for S(n)                                                               
@@ -257,7 +257,7 @@
 225AT  H TYP=FUL$AUT=BALRAJ SINGH AND MICHAEL BIRCH$CIT=ENSDF$CUT=15-MAY-2011$  
 225AT  Q 3.9E3     SY5.4E3   SY6.8E3   SY3.9E3   SY    2012WA38                 
 225AT cQ $Note: Current evaluation has used the following Q record              
-225AT cQ $ 3600     syst 5630   syst  6840  syst  3750  syst    2011AuZZ        
+225AT2cQ $ 3600     syst 5630   syst  6840  syst  3750  syst    2011AuZZ        
 225AT cQ $Estimated uncertainties in 2011AuZZ: 400 for Q(|b{+-}), 410 for S(n)  
 225AT2cQ 500 for S(p) and Q(|a)                                                 
 225AT cQ $S(2n)=9360 {I570}, S(2p)=16290 {I570} (syst,2011AuZZ)                 
@@ -315,7 +315,7 @@
 225RN2 H CIT=NDS 110, 1409 (2009)$CUT=1-Dec-2008$                               
 225RN  Q 2713      173982    158466    254335    23    2012WA38                 
 225RN cQ $Note: Current evaluation has used the following Q record              
-225RN cQ 2680      syst 4020   syst                                             
+225RN2cQ 2680      syst 4020   syst                                             
 225RN cQ $|D(Q(|b{+-}))=300, |D(S(n))=420  (syst,2003Au03).                     
 225RN c  Assignment: {+232}Th(600-MeV p, 3n5p), mass separation by ISOLDE       
 225RN2c  1997Bu03, 1987BoZP, 1969Ha03                                           
@@ -336,7 +336,7 @@
 225FR c  Assignment: Th(600-MeV p) mass separation (1969Ha03,1975We23).         
 225FR  Q 1826      136046    185913    164613    19    2012WA38                 
 225FR cQ $Note: Current evaluation has used the following Q record              
-225FR cQ $ 1820     30 {I5914}   58 {I5915}   syst 4576   syst    2003Au03      
+225FR2cQ $ 1820     30 {I5914}   58 {I5915}   syst 4576   syst    2003Au03      
 225FR cQ           Uncertainties in S(p) and Q(|a) are 300 and 200, respectively
 225FR2cQ (2003Au03).                                                            
 225FR c  For discussions of the nuclear structure of {+225}Fr see, for example, 
@@ -1806,7 +1806,6 @@
 225FR tL $11/2            0.8      0.1               0.01     0.3               
 225FR tL $13/2                                       12                         
 225FR tL $------------------------------------------------------------          
-225FR CL S$LABEL=DS/DW(60 DEG) |mb/sr                                           
 225FR CL BAND(A)   |p 3/2[532] band.                                            
 225FR2cL Coriolis mixed with 1/2[541] band.                                     
 225FR CL BAND(B)   |p 3/2[651] BAND.                                            
@@ -1816,56 +1815,90 @@
 225FR3cL bands.                                                                 
 225FR cL E(Z)      It is questionable whether this peak includes the level      
 225FR2cL observed at approximately this energy in |b{+-} decay (1997Bu03).      
-225FR  L 0            3/2-                                      1.5       APA   
-225FR  L 28           5/2-                                      14          A   
-225FR  L 82           7/2-                                      20          A   
-225FR  L 130       AP 9/2-                                      45        APA   
-225FR  L 142       AP                                           23        APB   
+225FR  L 0            3/2-                                                  A   
+225FR cL $d|s/d|W(60=1.5 {IAP}                                                  
+225FR  L 28           5/2-                                                  A   
+225FR cL $d|s/d|W(60=14                                                         
+225FR  L 82           7/2-                                                  A   
+225FR cL $d|s/d|W(60=20                                                         
+225FR  L 130       AP 9/2-                                                  A   
+225FR cL $d|s/d|W(60=45 {IAP}                                                   
+225FR  L 142       AP                                                       B   
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FR cL J         observed d|s/d|W is far too large for 3/2 {i3}/2[651] level  
 225FR2cL but this may be attributable to |DN=2 mixing with 3/2[402] band        
 225FR3cL (1997Bu03).                                                            
-225FR  L 181          (1/2+)                                    120         Z   
+225FR  L 181          (1/2+)                                                Z   
+225FR cL $d|s/d|W(60=120                                                        
 225FR cL           Possibly the 1/2[400] bandhead, based on very strong         
 225FR2cL excitation; assignment supported by comparison with (t,|a) systematics 
 225FR3cL in neighboring odd-A Fr isotopes.                                      
-225FR  L 205          (3/2+)                                    103         D   
+225FR  L 205          (3/2+)                                                D   
+225FR cL $d|s/d|W(60=103                                                        
 225FR cL           May include small contributions from (9/2)- and (7/2)- levels
 225FR2cL adopted at 203 and 207 keV, respectively.                              
-225FR  L 244          (5/2+)                                    32          D   
+225FR  L 244          (5/2+)                                                D   
+225FR cL $d|s/d|W(60=32                                                         
 225FRF L FLAG=Z                                                                 
-225FR  L 294       AP (7/2+)                                    3.1       APD   
-225FR  L 329       AP                                           3.8       AP    
-225FR  L 401                                                    80              
-225FR  L 448       AP                                           2.4       AP    
-225FR  L 500                                                    9               
+225FR  L 294       AP (7/2+)                                                D   
+225FR cL $d|s/d|W(60=3.1 {IAP}                                                  
+225FR  L 329       AP                                                           
+225FR cL $d|s/d|W(60=3.8 {IAP}                                                  
+225FR  L 401                                                                    
+225FR cL $d|s/d|W(60=80                                                         
+225FR  L 448       AP                                                           
+225FR cL $d|s/d|W(60=2.4 {IAP}                                                  
+225FR  L 500                                                                    
+225FR cL $d|s/d|W(60=9                                                          
 225FRF L FLAG=Z                                                                 
-225FR  L 570       AP                                           6         AP    
+225FR  L 570       AP                                                           
+225FR cL $d|s/d|W(60=6 {IAP}                                                    
 225FRF L FLAG=Z                                                                 
-225FR  L 591                                                    75              
-225FR  L 630       AP                                           8         AP    
-225FR  L 655                                                    29              
-225FR  L 676                                                    13        AP    
-225FR  L 741       AP                                           2.6             
+225FR  L 591                                                                    
+225FR cL $d|s/d|W(60=75                                                         
+225FR  L 630       AP                                                           
+225FR cL $d|s/d|W(60=8 {IAP}                                                    
+225FR  L 655                                                                    
+225FR cL $d|s/d|W(60=29                                                         
+225FR  L 676                                                                    
+225FR cL $d|s/d|W(60=13 {IAP}                                                   
+225FR  L 741       AP                                                           
+225FR cL $d|s/d|W(60=2.6                                                        
 225FRF L FLAG=Z                                                                 
-225FR  L 799                                                    4.4             
-225FR  L 845                                                    6.7             
-225FR  L 882                                                    2.9             
+225FR  L 799                                                                    
+225FR cL $d|s/d|W(60=4.4                                                        
+225FR  L 845                                                                    
+225FR cL $d|s/d|W(60=6.7                                                        
+225FR  L 882                                                                    
+225FR cL $d|s/d|W(60=2.9                                                        
 225FRF L FLAG=Z                                                                 
-225FR  L 974                                                    8.8             
-225FR  L 1028                                                   3.4             
-225FR  L 1049                                                   5.6             
-225FR  L 1127                                                   70              
-225FR  L 1229      AP                                           23        AP    
+225FR  L 974                                                                    
+225FR cL $d|s/d|W(60=8.8                                                        
+225FR  L 1028                                                                   
+225FR cL $d|s/d|W(60=3.4                                                        
+225FR  L 1049                                                                   
+225FR cL $d|s/d|W(60=5.6                                                        
+225FR  L 1127                                                                   
+225FR cL $d|s/d|W(60=70                                                         
+225FR  L 1229      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FRF L FLAG=Z                                                                 
-225FR  L 1247      AP                                           23        AP    
-225FR  L 1321                                                   13              
-225FR  L 1351                                                   13              
-225FR  L 1398                                                   13              
-225FR  L 1477                                                   18              
+225FR  L 1247      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
+225FR  L 1321                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1351                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1398                                                                   
+225FR cL $d|s/d|W(60=13                                                         
+225FR  L 1477                                                                   
+225FR cL $d|s/d|W(60=18                                                         
 225FRF L FLAG=Z                                                                 
-225FR  L 1516      AP                                           23        AP    
+225FR  L 1516      AP                                                           
+225FR cL $d|s/d|W(60=23 {IAP}                                                   
 225FRF L FLAG=Z                                                                 
-225FR  L 1535      AP                                           31        AP    
+225FR  L 1535      AP                                                           
+225FR cL $d|s/d|W(60=31 {IAP}                                                   
 
 225RA    ADOPTED LEVELS, GAMMAS                                  09NDS    200905
 225RA  H TYP=ERR$AUT=B. Singh$DAT=11-MAR-2013$COM=Some RI set to 100$           
@@ -1873,7 +1906,7 @@
 225RA2 H CIT=NDS 110, 1409 (2009)$CUT=1-Dec-2008$                               
 225RA  Q 356       5 4904    3 7090    145097    5     2012WA38                 
 225RA cQ $Note: Current evaluation has used the following Q record              
-225RA cQ 356       5  {I4904}.5 {I29} 6950   50 {I5097}    5    2003Au03        
+225RA2cQ 356       5  {I4904}.5 {I29} 6950   50 {I5097}    5    2003Au03        
 225RA c  Assignment: decay product of {+233}U series (1947En03 and 1947Ha02);   
 225RA2c  chem (1950Ha52).                                                       
 225RA c  Fission isomer was not observed in {+226}Ra(n,2n) with E=0.7-10 MeV and
@@ -3514,7 +3547,7 @@
 225TH2 H CIT=NDS 110, 1409 (2009)$CUT=1-Dec-2008$                               
 225TH  Q -2.03E3   8 5755    125213    7 6921.4  22    2012WA38                 
 225TH cQ $Note: Current evaluation has used the following Q record              
-225TH cQ -2.0E+3   7 {I5757}    12 {I5213}   6 {I6921}.4  {I21}    2003Au03     
+225TH2cQ -2.0|*10{+3}   7 {I5757}    12 {I5213}   6 {I6921}.4  {I21}    2003Au03
 225TH  XA229U A DECAY                                                           
 225TH  XB226RA(A,5NG)                                                           
 225TH cL E $From 1990Hu04                                                       
@@ -3567,7 +3600,7 @@
 225TH  L 325.6       (13/2-)                                                B   
 225THX L XREF=B                                                                 
 225TH  G 138.6     2 100       E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  L 370.2       (15/2+)                                                A   
 225THX L XREF=B                                                                 
@@ -3579,14 +3612,14 @@
 225TH  L 519.7       (17/2-)                                                B   
 225THX L XREF=B                                                                 
 225TH  G 149.4     2           E1                      0.189  3                 
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=18 {I2}, I|g(118 gate)=38 {I4}                       
 225TH  G 194.1     2                                                        *   
 225TH cG RI $I|g(103 gate)=2.1 {I7}, I|g(118 gate)=3.3 {I12}                    
 225TH  L 614.3       (19/2+)                                                A   
 225THX L XREF=B                                                                 
 225TH  G 94.8      2           E1                      0.1351 21                
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=11.7 {I12}, I|g(118 gate)=24 {I4}                    
 225TH  G 244.1     2           E2                      0.327  5                 
 225TH2 G (L1+L2)/L3=2.2 6                                                       
@@ -3594,21 +3627,21 @@
 225TH  L 768.7       (21/2-)                                                B   
 225THX L XREF=B                                                                 
 225TH  G 154.2     2           E1                      0.175  3                 
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=9.0 {I9}, I|g(118 gate)=26 {I3}                      
 225TH  G 249.0     2                                                            
 225TH cG RI $I|g(103 gate)=3.6 {I4}, I|g(118 gate)=5.9 {I6}                     
 225TH  L 910.7       (23/2+)                                                A   
 225THX L XREF=B                                                                 
 225TH  G 141.8     2           E1                      0.214  3                 
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=5.0 {I5}, I|g(118 gate)=14.9 {I15}                   
 225TH  G 296.4     2                                                            
 225TH cG RI $I|g(103 gate)=|?2, I|g(118 gate)=6.1 {I12}                         
 225TH  L 1072.2      (25/2-)                                                B   
 225THX L XREF=B                                                                 
 225TH  G 161.9     2           E1                      0.1558 23                
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=3.8 {I5}, I|g(118 gate)=12.3 {I12}                   
 225TH  G 303.5     2                                                            
 225TH cG RI $I|g(103 gate)=5.3 {I8}, I|g(118 gate)=8.9 {I9}                     
@@ -3665,11 +3698,11 @@
 225TH2cL constraint that the difference between their energies must remain      
 225TH3cL constant (103 keV) yielded E(9/2+)=135 keV.                            
 225TH  G 103.5       100       E2                      9.60   14            A   
-225TH2 G (L1+L2)/L3)=1.7 2                                                      
+225TH2 G (L1+L2)/L3=1.7 2                                                       
 225TH  L X+222.8     (11/2-)                                                D   
 225THX L XREF=B                                                                 
 225TH  G 119.3     2 100       E1                      0.323  5             A   
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=30 {I3}                                              
 225TH  L X+271.1     (13/2+)                                                C   
 225THX L XREF=B                                                                 
@@ -3681,14 +3714,14 @@
 225TH  L X+401.6     (15/2-)                                                D   
 225THX L XREF=B                                                                 
 225TH  G 131.1     2           E1                      0.258  4                 
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=28 {I3}, I|g(118 gate)=9.5 {I10}                     
 225TH  G 178.8     2                                                        *  ?
 225TH cG RI $I|g(103 gate)=2.9 {I4}, I|g(118 gate)=7.0 {I7}                     
 225TH  L X+498.1     (17/2+)                                                C   
 225THX L XREF=B                                                                 
 225TH  G 95.9      2           E1                      0.1311 20                
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=27 {I3}, I|g(118 gate)=8 {I3}                        
 225TH  G 227.0     2           E2                      0.419  6                 
 225TH2 G (L1+L2)/L3=2.4 6                                                       
@@ -3696,14 +3729,14 @@
 225TH  L X+636.5     (19/2-)                                                D   
 225THX L XREF=B                                                                 
 225TH  G 138.6     2           E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  G 234.9     2                                                        *   
 225TH cG RI $I|g(103 gate)=3.9 {I4}, I|g(118 gate)=2.4 {I4}                     
 225TH  L X+775.6     (21/2+)                                                C   
 225THX L XREF=B                                                                 
 225TH  G 138.6     2           E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  G 277.5     2                                                            
 225TH cG RI $I|g(103 gate)=7.1 {I7}, I|g(118 gate)=2.5 {I5}                     
@@ -3814,7 +3847,7 @@
 225TH2 G (L1+L2)/L3=1.8 2                                                       
 225TH  L 325.6       (13/2-)                                                B   
 225TH  G 138.6     2           E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  L 370.2       (15/2+)                                                A   
 225TH  G 44.9      2                                                            
@@ -3824,32 +3857,32 @@
 225TH cG RI $I|g(103 gate)=6.4 {I7} I|g(118 gate)=21                            
 225TH  L 519.7       (17/2-)                                                B   
 225TH  G 149.4     2           E1                      0.189  3                 
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=18 {I2}, I|g(118 gate)=38 {I4}                       
 225TH  G 194.1     2                                                        *   
 225TH cG RI $I|g(103 gate)=2.1 {I7}, I|g(118 gate)=3.3 {I12}                    
 225TH  L 614.3       (19/2+)                                                A   
 225TH  G 94.8      2           E1                      0.1351 21                
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=11.7 {I12}, I|g(118 gate)=24 {I4}                    
 225TH  G 244.1     2           E2                      0.327  5                 
 225TH2 G (L1+L2)/L3=2.2 6                                                       
 225TH cG RI $I|g(103 gate)=3.6 {I4}, I|g(118 gate)=14.0 {I14}                   
 225TH  L 768.7       (21/2-)                                                B   
 225TH  G 154.2     2           E1                      0.175  3                 
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=9.0 {I9}, I|g(118 gate)=26 {I3}                      
 225TH  G 249.0     2                                                            
 225TH cG RI $I|g(103 gate)=3.6 {I4}, I|g(118 gate)=5.9 {I6}                     
 225TH  L 910.7       (23/2+)                                                A   
 225TH  G 141.8     2           E1                      0.214  3                 
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=5.0 {I5}, I|g(118 gate)=14.9 {I15}                   
 225TH  G 296.4     2                                                            
 225TH cG RI $I|g(103 gate)=|?2, I|g(118 gate)=6.1 {I12}                         
 225TH  L 1072.2      (25/2-)                                                B   
 225TH  G 161.9     2           E1                      0.1558 23                
-225TH2 G (L1+L2) LT 0.06                                                        
+225TH2 G CEL1+CEL2 LT 0.06                                                      
 225TH cG RI $I|g(103 gate)=3.8 {I5}, I|g(118 gate)=12.3 {I12}                   
 225TH  G 303.5     2                                                            
 225TH cG RI $I|g(103 gate)=5.3 {I8}, I|g(118 gate)=8.9 {I9}                     
@@ -3897,10 +3930,10 @@
 225TH2cL constraint that the difference between their energies must remain      
 225TH3cL constant (103 keV) yielded E(9/2+)=135 keV.                            
 225TH  G 103.5                 E2                      9.60   14                
-225TH2 G (L1+L2)/L3)=1.7 2                                                      
+225TH2 G (L1+L2)/L3=1.7 2                                                       
 225TH  L X+222.8     (11/2-)                                                D   
 225TH  G 119.3     2           E1                      0.323  5                 
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=30 {I3}                                              
 225TH  L X+271.1     (13/2+)                                                C   
 225TH  G 48.1      2                                                            
@@ -3910,26 +3943,26 @@
 225TH cG RI $I|g(103 gate)=13 {I1}                                              
 225TH  L X+401.6     (15/2-)                                                D   
 225TH  G 131.1     2           E1                      0.258  4                 
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=28 {I3}, I|g(118 gate)=9.5 {I10}                     
 225TH  G 178.8     2                                                        *  ?
 225TH cG RI $I|g(103 gate)=2.9 {I4}, I|g(118 gate)=7.0 {I7}                     
 225TH  L X+498.1     (17/2+)                                                C   
 225TH  G 95.9      2           E1                      0.1311 20                
-225TH2 G (L1+L2) LT 0.15                                                        
+225TH2 G CEL1+CEL2 LT 0.15                                                      
 225TH cG RI $I|g(103 gate)=27 {I3}, I|g(118 gate)=8 {I3}                        
 225TH  G 227.0     2           E2                      0.419  6                 
 225TH2 G (L1+L2)/L3=2.4 6                                                       
 225TH cG RI $I|g(103 gate)=11 {I2}, I|g(118 gate)=3.4 {I11}                     
 225TH  L X+636.5     (19/2-)                                                D   
 225TH  G 138.6     2           E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  G 234.9     2                                                        *   
 225TH cG RI $I|g(103 gate)=3.9 {I4}, I|g(118 gate)=2.4 {I4}                     
 225TH  L X+775.6     (21/2+)                                                C   
 225TH  G 138.6     2           E1                      0.226  4             *   
-225TH2 G (L1+L2) AP 0.03                                                        
+225TH2 G CEL1+CEL2 AP 0.03                                                      
 225TH cG RI $I|g(103 gate)=39 {I4}, I|g(118 gate)=47 {I5}                       
 225TH  G 277.5     2                                                            
 225TH cG RI $I|g(103 gate)=7.1 {I7}, I|g(118 gate)=2.5 {I5}                     
@@ -3954,7 +3987,7 @@
 225TH cG RI $I|g(103 gate)=1.8 {I9}, I|g(118 gate)=1.1 {I4}                     
 225TH  L X+1626.3    (31/2-)                                                D  ?
 225TH  G 173.2     2                                                           ?
-225TH cG RI $I|g(103 gate)=7.5 {I10}, I|g(118 gate)=6.7 7                       
+225TH cG RI $I|g(103 gate)=7.5 {I10}, I|g(118 gate)=6.7 {I7}                    
 225TH  G 367.0     2                                                           ?
 225TH cG RI $I|g(103 gate)=3.8 {I4}, I|g(118 gate)=2.8 {I3}                     
 225TH  L X+1839.1    (33/2+)                                                C  ?
@@ -3971,7 +4004,8 @@
 225PA2 H CIT=NDS 110, 1409 (2009)$CUT=1-Dec-2008$                               
 225PA  Q -3.04E3   8 7.59E3  8 2.94E3  8 7.39E3  5     2012WA38                 
 225PA cQ $Note: Current evaluation has used the following Q record              
-225PA cQ -3.0E+3   7 {I7}.60|*10{+3} {I7} 2940 {I50} 7390 {I50}     2003Au03    
+225PA2cQ -3.0|*10{+3}   7 {I7}.60|*10{+3} {I7} 2940 {I50} 7390 {I50}            
+225PAxcQ 2003Au03                                                               
 225PA c  Assignment: parent of {+221}Ac, {+217}Fr, {+213}At (1951Ke53);         
 225PA2c  daughter of {+229}Np (1968Ha14); excitation functions, cross           
 225PA3c  bombardments (1970Bo13); {+232}Th(|a,xnyp) mass separation (1978IbZZ). 
@@ -4010,7 +4044,7 @@
 225U 2 H CIT=NDS 110, 1409 (2009)$CUT=1-Dec-2008$                               
 225U   Q -4.21E3   8 6.41E3  3 3774    148015    8     2012WA38                 
 225U  cQ $Note: Current evaluation has used the following Q record              
-225U  cQ -4210     706408    283782    198014    7     2003Au03                 
+225U 2cQ -4210     706408    283782    198014    7     2003Au03                 
 225U  c  Assignment: {+208}Pb({+22}Ne,5n), exit: E({+22}Ne)=100-120 MeV         
 225U 2c  (1988AnZS); {+180}Hf({+48}Ca,3n), E({+48}Ca)=204 MeV, daughter of      
 225U xc  {+221}Th (1989He13).                                                   
