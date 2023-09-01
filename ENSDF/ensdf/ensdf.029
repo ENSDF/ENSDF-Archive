@@ -259,7 +259,7 @@
  29F 2 H CUT=1-Jan-2012$                                                        
  29F   Q 2.12E4    SY1.4E3   SY1.97E4  SY-1.88E4 SY    2012WA38                 
  29F  cQ $Note: Current evaluation has used the following Q record              
- 29F  cQ 21552     SY1234    syst 20237  syst -18978 syst    2011AuZZ           
+ 29F 2cQ 21552     SY1234    syst 20237  syst -18978 syst    2011AuZZ           
  29F  cQ $|DQ(|b{+-})=586(syst), |DS(n)=766(syst), |DS(p)=906(syst),            
  29F xcQ |DQ(|a)=766(syst) 2011AuZZ                                             
  29F  cQ $2003Au03: Q(|b{+-})=22200 {I600}(syst), S(n)=1000 {I800}(syst),       
@@ -304,7 +304,7 @@
  29NE2 H CUT=1-Jan-2012$                                                        
  29NE  Q 1.572E4   109.6E2   142.181E4 22-1.137E415    2012WA38                 
  29NE cQ $Note: Current evaluation has used the following Q record              
- 29NE cQ 15.73E+3  10 {I9}.6|*10{+2} {I14} 22004  syst-11.4e{++}315    2011AuZZ 
+ 29NE2cQ 15730  {I100} {I9}.6|*10{+2} {I14} 22004  syst-11.4e{++}315    2011AuZZ
  29NE cQ $|DS(p)=513(syst) 2011AuZZ                                             
  29NE cQ $2003Au03: Q(|b{+-})=15400 {I300}, S(n)=1300 {I300}, S(p)=22500        
  29NE2cQ {I600}(syst), Q(|a)=-11800 {I400}(syst)                                
@@ -395,7 +395,8 @@
  29NA2 H CUT=1-Jan-2012$                                                        
  29NA  Q 13283     144403    131.590E4 10-1.111E48     2012WA38                 
  29NA cQ $Note: Current evaluation has used the following Q record              
- 29NA cQ 13272     17 {I4413}   16 1591e{++}110-11120 {I80}    2011AuZZ,2003Au03
+ 29NA2cQ 13272     17 {I4413}   16 {I1591e}{++}110-11120 {I80}                  
+ 29NAxcQ 2011AuZZ,2003Au03                                                      
  29NA c                                                                         
  29NA c  2007No13: |J5 |mb and |J7 |mb production cross sections were           
  29NA2c  measured for {+29}Na in {+9}Be({+40}Ar,X): E=90 MeV/nucleon, 94        
@@ -551,7 +552,7 @@
  29MG2 H CUT=1-Jan-2012$                                                        
  29MG  Q 7602      123655    1216903   16-1.097E45     2012WA38                 
  29MG cQ $Note: Current evaluation has used the following Q record              
- 29MG cQ 7613      11 {I3655}   12 {I16903}  15 -10968 {I46}                    
+ 29MG2cQ 7613      11 {I3655}   12 {I16903}  15 -10968 {I46}                    
  29MGxcQ 2011AuZZ,2003Au03                                                      
  29MG cQ $2003Au03: Q(|b{+-})=7596 {I14}                                        
  29MG c                                                                         
@@ -812,7 +813,6 @@
  29MG cL E$From a least-squares fit to |g-ray energies, |DE=1 keV               
  29MG2cL assumed by the evaluator.                                              
  29MG cL J$Deduced by the evaluator based on the L value                        
- 29MG CL S$LABEL=C2S                                                            
  29MG cL L$From longitudinal momentum distribution                              
  29MG  N 1                                                                      
  29MG PN                                                                     3  
@@ -822,26 +822,32 @@
  29MG  L 0                                                                      
  29MG cL $Population=47% {I4}; Cross section=47 mb 4                            
  29MG  L 54.7       8                                                           
- 29MG  L 1096.3    10   1/2-,3/2-                      1        0.19      7     
+ 29MG  L 1096.3    10   1/2-,3/2-                      1                        
+ 29MG cL $C{+2}S=0.19 {I7}                                                      
  29MG cL $Population=4.3% {I15}; Cross section=4.3 mb 15                        
  29MG  G 1040         8.5    11                                                 
- 29MG  L 1432.3    14   5/2-,7/2-       1.4 NS   5     3        0.41      10    
+ 29MG  L 1432.3    14   5/2-,7/2-       1.4 NS   5     3                        
+ 29MG cL $C{+2}S=0.41 {I10}                                                     
  29MG cL T$determined from the half-life vs intensity fit of the 336|g          
  29MGxcL (2008Te02)                                                             
  29MG cL $Population=6.7% {I17}; Cross section=6.7 mb 17                        
  29MG  G 336          6.7    17                                                 
- 29MG  L 1643.5     8   3/2+,5/2+                      2        0.46      9     
+ 29MG  L 1643.5     8   3/2+,5/2+                      2                        
+ 29MG cL $C{+2}S=0.46 {I9}                                                      
  29MG cL $Population=7.3% {I15}; Cross section=7.3 mb 15                        
  29MG  G 1642         9.0    11                                                 
- 29MG  L 2500.0     8   3/2 TO 7/2                     (2,3)    0.23      9     
+ 29MG  L 2500.0     8   3/2 TO 7/2                     (2,3)                    
+ 29MG cL $C{+2}S=0.23 {I9}                                                      
  29MG cL $Population=3.7% {I14}; Cross section=3.7 mb 15                        
  29MG  G 2445         2.7    10                                                 
  29MG  G 2500         1.0    10                                                 
- 29MG  L 2615.0     8   1/2,3/2                        (0,1)    0.34      7     
+ 29MG  L 2615.0     8   1/2,3/2                        (0,1)                    
+ 29MG cL $C{+2}S=0.34 {I7}                                                      
  29MG cL $Population=6.9% {I15}; Cross section=6.9 mb 15                        
  29MG  G 2560         5.9    11                                                 
  29MG  G 2615         1.0    10                                                 
- 29MG  L 3231.0     7   3/2+,5/2+                      2        1.39      14    
+ 29MG  L 3231.0     7   3/2+,5/2+                      2                        
+ 29MG cL $C{+2}S=1.39 {I14}                                                     
  29MG cL $Population=21.5% {I22}; Cross section=21.5 mb 22                      
  29MG  G 1586         1.8    10                                                 
  29MG  G 2133         4.3    10                                                 
@@ -909,7 +915,7 @@
  29AL2 H CUT=1-Jan-2012$                                                        
  29AL  Q 3690.4    109425.5  1010474.9 23-11271.816    2012WA38                 
  29AL cQ $Note: Current evaluation has used the following Q record              
- 29AL cQ 3679.7    129436.2  {I1210485}.7 {I23}-11282.517    2011AuZZ,2003Au03  
+ 29AL2cQ 3679.7    129436.2  {I1210485}.7 {I23}-11282.517    2011AuZZ,2003Au03  
  29AL c                                                                         
  29AL c  {+29}Al Production cross sections:                                     
  29AL c  2008Ti05: {+56}Fe(p,X), |s of 0.36 mb 4 at E{-p}=500 MeV; 0.84 mb 12   
@@ -1591,7 +1597,7 @@
  29SI2 H CUT=1-Jan-2012$                                                        
  29SI  Q -4942.6   6 8474      12333.5212-11127.21     2012WA38                 
  29SI cQ $Note: Current evaluation has used the following Q record              
- 29SI cQ -4942.5   6 {I8473}.60 {I2} 12333.5612-11127.2  {I1}                   
+ 29SI2cQ -4942.5   6 {I8473}.60 {I2} 12333.5612-11127.2  {I1}                   
  29SIxcQ 2011AuZZ,2003Au03                                                      
  29SI c                                                                         
  29SI c  Other reactions:                                                       
@@ -3101,9 +3107,7 @@
  29SI cG E$From 1976Ke04, except otherwise noted                                
  29SI cG E(Y)$Deduced from level energy differences, E{-i}-E{-f} and recoil     
  29SI2cG energy subtracted.                                                     
- 29SI CG RI$LABEL=g|G{-n}|G{-|g}/|G                                             
  29SI cG RI(X)$Relative intensity from 1980Jo02                                 
- 29SI CG CC$LABEL=|G{-|g}                                                       
  29SI cG CC$In units of meV, except otherwise noted                             
  29SI cG CC(Z)$From 1988Ki02. In units of eV.                                   
  29SI cL E$From a least-squares fit to |g-ray energies, except otherwise noted  
@@ -3116,35 +3120,61 @@
  29SI  L 3065       4                                                           
  29SI  L 4936.8    22                                                           
  29SI  L 8507.5    17                                                           
- 29SI  G 3571.0    20  35.0  13                                                 
- 29SI  G 7232.0    10  14.0  6                                                  
+ 29SI  G 3571.0    20                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=35.0 {I13}                                          
+ 29SI  G 7232.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=14.0 {I6}                                           
  29SI  L 8529.2    17                                                           
- 29SI  G 3591      3   76.0  24                        76.0   24                
- 29SI  G 7254.0    10  25.0  13                        25.0   13                
+ 29SI  G 3591      3                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=76.0 {I24}                                          
+ 29SI cG $|G{-|g}=76.0 {I24}                                                    
+ 29SI  G 7254.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=25.0 {I13}                                          
+ 29SI cG $|G{-|g}=25.0 {I13}                                                    
  29SI  L 8541.3    10                                                           
- 29SI  G 3604      5  18     12                        9      6                 
- 29SI  G 5476      3  55     11                        28     6                 
- 29SI  G 6114.0    20 252    23                        126    12                
- 29SI  G 6511.0    10 339    24                        170    12                
- 29SI  G 7266.0    10 907    33                        454    13                
- 29SI  G 8540.0    10 688    24                        334    12                
+ 29SI  G 3604      5                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=18 {I12}                                            
+ 29SI cG $|G{-|g}=9 {I6}                                                        
+ 29SI  G 5476      3                                                            
+ 29SI cG $g|G{-n}|G{-|g}/|G=55 {I11}                                            
+ 29SI cG $|G{-|g}=28 {I6}                                                       
+ 29SI  G 6114.0    20                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=252 {I23}                                           
+ 29SI cG $|G{-|g}=126 {I12}                                                     
+ 29SI  G 6511.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=339 {I24}                                           
+ 29SI cG $|G{-|g}=170 {I12}                                                     
+ 29SI  G 7266.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=907 {I33}                                           
+ 29SI cG $|G{-|g}=454 {I13}                                                     
+ 29SI  G 8540.0    10                                                           
+ 29SI cG $g|G{-n}|G{-|g}/|G=688 {I24}                                           
+ 29SI cG $|G{-|g}=334 {I12}                                                     
  29SI  L 8655                                                               B   
- 29SI  G 3720                                          3.5    7             Y   
+ 29SI  G 3720                                                               Y   
+ 29SI cG $|G{-|g}=3.5 {I7}                                                      
  29SI2 G FLAG=Z                                                                 
- 29SI  G 7381                                          2.7    7             Y   
+ 29SI  G 7381                                                               Y   
+ 29SI cG $|G{-|g}=2.7 {I7}                                                      
  29SI2 G FLAG=Z                                                                 
- 29SI  G 8654                                          2.3    6             Y   
+ 29SI  G 8654                                                               Y   
+ 29SI cG $|G{-|g}=2.3 {I6}                                                      
  29SI2 G FLAG=Z                                                                 
  29SI  L 9019                                                               B   
- 29SI  G 5952              13 4                                             Y   
+ 29SI  G 5952                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=13 {I4}                                             
  29SI2 G FLAG=X                                                                 
- 29SI  G 6593              18 4                                             Y   
+ 29SI  G 6593                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=18 {I4}                                             
  29SI2 G FLAG=X                                                                 
- 29SI  G 6991              2213                                             Y   
+ 29SI  G 6991                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=22 {I13}                                            
  29SI2 G FLAG=X                                                                 
- 29SI  G 7745            29.119                                             Y   
+ 29SI  G 7745                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=29.1 {I19}                                          
  29SI2 G FLAG=X                                                                 
- 29SI  G 9018             10013                                             Y   
+ 29SI  G 9018                                                               Y   
+ 29SI cG $g|G{-n}|G{-|g}/|G=100 {I13}                                           
  29SI2 G FLAG=X                                                                 
  29SI  L 9259                                                               B   
 
@@ -3224,7 +3254,7 @@
  29P 2 H CUT=1-Jan-2012$                                                        
  29P   Q -1.380E4  5 17876.0 132748.6  6 -10461.28     2012WA38                 
  29P  cQ $Note: Current evaluation has used the following Q record              
- 29P  cQ -13795    5017875   1 {I2748}.8  {I6} -10461.4 {I8}                    
+ 29P 2cQ -13795    5017875   1 {I2748}.8  {I6} -10461.4 {I8}                    
  29P xcQ 2011AuZZ,2003Au03                                                      
  29P  cQ $2003Au03: S(n)=17865(3)                                               
  29P  c                                                                         
@@ -3637,7 +3667,6 @@
  29P 4c  were used for detecting the decay of {+31}Ar and its daughters;        
  29P 5c  Measured proton energy and intensity; summed proton energies.          
  29P 6c  Additional unassigned 2p intensity=5.1%                                
- 29P  CDPE$LABEL=E(2p)                                                          
  31AR  P  0.0             5/2+         14.4 MS   6               13670    SY    
  29P   N  1                     0.072  11               0.072 11                
  29P   L 0           1/2+              4.142 S   15                             
@@ -3701,7 +3730,6 @@
  29P 2cL 1975Ka36, 1975Al24, 1974By01, 1973Ba35, 1972Ba26, 1969Te02,            
  29P 2cL 1964Ej02, 1962Br29, 1960Od01, 1959Vo29                                 
  29P  cL T(D),S(D)$From 1969Te02                                                
- 29P  CL S$LABEL=E{-p}                                                          
  29P  cL S$In units of keV. From 1962Br29, except otherwise noted.              
  29P  cL S(C)$From 1974By01                                                     
  29P  PN                                                                     7  
@@ -3727,7 +3755,8 @@
  29P   G 1039.1        12    2                                                  
  29P   G 2422.5        83    3 D+Q       +0.29   7                              
  29P  cG MR$Other: +0.23 {I3} (1973Ba35)                                        
- 29P   L 3105.9    3                   23 FS     10             370.7     8 B   
+ 29P   L 3105.9    3                   23 FS     10                         B   
+ 29P  cL $E{-p}=370.7 {I8}                                                      
  29P 2 L FLAG=C                                                                 
  29P  cL T$From mean lifetime 33 fs {I15} (1974By01)                            
  29P  cL           (2J+1)|G{-p}|G{-|g}/|G=2.7 meV 6 (1974By01)                  
@@ -3796,13 +3825,19 @@
  29P   L 7361      10                                                           
  29P   L 7456      5                   8.4 KEV   7                              
  29P   L 7523      5                   7 KEV     3                              
- 29P   L 7641      40                  165 KEV   25             5070      40    
+ 29P   L 7641      40                  165 KEV   25                             
+ 29P  cL $E{-p}=5070 {I40}                                                      
  29P   L 7755      5                   2 KEV     AP                             
- 29P   L 7950      15                  14 KEV    4              5390      15    
- 29P   L 7998      30                  125 KEV   25             5440      30    
- 29P   L 8104      15                  36 KEV    10             5550      15    
- 29P   L 8220      15                  20 KEV    4              5670      15    
- 29P   L 8297      15                  40 KEV    AP             5750      15    
+ 29P   L 7950      15                  14 KEV    4                              
+ 29P  cL $E{-p}=5390 {I15}                                                      
+ 29P   L 7998      30                  125 KEV   25                             
+ 29P  cL $E{-p}=5440 {I30}                                                      
+ 29P   L 8104      15                  36 KEV    10                             
+ 29P  cL $E{-p}=5550 {I15}                                                      
+ 29P   L 8220      15                  20 KEV    4                              
+ 29P  cL $E{-p}=5670 {I15}                                                      
+ 29P   L 8297      15                  40 KEV    AP                             
+ 29P  cL $E{-p}=5750 {I15}                                                      
  29P   L 8379      3                   0.17 KEV  5                              
  29P  cL T$From 1969Te02. Other: 0.36 keV 5 (1976Ik03)                          
  29P   G 5956             31 2 D+Q       +0.02    3                         Z   
@@ -3812,28 +3847,50 @@
  29P   G 6995             15 2 D+Q       +0.09   5                          Z   
  29P  cG           A{-2}=-0.38 {I10}, A{-4}=+0.06 {I10} (1972Ba26)              
  29P   L 8432                                                                   
- 29P   L 8510      15                  36 KEV    10             5970      15    
- 29P   L 8529      15                  25 KEV    7              5990      15    
- 29P   L 8645      15                  10 KEV    AP             6110      15    
- 29P   L 8693      30                  120 KEV   30             6160      30    
- 29P   L 8780      15                  14 KEV    3              6250      15    
- 29P   L 8867      15                  9 KEV     3              6340      15    
- 29P   L 8915      15                  33 KEV    6              6390      15    
- 29P   L 9002      15                  50 KEV    AP             6480      15    
- 29P   L 9079      15                  23 KEV    5              6560      15    
- 29P   L 9118      40                  150 KEV   AP             6600      40    
- 29P   L 9301      15                  7 KEV     3              6790      15    
- 29P   L 9369      15                                           6860      15    
- 29P   L 9388      15                  13 KEV    5              6880      15    
- 29P   L 9455      15                  20 KEV    5              6950      15    
- 29P   L 9548                          50 KEV    10             7046        D   
- 29P   L 9625                          40 KEV    10             7126        D   
- 29P   L 9660                          8.6 KEV   3              7162        D   
- 29P   L 9743                          6.5 KEV   3              7248        D   
- 29P   L 9760                          7.6 KEV   3              7266        D   
- 29P   L 9773                          7.6 KEV   3              7279        D   
- 29P   L 9815                          19.8 KEV  10             7322        D   
- 29P   L 9871                          11.7 KEV  5              7381        D   
+ 29P   L 8510      15                  36 KEV    10                             
+ 29P  cL $E{-p}=5970 {I15}                                                      
+ 29P   L 8529      15                  25 KEV    7                              
+ 29P  cL $E{-p}=5990 {I15}                                                      
+ 29P   L 8645      15                  10 KEV    AP                             
+ 29P  cL $E{-p}=6110 {I15}                                                      
+ 29P   L 8693      30                  120 KEV   30                             
+ 29P  cL $E{-p}=6160 {I30}                                                      
+ 29P   L 8780      15                  14 KEV    3                              
+ 29P  cL $E{-p}=6250 {I15}                                                      
+ 29P   L 8867      15                  9 KEV     3                              
+ 29P  cL $E{-p}=6340 {I15}                                                      
+ 29P   L 8915      15                  33 KEV    6                              
+ 29P  cL $E{-p}=6390 {I15}                                                      
+ 29P   L 9002      15                  50 KEV    AP                             
+ 29P  cL $E{-p}=6480 {I15}                                                      
+ 29P   L 9079      15                  23 KEV    5                              
+ 29P  cL $E{-p}=6560 {I15}                                                      
+ 29P   L 9118      40                  150 KEV   AP                             
+ 29P  cL $E{-p}=6600 {I40}                                                      
+ 29P   L 9301      15                  7 KEV     3                              
+ 29P  cL $E{-p}=6790 {I15}                                                      
+ 29P   L 9369      15                                                           
+ 29P  cL $E{-p}=6860 {I15}                                                      
+ 29P   L 9388      15                  13 KEV    5                              
+ 29P  cL $E{-p}=6880 {I15}                                                      
+ 29P   L 9455      15                  20 KEV    5                              
+ 29P  cL $E{-p}=6950 {I15}                                                      
+ 29P   L 9548                          50 KEV    10                         D   
+ 29P  cL $E{-p}=7046                                                            
+ 29P   L 9625                          40 KEV    10                         D   
+ 29P  cL $E{-p}=7126                                                            
+ 29P   L 9660                          8.6 KEV   3                          D   
+ 29P  cL $E{-p}=7162                                                            
+ 29P   L 9743                          6.5 KEV   3                          D   
+ 29P  cL $E{-p}=7248                                                            
+ 29P   L 9760                          7.6 KEV   3                          D   
+ 29P  cL $E{-p}=7266                                                            
+ 29P   L 9773                          7.6 KEV   3                          D   
+ 29P  cL $E{-p}=7279                                                            
+ 29P   L 9815                          19.8 KEV  10                         D   
+ 29P  cL $E{-p}=7322                                                            
+ 29P   L 9871                          11.7 KEV  5                          D   
+ 29P  cL $E{-p}=7381                                                            
 
  29P     28SI(POL P,P') E=6.4-7.7 KEV  1992WI13                  12NDS    201205
  29P   H TYP=FUL$AUT=M. Shamsuzzoha Basunia$CIT=NDS 113, 909 (2012)$            
@@ -3974,7 +4031,7 @@
  29S 2 H CUT=1-Jan-2012$                                                        
  29S   Q -1.69E4   SY1.530E4 173.30E3  5 -9.41E3 5     2012WA38                 
  29S  cQ $Note: Current evaluation has used the following Q record              
- 29S  cQ $  -16925  syst 15.30E317 3300   50 -9410  {I50}    2011AuZZ,2003Au03  
+ 29S 2cQ $  -16925  syst 15.30E317 3300   50 -9410  {I50}    2011AuZZ,2003Au03  
  29S  cQ $|DQ(|b{+-})=404 (syst) (2011AuZZ); Q(|b{+-})=16300 (200 syst) 2003Au03
  29S   XA9BE(30S,29SG)                                                          
  29S   XB197AU(29S,29S')                                                        
@@ -4009,14 +4066,16 @@
  29S 3c  150 MeV/nucleon {+36}Ar, deduced excited level energy, cross           
  29S 4c  sections. Comparison with shell-model calculations.                    
  29S  cL J$Tentative assignments from shell-model predictions                   
- 29S  CL S$LABEL=|s (mb)                                                        
- 29S   L 0            (5/2+)                                    22.6      27    
+ 29S   L 0            (5/2+)                                                    
+ 29S  cL $|s=22.6 {I27}                                                         
  29S  cL $Inclusive cross section (total) |s=27.5 mb 26                         
- 29S   L 1222      20 (1/2+)                                    3.09      33    
+ 29S   L 1222      20 (1/2+)                                                    
+ 29S  cL $|s=3.09 {I33}                                                         
  29S   G 1222      20                                                           
  29S   L 1727      37 (7/2+)                                                    
  29S   G 1727      37                                                           
- 29S   L 2887      40 (5/2+)                                    1.86      15    
+ 29S   L 2887      40 (5/2+)                                                    
+ 29S  cL $|s=1.86 {I15}                                                         
  29S   G 1160      16                                                           
 
  29S     197AU(29S,29S')               2009LI29                  12NDS    201205
