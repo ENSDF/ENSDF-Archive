@@ -381,7 +381,7 @@
  97KR  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97KR  Q 1.110E4   132.42E3  141.65E4  SY-9.1E3  SY    2012WA38                 
  97KR cQ $Note: Current evaluation has used the following Q record              
- 97KR cQ 10440     syst 2960   syst 16580  syst -9630  syst    2003Au03         
+ 97KR2cQ 10440     syst 2960   syst 16580  syst -9630  syst    2003Au03         
  97KR cQ $Uncertainties based on systematics are: |DQ(|b{+-})=500, |DS(n)=710,  
  97KR2cQ |DS(p)=860, |DQ(|a)=950 (2003Au03)                                     
  97KR c  2003Be05: 1 GeV and 1.4 GeV protons on uranium-carbide/graphite        
@@ -652,7 +652,7 @@
  97SR DG CC$ FROM BrIcc v2.2b (20-Jan-2009) 2008Ki07, "Frozen Orbitals" appr.   
  97SR  Q 7545      8 3724    1014517   5 -6871   5     2012WA38                 
  97SR cQ $Note: Current evaluation has used the following Q record              
- 97SR cQ $ 7470     16  {I3920}  30  {I14850} 30 -720E1 10    2003Au03          
+ 97SR2cQ $ 7470     16  {I3920}  30  {I14850} 30 -720E1 10    2003Au03          
  97SR cQ $Q(|b{+-}n)=1487 {I29} (2003Au03); see also preliminary Penning-trap   
  97SR2cQ mass measurements, 2006Ha23 ({+97}Sr, {+96}Sr), 2007Ra23 ({+97}Rb,     
  97SR2cQ {+96}Rb), 2007Ha32 ({+97}Y, {+96}Y), and 2006De36 ({+93}Kr) from which 
@@ -2061,7 +2061,7 @@
  97Y   H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97Y   Q 6821      7 5857    9 10486   11-5932   11    2012WA38                 
  97Y  cQ $Note: Current evaluation has used the following Q record              
- 97Y  cQ $ 6689     11  {I5982}  26  {I10608} 29  -6065 {I14}    2003Au03       
+ 97Y 2cQ $ 6689     11  {I5982}  26  {I10608} 29  -6065 {I14}    2003Au03       
  97Y  cQ $Q(|b{+-}n)=1114 {I11} (2003Au03); see also preliminary Penning-trap   
  97Y 2cQ mass measurements, 2007Ha32 ({+97}Y,{+96}Y), 2006Ha03 (96Sr), and      
  97Y 2cQ 2004Ri12 (96Zr), from which the following values are calculated:       
@@ -2680,7 +2680,7 @@
  97ZR  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97ZR  Q 2659.7    185575.1  4 11896   6 -5287   8     2012WA38                 
  97ZR cQ $Note: Current evaluation has used the following Q record              
- 97ZR cQ 2659.0    18 {I5575}.2 {I4}  11889  {I23}  -5287 {I8}     2003Au03     
+ 97ZR2cQ 2659.0    18 {I5575}.2 {I4}  11889  {I23}  -5287 {I8}     2003Au03     
  97ZR t  Theory, calculations, systematics:                                     
  97ZR2t   mean square charge radii, isotope shifts: 2005Bi25, 2003Th03, 2002Ca37
  97ZR2t   role of pairing interaction: 2007Bh01                                 
@@ -3656,7 +3656,7 @@
  97NB  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97NB  Q 1935.5    188073    4 7452.5  18-3805   11    2012WA38                 
  97NB cQ $Note: Current evaluation has used the following Q record              
- 97NB cQ 1934.8    18 {I8073}   4  {I7451}.8 {I18} -3807  {I11}    2003Au03     
+ 97NB2cQ 1934.8    18 {I8073}   4  {I7451}.8 {I18} -3807  {I11}    2003Au03     
  97NB c  2005Be17: cluster decay T{-1/2} lower limits                           
  97NB cG           All |g data are from {+97}Zr |b{+-} decay                    
  97NB cG M(F)$Deduced from RUL                                                  
@@ -4288,7 +4288,7 @@
  97MO  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97MO  Q -325      4 6821.25 219226    4 -2845.8 19    2012WA38                 
  97MO cQ $Note: Current evaluation has used the following Q record              
- 97MO cQ -320      4 {I6821}.26 {I21}  9226  {I3} -2848.3 {I20}    2003Au03     
+ 97MO2cQ -320      4 {I6821}.26 {I21}  9226  {I3} -2848.3 {I20}    2003Au03     
  97MO c  2008De16,2007Wi07: absolute isotopic abundances of molybdenum          
  97MO c  2005Si07,2005Gu16: radiative strength functions                        
  97MO cG E,RI$Weighted average of measurements from {+97}Nb |b{+-} decay,       
@@ -5622,55 +5622,96 @@
  97MO cL E,L,S$From 2008Ra13                                                    
  97MO cL J$From 2008Ra13 based on measured L values (can be different from      
  97MO2cL those in Adopted Levels, Gammas dataset)                               
- 97MO CL S$LABEL=(DSIGMA/DOMEGA){-max} (mb/sr)                                  
- 97MO  L 0.0          5/2+                             0        0.810           
+ 97MO  L 0.0          5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.810                                                 
  97MO  L 275       1                                                            
- 97MO  L 320       1  (1/2:9/2)+                       2        0.017           
- 97MO  L 373       8  (1/2:9/2)+                       2        0.016           
- 97MO  L 478       3  (1/2:9/2)+                       2        0.028           
- 97MO  L 528       5  5/2+                             0        0.033           
- 97MO  L 576       4  (1/2:11/2)-                      3        0.008           
- 97MO  L 662       4  (1/2:9/2)+                       2        0.006           
- 97MO  L 680       3  (1/2:9/2)+                       2        0.047           
- 97MO  L 720       3  5/2+                             0        0.093           
- 97MO  L 787       5  (1/2:11/2)-                      3        0.015           
+ 97MO  L 320       1  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.017                                                 
+ 97MO  L 373       8  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.016                                                 
+ 97MO  L 478       3  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.028                                                 
+ 97MO  L 528       5  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.033                                                 
+ 97MO  L 576       4  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.008                                                 
+ 97MO  L 662       4  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.006                                                 
+ 97MO  L 680       3  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.047                                                 
+ 97MO  L 720       3  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.093                                                 
+ 97MO  L 787       5  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.015                                                 
  97MO  L 824       4  5/2+                             0                        
- 97MO  L 887       1  (1/2:9/2)+                       2        0.008           
- 97MO  L 1004      1  (1/2:9/2)+                       2        0.049           
- 97MO  L 1025      2  5/2+                             0        0.042           
- 97MO  L 1088      1  (1/2:9/2)+                       2        0.015           
- 97MO  L 1112      2  (1/2:9/2)+                       2        0.017           
+ 97MO  L 887       1  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.008                                                 
+ 97MO  L 1004      1  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.049                                                 
+ 97MO  L 1025      2  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.042                                                 
+ 97MO  L 1088      1  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.015                                                 
+ 97MO  L 1112      2  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.017                                                 
  97MO  L 1133      4                                                            
- 97MO  L 1222      3  5/2+                             0        0.0142          
- 97MO  L 1268      5  (3/2:7/2)-                       1        0.051           
- 97MO  L 1341      6  (1/2:9/2)+                       2        0.014           
- 97MO  L 1434      3  (1/2:11/2)-                      3        0.018           
- 97MO  L 1550      8  5/2+                             0        0.050           
- 97MO  L 1621      2  (1/2:9/2)+                       2        0.049           
- 97MO  L 1723      5  (1/2:9/2)+                       2        0.038           
- 97MO  L 1871      8  (1/2:9/2)+                       2        0.014           
- 97MO  L 1953      5  5/2+                             0        0.031           
- 97MO  L 2042      1  (3/2:7/2)-                       1        0.032           
+ 97MO  L 1222      3  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.0142                                                
+ 97MO  L 1268      5  (3/2:7/2)-                       1                        
+ 97MO cL $(d|s/d|W){-max}=0.051                                                 
+ 97MO  L 1341      6  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.014                                                 
+ 97MO  L 1434      3  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.018                                                 
+ 97MO  L 1550      8  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.050                                                 
+ 97MO  L 1621      2  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.049                                                 
+ 97MO  L 1723      5  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.038                                                 
+ 97MO  L 1871      8  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.014                                                 
+ 97MO  L 1953      5  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.031                                                 
+ 97MO  L 2042      1  (3/2:7/2)-                       1                        
+ 97MO cL $(d|s/d|W){-max}=0.032                                                 
  97MO  L 2061      1                                                            
- 97MO  L 2148      4  (1/2:9/2)+                       2        0.037           
- 97MO  L 2220      6  (1/2:11/2)-                      3        0.009           
- 97MO  L 2315      2  (1/2:9/2)+                       2        0.041           
- 97MO  L 2362      4  (1/2:9/2)+                       2        0.035           
- 97MO  L 2420      7  (1/2:11/2)-                      3        0.023           
- 97MO  L 2492      2  5/2+                             0        0.019           
+ 97MO  L 2148      4  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.037                                                 
+ 97MO  L 2220      6  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.009                                                 
+ 97MO  L 2315      2  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.041                                                 
+ 97MO  L 2362      4  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.035                                                 
+ 97MO  L 2420      7  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.023                                                 
+ 97MO  L 2492      2  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.019                                                 
  97MO  L 2517      5                                                            
- 97MO  L 2610      3  (1/2:9/2)+                       2        0.008           
- 97MO  L 2653      5  (1/2:9/2)+                       2        0.050           
- 97MO  L 2771      9  (1/2:9/2)+                       2        0.018           
- 97MO  L 2791      7  5/2+                             0        0.019           
- 97MO  L 2859      4  5/2+                             0        0.046           
- 97MO  L 2896      4  5/2+                             0        0.044           
- 97MO  L 2925      1  (1/2:11/2)-                      3        0.011           
- 97MO  L 2976      4  (3/2:13/2)+                      4        0.025           
- 97MO  L 3020      1  (3/2:7/2)-                       1        0.019           
- 97MO  L 3076      1  (3/2:7/2)-                       1        0.040           
+ 97MO  L 2610      3  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.008                                                 
+ 97MO  L 2653      5  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.050                                                 
+ 97MO  L 2771      9  (1/2:9/2)+                       2                        
+ 97MO cL $(d|s/d|W){-max}=0.018                                                 
+ 97MO  L 2791      7  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.019                                                 
+ 97MO  L 2859      4  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.046                                                 
+ 97MO  L 2896      4  5/2+                             0                        
+ 97MO cL $(d|s/d|W){-max}=0.044                                                 
+ 97MO  L 2925      1  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.011                                                 
+ 97MO  L 2976      4  (3/2:13/2)+                      4                        
+ 97MO cL $(d|s/d|W){-max}=0.025                                                 
+ 97MO  L 3020      1  (3/2:7/2)-                       1                        
+ 97MO cL $(d|s/d|W){-max}=0.019                                                 
+ 97MO  L 3076      1  (3/2:7/2)-                       1                        
+ 97MO cL $(d|s/d|W){-max}=0.040                                                 
  97MO  L 3124      4                                                            
- 97MO  L 3189      6  (1/2:11/2)-                      3        0.006           
+ 97MO  L 3189      6  (1/2:11/2)-                      3                        
+ 97MO cL $(d|s/d|W){-max}=0.006                                                 
 
  97MO    96ZR(3HE,2NG)                 1987CA04                  10NDS    201004
  97MO  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
@@ -6656,7 +6697,7 @@
  97TC  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97TC  Q -1100     5 9470    7 5714    4 -2431   5     2012WA38                 
  97TC cQ $Note: Current evaluation has used the following Q record              
- 97TC cQ -1108     9  {I9474}   7  {I5719}   4  -2437  {I5}     2003Au03        
+ 97TC2cQ -1108     9  {I9474}   7  {I5719}   4  -2437  {I5}     2003Au03        
  97TC t  Theory, calculations, systematics:                                     
  97TC2t       levels: 1993De23, 1988De32, 1987Ar14, 1986Ro04, 1981Ka42, 1980Na05
  97TC2t       decay of highly excited isospin states: 1973Wh05                  
@@ -9581,7 +9622,7 @@
  97RU  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97RU  Q -3.52E3   4 8112    3 7588    6 -1738   3     2012WA38                 
  97RU cQ $Note: Current evaluation has used the following Q record              
- 97RU cQ -3520     40 {I8111}.5 {I28} 7584   10 -1734  {I9}     2003Au03        
+ 97RU2cQ -3520     40 {I8111}.5 {I28} 7584   10 -1734  {I9}     2003Au03        
  97RU t  Theory, calculations, systematics:                                     
  97RU2t       calculated B(M1), spec. factors for pseudospin partners: 2000Vo12 
  97RU2t       calculated log| {Ift}: 1998Vi09                                   
@@ -11722,7 +11763,7 @@
  97RH  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97RH  Q -4.79E3   4 1.098E4 4 3.81E3  4 -1.42E3 4     2012WA38                 
  97RH cQ $Note: Current evaluation has used the following Q record              
- 97RH cQ -4.79E3   30 {I10980}  40 {I3810}   40 -1410  {I40}    2003Au03        
+ 97RH2cQ -4.79E3   30 {I10980}  40 {I3810}   40 -1410  {I40}    2003Au03        
  97RH t  Theory, calculations, systematics:                                     
  97RH2t       levels, |m, Q, |b(|l): 1989Br29                                   
  97RH2t       Gamow-Teller strength distribution: 2005Ju11                      
@@ -13061,7 +13102,7 @@
  97PD  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97PD  Q -6.98E3   119695    7 5408    12-3014   6     2012WA38                 
  97PD cQ $Note: Current evaluation has used the following Q record              
- 97PD cQ -6.98E+3  11 9640 {I340} 5410 {I300} -2960 {I310}   2003Au03           
+ 97PD2cQ -6980  {I110} 9640 {I340} 5410 {I300} -2960 {I310}   2003Au03          
  97PD cQ $Q(|ep)=980 {I300} (2003Au03)                                          
  97PD t  Theory, calculations, systematics:                                     
  97PD2t   Gamow-Teller strength distribution: 2005Ju11, 2002Ro16, 1998Jo01      
@@ -15457,7 +15498,7 @@
  97AG  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97AG  Q -1.04E4   SY1.439E4 151.93E3  11-4.24E3 11    2012WA38                 
  97AG cQ $Note: Current evaluation has used the following Q record              
- 97AG cQ -10220    syst 14320  syst 1880 {I350} -4070  syst    2003Au03         
+ 97AG2cQ -10220    syst 14320  syst 1880 {I350} -4070  syst    2003Au03         
  97AG cQ $Uncertainties based on systematics are: |DQ(|b{+-})=510, |DS(n)=510,  
  97AGxcQ |DQ(|a)=510                                                            
  97AG cQ $Q(|ep)=1570 {I320}                                                    
@@ -15609,7 +15650,7 @@
  97CD  H TYP=FUL$AUT=N. NICA$CIT=NDS 111, 525 (2010)$CUT=19-Nov-2009$           
  97CD  Q -1.33E4   SY1.30E4  SY3.2E3   SY-3.7E3  SY    2012WA38                 
  97CD cQ $Note: Current evaluation has used the following Q record              
- 97CD cQ -1360E+1  syst 1257e{++}1syst 3320   syst -3300  syst    2003Au03      
+ 97CD2cQ -13600  syst 1257e{++}1syst 3320   syst -3300  syst    2003Au03        
  97CD cQ $Uncertainties based on systematics are: |DQ(|b{+-})=720, |DS(n)=640,  
  97CD2cQ |DS(p)=570, |DQ(|a)=570                                                
  97CD cQ $Q(|ep)=8340 {I430} (based on syst)                                    
