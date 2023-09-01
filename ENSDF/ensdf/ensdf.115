@@ -618,7 +618,7 @@
 115RH  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115RH  Q 6197      166.59E3  8 11296   8 -7632   13    2012WA38                 
 115RH cQ $Note: Current evaluation has used the following Q record              
-115RH cQ 6197      156.59E3  7 {I11303}   15-7634   13    2011AuZZ              
+115RH2cQ 6197      156.59E3  7 {I11303}   15-7634   13    2011AuZZ              
 115RH cQ $Q(|b{+-}n)=1190 {I10} (2011AuZZ)                                      
 115RH c  1988Ay01, 1991Pa17 (also 1992PeZX thesis): identification and          
 115RHac  production of {+115}Rh in {+238}U(p,f) reaction at 20 MeV followed by  
@@ -961,7 +961,7 @@
 115PD  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115PD  Q 4556      225007    161.200E4 8 -6068   17    2012WA38                 
 115PD cQ $Note: Current evaluation has used the following Q record              
-115PD cQ 4557      225007    151.200|*10{+47} -6069   17    2011AuZZ            
+115PD2cQ 4557      225007    151.200|*10{+47} -6069   17    2011AuZZ            
 115PD c  Level scheme of 2005Fo09 has been adopted but it differs from that     
 115PD2c  of 2004Ur04                                                            
 115PD cL E$From least-squares fit to |g energies.                               
@@ -1394,7 +1394,7 @@
 115AG  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115AG  Q 3102      198123    198780    20-5103   20    2012WA38                 
 115AG cQ $Note: Current evaluation has used the following Q record              
-115AG cQ 3104      188124    198781    20-5104   20    2011AuZZ                 
+115AG2cQ 3104      188124    198781    20-5104   20    2011AuZZ                 
 115AG cG E,RI,M$From {+115}Pd |b{+-} decay                                      
 115AG cL J$From band assignments in SF decay, unless given otherwise.           
 115AG cL T$From 1987FoZY, unless otherwise noted.                               
@@ -1837,7 +1837,7 @@
 115CD  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115CD  Q 1452.0    8 6140.9  6 10443   5 -4522.8 10    2012WA38                 
 115CD cQ $Note: Current evaluation has used the following Q record              
-115CD cQ 1448.7    176140.9  {I6} 10446    5-4509   7     2011AuZZ              
+115CD2cQ 1448.7    176140.9  {I6} 10446    5-4509   7     2011AuZZ              
 115CD cG E,M,MR$From {+115}Ag decay                                             
 115CD cG RI$Relative branching from each level.                                 
 115CD cL E(C),J(C)$|DJ=1 sequence from J|p(initial)=3/2- at |?1.1 MeV           
@@ -2683,7 +2683,7 @@
 115IN  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115IN  Q 497.490   109039.3  9 6810.5  4 -3745.0 16    2012WA38                 
 115IN cQ $Note: Current evaluation has used the following Q record              
-115IN cQ 497.489   109036.8  {I156807}.2  {I16}-3743.3 {I22}    2011AuZZ        
+115IN2cQ 497.489   109036.8  {I156807}.2  {I16}-3743.3 {I22}    2011AuZZ        
 115IN cG E$From {+115}Cd decay if available                                     
 115IN cG M$From {+115}Cd decay derived from ce data, and from (HI,xn|g) based on
 115INacG DCO ratios                                                             
@@ -4370,7 +4370,7 @@
 115SN  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115SN  Q -3030     167547.8  108754.4  9 -3205.7 6     2012WA38                 
 115SN cQ $Note: Current evaluation has used the following Q record              
-115SN cQ -3030     167545.7  {I158751}.9  {I15}-3204.0 {I17}    2011AuZZ        
+115SN2cQ -3030     167545.7  {I158751}.9  {I15}-3204.0 {I17}    2011AuZZ        
 115SN c  For empirical systematics of high-spin states in odd-tin isotopes, see 
 115SN2c  1978HaZP, 1979Ha12; for low-spin states in odd-tin isotopes, see       
 115SNxc  1976Ma09                                                               
@@ -6283,17 +6283,25 @@
 115SN cL L         Deduced from triton angular distributions at 22 angles       
 115SN2cL (|q|<60) compared with DWBA calc                                       
 115SN cL S         Corresponds with 20-MeV data of 1971Fl05                     
-115SN CL S$LABEL=SIGMA(MB)                                                      
 115SN cL DS        |+20% uncertainty                                            
-115SN  L 0.0         1/2+                              0        3.3             
-115SN  L 500                                           2        0.33            
-115SN  L 620                                           4        0.72            
-115SN  L 740                                           5        0.20            
-115SN  L 1000                                          2        1.5             
-115SN  L 1280                                          2        0.17            
-115SN  L 1430                                          2        0.68            
-115SN  L 1640                                          2        0.20            
-115SN  L 1980                                          (0)      0.06            
+115SN  L 0.0         1/2+                              0                        
+115SN cL $|s(mb)=3.3                                                            
+115SN  L 500                                           2                        
+115SN cL $|s(mb)=0.33                                                           
+115SN  L 620                                           4                        
+115SN cL $|s(mb)=0.72                                                           
+115SN  L 740                                           5                        
+115SN cL $|s(mb)=0.20                                                           
+115SN  L 1000                                          2                        
+115SN cL $|s(mb)=1.5                                                            
+115SN  L 1280                                          2                        
+115SN cL $|s(mb)=0.17                                                           
+115SN  L 1430                                          2                        
+115SN cL $|s(mb)=0.68                                                           
+115SN  L 1640                                          2                        
+115SN cL $|s(mb)=0.20                                                           
+115SN  L 1980                                          (0)                      
+115SN cL $|s(mb)=0.06                                                           
 115SN cL           Excitation measured by 1971Fl05                              
 
 115SN    (HI,XNG)                      1998SA30,1997SE02         12NDS    201210
@@ -6676,7 +6684,7 @@
 115SB  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115SB  Q -4.94E3   4 1.058E4 3 3735    16-1037   17    2012WA38                 
 115SB cQ $Note: Current evaluation has used the following Q record              
-115SB cQ -4.94E+3  3 {I1}.058|*10{+4} {I33733}    16-1035   16    2011AuZZ      
+115SB2cQ -4940  {I30} {I1}.058|*10{+4} {I33733}    16-1035   16    2011AuZZ     
 115SB cG E,RI$Average from all |g data                                          
 115SB cG M,MR$From {+113}In(|a,2n|g) and/or (HI,xn|g)                           
 115SB cL E$From least-squares fit to |g energies.                               
@@ -7872,7 +7880,7 @@
 115TE  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115TE  Q -5.72E3   4 8.25E3  4 4.86E3  4 1.45E3  3     2012WA38                 
 115TE cQ $Note: Current evaluation has used the following Q record              
-115TE cQ -5720     40 {I8250}   404860    401450    30    2011AuZZ              
+115TE2cQ -5720     40 {I8250}   404860    401450    30    2011AuZZ              
 115TE cG M,MR$From DCO ratios in (HI,xn|g)                                      
 115TE cL J$J|p without comments are based on rotational band structure,         
 115TE2cL on |g mult and decay patterns.                                         
@@ -8576,7 +8584,7 @@
 115I   H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115I   Q -7.68E3   4 1.16E4  SY1.74E3  4 2.07E3  3     2012WA38                 
 115I  cQ $Note: Current evaluation has used the following Q record              
-115I  cQ -7.68E+3  3 {I1}.16|*10{+4} SY1740    402070    30    2011AuZZ         
+115I 2cQ -7680  {I30} {I1}.16|*10{+4} SY1740    402070    30    2011AuZZ        
 115I  cQ $|DS(n)=300                                                            
 115I  c  An 11/2- isomeric level at 413 keV proposed by 1973Co32 is not         
 115I 2c  confirmed (1985Pi02). The proposed levels at 47 and 322 keV from the   
@@ -9366,7 +9374,7 @@
 115XE  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115XE  Q -9.0E3    SY9642    173.1E3   SY2506    14    2012WA38                 
 115XE cQ $Note: Current evaluation has used the following Q record              
-115XE cQ -9.0E+3   SY9642    16 {I3}.1|*10{+3} syst 2506    14   2011AuZZ       
+115XE2cQ -9.0|*10{+3}   SY9642    16 {I3}.1|*10{+3} syst 2506    14   2011AuZZ  
 115XE cQ $|DQ(|b{+-})=300 2011AuZZ                                              
 115XE c  Identification: on-line ms of cerium(p,spallation) 1969Ha03, 1971Ho07, 
 115XExc  1972Ho18                                                               
@@ -9607,7 +9615,7 @@
 115CS  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115CS  Q -1.07E4   SY1.31E4  SY-1.E2   SY2.8E3   SY    2012WA38                 
 115CS cQ $Note: Current evaluation has used the following Q record              
-115CS cQ -1.07E+4  SY1.31E+4 syst  -100  syst 2800   syst    2011AuZZ           
+115CS2cQ -1.07|*10{+4}  SY1.31E+4 syst  -100  syst 2800   syst    2011AuZZ      
 115CS cQ $|DQ(|b{+-})=700, |DS(n)=300, |DS(p)=30,|DQ(|a)=300 2011AuZZ           
 115CS c  Source: {+139}La(p,spallation) E=600 MeV, on-line ms (1978Da07)        
 115CS c  |b-delayed p branching|?0.07% (1978Da07)                               
@@ -9620,7 +9628,7 @@
 115BA  H TYP=FUL$AUT=JEAN BLACHOT$CIT=NDS 113, 2391 (2012)$CUT=1-Sep-2012$      
 115BA  Q             1.11E4  SY1.6E3   SY2.9E3   SY    2012WA38                 
 115BA cQ $Note: Current evaluation has used the following Q record              
-115BA cQ             1.11|*10{+4} syst 1.6|*10{+3} syst 2.9|*10{+3} syst        
+115BA2cQ             1.11|*10{+4} syst 1.6|*10{+3} syst 2.9|*10{+3} syst        
 115BAxcQ 2011AuZZ                                                               
 115BA cQ $|DS(n)=600, |DS(p)=60,|DQ(|a)=60 2011AuZZ                             
 115BA c  Production: {+58}Ni beam on {+58}Ni or {+63}Cu targets; "GSI" on-line  
