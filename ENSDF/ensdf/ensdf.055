@@ -1595,7 +1595,7 @@
  55CR  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
  55CR  Q 2603.1    4 6246.26 1912506   15-7801.7 9     2012WA38                 
  55CR cQ $Note: Current evaluation has used the following Q record              
- 55CR cQ 2603.1    4 {I6246}.26 {I1912506}   15-7801.6  {I12}   2003Au03        
+ 55CR2cQ 2603.1    4 {I6246}.26 {I1912506}   15-7801.6  {I12}   2003Au03        
  55CR D  1995: ADD Q VALUES; ADD A NEW REFERENCE IN 55MN(N,P).                  
  55CR D  2007: ADD 48CA(11B,P3NG) 2003Ap01.                                     
  55CR c  Other reactions: {+55}Mn(n,p), {+58}Fe(n,|a), {+56}Fe(e,p),            
@@ -2504,7 +2504,7 @@
  55MN  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
  55MN  Q -231.09   1810226.5 118067.0  4 -7933.0 9     2012WA38                 
  55MN cQ $Note: Current evaluation has used the following Q record              
- 55MN cQ -231.21   1810226.7 {I118067}.0  {I4} -7934.1 {I9}     2003Au03        
+ 55MN2cQ -231.21   1810226.7 {I118067}.0  {I4} -7934.1 {I9}     2003Au03        
  55MN D  1995: ADD NEW DATA IN 55FE EC DECAY, NEW REFERENCES IN                 
  55MN2D    51V(A,G) AND 55MN(N,N'G).                                            
  55MN D  2007: ADD 56FE(MU-,NUNG) 2006Me08                                      
@@ -7191,7 +7191,6 @@
  55MN t     8d-2p        451.5 {I3}                                             
  55MN t    (9-|@)d-2p     455-475         5.9                                   
  55MN cG E         2006Me08 list values from {+55}Mn adopted values.            
- 55MN CG RI$LABEL=Percent |g-ray yield                                          
  55MN cL J         From {+55}Mn adopted values.                                 
  55MN cL S         Corrected for known cascading determined                     
  55MN2cL in this experiments.                                                   
@@ -7205,98 +7204,131 @@
  55MN  L 984.26       9/2-                                                      
  55MN cL $Percent=1.0 {I6}                                                      
  55MN cL $cascading=1.5% {I3}}                                                  
- 55MN  G 858.2        2.2    4                                                  
+ 55MN  G 858.2                                                                  
+ 55MN cG $Percent=2.2 {I4}                                                      
  55MN  L 1289.1       (11/2+)                                                   
  55MN cL $Percent=0.4 {ILT}                                                     
- 55MN  G 304       2  0.4    LT                                                 
+ 55MN  G 304       2                                                            
+ 55MN cG $Percent=0.4 {ILT}                                                     
  55MN  L 1292.12      (11/2)-                                                   
  55MN cL $Percent=0.3 {ILT}                                                     
  55MN cL $cascading=0.9% {I2}}, 2006Me08 list -0.1 {I4}}                        
  55MN  G 308.1                                                                  
  55MN cG RI$intensity not listed by 2006Me08, the peak is overlapped            
  55MN2cG by other transitions                                                   
- 55MN  G 1166.3       0.5    2                                                  
+ 55MN  G 1166.3                                                                 
+ 55MN cG $Percent=0.5 {I2}                                                      
  55MN  L 1293.0       (1/2-)                                                    
  55MN cL $Percent=0.6 {I6}                                                      
- 55MN  G 1293      2  0.5    5                                                  
+ 55MN  G 1293      2                                                            
+ 55MN cG $Percent=0.5 {I5}                                                      
  55MN  L 1528.36      3/2-                                                      
  55MN cL $Percent=4.3 {I14}                                                     
  55MN cL $cascading=5.3% {I7}}                                                  
- 55MN  G 1528.3       8.8    12                                                 
+ 55MN  G 1528.3                                                                 
+ 55MN cG $Percent=8.8 {I12}                                                     
  55MN  L 1884.08      (7/2)-                                                    
  55MN cL $Percent=0.9 {I9}                                                      
  55MN cL $cascading=1.2% {I4}}                                                  
- 55MN  G 1758.1       0.8    5                                                  
- 55MN  G 1884.0       1.0    7                                                  
+ 55MN  G 1758.1                                                                 
+ 55MN cG $Percent=0.8 {I5}                                                      
+ 55MN  G 1884.0                                                                 
+ 55MN cG $Percent=1.0 {I7}                                                      
  55MN  L 2015.2       7/2-                                                      
  55MN cL $Percent=0.3 {ILT}                                                     
- 55MN  G 1030      2  0.39   LT                                                 
+ 55MN  G 1030      2                                                            
+ 55MN cG $Percent=0.39 {ILT}                                                    
  55MN  L 2198.43      7/2-                                                      
  55MN cL $Percent=1.6 {I8}                                                      
- 55MN  G 1213.9       0.5    3                                                  
- 55MN  G 2198.5       0.8    8                                                  
+ 55MN  G 1213.9                                                                 
+ 55MN cG $Percent=0.5 {I3}                                                      
+ 55MN  G 2198.5                                                                 
+ 55MN cG $Percent=0.8 {I8}                                                      
  55MN  L 2215.0       5/2-,7/2-                                                 
  55MN cL $Percent=0.6 {I6}                                                      
- 55MN  G 2215      1  0.5    5                                                  
+ 55MN  G 2215      1                                                            
+ 55MN cG $Percent=0.5 {I5}                                                      
  55MN  L 2252.45      3/2-                                                      
  55MN cL $Percent=2.5 {I9}                                                      
- 55MN  G 2252.4       2.3    8                                                  
+ 55MN  G 2252.4                                                                 
+ 55MN cG $Percent=2.3 {I8}                                                      
  55MN  L 2266.89      (5/2)-                                                    
  55MN cL $Percent=1.2 {I10}                                                     
  55MN cL $cascading=1.5% {I4}}                                                  
- 55MN  G 739.2        0.8    3                                                  
- 55MN  G 2268.0       1.5    8                                                  
+ 55MN  G 739.2                                                                  
+ 55MN cG $Percent=0.8 {I3}                                                      
+ 55MN  G 2268.0                                                                 
+ 55MN cG $Percent=1.5 {I8}                                                      
  55MNF G FL=0.0                                                                 
  55MN cG E$level energy difference=2266.89                                      
  55MN  L 2311.45      13/2-                                                     
  55MN cL $Percent=0.3 {ILT}                                                     
- 55MN  G 1019.42      0.25   LT                                                 
+ 55MN  G 1019.42                                                                
+ 55MN cG $Percent=0.25 {ILT}                                                    
  55MN  L 2365.80      5/2-                                                      
  55MN cL $Percent=1.5 {I7}                                                      
- 55MN  G 2239.8       1.0    5                                                  
+ 55MN  G 2239.8                                                                 
+ 55MN cG $Percent=1.0 {I5}                                                      
  55MN  L 2398.41      (1/2:9/2)-                                                
  55MN cL $Percent=0.4 {I4}                                                      
- 55MN  G 2273.1       0.3    3                                                  
+ 55MN  G 2273.1                                                                 
+ 55MN cG $Percent=0.3 {I3}                                                      
  55MN  L 2426.53      1/2+                                                      
  55MN cL $Percent=2.8 {I4}                                                      
- 55MN  G 898.2        2.6    4                                                  
+ 55MN  G 898.2                                                                  
+ 55MN cG $Percent=2.6 {I4}                                                      
  55MN  L 2563.15      3/2-                                                      
  55MN cL $Percent=2.7 {I9}                                                      
- 55MN  G 2563.0       2.5    8                                                  
+ 55MN  G 2563.0                                                                 
+ 55MN cG $Percent=2.5 {I8}                                                      
  55MN  L 2727.31      7/2-                                                      
  55MN cL $Percent=3.6 {I11}                                                     
  55MN cL $cascading=0.8% {I8}}                                                  
  55MN  G 1435.5                                                                 
  55MN cG RI$intensity not listed by 2006Me08, the peak is overlapped            
  55MN2cG by other transitions                                                   
- 55MN  G 1743.0       0.7    LT                                                 
- 55MN  G 2727.2       2.1    4                                                  
+ 55MN  G 1743.0                                                                 
+ 55MN cG $Percent=0.7 {ILT}                                                     
+ 55MN  G 2727.2                                                                 
+ 55MN cG $Percent=2.1 {I4}                                                      
  55MN  L 2752.69      5/2-,9/2-                                                 
  55MN cL $Percent=3.6 {I11}                                                     
- 55MN  G 868.6        0.8    4                                                  
- 55MN  G 2626.7       1.3    6                                                  
- 55MN  G 2752.8       1.1    5                                                  
+ 55MN  G 868.6                                                                  
+ 55MN cG $Percent=0.8 {I4}                                                      
+ 55MN  G 2626.7                                                                 
+ 55MN cG $Percent=1.3 {I6}                                                      
+ 55MN  G 2752.8                                                                 
+ 55MN cG $Percent=1.1 {I5}                                                      
  55MN  L 2873.28      1/2-                                                      
  55MN cL $Percent=1.7 {I3}                                                      
- 55MN  G 1344.8       1.1    3                                                  
- 55MN  G 2873.2       0.9    9                                                  
+ 55MN  G 1344.8                                                                 
+ 55MN cG $Percent=1.1 {I3}                                                      
+ 55MN  G 2873.2                                                                 
+ 55MN cG $Percent=0.9 {I9}                                                      
  55MN  L 2976.15      3/2-,5/2-,7/2-                                            
  55MN cL $Percent=2.9 {I12}                                                     
- 55MN  G 1447.3       0.4    4                                                  
- 55MN  G 2976.1       2.2    9                                                  
+ 55MN  G 1447.3                                                                 
+ 55MN cG $Percent=0.4 {I4}                                                      
+ 55MN  G 2976.1                                                                 
+ 55MN cG $Percent=2.2 {I9}                                                      
  55MN  L 3037.5       1/2-,3/2-                                                 
  55MN cL $Percent=1.5 {I4}                                                      
- 55MN  G 770.6        1.4    4                                                  
+ 55MN  G 770.6                                                                  
+ 55MN cG $Percent=1.4 {I4}                                                      
  55MN  L 3039.9       3/2+,5/2+                                                 
  55MN cL $Percent=0.9 {I7}                                                      
- 55MN  G 2914.1       0.8    6                                                  
+ 55MN  G 2914.1                                                                 
+ 55MN cG $Percent=0.8 {I6}                                                      
  55MN  L 3424.1       (3/2)+                                                    
  55MN cL $Percent=1.3 {I13}                                                     
- 55MN  G 697.7        0.7    7                                                  
- 55MN  G 3297.9       0.5    5                                                  
+ 55MN  G 697.7                                                                  
+ 55MN cG $Percent=0.7 {I7}                                                      
+ 55MN  G 3297.9                                                                 
+ 55MN cG $Percent=0.5 {I5}                                                      
  55MN  L 3610.8                                                                 
  55MN cL $Percent=0.6 {ILT}                                                     
- 55MN  G 3484.9       0.5    LT                                                 
+ 55MN  G 3484.9                                                                 
+ 55MN cG $Percent=0.5 {ILT}                                                     
 
  55MN    56FE(N,D)                     1963CO20                  08NDS    200803
  55MN  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
@@ -9532,7 +9564,7 @@
  55CO  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
  55CO  Q -8694.0   6 14091.3 4 5064.4  3 -8210.7 9     2012WA38                 
  55CO cQ $Note: Current evaluation has used the following Q record              
- 55CO cQ -8692     1114089.3 {I4} 5064.1  {I3} -8211.1 {I10}    2003Au03        
+ 55CO2cQ -8692     1114089.3 {I4} 5064.1  {I3} -8211.1 {I10}    2003Au03        
  55CO D  1995: ADD NEW REACTIONS: 27AL(28SI,XA) AND 58NI(P,AG), NO DATA.        
  55CO D  2007: ADD 28SI(36AR,2APG) 1999Ru01 1998Ru02,1997Ru07                   
  55CO D             G-FACTOR 2000So08,                                          
@@ -14184,21 +14216,34 @@
  55CO cL E(A)      From 1992Ka38.                                               
  55CO cL J         Based on |s(|q) forward angle J-dependence DWBA              
  55CO2cL analysis. Also quoted 1978LeZA (J|p) and 1977Fo06 (L).                 
- 55CO CL S$LABEL=C2S                                                            
- 55CO  L 0.0           7/2-                                       0.21          
- 55CO  L 2165          3/2-                                       0.22          
- 55CO  L 2565          3/2-                                       0.11          
- 55CO  L 2939          1/2-                                       0.083         
- 55CO  L 3302          5/2-                                       0.32          
- 55CO  L 3323          1/2-                                       0.17          
- 55CO  L 3641          3/2-                                       0.03          
- 55CO  L 4164          1/2-                                       0.13          
- 55CO  L 4177          5/2-                                       0.13          
- 55CO  L 4724          3/2-                                       0.11          
- 55CO  L 5170          1/2-                                       0.08          
- 55CO  L 5765          5/2-                                       0.15          
- 55CO  L 6080          9/2+                                       0.21          
- 55CO  L 6918          5/2-                                       0.04          
+ 55CO  L 0.0           7/2-                                                     
+ 55CO cL $C{+2}S=0.21                                                           
+ 55CO  L 2165          3/2-                                                     
+ 55CO cL $C{+2}S=0.22                                                           
+ 55CO  L 2565          3/2-                                                     
+ 55CO cL $C{+2}S=0.11                                                           
+ 55CO  L 2939          1/2-                                                     
+ 55CO cL $C{+2}S=0.083                                                          
+ 55CO  L 3302          5/2-                                                     
+ 55CO cL $C{+2}S=0.32                                                           
+ 55CO  L 3323          1/2-                                                     
+ 55CO cL $C{+2}S=0.17                                                           
+ 55CO  L 3641          3/2-                                                     
+ 55CO cL $C{+2}S=0.03                                                           
+ 55CO  L 4164          1/2-                                                     
+ 55CO cL $C{+2}S=0.13                                                           
+ 55CO  L 4177          5/2-                                                     
+ 55CO cL $C{+2}S=0.13                                                           
+ 55CO  L 4724          3/2-                                                     
+ 55CO cL $C{+2}S=0.11                                                           
+ 55CO  L 5170          1/2-                                                     
+ 55CO cL $C{+2}S=0.08                                                           
+ 55CO  L 5765          5/2-                                                     
+ 55CO cL $C{+2}S=0.15                                                           
+ 55CO  L 6080          9/2+                                                     
+ 55CO cL $C{+2}S=0.21                                                           
+ 55CO  L 6918          5/2-                                                     
+ 55CO cL $C{+2}S=0.04                                                           
  55CO  L 7.13E3                                                             A   
  55CO  L 8.49E3        9/2+                                                 A   
  55CO  L 8.81E3                                                             A   
@@ -14213,15 +14258,21 @@
  55CO6c  energies.                                                              
  55CO cL J         From J dependence of cross section. As for discussion        
  55CO2cL of J and Q dependent effects, see also 1973Po07.                       
- 55CO CL S$LABEL=C2S'                                                           
- 55CO  L 0.0         7/2-                              3        2.00            
- 55CO  L 2570      503/2-                              1        0.52            
- 55CO  L 2950      501/2-                              1        0.40            
- 55CO  L 3300      50(5/2-)                            3        5.52            
- 55CO  L 4170      50(5/2-)                            3        2.28            
+ 55CO  L 0.0         7/2-                              3                        
+ 55CO cL $C{+2}S'=2.00                                                          
+ 55CO  L 2570      503/2-                              1                        
+ 55CO cL $C{+2}S'=0.52                                                          
+ 55CO  L 2950      501/2-                              1                        
+ 55CO cL $C{+2}S'=0.40                                                          
+ 55CO  L 3300      50(5/2-)                            3                        
+ 55CO cL $C{+2}S'=5.52                                                          
+ 55CO  L 4170      50(5/2-)                            3                        
+ 55CO cL $C{+2}S'=2.28                                                          
  55CO cL E         probable isobaric analog of {+55}Fe.                         
- 55CO  L 5740      505/2-                              3        1.74            
- 55CO  L 6070      509/2+                              4        2.10            
+ 55CO  L 5740      505/2-                              3                        
+ 55CO cL $C{+2}S'=1.74                                                          
+ 55CO  L 6070      509/2+                              4                        
+ 55CO cL $C{+2}S'=2.10                                                          
 
  55CO    54FE(16O,15N)                 1974BE58                  08NDS    200803
  55CO  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
@@ -14234,19 +14285,30 @@
  55CO2cL J and Q dependent effects, see also 1973Po07. Evaluator                
  55CO3cL notes that DWBA fits to angular distributions tend to be               
  55CO4cL poor, particularly at high excitation energies.                        
- 55CO CL S$LABEL=C2S'                                                           
- 55CO  L 0.0         7/2-                              3        2.80            
- 55CO  L 2130      503/2-                              1        1.76            
- 55CO  L 2500      503/2-                              1        0.88            
- 55CO  L 2900      501/2-                              1        1.12            
- 55CO  L 3220      50(5/2-)                            3        4.98            
- 55CO  L 3650      503/2-                              1        0.48            
- 55CO  L 4140      50(5/2-)                            3        1.98            
- 55CO  L 4700      503/2-                              1        0.56        A   
- 55CO  L 5610      505/2-                              3        2.52        A   
- 55CO  L 6000      509/2+                              4        4.00            
- 55CO  L 8440      509/2+                              4        1.90        A   
- 55CO  L 8960      509/2+                              4        0.40            
+ 55CO  L 0.0         7/2-                              3                        
+ 55CO cL $C{+2}S'=2.80                                                          
+ 55CO  L 2130      503/2-                              1                        
+ 55CO cL $C{+2}S'=1.76                                                          
+ 55CO  L 2500      503/2-                              1                        
+ 55CO cL $C{+2}S'=0.88                                                          
+ 55CO  L 2900      501/2-                              1                        
+ 55CO cL $C{+2}S'=1.12                                                          
+ 55CO  L 3220      50(5/2-)                            3                        
+ 55CO cL $C{+2}S'=4.98                                                          
+ 55CO  L 3650      503/2-                              1                        
+ 55CO cL $C{+2}S'=0.48                                                          
+ 55CO  L 4140      50(5/2-)                            3                        
+ 55CO cL $C{+2}S'=1.98                                                          
+ 55CO  L 4700      503/2-                              1                    A   
+ 55CO cL $C{+2}S'=0.56                                                          
+ 55CO  L 5610      505/2-                              3                    A   
+ 55CO cL $C{+2}S'=2.52                                                          
+ 55CO  L 6000      509/2+                              4                        
+ 55CO cL $C{+2}S'=4.00                                                          
+ 55CO  L 8440      509/2+                              4                    A   
+ 55CO cL $C{+2}S'=1.90                                                          
+ 55CO  L 8960      509/2+                              4                        
+ 55CO cL $C{+2}S'=0.40                                                          
 
  55CO    58NI(P,A),(POL P,A)           1974GO01,1974GO31         08NDS    200803
  55CO  H TYP=FUL$AUT=HUO JUNDE$CIT=NDS 109, 787 (2008)$CUT=30-Apr-2007$         
