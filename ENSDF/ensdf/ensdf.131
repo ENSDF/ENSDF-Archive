@@ -508,7 +508,7 @@
 131CD2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131CD  Q 1.270E4   SY1.9E3   SY1.67E4  SY-1.03E4 SY    2012WA38                 
 131CD cQ $Note: Current evaluation has used the following Q record              
-131CD cQ 12870     syst 1770   syst 16400  syst              2003Au03           
+131CD2cQ 12870     syst 1770   syst 16400  syst              2003Au03           
 131CD cQ $|D(Q(|b{+-}))=300, |D(S(n))=410, |D(S(p))=450 (2003Au03)              
 131CD cQ Q-$Q(|b{+-}n)=6550 {I300} (syst,2003Au03)                              
 131CD cQ QA$Q(|a)=-10060 {ICA} (1997Mo25)                                       
@@ -529,7 +529,7 @@
 131IN2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131IN  Q 9247      7 6.21E3  4 1.378E4 17-1.187E4SY    2012WA38                 
 131IN cQ $Note: Current evaluation has used the following Q record              
-131IN cQ 9177      18 {I6320}   50 {I13}.86E328-11660  syst    2003Au03         
+131IN2cQ 9177      18 {I6320}   50 {I13}.86E328-11660  syst    2003Au03         
 131IN cQ $Q(|b{+-})=9222 {i18} (2004Fo06), |D(Q(|a))=300 (2003Au03)             
 131IN cQ           Q(|b{+-}n)=3930 {i30} (2003Au03)                             
 131IN cL E(Q)      From differences in Q(|b{+-}) (2004Fo06)                     
@@ -710,7 +710,7 @@
 131SN2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131SN  Q 4710      6 5211    7 1.468E4 4 -11207  15    2012WA38                 
 131SN cQ $Note: Current evaluation has used the following Q record              
-131SN cQ 4674      11 {I5247}   24 {I14710}  40-11220  {I80}    2003Au03        
+131SN2cQ 4674      11 {I5247}   24 {I14710}  40-11220  {I80}    2003Au03        
 131SN cQ $Q(|b{+-})=4698 {i11} (2004Fo06)                                       
 131SN c  Charge radii and moments measurements: 2002Le30, 2004Le13, 2005Le34    
 131SN c  Mass measurements: 2002BoZX, 2005Si34                                  
@@ -1298,7 +1298,7 @@
 131SB2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131SB  Q 3229.1    217767    159138    3 -7509   22    2012WA38                 
 131SB cQ $Note: Current evaluation has used the following Q record              
-131SB cQ 3221      21 {I7768}   27 {I9138}   23 -7430  {I40}    2003Au03        
+131SB2cQ 3221      21 {I7768}   27 {I9138}   23 -7430  {I40}    2003Au03        
 131SB cG E(Z)$Placement from 1995St28                                           
 131SB cG RI,TI$Branching ratios from each level                                 
 131SB cL $ Possible existence of a high-spin 16.7-min isomer in {+131}Sb was    
@@ -8793,38 +8793,66 @@
 131CS cL E         Values quoted to 0.1 keV are from |g-ray data                
 131CS2cL where available (1977PaZD)                                             
 131CS cL L         Dominant L-transfer                                          
-131CS CL S$LABEL=|Sd|s(|q)|*sin|q/d|W                                           
 131CS+cL (|mb/sr)                                                               
 131CS cL S$Sum in the range from 10|' to 60|'                                   
-131CS  L 0                                                      2         AP    
-131CS  L 78.7                                          0        2321            
-131CS  L 133.6                                         2        118             
-131CS  L 216.1                                         2        34              
-131CS  L 274                                                    2              ?
-131CS  L 373.2                                         2        21              
-131CS  L 585.0                                                  4              ?
-131CS  L 617                                           2        250             
-131CS  L 661                                           0        40              
-131CS  L 696.5                                         2        149             
-131CS  L 750                                           (2)      8               
-131CS  L 764                                           2        74              
-131CS  L 919.5                                         2        104             
-131CS  L 1044                                          0        41              
-131CS  L 1170.7                                        2        7               
-131CS  L 1212                                                   5              ?
-131CS  L 1258                                          0        11              
-131CS  L 1288                                                   17             ?
-131CS  L 1314                                          0        37              
-131CS  L 1355                                          2        29              
-131CS  L 1383                                                   15             ?
-131CS  L 1458                                                   16             ?
-131CS  L 1498                                                   7              ?
-131CS  L 1558                                                   61             ?
-131CS  L 1587                                          2        11              
-131CS  L 1617                                                   26             ?
-131CS  L 1671                                          0        23              
-131CS  L 1708                                                   6              ?
-131CS  L 1744                                                   24             ?
+131CS  L 0                                                                      
+131CS cL $|Sd|s(|q)|*sin|q/d|W=2 {IAP}                                          
+131CS  L 78.7                                          0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=2321                                             
+131CS  L 133.6                                         2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=118                                              
+131CS  L 216.1                                         2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=34                                               
+131CS  L 274                                                                   ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=2                                                
+131CS  L 373.2                                         2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=21                                               
+131CS  L 585.0                                                                 ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=4                                                
+131CS  L 617                                           2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=250                                              
+131CS  L 661                                           0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=40                                               
+131CS  L 696.5                                         2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=149                                              
+131CS  L 750                                           (2)                      
+131CS cL $|Sd|s(|q)|*sin|q/d|W=8                                                
+131CS  L 764                                           2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=74                                               
+131CS  L 919.5                                         2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=104                                              
+131CS  L 1044                                          0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=41                                               
+131CS  L 1170.7                                        2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=7                                                
+131CS  L 1212                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=5                                                
+131CS  L 1258                                          0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=11                                               
+131CS  L 1288                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=17                                               
+131CS  L 1314                                          0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=37                                               
+131CS  L 1355                                          2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=29                                               
+131CS  L 1383                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=15                                               
+131CS  L 1458                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=16                                               
+131CS  L 1498                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=7                                                
+131CS  L 1558                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=61                                               
+131CS  L 1587                                          2                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=11                                               
+131CS  L 1617                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=26                                               
+131CS  L 1671                                          0                        
+131CS cL $|Sd|s(|q)|*sin|q/d|W=23                                               
+131CS  L 1708                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=6                                                
+131CS  L 1744                                                                  ?
+131CS cL $|Sd|s(|q)|*sin|q/d|W=24                                               
 
 131BA    ADOPTED LEVELS, GAMMAS                                  06NDS    200612
 131BA  H TYP=FUL$AUT=YU. KHAZOV, I. MITROPOLSKY, A. RODIONOV$                   
@@ -10533,7 +10561,7 @@
 131LA2 H CIT=NDS 107, 2715 (2006)$CUT=17-Jul-2006$                              
 131LA  Q -4.06E3   5 1.021E4 4 3.80E3  3 5.E1    3     2012WA38                 
 131LA cQ $Note: Current evaluation has used the following Q record              
-131LA cQ -4.05E3    4 {I10210}  40 {I3797}   28 {I46}     28    2003Au03        
+131LA2cQ -4.05E3    4 {I10210}  40 {I3797}   28 {I46}     28    2003Au03        
 131LA c  In the comments for each rotational band the mean-squared deviation |D 
 131LA2c  of the energy values calculated with use of Variable Moment of Inertia 
 131LA3c  model from the experimental ones is resulted                           
@@ -14174,7 +14202,7 @@
 131PR cL E$If |DE|g not given, |+0.40 keV assumed for least-squares fitting     
 131PR  Q -6.53E3   6 1.120E4 8 2.17E3  6 1.17E3  6     2012WA38                 
 131PR cQ $Note: Current evaluation has used the following Q record              
-131PR cQ -6510     60 {I11170}  80 {I2140}   60 {I1190}   60    2003Au03        
+131PR2cQ -6510     60 {I11170}  80 {I2140}   60 {I1190}   60    2003Au03        
 131PR cQ $Q(|ep)=60 {I60} (2003Au03)                                            
 131PR c  {+132}Pm(|ep): %|ep|?5|*10{+-5}, E(p)=2.2-5.0 MeV (from thesis by      
 131PR2c  P.A. Wilmarth (U.C., Berkeley (1988)), also Rept. LBL-26101            
