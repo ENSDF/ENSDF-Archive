@@ -315,7 +315,7 @@
  45P   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45P   Q 1.93E4    SY3.2E3   SY2.05E4  SY-2.10E4 SY    2012WA38                 
  45P  cQ $Note: Current evaluation has used the following Q record              
- 45P  cQ 2.116E+4  syst 2.27e{++}3SY2.223E+4syst-2.023E4SY    2003Au03          
+ 45P 2cQ 21160  syst 2.27e{++}3SY2.223E+4syst-2.023E4SY    2003Au03             
  45P  cQ Q-        Estimated uncertainty=1.92 MeV                               
  45P  cQ SN        Estimated uncertainty=1.06 MeV                               
  45P  cQ SP,QA     Estimated uncertainty=1.13 MeV                               
@@ -332,7 +332,7 @@
  45S   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45S   Q 1.44E4    7 2.9E3   7 2.17E4  SY-1.85E4 8     2012WA38                 
  45S  cQ $Note: Current evaluation has used the following Q record              
- 45S  cQ 14.37E+3  692960 {I710} 2.07e{++}412-1.85|*10{+4} {I8}                 
+ 45S 2cQ 14370  {I6929600} {I710} 2.07e{++}412-1.85|*10{+4} {I8}                
  45S xcQ 2007Ju03,2003Au03                                                      
  45S  cQ $|D' ({+45}S)=-3990 keV {I690} (2007Ju03. See 2000Sa21 for experimental
  45S 2cQ details) compared to -3.25 MeV {I174} (2003Au03)                       
@@ -365,7 +365,7 @@
  45CL  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CL  Q 1.141E4   105.82E3  221.644E4 10-1.580E413    2012WA38                 
  45CL cQ $Note: Current evaluation has used the following Q record              
- 45CL cQ 1.141E4   12 {I6}.20E3 16 {I1}.654E441-1.551E425    2003Au03           
+ 45CL2cQ 1.141E4   12 {I6}.20E3 16 {I1}.654E441-1.551E425    2003Au03           
  45CL cQ           Q(|b{+-}n)=6.24 MeV {I12} (2003Au03)                         
  45CL cQ $|D'({+45}Cl)=-18.36 MeV {I12} (2003Au03) compared to -18.36 MeV {I10} 
  45CL2cQ (2007Ju03. See 2000Sa21 for experimental details)                      
@@ -500,7 +500,7 @@
  45AR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45AR  Q 6844.8    8 5168.9  171.645E4 19-13187  5     2012WA38                 
  45AR cQ $Note: Current evaluation has used the following Q record              
- 45AR cQ 6844.8    8 {I5168}.9  {I171}.683e{++}411-1.318E412                    
+ 45AR2cQ 6844.8    8 {I5168}.9  {I171}.683e{++}411-1.318E412                    
  45ARxcQ 2003Au03,2007Ya08                                                      
  45AR cQ Q-        From |D' ({+45}Ar)=-29771 keV (2003Au03) and                 
  45AR2cQ |D' ({+45}K)=-36615.43 keV {I57} (2007Ya08. See {+45}K Adopted Levels  
@@ -760,23 +760,29 @@
  45AR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45AR c  Beam produced through fragmentation of a 66 MeV/A {+48}Ca beam on a    
  45AR2c  thick carbon target at the SPIRAL facility of GANIL. 380|mg/cm{+2}     
- 45AR3c  thick CD{-2} target. Tracking of secondary beam by a position          
+ 45AR3c  thick Cd{-2} target. Tracking of secondary beam by a position          
  45AR4c  sensitive gas detector CATS. Protons detected between 110|' and 170|'  
  45AR5c  using 8 highly segmented MUST telescopes. Beam-like transfer products  
  45AR6c  selected by SPEG spectrometer through position, energy loss, and tof   
  45AR7c  information.                                                           
  45AR cL L         From comparison to DWBA calculations                         
- 45AR CL S$LABEL=C2S'                                                           
- 45AR  L 0.0                                           3        0.18            
- 45AR  L 549                                           1        0.19            
- 45AR  L 1423                                          1        0.26            
- 45AR  L 1876                                          1        0.15            
- 45AR  L 2510                                          1        0.22            
+ 45AR  L 0.0                                           3                        
+ 45AR cL $C{+2}S'=0.18                                                          
+ 45AR  L 549                                           1                        
+ 45AR cL $C{+2}S'=0.19                                                          
+ 45AR  L 1423                                          1                        
+ 45AR cL $C{+2}S'=0.26                                                          
+ 45AR  L 1876                                          1                        
+ 45AR cL $C{+2}S'=0.15                                                          
+ 45AR  L 2510                                          1                        
+ 45AR cL $C{+2}S'=0.22                                                          
  45AR  L 3230                                                                   
  45AR  L 3718                                                                   
  45AR  L 4280                                                                   
- 45AR  L 4800                                          3,4      0.18,0.21       
- 45AR  L 5773                                          3,4      0.19,0.22       
+ 45AR  L 4800                                          3,4                      
+ 45AR cL $C{+2}S'=0.18,0.21                                                     
+ 45AR  L 5773                                          3,4                      
+ 45AR cL $C{+2}S'=0.19,0.22                                                     
 
  45AR    9BE(46AR,XG): E=70 MEV/^A     2005GA18                  08NDS    200802
  45AR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
@@ -871,7 +877,7 @@
  45K   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45K   Q 4196.5    7 8905.5  7 11231.3 17-1.173E47     2012WA38                 
  45K  cQ $Note: Current evaluation has used the following Q record              
- 45K  cQ 4196.5    7 {I8877}    36 {I11231}.3 {I7} -11733 {I69}                 
+ 45K 2cQ 4196.5    7 {I8877}    36 {I11231}.3 {I7} -11733 {I69}                 
  45K xcQ 2003Au03,2007Ya08                                                      
  45K  cQ Q-        From |D' ({+45}K)=-36615.43 keV {I57} (2007Ya08) and         
  45K 2cQ |D' ({+45}Ca)=-40711.95 keV {I41} (2003Au03). Other: 4204 keV {I10}    
@@ -1378,7 +1384,7 @@
  45CA  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CA  Q 259.0     8 7414.81 1712319.6 6 -10169.65     2012WA38                 
  45CA cQ $Note: Current evaluation has used the following Q record              
- 45CA cQ 255.8     8 {I7414}.79 {I1712290}   40-10169.45     2003Au03           
+ 45CA2cQ 255.8     8 {I7414}.79 {I1712290}   40-10169.45     2003Au03           
  45CA cG           See |b{+-} decay and (pol n,|g),(n,|g) for unplaced |g's     
  45CA cG E         From |b{+-} decay, except as noted                           
  45CA cG RI        From |b{+-} decay branching ratios in Table IV of 1980Hu10,  
@@ -2287,7 +2293,6 @@
  45CA4cG 1968Gr11 cited |DI|g=10-15% for I|g|>2.0 and |DI|g<50% for I|g<2.0.    
  45CA5cG The upper limits are given here.                                       
  45CA cG M,MR      From |g|g(|q) (1969Gr21)                                     
- 45CA CG TI$LABEL=SIGMAG{+Z}(b)                                                 
  45CA cG TI        From 2003ChZS. Elemental |s{-|g}{+Z} assuming                
  45CA2cG abundance=2.09% {I11} (2005TuZX)                                       
  45CA cG E(A)      Weighted ave. (ext.) of 174.27 {I4} (1971BiZH) and 174.01    
@@ -2366,15 +2371,19 @@
  45CAF L FLAG=AD                                                                
  45CA  L     174.26 65/2-                                                       
  45CAF L FLAG=AD                                                                
- 45CA  G 174.23    7 77      12                                 0.0168    4  C  
+ 45CA  G 174.23    7 77      12                                              C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0168 {I4}                                            
  45CAF G FLAG=A                                                                 
  45CA  L    1434.80 73/2-               17 NS     LT                            
  45CAF L FLAG=D                                                                 
- 45CA  G 1260.58   7 18.3    27D+Q                              0.00393   25 C  
+ 45CA  G 1260.58   7 18.3    27D+Q                                           C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00393 {I25}                                          
  45CA cG MR        -0.26 {I8} or -2.0 {I4}                                      
- 45CA  G 1434.72   138.8     13                                 0.00205   19 C  
+ 45CA  G 1434.72   138.8     13                                              C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00205 {I19}                                          
  45CA  L 1878.30   253/2+                                                       
- 45CA  G 1704.01   24                                           0.00109   24    
+ 45CA  G 1704.01   24                                                           
+ 45CA cG $|s{-|g}{+Z}(b)=0.00109 {I24}                                          
  45CAF G FL=174.26                                                              
  45CA  L     1884.4 4                                                           
  45CAF L FLAG=E                                                                 
@@ -2382,16 +2391,21 @@
  45CAF G FLAG=D                                                                 
  45CA  L    1899.98 83/2-                                                       
  45CAF L FLAG=D                                                                 
- 45CA  G 464.96    125.2     8 D+Q                               0.00125  14 C  
+ 45CA  G 464.96    125.2     8 D+Q                                           C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00125 {I14}                                          
  45CA cG MR        -0.01 {I4} or +4.0 {I7}                                      
- 45CA  G 1725.68   7 44      7 D+Q       +0.32    5              0.0090   4  C  
+ 45CA  G 1725.68   7 44      7 D+Q       +0.32    5                          C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0090 {I4}                                            
  45CA cG MR        other: +11 {I5} ruled out by CP (1978Ve06)                   
  45CA  G 1900.20   1211.8    18                                              C  
  45CA  L    2249.13 81/2-                                                       
  45CAF L FLAG=D                                                                 
- 45CA  G 349.11    104.2     6                                   0.00114  11 C  
- 45CA  G 814.51    104.8     7                                   0.00104  10 C  
- 45CA  G 2074.71   9 7.9     12                                  0.00160  15 C  
+ 45CA  G 349.11    104.2     6                                               C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00114 {I11}                                          
+ 45CA  G 814.51    104.8     7                                               C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00104 {I10}                                          
+ 45CA  G 2074.71   9 7.9     12                                              C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00160 {I15}                                          
  45CA  L 2392.5    3 1/2+                                                      ?
  45CAF L FLAG=A                                                                 
  45CA  G 492.5     6 0.1     1                                                 ?
@@ -2423,7 +2437,8 @@
  45CAF G FLAG=D                                                                 
  45CA  G 1026.0    6 0.4     2                                                 ?
  45CAF G FLAG=D                                                                 
- 45CA  G 1169.66   244.0     6                                   0.00088  15 C  
+ 45CA  G 1169.66   244.0     6                                               C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00088 {I15}                                          
  45CA  G 1983.7    4 1.0     3                                                  
  45CAF G FLAG=B                                                                 
  45CA  G 3243.5    3 2.4     4                                                  
@@ -2436,7 +2451,8 @@
  45CAF L FLAG=A                                                                 
  45CA  G 1938.1    5 0.5     1                                                  
  45CAF G FLAG=D                                                                 
- 45CA  G 2403.3    111.0     2                                   0.00086  14    
+ 45CA  G 2403.3    111.0     2                                                  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00086 {I14}                                          
  45CAF G FLAG=AB                                                                
  45CA  L 4467.59   201/2-,3/2-                                                 ?
  45CAF L FLAG=AF                                                                
@@ -2449,7 +2465,8 @@
  45CAF L FLAG=A                                                                 
  45CA  G 2608.2    151.1     6                                                  
  45CAF G FLAG=GJ                                                                
- 45CA  G 3099.3    5 0.9     2                                  0.0013    3     
+ 45CA  G 3099.3    5 0.9     2                                                  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0013 {I3}                                            
  45CAF G FLAG=A                                                                 
  45CA  G 3565.0    3 0.3     2                                                  
  45CAF G FLAG=D                                                                 
@@ -2459,26 +2476,33 @@
  45CAF L FLAG=GH                                                                
  45CA  G 2178      3 0.2     1                                                 ?
  45CAF G FLAG=GJ                                                                
- 45CA  G 2415.2    3 2.2     3                                  0.00067   14    
+ 45CA  G 2415.2    3 2.2     3                                                  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00067 {I14}                                          
  45CAF G FLAG=LM                                                                
- 45CA  G 2799.10   203.4     5                                  0.00077   13    
+ 45CA  G 2799.10   203.4     5                                                  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00077 {I13}                                          
  45CA  G 2947.10   200.3     2                                                 ?
  45CAF G FLAG=J                                                                 
  45CA  G 3576.8    3 1.7     5                                                  
  45CAF G FLAG=B                                                                 
  45CA  G 3631.9    3 0.9     2                                                  
  45CAF G FLAG=BD                                                                
- 45CA  G 3996.10   2210.3    15 [E1]                            0.00220   25 C  
+ 45CA  G 3996.10   2210.3    15 [E1]                                         C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00220 {I25}                                          
  45CAF G FLAG=N                                                                 
  45CA  G 4173.3    3 2.4     4                                                  
  45CAF G FLAG=D                                                                 
- 45CA  G 4573.3    6 4.1     6                                  0.00089   19 C  
+ 45CA  G 4573.3    6 4.1     6                                               C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.00089 {I19}                                          
  45CAF G FLAG=A                                                                 
- 45CA  G 5165.0    3 9.7     15 [E1]                             0.0026   3  C  
+ 45CA  G 5165.0    3 9.7     15 [E1]                                         C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0026 {I3}                                            
  45CAF G FLAG=LMN                                                               
- 45CA  G 5515.0    4 54.3    65 [E1]                             0.0102   8  C  
+ 45CA  G 5515.0    4 54.3    65 [E1]                                         C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0102 {I8}                                            
  45CAF G FLAG=BDN                                                               
- 45CA  G 5979.6    3 10.7    16 [E1]                             0.0020   3  C  
+ 45CA  G 5979.6    3 10.7    16 [E1]                                         C  
+ 45CA cG $|s{-|g}{+Z}(b)=0.0020 {I3}                                            
  45CAF G FLAG=N                                                                 
 
  45CA    44CA(N,G) E=10-60 KEV RES     1971CH56                  08NDS    200802
@@ -2880,7 +2904,7 @@
  45SC  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45SC  Q -2062.1   5 11326.5 196891.5  8 -7936.5 8     2012WA38                 
  45SC cQ $Note: Current evaluation has used the following Q record              
- 45SC cQ $-2062.1   5 {I11323}.0 {I196888}.3  {I8} -7933.6 {I8}     2003Au03    
+ 45SC2cQ $ -2062.1   5 {I11323}.0 {I196888}.3  {I8} -7933.6 {I8}     2003Au03   
  45SC c  Others: see 1992Bu01                                                   
  45SC cG           See (|a,p|g) for unplaced gammas                             
  45SC cG           B(E1)(W.u.), B(E2)(W.u.), B(M2)(W.u.) and                    
@@ -9426,7 +9450,7 @@
  45TI2 H strengths for 301|g, 358.97|g and 586.41|g as they exceeded RUL        
  45TI  Q -7129     8 9531.9  128482.1  20-6296.1 9     2012WA38                 
  45TI cQ $Note: Current evaluation has used the following Q record              
- 45TI cQ -7126     17 {I9528}.6 {I128478}.6  {I20}-6292.9 {I10}    2003Au03     
+ 45TI2cQ -7126     17 {I9528}.6 {I128478}.6  {I20}-6292.9 {I10}    2003Au03     
  45TI cG           See (HI,xn|g) and (|a,n|g) for unplaced gammas               
  45TI cG E,RI      From (|a,n|g), except as noted                               
  45TI cG M,MR      From |g(|q) or n|g(Q) in (|a,n|g) and comparison to RUL,     
@@ -10795,8 +10819,7 @@
  45TI  L       36.7 33/2-              3.1 US     3                             
  45TIF L FLAG=A                                                                 
  45TI  G 36.68     30 100                                                       
- 45TI3 G ECC LT 20 GT 2                                                         
- 45TI cG ECC       From I|g(37|g) and I|g(292|g) measured just above the        
+ 45TI cG $2<|a(exp)<20, from I|g(37|g) and I|g(292|g) measured just above the   
  45TI2cG production threshold for the 330-keV state (1968Je03)                  
  45TIF G FLAG=AB                                                                
  45TI  L       40.1 3 5/2-             11.9 NS    7                             
@@ -11126,7 +11149,7 @@
  45V   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45V   Q -1.237E4  4 1.584E4 191621    8 -5663   8     2012WA38                 
  45V  cQ $Note: Current evaluation has used the following Q record              
- 45V  cQ -1.291E4  501.583e{++}4121620    17 -5622  {I17}    2003Au03           
+ 45V 2cQ -1.291E4  501.583e{++}4121620    17 -5622  {I17}    2003Au03           
  45V  c  All data are from {+24}Mg({+24}Mg,p2n|g), except as noted              
  45V  cG           See |b{++}p decay for unplaced gammas                        
  45V  cG RI        Relative branching ratio from each level                     
@@ -11565,7 +11588,7 @@
  45CR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45CR  Q -1.44E4   SY1.39E4  SY2.69E3  19-6.24E3 5     2012WA38                 
  45CR cQ $Note: Current evaluation has used the following Q record              
- 45CR cQ -13850    SY1.358E+4SY2.14E+3 {I52}-5690   syst    2003Au03            
+ 45CR2cQ -13850    SY1.358E+4SY2.14E+3 {I52}-5690   syst    2003Au03            
  45CR cQ Q-        Estimated uncertainty=590 keV                                
  45CR cQ SN,QA     Estimated uncertainty=510 keV                                
  45CR cQ           Q(|ep)=11.29 MeV {I50}                                       
@@ -11649,7 +11672,7 @@
  45MN  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45MN  Q -1.86E4   SY1.99E4  SY-1.2E3  SY-7.8E3  SY    2012WA38                 
  45MN cQ $Note: Current evaluation has used the following Q record              
- 45MN cQ -18690    SY19590   syst-1060   syst-7330   syst    2003Au03           
+ 45MN2cQ -18690    SY19590   syst-1060   syst-7330   syst    2003Au03           
  45MN cQ Q-        Estimated uncertainty=370 keV                                
  45MN cQ SN        Estimated uncertainty=590 keV                                
  45MN cQ SP        Estimated uncertainty=300 keV                                
@@ -11665,7 +11688,7 @@
  45FE  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 109, 171 (2008)$CUT=30-Oct-2007$     
  45FE  Q                       5.E2    SY              2012WA38                 
  45FE cQ $Note: Current evaluation has used the following Q record              
- 45FE cQ                        109    syst              2003Au03,2005Do20      
+ 45FE2cQ                        109    syst              2003Au03,2005Do20      
  45FE cQ SP        Estimated uncertainty=550 keV                                
  45FE cQ $Q(|ep)=19.75 MeV {I23} (syst)                                         
  45FE cQ $Q(2p)=1154 keV {I16} from 2005Do20. Others: 1130 keV {I40} (2003Au03. 
