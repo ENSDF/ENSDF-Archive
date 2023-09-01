@@ -392,7 +392,7 @@
 179YB  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179YB  Q 2.52E3    SY4.92E3  SY9.7E3   SY-3.E2   SY    2012WA38                 
 179YB cQ $Note: Current evaluation has used the following Q record              
-179YB cQ 2650      syst 4790   SY9590    syst -190   syst    2003Au03           
+179YB2cQ 2650      syst 4790   SY9590    syst -190   syst    2003Au03           
 179YB cQ           Uncertainty in Q(|b{+-}) and S(n) is 300 keV; |DS(p)=500;    
 179YB2cQ |DQ(|a)=500 (2003Au03).                                                
 179YB  L 0.0          (1/2-)           8.0 M     4                              
@@ -407,7 +407,7 @@
 179LU  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179LU  Q 1404      5 6792    6 6656    128.3E2   5     2012WA38                 
 179LU cQ $Note: Current evaluation has used the following Q record              
-179LU cQ 1408       56792    5 {I6655}    11 {I830}    50    2003Au03           
+179LU2cQ 1408       56792    5 {I6655}    11 {I830}    50    2003Au03           
 179LU c  For hfs data and isotope shift data, see 1998Ge13.                     
 179LU cG E,RI      From {+179}Yb |b decay.                                      
 179LU cL E         From (t,|a) for levels observed only in (t,|a); from         
@@ -699,7 +699,7 @@
 179HF  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179HF  Q -105.6    4 6098.99 8 7414.5  211806.3  15    2012WA38                 
 179HF cQ $Note: Current evaluation has used the following Q record              
-179HF cQ -105.6    4 {I6098}.99  {I87417}.9  {I201803}.8  {I15}    2003Au03     
+179HF2cQ -105.6    4 {I6098}.99  {I87417}.9  {I201803}.8  {I15}    2003Au03     
 179HF c  For hfs and/or isotope shift measurements, see 1994An14,               
 179HF2c  1994Ji07, 1994Zi04, 1995Ji15, 1996Zh35, 1997Zh36, 1999Le11.            
 179HF cG E,RI,M,MR From {+178}Hf(n,|g) E=thermal, unless otherwise specified.   
@@ -3150,50 +3150,76 @@
 179HF3c  measured proton spectra at 11 angles (|q=6|' to 67.5|').               
 179HF cL L         From comparison of measured |s(|q) with DWBA calculations.   
 179HF cL E(A)      From |q=25|' spectrum; peak obscured in 30|' spectrum.       
-179HF CL S$LABEL=DS/DW, |mb/sr                                                  
 179HF cL S         d|s/d|W(30|') in |mb/sr, except as noted.                    
 179HF CL BAND(B)   (|n 7/2[514]) BAND.                                          
 179HF CL BAND(D)   (|n 1/2[510]) BAND.                                          
 179HF CL BAND(G)   (|n 3/2[512]) BAND.                                          
 179HF CL BAND(M)   KPI=3/2- [7/2[514]-2+] G-VIBRATIONAL BAND.                   
-179HF  L 214.3                                         0        133       4 B   
+179HF  L 214.3                                         0                    B   
+179HF cL $d|s/d|W,=133 {I4}                                                     
 179HF cL E         energy scale adjusted by 2005Bu07 to give rounded value from 
 179HF2cL Adopted Levels for this state.                                         
 179HFF L FLAG=A                                                                 
-179HF  L 336        2                                  (2)      9         1 B   
+179HF  L 336        2                                  (2)                  B   
+179HF cL $d|s/d|W,=9 {I1}                                                       
 179HF cL L         tentative value from fig. 3.                                 
-179HF  L 376        3                                           2         LED   
-179HF  L 420        2                                           2         LED   
-179HF  L 487        1                                  (2)      8         1 B   
+179HF  L 376        3                                                       D   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 420        2                                                       D   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 487        1                                  (2)                  B   
+179HF cL $d|s/d|W,=8 {I1}                                                       
 179HF cL L         tentative value from fig. 3.                                 
-179HF  L 662        2                                           4         1 B   
-179HF  L 682        2                                           3         1 D   
-179HF  L 790        2                                           1         LEG   
-179HF  L 860        4                                           2         LEB   
-179HF  L 939        3                                           2         LEG   
-179HF  L 1030       2                                           1         LEG   
-179HF  L 1074       2                                  0        14        1     
-179HF  L 1164       2                                           1         LE    
-179HF  L 1185       2                                           1.4       5     
+179HF  L 662        2                                                       B   
+179HF cL $d|s/d|W,=4 {I1}                                                       
+179HF  L 682        2                                                       D   
+179HF cL $d|s/d|W,=3 {I1}                                                       
+179HF  L 790        2                                                       G   
+179HF cL $d|s/d|W,=1 {ILE}                                                      
+179HF  L 860        4                                                       B   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 939        3                                                       G   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 1030       2                                                       G   
+179HF cL $d|s/d|W,=1 {ILE}                                                      
+179HF  L 1074       2                                  0                        
+179HF cL $d|s/d|W,=14 {I1}                                                      
+179HF  L 1164       2                                                           
+179HF cL $d|s/d|W,=1 {ILE}                                                      
+179HF  L 1185       2                                                           
+179HF cL $d|s/d|W,=1.4 {I5}                                                     
 179HF  L 1313       2                                                           
 179HF cL E,L       observed peak includes L=0 g.s. group arising from {+180}Hf  
 179HF2cL impurity. Deviation of |s(|q) from L=0 shape implies L|=0 for this     
 179HF3cL level.                                                                 
-179HF  L 1375       2                                  0        26        2     
-179HF  L 1405       2                                           4         1 M   
-179HF  L 1434       2                                  0        16        2     
-179HF  L 1498       2                                  0        31        2     
-179HF  L 1529       3                                  0        9         2     
-179HF  L 1558       3                                           10        LEA   
-179HF  L 1588       3                                           2         LEA   
-179HF  L 1604       3                                           4         1 A   
-179HF  L 1641       3                                           6         1 A   
-179HF  L 1656       3                                           2         LEA   
-179HF  L 1689       3                                  2        11        1 A   
+179HF  L 1375       2                                  0                        
+179HF cL $d|s/d|W,=26 {I2}                                                      
+179HF  L 1405       2                                                       M   
+179HF cL $d|s/d|W,=4 {I1}                                                       
+179HF  L 1434       2                                  0                        
+179HF cL $d|s/d|W,=16 {I2}                                                      
+179HF  L 1498       2                                  0                        
+179HF cL $d|s/d|W,=31 {I2}                                                      
+179HF  L 1529       3                                  0                        
+179HF cL $d|s/d|W,=9 {I2}                                                       
+179HF  L 1558       3                                                       A   
+179HF cL $d|s/d|W,=10 {ILE}                                                     
+179HF  L 1588       3                                                       A   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 1604       3                                                       A   
+179HF cL $d|s/d|W,=4 {I1}                                                       
+179HF  L 1641       3                                                       A   
+179HF cL $d|s/d|W,=6 {I1}                                                       
+179HF  L 1656       3                                                       A   
+179HF cL $d|s/d|W,=2 {ILE}                                                      
+179HF  L 1689       3                                  2                    A   
+179HF cL $d|s/d|W,=11 {I1}                                                      
 179HF cL           Probable configuration K|p=11/2- (7/2[514]+ 2+) |g vibration 
 179HF2cL bandhead.                                                              
-179HF  L 1761       3                                           4         1     
-179HF  L 1816       4                                           3         1     
+179HF  L 1761       3                                                           
+179HF cL $d|s/d|W,=4 {I1}                                                       
+179HF  L 1816       4                                                           
+179HF cL $d|s/d|W,=3 {I1}                                                       
 
 179HF    178HF(N,G) E=THERMAL          1989RI03,1976BE23         09NDS    200902
 179HF  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
@@ -5845,7 +5871,7 @@
 179TA  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179TA  Q -1062     157.83E3  SY5211.1  5 2382.9  10    2012WA38                 
 179TA cQ $Note: Current evaluation has used the following Q record              
-179TA cQ -1063     167930    155211.0  {I4} 2379.5   9    2003Au03              
+179TA2cQ -1063     167930    155211.0  {I4} 2379.5   9    2003Au03              
 179TA c  {U Other reactions}:                                                   
 179TA c  Fragmentation of 1 GeV/nucleon {+208}Pb (2001Pf03, 2002Pf01):          
 179TA c  Be target, fragment mass analyzer, Ge detector array; observed         
@@ -8372,7 +8398,7 @@
 179W   H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179W   Q -2.71E3   3 6959    215.99E3  SY2762    15    2012WA38                 
 179W  cQ $Note: Current evaluation has used the following Q record              
-179W  cQ -2717     296959    226085    222755    16    2003Au03                 
+179W 2cQ -2717     296959    226085    222755    16    2003Au03                 
 179W  c  {U Other reactions}:                                                   
 179W  c                                                                         
 179W  c  Fragmentation of 1 GeV/nucleon {+208}Pb (2000PoZY, 2000Sc32, 2000Wo13, 
@@ -11286,7 +11312,6 @@
 179W 2cL for which d|s/d|W(90|')|>20 |mb/sr.                                    
 179W 3cL Energies for 222, 305, 318, 430, 508, 532, 533 levels are taken by     
 179W 4cL 1972Ca01 from conversion electron measurements of 1968Ha39.            
-179W  CL S$LABEL=DS/DW(90 DEG)                                                  
 179W  cL S         d|s/d|W for (d,t) at 90|' in |mb/sr (1972Ca01).              
 179W 2cL For well-resolved lines, the uncertainty in relative cross sections    
 179W 3cL is |+10%; absolute uncertainties are |+20% for d|s/d|W>20 |mb/sr, up   
@@ -11302,32 +11327,52 @@
 179W 2cL Tentative assignment (1972Ca01).                                       
 179W  CL BAND(J)   5/2[512] BAND.                                               
 179W  CL BAND(X)   9/2[624] CORIOLIS-MIXED BAND.                                
-179W   L 0.0          7/2-                                      3         APZ   
-179W   L 222          1/2-                                      183         V   
-179W   L 305          3/2-                                      41          V   
-179W   L 318          5/2-                                      44          V   
-179W   L 390       AP                                           5         AP    
-179W   L 430          5/2-                                      9           J   
-179W   L 468       3  13/2+                                     28          X   
+179W   L 0.0          7/2-                                                  Z   
+179W  cL $d|s/d|W(90=3 {IAP}                                                    
+179W   L 222          1/2-                                                  V   
+179W  cL $d|s/d|W(90=183                                                        
+179W   L 305          3/2-                                                  V   
+179W  cL $d|s/d|W(90=41                                                         
+179W   L 318          5/2-                                                  V   
+179W  cL $d|s/d|W(90=44                                                         
+179W   L 390       AP                                                           
+179W  cL $d|s/d|W(90=5 {IAP}                                                    
+179W   L 430          5/2-                                                  J   
+179W  cL $d|s/d|W(90=9                                                          
+179W   L 468       3  13/2+                                                 X   
+179W  cL $d|s/d|W(90=28                                                         
 179W 2 L FLAG=B                                                                 
-179W   L 508          7/2-                                      56          V   
-179W   L 532          7/2-                                      115         J   
+179W   L 508          7/2-                                                  V   
+179W  cL $d|s/d|W(90=56                                                         
+179W   L 532          7/2-                                                  J   
+179W  cL $d|s/d|W(90=115                                                        
 179W 2 L FLAG=A                                                                 
 179W  cL           d|s/d|W is for 532+533 doublet.                              
 179W   L 533          9/2-                                                  V   
 179W 2 L FLAG=A                                                                 
 179W  cL           See comment on d|s/d|W for 532 level.                        
-179W   L 560       AP                                           4         AP    
-179W   L 689          3/2-                                      11          I   
-179W   L 722                                                    6               
-179W   L 748                                                    11              
-179W   L 788          5/2-                                      13          I   
-179W   L 816       AP 11/2-                                     4         APV   
-179W   L 914       AP                                           18        AP    
-179W   L 958       6                                            32              
-179W   L 1031                                                   7               
-179W   L 1073      AP                                           28              
-179W   L 1295      AP                                           8               
+179W   L 560       AP                                                           
+179W  cL $d|s/d|W(90=4 {IAP}                                                    
+179W   L 689          3/2-                                                  I   
+179W  cL $d|s/d|W(90=11                                                         
+179W   L 722                                                                    
+179W  cL $d|s/d|W(90=6                                                          
+179W   L 748                                                                    
+179W  cL $d|s/d|W(90=11                                                         
+179W   L 788          5/2-                                                  I   
+179W  cL $d|s/d|W(90=13                                                         
+179W   L 816       AP 11/2-                                                 V   
+179W  cL $d|s/d|W(90=4 {IAP}                                                    
+179W   L 914       AP                                                           
+179W  cL $d|s/d|W(90=18 {IAP}                                                   
+179W   L 958       6                                                            
+179W  cL $d|s/d|W(90=32                                                         
+179W   L 1031                                                                   
+179W  cL $d|s/d|W(90=7                                                          
+179W   L 1073      AP                                                           
+179W  cL $d|s/d|W(90=28                                                         
+179W   L 1295      AP                                                           
+179W  cL $d|s/d|W(90=8                                                          
 
 179W     181TA(P,3NG), 177HF(A,2NG)    1975ME21,1986BO17         09NDS    200902
 179W   H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
@@ -11706,7 +11751,7 @@
 179RE  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179RE  Q -3.57E3   3 9.00E3  4 3.46E3  3 3.40E3  4     2012WA38                 
 179RE cQ $Note: Current evaluation has used the following Q record              
-179RE cQ -3570     309000    403459    293400    40    2003Au03                 
+179RE2cQ -3570     309000    403459    293400    40    2003Au03                 
 179RE cG E,RI      From {+165}Ho({+18}O,4n|g), {+170}Er({+14}N,5n|g), unless    
 179RE2cG otherwise specified.                                                   
 179RE cG M         From {+181}Ta(|a,6n|g), based on |g(|q) and band structure,  
@@ -13752,7 +13797,7 @@
 179OS  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179OS  Q -4940     207547    224.65E3  4 4.19E3  4     2012WA38                 
 179OS cQ $Note: Current evaluation has used the following Q record              
-179OS cQ -4943     217545    244660    304190    30    2003Au03                 
+179OS2cQ -4943     217545    244660    304190    30    2003Au03                 
 179OS cG E         Unless noted to the contrary, E|g is taken from              
 179OS2cG ({+16}O,4n|g) if uncertainty is 0.3 keV, from ({+34}S,5n|g) if         
 179OS3cG uncertainty is 0.5 keV and from ({+30}Si,5n|g) if uncertainty is       
@@ -15846,7 +15891,7 @@
 179IR  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179IR  Q -5811     139899    221824    174.78E3  3     2012WA38                 
 179IR cQ $Note: Current evaluation has used the following Q record              
-179IR cQ -5814     149897    231820    204786    30    2003Au03                 
+179IR2cQ -5814     149897    231820    204786    30    2003Au03                 
 179IR c  Production: {+165}Ho({+22}Ne,8n) and {+165}Ho({+20}Ne,6n);             
 179IR2c  identified through its descendant nuclei {+179}Os and {+179}Re.        
 179IR cG E,RI      From (HI,xn|g), except as noted.                             
@@ -16891,7 +16936,7 @@
 179PT  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179PT  Q -7279     158342    133305    225412    10    2012WA38                 
 179PT cQ $Note: Current evaluation has used the following Q record              
-179PT cQ -7312     198337    143301    225416    10    2003Au03                 
+179PT2cQ -7312     198337    143301    225416    10    2003Au03                 
 179PT cQ QA        |a decay feeds the 1/2- 102 level of {+175}Os.               
 179PT2cQ There is a problem of discrepant E|a measurements for {+179}Pt |a      
 179PT3cQ decay: [E|a data are: 5150 {I10} (1966Si08; identification based       
@@ -17449,7 +17494,7 @@
 179AU  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179AU  Q -8.06E3   3 1.073E4 6 280     165981    5     2012WA38                 
 179AU cQ $Note: Current evaluation has used the following Q record              
-179AU cQ -8030     3010700   60 {I243}    206052    18    2003Au03              
+179AU2cQ -8030     3010700   60 {I243}    206052    18    2003Au03              
 179AU c  {U Other Reactions:}                                                   
 179AU c  {+89}Y({+90}Zr,|g), E({+90}Zr)=352 MeV (346 MeV mid-target)            
 179AU2c  (2003Ca14): fragment mass analyzer with position-sensitive             
@@ -18035,7 +18080,7 @@
 179HG  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179HG  Q -8.64E3   5 8.68E3  3 1.89E3  7 6.35E3  3     2012WA38                 
 179HG cQ $Note: Current evaluation has used the following Q record              
-179HG cQ -8620     50 {I8680}   30 {I1880}   60 {I6344}   30    2003Au03        
+179HG2cQ -8620     50 {I8680}   30 {I1880}   60 {I6344}   30    2003Au03        
 179HG c  Production: {+103}Rh({+78}Kr,pn|g), E=340, 380 MeV (1997Ca16);         
 179HG2c  {+90}Zr({+90}Zr,n|g), E=369, 380 MeV (2002Ko09); |a-decay daughter of  
 179HGxc  {+183}Pb.                                                              
@@ -18706,7 +18751,7 @@
 179TL  H TYP=FUL$AUT=Coral M. BAGLIN$CIT=NDS 110, 265 (2009)$CUT=15-Nov-2008$   
 179TL  Q -1.033E4  9 1.156E4 SY-7.5E2  5 6710    5     2012WA38                 
 179TL cQ $Note: Current evaluation has used the following Q record              
-179TL cQ -10.300   syst 11.62E3SY -730   506718     8    2003Au03               
+179TL2cQ -10.300   syst 11.62E3SY -730   506718     8    2003Au03               
 179TL cQ           Uncertainty is 200 keV and 120 keV in Q(|b{+-}) and S(n),    
 179TL2cQ respectively (2003Au03).                                               
 179TL cQ QA        E|a=6569 {I10} implies Q(|a)=6719 {I10} (cf. Q(|a)=6718 {I8} 
@@ -18759,7 +18804,7 @@
 179PB  H TYP=FUL$AUT=F.G. Kondev$CUT=25-Feb-2010$CIT=ENSDF$                     
 179PB  Q             9.59E3  8 4.5E2   SY7598    20    2012WA38                 
 179PB cQ $Note: Current evaluation has used the following Q record              
-179PB cQ              9636   syst  533   syst  7598   21   2003Au03,2010An01    
+179PB2cQ              9636   syst  533   syst  7598   21   2003Au03,2010An01    
 179PB cQ QA$7598 keV {I21} from E|a=7350 keV {I20} to the 80-keV state in       
 179PB2cQ 2010An01. Q(|a)=7567 keV {i220} in 2003Au03.                           
 179PB c  Production: {+144}Sm({+40}Ca,5n), E=232 MeV (2010An01), with a         
