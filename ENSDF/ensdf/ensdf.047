@@ -274,7 +274,7 @@
  47S   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47S   Q 1.75E4    SY7.E2    SY2.27E4  SY-1.81E4 SY    2012WA38                 
  47S  cQ $Note: Current evaluation has used the following Q record              
- 47S  cQ 18520     syst 4890   syst                        2003Au03             
+ 47S 2cQ 18520     syst 4890   syst                        2003Au03             
  47S  cQ Q-        Estimated uncertainty=1000 keV.                              
  47S  cQ SN        Estimated uncertainty=1920 keV.                              
  47S  cQ           Q(|b{+-}n)=1.464 MeV {I108} (syst)                           
@@ -290,7 +290,7 @@
  47CL  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47CL  Q 1.51E4    SY4.4E3   SY1.74E4  SY-1.72E4 SY    2012WA38                 
  47CL cQ $Note: Current evaluation has used the following Q record              
- 47CL cQ 15390     syst 3880   syst 18500  syst              2003Au03           
+ 47CL2cQ 15390     syst 3880   syst 18500  syst              2003Au03           
  47CL cQ Q-        Estimated uncertainty=600 keV                                
  47CL cQ SN        Estimated uncertainty=930 keV                                
  47CL cQ SP        Estimated uncertainty=920 keV                                
@@ -313,7 +313,7 @@
  47AR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47AR  Q 1.050E4   9 3.55E3  8 1.869E4 19-1.544E49     2012WA38                 
  47AR cQ $Note: Current evaluation has used the following Q record              
- 47AR cQ 9.79E3    10 {I4}.26E3 11 {I18}.49E3  72            2003Au03           
+ 47AR2cQ 9.79E3    10 {I4}.26E3 11 {I18}.49E3  72            2003Au03           
  47AR cQ           Q(|b{+-}n)=1.44 MeV {I10} (syst)                             
  47AR cQ           Q(2|b{+-})=16.43 MeV {I10} (syst)                            
  47AR cQ           |D=-25.3 MeV {I2} (2006Ga30. {+2}H({+46}Ar,{+47}Ar) E=10     
@@ -380,26 +380,32 @@
  47AR5c  spectrometer.                                                          
  47AR c  All data from 2006Ga28. See 2006Ga30 for {+46}Ar(n,|g) capture rate    
  47AR2c  based on these data.                                                   
- 47AR CL S$LABEL=C2S'                                                           
  47AR cL S(A)$See 2006Ga30 for C{+2}S results based on different assumptions    
- 47AR  L 0.0                                           1        2.44      20    
- 47AR  L 1130      75                                  1        1.62      12    
- 47AR  L 1740      95                                  3        1.36      16    
- 47AR  L 2655      80                                  3,(4)    1.32      18    
+ 47AR  L 0.0                                           1                        
+ 47AR cL $C{+2}S'=2.44 {I20}                                                    
+ 47AR  L 1130      75                                  1                        
+ 47AR cL $C{+2}S'=1.62 {I12}                                                    
+ 47AR  L 1740      95                                  3                        
+ 47AR cL $C{+2}S'=1.36 {I16}                                                    
+ 47AR  L 2655      80                                  3,(4)                    
+ 47AR cL $C{+2}S'=1.32 {I18}                                                    
  47ARF L FLAG=A                                                                 
- 47AR  L 3335      80                                  3,(4)    2.58      18    
+ 47AR  L 3335      80                                  3,(4)                    
+ 47AR cL $C{+2}S'=2.58 {I18}                                                    
  47ARF L FLAG=A                                                                 
- 47AR  L 3985      85                                  4,(3)    3.40      40    
+ 47AR  L 3985      85                                  4,(3)                    
+ 47AR cL $C{+2}S'=3.40 {I40}                                                    
  47ARF L FLAG=A                                                                 
  47AR  L 4790      95                                                           
- 47AR  L 5500      85                                  4        2.10      10    
+ 47AR  L 5500      85                                  4                        
+ 47AR cL $C{+2}S'=2.10 {I10}                                                    
  47AR  L 6.20E3    10                                                           
 
  47K     ADOPTED LEVELS, GAMMAS                                  07NDS    200705
  47K   H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47K   Q 6631      3 8369.4  161.327E4 4 -1.381E410    2012WA38                 
  47K  cQ $Note: Current evaluation has used the following Q record              
- 47K  cQ 6644      8 {I8349}    1613270   40              2003Au03              
+ 47K 2cQ 6644      8 {I8349}    1613270   40              2003Au03              
  47K  cG           See |b{+-} decay for unplaced gammas                         
  47K  cG E,RI      From |b{+-} decay, except as noted.                          
  47K  cG E(A)      From {+48}Ca({+48}Ca,X|g)                                    
@@ -1926,7 +1932,7 @@
  47SC  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47SC  Q 600.8     2010646.5 218486.2  13-10185.220    2012WA38                 
  47SC cQ $Note: Current evaluation has used the following Q record              
- 47SC cQ 600.3     1910646.3 {I20} 8486.0 {I12}-10164     9  2003Au03           
+ 47SC2cQ 600.3     1910646.3 {I20} 8486.0 {I12}-10164     9  2003Au03           
  47SC cQ Q-        Other: 599.2 {I10} from the current {+47}Sc |b{+-} decay     
  47SCxcQ scheme.                                                                
  47SC cG BM1W      See 1975Vi02 for primary |g B(M1)'s.                         
@@ -5623,7 +5629,6 @@
  47TI cG E         From 1969Te01, except as noted                               
  47TI cG RI        Relative photon intensity from 1972Kn07, except as noted     
  47TI cG M,MR      From |g|g(|q) assuming primary |g is E1                      
- 47TI CG TI$LABEL=SIGMAG{+Z}(b)                                                 
  47TI cG TI        From 2003ChZS. Elemental |s{-|g}{+Z} assuming                
  47TI2cG abundance=8.25% {I2} (2005TuZX)                                        
  47TI cG E(A)      From 2003ChZS. Others: 158.6 {I4}, 242 {I3}, 1391.5 {I5},    
@@ -5685,11 +5690,13 @@
  47TIF G FLAG=D                                                                 
  47TI  L 0.0         5/2-                                                       
  47TI  L 159.27     47/2-                                                       
- 47TI  G 159.27    4 30                                         0.0090    8  C  
+ 47TI  G 159.27    4 30                                                      C  
+ 47TI cG $|s{-|g}{+Z}(b)=0.0090 {I8}                                            
  47TIF G FLAG=A                                                                 
  47TI  L 1252.6    20                                                           
  47TI  L 1549.47   103/2-                                                       
- 47TI  G 1390.33   1015                                         0.0076    7     
+ 47TI  G 1390.33   1015                                                         
+ 47TI cG $|s{-|g}{+Z}(b)=0.0076 {I7}                                            
  47TI cG RI        from I|g(1556|g)=8.7 (1972Kn07) and                          
  47TI2cG I|g(1556|g)/I|g(1396|g)=1/1.75 (1969Te01) (evaluator).                 
  47TIF G FL=159.27                                                              
@@ -5700,11 +5707,13 @@
  47TI cG MR        +0.5 {I3} or +3.6 {I30}                                      
  47TIF G FLAG=E                                                                 
  47TI  L 1793.37   141/2-                                                       
- 47TI  G 244.27    161.5                                        0.0017    4 @   
+ 47TI  G 244.27    161.5                                                    @   
+ 47TI cG $|s{-|g}{+Z}(b)=0.0017 {I4}                                            
  47TI cG RI        from I|g(doublet)=3.0 and adopted                            
  47TIxcG I|g(244|g)/I|g(1794|g)=0.491 {I23}                                     
  47TIF G FLAG=A                                                                 
- 47TI  G 1633.0    3                                            0.0021    5     
+ 47TI  G 1633.0    3                                                            
+ 47TI cG $|s{-|g}{+Z}(b)=0.0021 {I5}                                            
  47TIF G FL=159.27                                                              
  47TIF G FLAG=AF                                                                
  47TI  G 1793.4    4 3.2                                                     C  
@@ -5763,7 +5772,8 @@
  47TIF G FLAG=J                                                                 
  47TI  G 4959      5 4.6                                                        
  47TIF G FLAG=M                                                                 
- 47TI  G 5204.0    6 3.6                                        0.0059    12 C  
+ 47TI  G 5204.0    6 3.6                                                     C  
+ 47TI cG $|s{-|g}{+Z}(b)=0.0059 {I12}                                           
  47TIF G FLAG=AEOP                                                              
  47TI  G 5328      5 2.8                                                     C  
  47TI  G 5700        0.9                                                        
@@ -5780,9 +5790,11 @@
  47TI  G 7063      4                                                            
  47TIF G FL=1817                                                                
  47TIF G FLAG=J                                                                 
- 47TI  G 7086.8    4 12                                         0.0060    8  C  
+ 47TI  G 7086.8    4 12                                                      C  
+ 47TI cG $|s{-|g}{+Z}(b)=0.0060 {I8}                                            
  47TIF G FLAG=AOP                                                               
- 47TI  G 7330.28   23 9.5                                       0.0078    8  C  
+ 47TI  G 7330.28   23 9.5                                                    C  
+ 47TI cG $|s{-|g}{+Z}(b)=0.0078 {I8}                                            
  47TIF G FLAG=AOP                                                               
  47TI  G 7627      2                                                            
  47TIF G FLAG=J                                                                 
@@ -11795,10 +11807,10 @@
  47V 2c  telescopes. FWHM|?250 keV. DWBA                                        
  47V  cL E         From ({+3}He,d) (1967Ro13)                                   
  47V  cL J         Assumed by 1973Ma01 for analysis                             
- 47V  CL S$LABEL=C2S'                                                           
  47V  cL S         From 1973Ma01                                                
  47V   L 0.0                                                                   S
- 47V   L 147       127/2                               4        4.3             
+ 47V   L 147       127/2                               4                        
+ 47V  cL $C{+2}S'=4.3                                                           
  47V  cL           Only this state was populated with appreciable strength in   
  47V 2cL the work of 1973Ko01.                                                  
  47V  cL L         from 1973Ko01                                                
@@ -11806,8 +11818,10 @@
  47V 2cL N=d|s/d|W(exp,max)/(N({+3}He,d)C{+2}S({+15}N g.s.)(d|s/d|W(max,RDRC))) 
  47V 3cL assuming n({+3}He,d)=2.0 and C{+2}s({+15}n g.s.)=2.0. 1973Ma01 found   
  47V 4cL that their data agreed with ({+3}He,d) best if N=3.75.                 
- 47V   L 2083      153/2                                        2.4             
- 47V   L 2548      157/2                                        5.4             
+ 47V   L 2083      153/2                                                        
+ 47V  cL $C{+2}S'=2.4                                                           
+ 47V   L 2548      157/2                                                        
+ 47V  cL $C{+2}S'=5.4                                                           
  47V  cL J         5/2 assumption of 1967Ro13 does not give reasonable C{+2}S   
 
  47V     47TI(P,N),(P,NG)              1975TH10,1974SC25         07NDS    200705
@@ -11972,7 +11986,7 @@
  47CR  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47CR  Q -1.200E4  4 13159   224775    7 -7665   10    2012WA38                 
  47CR cQ $Note: Current evaluation has used the following Q record              
- 47CR cQ -12300    syst 13156  {I24} 4774   14 -7662  {I16}    2003Au03         
+ 47CR2cQ -12300    syst 13156  {I24} 4774   14 -7662  {I16}    2003Au03         
  47CR cQ Q-        Estimated uncertainty=160 keV                                
  47CR cQ           Other: 2000HaZY                                              
  47CR c  The level scheme of 1998Be69 in {+10}B({+40}Ca,p2n|g) and that of      
@@ -12491,7 +12505,7 @@
  47MN  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47MN  Q -1.50E4   SY1.77E4  SY3.8E2   4 -7.07E3 6     2012WA38                 
  47MN cQ $Note: Current evaluation has used the following Q record              
- 47MN cQ -15640    SY17960   syst 80     syst-6660   syst    2003Au03           
+ 47MN2cQ -15640    SY17960   syst 80     syst-6660   syst    2003Au03           
  47MN cQ Q-        Estimated uncertainty=310 keV                                
  47MN cQ SN        Estimated uncertainty=190 keV                                
  47MN cQ SP        Estimated uncertainty=160 keV                                
@@ -12544,7 +12558,7 @@
  47FE  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47FE  Q -1.74E4   SY1.63E4  SY1.9E3   SY-7.7E3  SY    2012WA38                 
  47FE cQ $Note: Current evaluation has used the following Q record              
- 47FE cQ -17.33E+3 SY15.45E+3syst 1.54e{++}3syst-6.92e{++}3syst    2003Au03     
+ 47FE2cQ -17330 SY15.45E+3syst 1.54e{++}3syst-6.92e{++}3syst    2003Au03        
  47FE cQ Q-        Estimated uncertainty=0.57 MeV                               
  47FE cQ SN        Estimated uncertainty=0.44 MeV                               
  47FE cQ SP        Estimated uncertainty=0.28 MeV                               
@@ -12572,7 +12586,7 @@
  47CO  H TYP=FUL$AUT=T. W. BURROWS$CIT=NDS 108, 923 (2007)$CUT=20-Feb-2007$     
  47CO  Q                       -2.0E3  SY              2012WA38                 
  47CO cQ $Note: Current evaluation has used the following Q record              
- 47CO cQ                       -2.66e{++}3syst              2003Au03            
+ 47CO2cQ                       -2.66e{++}3syst              2003Au03            
  47CO cQ SP        Estimated uncertainty=0.62 MeV                               
  47CO cQ           S(2p)=-1.24 MeV {I59} (2003Au03. Systematics)                
  47CO c  2003Au02 suggest J|p(g.s.)=7/2- from systematics                       
