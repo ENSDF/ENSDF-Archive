@@ -958,7 +958,7 @@
  76CU  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 74,63 (1995)$CUT=22-Dec-1994$         
  76CU  Q 11327     7 4576    7 1.40E4  SY-1.36E4 SY    2012WA38                 
  76CU cQ $Note: Current evaluation has used the following Q record              
- 76CU cQ 11300     syst 4230   syst 13870  syst              1993Au05           
+ 76CU2cQ 11300     syst 4230   syst 13870  syst              1993Au05           
  76CU cQ           Uncertainties are 610 for Q(|b{+-}), 780 for S(n), 1000 for  
  76CUxcQ S(p)                                                                   
  76CU c  Q(|b{+-}n)=3660 {I600} (syst 1993Au05)                                 
@@ -1001,7 +1001,7 @@
  76ZN cG E(A)$The ordering of the 1053|g-464|g cascade is not established       
  76ZN  Q 3993.6    257815.4  2515121   3 -10502  3     2012WA38                 
  76ZN cQ $Note: Current evaluation has used the following Q record              
- 76ZN cQ $ 4160     80 {I7}.65E3 14 {I14}.76E352-9.79E3 48    1993Au05          
+ 76ZN2cQ $ 4160     80 {I7}.65E3 14 {I14}.76E352-9.79E3 48    1993Au05          
  76ZN PN                                                                     6  
  76ZN  L   0.0        0+                 5.7 S   3                              
  76ZN2 L  %B-=100                                                               
@@ -1109,7 +1109,7 @@
  76GA cL E$From least-squares fit to E|g's                                      
  76GA  Q 6916.3    205903    4 11027   3 -8938.6 24    2012WA38                 
  76GA cQ $Note: Current evaluation has used the following Q record              
- 76GA cQ $ 7010     90 {I5810}   90 {I11}.02E311 -8.72E322    1993Au05          
+ 76GA2cQ $ 7010     90 {I5810}   90 {I11}.02E311 -8.72E322    1993Au05          
  76GA cL J(A)$|g to/from 1+. log| {Ift} value (considered only approximate for  
  76GA2cL this level) from 0+ suggests J=0,1                                     
  76GA PN                                                                     6  
@@ -1408,7 +1408,7 @@
  76GE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 74,63 (1995)$CUT=22-Dec-1994$         
  76GE  Q -921.5    9 9427.24 5 12037.3 25-7492.3 22    2012WA38                 
  76GE cQ $Note: Current evaluation has used the following Q record              
- 76GE cQ -923.3    9  {I9428}.3 {I5}  12038  {I7}  -7511  {I6}     1993Au05     
+ 76GE2cQ -923.3    9  {I9428}.3 {I5}  12038  {I7}  -7511  {I6}     1993Au05     
  76GE cQ           Q(|b-|b{+-})=2038.6 {I3} (1991Hy01), 2038.7 {I5} (1993Au05)  
  76GE  XA76GA B- DECAY (32.6 S)                                                 
  76GE  XB74GE(T,P)                                                              
@@ -2252,7 +2252,6 @@
  76GE8c  for O+ states                                                          
  76GE c  Others:                                                                
  76GE c  1979Le07: E=17 MeV. Measurements agree with those given by 1978Mo24    
- 76GE CL S$LABEL=SIGMA(ABSOLUTE) (MILLI B/SR) AT 4.1 DEG (C.M.) (1984Mo07)      
  76GE t    ---------------------------------------------------                  
  76GE t                          Cross section data                             
  76GE t      Level   d|s/d|W (max)  |S(d|s/d|W)                                 
@@ -2285,31 +2284,37 @@
  76GE t    3798             <9                                                  
  76GE t    3890             91                                                  
  76GE t   -------------------------------------------------------               
- 76GE  L    0                                            0       4.58     10    
+ 76GE  L    0                                            0                      
+ 76GE cL $|s(ABSOLUTE)=4.58 {I10}                                               
  76GE  L  562      5                                     2                      
  76GE  L 1109      5                                     2                      
  76GE  L 1411      5                                     4                      
  76GE cL           |s(|q) data indicate contribution from (1g7/2){+2}           
- 76GE  L 1911      5                                     0       0.229          
+ 76GE  L 1911      5                                     0                      
+ 76GE cL $|s(ABSOLUTE)=0.229                                                    
  76GE  L 2017      5                                    (4)                     
  76GE  L 2502      5                                     2                      
  76GE  L 2693      5                                     3                      
  76GE  L 2733      5                                     4                      
  76GE  L 2766      5                                     2                      
  76GE  L 2841      5                                     2                      
- 76GE  L 2901      5                                     0       0.097          
+ 76GE  L 2901      5                                     0                      
+ 76GE cL $|s(ABSOLUTE)=0.097                                                    
  76GE  L 2957      5                                     5                      
  76GE  L 2995      5                                     4                      
  76GE  L 3040      5                                     2                      
  76GE  L 3142      5                                     2                      
  76GE  L 3191      5                                    (2,3)                   
  76GE  L 3231      5                                     4                      
- 76GE  L 3314      5                                             0.011          
+ 76GE  L 3314      5                                                            
+ 76GE cL $|s(ABSOLUTE)=0.011                                                    
  76GE cL           Mixture of L=0,1 and L=3,4 components indicate a doublet     
  76GE  L 3393      5                                    (4)                     
- 76GE  L 3472      5                                             0.114          
+ 76GE  L 3472      5                                                            
+ 76GE cL $|s(ABSOLUTE)=0.114                                                    
  76GE cL           Fitted by L=1 alone or by a mixture of L=0 and higher L's    
- 76GE  L 3539      5                                             0.140          
+ 76GE  L 3539      5                                                            
+ 76GE cL $|s(ABSOLUTE)=0.140                                                    
  76GE cL           Mixture of L=0,1 and L=3,4 components indicate a doublet     
  76GE  L 3648      5                                    (2)                     
  76GE  L 3718      10                                                           
@@ -2843,7 +2848,7 @@
  76AS cG E(B)$Seen in (p,n|g) only                                              
  76AS  Q 2960.6    9 7328.50 7 7723.4  9 -6128.0 13    2012WA38                 
  76AS cQ $Note: Current evaluation has used the following Q record              
- 76AS cQ 2962.0    8 {I7328}.44 {I7} 7722.6  {I10}-6130.0 {I25}    1993Au05     
+ 76AS2cQ 2962.0    8 {I7328}.44 {I7} 7722.6  {I10}-6130.0 {I25}    1993Au05     
  76AS PN                                                                     6  
  76AS  L    0.0        2-               26.24 H  9                              
  76ASX L XREF=ABCDE$                                                            
@@ -4981,7 +4986,7 @@
  76SE2cL band parameters are: E0=2514.8, A=15.3, B=0.072                        
  76SE  Q -4963     1011153.797 9506.7  9 -5090.968     2012WA38                 
  76SE cQ $Note: Current evaluation has used the following Q record              
- 76SE cQ $ -4963    9 {I11154}.07299508.1  {I8} -5090.9 {I6}     1993Au05       
+ 76SE2cQ $ -4963    9 {I11154}.07299508.1  {I8} -5090.9 {I6}     1993Au05       
  76SE PN                                                                     6  
  76SE  L    0.0       0+                 STABLE                             A   
  76SEX L XREF=ABCDEFHIJKLMNOPQRS$                                               
@@ -7961,7 +7966,7 @@
  76BR2cL band defined by 1017-941-759 cascade with J(989)=5,6,7-                
  76BR  Q -1275     119253    115409    10-4484   11    2012WA38                 
  76BR cQ $Note: Current evaluation has used the following Q record              
- 76BR cQ -1311     14 {I9221}   16 {I5409}   9  -4484  {I10}    1993Au05        
+ 76BR2cQ -1311     14 {I9221}   16 {I5409}   9  -4484  {I10}    1993Au05        
  76BR PN                                                                     6  
  76BR  L    0.0       1-                16.2 H   2                          C   
  76BRX L XREF=ABCD$                                                             
@@ -9115,7 +9120,7 @@
  76KR CL BAND(G)$ KPI=0+, B-BAND                                                
  76KR  Q -8535     5 12762   9 7196    6 -3571   5     2012WA38                 
  76KR cQ $Note: Current evaluation has used the following Q record              
- 76KR cQ -8500     13 {I12808}  16 {I7128}   17-3508   16    1993Au05           
+ 76KR2cQ -8500     13 {I12808}  16 {I7128}   17-3508   16    1993Au05           
  76KR PN                                                                     6  
  76KR  L    0.0       0+                14.8 H   1                          C   
  76KRX L XREF=ABCDEF$                                                           
@@ -9571,7 +9576,6 @@
  76KRxc  group                                                                  
  76KR cL L$Even L's correspond to pick up of two 1g9/2 neutrons whereas         
  76KR2cL odd L's correspond to pick up of one 1g9/2 and one 2p3/2 neutron.      
- 76KR CL S$LABEL=ENHANCEMENT FACTOR                                             
  76KR cL S$Enhancement factor=(2J+1)|*d|s/d|W)(exp)/nc**2*sigma(DWUCK);         
  76KR2cL where N=212.8                                                          
  76KR cL E(A)$Taken from the figure shown by 1981Ma30                           
@@ -9590,19 +9594,30 @@
  76KR t       2697              14                 12.5                         
  76KR t       2872              31                 15.0                         
  76KR t   ---------------------------------------------------------------       
- 76KR  L    0                                           0         24            
- 76KR  L  424      15                                   2         16            
- 76KR  L  762      15                                   0          0.23         
- 76KR  L 1041      15                                  (4)         0.86         
- 76KR  L 1218      15                                   2          2.1          
- 76KR  L 1681      15                                   2          1.9          
- 76KR  L 2079      15                                  (2,3,4)     1.7          
+ 76KR  L    0                                           0                       
+ 76KR cL $ENHANCEMENT=24                                                        
+ 76KR  L  424      15                                   2                       
+ 76KR cL $ENHANCEMENT=16                                                        
+ 76KR  L  762      15                                   0                       
+ 76KR cL $ENHANCEMENT=0.23                                                      
+ 76KR  L 1041      15                                  (4)                      
+ 76KR cL $ENHANCEMENT=0.86                                                      
+ 76KR  L 1218      15                                   2                       
+ 76KR cL $ENHANCEMENT=2.1                                                       
+ 76KR  L 1681      15                                   2                       
+ 76KR cL $ENHANCEMENT=1.9                                                       
+ 76KR  L 2079      15                                  (2,3,4)                  
+ 76KR cL $ENHANCEMENT=1.7                                                       
  76KR cL S$for L=2. s=0.17 and 1.9 for L=3 and 4, respectively                  
- 76KR  L 2260      15                                   3          0.78         
- 76KR  L 2601      15                                  (3,4)       0.30         
+ 76KR  L 2260      15                                   3                       
+ 76KR cL $ENHANCEMENT=0.78                                                      
+ 76KR  L 2601      15                                  (3,4)                    
+ 76KR cL $ENHANCEMENT=0.30                                                      
  76KR cL S$for L=3. s=3.3 for L=4                                               
- 76KR  L 2697      15                                   2          2.6          
- 76KR  L 2872      15                                   3          0.75         
+ 76KR  L 2697      15                                   2                       
+ 76KR cL $ENHANCEMENT=2.6                                                       
+ 76KR  L 2872      15                                   3                       
+ 76KR cL $ENHANCEMENT=0.75                                                      
  76KR  L 3246      15                                                           
  76KR  L 3457      15                                                           
  76KR  L 3629      15                                                           
@@ -9840,7 +9855,7 @@
  76RB  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 74,63 (1995)$CUT=22-Dec-1994$         
  76RB  Q -6.23E3   4 11331.7 153444    9 -3837   7     2012WA38                 
  76RB cQ $Note: Current evaluation has used the following Q record              
- 76RB cQ -6090     syst 11328  {I10} 3526   17 -3.72E326    1993Au05            
+ 76RB2cQ -6090     syst 11328  {I10} 3526   17 -3.72E326    1993Au05            
  76RB cQ           Uncertainty for Q(|b{+-})=300 (1993Au05)                     
  76RB c  Q(|ep)=1373 {I16} (1993Au05)                                           
  76RB c  Search for delayed proton decay from {+77}Y formed in                  
@@ -10189,7 +10204,7 @@
  76SR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 74,63 (1995)$CUT=22-Dec-1994$         
  76SR  Q -1.56E4   SY1.570E4 234.32E3  4 -2.73E3 4     2012WA38                 
  76SR cQ $Note: Current evaluation has used the following Q record              
- 76SR cQ -15544    syst 15.70E322 4318   35 -2732  {I35}    2009AuZZ            
+ 76SR2cQ -15544    syst 15.70E322 4318   35 -2732  {I35}    2009AuZZ            
  76SR cQ $Estimated |DQ-=504 (2009AuZZ)                                         
  76SR c  ; S(2n)=29563 {I105} (syst), S(2p)=6494 {I35}, Q(|ep)=2787 {I35}       
  76SRxc  (2009AuZZ)                                                             
@@ -10397,7 +10412,7 @@
  76Y   H TYP=FUL$AUT=A.R. Farhan, B. Singh, A.K. Jain$CUT=30-NOV-2007$CIT=ENSDF 
  76Y   Q                       -7.E2   SY-2.9E3  SY    2012WA38                 
  76Y  cQ $Note: Current evaluation has used the following Q record              
- 76Y  cQ              14480  calc -630   syst -3010  syst    2003Au03,1997Mo25  
+ 76Y 2cQ              14480  calc -630   syst -3010  syst    2003Au03,1997Mo25  
  76Y  cQ $S(n) from 1997Mo25 and S(p) and Q(|a) from 2003Au03                   
  76Y  cQ $|DSP=550, |DQA=710 (syst,2003Au03)                                    
  76Y  cQ $Q(|ep)=11230 {I500} (syst,2003Au03)                                   
