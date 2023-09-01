@@ -616,7 +616,7 @@
  84GE2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84GE  Q 7705      5 5243    4 16180   4 -8925   4     2012WA38                 
  84GE cQ $Note: Current evaluation has used the following Q record              
- 84GE cQ 7705      4 {I5243}    4 {I16180}   4 -8925   4     2009AuZZ           
+ 84GE2cQ 7705      4 {I5243}    4 {I16180}   4 -8925   4     2009AuZZ           
  84GE cQ $Q(|b{+-}n)=3450 {I4} (2009AuZZ).                                      
  84GE cQ $The values in 2003Au03 are: Q(|b{+-})=7840 {I420}, S(n)=5420 {I360},  
  84GEacQ S(p)=16150 {I420}, Q(|a)=-8830 {I340}, Q(|b{+-}n)=3560 {I370}; all     
@@ -795,7 +795,7 @@
  84AS2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84AS  Q 10094     4 4256    5 12166   4 -9055   5     2012WA38                 
  84AS cQ $Note: Current evaluation has used the following Q record              
- 84AS cQ 10094     4 {I4256}    4 {I12166}   4 -9055   4     2009AuZZ           
+ 84AS2cQ 10094     4 {I4256}    4 {I12166}   4 -9055   4     2009AuZZ           
  84AS cQ $Q(|b{+-}n)=1416 {I5} (2009AuZZ) The values in 2003Au03 are:           
  84ASacQ Q(|b{+-})=9870 {I300}, S(n)=4270 {I370}, S(p)=12470 {I360},            
  84ASacQ Q(|a)=-9370 {I330}, Q(|b{+-}n)=1190 {I300}; all from systematics       
@@ -1292,52 +1292,87 @@
  84SE cL L$From DWBA.                                                           
  84SE cL S$Enhancement factor defined by |s(exp)=230|*|e|*|s(DWBA).             
  84SEacL Uncertainty in absolute cross sections is 10%.                         
- 84SE CL S$LABEL=|e                                                             
  84SE cL L(A)$Satisfactory fits can be obtained with L=4+0 or L=1+3.            
- 84SE  L 0         5                                   0        1.39            
- 84SE  L 1445      15                                  (2)      0.006           
- 84SE  L 1967      3                                   (0)      0.043           
- 84SE  L 2097      11                                  (1)      0.04            
- 84SE  L 2244      7                                   0        0.353           
- 84SE  L 2654      4                                   0        0.532           
- 84SE  L 2716      10                                  (0)      0.031           
- 84SE  L 2740      11                                  (0)      0.027           
- 84SE  L 2984      6                                   2        0.254           
- 84SE  L 3022      5                                   (2)      0.023           
- 84SE  L 3544      6                                   2        0.030           
+ 84SE  L 0         5                                   0                        
+ 84SE cL $|e=1.39                                                               
+ 84SE  L 1445      15                                  (2)                      
+ 84SE cL $|e=0.006                                                              
+ 84SE  L 1967      3                                   (0)                      
+ 84SE cL $|e=0.043                                                              
+ 84SE  L 2097      11                                  (1)                      
+ 84SE cL $|e=0.04                                                               
+ 84SE  L 2244      7                                   0                        
+ 84SE cL $|e=0.353                                                              
+ 84SE  L 2654      4                                   0                        
+ 84SE cL $|e=0.532                                                              
+ 84SE  L 2716      10                                  (0)                      
+ 84SE cL $|e=0.031                                                              
+ 84SE  L 2740      11                                  (0)                      
+ 84SE cL $|e=0.027                                                              
+ 84SE  L 2984      6                                   2                        
+ 84SE cL $|e=0.254                                                              
+ 84SE  L 3022      5                                   (2)                      
+ 84SE cL $|e=0.023                                                              
+ 84SE  L 3544      6                                   2                        
+ 84SE cL $|e=0.030                                                              
  84SE  L 3698      6                                                            
  84SEF L FLAG=A                                                                 
- 84SE  L 3934      8                                   2        0.009           
- 84SE  L 3989      7                                   2        0.012           
- 84SE  L 4106      17                                  0        0.031           
- 84SE  L 4226      4                                   2        0.100           
- 84SE  L 4307      7                                   (2)      0.024           
- 84SE  L 4442      4                                   4(+0)    0.10+0.048      
- 84SE  L 4602      6                                   2        0.027           
- 84SE  L 4670      9                                   (2)      0.021           
+ 84SE  L 3934      8                                   2                        
+ 84SE cL $|e=0.009                                                              
+ 84SE  L 3989      7                                   2                        
+ 84SE cL $|e=0.012                                                              
+ 84SE  L 4106      17                                  0                        
+ 84SE cL $|e=0.031                                                              
+ 84SE  L 4226      4                                   2                        
+ 84SE cL $|e=0.100                                                              
+ 84SE  L 4307      7                                   (2)                      
+ 84SE cL $|e=0.024                                                              
+ 84SE  L 4442      4                                   4(+0)                    
+ 84SE cL $|e=0.10+0.048                                                         
+ 84SE  L 4602      6                                   2                        
+ 84SE cL $|e=0.027                                                              
+ 84SE  L 4670      9                                   (2)                      
+ 84SE cL $|e=0.021                                                              
  84SE  L 4723      6                                                            
  84SEF L FLAG=A                                                                 
- 84SE  L 4813      5                                   (2)      0.013           
- 84SE  L 4903      7                                   (2+0)    0.015+.010      
- 84SE  L 4981      9                                   1        0.39            
- 84SE  L 5139      6                                   2        0.064           
- 84SE  L 5185      6                                   2        0.040           
- 84SE  L 5258      6                                   4        0.043           
- 84SE  L 5295      9                                   2        0.109           
+ 84SE  L 4813      5                                   (2)                      
+ 84SE cL $|e=0.013                                                              
+ 84SE  L 4903      7                                   (2+0)                    
+ 84SE cL $|e=0.015+.010                                                         
+ 84SE  L 4981      9                                   1                        
+ 84SE cL $|e=0.39                                                               
+ 84SE  L 5139      6                                   2                        
+ 84SE cL $|e=0.064                                                              
+ 84SE  L 5185      6                                   2                        
+ 84SE cL $|e=0.040                                                              
+ 84SE  L 5258      6                                   4                        
+ 84SE cL $|e=0.043                                                              
+ 84SE  L 5295      9                                   2                        
+ 84SE cL $|e=0.109                                                              
  84SE  L 5373      9                                                            
  84SEF L FLAG=A                                                                 
- 84SE  L 5437      9                                   5+(0)    0.59+0.071      
- 84SE  L 5507      9                                   2        0.054           
- 84SE  L 5601      9                                   3        0.12            
- 84SE  L 5627      9                                   2        0.031           
+ 84SE  L 5437      9                                   5+(0)                    
+ 84SE cL $|e=0.59+0.071                                                         
+ 84SE  L 5507      9                                   2                        
+ 84SE cL $|e=0.054                                                              
+ 84SE  L 5601      9                                   3                        
+ 84SE cL $|e=0.12                                                               
+ 84SE  L 5627      9                                   2                        
+ 84SE cL $|e=0.031                                                              
  84SE  L 5725      14                                                           
  84SEF L FLAG=A                                                                 
- 84SE  L 5815      12                                  2        0.042           
- 84SE  L 5883      12                                  (3+1)    0.37+0.05       
- 84SE  L 5922      9                                   4(+0)    0.038+.055      
- 84SE  L 6005      12                                  4(+0)    0.095+.094      
- 84SE  L 6329      21                                  2        0.080           
- 84SE  L 6382      18                                  4        0.116           
+ 84SE  L 5815      12                                  2                        
+ 84SE cL $|e=0.042                                                              
+ 84SE  L 5883      12                                  (3+1)                    
+ 84SE cL $|e=0.37+0.05                                                          
+ 84SE  L 5922      9                                   4(+0)                    
+ 84SE cL $|e=0.038+.055                                                         
+ 84SE  L 6005      12                                  4(+0)                    
+ 84SE cL $|e=0.095+.094                                                         
+ 84SE  L 6329      21                                  2                        
+ 84SE cL $|e=0.080                                                              
+ 84SE  L 6382      18                                  4                        
+ 84SE cL $|e=0.116                                                              
 
  84SE    COULOMB EXCITATION            2002AOZY                  09NDS    200910
  84SE  H TYP=FUL$AUT=A.A. Sonzogni, M. Fadil, and B. Pfeiffer$                  
@@ -1882,7 +1917,7 @@
  84BR  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84BR  Q 4.66E3    3 6.84E3  3 9.73E3  3 -7.99E3 3     2012WA38                 
  84BR cQ $Note: Current evaluation has used the following Q record              
- 84BR cQ 4629      15 {I6875}   16 {I9759}   15 -8064  {I22}    2009AuZZ        
+ 84BR2cQ 4629      15 {I6875}   16 {I9759}   15 -8064  {I22}    2009AuZZ        
  84BR DQ $ S(2n)=16456 15, S(2p)=22285 16 (2009AuZZ)                            
  84BR cQ $Values in 2003Au03 are: Q(|b{+-})=4632 {I14}, S(n)=6862 {I15},        
  84BR2cQ S(p)=9748 {I15}, Q(|a)=-8065 {I28}                                     
@@ -2039,7 +2074,7 @@
  84KR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84KR  Q -2680.4   2210520.6 3 10715   4 -7104.8 13    2012WA38                 
  84KR cQ $Note: Current evaluation has used the following Q record              
- 84KR cQ -2686.3   2710520.6 {I3} 10722   5 -7104.4 {I15}    2009AuZZ           
+ 84KR2cQ -2686.3   2710520.6 {I3} 10722   5 -7104.4 {I15}    2009AuZZ           
  84KR cQ $Values in 2003Au03 are: Q(|b{+-})=-2681.0 {I23}, S(n)=10520.6 {I3},   
  84KR2cQ S(p)=10711 {I4}, Q(|a)=-7096 {I3}                                      
  84KR c  {B{+84}Kr evaluated by J.K. Tuli, A. Luca, S. Juutinen, and B. Singh}  
@@ -3700,7 +3735,7 @@
  84RB  H TYP=FUL$AUT=F.G. Kondev$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$       
  84RB  Q 890.6     248760    4 7057.9  23-6295   3     2012WA38                 
  84RB cQ $Note: Current evaluation has used the following Q record              
- 84RB cQ 896       3 {I8754}    4 {I7052}    3 -6289    3    2009AuZZ           
+ 84RB2cQ 896       3 {I8754}    4 {I7052}    3 -6289    3    2009AuZZ           
  84RB cQ $Values in 2003Au03 are: Q(|b{+-})=894 {I3}, S(n)=8747 {I7},           
  84RBxcQ S(p)=7057.3 {I23}, Q(|a)=-6285 {I3}                                    
  84RB c  {B{+84}Rb evaluated by F.G. Kondev }                                   
@@ -4769,7 +4804,7 @@
  84SR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84SR  Q -6756     5 11923   7 8868    3 -5181.2 15    2012WA38                 
  84SR cQ $Note: Current evaluation has used the following Q record              
- 84SR cQ -6757     5 {I11923}   7 {I8867}.5  {I27}-5181.6 {I16}    2009AuZZ     
+ 84SR2cQ -6757     5 {I11923}   7 {I8867}.5  {I27}-5181.6 {I16}    2009AuZZ     
  84SR DQ $S(2n)=20782 6, S(2p)=14636.8 16 (2009AuZZ)                            
  84SR cQ $Values in 2003Au03 are: Q=-6490 {I90}, S(n)=11920 {I11}, S(p)=8858    
  84SRxcQ {I7}, Q(|a)=-5176 {I4}                                                 
@@ -6117,10 +6152,11 @@
  84SR2c  Measured |s(|q,E(n)), |q=0|'-22|'. Dwb analysis                        
  84SR3c  Transition strengths calculated from a pairing model.                  
  84SR cL L$From comparison of measured |s(|q) with DWBA calculations.           
- 84SR CL S$LABEL=|e                                                             
  84SR cL S$Enhancement factor from DWBA (see 1979Al19 for definition).          
- 84SR  L 0                                             0        2.66            
- 84SR  L 3.31E+3                                       0        0.31            
+ 84SR  L 0                                             0                        
+ 84SR cL $|e=2.66                                                               
+ 84SR  L 3.31E+3                                       0                        
+ 84SR cL $|e=0.31                                                               
 
  84SR    82KR(A,2NG)                   1981FI03                  09NDS    200910
  84SR  H TYP=FUL$AUT=B. Singh, A. Negret, and K. Zuber$                         
@@ -6411,36 +6447,48 @@
  84SR2cL 3200 keV. Above this energy the assignments are from 1973Mo11.         
  84SR cL L(B)      |s(|q) distributions not shown.                              
  84SR2cL is adopted since 1973Mo11 do not resolve the neighboring level.        
- 84SR CL S$LABEL=Enhancement factor                                             
- 84SR  L 0                                             0         13.0           
+ 84SR  L 0                                             0                        
+ 84SR cL $Enhancement=13.0                                                      
  84SR cL $ d|s/d|W=6.25 at 15|'                                                 
  84SR DL L$ 0 (1973Mo11)                                                        
- 84SR  L 795       5                                   2         3.0            
+ 84SR  L 795       5                                   2                        
+ 84SR cL $Enhancement=3.0                                                       
  84SR cL $ d|s/d|W=2.31 at 10|'                                                 
  84SR DL L$ 2 (1973Mo11)                                                        
- 84SR  L 1455      5                                   (2)       0.4            
+ 84SR  L 1455      5                                   (2)                      
+ 84SR cL $Enhancement=0.4                                                       
  84SR cL $ d|s/d|W=0.87 at 5|'                                                  
- 84SR  L 1505      5                                   0         1.0            
- 84SR  L 1770      5                                   (4)       0.4            
+ 84SR  L 1505      5                                   0                        
+ 84SR cL $Enhancement=1.0                                                       
+ 84SR  L 1770      5                                   (4)                      
+ 84SR cL $Enhancement=0.4                                                       
  84SR cL $ d|s/d|W=0.39 at 5|'                                                  
  84SR DL L$ 4 (1973Mo11)                                                        
- 84SR  L 2075      5                                   0         1.0            
+ 84SR  L 2075      5                                   0                        
+ 84SR cL $Enhancement=1.0                                                       
  84SR cL $ d|s/d|W=1.32 at 5|'                                                  
  84SR DL L$ 0 (1973Mo11)                                                        
- 84SR  L 2390      5                                   2         0.5            
+ 84SR  L 2390      5                                   2                        
+ 84SR cL $Enhancement=0.5                                                       
  84SR cL $ d|s/d|W=2.38 at 5|'                                                  
  84SR cL L$(3,4) (1973Mo11)                                                     
- 84SR  L 2450      5                                   3         1.4            
- 84SR  L 2525      5                                   (0)       0.4            
+ 84SR  L 2450      5                                   3                        
+ 84SR cL $Enhancement=1.4                                                       
+ 84SR  L 2525      5                                   (0)                      
+ 84SR cL $Enhancement=0.4                                                       
  84SR  L 2600      5                                                            
- 84SR  L 2775      5                                   (5)       0.3            
+ 84SR  L 2775      5                                   (5)                      
+ 84SR cL $Enhancement=0.3                                                       
  84SR cL $ d|s/d|W=3.96 at 5|'                                                  
- 84SR  L 2880      5                                   2         0.7            
- 84SR  L 3045      5                                   (4,5)     1.3            
+ 84SR  L 2880      5                                   2                        
+ 84SR cL $Enhancement=0.7                                                       
+ 84SR  L 3045      5                                   (4,5)                    
+ 84SR cL $Enhancement=1.3                                                       
  84SR cL $ d|s/d|W=2.27 at 10|'                                                 
  84SR cL L$(4) is supported by 1973Ba56 and (5) by 1973Mo11                     
  84SR2cL Adopted value requires L=5. !!! check the adopted                      
- 84SR  L 3175      5                                   (2)       0.6            
+ 84SR  L 3175      5                                   (2)                      
+ 84SR cL $Enhancement=0.6                                                       
  84SR  L 3270      30                                  3                        
  84SR cL $ d|s/d|W=1.01 at 5|'                                                  
  84SR  L 3450      30                                                           
@@ -6459,7 +6507,7 @@
  84Y 2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84Y   Q -2473     7 9760    204385    8 -4143   5     2012WA38                 
  84Y  cQ $Note: Current evaluation has used the following Q record              
- 84Y  cQ -2472     7 {I9759}    19 {I4384}   8 -4142   5     2009AuZZ           
+ 84Y 2cQ -2472     7 {I9759}    19 {I4384}   8 -4142   5     2009AuZZ           
  84Y  cQ $Values in 2003Au03 are: Q(|b{+-})=-2670 {I220} (syst), S(n)=9900      
  84Y 2cQ {I100}, S(p)=4650 {I90}, Q(|a)=-4410 {I90}                             
  84Y  c  {B{+84}Y evaluated by N. Nica and M. Bostan}                           
@@ -7454,7 +7502,7 @@
  84ZR2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84ZR  Q -1.04E4   SY13581   9 6505    20-3534   7     2012WA38                 
  84ZR cQ $Note: Current evaluation has used the following Q record              
- 84ZR cQ -10200    SY13581   9 {I6505}    20-3537   9     2009AuZZ              
+ 84ZR2cQ -10200    SY13581   9 {I6505}    20-3537   9     2009AuZZ              
  84ZR cQ $|D(Q(|b{+-}))=300 (2009AuZZ)                                          
  84ZR cQ $Values in 2003Au03 are: Q(|b{+-})=-9610 {I360}, S(n)=13110 {I220},    
  84ZR2cQ S(p)=6460 {I200}, Q(|a)=-3610 {I200}; all from systematics             
@@ -8783,7 +8831,7 @@
  84NB2 H CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$                               
  84NB  Q -6.5E3    SY1.07E4  SY2.4E3   SY-2.3E3  SY    2012WA38                 
  84NB cQ $Note: Current evaluation has used the following Q record              
- 84NB cQ -6720     syst 10880  syst 2600   syst-2500   syst    2009AuZZ         
+ 84NB2cQ -6720     syst 10880  syst 2600   syst-2500   syst    2009AuZZ         
  84NB cQ $|DQ(|b{+-})=500, |DS(n)=420, |DS(p)=|DQ(|a)=300 (2009AuZZ).           
  84NB cQ $Q(|ep)=3700 {I300} (syst,2009AuZZ).                                   
  84NB cQ $The values in 2003Au03 are: Q(|b{+-})=-6070 {I500}, S(n)=10990        
@@ -9511,7 +9559,7 @@
  84MO  H TYP=FUL$AUT=B. Singh$CIT=NDS 110,2815 (2009)$CUT=30-Sep-2009$          
  84MO  Q             1.59E4  SY3.4E3   SY-1.4E3  SY    2012WA38                 
  84MO cQ $Note: Current evaluation has used the following Q record              
- 84MO cQ             15760   syst 3380   syst -1410  syst    2009AuZZ           
+ 84MO2cQ             15760   syst 3380   syst -1410  syst    2009AuZZ           
  84MO cQ $|DS(n)=640, |DS(p)=500, |DQ(|a)=1540 (syst,2009AuZZ).                 
  84MO cQ $Q(|ep)=4120 {I400} (syst,2009AuZZ)                                    
  84MO DQ $ S(2p)=5220 450 (syst,2009AuZZ). S(2n)=28390 (CA,1997Mo25)            
