@@ -387,7 +387,7 @@
  66V 2 H CUT=3-Mar-2009$                                                        
  66V   Q 1.89E4    SY2.0E3   SY                        2012WA38                 
  66V  cQ $Note: Current evaluation has used the following Q record              
- 66V  cQ 18510     calc 2400   calc 18700  calc -16920 calc    1997Mo25         
+ 66V 2cQ 18510     calc 2400   calc 18700  calc -16920 calc    1997Mo25         
  66V  cQ $S(2n)=7080 (1997Mo25)                                                 
  66V  c  2009Ta05: {+66}V identified by fragmentation of {+76}Ge beam at        
  66V 2c  132 MeV/nucleon at NSCL facility using A1900 fragment separator        
@@ -504,7 +504,8 @@
  66MN D  Slightly modified by E. Browne after review (1/25/2010).               
  66MN  Q 13317     123854    121.61E4  SY-1.37E4 SY    2012WA38                 
  66MN cQ $Note: Current evaluation has used the following Q record              
- 66MN cQ 1.33E+4   SY3652    SY1.57E+4 syst-1.43e{++}4syst    2009AuZZ,2003Au03 
+ 66MN2cQ 1.33|*10{+4}   SY3652    SY1.57E+4 syst-1.43e{++}4syst                 
+ 66MNxcQ 2009AuZZ,2003Au03                                                      
  66MN c  1997Be12: {+66}Mn produced by fission of {+238}U projectiles at E=750  
  66MN2c  MeV/A on Pb and Be targets using a fragment separator.                 
  66MN c  1992We04,1992WeZX,1993WeZW: {+66}Mn produced by fragmentation of a 500 
@@ -550,8 +551,8 @@
  66FE2 H CUT=3-Mar-2009$                                                        
  66FE  Q 6341      156918    8 16389   6 -1.160E415    2012WA38                 
  66FE cQ $Note: Current evaluation has used the following Q record              
- 66FE cQ 6.5E+3    4 {I6}.8|*10{+3}  {I4} 1.62|*10{+4} {I6} -1.16|*10{+4} {I4}  
- 66FExcQ   2009AuZZ,2003Au03                                                    
+ 66FE2cQ 6.5|*10{+3}    4 {I6}.8|*10{+3}  {I4} 1.62|*10{+4} {I6} -1.16|*10{+4}  
+ 66FExcQ {I4}   2009AuZZ,2003Au03                                               
  66FE c  1998Am04: {+66}Fe produced in a fragmentation reaction using 43-GeV    
  66FE2c  {+86}Kr projectiles on Be. Measured |b{+-} decay, half-life.           
  66FE c  1999Le67, 1999So20: {+66}Fe produced in a fragmentation reaction using 
@@ -664,7 +665,7 @@
  66CO2 H CUT=3-Mar-2009$                                                        
  66CO  Q 9598      145295    1512476   16-1.035E4SY    2012WA38                 
  66CO cQ $Note: Current evaluation has used the following Q record              
- 66CO cQ 9.89E+3   255.0|*10{+3}  {I5} 1.25|*10{+4} {I4} -1.05|*10{+44}         
+ 66CO2cQ 9890   255.0|*10{+3}  {I5} 1.25|*10{+4} {I4} -1.05|*10{+44}            
  66COxcQ 2009AuZZ,2003Au03                                                      
  66CO cQ Q-        =9.7|*10{+3} {I5} from measured |b{+-} end point energy of   
  66CO2cQ 7.0|*10{+3} {I5} (1988Bo06); this value may be compared with           
@@ -732,7 +733,7 @@
  66NI2 H CUT=3-Mar-2009$                                                        
  66NI  Q 251.8     168952.4  1514110   3 -9553   4     2012WA38                 
  66NI cQ $Note: Current evaluation has used the following Q record              
- 66NI cQ 251.9     16 {I8951}.9 {I1514125}   13-9531   15    2009AuZZ,2003Au03  
+ 66NI2cQ 251.9     16 {I8951}.9 {I1514125}   13-9531   15    2009AuZZ,2003Au03  
  66NI cG E         From {+66}Co |b{+-} decay and (HI,xn|g)                      
  66NI cG RI        Relative photon branching from each level                    
  66NI cL E         From {+64}Ni(t,p), except as stated                          
@@ -1120,7 +1121,7 @@
  66CU2 H CUT=3-Mar-2009$                                                        
  66CU  Q 2641.0    107065.93 9 8421.8  8 -7259   19    2012WA38                 
  66CU cQ $Note: Current evaluation has used the following Q record              
- 66CU cQ 2640.9    107065.93  {I98421}.5   7-7251   20    2009AuZZ              
+ 66CU2cQ 2640.9    107065.93  {I98421}.5   7-7251   20    2009AuZZ              
  66CU cQ           Q(|b{+-})=2641.2 keV 10, Q(|a)=-7252 keV 20 (2003Au03).      
  66CU D  Slightly modified by E. Browne (May 6, 2009). New Q (2009AuZZ)         
  66CU2D  Magnetic momments (2005St24).                                          
@@ -2975,27 +2976,44 @@
  66CU2 H CUT=3-Mar-2009$                                                        
  66CU c  E(t)=24 MeV, FWHM=18 keV; measured {+3}He spectra and relative cross   
  66CU2c  sections; magnetic spectrometer, proportional counter.                 
- 66CU CL S$LABEL=SIGMA(30 DEG) RELATIVE                                         
- 66CU  L 0                                                      0.86            
- 66CU  L 187       7                                            1.30            
+ 66CU  L 0                                                                      
+ 66CU cL $|s(30=0.86                                                            
+ 66CU  L 187       7                                                            
+ 66CU cL $|s(30=1.30                                                            
  66CU  L 270       7                                                            
- 66CU  L 380       7                                            1.33            
- 66CU  L 461       7                                            1.53            
- 66CU  L 586       7                                            3.19            
- 66CU  L 820       7                                            1.81            
- 66CU  L 884       7                                            0.64            
- 66CU  L 1017      7                                            2.32            
- 66CU  L 1160      7                                            28.0            
- 66CU  L 1255      7                                            20.7            
- 66CU  L 1347      7                                            1.74            
- 66CU  L 1442      7                                            5.40            
- 66CU  L 1734      7                                            7.67            
+ 66CU  L 380       7                                                            
+ 66CU cL $|s(30=1.33                                                            
+ 66CU  L 461       7                                                            
+ 66CU cL $|s(30=1.53                                                            
+ 66CU  L 586       7                                                            
+ 66CU cL $|s(30=3.19                                                            
+ 66CU  L 820       7                                                            
+ 66CU cL $|s(30=1.81                                                            
+ 66CU  L 884       7                                                            
+ 66CU cL $|s(30=0.64                                                            
+ 66CU  L 1017      7                                                            
+ 66CU cL $|s(30=2.32                                                            
+ 66CU  L 1160      7                                                            
+ 66CU cL $|s(30=28.0                                                            
+ 66CU  L 1255      7                                                            
+ 66CU cL $|s(30=20.7                                                            
+ 66CU  L 1347      7                                                            
+ 66CU cL $|s(30=1.74                                                            
+ 66CU  L 1442      7                                                            
+ 66CU cL $|s(30=5.40                                                            
+ 66CU  L 1734      7                                                            
+ 66CU cL $|s(30=7.67                                                            
  66CU  L 1817      7                                                            
- 66CU  L 1879      7                                            0.89            
- 66CU  L 1976      7                                            1.48            
- 66CU  L 2116      7                                            1.41            
- 66CU  L 2253      7                                            1.90            
- 66CU  L 2347      7                                            3.38            
+ 66CU  L 1879      7                                                            
+ 66CU cL $|s(30=0.89                                                            
+ 66CU  L 1976      7                                                            
+ 66CU cL $|s(30=1.48                                                            
+ 66CU  L 2116      7                                                            
+ 66CU cL $|s(30=1.41                                                            
+ 66CU  L 2253      7                                                            
+ 66CU cL $|s(30=1.90                                                            
+ 66CU  L 2347      7                                                            
+ 66CU cL $|s(30=3.38                                                            
 
  66CU    67ZN(T,A)                     1984CA26                  10NDS    201004
  66CU  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 111, 1093 (2010)$            
@@ -3148,7 +3166,7 @@
  66ZN2 H CUT=3-Mar-2009$                                                        
  66ZN  Q -5175     3 11058.6 108924.6  10-4578.1 8     2012WA38                 
  66ZN cQ $Note: Current evaluation has used the following Q record              
- 66ZN cQ -5175     3 {I11058}.9 {I108924}.5  {I10}-4578.1 {I8}                  
+ 66ZN2cQ -5175     3 {I11058}.9 {I108924}.5  {I10}-4578.1 {I8}                  
  66ZNxcQ 2009AuZZ,2003Au03                                                      
  66ZN D  Modified by E. Browne (June 11, 2209).                                 
  66ZN D  1991 UPDATE: ADDED TWO NEW DATA SETS 64ZN(A,2HE) AND 64NI(12C,10BE),   
@@ -4761,15 +4779,21 @@
  66ZN cL L         From DWBA analysis of |s(|q).                                
  66ZN cL S         Reduced cross sections are given, estimated uncertainty 20%  
  66ZN2cL (1977Fu03)                                                             
- 66ZN CL S$LABEL=SIGMA(EXP)/SIGMA(DWBA).                                        
- 66ZN  L 0                                             0        0.32            
- 66ZN  L 1039                                          2        0.061           
- 66ZN  L 1873                                          2        0.017           
- 66ZN  L 2451                                          4        0.011           
+ 66ZN  L 0                                             0                        
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.32                                                
+ 66ZN  L 1039                                          2                        
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.061                                               
+ 66ZN  L 1873                                          2                        
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.017                                               
+ 66ZN  L 2451                                          4                        
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.011                                               
  66ZN  L 2704                                                                   
- 66ZN  L 2850                                          3        0.022           
- 66ZN  L 3030                                          (0)      (0.074)         
- 66ZN  L 3770                                          (1)      0.090           
+ 66ZN  L 2850                                          3                        
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.022                                               
+ 66ZN  L 3030                                          (0)                      
+ 66ZN cL $|s(EXP)/|s(DWBA).=(0.074)                                             
+ 66ZN  L 3770                                          (1)                      
+ 66ZN cL $|s(EXP)/|s(DWBA).=0.090                                               
 
  66ZN    63CU(A,P), (A,PG)             1981ZH07                  10NDS    201004
  66ZN  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 111, 1093 (2010)$            
@@ -7971,7 +7995,7 @@
  66GE2 H CUT=3-Mar-2009$                                                        
  66GE  Q -9582     7 13200   4 6239    3 -2864.4 25    2012WA38                 
  66GE cQ $Note: Current evaluation has used the following Q record              
- 66GE cQ -1.01E+4  7 {I13}.28E3 106260 {I30} -2.88|*10{+33}                     
+ 66GE2cQ -1.01|*10{+4}  {I7} {I13}.28E3 106260 {I30} -2.88|*10{+33}             
  66GExcQ 2009AuZZ,2003Au03                                                      
  66GE c  Recent theory, calculations: 2008Mi17, 2007Ah04, 2007Mi19, 2006Ba23,   
  66GE2c  2005Ha19, 2004Ha43, 2000Su15, 1999Ga16, 1999Sa46                       
@@ -9201,7 +9225,7 @@
  66AS2 H CUT=3-Mar-2009$                                                        
  66AS  Q -1.07E4   SY1.316E4 9 2836    6 -2464   6     2012WA38                 
  66AS cQ $Note: Current evaluation has used the following Q record              
- 66AS cQ -9781     SY12593   SY2.4E+3  {I7} -1927   syst    2003Au03,2009AuZZ   
+ 66AS2cQ -9781     SY12593   SY2.4E+3  {I7} -1927   syst    2003Au03,2009AuZZ   
  66AS cQ DQ-$742 syst, |DS(n)=744 syst, |DQ(|a)=681 syst from 2009AuZZ          
  66AS c  2005Ha30,2002Sa38,2002Va21,2001Ju06: Calculated level energies.        
  66AS c  2006Ya17: production cross section in {+80}Kr on a beryllium target,   
