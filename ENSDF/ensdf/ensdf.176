@@ -522,7 +522,7 @@
 176YB  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176YB  Q -105.5    176864.4  118.47E3  5 569     5     2012WA38                 
 176YB cQ $Note: Current evaluation has used the following Q record              
-176YB cQ -106.8    166864.8  {I108470}    50570     4     2003Au03              
+176YB2cQ -106.8    166864.8  {I108470}    50570     4     2003Au03              
 176YB cG E,RI      From {+176}Yb(n,n'|g), unless otherwise specified.           
 176YB cG E(K)      Weighted average from {+176}Tm |b{+-} decay, Coulomb         
 176YB2cG excitation, {+176}Yb IT decay (11.4 s), and {+176}Yb(n,n'|g), unless   
@@ -1397,7 +1397,6 @@
 176YB cL E         Deduced by evaluator from a least-squares fit to the         
 176YB2cL |g-ray energies.                                                       
 176YB cL J         From |g-ray angular distribution and Ps values.              
-176YB CL S$LABEL=Ps                                                             
 176YB cL S         Relative level population in (n,n'|g) reaction.              
 176YB cL E(A)      K|p=0{+} band                                                
 176YB cL E(B)      K|p=0{++}{-2} band                                           
@@ -1543,33 +1542,41 @@
 176YB  L 0.0          0+                                                    A   
 176YB  L 82.137    15 2+                                                    A   
 176YB  G 82.13     2                                                            
-176YB  L 271.842   24 4+                                        28          A   
+176YB  L 271.842   24 4+                                                    A   
+176YB cL $Ps=28                                                                 
 176YB  G 189.69    3  100    5 E2                                               
 176YB cG           A{-2}=+0.245 {I16} A{-4}=-0.025 {I21}                        
-176YB  L 564.09     4 6+                                        12          A   
+176YB  L 564.09     4 6+                                                    A   
+176YB cL $Ps=12                                                                 
 176YB  G 292.25    3  12.0   6 E2                                               
 176YB cG           A{-2}=+0.31 {I4} A{-4}=-0.05 {I5}                            
-176YB  L 953.49     7 8+                                        2           A   
+176YB  L 953.49     7 8+                                                    A   
+176YB cL $Ps=2                                                                  
 176YB  G 389.40    5  1.96   11                                             &   
 176YB  L 1049.5    5  8-                                                    I   
 176YB cL J         From adopted levels.                                         
 176YB  G 96.0      5                                                            
-176YB  L 1088.228  17 1-                                        8.4         G   
+176YB  L 1088.228  17 1-                                                    G   
+176YB cL $Ps=8.4                                                                
 176YB  G 1006.11   4  3.53   18 (E1+M2)   0.0    +2 -8                      Z   
 176YB cG           A{-2}=-0.02 {I4} A{-4}=+0.02 {I6}                            
 176YB  G 1088.245  20 16.1   8 E1                                               
 176YB cG           A{-2}=-0.100 {I14} A{-4}=-0.010 {I20}                        
-176YB  L 1132.106  23 2-                                        14          G   
+176YB  L 1132.106  23 2-                                                    G   
+176YB cL $Ps=14                                                                 
 176YB  G 1049.966  20 19.5   10 (E1+M2)   -0.02  5                          Z   
 176YB cG           A{-2}=+0.173 {I15} A{-4}=+0.029 {I21}                        
-176YB  L 1138.95    4 0+                                        4.8         B   
+176YB  L 1138.95    4 0+                                                    B   
+176YB cL $Ps=4.8                                                                
 176YB  G 1056.81   3  4.83   3                                                  
-176YB  L 1193.311  23 3-                                        14.6        G   
+176YB  L 1193.311  23 3-                                                    G   
+176YB cL $Ps=14.6                                                               
 176YB  G 921.48    5  1.68   10  E1+(M2)  0.00   5                          Z   
 176YB cG           A{-2}=-0.11 {I5} A{-4}=-0.04 {I6}                            
 176YB  G 1111.150  20 16.6   8   E1+(M2)  0.00   5                          Z   
 176YB cG           A{-2}=-0.207 {I13} A{-4}=-0.016 {I20}                        
-176YB  L 1199.578  24 2+                                        15          B   
+176YB  L 1199.578  24 2+                                                    B   
+176YB cL $Ps=15                                                                 
 176YB  G 111.38    9  2.17   17                                                 
 176YB  G 927.7        0.05   LT                                                 
 176YB cG E         927.7 transition is presented in Table 2, but not in         
@@ -1578,7 +1585,8 @@
 176YB cG           A{-2}=+0.002 {I18} A{-4}=-0.003 {I26}                        
 176YB  G 1199.50   8  1.36   8 E2                                               
 176YB cG           A{-2}=+0.19 {I5} A{-4}=-0.13 {I7}                            
-176YB  L 1260.894  17 2+                                        14.7        C   
+176YB  L 1260.894  17 2+                                                    C   
+176YB cL $Ps=14.7                                                               
 176YB  G 122.01       0.53                                                      
 176YB  G 172.8     3  0.40   7                                              &   
 176YB  G 988.8     3  0.19   4                                                  
@@ -1586,16 +1594,19 @@
 176YB cG           A{-2}=-0.047 {I18} A{-4}=-0.006 {I26}                        
 176YB  G 1260.875  23 6.3    3 E2                                               
 176YB cG           A{-2}=+0.282 {I20} A{-4}=-0.08 {I3}                          
-176YB  L 1283.20    5 4-                                        5.5         G   
+176YB  L 1283.20    5 4-                                                    G   
+176YB cL $Ps=5.5                                                                
 176YB  G 1011.35   4  6.4    3   (E1+M2)  -0.05  5                          Z   
 176YB cG           A{-2}=+0.29 {I3} A{-4}=-0.07 {I4}                            
-176YB  L 1336.378  25 3+                                        6.4         C   
+176YB  L 1336.378  25 3+                                                    C   
+176YB cL $Ps=6.4                                                                
 176YB  G 1064.55   7  1.42   9    M1+E2  -6      +9 -5                      Z   
 176YB cG           A{-2}=-0.04 {I4} A{-4}=+0.05 {I6}                            
 176YB  G 1254.235  20 6.4    3    M1+E2                                     Z   
 176YB cG           A{-2}=+0.076 {I15} A{-4}=+0.11 {I3}                          
 176YB cG           1/|d=+0.007 {I14} in 2000De59.                               
-176YB  L 1341.07    3 4+                                        21          D   
+176YB  L 1341.07    3 4+                                                    D   
+176YB cL $Ps=21                                                                 
 176YB cL           Ps value suggests the presence of two close levels at an     
 176YB2cL energy 1341 keV that are separated by less than 0.2 keV. In Figure 2   
 176YB3cL this level is shown in two bands K|p=4{++}{-1} and K|p=0{++}{-2}       
@@ -1608,9 +1619,11 @@
 176YB  G 1258.95   4  2.92   15E2                                               
 176YB cG RI        1.92 in Table 2.                                             
 176YB cG           A{-2}=+0.28 {I6} A{-4}=-0.03 {I8}                            
-176YB  L 1409.60   11 5-                                        0.8         G   
+176YB  L 1409.60   11 5-                                                    G   
+176YB cL $Ps=0.8                                                                
 176YB  G 1137.77   11 0.79   6                                                  
-176YB  L 1431.70    3 2-                                        7.7         H   
+176YB  L 1431.70    3 2-                                                    H   
+176YB cL $Ps=7.7                                                                
 176YB  G 238.31    5  1.78   11 M1+E2     -0.40  +10-20                     Z   
 176YB cG           A{-2}=-0.25 {I5} A{-4}=+0.05 {I7}                            
 176YB  G 299.60    5  2.68   15 M1+E2     +0.09  +3 -6                      Z   
@@ -1621,18 +1634,21 @@
 176YB cG           A{-2}=-0.285 {I16} A{-4}=+0.025 {I23}                        
 176YB  G 1349.45   15 0.76   6 E1+M2+(E3)                                       
 176YB cG           A{-2}=+0.34 {I8} A{-4}=+0.04 {I10}                           
-176YB  L 1435.50    5 4+                                        4.0         C   
+176YB  L 1435.50    5 4+                                                    C   
+176YB cL $Ps=4.0                                                                
 176YB  G 1163.65   4  2.45   13 M1+E2     -1.2   3                          Z   
 176YB cG           A{-2}=-0.20 {I3} A{-4}=-0.08 {I4}                            
 176YB  G 1353.36   8  1.60   9 E2                                               
 176YB cG           A{-2}=+0.29 {I5} A{-4}=-0.13 {I6}                            
-176YB  L 1491.51   13 5+                                        1.9         D  ?
+176YB  L 1491.51   13 5+                                                    D  ?
+176YB cL $Ps=1.9                                                                
 176YB  G 150.44    12 1.55   10 M1+E2     +0.23  8                          Z   
 176YB cG           Also |d=+10 +60 -10, 2nd value.                              
 176YB cG           A{-2}=+0.09 {I6} A{-4}=+0.15 {I8}                            
 176YB  G 208.1     10 0.22   6                                                  
 176YB  G 1219.7    10 0.10   3                                                  
-176YB  L 1498.73    4 3-                                        5.3         H   
+176YB  L 1498.73    4 3-                                                    H   
+176YB cL $Ps=5.3                                                                
 176YB  G 215.5     3  0.70   7                                                  
 176YB  G 305.34    12 0.63   6                                              &   
 176YB  G 366.60    5  2.36   13 M1+E2     0.00   5                          Z   
@@ -1644,43 +1660,51 @@
 176YB  G 1416.7       0.05                                                      
 176YB cG E         1416.7|g transition is presented in Table 2, but not in      
 176YB2cG Table 1 (1999De40).                                                    
-176YB  L 1518.93    7 0+                                        1.7         E   
+176YB  L 1518.93    7 0+                                                    E   
+176YB cL $Ps=1.7                                                                
 176YB  G 1436.79   6  1.74   10 E2                                          Z   
 176YB cG           A{-2}=+0.03 {I3} A{-4}=+0.00 {I5}                            
-176YB  L 1540.7     3 (6+)                                      0.6             
+176YB  L 1540.7     3 (6+)                                                      
+176YB cL $Ps=0.6                                                                
 176YB  G 976.6     3  0.45   5                                                  
 176YB  G 1269.0    10 0.11   5                                                  
-176YB  L 1558.34    7 5+                                        1.3         C   
+176YB  L 1558.34    7 5+                                                    C   
+176YB cL $Ps=1.3                                                                
 176YB  G 1286.49   6  1.33   6 M1+E2                                        Z   
 176YB cG MR        >|50|                                                        
 176YB cG           A{-2}=-0.01 {I4} A{-4}=+0.015 {I6}                           
 176YB cG E         1269.49 in Table 1 is a typo.                                
-176YB  L 1575.28    5 (3)                                       4.2             
+176YB  L 1575.28    5 (3)                                                       
+176YB cL $Ps=4.2                                                                
 176YB  G 234.21    4  3.27   17                                                 
 176YB cG M         M1 or E1 in 1999De40.                                        
 176YB cG           A{-2}=-0.18 {I6} A{-4}=+0.11 {I7}                            
 176YB  G 1303.3    3  0.32   5                                                  
 176YB  G 1493.12   11 0.58   5                                                  
-176YB  L 1588.55    7 4-                                        2.6       LTH   
+176YB  L 1588.55    7 4-                                                    H   
+176YB cL $Ps=2.6 {ILT}                                                          
 176YB  G 152.8     5  0.09   5                                                  
 176YB  G 179.2     5  0.07   3                                                  
 176YB  G 247.32    19 0.36   7                                                  
 176YB  G 305.34    12 0.63   6                                              &   
 176YB  G 395.27    8  1.42   9  M1+E2     +0.27  10                         Z   
 176YB cG           A{-2}=+0.14 {I12} A{-4}=0.0                                  
-176YB  L 1609.97    5 2+                                        4.1         E   
+176YB  L 1609.97    5 2+                                                    E   
+176YB cL $Ps=4.1                                                                
 176YB  G 1338.11   6  1.69   10E2                                               
 176YB cG           A{-2}=+0.12 {I3} A{-4}=+0.01 {I5}                            
 176YB  G 1527.83   6  1.84   10 M1+E2     -1.5   +9 -35                     Z   
 176YB cG           A{-2}=-0.20 {I3} A{-4}=+0.05 {I5}                            
 176YB  G 1610.04   22 0.54   5                                                  
-176YB  L 1630.04    6                                           2.5             
+176YB  L 1630.04    6                                                           
+176YB cL $Ps=2.5                                                                
 176YB  G 288.93    6  1.45   10                                                 
 176YB cG           A{-2}=+0.19 {I4} A{-4}=-0.04 {I8}                            
 176YB  G 436.75    19 0.57   6                                                  
 176YB  G 498.3     2  0.36   6                                                  
 176YB  G 1358.1    4  0.17   5                                                  
-176YB  L 1671.48    4 3                                         4.8             
+176YB  L 1671.48    4 3                                                         
+176YB cL $Ps=4.8                                                                
 176YB  G 172.8     3  0.40   7                                              &   
 176YB  G 239.80    5  1.75   11                                             Z   
 176YB cG MR        0.00 {I10}                                                   
@@ -1694,22 +1718,27 @@
 176YB cG E         539.0|g transition is presented in Table 2, but not in       
 176YB2cG Table 1 (1999De40).                                                    
 176YB  G 1589.39   17 0.55   5                                                  
-176YB  L 1778.47   11 0+                                        0.66            
+176YB  L 1778.47   11 0+                                                        
+176YB cL $Ps=0.66                                                               
 176YB  G 1696.32   11 0.66   5                                                  
 176YB cG           A{-2}=+0.03 {I8} A{-4}=+0.0                                  
 176YB cG E         Presented as unplaced |g in Table 1, but placed under 1778.47
 176YB2cG keV level in Table 2 in 1999De40.                                      
-176YB  L 1798.09    6                                           2.95            
+176YB  L 1798.09    6                                                           
+176YB cL $Ps=2.95                                                               
 176YB  G 457.02    5  2.95   15                                                 
 176YB cG           A{-2}=+0.08 {I3} A{-4}=+0.04 {I4}                            
-176YB  L 1819.24   12 1(+)                                      0.77        F   
+176YB  L 1819.24   12 1(+)                                                  F   
+176YB cL $Ps=0.77                                                               
 176YB  G 1737.1    3  0.44   5                                                  
 176YB  G 1819.23   13 0.90   7  M1,E1                                           
 176YB cG RI        0.33 in Table 2.                                             
-176YB  L 1821.10    6                                           2.9             
+176YB  L 1821.10    6                                                           
+176YB cL $Ps=2.9                                                                
 176YB  G 322.30    16 0.94   8                                                  
 176YB  G 389.40    5  1.96   11                                             &   
-176YB  L 1867.93   10 (2+)                                      1.3         F   
+176YB  L 1867.93   10 (2+)                                                  F   
+176YB cL $Ps=1.3                                                                
 176YB  G 1785.80   10 1.17   7 (M1+E2)    +0.02  +16-14                     Z   
 176YB cG           Also |d=+2.0 +10 -5, 2nd value.                              
 176YB cG           A{-2}=+0.19 {I8} A{-4}=-0.01 {I11}                           
@@ -1953,7 +1982,6 @@
 176YB cG E(I)      Deduced by evaluator from level energy differences of        
 176YB2cG 1979Ri13.                                                              
 176YB cG RI,MR     From 1976Wa06.                                               
-176YB CG RI$LABEL=RI (136XE)                                                    
 176YB cG M         From |g(|q) of deexciting |g in coincidence with             
 176YB2cG backscattered beam ions (1979Ri13).                                    
 176YB cL J         Based on rotational structure and on the comparison of       
@@ -1981,12 +2009,14 @@
 176YB cL T         weighted average of 15.7 ps {I7} (from B(E2)=2.23 {I10}      
 176YB2cL (1970Sa09) and |a(293|g)=0.0801) and 12.8 ps {I7} (Doppler             
 176YB3cL broadening measurement (1976Wa06)).                                    
-176YB  G    293.10 21  100      E2                                          G   
+176YB  G    293.10 21           E2                                          G   
+176YB cG $I{-|g}({+136}Xe)=100                                                  
 176YB  L      954.5 6 8+               3.5 PS    5                              
 176YB cL T         weighted average of 4.0 ps {I6} (from B(E2)=2.00 {I31}       
 176YB2cL (1970Sa09) and adopted properties for 389|g) and 3.1 ps {I5} (Doppler  
 176YB3cL broadening measurement (1976Wa06)).                                    
-176YB  G      389.7 5   90      E2                                          G   
+176YB  G      389.7 5           E2                                          G   
+176YB cG $I{-|g}({+136}Xe)=90                                                   
 176YB  L     1261.2 4 2+               0.76 PS   7                              
 176YB cL T         from B(E2)=0.051 {I4} (weighted average of 0.0503 {I43}      
 176YB2cL (1979Ri13) and 0.060 {I15} (1965Yo04)) and adopted properties for      
@@ -1994,18 +2024,22 @@
 176YB  G     1178.9 4                                                       H   
 176YB  G     1261.4 5              E2                                       H   
 176YB  L     1431.613 10+              1.2 PS    1                          B   
-176YB  G     477.1 11   69      E2                                          I   
+176YB  G     477.1 11           E2                                          I   
+176YB cG $I{-|g}({+136}Xe)=69                                                   
 176YB  L     1436    (4)+                                                       
 176YB cL E         level reported by 1979Ri13.                                  
 176YB  G 1164                                                               I   
 176YB  G 1354                                                               I   
 176YB  L     1985.220 12+              0.59 PS   6                          B   
-176YB  G     553.6 15   70      E2                                          I   
+176YB  G     553.6 15           E2                                          I   
+176YB cG $I{-|g}({+136}Xe)=70                                                   
 176YBF G FL=1431.6                                                              
 176YB  L       2602 3 14+              0.38 PS   7                          B   
-176YB  G        617 2   35      E2                                          I   
+176YB  G        617 2           E2                                          I   
+176YB cG $I{-|g}({+136}Xe)=35                                                   
 176YB  L       3270 5(16)+                                                      
-176YB  G        668 3   15      E2                                          I   
+176YB  G        668 3           E2                                          I   
+176YB cG $I{-|g}({+136}Xe)=15                                                   
 176YB  L       3979 6(18)+                                                      
 176YB  G        709 4           E2                                          I   
 
@@ -2013,7 +2047,7 @@
 176LU  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176LU  Q 1194.2    9 6287.98 155976.6  131566    6     2012WA38                 
 176LU cQ $Note: Current evaluation has used the following Q record              
-176LU cQ $  1190.2  {I8} 6287.98 {I155975}.7  {I13} 1568   6     2003Au03       
+176LU2cQ $  1190.2  {I8} 6287.98 {I155975}.7  {I13} 1568   6     2003Au03       
 176LU cG E,RI,M,MR$From {+175}Lu(n,|g) E=thermal, unless otherwise specified.   
 176LU cG E(A),RI(A)$From Coulomb excitation.                                    
 176LU cG E(B)$From {+176}Yb({+7}Li,X|g).                                        
@@ -4078,7 +4112,6 @@
 176LU  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176LU c  Target: {+175}Lu (J|p=7/2+); detector: Ge(Li) pair spectrometer,       
 176LU2c  FWHM=4.5 keV for 5000-keV |g rays.                                     
-176LU CG RI$LABEL=RI/EG**5                                                      
 176LU cG RI        Reduced average |g-ray intensity.                            
 176LU cG E(A),RI(A)$From 2-keV neutrons.                                        
 176LU cG E(B),RI(B)$From 24-keV neutrons.                                       
@@ -4117,7 +4150,8 @@
 176LUTcL argument for spin and parity                                           
 176LUUcL assignments of those levels not observed in this reaction.             
 176LU cL J(P)      From adopted levels.                                         
-176LU  G 5619.4    1526      10                                             B   
+176LU  G 5619.4    15                                                       B   
+176LU cG $I|g/E|g{+5}=26 {I10}                                                  
 176LU  L 235.4     2  3-                                                    P   
 176LU  L 299.8     3  3+                                                    P   
 176LU  L 305.8     3  2-                                                    P   
@@ -4189,96 +4223,183 @@
 176LU2cL 2-,5- states.                                                          
 176LU  L 6289.98   15                                                           
 176LU cL E         S(n)=6287.98 keV {I15} + 2 keV                               
-176LU  G 5189.2    3 79      3                                              A   
-176LU  G 5209.9    3 50      3                                              A   
-176LU  G 5221.7    3 104     6                                              A   
-176LU  G 5227.5    7 38      5                                              A   
-176LU  G 5235.9    3 114     4                                              A   
-176LU  G 5247.6    3 71      3                                              A   
-176LU  G 5258.8    3 74      3                                              A   
-176LU  G 5271.9    3 27      2                                              A   
-176LU  G 5301.7    3 96      3                                              A   
-176LU  G 5316.5    4 18      2                                              A   
-176LU  G 5331.3    5 275     10                                             A   
-176LU  G 5344.9    3 84      3                                              A   
-176LU  G 5360.3    8 13      3                                              A   
-176LU  G 5367.9    3 39      3                                              A   
-176LU  G 5382.2    3 106     10                                             A   
-176LU  G 5386.7    3 91      11                                             A   
-176LU  G 5406.7    3 77      3                                              A   
-176LU  G 5420.9    3 101     3                                              A   
-176LU  G 5429.2    3 81      3                                              A   
-176LU  G 5446.9    3 127     3                                              A   
-176LU  G 5456.3    3 97      3                                              A   
-176LU  G 5501.6    3 109     3                                              A   
-176LU  G 5526.4    3 75      2                                              A   
-176LU  G 5538.1    3 99      3                                              A   
-176LU  G 5556.2    3 21      2                                              A   
-176LU  G 5567.0    3 106     3                                              A   
-176LU  G 5574.7    3 62      3                                              A   
-176LU  G 5602.0    3 64      2                                              A   
-176LU  G 5631.7    3 123     3                                              A   
-176LU  G 5640.0    8 9       2                                              A   
-176LU  G 5654.7    3 24      1                                              A   
-176LU  G 5694.2    3 95      2                                              A   
-176LU  G 5756.6    3 17      1                                              A   
-176LU  G 5785.0    3 71      2                                              A   
-176LU  G 5802.6    4 9       1                                              A   
-176LU  G 5826.1    3 84      2                                              A   
-176LU  G 5840.1    3 21      1                                              A   
-176LU  G 5851.6    4 52      8                                              A   
-176LU  G 5856.1    3 80      8                                              A   
-176LU  G 5909.0    5 9       1                                              A   
-176LU  G 5917.7    3 23      1                                              A   
-176LU  G 5984.3    3 47      3                                              A   
-176LU  G 5990.2    3 27      3                                              A   
-176LU  G 6054.4    3 100                                                    A   
+176LU  G 5189.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=79 {I3}                                                   
+176LU  G 5209.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=50 {I3}                                                   
+176LU  G 5221.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=104 {I6}                                                  
+176LU  G 5227.5    7                                                        A   
+176LU cG $I|g/E|g{+5}=38 {I5}                                                   
+176LU  G 5235.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=114 {I4}                                                  
+176LU  G 5247.6    3                                                        A   
+176LU cG $I|g/E|g{+5}=71 {I3}                                                   
+176LU  G 5258.8    3                                                        A   
+176LU cG $I|g/E|g{+5}=74 {I3}                                                   
+176LU  G 5271.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=27 {I2}                                                   
+176LU  G 5301.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=96 {I3}                                                   
+176LU  G 5316.5    4                                                        A   
+176LU cG $I|g/E|g{+5}=18 {I2}                                                   
+176LU  G 5331.3    5                                                        A   
+176LU cG $I|g/E|g{+5}=275 {I10}                                                 
+176LU  G 5344.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=84 {I3}                                                   
+176LU  G 5360.3    8                                                        A   
+176LU cG $I|g/E|g{+5}=13 {I3}                                                   
+176LU  G 5367.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=39 {I3}                                                   
+176LU  G 5382.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=106 {I10}                                                 
+176LU  G 5386.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=91 {I11}                                                  
+176LU  G 5406.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=77 {I3}                                                   
+176LU  G 5420.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=101 {I3}                                                  
+176LU  G 5429.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=81 {I3}                                                   
+176LU  G 5446.9    3                                                        A   
+176LU cG $I|g/E|g{+5}=127 {I3}                                                  
+176LU  G 5456.3    3                                                        A   
+176LU cG $I|g/E|g{+5}=97 {I3}                                                   
+176LU  G 5501.6    3                                                        A   
+176LU cG $I|g/E|g{+5}=109 {I3}                                                  
+176LU  G 5526.4    3                                                        A   
+176LU cG $I|g/E|g{+5}=75 {I2}                                                   
+176LU  G 5538.1    3                                                        A   
+176LU cG $I|g/E|g{+5}=99 {I3}                                                   
+176LU  G 5556.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=21 {I2}                                                   
+176LU  G 5567.0    3                                                        A   
+176LU cG $I|g/E|g{+5}=106 {I3}                                                  
+176LU  G 5574.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=62 {I3}                                                   
+176LU  G 5602.0    3                                                        A   
+176LU cG $I|g/E|g{+5}=64 {I2}                                                   
+176LU  G 5631.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=123 {I3}                                                  
+176LU  G 5640.0    8                                                        A   
+176LU cG $I|g/E|g{+5}=9 {I2}                                                    
+176LU  G 5654.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=24 {I1}                                                   
+176LU  G 5694.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=95 {I2}                                                   
+176LU  G 5756.6    3                                                        A   
+176LU cG $I|g/E|g{+5}=17 {I1}                                                   
+176LU  G 5785.0    3                                                        A   
+176LU cG $I|g/E|g{+5}=71 {I2}                                                   
+176LU  G 5802.6    4                                                        A   
+176LU cG $I|g/E|g{+5}=9 {I1}                                                    
+176LU  G 5826.1    3                                                        A   
+176LU cG $I|g/E|g{+5}=84 {I2}                                                   
+176LU  G 5840.1    3                                                        A   
+176LU cG $I|g/E|g{+5}=21 {I1}                                                   
+176LU  G 5851.6    4                                                        A   
+176LU cG $I|g/E|g{+5}=52 {I8}                                                   
+176LU  G 5856.1    3                                                        A   
+176LU cG $I|g/E|g{+5}=80 {I8}                                                   
+176LU  G 5909.0    5                                                        A   
+176LU cG $I|g/E|g{+5}=9 {I1}                                                    
+176LU  G 5917.7    3                                                        A   
+176LU cG $I|g/E|g{+5}=23 {I1}                                                   
+176LU  G 5984.3    3                                                        A   
+176LU cG $I|g/E|g{+5}=47 {I3}                                                   
+176LU  G 5990.2    3                                                        A   
+176LU cG $I|g/E|g{+5}=27 {I3}                                                   
+176LU  G 6054.4    3                                                        A   
+176LU cG $I|g/E|g{+5}=100                                                       
 176LU  L 6311.98   15                                                           
 176LU cL E         S(n)=6287.98 keV {I15} + 24 keV.                             
-176LU  G 5210.4    3 89      9                                              B   
-176LU  G 5233.6    4 66      9                                              B   
+176LU  G 5210.4    3                                                        B   
+176LU cG $I|g/E|g{+5}=89 {I9}                                                   
+176LU  G 5233.6    4                                                        B   
+176LU cG $I|g/E|g{+5}=66 {I9}                                                   
 176LU2 G FL=1080.1                                                              
-176LU  G 5244.9    3 95      12                                             B   
-176LU  G 5257.5    3 96      10                                             B   
-176LU  G 5270.6    9 52      11                                             B   
-176LU  G 5281.5    6 50      10                                             B   
-176LU  G 5294.0    5 52      8                                              B   
-176LU  G 5324.5    3 101     8                                              B   
-176LU  G 5336.3    13 21     11                                             B   
-176LU  G 5353.4    3 184     9                                              B   
-176LU  G 5368.1    4 52      9                                              B   
-176LU  G 5384.4    7 53      10                                             B   
-176LU  G 5391.7    1433      13                                             B   
-176LU  G 5403.7    9 86      17                                             B   
-176LU  G 5409.2    6 110     19                                             B   
-176LU  G 5428.7    3 70      7                                              B   
-176LU  G 5443.5    3 128     9                                              B   
-176LU  G 5452.0    4 86      9                                              B   
-176LU  G 5469.0    6 72      10                                             B   
-176LU  G 5478.3    6 69      10                                             B   
-176LU  G 5523.8    3 128     7                                              B   
-176LU  G 5548.9    3 79      6                                              B   
-176LU  G 5560.6    3 98      6                                              B   
-176LU  G 5578.0    3 62      5                                              B   
-176LU  G 5589.7    3 107     7                                              B   
-176LU  G 5598.0    4 54      6                                              B   
-176LU  G 5626.1    1038      10                                             B   
-176LU  G 5654.9    3 143     7                                              B   
-176LU  G 5662.3    8 27      6                                              B   
-176LU  G 5678.1    3 54      5                                              B   
-176LU  G 5717.2    3 90      6                                              B   
-176LU  G 5778.2    3 54      5                                              B   
-176LU  G 5807.0    3 69      5                                              B   
-176LU  G 5824.6    4 31      5                                              B   
-176LU  G 5848.6    3 78      5                                              B   
-176LU  G 5861.5    4 43      4                                              B   
-176LU  G 5875.2    3 65      8                                              B   
-176LU  G 5880.5    1224      8                                              B   
-176LU  G 5931.9    5 35      4                                              B   
-176LU  G 5940.7    4 40      4                                              B   
-176LU  G 6005.6    6 44      7                                              B   
-176LU  G 6012.3    8 56      8                                              B   
-176LU  G 6076.8    3 95      4                                              B   
+176LU  G 5244.9    3                                                        B   
+176LU cG $I|g/E|g{+5}=95 {I12}                                                  
+176LU  G 5257.5    3                                                        B   
+176LU cG $I|g/E|g{+5}=96 {I10}                                                  
+176LU  G 5270.6    9                                                        B   
+176LU cG $I|g/E|g{+5}=52 {I11}                                                  
+176LU  G 5281.5    6                                                        B   
+176LU cG $I|g/E|g{+5}=50 {I10}                                                  
+176LU  G 5294.0    5                                                        B   
+176LU cG $I|g/E|g{+5}=52 {I8}                                                   
+176LU  G 5324.5    3                                                        B   
+176LU cG $I|g/E|g{+5}=101 {I8}                                                  
+176LU  G 5336.3    13                                                       B   
+176LU cG $I|g/E|g{+5}=21 {I11}                                                  
+176LU  G 5353.4    3                                                        B   
+176LU cG $I|g/E|g{+5}=184 {I9}                                                  
+176LU  G 5368.1    4                                                        B   
+176LU cG $I|g/E|g{+5}=52 {I9}                                                   
+176LU  G 5384.4    7                                                        B   
+176LU cG $I|g/E|g{+5}=53 {I10}                                                  
+176LU  G 5391.7    14                                                       B   
+176LU cG $I|g/E|g{+5}=33 {I13}                                                  
+176LU  G 5403.7    9                                                        B   
+176LU cG $I|g/E|g{+5}=86 {I17}                                                  
+176LU  G 5409.2    6                                                        B   
+176LU cG $I|g/E|g{+5}=110 {I19}                                                 
+176LU  G 5428.7    3                                                        B   
+176LU cG $I|g/E|g{+5}=70 {I7}                                                   
+176LU  G 5443.5    3                                                        B   
+176LU cG $I|g/E|g{+5}=128 {I9}                                                  
+176LU  G 5452.0    4                                                        B   
+176LU cG $I|g/E|g{+5}=86 {I9}                                                   
+176LU  G 5469.0    6                                                        B   
+176LU cG $I|g/E|g{+5}=72 {I10}                                                  
+176LU  G 5478.3    6                                                        B   
+176LU cG $I|g/E|g{+5}=69 {I10}                                                  
+176LU  G 5523.8    3                                                        B   
+176LU cG $I|g/E|g{+5}=128 {I7}                                                  
+176LU  G 5548.9    3                                                        B   
+176LU cG $I|g/E|g{+5}=79 {I6}                                                   
+176LU  G 5560.6    3                                                        B   
+176LU cG $I|g/E|g{+5}=98 {I6}                                                   
+176LU  G 5578.0    3                                                        B   
+176LU cG $I|g/E|g{+5}=62 {I5}                                                   
+176LU  G 5589.7    3                                                        B   
+176LU cG $I|g/E|g{+5}=107 {I7}                                                  
+176LU  G 5598.0    4                                                        B   
+176LU cG $I|g/E|g{+5}=54 {I6}                                                   
+176LU  G 5626.1    10                                                       B   
+176LU cG $I|g/E|g{+5}=38 {I10}                                                  
+176LU  G 5654.9    3                                                        B   
+176LU cG $I|g/E|g{+5}=143 {I7}                                                  
+176LU  G 5662.3    8                                                        B   
+176LU cG $I|g/E|g{+5}=27 {I6}                                                   
+176LU  G 5678.1    3                                                        B   
+176LU cG $I|g/E|g{+5}=54 {I5}                                                   
+176LU  G 5717.2    3                                                        B   
+176LU cG $I|g/E|g{+5}=90 {I6}                                                   
+176LU  G 5778.2    3                                                        B   
+176LU cG $I|g/E|g{+5}=54 {I5}                                                   
+176LU  G 5807.0    3                                                        B   
+176LU cG $I|g/E|g{+5}=69 {I5}                                                   
+176LU  G 5824.6    4                                                        B   
+176LU cG $I|g/E|g{+5}=31 {I5}                                                   
+176LU  G 5848.6    3                                                        B   
+176LU cG $I|g/E|g{+5}=78 {I5}                                                   
+176LU  G 5861.5    4                                                        B   
+176LU cG $I|g/E|g{+5}=43 {I4}                                                   
+176LU  G 5875.2    3                                                        B   
+176LU cG $I|g/E|g{+5}=65 {I8}                                                   
+176LU  G 5880.5    12                                                       B   
+176LU cG $I|g/E|g{+5}=24 {I8}                                                   
+176LU  G 5931.9    5                                                        B   
+176LU cG $I|g/E|g{+5}=35 {I4}                                                   
+176LU  G 5940.7    4                                                        B   
+176LU cG $I|g/E|g{+5}=40 {I4}                                                   
+176LU  G 6005.6    6                                                        B   
+176LU cG $I|g/E|g{+5}=44 {I7}                                                   
+176LU  G 6012.3    8                                                        B   
+176LU cG $I|g/E|g{+5}=56 {I8}                                                   
+176LU  G 6076.8    3                                                        B   
+176LU cG $I|g/E|g{+5}=95 {I4}                                                   
 
 176LU    175LU(D,P)                    1991KL02                  06NDS    200602
 176LU  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
@@ -4997,79 +5118,134 @@
 176LU cL E(L)      K|p=(0+) band. Configuration=((|p 7/2[523])-(|n 7/2[514])).  
 176LU cL E(M)      K|p=7+ band. Configuration=((|p 7/2[523])+(|n 7/2[514])).    
 176LU cL E(N)      K|p=5- band. Configuration=((|p 3/2[411])+(|n 7/2[514])).    
-176LU CL S$LABEL=d|s/d|W (mb/sr)                                                
 176LU cL S         At 40|'.                                                     
-176LU  L 0.0         7-                                4        0.0306      B   
-176LU  L 123       1 1-                3.635 H   3              0.0099      CM  
+176LU  L 0.0         7-                                4                    B   
+176LU cL $d|s/d|W=0.0306                                                        
+176LU  L 123       1 1-                3.635 H   3                          CM  
+176LU cL $d|s/d|W=0.0099                                                        
 176LU cL T         from adopted levels.                                         
-176LU  L 184       3  8-                                        0.0004      B   
-176LU  L 198       3  1+                                        0.0001    LTD   
-176LU  L 233       4  2+                                        0.0003      D   
-176LU  L 240       2                                            0.0096      C   
+176LU  L 184       3  8-                                                    B   
+176LU cL $d|s/d|W=0.0004                                                        
+176LU  L 198       3  1+                                                    D   
+176LU cL $d|s/d|W=0.0001 {ILT}                                                  
+176LU  L 233       4  2+                                                    D   
+176LU cL $d|s/d|W=0.0003                                                        
+176LU  L 240       2                                                        C   
+176LU cL $d|s/d|W=0.0096                                                        
 176LU cL           Doublet (J|p=0- and J|p=3- states).                          
-176LU  L 301       1  3+                                        0.006     LTA   
+176LU  L 301       1  3+                                                    A   
+176LU cL $d|s/d|W=0.006 {ILT}                                                   
 176LU cL S         Unresolved.                                                  
 176LU5 L FLAG=D                                                                 
-176LU  L 308       1  2-                                        0.013     APA   
+176LU  L 308       1  2-                                                    A   
+176LU cL $d|s/d|W=0.013 {IAP}                                                   
 176LU cL S         Unresolved.                                                  
 176LU5 L FLAG=C                                                                 
 176LU  L 376          4+                                                    D   
-176LU  L 377       4  2+                                        0.0041      E   
-176LU  L 391       3  1-                                        0.0106      F   
-176LU  L 433       1  2-                                        0.0118      F   
-176LU  L 459       7  3+                                        0.0049      E   
-176LU  L 486       3  8+                               5        0.0085      G   
-176LU  L 505       2  3-                                        0.0069      F   
-176LU  L 538       3  4+                                        0.0023      E   
-176LU  L 565       3  6-                               2        0.0324      H   
-176LU  L 594       3  4-                                        0.0028      F   
-176LU  L 607       10                                           0.0024          
-176LU  L 653       6                                            0.0059          
-176LU  L 683       3  9+                               5        0.0132      G   
-176LU  L 723       2  4-                               2        0.073       I   
-176LU  L 757       4  7-                               4        0.0067      H   
-176LU  L 772       8                                            0.002     LT   ?
-176LU  L 789       4                                            0.002           
-176LU  L 840       2  3-                               2        0.0716      J   
-176LU  L 864       6  5-                               2        0.036       I   
-176LU  L 889       10                                           0.0019    LT   ?
-176LU  L 909       2        (2-)                                0.0164      K   
-176LU  L 945       2  4-                               2        0.0411      J   
-176LU  L 966       3        (3-)                                0.0094      K   
-176LU  L 1006      3                                            0.0041          
-176LU  L 1032      4  6-                                        0.006       I   
-176LU  L 1057      8        (0+)                                0.013     APA   
+176LU  L 377       4  2+                                                    E   
+176LU cL $d|s/d|W=0.0041                                                        
+176LU  L 391       3  1-                                                    F   
+176LU cL $d|s/d|W=0.0106                                                        
+176LU  L 433       1  2-                                                    F   
+176LU cL $d|s/d|W=0.0118                                                        
+176LU  L 459       7  3+                                                    E   
+176LU cL $d|s/d|W=0.0049                                                        
+176LU  L 486       3  8+                               5                    G   
+176LU cL $d|s/d|W=0.0085                                                        
+176LU  L 505       2  3-                                                    F   
+176LU cL $d|s/d|W=0.0069                                                        
+176LU  L 538       3  4+                                                    E   
+176LU cL $d|s/d|W=0.0023                                                        
+176LU  L 565       3  6-                               2                    H   
+176LU cL $d|s/d|W=0.0324                                                        
+176LU  L 594       3  4-                                                    F   
+176LU cL $d|s/d|W=0.0028                                                        
+176LU  L 607       10                                                           
+176LU cL $d|s/d|W=0.0024                                                        
+176LU  L 653       6                                                            
+176LU cL $d|s/d|W=0.0059                                                        
+176LU  L 683       3  9+                               5                    G   
+176LU cL $d|s/d|W=0.0132                                                        
+176LU  L 723       2  4-                               2                    I   
+176LU cL $d|s/d|W=0.073                                                         
+176LU  L 757       4  7-                               4                    H   
+176LU cL $d|s/d|W=0.0067                                                        
+176LU  L 772       8                                                           ?
+176LU cL $d|s/d|W=0.002 {ILT}                                                   
+176LU  L 789       4                                                            
+176LU cL $d|s/d|W=0.002                                                         
+176LU  L 840       2  3-                               2                    J   
+176LU cL $d|s/d|W=0.0716                                                        
+176LU  L 864       6  5-                               2                    I   
+176LU cL $d|s/d|W=0.036                                                         
+176LU  L 889       10                                                          ?
+176LU cL $d|s/d|W=0.0019 {ILT}                                                  
+176LU  L 909       2        (2-)                                            K   
+176LU cL $d|s/d|W=0.0164                                                        
+176LU  L 945       2  4-                               2                    J   
+176LU cL $d|s/d|W=0.0411                                                        
+176LU  L 966       3        (3-)                                            K   
+176LU cL $d|s/d|W=0.0094                                                        
+176LU  L 1006      3                                                            
+176LU cL $d|s/d|W=0.0041                                                        
+176LU  L 1032      4  6-                                                    I   
+176LU cL $d|s/d|W=0.006                                                         
+176LU  L 1057      8        (0+)                                            A   
+176LU cL $d|s/d|W=0.013 {IAP}                                                   
 176LU cL S         Unresolved.                                                  
 176LU5 L FLAG=L                                                                 
-176LU  L 1074      5  5-                                        0.0134    APA   
+176LU  L 1074      5  5-                                                    A   
+176LU cL $d|s/d|W=0.0134 {IAP}                                                  
 176LU cL S         Unresolved.                                                  
 176LU5 L FLAG=J                                                                 
-176LU  L 1106      12                                           0.0017          
-176LU  L 1162      4                                            0.007           
-176LU  L 1182      5                                            0.0099          
-176LU  L 1221      5                                            0.011     APA   
+176LU  L 1106      12                                                           
+176LU cL $d|s/d|W=0.0017                                                        
+176LU  L 1162      4                                                            
+176LU cL $d|s/d|W=0.007                                                         
+176LU  L 1182      5                                                            
+176LU cL $d|s/d|W=0.0099                                                        
+176LU  L 1221      5                                                        A   
+176LU cL $d|s/d|W=0.011 {IAP}                                                   
 176LU cL S         Unresolved.                                                  
-176LU  L 1237      4                                            0.019     APA   
+176LU  L 1237      4                                                        A   
+176LU cL $d|s/d|W=0.019 {IAP}                                                   
 176LU cL S         Unresolved.                                                  
-176LU  L 1273      2  7+                               5        0.0414      M   
-176LU  L 1294      2        (4+)                                0.0244      L   
-176LU  L 1326      3                                            0.0059          
-176LU  L 1349      5                                            0.0052          
-176LU  L 1395      1  5-                               2        0.0625      N   
-176LU  L 1426      9                                            0.0015          
-176LU  L 1462      1  8+                               5        0.0556      M   
-176LU  L 1490      6                                            0.001     AP   ?
-176LU  L 1510      2        (3+)                                0.0314      L   
-176LU  L 1533      2  6-                               2        0.0364      N   
-176LU  L 1569      5                                            0.00824         
-176LU  L 1593      9                                            0.0058          
-176LU  L 1617      5                                            0.012           
-176LU  L 1655      2  9+                               5        0.0258      M   
-176LU  L 1679      10                                           0.0091          
+176LU  L 1273      2  7+                               5                    M   
+176LU cL $d|s/d|W=0.0414                                                        
+176LU  L 1294      2        (4+)                                            L   
+176LU cL $d|s/d|W=0.0244                                                        
+176LU  L 1326      3                                                            
+176LU cL $d|s/d|W=0.0059                                                        
+176LU  L 1349      5                                                            
+176LU cL $d|s/d|W=0.0052                                                        
+176LU  L 1395      1  5-                               2                    N   
+176LU cL $d|s/d|W=0.0625                                                        
+176LU  L 1426      9                                                            
+176LU cL $d|s/d|W=0.0015                                                        
+176LU  L 1462      1  8+                               5                    M   
+176LU cL $d|s/d|W=0.0556                                                        
+176LU  L 1490      6                                                           ?
+176LU cL $d|s/d|W=0.001 {IAP}                                                   
+176LU  L 1510      2        (3+)                                            L   
+176LU cL $d|s/d|W=0.0314                                                        
+176LU  L 1533      2  6-                               2                    N   
+176LU cL $d|s/d|W=0.0364                                                        
+176LU  L 1569      5                                                            
+176LU cL $d|s/d|W=0.00824                                                       
+176LU  L 1593      9                                                            
+176LU cL $d|s/d|W=0.0058                                                        
+176LU  L 1617      5                                                            
+176LU cL $d|s/d|W=0.012                                                         
+176LU  L 1655      2  9+                               5                    M   
+176LU cL $d|s/d|W=0.0258                                                        
+176LU  L 1679      10                                                           
+176LU cL $d|s/d|W=0.0091                                                        
 176LU cL E         authors reported 1679 keV {I1}. The spectrum suggests |DE is 
 176LU2cL much greater than 1 keV. |DE=1 keV is possibly a typographical error.  
-176LU  L 1689      7  7-                                        0.0109      N   
-176LU  L 1730      7        (5+)                                0.0109      L   
+176LU  L 1689      7  7-                                                    N   
+176LU cL $d|s/d|W=0.0109                                                        
+176LU  L 1730      7        (5+)                                            L   
+176LU cL $d|s/d|W=0.0109                                                        
 
 176HF    ADOPTED LEVELS, GAMMAS                                  06NDS    200602
 176HF  H TYP=ERR$AUT=M.S. BASUNIA$DAT=13-Dec-2013$COM=Assigned tentative        
@@ -5083,7 +5259,7 @@
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176HF  Q -3.21E3   3 8165.9  186699.9  9 2252.8  16    2012WA38                 
 176HF cQ $Note: Current evaluation has used the following Q record              
-176HF cQ -3.21E+03 308165.0  {I186695}.8   82257.9  {I15}    2003Au03           
+176HF2cQ -3210 {I3081650}.0  {I186695}.8   82257.9  {I15}    2003Au03           
 176HF c  Isotope shifts: 2000Bo03, 1999Le11, 1994BoZR, 1994An14, 1994An09,      
 176HF2c  1992Ri04, 1992Be07, 1992An17, 1987Au07, 1970Ca10.                      
 176HF c  Giant dipole resonance: 1994Zi04, 1994Ji07, 1994Ca11, 1993Br09.        
@@ -6530,7 +6706,6 @@
 176HF5cG K-conversion coefficients, and using a K-fluorescence yield of 0.955   
 176HFxcG from 1979Kr13.                                                         
 176HF cG M         From adopted gammas, unless otherwise specified.             
-176HF CG TI$LABEL=RI(1971Be10)                                                  
 176HF cG CC        Conversion coefficients for |g-rays with mixed               
 176HF2cG multipolarities and no |d given are average values for the             
 176HF3cG individual multipolarities, unless otherwise specified.                
@@ -7904,7 +8079,6 @@
 176HF cL J         From L-transfers, rotational structure, and from a comparison
 176HF2cL between experimental and theoretical (DWBA, Nilsson model)             
 176HF3cL cross sections.                                                        
-176HF CL S$LABEL=d|s/d|W (|mb/sr)                                               
 176HF cL S         At 30|' in (|a,t).                                           
 176HF cL E(I)      Peaks in the particle spectra of (|a,t) and ({+3}He,d), and  
 176HF2cL of ({+3}He,|a) correspond to different states.                         
@@ -7920,7 +8094,8 @@
 176HF2cL configuration=((|p 7/2[404])(|p 9/2[514])).                            
 176HF cL E(H)      K|p=8- band,                                                 
 176HF2cL configuration=((|n 7/2[514])(|n 9/2[624])).                            
-176HF  L 1333           (6)+                           2        16              
+176HF  L 1333           (6)+                           2                        
+176HF cL $d|s/d|W=16                                                            
 176HF3 L FLAG=ABDE                                                              
 176HF cL           18 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 2.6 d|s/d|W       
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a), and 2.8 d|s/d|W (|mb/sr) at 35|' in   
@@ -7929,18 +8104,22 @@
 176HF3 L FLAG=DE                                                                
 176HF cL           1.9 d|s/d|W (|mb/sr) at 40|' in ({+3}He,|a), and 1.7 d|s/d|W 
 176HF2cL (|mb/sr) at 35|' in (d,t).                                             
-176HF  L 1559           (8)-                           5,(4)    4.6             
+176HF  L 1559           (8)-                           5,(4)                    
+176HF cL $d|s/d|W=4.6                                                           
 176HF cL           1.3 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d).                  
 176HF3 L FLAG=ABG                                                               
-176HF  L 1761           (6+)                           2,3      8.0         K   
+176HF  L 1761           (6+)                           2,3                  K   
+176HF cL $d|s/d|W=8.0                                                           
 176HF3 L FLAG=ABDF                                                              
 176HF cL           10 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d),                   
 176HF2cL and 3.3 d|s/d|W (|mb/sr) at 35|' in (d,t).                             
-176HF  L 1785           (9-)                           4,5      7.4         K   
+176HF  L 1785           (9-)                           4,5                  K   
+176HF cL $d|s/d|W=7.4                                                           
 176HF3 L FLAG=ABDG                                                              
 176HF cL           3 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 5.2 d|s/d|W        
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a) (Unresolved).                          
-176HF  L 1860           (8-)                                    5.7         I   
+176HF  L 1860           (8-)                                                I   
+176HF cL $d|s/d|W=5.7                                                           
 176HF3 L FLAG=ABH                                                               
 176HF cL           20 d|s/d|W (|mb/sr) at 25|' in ({+3}He,d), 23 d|s/d|W        
 176HF2cL (|mb/sr) at 40|' in ({+3}He,|a), and 4.8 d|s/d|W (|mb/sr) at 35|' in   
@@ -8687,7 +8866,6 @@
 176HF2cL angular distributions for transfers to known states. L=0 transfers     
 176HF3cL have a very distinctive oscillatory pattern which gives a firm         
 176HF4cL identification. Determination of L=2 transfers is more tentative.      
-176HF CL S$LABEL=d|s/d|W (|mb/sr)                                               
 176HF cL S         Sum of center-of-mass cross sections over standard angles.   
 176HF cL E(A)      K|p=0+ g.s. rotational band.                                 
 176HF cL E(B)      K|p=0+ band.                                                 
@@ -8696,35 +8874,64 @@
 176HF cL E(F)      K|p=0+ band.                                                 
 176HF cL E(G)      Doublet.                                                     
 176HF cL E(H)      Possible doublet.                                            
-176HF  L 0.0          0+                               0        813       15A   
-176HF  L 87        10 2+                               (2)      219       9 A   
-176HF  L 287       10 4+                                        44        4 A   
-176HF  L 600       10 6+                                          8.3     15A   
-176HF  L 1152      10 0+                               0        95        5 B   
-176HF  L 1231      10 2+                               (2)      29        3 B   
-176HF  L 1293      10 0+                               0        64        5 D   
-176HF  L 1314      10                                           32        3     
-176HF  L 1343      10 2+                               (2)      56        4 E   
-176HF  L 1362      10                                             6.7     25    
-176HF  L 1387      10 (2+)                             (2)       19.2     25D   
-176HF  L 1511      10                                             5.6     11    
-176HF  L 1545      10 (4+)                                       15.4     19E   
-176HF  L 1607      10                                             3.7     21    
-176HF  L 1678      10                                            15.3     18    
-176HF  L 1749      10 0+                               0         42       4 F   
-176HF  L 1796      10 (2+)                             (2)       14.7     22F   
-176HF  L 1857      10                                            22       3     
-176HF  L 1953      10                                             5.9     23    
-176HF  L 2049      10                                            17.4     23    
-176HF  L 2069      10                                            12.0     18    
-176HF  L 2089      10                                            10.7     16    
-176HF  L 2136      10                                            18       3     
-176HF  L 2286      10                                            23       3     
-176HF  L 2304      10                                             7       3     
-176HF  L 2348      10                                            20.5     19G   
-176HF  L 2389      10                                            25.4     24H   
-176HF  L 2415      10                                            14.1     18    
-176HF  L 2448      10                                            15.1     18    
+176HF  L 0.0          0+                               0                    A   
+176HF cL $d|s/d|W=813 {I15}                                                     
+176HF  L 87        10 2+                               (2)                  A   
+176HF cL $d|s/d|W=219 {I9}                                                      
+176HF  L 287       10 4+                                                    A   
+176HF cL $d|s/d|W=44 {I4}                                                       
+176HF  L 600       10 6+                                                    A   
+176HF cL $d|s/d|W=8.3 {I15}                                                     
+176HF  L 1152      10 0+                               0                    B   
+176HF cL $d|s/d|W=95 {I5}                                                       
+176HF  L 1231      10 2+                               (2)                  B   
+176HF cL $d|s/d|W=29 {I3}                                                       
+176HF  L 1293      10 0+                               0                    D   
+176HF cL $d|s/d|W=64 {I5}                                                       
+176HF  L 1314      10                                                           
+176HF cL $d|s/d|W=32 {I3}                                                       
+176HF  L 1343      10 2+                               (2)                  E   
+176HF cL $d|s/d|W=56 {I4}                                                       
+176HF  L 1362      10                                                           
+176HF cL $d|s/d|W=6.7 {I25}                                                     
+176HF  L 1387      10 (2+)                             (2)                  D   
+176HF cL $d|s/d|W=19.2 {I25}                                                    
+176HF  L 1511      10                                                           
+176HF cL $d|s/d|W=5.6 {I11}                                                     
+176HF  L 1545      10 (4+)                                                  E   
+176HF cL $d|s/d|W=15.4 {I19}                                                    
+176HF  L 1607      10                                                           
+176HF cL $d|s/d|W=3.7 {I21}                                                     
+176HF  L 1678      10                                                           
+176HF cL $d|s/d|W=15.3 {I18}                                                    
+176HF  L 1749      10 0+                               0                    F   
+176HF cL $d|s/d|W=42 {I4}                                                       
+176HF  L 1796      10 (2+)                             (2)                  F   
+176HF cL $d|s/d|W=14.7 {I22}                                                    
+176HF  L 1857      10                                                           
+176HF cL $d|s/d|W=22 {I3}                                                       
+176HF  L 1953      10                                                           
+176HF cL $d|s/d|W=5.9 {I23}                                                     
+176HF  L 2049      10                                                           
+176HF cL $d|s/d|W=17.4 {I23}                                                    
+176HF  L 2069      10                                                           
+176HF cL $d|s/d|W=12.0 {I18}                                                    
+176HF  L 2089      10                                                           
+176HF cL $d|s/d|W=10.7 {I16}                                                    
+176HF  L 2136      10                                                           
+176HF cL $d|s/d|W=18 {I3}                                                       
+176HF  L 2286      10                                                           
+176HF cL $d|s/d|W=23 {I3}                                                       
+176HF  L 2304      10                                                           
+176HF cL $d|s/d|W=7 {I3}                                                        
+176HF  L 2348      10                                                       G   
+176HF cL $d|s/d|W=20.5 {I19}                                                    
+176HF  L 2389      10                                                       H   
+176HF cL $d|s/d|W=25.4 {I24}                                                    
+176HF  L 2415      10                                                           
+176HF cL $d|s/d|W=14.1 {I18}                                                    
+176HF  L 2448      10                                                           
+176HF cL $d|s/d|W=15.1 {I18}                                                    
 
 176HF    178HF(P,T):178HF(31 Y)        1993RO20,1994ROZZ         06NDS    200602
 176HF  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
@@ -8791,7 +8998,7 @@
 176TA  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176TA  Q -7.2E2    5 7.03E3  5 4.17E3  3 2.95E3  3     2012WA38                 
 176TA cQ $Note: Current evaluation has used the following Q record              
-176TA cQ -720      407030    404170    302950    30    2003Au03                 
+176TA2cQ -720      407030    404170    302950    30    2003Au03                 
 176TA cG E         From {+170}Er({+11}B,5n|g), except as noted.                 
 176TA cG E(E)      From {+176}Hf(d,2n|g), (p,n|g) (1978Du06).                   
 176TA cG E(B),RI(B)$From {+176}W |e decay (1963Va20).                           
@@ -10344,7 +10551,7 @@
 176W   H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176W   Q -5.58E3   4 9.08E3  4 5.52E3  4 3.34E3  4     2012WA38                 
 176W  cQ $Note: Current evaluation has used the following Q record              
-176W  cQ -5580     409080    405520    403340    40    2003Au03                 
+176W 2cQ -5580     409080    405520    403340    40    2003Au03                 
 176W  cG E,RI$From {+150}Nd({+30}Si,4n|g), unless otherwise specified.          
 176W  cG E(X),RI(X),M(Z),RI(W)$From {+176}Re |e decay.                          
 176W  cG E(V)      Weighted average of {+150}Nd({+30}Si,4n|g) and               
@@ -11718,7 +11925,7 @@
 176RE  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176RE  Q -2.96E3   4 7.85E3  4 2.72E3  4 3.84E3  4     2012WA38                 
 176RE cQ $Note: Current evaluation has used the following Q record              
-176RE cQ -2960     407850    402720    403840    40    2003Au03                 
+176RE2cQ -2960     407850    402720    403840    40    2003Au03                 
 176RE cG E,RI      From {+165}Ho({+16}O,5n|g) (1999Ca08), unless otherwise      
 176RExcG specified.                                                             
 176RE cG E(A)$Transition from the unfavored, (|a=0), into the favored, (|a=1),  
@@ -13037,7 +13244,7 @@
 176OS  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176OS  Q -8.24E3   4 1.006E4 3 4.10E3  4 4.57E3  4     2012WA38                 
 176OS cQ $Note: Current evaluation has used the following Q record              
-176OS cQ -8240     3010060   304100    404570    40    2003Au03                 
+176OS2cQ -8240     3010060   304100    404570    40    2003Au03                 
 176OS cG E,RI      From {+164}Er({+16}O,4n|g) (1982Dr03), unless otherwise      
 176OSxcG specified.                                                             
 176OS cG E(O),RI(O)$From {+176}Ir |e decay.                                     
@@ -13795,7 +14002,7 @@
 176IR  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176IR  Q -4926     248536    241043    245.24E3  4     2012WA38                 
 176IR cQ $Note: Current evaluation has used the following Q record              
-176IR cQ -4933     258500    301045    245240    50    2003Au03                 
+176IR2cQ -4933     258500    301045    245240    50    2003Au03                 
 176IR cG E,RI      From ({+31}P,4n|g), except otherwise noted. E|g:             
 176IR2cG Uncertainties are statistical only. Systematic uncertainty is 0.2 keV. 
 176IR cG E(Z)      From {+180}Au |a decay (1993Wa03)                            
@@ -14787,7 +14994,7 @@
 176PT  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176PT  Q -1.054E4  4 11305   222828    185885.0  22    2012WA38                 
 176PT cQ $Note: Current evaluation has used the following Q record              
-176PT cQ -10390    SY11309   242788    245885.2  {I21}    2003Au03              
+176PT2cQ -10390    SY11309   242788    245885.2  {I21}    2003Au03              
 176PT cQ           |DQ(|b{+-})=110 (syst) (2003Au03)                            
 176PT cG M         From |g(|q) and R(DCO) in {+144}Sm({+35}Cl,p2n|g).           
 176PT cG E,RI      From {+144}Sm({+35}Cl,p2n|g), unless otherwise specified.    
@@ -15078,7 +15285,7 @@
 176AU  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176AU  Q -6.62E3   4 9.05E3  6 -1.E1   4 6558    7     2012WA38                 
 176AU cQ $Note: Current evaluation has used the following Q record              
-176AU cQ -6760     SY9170    SY140     SY6558     7    2003Au03                 
+176AU2cQ -6760     SY9170    SY140     SY6558     7    2003Au03                 
 176AU cQ           |DQ(|b{+-})=110 (syst), |DS(n)=110 (syst), |DS(p)=110 (syst) 
 176AUxcQ 2003Au03                                                               
 176AU cL E         From a least squares fit to the gamma ray energy, assuming   
@@ -15299,7 +15506,7 @@
 176HG  H TYP=FUL$AUT=M.S. BASUNIA$CIT=NDS 107, 791 (2006)$CUT=15-Sep-2005$      
 176HG  Q -1.235E4  8 1.187E4 8 1.65E3  5 6899    6     2012WA38                 
 176HG cQ $Note: Current evaluation has used the following Q record              
-176HG cQ -12330    SY118.6E2 101630    406897     6    2003Au03                 
+176HG2cQ -12330    SY118.6E2 101630    406897     6    2003Au03                 
 176HG cQ           |DQ(|b{+-})=200 (syst) 2003Au03                              
 176HG cG E         From {+144}Sm({+36}Ar,4n|g).                                 
 176HG cG E(A)      Placement and cascade character of 529.9|g and 400.9|g       
@@ -15451,7 +15658,7 @@
 176TL  H TYP=FUL$AUT=BALRAJ SINGH$CIT=ENSDF$CUT=08-SEP-2009$                    
 176TL  Q                       -1265   187.53E3  11    2012WA38                 
 176TL cQ $Note: Current evaluation has used the following Q record              
-176TL cQ              9900   calc -1265  {I18} 7410   syst                      
+176TL2cQ              9900   calc -1265  {I18} 7410   syst                      
 176TL cQ $S(n) from 1997Mo25, S(p) from measured E(p)(lab)=1258 {i18}           
 176TL2cQ (2004Ke06), Q(|a) from systematics (2003Au03, 2009AuZZ) with           
 176TLxcQ uncertainty=250 keV.                                                   
