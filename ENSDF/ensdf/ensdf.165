@@ -582,7 +582,7 @@
 165EU2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165EU  Q 5.80E3    125.4E3   SY9.9E3   SY-2.9E3  SY    2012WA38                 
 165EU cQ $Note: Current evaluation has used the following Q record              
-165EU cQ $ 5.80E3   12 {I5530}   syst  9670  syst-2560   syst                   
+165EU2cQ $ 5.80E3   12 {I5530}   syst  9670  syst-2560   syst                   
 165EUxcQ 2003Au03,2007Ha57                                                      
 165EU cQ $|D(S(n))=920, |D(S(p))=1060, |D(Q(|a))=860 (syst,2003Au03)            
 165EU cQ $Q(|b{+-}n)=1110 {I810} (syst,2003Au03)                                
@@ -616,7 +616,7 @@
 165GD2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165GD  Q 4.1E3     SY4.8E3   SY1.04E4  SY-2.2E3  SY    2012WA38                 
 165GD cQ $Note: Current evaluation has used the following Q record              
-165GD cQ $ 4190     syst 4790   syst 10650  syst-1910   syst    2003Au03        
+165GD2cQ $ 4190     syst 4790   syst 10650  syst-1910   syst    2003Au03        
 165GD cQ $|D(Q(|b{+-}))=540, |D(S(n))=640, |D(S(p))=780, |D(Q(|a))=590          
 165GDxcQ (syst,2003Au03)                                                        
 165GD c  1998Ic02: {+165}Gd produced by proton-induced fission of {+238}U       
@@ -638,7 +638,7 @@
 165TB2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165TB  Q 3.05E3    SY6.56E3  SY8.1E3   SY-1.20E3 SY    2012WA38                 
 165TB cQ $Note: Current evaluation has used the following Q record              
-165TB cQ 2960      syst 6650   syst 8200   syst -1310  syst    2003Au03         
+165TB2cQ 2960      syst 6650   syst 8200   syst -1310  syst    2003Au03         
 165TB cQ $|D(Q(|b{+-}))=200, |D(S(n))=220, |D(S(p))=450, |D(Q(|a))=360          
 165TBxcQ (syst,2003Au03)                                                        
 165TB c  1983Gr02: {+165}Tb produced and identified in SF decay of {+252}Cf     
@@ -1776,7 +1776,6 @@
 165DY2cL stated. The assignments from 'adopted levels' are given under          
 165DY3cL comments when different                                                
 165DY cL E$Relative to 533.5 keV energy taken from the literature               
-165DY CL S$LABEL=d|s/d|W (|mb/sr)                                               
 165DY cL S$At 30|', unless otherwise stated. Uncertainty is statistical,        
 165DY2cL |?15% uncertainty in absolute normalization is not included            
 165DY cL S(X)$At 22.5|'. The peak at 30|' is obscured by an impurity            
@@ -1791,26 +1790,40 @@
 165DY CL BAND(D)$ 1/2[510].                                                     
 165DY2cL This band may also have K=1/2 component from K-2 |g vibration          
 165DY3cL built on 5/2[512]                                                      
-165DY  L   108     2 1/2-                                       1.1       4 A   
-165DY  L   183     2 5/2-                               (0)     5.3       7 A   
+165DY  L   108     2 1/2-                                                   A   
+165DY cL $d|s/d|W=1.1 {I4}                                                      
+165DY  L   183     2 5/2-                               (0)                 A   
+165DY cL $d|s/d|W=5.3 {I7}                                                      
 165DYF L FLAG=BF                                                                
 165DY cL E$composite of two 5/2- levels at 180.9+184.2 (see adopted levels)     
-165DY  L   294     2 7/2-                                       1.7       5 A   
-165DY  L   360     2 9/2-                                       0.8       4 B   
-165DY  L   533.5     5/2-                               0       136       4 C   
+165DY  L   294     2 7/2-                                                   A   
+165DY cL $d|s/d|W=1.7 {I5}                                                      
+165DY  L   360     2 9/2-                                                   B   
+165DY cL $d|s/d|W=0.8 {I4}                                                      
+165DY  L   533.5     5/2-                               0                   C   
+165DY cL $d|s/d|W=136 {I4}                                                      
 165DYF L FLAG=F                                                                 
-165DY  L   608     1 7/2-                               (2)     11        1 C   
+165DY  L   608     1 7/2-                               (2)                 C   
+165DY cL $d|s/d|W=11 {I1}                                                       
 165DY cL J$(5/2,7/2)- in 'adopted levels'                                       
-165DY  L   657     2 5/2-                                       2.5       5 D   
-165DY  L   701     1 9/2-                               (2)     5.6       8 C   
+165DY  L   657     2 5/2-                                                   D   
+165DY cL $d|s/d|W=2.5 {I5}                                                      
+165DY  L   701     1 9/2-                               (2)                 C   
+165DY cL $d|s/d|W=5.6 {I8}                                                      
 165DY cL J$(5/2 to 11/2)- in 'adopted levels'                                   
-165DY  L   737     2                                            4         1     
-165DY  L   1195    2  5/2-                              0       5.2       7 X   
+165DY  L   737     2                                                            
+165DY cL $d|s/d|W=4 {I1}                                                        
+165DY  L   1195    2  5/2-                              0                   X   
+165DY cL $d|s/d|W=5.2 {I7}                                                      
 165DYF L FLAG=F                                                                 
-165DY  L   1257    2                                            4.9       8 X   
-165DY  L   1307    2                                            5.7       8 X   
-165DY  L   1381    3                                            2.5       5     
-165DY  L   1654    3   5/2-                             0       17        2     
+165DY  L   1257    2                                                        X   
+165DY cL $d|s/d|W=4.9 {I8}                                                      
+165DY  L   1307    2                                                        X   
+165DY cL $d|s/d|W=5.7 {I8}                                                      
+165DY  L   1381    3                                                            
+165DY cL $d|s/d|W=2.5 {I5}                                                      
+165DY  L   1654    3   5/2-                             0                       
+165DY cL $d|s/d|W=17 {I2}                                                       
 165DYF L FLAG=F                                                                 
 
 165DY    164DY(N,G) E=THERMAL          1990KA21                  06NDS    200606
@@ -3806,7 +3819,6 @@
 165DY c  2004Ki23: E(n)=550 keV. Measured E|g, I|g, |s                          
 165DY D  CROSS SECTION MEASUREMENTS:                                            
 165DY D  1999Vo02 (E=3-225 KEV), 1998Ko37 (E=14.7 MEV)                          
-165DY CG RI$LABEL=IG/EG{+5}                                                     
 165DY cG RI(A)$From E(n)=2 keV                                                  
 165DY cG RI(B)$From E(n)=24 keV                                                 
 165DY cL E$Relative population in E(n)=2 keV and 24 keV data are                
@@ -3905,70 +3917,131 @@
 165DY  L  5717.96   5    1/2,3/2-                                              S
 165DY DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 165DY cL E$S(n)=5715.96 {I5} (2003Au03), E(n)=2 keV                             
-165DY  G  4252.8   3  94     11                                             A   
-165DY  G  4260.1   4  157    21                                             A   
-165DY  G  4264.2   6  93     21                                             A   
-165DY  G  4272.6   6  84     16                                             A   
-165DY  G  4277.0   6  79     15                                             A   
-165DY  G  4301.0   3  93     10                                             A   
-165DY  G  4317.6   3  74     9                                              A   
-165DY  G  4337.0   5  79     12                                             A   
-165DY  G  4341.8   5  72     12                                             A   
-165DY  G  4365.6   4  57     8                                              A   
-165DY  G  4380.8   2  90     9                                              A   
-165DY  G  4461.0   4  50     7                                              A   
-165DY  G  4499.2   6  30     6                                              A   
-165DY  G  4550.6   2  88     8                                              A   
-165DY  G  4559.8   3  65     7                                              A   
-165DY  G  4576.9   2  77     7                                              A   
-165DY  G  4610.4   6  52     12                                             A   
-165DY  G  4614.8   2  163    13                                             A   
-165DY  G  4630.0   1  165    8                                              A   
-165DY  G  4637.9   1  154    8                                              A   
-165DY  G  4807.5   4  24     4                                              A   
-165DY  G  5087.7   9  12     3                                              A   
-165DY  G  5112.4   1  144    5                                              A   
-165DY  G  5133.7   3  36     4                                              A   
-165DY  G  5144.0   7  54     8                                              A   
-165DY  G  5147.8   1  168    9                                              A   
-165DY  G  5179.5   2  78     4                                              A   
-165DY  G  5188.1   7  13     3                                              A   
-165DY  G  5535.7   5  7      2                                              A   
-165DY  G  5558.8   1  134    4                                              A   
-165DY  G  5609.4   1  95     3                                              A   
+165DY  G  4252.8   3                                                        A   
+165DY cG $I|g/E|g{+5}=94 {I11}                                                  
+165DY  G  4260.1   4                                                        A   
+165DY cG $I|g/E|g{+5}=157 {I21}                                                 
+165DY  G  4264.2   6                                                        A   
+165DY cG $I|g/E|g{+5}=93 {I21}                                                  
+165DY  G  4272.6   6                                                        A   
+165DY cG $I|g/E|g{+5}=84 {I16}                                                  
+165DY  G  4277.0   6                                                        A   
+165DY cG $I|g/E|g{+5}=79 {I15}                                                  
+165DY  G  4301.0   3                                                        A   
+165DY cG $I|g/E|g{+5}=93 {I10}                                                  
+165DY  G  4317.6   3                                                        A   
+165DY cG $I|g/E|g{+5}=74 {I9}                                                   
+165DY  G  4337.0   5                                                        A   
+165DY cG $I|g/E|g{+5}=79 {I12}                                                  
+165DY  G  4341.8   5                                                        A   
+165DY cG $I|g/E|g{+5}=72 {I12}                                                  
+165DY  G  4365.6   4                                                        A   
+165DY cG $I|g/E|g{+5}=57 {I8}                                                   
+165DY  G  4380.8   2                                                        A   
+165DY cG $I|g/E|g{+5}=90 {I9}                                                   
+165DY  G  4461.0   4                                                        A   
+165DY cG $I|g/E|g{+5}=50 {I7}                                                   
+165DY  G  4499.2   6                                                        A   
+165DY cG $I|g/E|g{+5}=30 {I6}                                                   
+165DY  G  4550.6   2                                                        A   
+165DY cG $I|g/E|g{+5}=88 {I8}                                                   
+165DY  G  4559.8   3                                                        A   
+165DY cG $I|g/E|g{+5}=65 {I7}                                                   
+165DY  G  4576.9   2                                                        A   
+165DY cG $I|g/E|g{+5}=77 {I7}                                                   
+165DY  G  4610.4   6                                                        A   
+165DY cG $I|g/E|g{+5}=52 {I12}                                                  
+165DY  G  4614.8   2                                                        A   
+165DY cG $I|g/E|g{+5}=163 {I13}                                                 
+165DY  G  4630.0   1                                                        A   
+165DY cG $I|g/E|g{+5}=165 {I8}                                                  
+165DY  G  4637.9   1                                                        A   
+165DY cG $I|g/E|g{+5}=154 {I8}                                                  
+165DY  G  4807.5   4                                                        A   
+165DY cG $I|g/E|g{+5}=24 {I4}                                                   
+165DY  G  5087.7   9                                                        A   
+165DY cG $I|g/E|g{+5}=12 {I3}                                                   
+165DY  G  5112.4   1                                                        A   
+165DY cG $I|g/E|g{+5}=144 {I5}                                                  
+165DY  G  5133.7   3                                                        A   
+165DY cG $I|g/E|g{+5}=36 {I4}                                                   
+165DY  G  5144.0   7                                                        A   
+165DY cG $I|g/E|g{+5}=54 {I8}                                                   
+165DY  G  5147.8   1                                                        A   
+165DY cG $I|g/E|g{+5}=168 {I9}                                                  
+165DY  G  5179.5   2                                                        A   
+165DY cG $I|g/E|g{+5}=78 {I4}                                                   
+165DY  G  5188.1   7                                                        A   
+165DY cG $I|g/E|g{+5}=13 {I3}                                                   
+165DY  G  5535.7   5                                                        A   
+165DY cG $I|g/E|g{+5}=7 {I2}                                                    
+165DY  G  5558.8   1                                                        A   
+165DY cG $I|g/E|g{+5}=134 {I4}                                                  
+165DY  G  5609.4   1                                                        A   
+165DY cG $I|g/E|g{+5}=95 {I3}                                                   
 165DY  L  5739.96   5    1/2,3/2-                                              S
 165DY DL E         LEVEL ENERGY HELD FIXED IN LEAST-SQUARES ADJUSTMENT          
 165DY cL E$S(n)=5715.96 {I5} (2003Au03), E(n)=24 keV                            
-165DY  G  4276.4   8  73     16                                             B   
-165DY  G  4283.0   4  156    16                                             B   
-165DY  G  4294.8   11 114    47                                             B   
-165DY  G  4298.9   11 112    46                                             B   
-165DY  G  4323.5   4  112    13                                             B   
-165DY  G  4340.4   4  108    12                                             B   
-165DY  G  4358.5   4  140    14                                             B   
-165DY  G  4365.2   5  101    14                                             B   
-165DY  G  4403.2   4  131    13                                             B   
-165DY  G  4419.0   7  49     10                                             B   
-165DY  G  4483.3   8  39     8                                              B   
-165DY  G  4522.4   5  65     9                                              B   
-165DY  G  4571.8   5  64     8                                              B   
-165DY  G  4581.7   7  46     8                                              B   
-165DY  G  4599.8   3  102    9                                              B   
-165DY  G  4631.8   8  74     18                                             B   
-165DY  G  4637.0   6  103    18                                             B   
-165DY  G  4650.7   4  78     8                                              B   
-165DY  G  4659.8   5  62     8                                              B   
-165DY  G  4828.0   7  27     6                                              B   
-165DY  G  5110.7   7  53     9                                              B   
-165DY  G  5135.0   2  88     5                                              B   
-165DY  G  5156.2   5  55     6                                              B   
-165DY  G  5164.1   22 23     10                                             B   
-165DY  G  5169.6   4  105    12                                             B   
-165DY  G  5200.8   3  96     6                                              B   
-165DY  G  5208.0   9  26     5                                              B   
-165DY  G  5558.8   4  52     5                                              B   
-165DY  G  5581.0   3  91     7                                              B   
-165DY  G  5631.8   2  100    4                                              B   
+165DY  G  4276.4   8                                                        B   
+165DY cG $I|g/E|g{+5}=73 {I16}                                                  
+165DY  G  4283.0   4                                                        B   
+165DY cG $I|g/E|g{+5}=156 {I16}                                                 
+165DY  G  4294.8   11                                                       B   
+165DY cG $I|g/E|g{+5}=114 {I47}                                                 
+165DY  G  4298.9   11                                                       B   
+165DY cG $I|g/E|g{+5}=112 {I46}                                                 
+165DY  G  4323.5   4                                                        B   
+165DY cG $I|g/E|g{+5}=112 {I13}                                                 
+165DY  G  4340.4   4                                                        B   
+165DY cG $I|g/E|g{+5}=108 {I12}                                                 
+165DY  G  4358.5   4                                                        B   
+165DY cG $I|g/E|g{+5}=140 {I14}                                                 
+165DY  G  4365.2   5                                                        B   
+165DY cG $I|g/E|g{+5}=101 {I14}                                                 
+165DY  G  4403.2   4                                                        B   
+165DY cG $I|g/E|g{+5}=131 {I13}                                                 
+165DY  G  4419.0   7                                                        B   
+165DY cG $I|g/E|g{+5}=49 {I10}                                                  
+165DY  G  4483.3   8                                                        B   
+165DY cG $I|g/E|g{+5}=39 {I8}                                                   
+165DY  G  4522.4   5                                                        B   
+165DY cG $I|g/E|g{+5}=65 {I9}                                                   
+165DY  G  4571.8   5                                                        B   
+165DY cG $I|g/E|g{+5}=64 {I8}                                                   
+165DY  G  4581.7   7                                                        B   
+165DY cG $I|g/E|g{+5}=46 {I8}                                                   
+165DY  G  4599.8   3                                                        B   
+165DY cG $I|g/E|g{+5}=102 {I9}                                                  
+165DY  G  4631.8   8                                                        B   
+165DY cG $I|g/E|g{+5}=74 {I18}                                                  
+165DY  G  4637.0   6                                                        B   
+165DY cG $I|g/E|g{+5}=103 {I18}                                                 
+165DY  G  4650.7   4                                                        B   
+165DY cG $I|g/E|g{+5}=78 {I8}                                                   
+165DY  G  4659.8   5                                                        B   
+165DY cG $I|g/E|g{+5}=62 {I8}                                                   
+165DY  G  4828.0   7                                                        B   
+165DY cG $I|g/E|g{+5}=27 {I6}                                                   
+165DY  G  5110.7   7                                                        B   
+165DY cG $I|g/E|g{+5}=53 {I9}                                                   
+165DY  G  5135.0   2                                                        B   
+165DY cG $I|g/E|g{+5}=88 {I5}                                                   
+165DY  G  5156.2   5                                                        B   
+165DY cG $I|g/E|g{+5}=55 {I6}                                                   
+165DY  G  5164.1   22                                                       B   
+165DY cG $I|g/E|g{+5}=23 {I10}                                                  
+165DY  G  5169.6   4                                                        B   
+165DY cG $I|g/E|g{+5}=105 {I12}                                                 
+165DY  G  5200.8   3                                                        B   
+165DY cG $I|g/E|g{+5}=96 {I6}                                                   
+165DY  G  5208.0   9                                                        B   
+165DY cG $I|g/E|g{+5}=26 {I5}                                                   
+165DY  G  5558.8   4                                                        B   
+165DY cG $I|g/E|g{+5}=52 {I5}                                                   
+165DY  G  5581.0   3                                                        B   
+165DY cG $I|g/E|g{+5}=91 {I7}                                                   
+165DY  G  5631.8   2                                                        B   
+165DY cG $I|g/E|g{+5}=100 {I4}                                                  
 
 165DY    164DY(D,P)                    1994SC41,1970GR46,1964SH1306NDS    200606
 165DY  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
@@ -3995,7 +4068,6 @@
 165DY2cL and 22 MeV, as shown in spectral figure 1 of 1994Sc41, who assign these
 165DY3cL values based on adopted J|p's in 1992 Nuclear Data Sheets for A=165    
 165DYxcL (1992Pe04)                                                             
-165DY CL S$ LABEL=DS/DW                                                         
 165DY cL S$At 60|' (1970Gr46), see also 1964Sh13.                               
 165DY CL BAND(J)$ 7/2[633] band                                                 
 165DY CL BAND(K)$ 1/2[521] band                                                 
@@ -4004,60 +4076,80 @@
 165DY2cL 5/2[512]; K=5/2). Tentative 3/2[521] assignment by 1964Sh13 is not     
 165DY3cL confirmed by 1970Gr46 from the intensity pattern of the band members   
 165DY CL BAND(N)$ 3/2[512] band (?)                                             
-165DY  L 0            7/2+                                       2          J   
+165DY  L 0            7/2+                                                  J   
+165DY cL $S$ =2                                                                 
 165DY cL $Ip(14 MeV)<0.5, Ip(22 MeV)<0.5                                        
-165DY  L 83.44     16 9/2+                               (4)     22         J   
+165DY  L 83.44     16 9/2+                               (4)                J   
+165DY cL $S$ =22                                                                
 165DY cL $Ip(14 MeV)=6.0 {I6}, Ip(22 MeV)=15.4 {I11}                            
-165DY  L 108.13    10 1/2-                               (1)     295        K   
+165DY  L 108.13    10 1/2-                               (1)                K   
+165DY cL $S$ =295                                                               
 165DY cL $Ip(14 MeV)=100 {I4}, Ip(22 MeV)=100.0 {I24}                           
-165DY  L 158.73    16 3/2-                               (1)     7          K   
+165DY  L 158.73    16 3/2-                               (1)                K   
+165DY cL $S$ =7                                                                 
 165DY cL $Ip(14 MeV)=6.9 {I7}, Ip(22 MeV)=7.5 {I8}                              
-165DY  L 180.8     3  5/2-                               (3)     76         K   
+165DY  L 180.8     3  5/2-                               (3)                K   
+165DY cL $S$ =76                                                                
 165DY cL $Ip(14 MeV)=15.4 {I13}, Ip(22 MeV)=46 {I3}                             
 165DY  L 184.9     5  5/2-                                                  L   
 165DYF L FLAG=E                                                                 
 165DY cL $Ip(14 MeV)=6.3 {I10}, Ip(22 MeV)=5.0 {I22}                            
-165DY  L 261.84    8  7/2-                               (3)     250        L   
+165DY  L 261.84    8  7/2-                               (3)                L   
+165DY cL $S$ =250                                                               
 165DY cL $Ip(14 MeV)=98 {I3}, Ip(22 MeV)=178 {I4}                               
-165DY  L 297.75    15 7/2-                               (3)     117        K   
+165DY  L 297.75    15 7/2-                               (3)                K   
+165DY cL $S$ =117                                                               
 165DY cL $Ip(14 MeV)=40.7 {I22}, Ip(22 MeV)=73 {I3}                             
-165DY  L 307.74    12 13/2+                              (6)     27         J   
+165DY  L 307.74    12 13/2+                              (6)                J   
+165DY cL $S$ =27                                                                
 165DY cL J$(13/2+) in 'adopted levels'                                          
 165DY cL $Ip(14 MeV)=6.3 {I8}, Ip(22 MeV)=49.4 {I18}                            
-165DY  L 336.94    16 9/2-                               (5)     8          K   
+165DY  L 336.94    16 9/2-                               (5)                K   
+165DY cL $S$ =8                                                                 
 165DY cL $Ip(14 MeV)=3.2 {I4}, Ip(22 MeV)=12.2 {I8}                             
-165DY  L 360.73    16 9/2-                               (5)     11         L   
+165DY  L 360.73    16 9/2-                               (5)                L   
+165DY cL $S$ =11                                                                
 165DY cL $Ip(14 MeV)=3.1 {I5}, Ip(22 MeV)=15.6 {I8}                             
 165DY  L 404.6     9                                                        E   
 165DY cL $Ip(14 MeV)=1.2 {I3}                                                   
-165DY  L 479.98    24 (11/2-)                            (5)     8          L   
+165DY  L 479.98    24 (11/2-)                            (5)                L   
+165DY cL $S$ =8                                                                 
 165DY cL $Ip(14 MeV)=1.48 {I25}, Ip(22 MeV)=5.4 {I5}                            
-165DY  L 518.65    23 (11/2-)                            (5)     8          K   
+165DY  L 518.65    23 (11/2-)                            (5)                K   
+165DY cL $S$ =8                                                                 
 165DY cL $Ip(14 MeV)=1.9 {I6}, Ip(22 MeV)=6.1 {I6}                              
-165DY  L 534.4     3                                     (3)     5              
+165DY  L 534.4     3                                     (3)                    
+165DY cL $S$ =5                                                                 
 165DY cL $Ip(14 MeV)=2.1 {I3}, Ip(22 MeV)=3.3 {I4}                              
-165DY  L 572.6     3                                     (1)     36             
+165DY  L 572.6     3                                     (1)                    
+165DY cL $S$ =36                                                                
 165DY cL $Ip(14 MeV)=9.5 {I6}, Ip(22 MeV)=8.2 {I6}                              
 165DY  L 584.2     3                                     (2)                E   
 165DY cL $Ip(14 MeV)=3.1 {I6}, Ip(22 MeV)=4.0 {I5}                              
-165DY  L 605.37    13 3/2-                               (1)     246        M   
+165DY  L 605.37    13 3/2-                               (1)                M   
+165DY cL $S$ =246                                                               
 165DY cL $Ip(14 MeV)=117 {I6}, Ip(22 MeV)=97 {I7}                               
-165DY  L 628.84    11                                    (3)     39             
+165DY  L 628.84    11                                    (3)                    
+165DY cL $S$ =39                                                                
 165DY cL $Ip(14 MeV)=11.4 {I11}, Ip(22 MeV)=19.9 {I22}                          
-165DY  L 657.99    9  5/2-                               (3)     48         M   
+165DY  L 657.99    9  5/2-                               (3)                M   
+165DY cL $S$ =48                                                                
 165DY cL $Ip(14 MeV)=17.1 {I12}, Ip(22 MeV)=30 {I3}                             
-165DY  L 706.16    13                                    (3)     98             
+165DY  L 706.16    13                                    (3)                    
+165DY cL $S$ =98                                                                
 165DY cL $Ip(14 MeV)=39.7 {I16}, Ip(22 MeV)=61.9 {I23}                          
 165DY  L 730.4     8                                                        E   
 165DY cL $Ip(14 MeV)=0.9 {I4}, Ip(22 MeV)=3.2 {I4}                              
-165DY  L 738.4     4  7/2-                                       7          M   
+165DY  L 738.4     4  7/2-                                                  M   
+165DY cL $S$ =7                                                                 
 165DY cL L$(1) suggested by intensity ratio, 3 expected from band assignment    
 165DY cL $Ip(14 MeV)=2.1 {I4}, Ip(22 MeV)=1.8 {I4}                              
 165DY  L 771.4     4                                                            
 165DY cL $Ip(14 MeV)=3.0 {I6}, Ip(22 MeV)=1.2 {I3}                              
 165DY  L 785.2     8                                                        E   
 165DY cL $Ip(14 MeV)=1.0 {I3}, Ip(22 MeV)=0.55 {I24}                            
-165DY  L 803.2     5                                             4              
+165DY  L 803.2     5                                                            
+165DY cL $S$ =4                                                                 
 165DY cL $Ip(14 MeV)=1.1 {I4}, Ip(22 MeV)=3.6 {I5}                              
 165DY  L 818.8     5                                                        E   
 165DY cL $Ip(22 MeV)=1.8 {I3}                                                   
@@ -4067,7 +4159,8 @@
 165DY cL $Ip(14 MeV)=3.4 {I8}, Ip(22 MeV)=1.9 {I4}                              
 165DY  L 911.9     4                                     (1)                E   
 165DY cL $Ip(14 MeV)=1.6 {I4}, Ip(22 MeV)=1.0 {I3}                              
-165DY  L 921.35    22                                             4             
+165DY  L 921.35    22                                                           
+165DY cL $S$ =4                                                                 
 165DY cL $Ip(14 MeV)=4.1 {I7}, Ip(22 MeV)=3.5 {I5}                              
 165DY  L 957.1     5                                                        E   
 165DY cL $Ip(22 MeV)=1.8 {I3}                                                   
@@ -4077,19 +4170,23 @@
 165DY cL $Ip(14 MeV)=1.8 {I7}, Ip(22 MeV)=1.8 {I5}                              
 165DY  L 1031.6    9                                                        E   
 165DY cL $Ip(22 MeV)=1.8 {I5}                                                   
-165DY  L 1051.9    6                                             8              
+165DY  L 1051.9    6                                                            
+165DY cL $S$ =8                                                                 
 165DY cL $Ip(22 MeV)=7.4 {I7}                                                   
 165DY  L 1064.9    6                                                        E   
 165DY cL $Ip(22 MeV)=1.3 {I3}                                                   
 165DY  L 1087.8    6                                                        E   
 165DY cL $Ip(22 MeV)=1.4 {I3}                                                   
-165DY  L 1102.91   17                                    (1)     8              
+165DY  L 1102.91   17                                    (1)                    
+165DY cL $S$ =8                                                                 
 165DY cL $Ip(14 MeV)=8.0 {I10}, Ip(22 MeV)=5.6 {I12}                            
-165DY  L 1135.71   18                                            22             
+165DY  L 1135.71   18                                                           
+165DY cL $S$ =22                                                                
 165DY cL $Ip(14 MeV)=3.7 {I6}, Ip(22 MeV)=14.3 {I13}                            
 165DY  L 1159.65   10                                    (1)                E   
 165DY cL $Ip(14 MeV)=56 {I3}, Ip(22 MeV)=66 {I4}                                
-165DY  L 1169.4    5                                             108            
+165DY  L 1169.4    5                                                            
+165DY cL $S$ =108                                                               
 165DY cL $Ip(14 MeV)=5.5 {I9}                                                   
 165DY  L 1174.3    9                                                        E   
 165DY cL $Ip(22 MeV)=1.9 {I6}                                                   
@@ -4097,39 +4194,48 @@
 165DY cL $Ip(14 MeV)=0.6 {I3}, Ip(22 MeV)=1.9 {I4}                              
 165DY  L 1218.8    6                                     (1)                E   
 165DY cL $Ip(14 MeV)=1.7 {I4}, Ip(22 MeV)=2.5 {I6}                              
-165DY  L 1256.60   16  (3/2-)                                    130        N   
+165DY  L 1256.60   16  (3/2-)                                               N   
+165DY cL $S$ =130                                                               
 165DY cL J$1/2,3/2 in 'adopted levels'                                          
 165DY cL $Ip(14 MeV)=5.6 {I4}, Ip(22 MeV)=48 {I5}                               
-165DY  L 1283.0    3                                             15             
+165DY  L 1283.0    3                                                            
+165DY cL $S$ =15                                                                
 165DY cL $Ip(14 MeV)=5.5 {I18}, Ip(22 MeV)=11.5 {I18}                           
 165DY  L 1309.35   12                                                       E   
 165DY cL $Ip(14 MeV)=77 {I6}, Ip(22 MeV)=88 {I10}                               
-165DY  L 1316.7    4   (5/2-)                                    156        N   
+165DY  L 1316.7    4   (5/2-)                                               N   
+165DY cL $S$ =156                                                               
 165DY cL J$none in 'adopted levels'                                             
 165DY cL $Ip(14 MeV)=3.9 {I12}, Ip(22 MeV)=9.0 {I18}                            
 165DY  L 1327.7    7                                                        E   
 165DY cL $Ip(14 MeV)=1.4 {I4}, Ip(22 MeV)=2.4 {I10}                             
-165DY  L 1337.23   17                                            172            
+165DY  L 1337.23   17                                                           
+165DY cL $S$ =172                                                               
 165DY cL $Ip(14 MeV)=75 {I12}, Ip(22 MeV)=30 {I4}                               
 165DY  L 1356.1    7                                                        E   
 165DY cL $Ip(22 MeV)=2.9 {I9}                                                   
 165DY  L 1380.75   14                                                       E   
 165DY cL $Ip(14 MeV)=87 {I9}, Ip(22 MeV)=78 {I13}                               
-165DY  L 1384.29   24                                            272            
+165DY  L 1384.29   24                                                           
+165DY cL $S$ =272                                                               
 165DY cL $Ip(14 MeV)=40 {I6}, Ip(22 MeV)=43 {I11}                               
-165DY  L 1400.36   12  (7/2-)                                    108        N   
+165DY  L 1400.36   12  (7/2-)                                               N   
+165DY cL $S$ =108                                                               
 165DY cL J$(3/2+) in 'adopted levels'                                           
 165DY cL $Ip(14 MeV)=46 {I4}, Ip(22 MeV)=39 {I5}                                
 165DY cL L$(1) suggested by intensity ratio, 3 expected from band assignment    
 165DY  L 1439.4    8                                                        E   
 165DY cL $Ip(14 MeV)=2.8 {I4}                                                   
-165DY  L 1444.31   18                                            54             
+165DY  L 1444.31   18                                                           
+165DY cL $S$ =54                                                                
 165DY cL $Ip(14 MeV)=11.0 {I10}, Ip(22 MeV)=10.9 {I18}                          
 165DY  L 1460.6    10                                                       E   
 165DY cL $Ip(22 MeV)=2.1 {I10}                                                  
-165DY  L 1477.29   24                                            14             
+165DY  L 1477.29   24                                                           
+165DY cL $S$ =14                                                                
 165DY cL $Ip(14 MeV)=4.6 {I5}, Ip(22 MeV)=8.5 {I12}                             
-165DY  L 1500.39   25                                            239            
+165DY  L 1500.39   25                                                           
+165DY cL $S$ =239                                                               
 165DY cL $Ip(14 MeV)=112 {I9}, Ip(22 MeV)=62 {I7}                               
 165DY  L 1509.9    4                                                        E   
 165DY cL $Ip(14 MeV)=4.3 {I9}, Ip(22 MeV)=4.7 {I10}                             
@@ -4139,48 +4245,76 @@
 165DY cL $Ip(14 MeV)=3.9 {I6}, Ip(22 MeV)=5.6 {I10}                             
 165DY  L 1555.29   18                                                       E   
 165DY cL $Ip(14 MeV)=147 {I13}, Ip(22 MeV)=127 {I17}                            
-165DY  L 1561.37   15                                            368            
+165DY  L 1561.37   15                                                           
+165DY cL $S$ =368                                                               
 165DY cL $Ip(14 MeV)=65 {I6}, Ip(22 MeV)=43 {I10}                               
-165DY  L 1591.83   9                                     (1)     268            
+165DY  L 1591.83   9                                     (1)                    
+165DY cL $S$ =268                                                               
 165DY cL $Ip(14 MeV)=190 {I17}, Ip(22 MeV)=86 {I10}                             
 165DY  L 1607.5    3                                                        E   
 165DY cL $Ip(14 MeV)=5.6 {I9}, Ip(22 MeV)=7.2 {I15}                             
-165DY  L 1621.8    3                                             27             
+165DY  L 1621.8    3                                                            
+165DY cL $S$ =27                                                                
 165DY cL $Ip(14 MeV)=7.0 {I19}, Ip(22 MeV)=6.9 {I16}                            
 165DY  L 1643.71   18                                                       E   
 165DY cL $Ip(14 MeV)=27 {I3}, Ip(22 MeV)=40 {I5}                                
-165DY  L 1652.4    5                                             113            
+165DY  L 1652.4    5                                                            
+165DY cL $S$ =113                                                               
 165DY cL $Ip(22 MeV)=15 {I3}                                                    
-165DY  L 1699                                                   91          A   
-165DY  L 1723                                                   41          A   
-165DY  L 1752                                                   85          A   
-165DY  L 1780                                                   17          A   
-165DY  L 1805                                                   9           A   
-165DY  L 1833                                                   91          A   
-165DY  L 1861                                                   56          A   
-165DY  L 1891                                                   44          A   
-165DY  L 1916                                                   23          A   
-165DY  L 1947                                                   45          A   
-165DY  L 1970                                                   28          A   
-165DY  L 2000                                                   9           A   
-165DY  L 2027                                                   25          A   
+165DY  L 1699                                                               A   
+165DY cL $S$ =91                                                                
+165DY  L 1723                                                               A   
+165DY cL $S$ =41                                                                
+165DY  L 1752                                                               A   
+165DY cL $S$ =85                                                                
+165DY  L 1780                                                               A   
+165DY cL $S$ =17                                                                
+165DY  L 1805                                                               A   
+165DY cL $S$ =9                                                                 
+165DY  L 1833                                                               A   
+165DY cL $S$ =91                                                                
+165DY  L 1861                                                               A   
+165DY cL $S$ =56                                                                
+165DY  L 1891                                                               A   
+165DY cL $S$ =44                                                                
+165DY  L 1916                                                               A   
+165DY cL $S$ =23                                                                
+165DY  L 1947                                                               A   
+165DY cL $S$ =45                                                                
+165DY  L 1970                                                               A   
+165DY cL $S$ =28                                                                
+165DY  L 2000                                                               A   
+165DY cL $S$ =9                                                                 
+165DY  L 2027                                                               A   
+165DY cL $S$ =25                                                                
 165DY  L 2069                                                                   
 165DY  L 2076                                                                   
-165DY  L 2097                                                   35          A   
-165DY  L 2121                                                   16          A   
+165DY  L 2097                                                               A   
+165DY cL $S$ =35                                                                
+165DY  L 2121                                                               A   
+165DY cL $S$ =16                                                                
 165DY  L 2152                                                                   
-165DY  L 2178                                                   78          A   
-165DY  L 2208                                                   25          A   
+165DY  L 2178                                                               A   
+165DY cL $S$ =78                                                                
+165DY  L 2208                                                               A   
+165DY cL $S$ =25                                                                
 165DY  L 2230                                                                   
 165DY  L 2247                                                                   
 165DY  L 2268                                                                   
-165DY  L 2294                                                   35          A   
-165DY  L 2320                                                   74          A   
-165DY  L 2371                                                   46          A   
-165DY  L 2432                                                   62          A   
-165DY  L 2445                                                   46          A   
-165DY  L 2459                                                   118         A   
-165DY  L 2495                                                   98          A   
+165DY  L 2294                                                               A   
+165DY cL $S$ =35                                                                
+165DY  L 2320                                                               A   
+165DY cL $S$ =74                                                                
+165DY  L 2371                                                               A   
+165DY cL $S$ =46                                                                
+165DY  L 2432                                                               A   
+165DY cL $S$ =62                                                                
+165DY  L 2445                                                               A   
+165DY cL $S$ =46                                                                
+165DY  L 2459                                                               A   
+165DY cL $S$ =118                                                               
+165DY  L 2495                                                               A   
+165DY cL $S$ =98                                                                
 165DY  L 2524                                                                  ?
 165DY  L 2576                                                                   
 165DY  L 2596                                                                   
@@ -4203,7 +4337,7 @@
 165HO2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165HO  Q -377.9    117988.8  126220.6  9 137.6   15    2012WA38                 
 165HO cQ $Note: Current evaluation has used the following Q record              
-165HO cQ -376.3    20 {I7988}.8 {I11} 6220.2 {I9}  138.7  {I15}    2003Au03     
+165HO2cQ -376.3    20 {I7988}.8 {I11} 6220.2 {I9}  138.7  {I15}    2003Au03     
 165HO c  {+165}Ho(|m{+-},|g): 1988Do05                                          
 165HO c  Hyperfine and/or moments measurements: 2003Be28, 1998Gu22 (analysis),  
 165HO2c  1997Be64, 1993Bo32, 1990Wo08, 1989Bu04, 1989Al27, 1983Ol03 (also       
@@ -5879,7 +6013,6 @@
 165HO cL L(X)$Estimated value from |s({+3}He,d)(60|')/|s(|a,t)(45|')            
 165HO2cL (1975Wa12,1974Le27).                                                   
 165HO cL J$From 'adopted levels'                                                
-165HO CL S$LABEL=DSIGMA/DOMEGA (UB/SR)                                          
 165HO cL S$At 60|'. Absolute cross sections accurate to |?20% and relative      
 165HO2cL cross sections to |?10%                                                
 165HO CL BAND(B)$ 7/2[523] band                                                 
@@ -5890,35 +6023,49 @@
 165HO CL BAND(C)$ 5/2[402] band                                                 
 165HO CL BAND(A)$ 9/2[514] band                                                 
 165HO CL BAND(H)$ 5/2[532] band (?)                                             
-165HO  L 0.0         7/2-                                       2.1         B   
+165HO  L 0.0         7/2-                                                   B   
+165HO cL $d|s/d|W=2.1                                                           
 165HO cL $NSF=0.037                                                             
 165HO cL L$|s({+3}He,d)(60|')/|s(|a,t)(45|') (1975Wa12) suggests 0,1,2;         
 165HO2cL inconsistent with 'adopted' J|p=7/2-                                   
-165HO  L 93         1 9/2-                                      1.0       APB   
+165HO  L 93         1 9/2-                                                  B   
+165HO cL $d|s/d|W=1.0 {IAP}                                                     
 165HO cL $NSF|?0.087                                                            
-165HO  L 210        1 11/2-                            5        21.2        B   
+165HO  L 210        1 11/2-                            5                    B   
+165HO cL $d|s/d|W=21.2                                                          
 165HO cL $NSF=1.49                                                              
-165HO  L 421        1 5/2+                             2        31.9      APD   
+165HO  L 421        1 5/2+                             2                    D   
+165HO cL $d|s/d|W=31.9 {IAP}                                                    
 165HO cL $NSF|?0.49                                                             
-165HO  L 430       AP 1/2+                                      11.8      APF   
+165HO  L 430       AP 1/2+                                                  F   
+165HO cL $d|s/d|W=11.8 {IAP}                                                    
 165HO cL $NSF|?0.110                                                            
-165HO  L 451        1 3/2+                             2        35.7        F   
+165HO  L 451        1 3/2+                             2                    F   
+165HO cL $d|s/d|W=35.7                                                          
 165HO cL $NSF=0.61                                                              
-165HO  L 539        1 5/2+                             2        15.2        F   
+165HO  L 539        1 5/2+                             2                    F   
+165HO cL $d|s/d|W=15.2                                                          
 165HO cL $NSF=0.23                                                              
-165HO  L 590        1 7/2+                             4        3.5         F   
+165HO  L 590        1 7/2+                             4                    F   
+165HO cL $d|s/d|W=3.5                                                           
 165HO cL $NSF=0.21                                                              
-165HO  L 639        1(7/2)-                                     0.8       AP    
-165HO  L 682        1(1/2)-                            1        14.2        G   
+165HO  L 639        1(7/2)-                                                     
+165HO cL $d|s/d|W=0.8 {IAP}                                                     
+165HO  L 682        1(1/2)-                            1                    G   
+165HO cL $d|s/d|W=14.2                                                          
 165HO cL $NSF=0.104                                                             
-165HO  L 702        1 5/2-                             3        22.3        G   
+165HO  L 702        1 5/2-                             3                    G   
+165HO cL $d|s/d|W=22.3                                                          
 165HO cL $NSF|?0.38                                                             
-165HO  L 716        1 7/2+                                      22.3        E   
+165HO  L 716        1 7/2+                                                  E   
+165HO cL $d|s/d|W=22.3                                                          
 165HO cL $NSF=1.30                                                              
 165HO  L 736        5                                                           
-165HO  L 791       AP 3/2-                             1        17.4      APG   
+165HO  L 791       AP 3/2-                             1                    G   
+165HO cL $d|s/d|W=17.4 {IAP}                                                    
 165HO cL $NSF|?0.118                                                            
-165HO  L 800       AP 9/2-                             (5)      17.4      APG   
+165HO  L 800       AP 9/2-                             (5)                  G   
+165HO cL $d|s/d|W=17.4 {IAP}                                                    
 165HO cL $NSF|?1.41                                                             
 165HOF L FLAG=X                                                                 
 165HO  L 820        5(9/2+)                                                 E  ?
@@ -5926,46 +6073,70 @@
 165HO cL E$only a weak peak may have been seen by 1975Wa12                      
 165HO cL L         L=1 from |s(|q), disagrees with L=4 from                     
 165HO2cL |s({+3}He,d)/|s(|a,t) (1974Le27)                                       
-165HO  L 958        1(7/2-)                            (4)      8.1         G   
+165HO  L 958        1(7/2-)                            (4)                  G   
+165HO cL $d|s/d|W=8.1                                                           
 165HOF L FLAG=X                                                                 
 165HO cL $NSF=0.10                                                              
-165HO  L 995        1 5/2+                             (2)      3.2         X   
+165HO  L 995        1 5/2+                             (2)                  X   
+165HO cL $d|s/d|W=3.2                                                           
 165HO cL $NSF=0.042, 5/2[413] assignment                                        
-165HO  L 1058       2 5/2+                             2        89          C   
+165HO  L 1058       2 5/2+                             2                    C   
+165HO cL $d|s/d|W=89                                                            
 165HO cL $NSF=1.12                                                              
 165HO  L 1076      10                                  (3)                  Y  ?
 165HO cL E$part of the peak may be due to shoulder of strong 1058 peak as       
 165HO2cL explained by 1975Wa12                                                  
-165HO  L 1128       3                                           2.4       AP    
-165HO  L 1144      AP 7/2+                                      1.4       APC   
+165HO  L 1128       3                                                           
+165HO cL $d|s/d|W=2.4 {IAP}                                                     
+165HO  L 1144      AP 7/2+                                                  C   
+165HO cL $d|s/d|W=1.4 {IAP}                                                     
 165HO cL $NSF|<0.007                                                            
-165HO  L 1194       3                                           4.4             
-165HO  L 1244       3                                           3.4             
-165HO  L 1288       3                                           4.0             
-165HO  L 1339       2  5/2+,3/2+                       2        8.4             
-165HO  L 1390       3                                           3.3             
-165HO  L 1471       3  (9/2-)                          (4,5)    1.0         A   
+165HO  L 1194       3                                                           
+165HO cL $d|s/d|W=4.4                                                           
+165HO  L 1244       3                                                           
+165HO cL $d|s/d|W=3.4                                                           
+165HO  L 1288       3                                                           
+165HO cL $d|s/d|W=4.0                                                           
+165HO  L 1339       2  5/2+,3/2+                       2                        
+165HO cL $d|s/d|W=8.4                                                           
+165HO  L 1390       3                                                           
+165HO cL $d|s/d|W=3.3                                                           
+165HO  L 1471       3  (9/2-)                          (4,5)                A   
+165HO cL $d|s/d|W=1.0                                                           
 165HOF L FLAG=X                                                                 
-165HO  L 1486       3 7/2-                             (1,2,3)  2.4         H   
+165HO  L 1486       3 7/2-                             (1,2,3)              H   
+165HO cL $d|s/d|W=2.4                                                           
 165HOF L FLAG=X                                                                 
-165HO  L 1534       3                                           1.7             
-165HO  L 1594       2 11/2-                            (5)      15.7        A   
+165HO  L 1534       3                                                           
+165HO cL $d|s/d|W=1.7                                                           
+165HO  L 1594       2 11/2-                            (5)                  A   
+165HO cL $d|s/d|W=15.7                                                          
 165HOF L FLAG=X                                                                 
 165HO cL $NSF=0.80                                                              
 165HO cL E,L$other: 6 (1974Le27) for a 1561 group which is identified with      
 165HO2cL 1594 group in 1975Wa12                                                 
-165HO  L 1616       2 1/2+                             (0)      24.4            
+165HO  L 1616       2 1/2+                             (0)                      
+165HO cL $d|s/d|W=24.4                                                          
 165HO cL E$1586 {I10} in 1974Le27                                               
-165HO  L 1653      AP                                   (0,1)   7.7         X   
+165HO  L 1653      AP                                   (0,1)               X   
+165HO cL $d|s/d|W=7.7                                                           
 165HO cL E$1620 {I10} in 1974Le27                                               
-165HO  L 1760       3                                   (3)     15.2        X   
-165HO  L 1844       3                                   (0,1)   15.4        X   
-165HO  L 1939       3                                   (4)     4.4         X   
-165HO  L 2016       3                                           6.1             
-165HO  L 2053       3                                           3.0             
-165HO  L 2085       3                                   (2)     32.2        X   
-165HO  L 2111      AP                                   (3)     11.6        X   
-165HO  L 2121      AP                                   (2,3)   14.5        X   
+165HO  L 1760       3                                   (3)                 X   
+165HO cL $d|s/d|W=15.2                                                          
+165HO  L 1844       3                                   (0,1)               X   
+165HO cL $d|s/d|W=15.4                                                          
+165HO  L 1939       3                                   (4)                 X   
+165HO cL $d|s/d|W=4.4                                                           
+165HO  L 2016       3                                                           
+165HO cL $d|s/d|W=6.1                                                           
+165HO  L 2053       3                                                           
+165HO cL $d|s/d|W=3.0                                                           
+165HO  L 2085       3                                   (2)                 X   
+165HO cL $d|s/d|W=32.2                                                          
+165HO  L 2111      AP                                   (3)                 X   
+165HO cL $d|s/d|W=11.6                                                          
+165HO  L 2121      AP                                   (2,3)               X   
+165HO cL $d|s/d|W=14.5                                                          
 
 165HO    164DY(A,T)                    1975WA12,1974LE27         06NDS    200606
 165HO  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
@@ -5990,7 +6161,6 @@
 165HO5cL of 1975Wa12 suggest that some of these strong peaks seen by            
 165HO6cL 1974Le27 may be the shoulders (within 15-25 keV) of the nearby strong  
 165HO7cL peaks. These groups have been omitted here.                            
-165HO CL S$LABEL=DSIGMA/DOMEGA (UB/SR)                                          
 165HO cL S$From 1975Wa12 at 45|'. Absolute cross sections accurate to           
 165HO2cL |?20% and relative cross sections to |?10%                             
 165HO cL J$From 'adopted levels'                                                
@@ -6008,70 +6178,111 @@
 165HO cL $NSF=0.023                                                             
 165HO cL L$|s({+3}He,d)(60|')/|s(|a,t)(45|') (1975Wa12) suggests 0,1,2;         
 165HO2cL inconsistent with 'adopted' J|p=7/2-                                   
-165HO  L 94         1  9/2-                              (5)    5.8         B   
+165HO  L 94         1  9/2-                              (5)                B   
+165HO cL $d|s/d|W=5.8                                                           
 165HO cL $NSF=0.092                                                             
-165HO  L 210        1  11/2-                             (5)    121         B   
+165HO  L 210        1  11/2-                             (5)                B   
+165HO cL $d|s/d|W=121                                                           
 165HO cL $NSF=1.40                                                              
-165HO  L 346       AP                                           0.8       AP    
-165HO  L 362        1  3/2+                                     3.0         D   
+165HO  L 346       AP                                                           
+165HO cL $d|s/d|W=0.8 {IAP}                                                     
+165HO  L 362        1  3/2+                                                 D   
+165HO cL $d|s/d|W=3.0                                                           
 165HO cL $NSF=0.025                                                             
-165HO  L 420        1  5/2+                              (2,3)  69        LTD   
+165HO  L 420        1  5/2+                              (2,3)              D   
+165HO cL $d|s/d|W=69 {ILT}                                                      
 165HO cL $NSF|?0.52                                                             
 165HOF L FLAG=J                                                                 
-165HO  L 432       AP  1/2+                                     69        LTF   
+165HO  L 432       AP  1/2+                                                 F   
+165HO cL $d|s/d|W=69 {ILT}                                                      
 165HO cL $NSF|?0.03                                                             
 165HOF L FLAG=J                                                                 
-165HO  L 450        1  3/2+                               (2,3) 76          F   
+165HO  L 450        1  3/2+                               (2,3)             F   
+165HO cL $d|s/d|W=76                                                            
 165HO cL $NSF|?0.73                                                             
-165HO  L 498       AP  7/2+                                     3.0         D   
+165HO  L 498       AP  7/2+                                                 D   
+165HO cL $d|s/d|W=3.0                                                           
 165HO cL $NSF|<0.017                                                            
-165HO  L 540        1  5/2+                               (2)   22          F   
+165HO  L 540        1  5/2+                               (2)               F   
+165HO cL $d|s/d|W=22                                                            
 165HO cL $NSF=0.21                                                              
-165HO  L 560       AP                                           1.2       AP    
-165HO  L 592        1  7/2+                               (3)   7.0         F   
+165HO  L 560       AP                                                           
+165HO cL $d|s/d|W=1.2 {IAP}                                                     
+165HO  L 592        1  7/2+                               (3)               F   
+165HO cL $d|s/d|W=7.0                                                           
 165HO cL $NSF|?0.13                                                             
-165HO  L 639        1                                           1.1       AP    
-165HO  L 680        1  (1/2)-                             (0)   3.6       APG   
+165HO  L 639        1                                                           
+165HO cL $d|s/d|W=1.1 {IAP}                                                     
+165HO  L 680        1  (1/2)-                             (0)               G   
+165HO cL $d|s/d|W=3.6 {IAP}                                                     
 165HO cL $NSF=0.046                                                             
-165HO  L 701        1  5/2-                               (3)   48          G   
+165HO  L 701        1  5/2-                               (3)               G   
+165HO cL $d|s/d|W=48                                                            
 165HO cL $NSF=0.39                                                              
-165HO  L 715        1  7/2+                               (4)   82          E   
+165HO  L 715        1  7/2+                               (4)               E   
+165HO cL $d|s/d|W=82                                                            
 165HO cL $NSF=1.67                                                              
-165HO  L 792       AP  3/2-                               (1)   8.2       APG   
+165HO  L 792       AP  3/2-                               (1)               G   
+165HO cL $d|s/d|W=8.2 {IAP}                                                     
 165HO cL $NSF=0.080                                                             
-165HO  L 802        1  9/2-                               (5)   69          G   
+165HO  L 802        1  9/2-                               (5)               G   
+165HO cL $d|s/d|W=69                                                            
 165HO cL $NSF=1.22                                                              
-165HO  L 821       AP(9/2+)                                     4.2       LEE   
+165HO  L 821       AP(9/2+)                                                 E   
+165HO cL $d|s/d|W=4.2 {ILE}                                                     
 165HO cL $NSF|<0.04                                                             
-165HO  L 956        1(7/2-)                               (4)   18.8        G   
+165HO  L 956        1(7/2-)                               (4)               G   
+165HO cL $d|s/d|W=18.8                                                          
 165HO cL $NSF=0.13                                                              
-165HO  L 995        1 5/2+                                (2)   2.7         I   
+165HO  L 995        1 5/2+                                (2)               I   
+165HO cL $d|s/d|W=2.7                                                           
 165HO cL $NSF=0.034                                                             
-165HO  L 1057       2 5/2+                                (2)   88          C   
+165HO  L 1057       2 5/2+                                (2)               C   
+165HO cL $d|s/d|W=88                                                            
 165HO cL $NSF=1.22                                                              
-165HO  L 1081      AP 7/2+                                      3.6       LEI   
+165HO  L 1081      AP 7/2+                                                  I   
+165HO cL $d|s/d|W=3.6 {ILE}                                                     
 165HO cL $NSF|<0.08                                                             
-165HO  L 1129      AP                                           1.8             
-165HO  L 1142       3  7/2+                                     1.8         C   
+165HO  L 1129      AP                                                           
+165HO cL $d|s/d|W=1.8                                                           
+165HO  L 1142       3  7/2+                                                 C   
+165HO cL $d|s/d|W=1.8                                                           
 165HO cL $NSF|?0.032                                                            
-165HO  L 1192       2                                           7.0             
-165HO  L 1287       3                                           1.2             
-165HO  L 1337       3                                           3.6             
-165HO  L 1391       3                                           2.6             
-165HO  L 1470      AP                                    (4,5)  2.6             
-165HO  L 1484      AP                                    (1,2,3)1.1             
-165HO  L 1534       3                                           2.0             
-165HO  L 1594       3  11/2-                             (5)    38          H   
+165HO  L 1192       2                                                           
+165HO cL $d|s/d|W=7.0                                                           
+165HO  L 1287       3                                                           
+165HO cL $d|s/d|W=1.2                                                           
+165HO  L 1337       3                                                           
+165HO cL $d|s/d|W=3.6                                                           
+165HO  L 1391       3                                                           
+165HO cL $d|s/d|W=2.6                                                           
+165HO  L 1470      AP                                    (4,5)                  
+165HO cL $d|s/d|W=2.6                                                           
+165HO  L 1484      AP                                    (1,2,3)                
+165HO cL $d|s/d|W=1.1                                                           
+165HO  L 1534       3                                                           
+165HO cL $d|s/d|W=2.0                                                           
+165HO  L 1594       3  11/2-                             (5)                H   
+165HO cL $d|s/d|W=38                                                            
 165HO cL $NSF=0.80                                                              
-165HO  L 1615       3                                    (0)    3.5             
-165HO  L 1652      AP                                    (0,1)  1.7       LE    
-165HO  L 1675      AP                                    (GE 5) 2.2             
-165HO  L 1760       3                                    (3)    9.0             
-165HO  L 1844       3                                    (0,1)  1.1             
-165HO  L 1939       3                                    (4)    4.2             
-165HO  L 2086       3                                    (2)    4.5             
-165HO  L 2106       3                                    (3)    4.2             
-165HO  L 2121       3                                    (2,3)  2.6             
+165HO  L 1615       3                                    (0)                    
+165HO cL $d|s/d|W=3.5                                                           
+165HO  L 1652      AP                                    (0,1)                  
+165HO cL $d|s/d|W=1.7 {ILE}                                                     
+165HO  L 1675      AP                                    (GE 5)                 
+165HO cL $d|s/d|W=2.2                                                           
+165HO  L 1760       3                                    (3)                    
+165HO cL $d|s/d|W=9.0                                                           
+165HO  L 1844       3                                    (0,1)                  
+165HO cL $d|s/d|W=1.1                                                           
+165HO  L 1939       3                                    (4)                    
+165HO cL $d|s/d|W=4.2                                                           
+165HO  L 2086       3                                    (2)                    
+165HO cL $d|s/d|W=4.5                                                           
+165HO  L 2106       3                                    (3)                    
+165HO cL $d|s/d|W=4.2                                                           
+165HO  L 2121       3                                    (2,3)                  
+165HO cL $d|s/d|W=2.6                                                           
 
 165HO    165HO(G,G):MOSSBAUER          1972GE21,1972HAVV,1970BLZT06NDS    200606
 165HO  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
@@ -7357,7 +7568,6 @@
 165HO4cL assignment and negative Ay(|q) J=L-(1/2) assignment.                   
 165HO cL E(A)$Observed only in 1975Wa12,                                        
 165HO cL E(M)$Possible doublet                                                  
-165HO CL S$LABEL=DS/DW (UB/SR)                                                  
 165HO cL S$At 30|' (1978Lo08). Cross sections are also given by 1975Wa12        
 165HO cL S(A)$Normalized to 262 for 421 level                                   
 165HO cL L$Deduced from DWBA analysis of |s(|q) data (1978Lo08)                 
@@ -7371,102 +7581,137 @@
 165HO CL BAND(G)$ 5/2[523] band                                                 
 165HO CL BAND(I)$ 9/2[514] band                                                 
 165HO CL BAND(J)$ 5/2[532] band                                                 
-165HO  L 0           7/2-                              3        11          B   
+165HO  L 0           7/2-                              3                    B   
+165HO cL $d|s/d|W=11                                                            
 165HO cL $NSF=0.041 (1978Lo08), 0.018 (1975Wa12)                                
 165HO cL $Ay(|q)(30|')=+0.32 {I13}                                              
-165HO  L 96         2 9/2-                             5        12          B   
+165HO  L 96         2 9/2-                             5                    B   
+165HO cL $d|s/d|W=12                                                            
 165HO cL $NSF=0.11 (1978Lo08), 0.045 (1975Wa12)                                 
 165HO cL $Ay(|q)(30|')=-0.63 {I11}                                              
-165HO  L 212        2 11/2-                            5        205         B   
+165HO  L 212        2 11/2-                            5                    B   
+165HO cL $d|s/d|W=205                                                           
 165HO cL $NSF=1.42(1978Lo08), 1.40 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=+0.57 {I3}                                               
-165HO  L 345       AP(13/2-)                                    2.6       LTB   
+165HO  L 345       AP(13/2-)                                                B   
+165HO cL $d|s/d|W=2.6 {ILT}                                                     
 165HOF L FLAG=A                                                                 
-165HO  L 362        2 3/2+                             2        21          D   
+165HO  L 362        2 3/2+                             2                    D   
+165HO cL $d|s/d|W=21                                                            
 165HO cL $NSF=0.059(1978Lo08), 0.066 (1975Wa12)                                 
 165HO cL $Ay(|q)(30|')=-0.66 {I8}                                               
-165HO  L 421        2 5/2+                             2        262         D   
+165HO  L 421        2 5/2+                             2                    D   
+165HO cL $d|s/d|W=262                                                           
 165HO cL $NSF=0.75(1978Lo08), 0.76 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=+0.46 {I3}                                               
-165HO  L 452        2 3/2+                             2        69          H   
+165HO  L 452        2 3/2+                             2                    H   
+165HO cL $d|s/d|W=69                                                            
 165HO cL $NSF=0.20(1978Lo08), 0.29 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=-0.62 {I4}                                               
-165HO  L 497        2(7/2)+&(15/2-)                             23          D   
+165HO  L 497        2(7/2)+&(15/2-)                                         D   
+165HO cL $d|s/d|W=23                                                            
 165HOF L FLAG=BM                                                                
 165HO cL $Ay(|q)(30|')=+0.09 {I9}                                               
-165HO  L 538        2 5/2+                             2        9           H   
+165HO  L 538        2 5/2+                             2                    H   
+165HO cL $d|s/d|W=9                                                             
 165HO cL $NSF=0.023(1978Lo08), 0.030 (1975Wa12)                                 
 165HO cL $Ay(|q)(30|')=+0.05 {I15}                                              
-165HO  L 596        2 7/2+&9/2+                        4        15          H   
+165HO  L 596        2 7/2+&9/2+                        4                    H   
+165HO cL $d|s/d|W=15                                                            
 165HO cL $NSF|?0.24(1978Lo08), 0.074 for 7/2+, 0.12 for 9/2+ (1975Wa12)         
 165HO cL $Ay(|q)(30|')=0.00 {I9}                                                
 165HOF L FLAG=DM                                                                
-165HO  L 604        1(9/2+)                                     13          D   
+165HO  L 604        1(9/2+)                                                 D   
+165HO cL $d|s/d|W=13                                                            
 165HOF L FLAG=A                                                                 
-165HO  L 640        1(7/2-)                                     7           A   
-165HO  L 688       AP(11/2)-                                    4.4         A   
-165HO  L 714        2 7/2+                             4        39          K   
+165HO  L 640        1(7/2-)                                                 A   
+165HO cL $d|s/d|W=7                                                             
+165HO  L 688       AP(11/2)-                                                A   
+165HO cL $d|s/d|W=4.4                                                           
+165HO  L 714        2 7/2+                             4                    K   
+165HO cL $d|s/d|W=39                                                            
 165HO cL $NSF=0.26(1978Lo08), 0.23 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=-0.66 {I6}                                               
-165HO  L 806        2 9/2-                             5        9           C   
+165HO  L 806        2 9/2-                             5                    C   
+165HO cL $d|s/d|W=9                                                             
 165HO cL $NSF=0.044(1978Lo08), 0.058 (1975Wa12)                                 
 165HO cL $Ay(|q)(30|')=-0.43 {I14}                                              
-165HO  L 820       AP(9/2+)                                     5.2       LEK   
+165HO  L 820       AP(9/2+)                                                 K   
+165HO cL $d|s/d|W=5.2 {ILE}                                                     
 165HOF L FLAG=A                                                                 
-165HO  L 991       AP 5/2+                                      6.3         E   
+165HO  L 991       AP 5/2+                                                  E   
+165HO cL $d|s/d|W=6.3                                                           
 165HOF L FLAG=A                                                                 
 165HO cL $NSF=0.012 (1975Wa12)                                                  
-165HO  L 1056       2 5/2+                             2        30          F   
+165HO  L 1056       2 5/2+                             2                    F   
+165HO cL $d|s/d|W=30                                                            
 165HO cL $NSF=0.098(1978Lo08), 0.077 (1975Wa12)                                 
 165HO cL $Ay(|q)(30|')=+0.22 {I8}                                               
 165HO  L 1081       2 7/2+                             4                    E   
 165HO cL $NSF=0.74(1978Lo08), 0.69 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=-0.57 {I4}                                               
-165HO  L 1190       2 9/2+                             4        14          E   
+165HO  L 1190       2 9/2+                             4                    E   
+165HO cL $d|s/d|W=14                                                            
 165HO cL $NSF=0.11(1978Lo08), 0.081 (1975Wa12)                                  
 165HO cL $Ay(|q)(30|')=+0.15 {I12}                                              
-165HO  L 1236      AP                                           5.8         A   
-165HO  L 1291       5                                           10              
+165HO  L 1236      AP                                                       A   
+165HO cL $d|s/d|W=5.8                                                           
+165HO  L 1291       5                                                           
+165HO cL $d|s/d|W=10                                                            
 165HO cL $Ay(|q)(30|')=+0.43 {I13}                                              
-165HO  L 1316       5                                           7               
+165HO  L 1316       5                                                           
+165HO cL $d|s/d|W=7                                                             
 165HO cL $Ay(|q)(30|')=+0.57 {I14}                                              
-165HO  L 1486       5 7/2-                             3        58          G   
+165HO  L 1486       5 7/2-                             3                    G   
+165HO cL $d|s/d|W=58                                                            
 165HO cL $NSF=0.14(1978Lo08), 0.072 (1975Wa12)                                  
 165HO cL $Ay(|q)(30|')=+0.37 {I6}                                               
-165HO  L 1550       5                                           13              
+165HO  L 1550       5                                                           
+165HO cL $d|s/d|W=13                                                            
 165HO cL $Ay(|q)(30|')=-0.55 {I11}                                              
-165HO  L 1590       5 11/2-                                     13          I   
+165HO  L 1590       5 11/2-                                                 I   
+165HO cL $d|s/d|W=13                                                            
 165HO cL $NSF=0.10                                                              
 165HO cL $Ay(|q)(30|')=+0.11 {I12}                                              
-165HO  L 1649      AP                                           7           A   
-165HO  L 1674       5 11/2-                                     136         J   
+165HO  L 1649      AP                                                       A   
+165HO cL $d|s/d|W=7                                                             
+165HO  L 1674       5 11/2-                                                 J   
+165HO cL $d|s/d|W=136                                                           
 165HO cL $NSF=1.27(1978Lo08), 0.86 (1975Wa12)                                   
 165HO cL $Ay(|q)(30|')=+0.45 {I3}                                               
-165HO  L 1720       5                                           11              
+165HO  L 1720       5                                                           
+165HO cL $d|s/d|W=11                                                            
 165HO cL $Ay(|q)(30|')=+0.27 {I13}                                              
-165HO  L 1762       5(1/2+)                            (0)      98              
+165HO  L 1762       5(1/2+)                            (0)                      
+165HO cL $d|s/d|W=98                                                            
 165HO cL $NSF=0.21                                                              
 165HO cL $Ay(|q)(30|')=-0.03 {I5}                                               
-165HO  L 1776       5                                           22          A   
-165HO  L 1835       5(1/2+)                            (0)      85              
+165HO  L 1776       5                                                       A   
+165HO cL $d|s/d|W=22                                                            
+165HO  L 1835       5(1/2+)                            (0)                      
+165HO cL $d|s/d|W=85                                                            
 165HO cL $NSF=0.19                                                              
 165HO cL $Ay(|q)(30|')=+0.07 {I5}                                               
-165HO  L 1907       5  (11/2)-                         5        23              
+165HO  L 1907       5  (11/2)-                         5                        
+165HO cL $d|s/d|W=23                                                            
 165HO cL $NSF=0.21                                                              
 165HO cL $Ay(|q)(30|')=+0.41 {I9}                                               
-165HO  L 1939       5  (7/2-)                          (3)      32              
+165HO  L 1939       5  (7/2-)                          (3)                      
+165HO cL $d|s/d|W=32                                                            
 165HO cL L$2 and 4 are not excluded                                             
 165HO cL $NSF=(0.15)                                                            
 165HO cL $Ay(|q)(30|')=+0.24 {I7}                                               
-165HO  L 1986       5                                           10          A   
-165HO  L 2025       5                                           15          A   
+165HO  L 1986       5                                                       A   
+165HO cL $d|s/d|W=10                                                            
+165HO  L 2025       5                                                       A   
+165HO cL $d|s/d|W=15                                                            
 
 165ER    ADOPTED LEVELS, GAMMAS                                  06NDS    200606
 165ER  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
 165ER2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165ER  Q -1591.6   166650.1  6 6828.6  161109.2  6     2012WA38                 
 165ER cQ $Note: Current evaluation has used the following Q record              
-165ER cQ -1592.4   15 {I6650}.1 {I6} 6830.2  {I23} 1107.9 {I21}    2003Au03     
+165ER2cQ -1592.4   15 {I6650}.1 {I6} 6830.2  {I23} 1107.9 {I21}    2003Au03     
 165ER c  Other reactions and measurements:                                      
 165ER c  See '{+164}Er(n,|g):resonances' dataset for 14 resonances between      
 165ERxc  7-606 eV                                                               
@@ -9221,7 +9466,6 @@
 165ER4cL one component of which is assigned as 3/2+ member of configuration=    
 165ER5cL K|p=1/2+ band from |n1/2[660]+K-2 |g vibration built on |n5/2[642]     
 165ER cL E(Y)$Band assignment uncertain                                         
-165ER CL S$LABEL=DS/DW (UB/SR)                                                  
 165ER cL S$At 90|'. Values for 60|' and 125|' are also listed by 1969Tj01       
 165ER cL J$Based on relative intensity pattern, absolute |s, |s(|q).            
 165ER2cL All the assignments are consistent with those in 'adopted levels'      
@@ -9271,67 +9515,127 @@
 165ER CL BAND(N)$1/2[400].                                                      
 165ER2cL As stated by 1969Tj01, rotational states built on 3/2[402]             
 165ER3cL are expected but not seen                                              
-165ER  L 0           5/2-                                       6           D   
-165ER  L 76        3 7/2-                                       7           D   
-165ER  L 99        3 9/2+                                       21          K   
-165ER  L 176       3 9/2-                                       11          D   
-165ER  L 240       3 3/2-                                       57          E   
-165ER  L 298       3 1/2-                                       121         F   
-165ER  L 356       3 3/2-                                       13          F   
-165ER  L 373       3 7/2-                                       122         E   
-165ER  L 382       AP5/2-                                       27          F   
-165ER  L 470       3 (9/2-)                                     4           E   
-165ER  L 514       3 7/2-                                       60          F   
-165ER  L 533       3 3/2+                                       27          M   
-165ER  L 575       3 7/2-                                       175         H   
-165ER  L 593       3                                            42          X   
-165ER  L 608       3                                            18              
-165ER  L 684       3 9/2-                                       7           H   
-165ER  L 700       3                                            5               
-165ER  L 728       3                                            24              
-165ER  L 746       3 1/2+                                       7           N   
-165ER  L 761       3                                            6               
-165ER  L 820       3 11/2-                                      7           H   
-165ER  L 846       3                                            4               
-165ER  L 873       3                                            10              
-165ER  L 896       3                                            8               
-165ER  L 925       3 1/2-                                       2         API   
+165ER  L 0           5/2-                                                   D   
+165ER cL $d|s/d|W=6                                                             
+165ER  L 76        3 7/2-                                                   D   
+165ER cL $d|s/d|W=7                                                             
+165ER  L 99        3 9/2+                                                   K   
+165ER cL $d|s/d|W=21                                                            
+165ER  L 176       3 9/2-                                                   D   
+165ER cL $d|s/d|W=11                                                            
+165ER  L 240       3 3/2-                                                   E   
+165ER cL $d|s/d|W=57                                                            
+165ER  L 298       3 1/2-                                                   F   
+165ER cL $d|s/d|W=121                                                           
+165ER  L 356       3 3/2-                                                   F   
+165ER cL $d|s/d|W=13                                                            
+165ER  L 373       3 7/2-                                                   E   
+165ER cL $d|s/d|W=122                                                           
+165ER  L 382       AP5/2-                                                   F   
+165ER cL $d|s/d|W=27                                                            
+165ER  L 470       3 (9/2-)                                                 E   
+165ER cL $d|s/d|W=4                                                             
+165ER  L 514       3 7/2-                                                   F   
+165ER cL $d|s/d|W=60                                                            
+165ER  L 533       3 3/2+                                                   M   
+165ER cL $d|s/d|W=27                                                            
+165ER  L 575       3 7/2-                                                   H   
+165ER cL $d|s/d|W=175                                                           
+165ER  L 593       3                                                        X   
+165ER cL $d|s/d|W=42                                                            
+165ER  L 608       3                                                            
+165ER cL $d|s/d|W=18                                                            
+165ER  L 684       3 9/2-                                                   H   
+165ER cL $d|s/d|W=7                                                             
+165ER  L 700       3                                                            
+165ER cL $d|s/d|W=5                                                             
+165ER  L 728       3                                                            
+165ER cL $d|s/d|W=24                                                            
+165ER  L 746       3 1/2+                                                   N   
+165ER cL $d|s/d|W=7                                                             
+165ER  L 761       3                                                            
+165ER cL $d|s/d|W=6                                                             
+165ER  L 820       3 11/2-                                                  H   
+165ER cL $d|s/d|W=7                                                             
+165ER  L 846       3                                                            
+165ER cL $d|s/d|W=4                                                             
+165ER  L 873       3                                                            
+165ER cL $d|s/d|W=10                                                            
+165ER  L 896       3                                                            
+165ER cL $d|s/d|W=8                                                             
+165ER  L 925       3 1/2-                                                   I   
+165ER cL $d|s/d|W=2 {IAP}                                                       
 165ERF L FLAG=Y                                                                 
-165ER  L 961       3 3/2-                                       119         I   
-165ER  L 1024      5 (5/2-)                                     48          I   
-165ER  L 1043      5                                            42              
-165ER  L 1073      5                                            11              
-165ER  L 1110      5 (7/2-)                                     31          I   
-165ER  L 1145      5                                            4               
-165ER  L 1177      5                                            5               
-165ER  L 1198      5                                            3               
-165ER  L 1233      5                                            7               
-165ER  L 1285      5                                            82              
-165ER  L 1378      5                                            14              
-165ER  L 1413      5                                            35              
-165ER  L 1474      5 (3/2-)                                     49          J   
-165ER  L 1490      5                                            14              
-165ER  L 1539      5 (5/2-)                                     82          J   
-165ER  L 1564      5                                            21              
-165ER  L 1612      5                                            28        AP    
-165ER  L 1631      5 (7/2-)                                     28        APJ   
-165ER  L 1656      5                                            63              
-165ER  L 1728      5                                            44              
-165ER  L 1761      5                                            51              
-165ER  L 1780      5                                            45              
-165ER  L 1805      5                                            45              
-165ER  L 1819      5                                            63              
-165ER  L 1851      5                                            23              
-165ER  L 1889      5                                            35              
-165ER  L 1901      5                                            53              
-165ER  L 1940      5                                            78              
-165ER  L 1951      5                                            38              
-165ER  L 1968      5                                            86              
-165ER  L 2004      5                                            22              
-165ER  L 2018      5                                            23              
-165ER  L 2033      5                                            45              
-165ER  L 2047      5                                            35              
-165ER  L 2057      5                                            30              
+165ER  L 961       3 3/2-                                                   I   
+165ER cL $d|s/d|W=119                                                           
+165ER  L 1024      5 (5/2-)                                                 I   
+165ER cL $d|s/d|W=48                                                            
+165ER  L 1043      5                                                            
+165ER cL $d|s/d|W=42                                                            
+165ER  L 1073      5                                                            
+165ER cL $d|s/d|W=11                                                            
+165ER  L 1110      5 (7/2-)                                                 I   
+165ER cL $d|s/d|W=31                                                            
+165ER  L 1145      5                                                            
+165ER cL $d|s/d|W=4                                                             
+165ER  L 1177      5                                                            
+165ER cL $d|s/d|W=5                                                             
+165ER  L 1198      5                                                            
+165ER cL $d|s/d|W=3                                                             
+165ER  L 1233      5                                                            
+165ER cL $d|s/d|W=7                                                             
+165ER  L 1285      5                                                            
+165ER cL $d|s/d|W=82                                                            
+165ER  L 1378      5                                                            
+165ER cL $d|s/d|W=14                                                            
+165ER  L 1413      5                                                            
+165ER cL $d|s/d|W=35                                                            
+165ER  L 1474      5 (3/2-)                                                 J   
+165ER cL $d|s/d|W=49                                                            
+165ER  L 1490      5                                                            
+165ER cL $d|s/d|W=14                                                            
+165ER  L 1539      5 (5/2-)                                                 J   
+165ER cL $d|s/d|W=82                                                            
+165ER  L 1564      5                                                            
+165ER cL $d|s/d|W=21                                                            
+165ER  L 1612      5                                                            
+165ER cL $d|s/d|W=28 {IAP}                                                      
+165ER  L 1631      5 (7/2-)                                                 J   
+165ER cL $d|s/d|W=28 {IAP}                                                      
+165ER  L 1656      5                                                            
+165ER cL $d|s/d|W=63                                                            
+165ER  L 1728      5                                                            
+165ER cL $d|s/d|W=44                                                            
+165ER  L 1761      5                                                            
+165ER cL $d|s/d|W=51                                                            
+165ER  L 1780      5                                                            
+165ER cL $d|s/d|W=45                                                            
+165ER  L 1805      5                                                            
+165ER cL $d|s/d|W=45                                                            
+165ER  L 1819      5                                                            
+165ER cL $d|s/d|W=63                                                            
+165ER  L 1851      5                                                            
+165ER cL $d|s/d|W=23                                                            
+165ER  L 1889      5                                                            
+165ER cL $d|s/d|W=35                                                            
+165ER  L 1901      5                                                            
+165ER cL $d|s/d|W=53                                                            
+165ER  L 1940      5                                                            
+165ER cL $d|s/d|W=78                                                            
+165ER  L 1951      5                                                            
+165ER cL $d|s/d|W=38                                                            
+165ER  L 1968      5                                                            
+165ER cL $d|s/d|W=86                                                            
+165ER  L 2004      5                                                            
+165ER cL $d|s/d|W=22                                                            
+165ER  L 2018      5                                                            
+165ER cL $d|s/d|W=23                                                            
+165ER  L 2033      5                                                            
+165ER cL $d|s/d|W=45                                                            
+165ER  L 2047      5                                                            
+165ER cL $d|s/d|W=35                                                            
+165ER  L 2057      5                                                            
+165ER cL $d|s/d|W=30                                                            
 
 165ER    165HO(P,NG)                   1963HA39                  06NDS    200606
 165ER  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
@@ -9546,24 +9850,29 @@
 165ER c  1972Lo20: Measured |s(E,|q) at 40|' and 60|', enriched targets,        
 165ER2c  magnetic spectrograph, FWHM=40 keV, DWBA analysis.                     
 165ER3c  Uncertainties in the cross sections range from 5% to 30%               
-165ER CL S$LABEL=DS/DW (UB/SR)                                                  
 165ER cL S$At 60|'                                                              
 165ER cL L$From [d|s/d|W({+3}He,|a)]/[d|s/d|W(d,t)]                             
 165ER cL J$From 'adopted levels'                                                
-165ER  L 98        15 9/2+                             (4)      13              
+165ER  L 98        15 9/2+                             (4)                      
+165ER cL $d|s/d|W=13                                                            
 165ER cL $5/2[642]                                                              
-165ER  L 176       15 9/2-                             (5)      17              
+165ER  L 176       15 9/2-                             (5)                      
+165ER cL $d|s/d|W=17                                                            
 165ER cL $5/2[523]                                                              
 165ER cL $d|s/d|W=38 |mb/sr (40|')                                              
-165ER  L 238       15 (13/2+)                          (6)      81              
+165ER  L 238       15 (13/2+)                          (6)                      
+165ER cL $d|s/d|W=81                                                            
 165ER cL $5/2[642]                                                              
-165ER  L 372       15 7/2-                             (3)      42              
+165ER  L 372       15 7/2-                             (3)                      
+165ER cL $d|s/d|W=42                                                            
 165ER cL $3/2[521]                                                              
 165ER cL $d|s/d|W=63 |mb/sr (40|')                                              
-165ER  L 551       15 11/2-                            (5)      89              
+165ER  L 551       15 11/2-                            (5)                      
+165ER cL $d|s/d|W=89                                                            
 165ER cL $11/2[505]                                                             
 165ER cL $d|s/d|W=112 |mb/sr (40|')                                             
-165ER  L 1165      15                                  (5,6)    26              
+165ER  L 1165      15                                  (5,6)                    
+165ER cL $d|s/d|W=26                                                            
 165ER cL J$tentative assignment: (13/2+)                                        
 165ER cL $d|s/d|W=47 |mb/sr (40|')                                              
 
@@ -9575,28 +9884,38 @@
 165ER c  1975St08: Measured |s(E,|q) at 13 angles from 6|' to 70|',             
 165ER2c  magnetic spectrometer, FWHM|?10 keV, enriched target, DWBA analysis    
 165ER c  1973Oo01: E=19 MeV. Measured Q value                                   
-165ER CL S$LABEL=d|s/d|W (|mb/sr)                                               
 165ER cL S$At 25|'                                                              
 165ER cL J$From adopted levels                                                  
 165ER  L 0.0         5/2-                                                       
-165ER  L 47          5/2+                                       4               
-165ER  L 63          7/2+                              0        61              
-165ER  L 98          9/2+                                       12              
-165ER  L 168         (11/2+)                                    5               
-165ER  L 238         (13/2+)                                    2               
-165ER  L 296                                                    2         LT   ?
-165ER  L 372         (15/2+)                                    1               
-165ER  L 465         7/2+                              0        184             
-165ER  L 581                                                    11              
-165ER  L 607                                                    11              
-165ER  L 730                                                    9               
+165ER  L 47          5/2+                                                       
+165ER cL $d|s/d|W=4                                                             
+165ER  L 63          7/2+                              0                        
+165ER cL $d|s/d|W=61                                                            
+165ER  L 98          9/2+                                                       
+165ER cL $d|s/d|W=12                                                            
+165ER  L 168         (11/2+)                                                    
+165ER cL $d|s/d|W=5                                                             
+165ER  L 238         (13/2+)                                                    
+165ER cL $d|s/d|W=2                                                             
+165ER  L 296                                                                   ?
+165ER cL $d|s/d|W=2 {ILT}                                                       
+165ER  L 372         (15/2+)                                                    
+165ER cL $d|s/d|W=1                                                             
+165ER  L 465         7/2+                              0                        
+165ER cL $d|s/d|W=184                                                           
+165ER  L 581                                                                    
+165ER cL $d|s/d|W=11                                                            
+165ER  L 607                                                                    
+165ER cL $d|s/d|W=11                                                            
+165ER  L 730                                                                    
+165ER cL $d|s/d|W=9                                                             
 
 165TM    ADOPTED LEVELS, GAMMAS                                  06NDS    200606
 165TM  H TYP=FUL$AUT=ASHOK K. JAIN AND ANWESHA GHOSH, BALRAJ SINGH$             
 165TM2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165TM  Q -2.63E3   3 9096    254276.2  161843    3     2012WA38                 
 165TM cQ $Note: Current evaluation has used the following Q record              
-165TM cQ -2649     28 {I9119}   28 {I4275}.3 {I15} 1842   3     2003Au03        
+165TM2cQ -2649     28 {I9119}   28 {I4275}.3 {I15} 1842   3     2003Au03        
 165TM D  STRUCTURE CALCULATIONS: 1997Ma36, 1997Je05, 1994Ze06, 1994Ha22,        
 165TM2D  1993Ha11, 1990Na14, 1989Sa09, 1989Ja05, 1984Ca40, 1984Al30, 1977Sc22,  
 165TM3D  1976An03, 1975Ni03, 1973Ga29, 1972So12, 1972Ar16, 1970Va02             
@@ -12566,7 +12885,7 @@
 165YB2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165YB  Q -3.85E3   4 7.35E3  3 5.68E3  4 2.48E3  3     2012WA38                 
 165YB cQ $Note: Current evaluation has used the following Q record              
-165YB cQ -3840     40 {I7340}   30 {I5690}   40 {I2497}   29    2003Au03        
+165YB2cQ -3840     40 {I7340}   30 {I5690}   40 {I2497}   29    2003Au03        
 165YB c  Hyperfine structure, isotope shifts: 1982Bu21, 1983Ne13                
 165YB D  ANALYSIS OR CALCULATION OF ROTATIONAL BANDS: 1996Re09, 1995Dz02,       
 165YB2D  1994Fe14, 1991Ab12, 1989Ja06, 1986Ik02, 1985Be10, 1984Ja17, 1983Ha27,  
@@ -13949,7 +14268,7 @@
 165LU2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165LU  Q -4.81E3   4 9.87E3  4 2.71E3  3 3.03E3  4     2012WA38                 
 165LU cQ $Note: Current evaluation has used the following Q record              
-165LU cQ -4810     40 {I9870}   40 {I2710}   30 {I3030}   40    2003Au03        
+165LU2cQ -4810     40 {I9870}   40 {I2710}   30 {I3030}   40    2003Au03        
 165LU c  Analysis of rotational bands in {+165}Lu: 2004Ma21, 2004Ka66, 1999Li39 
 165LU c  Triaxial structures in {+165}Lu (theory): 2006Ta11                     
 165LU D  Theoretical structure references: 2005Ha24, 2004Be53, 2004Ma34,        
@@ -17455,7 +17774,7 @@
 165HF2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165HF  Q -5.79E3   4 7.89E3  4 4.28E3  4 3.78E3  4     2012WA38                 
 165HF cQ $Note: Current evaluation has used the following Q record              
-165HF cQ -5780     30 {I7890}   30 {I4280}   40 {I3780}   30    2003Au03        
+165HF2cQ -5780     30 {I7890}   30 {I4280}   40 {I3780}   30    2003Au03        
 165HF c  Mass measurement: 2000Ra23                                             
 165HF cG E,RI$The E|g's in the two reaction data sets agree within the errors.  
 165HF2cG Since ({+40}Ca,5n|g) used a larger |g detector array                   
@@ -18295,7 +18614,7 @@
 165TA2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165TA  Q -6.99E3   3 1.064E4 4 1318    214.29E3  4     2012WA38                 
 165TA cQ $Note: Current evaluation has used the following Q record              
-165TA cQ -6990     30 {I10640}  30 {I1323}   26 {I4280}   30    2003Au03        
+165TA2cQ -6990     30 {I10640}  30 {I1323}   26 {I4280}   30    2003Au03        
 165TA c  {+165}Ta isotope produced and identified by 1982Li17 in reaction       
 165TA2c  Lu({+3}He,xn) at 280 MeV; and by 1982Br15 in {+151}Eu({+20}Ne,6n) at   
 165TA3c  154-156 MeV. {+165}Ta is also the daughter product of {+169}Re |a decay
@@ -18613,7 +18932,7 @@
 165W 2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165W   Q -8.22E3   4 8.70E3  3 2.87E3  4 5.03E3  3     2012WA38                 
 165W  cQ $Note: Current evaluation has used the following Q record              
-165W  cQ -8210     40 {I8700}   28 {I2870}   40 {I5032}   30    2003Au03        
+165W 2cQ -8210     40 {I8700}   28 {I2870}   40 {I5032}   30    2003Au03        
 165W  c  No information on level structure in {+165}W is available in the       
 165W 2c  literature from {+165}Re |e decay (2.61 s and 2.32 s activities)       
 165W  cG M(A)$|DJ=2, quadrupole from DCO ratios.                                
@@ -19463,7 +19782,7 @@
 165IR2 H CIT=NDS 107, 1075 (2006)$CUT=15-Apr-2006$                              
 165IR  Q             1.22E4  SY-1.54E3 SY6.82E3  SY    2012WA38                 
 165IR cQ $Note: Current evaluation has used the following Q record              
-165IR cQ              12430  syst-1550   syst 6830   syst    2003Au03           
+165IR2cQ              12430  syst-1550   syst 6830   syst    2003Au03           
 165IR cQ $|D(S(n))=470, |D(S(p))=|D(Q(|a))=50 (syst,2003Au03)                   
 165IR cQ SP,QA$others: S(p)=-1503 {I110}, (1997Da07,including electron          
 165IR2cQ screening), Q(|a)=6776 {I110} (1997Da07), see comment for 0.30-ms      
