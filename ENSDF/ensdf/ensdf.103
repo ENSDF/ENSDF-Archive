@@ -441,7 +441,7 @@
 103Y   H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103Y   Q 9364      155356    121.339E4 7 -9.68E3 12    2012WA38                 
 103Y  cQ $Note: Current evaluation has used the following Q record              
-103Y  cQ $    9440  SY5110    syst  13150 syst-10480  syst    2003Au03          
+103Y 2cQ $    9440  SY5110    syst  13150 syst-10480  syst    2003Au03          
 103Y  cQ $|DQ(|b{+-})=320; |DN=310; |DP=318; |D|a=323                           
 103Y  c  Produced by Pb({+238}U,F) (1994Be24), U(p,F) (1996Lh04,1996Me09).      
 103Y 2c  Mass-separated source.                                                 
@@ -454,7 +454,7 @@
 103ZR  H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103ZR  Q 7204      114299    1313937   11-7734   10    2012WA38                 
 103ZR cQ $Note: Current evaluation has used the following Q record              
-103ZR cQ $    6950  {I90} 4.70E3 121.377E4 14 -861E1 13    2003Au03             
+103ZR2cQ $    6950  {I90} 4.70E3 121.377E4 14 -861E1 13    2003Au03             
 103ZR cQ $Q(|b{+-}) =7501 {I70} (2007Ha32) using Penning trap at IGISOL.        
 103ZR c  Produced by U(p,f) (1996Lh04) and {+238}U(|a,F|g) (2004Hu02).          
 103ZR2c  Mass-separated source.                                                 
@@ -1848,7 +1848,7 @@
 103TC  H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103TC  Q 2662      108103    138320    13-4695   16    2012WA38                 
 103TC cQ $Note: Current evaluation has used the following Q record              
-103TC cQ 2662      108103    138329    23-4695   17    2003Au03                 
+103TC2cQ 2662      108103    138329    23-4695   17    2003Au03                 
 103TC cG E,RI$From {+103}Mo |b{+-} decay if available, if not, taken from       
 103TC2cG the other data sets                                                    
 103TC cL E         From {+103}Mo |b{+-} decay, {+104}Ru(d,{+3}He),              
@@ -2336,7 +2336,7 @@
 103RU  H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103RU  Q 764.4     226232.05 159982    10-3719.6 12    2012WA38                 
 103RU cQ $Note: Current evaluation has used the following Q record              
-103RU cQ 763.4     216232.05 {I159982}    9 -3717.9 {I16}    2003Au03           
+103RU2cQ 763.4     216232.05 {I159982}    9 -3717.9 {I16}    2003Au03           
 103RU cG M$From |g(|q) in {+100}Mo(|a,n|g) and |g|g(|q) in {+102}Ru(n,|g) and   
 103RUxcG RUL                                                                    
 103RU cG M$Stretched intraband quadrupole transitions assumed to be E2 in       
@@ -7341,7 +7341,6 @@
 103PD c  E=thermal neutrons produced in 10-MW Budapest Reactor. Measured E|g,   
 103PD2c  I|g, cross sections using n-type HPGe detector with BGO                
 103PD3c  Compton-suppression. Absolute crosss sections measured in this study.  
-103PD CG RI$LABEL=|s{-|g} (barns)                                               
 103PD cG E(B)$ From 'adopted levels, gammas'                                    
 103PD cG RI(D)$ Deduced by 2008Kr05 from branching ratios in                    
 103PD2cG 'adopted levels, gammas'                                               
@@ -7352,13 +7351,17 @@
 103PD2PN $ Absolute cross section                                               
 103PD  L 0.0          5/2+                                                      
 103PD  L 118.57    17 3/2+                                                      
-103PD  G 118.53    18 0.42   11                                                 
+103PD  G 118.53    18                                                           
+103PD cG $|s{-|g}=0.42 {I11}                                                    
 103PD  L 266.89    23 5/2+                                                      
 103PD  L 504.19    10 (3/2)+                                                    
-103PD  G 237.3     2  0.055                                                 D   
+103PD  G 237.3     2                                                        D   
+103PD cG $|s{-|g}=0.055                                                         
 103PDF G FLAG=B                                                                 
-103PD  G 385.4     4  0.40   14                                                 
-103PD  G 504.2     1  0.14                                                  D   
+103PD  G 385.4     4                                                            
+103PD cG $|s{-|g}=0.40 {I14}                                                    
+103PD  G 504.2     1                                                        D   
+103PD cG $|s{-|g}=0.14                                                          
 103PDF G FLAG=B                                                                 
 
 103PD    102PD(D,P)                    1973RIZL                  09NDS    200910
@@ -11401,7 +11404,7 @@
 103IN  H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103IN  Q -7.66E3   7 12007   112259    10-342    11    2012WA38                 
 103IN cQ $Note: Current evaluation has used the following Q record              
-103IN cQ -7640     701200E1  122210    40-27E1   15    2003Au03                 
+103IN2cQ -7640     701200E1  122210    40-27E1   15    2003Au03                 
 103IN cQ $Q(|b{+-}) from 2005Ka34; %|ep=1.2 {I1} (2005Ka34)                     
 103IN cQ $Mass excess: -74637 {I10} (2007Ma92)                                  
 103IN cQ $S(p)=2249 {I11} (2007Ma92)                                            
@@ -11744,7 +11747,7 @@
 103SN  H TYP=FUL$AUT=D. DE FRENNE$CIT=NDS 110, 2081 (2009)$CUT=1-Mar-2009$      
 103SN  Q -1.08E4   SY1.011E4 133.56E3  7 5.4E2   7     2012WA38                 
 103SN cQ $Note: Current evaluation has used the following Q record              
-103SN cQ -10800    SY10120   SY3550    SY450     syst    2003Au03               
+103SN2cQ -10800    SY10120   SY3550    SY450     syst    2003Au03               
 103SN cQ $Estimated uncertainties from 2003Au03: |DQ-=420, |DSn=330,            
 103SN2cQ |DSp=320, |DQ|a=360                                                    
 103SN cQ $Q(|ep)=5420 {I300} (syst,2003Au03)                                    
