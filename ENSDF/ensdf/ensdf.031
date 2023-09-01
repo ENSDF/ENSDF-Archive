@@ -996,7 +996,6 @@
  31MG cG RI$Intensities are normalized to 100 {+31}Mg fragments,                
  31MG2cG verified with author by email April 24, 2009                           
  31MG cL J$As given in 2008Te02.                                                
- 31MG CL S$LABEL=C{+2}S                                                         
  31MG PN                                                                     5  
  31MG  G 1100      5  1.1    10                                                 
  31MG  G 1215         1.8    10                                                 
@@ -1011,7 +1010,8 @@
  31MG cL $Cross section=37 mb {I7}                                              
  31MG  L 51           (3/2)+                           [2]                      
  31MG cL L$ assumed value from d{-3/2} orbital assignment.                      
- 31MG  L 221          (3/2)-                           [1]      0.59      11    
+ 31MG  L 221          (3/2)-                           [1]                      
+ 31MG cL $C{+2}S=0.59 {I11}                                                     
  31MG cL L$assumed value from p{-3/2} orbital assignment.                       
  31MG2cL Longitudinal momentum distribution measurement does not give a unique  
  31MG3cL L value (2008Te02)                                                     
@@ -1019,7 +1019,8 @@
  31MG cL $Cross section=23 mb {I3}                                              
  31MG  G 171          19.1   12                                                 
  31MG  G 221          6.5    5                                                  
- 31MG  L 461          (7/2)-                           [3]      1.2       4     
+ 31MG  L 461          (7/2)-                           [3]                      
+ 31MG cL $C{+2}S=1.2 {I4}                                                       
  31MG cL L$ assumed value from f{-7/2} orbital assignment.                      
  31MG cL $Population=20% {I6}                                                   
  31MG cL $Cross section=19 mb {I6}                                              
@@ -2655,7 +2656,6 @@
  31SICcG a good agreement. Budapest data for measured E|g and I|g values listed 
  31SIDcG in comments have been taken from IAEA-Nuclear Data Sheets webpage:     
  31SIEcG https://www-nds.iaea.org/pgaa/pgaa7/isol/Si-30.htm                     
- 31SI CG RI$LABEL=|s{-|g} (mb)                                                  
  31SI cL E$From a least-squares fit to |g-ray energies.                         
  31SI cL J$From Adopted Levels, except as noted                                 
  31SI  N 0.934                                                                  
@@ -2664,132 +2664,170 @@
  31SI2PN $Absolute |g-cross sections (mb)                                       
  31SI  L 0.0          3/2+                                                      
  31SI  L 752.23    3   1/2+                                                     
- 31SI  G 752.22    3 94      3                                                  
+ 31SI  G 752.22    3                                                            
+ 31SI cG $|s{-|g}=94 {I3}                                                       
  31SI cG E$others: 752.44 {I15} (1972Dz13), 752.4 {I2} (1970Sp02), 753.0 {I10}  
  31SI2cG (1970Be48), 752.215 {I23} (Budapest data)                              
  31SI cG RI$others: 94 {I10} (1972Dz13), 94 {I17} (1970Be48), 102 {I3}          
  31SI2cG (Budapest data).                                                       
  31SI  L 1694.92   4   5/2+                                                     
- 31SI  G 943.2     7 0.04    1                                                  
+ 31SI  G 943.2     7                                                            
+ 31SI cG $|s{-|g}=0.04 {I1}                                                     
  31SI cG $Others: E|g=942.67 {I4}, I|g=0.042 {I10} (Budapest data)              
- 31SI  G 1694.87   5 3.96    20                                                 
+ 31SI  G 1694.87   5                                                            
+ 31SI cG $|s{-|g}=3.96 {I20}                                                    
  31SI cG E$Others: 1695.6 {I5} (1972Dz13), 1694.8 {I10} (1970Be48),             
  31SI2cG 1694.87 {I4} (Budapest data)                                           
  31SI cG RI$others: 2.2 {I8} (1972Dz13), 2.7 {I7} (1970Be48),                   
  31SI2cG 4.31 {I26} (Budapest data)                                             
  31SI  L 2316.94   9   3/2+                                                     
- 31SI  G 622.19    20 0.13   3                                                  
- 31SI  G 1564.2    4  0.16   4                                                  
+ 31SI  G 622.19    20                                                           
+ 31SI cG $|s{-|g}=0.13 {I3}                                                     
+ 31SI  G 1564.2    4                                                            
+ 31SI cG $|s{-|g}=0.16 {I4}                                                     
  31SI cG $Other: E|g=1564.66 {I9}, I|g=0.17 {I5} (Budapest data)                
- 31SI  G 2316.80   14 0.72   6                                                  
+ 31SI  G 2316.80   14                                                           
+ 31SI cG $|s{-|g}=0.72 {I6}                                                     
  31SI cG E$others: 2316.7 {I10} (1972Dz13), 2316.84 {I9} (Budapest data)        
  31SI cG RI$others: 2.6 {I6} (1972Dz13), 0.78 {I7} (Budapest data)              
  31SI  L 2788.03   6    5/2+                                                    
- 31SI  G 2787.90   12 1.16   9                                                  
+ 31SI  G 2787.90   12                                                           
+ 31SI cG $|s{-|g}=1.16 {I9}                                                     
  31SI cG $Other: E|g=2787.89 {I6}, I|g=1.26 {I10} (Budapest data)               
  31SI  L 3532.92   3    3/2-                                                    
- 31SI  G 745.1     9  0.03   1                                                  
+ 31SI  G 745.1     9                                                            
+ 31SI cG $|s{-|g}=0.03 {I1}                                                     
  31SI cG $Other: E|g=744.87 {I6}, I|g=0.032 {I10} (Budapest data)               
- 31SI  G 1216.0    5  0.05   LT                                                ?
+ 31SI  G 1216.0    5                                                           ?
+ 31SI cG $|s{-|g}=0.05 {ILT}                                                    
  31SI cG $Other: E|g=1215.96 {I9}, I|g=0.026 {I26} (Budapest data)              
- 31SI  G 1837.92   5  2.19   12                                                 
+ 31SI  G 1837.92   5                                                            
+ 31SI cG $|s{-|g}=2.19 {I12}                                                    
  31SI cG E$other: 1837.3 {I8} (1972Dz13), 1837.94 {I4} (Budapest data)          
  31SI cG RI$other: 2.4 {I8} (1972Dz13), 2.36 {I16} (Budapest data)              
- 31SI  G 2780.56   3  71.7   24                                                 
+ 31SI  G 2780.56   3                                                            
+ 31SI cG $|s{-|g}=71.7 {I24}                                                    
  31SI cG E$others: 2780.57 {I5} (1990Is02), 2781.10 {I15} (1972Dz13), 2781.0    
  31SI2cG {I2} (1970Be48), 2780.8 {I4} (1970Sp02), 2780.552 {I22} (Budapest data)
  31SI cG RI$others: 74.4 {I21} (1990Is02), 62 {I7} (1972Dz13), 66 {I7}          
  31SI2cG (1970Be48), 78 {I4} (Budapest data)                                    
- 31SI  G 3532.74   8  1.78   10                                                 
+ 31SI  G 3532.74   8                                                            
+ 31SI cG $|s{-|g}=1.78 {I10}                                                    
  31SI cG E$others: 3534 {I1} (1972Dz13), 3534.0 {I10} (1970Be48), 3532.69 {I3}  
  31SI2cG (Budapest data)                                                        
  31SI cG RI$others: 4.7 {I7} (1972Dz13), 1.9 {I4} (1970Be48), 1.94 {I13}        
  31SI2cG (Budapest data)                                                        
  31SI  L 4382.37   3     3/2-                                                   
- 31SI  G 849.45    15 0.44   5                                                  
+ 31SI  G 849.45    15                                                           
+ 31SI cG $|s{-|g}=0.44 {I5}                                                     
  31SI cG E$other: E|g=849.44 {I3}, 0.48 {I6} (Budapest data)                    
- 31SI  G 1594.30   6  1.03   6                                                  
+ 31SI  G 1594.30   6                                                            
+ 31SI cG $|s{-|g}=1.03 {I6}                                                     
  31SI cG E$other: E|g=1594.29 {I5}, 1.12 {I8} (Budapest data)                   
- 31SI  G 2065.6    6  0.12   3                                                  
+ 31SI  G 2065.6    6                                                            
+ 31SI cG $|s{-|g}=0.12 {I3}                                                     
  31SI cG E$other: E|g=2065.36 {I10}, 0.13 {I3} (Budapest data)                  
- 31SI  G 2687.35   8  1.65   10                                                 
+ 31SI  G 2687.35   8                                                            
+ 31SI cG $|s{-|g}=1.65 {I10}                                                    
  31SI cG E$other: E|g=2687.32 {I4}, 1.78 {I13} (Budapest data)                  
- 31SI  G 3629.90   4  8.1    3                                                  
+ 31SI  G 3629.90   4                                                            
+ 31SI cG $|s{-|g}=8.1 {I3}                                                      
  31SI cG E$others: 3629.73 {I16} (1990Is02), 3630.7 {I4} (1972Dz13), 3630.2     
  31SI2cG {I3} (1970Be48), 3629.91 {I3} (Budapest data)                          
  31SI cG RI$others: 8.0 {I8} (1990Is02), 5.9 {I8} (1972Dz13), 6.5 {I7}          
  31SI2cG (1970Be48), 8.8 {I4} (Budapest data)                                   
- 31SI  G 4382.04   14 1.85   14                                                 
+ 31SI  G 4382.04   14                                                           
+ 31SI cG $|s{-|g}=1.85 {I14}                                                    
  31SI cG E$others: 4382 {I2}(1972Dz13), 4381.5 {I4} (1970Be48), 4382.03 {I3}    
  31SI2cG (Budapest data)                                                        
  31SI cG RI$others: 1.6 {I3} (1972Dz13), 1.54 {I15} (1970Be48), 2.01 {I16}      
  31SI2cG (Budapest data)                                                        
  31SI  L 5281.36   4     (1/2)-                                                 
- 31SI  G 898.6     7  0.07   2                                                  
+ 31SI  G 898.6     7                                                            
+ 31SI cG $|s{-|g}=0.07 {I2}                                                     
  31SI cG E$other: E|g=898.98 {I3}, 0.075 {I23} (Budapest data)                  
- 31SI  G 1748.38   6  1.37   7                                                  
+ 31SI  G 1748.38   6                                                            
+ 31SI cG $|s{-|g}=1.37 {I7}                                                     
  31SI cG E$other: E|g=1748.39 {I3}, 1.49 {I10} (Budapest data)                  
- 31SI  G 2493.2    10 0.08   LT                                                ?
+ 31SI  G 2493.2    10                                                          ?
+ 31SI cG $|s{-|g}=0.08 {ILT}                                                    
  31SI cG E$other: E|g=2493.22 {I6}, 0.04 {I4} (Budapest data)                   
- 31SI  G 2964.26   18 0.72   7                                                  
+ 31SI  G 2964.26   18                                                           
+ 31SI cG $|s{-|g}=0.72 {I7}                                                     
  31SI cG E$other: E|g=2964.28 {I9}, 0.78 {I8} (Budapest data)                   
- 31SI  G 3586.2    10 0.10   LT                                                ?
+ 31SI  G 3586.2    10                                                          ?
+ 31SI cG $|s{-|g}=0.10 {ILT}                                                    
  31SI cG E$other: E|g=3586.22 {I4}, 7.5 {I20} (Budapest data). Value of |s{-|g} 
  31SI2cG seems in serious disagreement with that from 1992Ra19, perhaps due to  
  31SI3cG incorrect assignment of |g ray in these data.                          
- 31SI  G 4528.77   4  15.7   5                                                  
+ 31SI  G 4528.77   4                                                            
+ 31SI cG $|s{-|g}=15.7 {I5}                                                     
  31SI cG E$others: 4528.75 {I7} (1990Is02), 4529.3 {I3} (1972Dz13), 4528.3 {I2} 
  31SI2cG (1970Be48), 4528.78 {I3} (Budapest data)                               
  31SI cG RI$others: 15.3 {I6} (1990Is02), 13.2 {I14} (1972Dz13), 11.1 {I11}     
  31SI2cG (1970Be48), 17.2 {I33} (Budapest data)                                 
- 31SI  G 5280.9    6  0.24   4                                                  
+ 31SI  G 5280.9    6                                                            
+ 31SI cG $|s{-|g}=0.24 {I4}                                                     
  31SI cG E$other: E|g=5280.87 {I4}, 0.26 {I5} (Budapest data)                   
  31SI  L 5873.15   6   1/2-,3/2-                                                
- 31SI  G 5872.37   18 0.87   9                                                  
+ 31SI  G 5872.37   18                                                           
+ 31SI cG $|s{-|g}=0.87 {I9}                                                     
  31SI cG E$others: 5871.58 {I75} (1990Is02), 5873.2 {I5} (1970Be48),            
  31SI2cG 5872.55 {I6} (Budapest data)                                           
  31SI cG RI$others: 1.0 {I3} (1990Is02), 0.94 {I17} (1970Be48), 0.94 {I10}      
  31SI2cG (Budapest data)                                                        
  31SI  L 5957.91   18 (1/2-,3/2,5/2+)                                           
- 31SI  G 3640.2    9  0.04   2                                                  
+ 31SI  G 3640.2    9                                                            
+ 31SI cG $|s{-|g}=0.04 {I2}                                                     
  31SI cG E$other: E|g=3640.75 {I20}, 0.042 {I23} (Budapest data)                
- 31SI  G 5956.9    8  0.12   3                                                  
+ 31SI  G 5956.9    8                                                            
+ 31SI cG $|s{-|g}=0.12 {I3}                                                     
  31SI cG E$other: E|g=5957.29 {I18}, 0.130 {I32} (Budapest data)                
  31SI  L 6587.40   3      1/2+                                                 S
  31SI cL E$S(n)=6587.39 {I4} (2021Wa16)                                         
  31SI cL J$s-wave neutron capture in 0+ spin target                             
- 31SI  G 629.43    19 0.21   3                                                  
+ 31SI  G 629.43    19                                                           
+ 31SI cG $|s{-|g}=0.21 {I3}                                                     
  31SI cG E$other: E|g=629.48 {I18}, 0.227 {I32} (Budapest data)                 
- 31SI  G 714.22    6  0.93    6                                                 
+ 31SI  G 714.22    6                                                            
+ 31SI cG $|s{-|g}=0.93 {I6}                                                     
  31SI cG E$other: E|g=714.24 {I6}, 1.01 {I7} (Budapest data)                    
- 31SI  G 1305.99   4  18.2   6                                                  
+ 31SI  G 1305.99   4                                                            
+ 31SI cG $|s{-|g}=18.2 {I6}                                                     
  31SI cG E$others: 1306.1 {I3} (1972Dz13), 1307 {I2} (1970Be48), 1306.01 {I3}   
  31SI2cG (Budapest data)                                                        
  31SI cG RI$others: 16.9 {I19} (1972Dz13); 6.9 {I7} (1970Be48, discrepant data),
  31SI2cG 19.8 {I39} (Budapest data)                                             
- 31SI  G 2204.95   3  13.6   5                                                  
+ 31SI  G 2204.95   3                                                            
+ 31SI cG $|s{-|g}=13.6 {I5}                                                     
  31SI cG E$others: 2205.14 {I21} (1990Is02), 2204.6 {I8} (1972Dz13), 2206.9 {I6}
  31SI2cG (1970Be48), 2205.2 {I3} (1970Sp02), 2204.945 {I25} (Budapest data)     
  31SI cG RI$others: 13.9 {I21} (1990Is02), 11.3 {I19} (1972Dz13), 9.4 {I34}     
  31SI2cG (1970Be48), 14.9 {I36} (Budapest data)                                 
- 31SI  G 3054.33   3  72.8   23                                                 
+ 31SI  G 3054.33   3                                                            
+ 31SI cG $|s{-|g}=72.8 {I23}                                                    
  31SI cG E$others: 3054.32 {I5} (1990Is02), 3054.76 {I20} (1972Dz13), 3055.0    
  31SI2cG {I4} (1970Be48), 3054.3 {I5} (1970Sp02), 3054.321 {I23} (Budapest data)
  31SI cG RI$others: 76.3 {I19} (1990Is02), 67 {I7} (1972Dz13), 62 {I6}          
  31SI2cG (1970Be48), 79.4 {I45} (Budapest data)                                 
- 31SI  G 3798.2    8  0.14   4                                                  
+ 31SI  G 3798.2    8                                                            
+ 31SI cG $|s{-|g}=0.14 {I4}                                                     
  31SI cG E$other: E|g=3799.12 {I6}, 0.15 {I4} (Budapest data)                   
- 31SI  G 4270.1       0.07   LT                                                ?
+ 31SI  G 4270.1                                                                ?
+ 31SI cG $|s{-|g}=0.07 {ILT}                                                    
  31SI cG E$other: E|g=4270.15 {I9}, 0.04 {I4} (Budapest data)                   
  31SI cG $1970Be48 report a |g with E|g=4259 {I2}, I|g=0.34 {I17}               
- 31SI  G 4892.1       0.10   LT                                                ?
+ 31SI  G 4892.1                                                                ?
+ 31SI cG $|s{-|g}=0.10 {ILT}                                                    
  31SI cG E$other: E|g=4892.06 {I4}, 0.06 {I6} (Budapest data)                   
  31SI cG $1972Dz13 reported a 4903.1|g with I|g=0.94 {I19} but no such          
  31SI2cG transition has been reported in any other study including 1992Ra19. It 
  31SI3cG is possibly an impurity line in 1972Dz13                               
- 31SI  G 5834.2    6  0.25   4                                                  
+ 31SI  G 5834.2    6                                                            
+ 31SI cG $|s{-|g}=0.25 {I4}                                                     
  31SI cG E$other: E|g=5834.58 {I3}, 0.27 {I5} (Budapest data)                   
- 31SI  G 6586.71   13 1.57   14                                                 
+ 31SI  G 6586.71   13                                                           
+ 31SI cG $|s{-|g}=1.57 {I14}                                                    
  31SI cG E$others: 6586.39 {I25} (1990Is02), 6587.6 {I8} (1972Dz13), 6587.5 {I8}
  31SI2cG (1970Sp02), 6588.7 {I4} (1970Be48), 6586.64 {I3} (Budapest data)       
  31SI cG RI$others: 1.6 {I2} (1990Is02), 1.03 {I19} (1972Dz13), 1.54 {I15}      
@@ -2966,7 +3004,6 @@
  31SI4cL energies are essentially from 1983Ha12 and adopted by 2018MuZY         
  31SI cL L,J,T$From 2018MuZY, based on the same references as listed in this    
  31SI2cL dataset                                                                
- 31SI CL T$LABEL=|G                                                             
  31SI  L 6577.09   4  1/2+                             0                       ?
  31SI cL E$fictitious level from 2018MuZY, not listed in the Adopted Levels.    
  31SI cL $E(n)(lab)=-10.65 keV {I3}, |G{-|g}=1 eV, g|G{-n}{+0}=2.69 eV          
@@ -8393,7 +8430,6 @@
  31P 3cL uncertainty in the slowing-down theory as stated by the authors and    
  31P 4cL the evaluators have added a 25% uncertainty for that in quadrature,    
  31P 5cL the same as estimated in 1975De31                                      
- 31P  CL S$LABEL=S{-p|g}(eV)                                                    
  31P  cL S$Resonance strength S{-p|g}=(2J+1)|G{-p}|G{-|g}/|G. Values are from   
  31P 2cL 1975De31 normalized to S{-p|g}=3.10 eV {I26} (1958Sm95) for            
  31P 3cL E(p)(lab)=620 keV resonance, unless otherwise noted.                   
@@ -8937,7 +8973,8 @@
  31P   G 7312.8      100                                                        
  31P   L 7687.2    20                                                          ?
  31P   G 5452.9      100                                                       ?
- 31P   L 7717.0    3  (3/2-,5/2-)                               2.28E-4   25    
+ 31P   L 7717.0    3  (3/2-,5/2-)                                               
+ 31P  cL $S{-p|g}(eV)=2.28|*10{+-4} {I25}                                       
  31P  cL E$from 2020De26 based on E|g data, corresponding to E(p)(lab)=434.6    
  31P 2cL {I3}                                                                   
  31P  cL J$proposed in 2020De26 based on |g-decay patterns                      
@@ -8946,7 +8983,8 @@
  31P F G FL=5014.9                                                              
  31P   G 3285.9    5  38.5   10                                             E   
  31P   G 4422.2    7  23.6   10                                             E   
- 31P   L 7781.5    2  3/2-                                      0.376     28    
+ 31P   L 7781.5    2  3/2-                                                      
+ 31P  cL $S{-p|g}(eV)=0.376 {I28}                                               
  31P  cL E$from 2020De26 based on E|g data, corresponding to E(p)(lab)=501.1    
  31P 2cL {I2}                                                                   
  31P  cL J$|p=- from |g(pol) in 1966Va08; 3/2 from |g(|q) (1958Br98,1966Va08).  
@@ -8987,7 +9025,8 @@
  31P 2cG A{-2}=-0.41 {I2} (1958Br98); A{-2}=-0.49 {I3}, A{-4}=0.00 {I2}         
  31P 3cG (1979Ri01); A{-2}=-0.423 {I10}, POL=-0.35 {I27} (1964Va09)             
  31P  cG MR$from 1966Va08. Other: -0.02 from 1958Br98                           
- 31P   L 7898.2    3  1/2                54 EV   14             3.44      24    
+ 31P   L 7898.2    3  1/2                54 EV   14                             
+ 31P  cL $S{-p|g}(eV)=3.44 {I24}                                                
  31P  cL E$from 2020De26 based on E|g data, corresponding to E(p)(lab)=621.7    
  31P 2cL {I3}                                                                   
  31P  cL J$from isotropic |g(|q) (1958Br98)                                     
@@ -9028,7 +9067,8 @@
  31P  cG RI$other: 20 (1968Wo01)                                                
  31P   G 7943.5      20                                                         
  31P  cG RI$other: 18 (1968Wo01)                                                
- 31P   L 8031.2    9  5/2                                       0.20            
+ 31P   L 8031.2    9  5/2                                                       
+ 31P  cL $S{-p|g}(eV)=0.20                                                      
  31P  cL $|G{-|g}|>0.033 eV (2005Vo24)                                          
  31P  cL J$from |g(|q) in 1958Br98                                              
  31P  cL S$from 2005Vo24                                                        
@@ -9067,7 +9107,8 @@
  31P   G 8030.1      2.5                                                        
  31P  cG RI$others: 2 (1968Wo01), 3 (2005Vo24)                                  
  31P  cG $A{-2}=+0.41 {I10}, A{-4}=-0.59 {I10} (1958Br98)                       
- 31P   L 8047.7    10  3/2                                      1.2       2     
+ 31P   L 8047.7    10  3/2                                                      
+ 31P  cL $S{-p|g}(eV)=1.2 {I2}                                                  
  31P  cL J$from |g(|q) in 1958Br98                                              
  31P  cL $|G{-|g}|>0.25 eV (2005Vo24)                                           
  31P  cL S$from 1979Ri01. Other: 1.0 eV (2005Vo24)                              
@@ -9096,7 +9137,8 @@
  31P  cG RI$other: 68 (1968Wo01)                                                
  31P  cG $A{-2}=-0.31 {I1} (1958Br98); A{-2}=-0.40 {I2}, A{-4}=+0.01 {I4}       
  31P 2cG (1979Ri01)                                                             
- 31P   L 8103.6    13    5/2                                    0.31      9     
+ 31P   L 8103.6    13    5/2                                                    
+ 31P  cL $S{-p|g}(eV)=0.31 {I9}                                                 
  31P  cL J$from |g(|q) in 1958Br98                                              
  31P  cL $|G{-|g}|>0.073 eV (2005Vo24)                                          
  31P  cL S$from 1969Wo01. Other: 0.44 eV (2005Vo24)                             
@@ -9135,7 +9177,8 @@
  31P  cG $A{-2}=-0.23 {I1} (1958Br98)                                           
  31P   G 8102.5      0.8                                                        
  31P  cG RI$other: 1 (2005Vo24)                                                 
- 31P   L 8207.9    10 3/2              2.6 EV    2              1.4       4     
+ 31P   L 8207.9    10 3/2              2.6 EV    2                              
+ 31P  cL $S{-p|g}(eV)=1.4 {I4}                                                  
  31P  cL $|G=2.6 eV {I2} (1968Ho06), |G{-|g0}=1.4 eV {I1} (1968Ho06)            
  31P  cL J$from |g(|q) in 1958Br98                                              
  31P  cL $E(p)(lab)=942 {I1} (1968Wo01). Other: 955 (1958Br98)                  
@@ -9165,7 +9208,8 @@
  31P  cG RI$other: 60 (1968Wo01)                                                
  31P  cG $A{-2}=-0.83 {I3}, A{-4}=+0.05 {I5} (1979Ri01); A{-2}=-0.72 {I2}       
  31P 2cG (1958Br98)                                                             
- 31P   L 8224.4    10  7/2                                      0.23      7     
+ 31P   L 8224.4    10  7/2                                                      
+ 31P  cL $S{-p|g}(eV)=0.23 {I7}                                                 
  31P  cL J$from |g(|q) in 1969Wo01                                              
  31P  cL S$from 1969Wo01                                                        
  31P  cL $E(p)(lab)=959 {I1} (1968Wo01)                                         
@@ -9194,7 +9238,8 @@
  31P  cG $A{-2}=-0.29 {I3}, A{-4}=+0.03 {I3} (1969Wo01)                         
  31P  cG MR$-0.03 {I1} (1969Wo01)                                               
  31P  cG RI$other: 50 (1968Wo01)                                                
- 31P   L 8242.7    10 5/2                                       1.1       3     
+ 31P   L 8242.7    10 5/2                                                       
+ 31P  cL $S{-p|g}(eV)=1.1 {I3}                                                  
  31P  cL J$from |g(|q) in 1969Wo01                                              
  31P  cL S$from 1969Wo01                                                        
  31P  cL $E(p)(lab)=978 {I1} (1968Wo01)                                         
@@ -9230,7 +9275,8 @@
  31P  cG RI$other: 1 (1968Wo01)                                                 
  31P   G 8241.5      0.7                                                        
  31P  cG $A{-2}=-0.65 {I3}, A{-4}=+0.07 {I4} (1979Ri01)                         
- 31P   L 8247.6    10                                           1.3       4     
+ 31P   L 8247.6    10                                                           
+ 31P  cL $S{-p|g}(eV)=1.3 {I4}                                                  
  31P  cL S$from 1969Wo01. Other: 2.0 {I3} (1979Ri01)                            
  31P  cL $E(p)(lab)=983 {I1} (1968Wo01)                                         
  31P   G 1106.5      0.3                                                        
@@ -9268,7 +9314,8 @@
  31P   G 8263                  D+Q                                              
  31P  cG $A{-2}=-0.55 {I3} (1958Br98)                                           
  31P  cG MR$+0.03 or +1.6 (1958Br98)                                            
- 31P   L 8355.6    6   5/2                                      0.17      6 D   
+ 31P   L 8355.6    6   5/2                                                  D   
+ 31P  cL $S{-p|g}(eV)=0.17 {I6}                                                 
  31P F L FLAG=F                                                                 
  31P  cL J$also from |g(|q) in 1961Va15                                         
  31P  cL $E(p)(lab)=1094.7 {I6} (1964Va11)                                      
@@ -9309,7 +9356,8 @@
  31P 2cG |g|g(|q) from 1966Va08                                                 
  31P   G 8354.4      0.6                                                        
  31P  cG RI$other: 1 (1968Wo01)                                                 
- 31P   L 8433.9    7   7/2                                      0.36      6     
+ 31P   L 8433.9    7   7/2                                                      
+ 31P  cL $S{-p|g}(eV)=0.36 {I6}                                                 
  31P  cL J$from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11                       
  31P  cL $E(p)(lab)=1175.6 {I7} (1964Va11). Other: 1177 {I20} (1961Ba03)        
  31P  cL S$weighted average of 0.38 eV {I6} (1963Ha25), 0.29 eV {I10} (1964Va11)
@@ -9338,7 +9386,8 @@
  31P  cG RI$others: 44 (1962Ha33), 41 (1968Wo01), 48 (1964Va11)                 
  31P  cG MR$-0.03 {I2} (1963Ha25)                                               
  31P   G 8432.7      0.4                                                        
- 31P   L 8461.0    7   5/2+                                     1.24      12    
+ 31P   L 8461.0    7   5/2+                                                     
+ 31P  cL $S{-p|g}(eV)=1.24 {I12}                                                
  31P  cL J$polarization measurements establish even parity (1967Wi10); spin     
  31P 2cL from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11, 1961Va15               
  31P  cL $E(p)(lab)=1203.6 {I7} (1964Va11). Other: 1204 {I20} (1961Ba03)        
@@ -9379,7 +9428,8 @@
  31P  cG RI$others: 7 (1962Ha33), 4 (1968Wo01), 5 (1964Va11)                    
  31P  cG MR$+0.02 {I3} (1963Ha25)                                               
  31P   G 8459.8      0.2                                                        
- 31P   L 8470.4    7   5/2                                      0.080     24D   
+ 31P   L 8470.4    7   5/2                                                  D   
+ 31P  cL $S{-p|g}(eV)=0.080 {I24}                                               
  31P F L FLAG=F                                                                 
  31P  cL $E(p)(lab)=1213.3 {I7} (1964Va11)                                      
  31P   G 1628.5      2                                                          
@@ -9410,7 +9460,8 @@
  31P  cG MR$+0.06 {I3} (1964Va11)                                               
  31P  cG RI$others: 29 (1968Wo01), 38 (1964Va11)                                
  31P   G 8469.2      0.7                                                        
- 31P   L 8543.6    8   1/2                                      0.23      7 D   
+ 31P   L 8543.6    8   1/2                                                  D   
+ 31P  cL $S{-p|g}(eV)=0.23 {I7}                                                 
  31P F L FLAG=F                                                                 
  31P  cL $E(p)(lab)=1289.0 {I8} (1964Va11)                                      
  31P   G 3528.5      32                                                         
@@ -9427,7 +9478,8 @@
  31P   G 7276.6      10                                                         
  31P  cG RI$others: 9 (1968Wo01), 17 (1964Va11)                                 
  31P   G 8542.3      1.0                                                        
- 31P   L 8552.2    8   1/2                0.7 KEV4              0.9       3 D   
+ 31P   L 8552.2    8   1/2                0.7 KEV4                          D   
+ 31P  cL $S{-p|g}(eV)=0.9 {I3}                                                  
  31P F L FLAG=F                                                                 
  31P  cL $1/2+ spin assignment in 1964Va11 to this level is perhaps in error    
  31P  cL $|G=0.7 keV {I4} (1964Va11)                                            
@@ -9452,7 +9504,8 @@
  31P  cG MR$+0.30 {I2} or -4.1 {I3} (1964Va11)                                  
  31P  cG RI$other: 84 (1968Wo01)                                                
  31P   G 8550.9      0.9                                                        
- 31P   L 8555.4    8   3/2                                      0.70      21D   
+ 31P   L 8555.4    8   3/2                                                  D   
+ 31P  cL $S{-p|g}(eV)=0.70 {I21}                                                
  31P F L FLAG=F                                                                 
  31P  cL $E(p)(lab)=1301.2 {I8} (1964Va11). Other: 1302 {I20} (1961Ba03)        
  31P   G 1341.1      0.9                                                        
@@ -9485,7 +9538,8 @@
  31P  cG $A{-2}=-0.70 {I1}, A{-4}=+0.05 {I1} (1964Va11)                         
  31P  cG MR$+0.114 {I7} or +1.38 {I2} (1964Va11)                                
  31P  cG RI$other: 31 (1968Wo01)                                                
- 31P   L 8575.6    8    5/2+                                    2.00      18    
+ 31P   L 8575.6    8    5/2+                                                    
+ 31P  cL $S{-p|g}(eV)=2.00 {I18}                                                
  31P  cL $E(p)(lab)=1322.1 {I8} (1964Va11). Other: 1322 {I20} (1961Ba03)        
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11, 1961Va15; parity
  31P 2cL from |g(|q,pol) in 1967Wi10                                            
@@ -9526,7 +9580,8 @@
  31P  cG RI$other: 38 (1968Wo01)                                                
  31P  cG MR$-0.01 {I1} (1963Ha25), -0.004 {I4} (1964Va11)                       
  31P   G 8574.3      0.1                                                        
- 31P   L 8584.2    8   5/2                                      0.22      8 D   
+ 31P   L 8584.2    8   5/2                                                  D   
+ 31P  cL $S{-p|g}(eV)=0.22 {I8}                                                 
  31P F L FLAG=F                                                                 
  31P  cL $E(p)(lab)=1330.9 {I8} (1964Va11)                                      
  31P   G 1973.7      9.9                                                        
@@ -9549,7 +9604,8 @@
  31P  cG MR$-0.008 {I6} (1964Va11)                                              
  31P   G 8582.9      32                                                         
  31P  cG RI$other: 27 (1968Wo01)                                                
- 31P   L 8601.0    8                                            0.080     24F   
+ 31P   L 8601.0    8                                                        F   
+ 31P  cL $S{-p|g}(eV)=0.080 {I24}                                               
  31P  cL $E(p)(lab)=1348.3 {I8} (1964Va11)                                      
  31P   G 2709.0      11                                                         
  31P  cG RI$other: 13 (1968Wo01)                                                
@@ -9571,7 +9627,8 @@
  31P   G 6366.5      4.9                                                        
  31P  cG RI$other: 5 (1968Wo01)                                                 
  31P   G 8599.7      0.7                                                        
- 31P   L 8641.2    8   5/2                                      3.04      30    
+ 31P   L 8641.2    8   5/2                                                      
+ 31P  cL $S{-p|g}(eV)=3.04 {I30}                                                
  31P  cL $E(p)(lab)=1389.9 {I8} (1964Va11). Other: 1393 {I20} (1961Ba03)        
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va111, 1961Va15       
  31P  cL S$weighted average of 3.12 eV {I30} (1963Ha25), 2.5 eV {I8} (1964Va11) 
@@ -9610,7 +9667,8 @@
  31P  cG RI$others: 51 (1962Ha33), 49 (1968Wo01)                                
  31P  cG MR$+0.04 {I2} (1963Ha25), +0.042 {I3} (1964Va11)                       
  31P   G 8639.9      0.1                                                        
- 31P   L 8649.5    8   3/2                                      2.48      24    
+ 31P   L 8649.5    8   3/2                                                      
+ 31P  cL $S{-p|g}(eV)=2.48 {I24}                                                
  31P  cL $E(p)(lab)=1398.4 {I8} (1964Va11)                                      
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11, 1961Va15        
  31P  cL S$weighted average of 2.44 eV {I24} (1963Ha25), 3.1 eV {I10} (1964Va11)
@@ -9645,7 +9703,8 @@
  31P  cG MR$-0.043 {I3} (1963Ha25), -0.050 {I5} or +1.97 {I3} (1964Va11)        
  31P   G 8648.2      2.7                                                        
  31P  cG RI$others: 2 (1962Ha33), 3 (1968Wo01)                                  
- 31P   L 8729.1    9   3/2                                      3.9       5     
+ 31P   L 8729.1    9   3/2                                                      
+ 31P  cL $S{-p|g}(eV)=3.9 {I5}                                                  
  31P  cL $E(p)(lab)=1480.7 {I9} (1964Va11)                                      
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11                  
  31P  cL S$weighted average of 4.0 eV {I5} (1963Ha25), 3.4 eV {I11} (1964Va11)  
@@ -9671,7 +9730,8 @@
  31P  cG RI$other: 80 (1968Wo01)                                                
  31P  cG MR$-0.04 {I1} or 1.91 {I5} (1963Ha25), -0.022 {I5} or +1.83 {I3}       
  31P xcG (1964Va11)                                                             
- 31P   L 8730.5    9   3/2                                      2.8       5     
+ 31P   L 8730.5    9   3/2                                                      
+ 31P  cL $S{-p|g}(eV)=2.8 {I5}                                                  
  31P  cL $E(p)(lab)=1482.2 {I9} (1964Va11). Other: 1483 {I20} (1961Ba03)        
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11, 1961Va15        
  31P  cL S$weighted average of 4.8 eV {I9} (2009Ka37), 2.52 eV {I36} (1963Ha25),
@@ -9717,7 +9777,8 @@
  31P 2cG (1963Ha25); A{-2}=+0.25 {I12}, A{-4}=+0.14 {I12}, A{-6}=+0.009 {I13}   
  31P 3cG (2009Ka37)                                                             
  31P  cG MR$-0.02 {I2} or +1.83 {I7} (1963Ha25)                                 
- 31P   L 8738.0    9   3/2                                      1.92      20    
+ 31P   L 8738.0    9   3/2                                                      
+ 31P  cL $S{-p|g}(eV)=1.92 {I20}                                                
  31P  cL J$spin from |g(|q) and |g|g(|q) in 1963Ha25, 1964Va11                  
  31P  cL $|G{-|g}=0.5 eV {I2} (2005Vo24)                                        
  31P  cL $E(p)(lab)=1489.9 {I9} (1964Va11)                                      
@@ -9767,11 +9828,13 @@
  31P  cG $A{-2}=-0.41 {I8}, A{-4}=+0.04 {I7} (2005Vo24)                         
  31P  cG RI$others: <5 (1962Ha33), 4 (1968Wo01), 4 (2005Vo24)                   
  31P  cG MR$from 2005Vo24                                                       
- 31P   L 8754.5    10                                           0.050     15F   
+ 31P   L 8754.5    10                                                       F   
+ 31P  cL $S{-p|g}(eV)=0.050 {I15}                                               
  31P  cL $E(p)(lab)=1507 {I1} (2005Vo24). Other: 1506.7 {I9} (1964Va11), very   
  31P 2cL weak                                                                   
  31P  cL S$other: 0.07 eV(2005Vo24)                                             
- 31P   L 8757.3    9    5/2+                                    3.25      30    
+ 31P   L 8757.3    9    5/2+                                                    
+ 31P  cL $S{-p|g}(eV)=3.25 {I30}                                                
  31P  cL $|G{-|g}=0.72 eV (2005Vo24)                                            
  31P  cL J$even parity from |g(lin pol) (1967Wi10); spin from |g(|q) and        
  31P 2cL |g|g(|q) in 1963Ha25                                                   
@@ -9806,7 +9869,8 @@
  31P  cG MR$-0.25 {I2} (1963Ha25), -0.206 {I3} (1964Va11). The value from       
  31P 2cG 1964Va11 seems to be from |g|g(|q) data with A{-2}=-0.76 {I1}          
  31P   G 8756.0      0.4                                                        
- 31P   L 8763.3    9  (1/2,3/2)         1.5 KEV  4              0.60      18F   
+ 31P   L 8763.3    9  (1/2,3/2)         1.5 KEV  4                          F   
+ 31P  cL $S{-p|g}(eV)=0.60 {I18}                                                
  31P  cL J$from |g(|q) in 1961Va15                                              
  31P  cL T$from 1964Va11                                                        
  31P  cL $|G from 1964Va11                                                      
@@ -9827,7 +9891,8 @@
  31P  cG RI$other: 4 (1968Wo01)                                                 
  31P   G 8762.0      80                                                         
  31P  cG RI$other: 84 (1968Wo01)                                                
- 31P   L 8840.0    10  7/2                                      0.3       1 C   
+ 31P   L 8840.0    10  7/2                                                  C   
+ 31P  cL $S{-p|g}(eV)=0.3 {I1}                                                  
  31P F L FLAG=F                                                                 
  31P  cL $E(p)(lab)=1595.3 {I10} (1966Va07). Other: 1591 {I20} (1961Ba03)       
  31P   G 1908.5      12                                                         
@@ -9859,7 +9924,8 @@
  31P  cG M,MR$from 1966Va07                                                     
  31P  cG $A{-2}=-0.28 {I5}, A{-4}=-0.05 {I5} (1966Va07)                         
  31P   G 8838.6      1.0                                                        
- 31P   L 8902.9    10 1/2              0.11 KEV  5              0.6       2 C   
+ 31P   L 8902.9    10 1/2              0.11 KEV  5                          C   
+ 31P  cL $S{-p|g}(eV)=0.6 {I2}                                                  
  31P  cL $E(p)(lab)=1660.4 {I10} (1966Va07). Other: 1662 {I20} (1961Ba03)       
  31P  cL $|G from 1966Va07                                                      
  31P  cL S$from 1966Va07                                                        
@@ -9882,7 +9948,8 @@
  31P  cG RI$other: 5 (1968Wo01)                                                 
  31P   G 8901.5      1.4                                                        
  31P  cG RI$other: 2 (1968Wo01)                                                 
- 31P   L 8909.7    10 5/2                                       0.6       2 C   
+ 31P   L 8909.7    10 5/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=0.6 {I2}                                                  
  31P  cL $E(p)(lab)=1667.4 {I10} (1966Va07)                                     
  31P  cL S$from 1966Va07                                                        
  31P   G 2315.3      4.4                                                        
@@ -9920,7 +9987,8 @@
  31P  cG $A{-2}=-0.23 {I1}, A{-4}=-0.02 {I1} (1966Va07)                         
  31P   G 8908.3      0.9                                                        
  31P  cG RI$other: 2 (1968Wo01)                                                 
- 31P   L 8935.8    10 3/2                                       1.7       5 C   
+ 31P   L 8935.8    10 3/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=1.7 {I5}                                                  
  31P  cL $E(p)(lab)=1694.4 {I10} (1966Va07). Other: 1693 {I20} (1961Ba03)       
  31P  cL S$from 1966Va07                                                        
  31P   G 1794.6      1                                                          
@@ -9954,7 +10022,8 @@
  31P  cG RI$others: 17 {I1} (1967Wi10), 18 (1968Wo01)                           
  31P  cG MR$0.255 {I5} or 1.02 {I1} from 1966Va07                               
  31P  cG $A{-2}=-0.79 {I1}, A{-4}=0.00 {I1} (1966Va07)                          
- 31P   L 8985.9    10 3/2                                       0.3       1 C   
+ 31P   L 8985.9    10 3/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=0.3 {I1}                                                  
  31P  cL $E(p)(lab)=1746.1 {I10} (1966Va07)                                     
  31P  cL $|g only seen by 1968Wo01 and they state 40% of the                    
  31P 2cL |g branching is unknown                                                
@@ -9963,7 +10032,8 @@
  31P   G 8984.5      60        D+Q                                              
  31P  cG MR$-0.010 {I5} or 1.78 {I1} from 1966Va07                              
  31P  cG $A{-2}=-0.45 {I1}, A{-4}=+0.02 {I1} (1966Va07)                         
- 31P   L 9009.1    10 5/2              0.10 KEV  5              2.6       2 C   
+ 31P   L 9009.1    10 5/2              0.10 KEV  5                          C   
+ 31P  cL $S{-p|g}(eV)=2.6 {I2}                                                  
  31P  cL $|G{-|g}=0.47 eV {I14} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1770.1 {I10} (1966Va07). Other: 1768 {I20} (1961Ba03)       
  31P  cL $|G from 1966Va07                                                      
@@ -10004,7 +10074,8 @@
  31P  cG RI$others: 11 (1968Wo01), 13 (2004Vo22)                                
  31P  cG M$from 1966Va07                                                        
  31P  cG $A{-2}=+0.50 {I1}, A{-4}=-0.38 {I2} (1966Va07)                         
- 31P   L 9046.1    11 3/2              9.0 KEV   10             3.5       9 C   
+ 31P   L 9046.1    11 3/2              9.0 KEV   10                         C   
+ 31P  cL $S{-p|g}(eV)=3.5 {I9}                                                  
  31P  cL $|G{-|g}=1.10 eV {I11} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1808.4 {I11} (1966Va07). Other: 1811 {I20} (1961Ba03)       
  31P  cL $|G from 1966Va07                                                      
@@ -10025,7 +10096,8 @@
  31P  cG RI$other: 90 (1968Wo01)                                                
  31P  cG MR$0.008 {I5} or 1.70 {I1} from 1966Va07                               
  31P  cG $A{-2}=-0.47 {I1}, A{-4}=0.00 {I1} (1966Va07)                          
- 31P   L 9052.7    11 (5/2)+                                    0.7       2     
+ 31P   L 9052.7    11 (5/2)+                                                    
+ 31P  cL $S{-p|g}(eV)=0.7 {I2}                                                  
  31P  cL J$from Adopted Levels. J=9/2 proposed by 1966Va07 based on             
  31P 2cL Mult(6868|g)=Q, |DJ=2 deduced from 6818|g-2234|g(|q) which, however,   
  31P 3cL could be also consistent with |DJ=0. J=9/2 assignment is inconsistent  
@@ -10061,7 +10133,8 @@
  31P  cG $|g|g(|q): A{-2}=-0.04 {I7}, A{-4}=+0.06 {I7} (1966Va07)               
  31P   G 7785.5      13                                                         
  31P  cG RI$other: 17 (1968Wo01)                                                
- 31P   L 9067.1    11 5/2              26 FS     LT             2.8       5 C   
+ 31P   L 9067.1    11 5/2              26 FS     LT                         C   
+ 31P  cL $S{-p|g}(eV)=2.8 {I5}                                                  
  31P  cL $|G{-|g}=0.57 eV {I18} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1830.1 {I11} (1966Va07). Other: 1828 {I20} (1961Ba03)       
  31P  cL T$from |t<37 fs (1969Wo01)                                             
@@ -10102,7 +10175,8 @@
  31P  cG RI$others: 3 (1968Wo01), 2 (2004Vo22)                                  
  31P   G 9065.7      1.4                                                        
  31P  cG RI$others: 1 (1968Wo01), 1 (2004Vo22)                                  
- 31P   L 9113.4    6  7/2                                       0.74      19C   
+ 31P   L 9113.4    6  7/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=0.74 {I19}                                                
  31P  cL $|G{-|g}=0.12 eV {I12} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1877.9 {I6} (1975De31). Others: 1876.0 {I15} (1967Bo12),    
  31P 2cL 1875.6 {I11} (1966Va07), 1874 {I20} (1961Ba03) .                       
@@ -10131,7 +10205,8 @@
  31P  cG $|g|g(|q): A{-2}=-0.14 {I7}, A{-4}=+0.04 {I8} (1966Va07)               
  31P   G 7846.2      0.2                                                        
  31P   G 9112.0      0.3                                                        
- 31P   L 9115.5    6  5/2                                       4.5       6 C   
+ 31P   L 9115.5    6  5/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=4.5 {I6}                                                  
  31P  cL $|G{-|g}=0.83 eV {I26} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1880.1 {I6} (1975De31). Others: 1878.0 {I15} (1967Bo12),    
  31P 2cL 1878.3 {I11} (1966Va07)                                                
@@ -10166,7 +10241,8 @@
  31P  cG M,MR$from 1966Va07                                                     
  31P  cG $A{-2}=+0.35 {I1}, A{-4}=-0.01 {I1} (1966Va07)                         
  31P   G 9114.1      0.2                                                        
- 31P   L 9128.5    6   5/2                                      0.54      13C   
+ 31P   L 9128.5    6   5/2                                                  C   
+ 31P  cL $S{-p|g}(eV)=0.54 {I13}                                                
  31P  cL $|G{-|g}=0.10 eV {I7} (2004Vo22)                                       
  31P  cL $E(p)(lab)=1893.5 {I6} (1975De31). Others: 1893.0 {I15} (1967Bo12),    
  31P 2cL 1891.6 {I12} (1966Va07), 1890 {I20} (1961Ba03)                         
@@ -10209,7 +10285,8 @@
  31P  cG RI$others: 9 (1968Wo01), 6 (2004Vo22)                                  
  31P   G 9127.1      7.0                                                        
  31P  cG RI$others: 7 (1968Wo01), 7 (2004Vo22)                                  
- 31P   L 9130.9    6   5/2                                      1.1       3 C   
+ 31P   L 9130.9    6   5/2                                                  C   
+ 31P  cL $S{-p|g}(eV)=1.1 {I3}                                                  
  31P  cL $|G{-|g}=0.23 eV {I12} (2004Vo22)                                      
  31P  cL $E(p)(lab)=1896.0 {I6} (1975De31). Others: 1895.0 {I15} (1967Bo12),    
  31P 2cL 1895.2 {I12} (1966Va07)                                                
@@ -10242,7 +10319,8 @@
  31P  cG M,MR$from 1966Va07                                                     
  31P  cG $A{-2}=-0.42 {I1}, A{-4}=-0.02 {I1} (1966Va07)                         
  31P   G 9129.5      0.4                                                        
- 31P   L 9154.2    6  7/2                                       0.59      15C   
+ 31P   L 9154.2    6  7/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=0.59 {I15}                                                
  31P  cL $E(p)(lab)=1920.1 {I6} (1975De31). Others: 1918.0 {I15} (1967Bo12),    
  31P 2cL 1918.2 {I12} (1966Va07), 1917 {I20} (1961Ba03)                         
  31P  cL S$weighted average of 0.51 eV {I15} (1975De31), 0.70 eV {I35}          
@@ -10266,7 +10344,8 @@
  31P  cG $|g|g(|q): A{-2}=+0.16 {I10}, A{-4}=-0.06 {I10} (1966Va07)             
  31P   G 7887.0      5.7                                                        
  31P  cG RI$other: 7 (1968Wo01)                                                 
- 31P   L 9156.2    6  3/2                                       1.5       4 C   
+ 31P   L 9156.2    6  3/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=1.5 {I4}                                                  
  31P  cL $E(p)(lab)=1922.2 {I6} (1975De31). Others: 1921.0 {I15} (1967Bo12),    
  31P 2cL 1920.4 {I12} (1966Va07)                                                
  31P  cL S$weighted average of 1.2 eV {I4} (1975De31), 3.0 eV {I15}, and 1.9 eV 
@@ -10295,7 +10374,8 @@
  31P  cG MR$-0.250 {I5} or 3.48 {I5} from 1966Va07                              
  31P  cG RI$other: 69 (1968Wo01)                                                
  31P  cG $A{-2}=-0.03 {I1}, A{-4}=0.00 {I1} (1966Va07)                          
- 31P   L 9176.0    6  3/2              0.12 KEV  5              1.06      28C   
+ 31P   L 9176.0    6  3/2              0.12 KEV  5                          C   
+ 31P  cL $S{-p|g}(eV)=1.06 {I28}                                                
  31P  cL $E(p)(lab)=1942.6 {I6} (1975De31). Others: 1939.0 {I16} (1967Bo12),    
  31P 2cL 1941.6 {I12} (1966Va07), 1939 {I20} (1961Ba03)                         
  31P  cL $|G from 1966Va07                                                      
@@ -10345,7 +10425,8 @@
  31P  cG M,MR$from 1988Va06. Other: -0.088 {I5} or 2.15 {I1} (1966Va07)         
  31P  cG $A{-2}=-0.32 {I1}, A{-4}=+0.00 {I1} (1966Va07); A{-2}=-0.36 {I2}       
  31P 2cG (1988Va06)                                                             
- 31P   L 9206.1    6  7/2                                       0.48      4 C   
+ 31P   L 9206.1    6  7/2                                                   C   
+ 31P  cL $S{-p|g}(eV)=0.48 {I4}                                                 
  31P  cL $E(p)(lab)=1973.7 {I6} (1975De31). Others: 1972.0 {I16} (1967Bo12),    
  31P 2cL 1971.7 {I12} (1966Va07), 1970 {I20} (1961Ba03)                         
  31P  cL S$weighted average of 0.48 eV {I4} (1975De31), 0.70 eV {I35}           
@@ -10368,7 +10449,8 @@
  31P   G 7938.9      6.5                                                        
  31P  cG RI$other: 6 (1968Wo01)                                                 
  31P   G 9204.6      0.7                                                        
- 31P   L 9226.3    6  1/2              3.1 KEV   4              0.72      20C   
+ 31P   L 9226.3    6  1/2              3.1 KEV   4                          C   
+ 31P  cL $S{-p|g}(eV)=0.72 {I20}                                                
  31P  cL $E(p)(lab)=1994.6 {I6} (1975De31). Others: 1994.0 {I16} (1967Bo12),    
  31P 2cL 1992.0 {I12} (1966Va07), 1990 {I20} (1961Ba03)                         
  31P  cL $|G from 1966Va07                                                      
@@ -10389,7 +10471,8 @@
  31P  cG $|g|g(|q): A{-2}=-0.23 {I6}, A{-4}=+0.06 {I6} (1966Va07)               
  31P   G 9224.8      10                                                         
  31P  cG RI$other: 10 (1968Wo01)                                                
- 31P   L 9240.7    7 3/2                                        1.5       4 A   
+ 31P   L 9240.7    7 3/2                                                    A   
+ 31P  cL $S{-p|g}(eV)=1.5 {I4}                                                  
  31P  cL $E(p)(lab)=2009.5 {I7} (1975De31). Others: 2007.0 {I16} (1967Bo12),    
  31P 2cL 2004 {I20} (1961Ba03)                                                  
  31P  cL S$weighted average of 1.4 eV {I4} (1975De31), 3.0 eV {I15} (1967Bo12)  
@@ -10413,7 +10496,8 @@
  31P   G 9239.2      30          D+Q                                            
  31P  cG $A{-2}=+0.16 {I1}, A{-4}=-0.01 {I1} (1968Bo13)                         
  31P  cG MR$-0.36 {I1} or +5.55 {I7} (1968Bo13)                                 
- 31P   L 9252.9    7                                            0.77      25    
+ 31P   L 9252.9    7                                                            
+ 31P  cL $S{-p|g}(eV)=0.77 {I25}                                                
  31P  cL $E(p)(lab)=2022.1 {I7} (1975De31). Others: 2021.0 {I16} (1967Bo12),    
  31P 2cL 2019 {I20} (1961Ba03)                                                  
  31P  cL S$weighted average of 0.73 eV {I25} (1975De31), 0.90 eV {I45}          
@@ -10430,7 +10514,8 @@
  31P   G 7018.2      0.4                                                        
  31P   G 7985.7      0.2                                                        
  31P   G 9251.4      1.7                                                        
- 31P   L 9255.9    7                                            0.73      23    
+ 31P   L 9255.9    7                                                            
+ 31P  cL $S{-p|g}(eV)=0.73 {I23}                                                
  31P  cL $E(p)(lab)=2025.2 {I7} (1975De31), 2024.0 {I16} (1967Bo12)             
  31P  cL S$weighted average of 0.70 eV {I23} (1975De31), 0.8 eV {I4} (1967Bo12) 
  31P   G 2759.7      4.5                                                        
@@ -10450,7 +10535,8 @@
  31P   G 7021.2      4.8                                                        
  31P   G 7988.7      0.2                                                        
  31P   G 9254.4      2.1                                                        
- 31P   L 9290.8    7 3/2                10.1 KEV 8              1.1       3     
+ 31P   L 9290.8    7 3/2                10.1 KEV 8                              
+ 31P  cL $S{-p|g}(eV)=1.1 {I3}                                                  
  31P  cL $|G from 1988Va06. Other: 4.5 keV {I14} (1967Bo12)                     
  31P  cL J$from |g(|q) (1975De31)                                               
  31P  cL $E(p)(lab)=2061.3 {I7} (1975De31). Others: 2060.0 {I16} (1967Bo12),    
@@ -10476,7 +10562,8 @@
  31P   G 9289.3      48          D+Q                                            
  31P  cG $A{-2}=-0.76 {I4}, A{-4}=+0.14 {I7} (1975De31)                         
  31P  cG MR$-0.18 {I2} or -1.19 {I4} (1975De31)                                 
- 31P   L 9319.5    8   3/2                                      0.55      16A   
+ 31P   L 9319.5    8   3/2                                                  A   
+ 31P  cL $S{-p|g}(eV)=0.55 {I16}                                                
  31P  cL $E(p)(lab)=2091.0 {I8} (1975De31). Others: 2090.0 {I17} (1967Bo12),    
  31P 2cL 2087 {I20} (1961Ba03)                                                  
  31P  cL S$weighted average of 0.52 eV {I16} (1975De31), 0.70 eV {I35}          
@@ -10495,7 +10582,8 @@
  31P  cG $A{-2}=+0.01 {I2}, A{-4}=-0.02 {I2} (1968Bo13)                         
  31P  cG MR$|d(Q/D)=-0.27 {I1} or +3.75 {I12} (1968Bo13),                       
  31P 2cG with preference for the lower value                                    
- 31P   L 9358.1    8                                            0.25      15    
+ 31P   L 9358.1    8                                                            
+ 31P  cL $S{-p|g}(eV)=0.25 {I15}                                                
  31P  cL $E(p)(lab)=2130.9 {I8} (1975De31). Others: 2130.0 {I17} (1967Bo12),    
  31P 2cL 2129 {I20} (1961Ba03)                                                  
  31P  cL S$unweighted average of 0.39 eV {I13} (1975De31), 0.10 eV {I5}         
@@ -10520,7 +10608,8 @@
  31P   G 7123.4      1.5                                                        
  31P   G 8090.8      0.6                                                        
  31P   G 9356.6      11                                                         
- 31P   L 9360.8    8                                            0.93      30    
+ 31P   L 9360.8    8                                                            
+ 31P  cL $S{-p|g}(eV)=0.93 {I30}                                                
  31P  cL $E(p)(lab)=2133.7 {I8} (1975De31), 2133.0 {I17} (1967Bo12)             
  31P  cL S$weighted average of 1.1 eV {I3} (1975De31), 0.70 eV {I35} (1967Bo12) 
  31P   G 2429.3      3.3                                                        
@@ -10544,7 +10633,8 @@
  31P   G 6225.8      2.0                                                        
  31P   G 8093.5      0.4                                                        
  31P   G 9359.3      6.4                                                        
- 31P   L 9399.7    8                                            0.37      11    
+ 31P   L 9399.7    8                                                            
+ 31P  cL $S{-p|g}(eV)=0.37 {I11}                                                
  31P  cL $E(p)(lab)=2173.9 {I8} (1975De31), 2173.0 {I17} (1967Bo12)             
  31P  cL S$weighted average of 0.35 eV {I11} (1975De31), 0.50 eV {I25}          
  31P 2cL (1967Bo12)                                                             
@@ -10561,7 +10651,8 @@
  31P   G 7165.0      0.3                                                        
  31P   G 8132.4      17                                                         
  31P   G 9398.2      26                                                         
- 31P   L 9412.4    8  7/2-                                      10.2      16    
+ 31P   L 9412.4    8  7/2-                                                      
+ 31P  cL $S{-p|g}(eV)=10.2 {I16}                                                
  31P  cL $|G{-|g}=1.63 eV {I25}, |G{-p}=500 eV {I80} (2002Vo17)                 
  31P  cL $B(M1)=98 {I15} (2005Vo24)                                             
  31P  cL J$from 4982|g(lin pol) in 1964Ha27                                     
@@ -10585,9 +10676,11 @@
  31P   G 7177.7      2.9                                                        
  31P   G 8145.1      0.2                                                        
  31P   G 9410.9      0.2                                                        
- 31P   L 9436.2    18                                           0.4            ?
+ 31P   L 9436.2    18                                                          ?
+ 31P  cL $S{-p|g}(eV)=0.4                                                       
  31P  cL $E(p)(lab)=2211.0 {I18} (1967Bo12)                                     
- 31P   L 9440.8    9 3/2                                        1.7       3 A   
+ 31P   L 9440.8    9 3/2                                                    A   
+ 31P  cL $S{-p|g}(eV)=1.7 {I3}                                                  
  31P  cL $E(p)(lab)=2216.3 {I9} (1975De31). Others: 2215.0 {I18} (1967Bo12),    
  31P 2cL 2215 {I20} (1961Ba03)                                                  
  31P  cL S$weighted average of 1.9 eV {I2} (2009Ka37), 1.1 eV {I3} (1975De31),  
@@ -10609,7 +10702,8 @@
  31P   G 9439.3      28          D+Q                                            
  31P  cG $A{-2}=-0.15 {I1}, A{-4}=-0.01 {I1} (1968Bo13)                         
  31P  cG MR$-0.18 {I1} or +2.75 {I4} (1968Bo13)                                 
- 31P   L 9448.9    9 5/2                                        2.1       6 A   
+ 31P   L 9448.9    9 5/2                                                    A   
+ 31P  cL $S{-p|g}(eV)=2.1 {I6}                                                  
  31P  cL $E(p)(lab)=2224.7 {I9} (1975De31), 2223.0 {I18} (1967Bo12)             
  31P  cL S$weighted average of 2.0 eV {I6} (1975De31), 2.8 eV {I14} (1967Bo12)  
  31P   G 2987.9      2.9                                                        
@@ -10630,7 +10724,8 @@
  31P  cG $A{-2}=+0.01 {I1} (1968Bo13)                                           
  31P  cG MR$from 1968Bo13                                                       
  31P   G 9447.4      0.9                                                        
- 31P   L 9476.9    9                                            0.27      8     
+ 31P   L 9476.9    9                                                            
+ 31P  cL $S{-p|g}(eV)=0.27 {I8}                                                 
  31P  cL $E(p)(lab)=2253.7 {I9} (1975De31), 2254.0 {I18} (1967Bo12)             
  31P  cL S$weighted average of 0.25 eV {I8} (1975De31), 0.4 eV {I2} (1967Bo12)  
  31P   G 2545.4      0.9                                                        
@@ -10649,7 +10744,8 @@
  31P   G 7242.2      45                                                         
  31P   G 8209.6      5.8                                                        
  31P   G 9475.3      11                                                         
- 31P   L 9524.6    9 3/2+                                       1.3       6 A   
+ 31P   L 9524.6    9 3/2+                                                   A   
+ 31P  cL $S{-p|g}(eV)=1.3 {I6}                                                  
  31P  cL J$parity from 5333.2|g M1+E2 to 5/2+                                   
  31P  cL $E(p)(lab)=2303.0 {I9} (1975De31). Others: 2302.0 {I18} (1967Bo12),    
  31P 2cL 2300 {I20} (1961Ba03)                                                  
@@ -10673,7 +10769,8 @@
  31P   G 9523.0      12          D+Q     +1.7    10                             
  31P  cG $A{-2}=+1.30 {I27}, A{-4}=-0.12 {I17} (1968Bo13)                       
  31P  cG MR$-1.7 {I10} (1968Bo13)                                               
- 31P   L 9536.4    10 5/2                                       1.2       3 A   
+ 31P   L 9536.4    10 5/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=1.2 {I3}                                                  
  31P  cL E$unresolved doublet (1975De31)                                        
  31P  cL $E(p)(lab)=2315.2 {I10} (1975De31). Others: 2315.0 {I19} (1967Bo12),   
  31P 2cL 2311 {I20} (1961Ba03)                                                  
@@ -10701,7 +10798,8 @@
  31P  cG MR$from 1968Bo13                                                       
  31P   G 8269.1      9.2                                                        
  31P   G 9534.8      9.1                                                        
- 31P   L 9570.5    10 3/2                                       3.0       7 A   
+ 31P   L 9570.5    10 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=3.0 {I7}                                                  
  31P  cL $E(p)(lab)=2350.4 {I10} (1975De31), 2352.0 {I19} (1967Bo12)            
  31P  cL S$weighted average of 3.9 eV {I8} (2009Ka37), 2.2 eV {I7} (1975De31),  
  31P 2cL 6.3 eV {I32} (1967Bo12)                                                
@@ -10719,7 +10817,8 @@
  31P  cG $A{-2}=-0.04 {I1}, A{-4}=0.00 {I1} (1968Bo13)                          
  31P  cG $A{-2}=+0.01 {I11}, A{-4}=+0.04 {I12}, A{-6}=+0.08 {I13} (2009Ka37)    
  31P  cG MR$-0.24 {I1} or +3.43 {I3} (1968Bo13)                                 
- 31P   L 9577.8    10 7/2                                       1.1       3 A   
+ 31P   L 9577.8    10 7/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=1.1 {I3}                                                  
  31P  cL $E(p)(lab)=2357.9 {I10} (1975De31), 2358.0 {I19} (1967Bo12)            
  31P  cL S$weighted average of 1.0 eV {I3} (1975De31), 1.4 eV {I7} (1967Bo12)   
  31P   G 2646.3      2.6                                                        
@@ -10736,7 +10835,8 @@
  31P   G 7343.1      52          D(+Q)   -0.04   2                              
  31P  cG MR$from |g|g(|q) (1968Bo13)                                            
  31P   G 8310.5      4.3                                                        
- 31P   L 9585.0    10  3/2              3.1 KEV  9              2.6       2     
+ 31P   L 9585.0    10  3/2              3.1 KEV  9                              
+ 31P  cL $S{-p|g}(eV)=2.6 {I2}                                                  
  31P  cL $|G from 1967Bo12                                                      
  31P  cL J$spin from |g(|q) (1975De31)                                          
  31P  cL $E(p)(lab)=2365.4 {I10} (1975De31), 2364.0 {I19} (1967Bo12)            
@@ -10760,7 +10860,8 @@
  31P   G 9583.4      40          D(+Q)                                          
  31P  cG $A{-2}=-0.62 {I4}, A{-4}=+0.11 {I6} (1975De31)                         
  31P  cG MR$0.00 {I2} or +1.73 {I7} (1975De31)                                  
- 31P   L 9593.8    10 3/2                                       1.2       3 A   
+ 31P   L 9593.8    10 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=1.2 {I3}                                                  
  31P  cL $E(p)(lab)=2374.5 {I10} (1975De31), 2375.0 {I19} (1967Bo12)            
  31P  cL S$weighted average of 1.1 eV {I3} (1975De31), 1.7 eV {I9} (1967Bo12)   
  31P   G 3212.8      3.9                                                        
@@ -10776,7 +10877,8 @@
  31P   G 8326.5      37          D(+Q)   -0.01   3                              
  31P  cG M,MR$from |g|g(|q) (1968Bo13)                                          
  31P   G 9592.2      38                                                         
- 31P   L 9598.5    10 3/2                                       0.20      6     
+ 31P   L 9598.5    10 3/2                                                       
+ 31P  cL $S{-p|g}(eV)=0.20 {I6}                                                 
  31P  cL J$from |g(|q) (1975De31)                                               
  31P  cL $E(p)(lab)=2379.3 {I10} (1975De31), 2379.0 {I19} (1967Bo12)            
  31P  cL S$weighted average of 0.18 eV {I6} (1975De31), 0.4 eV {I2} (1967Bo12)  
@@ -10797,7 +10899,8 @@
  31P   G 9596.9      39          D(+Q)                                          
  31P  cG $A{-2}=-0.55 {I3}, A{-4}=+0.14 {I3} (1975De31)                         
  31P  cG MR$0.00 {I2} or +1.73 {I7} (1975De31)                                  
- 31P   L 9611.9    10                                           0.43      21    
+ 31P   L 9611.9    10                                                           
+ 31P  cL $S{-p|g}(eV)=0.43 {I21}                                                
  31P  cL E$1975De31 claim this resonance must be a doublet due to |g(|q) data   
  31P 2cL of 9610.3|g and 8344.6|g (excluding J|<5/2) inconsistent with          
  31P 3cL 3230.9|g to 3/2+ (excluding J|>7/2)                                    
@@ -10819,7 +10922,8 @@
  31P 2cG |DJ=2                                                                  
  31P   G 9610.3      10                                                         
  31P  cG $A{-2}=-0.21 {I7}, A{-4}=0.00 {I10} (1975De31)                         
- 31P   L 9720.5    10 1/2                                       7.3       5 A   
+ 31P   L 9720.5    10 1/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=7.3 {I5}                                                  
  31P  cL E$unresolved doublet (1975De31)                                        
  31P  cL S$weighted average of 7.4 eV {I3} (2009Ka37), 4.4 eV {I17} (1975De31), 
  31P 2cL 4.3 eV {I22} (1967Bo12)                                                
@@ -10855,7 +10959,8 @@
  31P  cG $A{-2}=+0.39 {I14}, A{-4}=+0.04 {I13}, A{-6}=+0.005 {I14} (2009Ka37)   
  31P   G 9718.9      25                                                         
  31P  cG $A{-2}=+0.09 {I14}, A{-4}=+0.09 {I15}, A{-6}=+0.12 {I16} (2009Ka37)    
- 31P   L 9756.5    20 5/2                                       3.8       19A   
+ 31P   L 9756.5    20 5/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=3.8 {I19}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2542.0 {I20} (1967Bo12)                                     
  31P   G 2846.8      1                                                          
@@ -10872,7 +10977,8 @@
  31P   G 8489.1      58          D                                              
  31P  cG MR$0.00 {I2} from |g|g(|q) (1968Bo13)                                  
  31P   G 9754.9      9                                                          
- 31P   L 9760.4    20 5/2                                       10        5 A   
+ 31P   L 9760.4    20 5/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=10 {I5}                                                   
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2546.0 {I20} (1967Bo12)                                     
  31P   G 4087.7      2                                                          
@@ -10885,7 +10991,8 @@
  31P   G 7525.6      15                                                         
  31P   G 8493.0      71          D                                              
  31P  cG MR$0.00 {I2} from |g|g(|q) (1968Bo13)                                  
- 31P   L 9765.2    20 3/2                                       2         1 A   
+ 31P   L 9765.2    20 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=2 {I1}                                                    
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2551.0 {I20} (1967Bo12). Other: 2552 {I20} (1961Ba03)       
  31P   G 3154.6      2                                                          
@@ -10902,13 +11009,17 @@
  31P  cG $A{-2}=+0.03 {I1}, A{-4}=0.00 {I1} (1968Bo13)                          
  31P  cG MR$from 1968Bo13                                                       
  31P   G 9763.5      15                                                         
- 31P   L 9816.5    20                                           0.70      35H   
+ 31P   L 9816.5    20                                                       H   
+ 31P  cL $S{-p|g}(eV)=0.70 {I35}                                                
  31P  cL $E(p)(lab)=2604.0 {I21} (1967Bo12)                                     
- 31P   L 9819.4    20                                           1.8       9 H   
+ 31P   L 9819.4    20                                                       H   
+ 31P  cL $S{-p|g}(eV)=1.8 {I9}                                                  
  31P  cL $E(p)(lab)=2607.0 {I21} (1967Bo12). Other: 2616 {I20} (1961Ba03)       
- 31P   L 9840.7    20                                           0.6       3 H   
+ 31P   L 9840.7    20                                                       H   
+ 31P  cL $S{-p|g}(eV)=0.6 {I3}                                                  
  31P  cL $E(p)(lab)=2629.0 {I21} (1967Bo12)                                     
- 31P   L 9843.6    20 3/2                                       7.1       36A   
+ 31P   L 9843.6    20 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=7.1 {I36}                                                 
  31P  cL $E(p)(lab)=2632.0 {I21} (1967Bo12)                                     
  31P F L FLAG=H                                                                 
  31P   G 3444.4      1                                                          
@@ -10927,7 +11038,8 @@
  31P   G 9841.9      15          D+Q     +0.65   2                              
  31P  cG $A{-2}=+0.54 {I2}, A{-4}=+0.03 {I2} (1968Bo13)                         
  31P  cG MR$-0.65 {I2} (1968Bo13)                                               
- 31P   L 9852.3    20 (7/2)                                     1.2       6 A   
+ 31P   L 9852.3    20 (7/2)                                                 A   
+ 31P  cL $S{-p|g}(eV)=1.2 {I6}                                                  
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2641.0 {I21} (1967Bo12). Other: 2643 {I20} (1961Ba03)       
  31P   G 3618.7      11                                                         
@@ -10937,7 +11049,8 @@
  31P   G 6556.6      2                                                          
  31P   G 7617.5      51          D+Q     +0.27   2                              
  31P  cG MR$from |g|g(|q) (1968Bo13)                                            
- 31P   L 9865.8    20 7/2                                       2.3       12A   
+ 31P   L 9865.8    20 7/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=2.3 {I12}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2655.0 {I21} (1967Bo12)                                     
  31P   G 3363.8      10                                                         
@@ -10948,7 +11061,8 @@
  31P   G 6570.1      11                                                         
  31P   G 7631.0      66          D+Q     +0.01   1                              
  31P  cG MR$from |g|g(|q) (1968Bo13)                                            
- 31P   L 9867.8    20 3/2                                       2.3       12A   
+ 31P   L 9867.8    20 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=2.3 {I12}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2657.0 {I21} (1967Bo12). Other: 2668 {I20} (1961Ba03)       
  31P   G 4610.6      3                                                          
@@ -10964,7 +11078,8 @@
  31P   G 9866.1      48          D+Q                                            
  31P  cG $A{-2}=-0.37 {I2}, A{-4}=-0.04 {I2} (1968Bo13)                         
  31P  cG MR$-0.04 {I1} or +1.90 {I2} (1968Bo13)                                 
- 31P   L 9907.5    21  (1/2,3/2,5/2)                            10        5 H   
+ 31P   L 9907.5    21  (1/2,3/2,5/2)                                        H   
+ 31P  cL $S{-p|g}(eV)=10 {I5}                                                   
  31P  cL E$Doublet with E=9908.5 resolved by a difference of 0.3 {I1} in energy 
  31P 2cL in 1968Bo13, however the intensity of |g-rays from the levels was not  
  31P 3cL separated.                                                             
@@ -11000,7 +11115,8 @@
  31P  cG $A{-2}=-0.49 {I1}, A{-4}=0.00 {I1} (1968Bo13)                          
  31P  cG MR$+0.02 {I1} or +1.64 {I2} (1968Bo13)                                 
  31P  cG RI$intensity of |g-rays from the doublet not separated                 
- 31P   L 9925.8    21 3/2                                       1.4       7 A   
+ 31P   L 9925.8    21 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=1.4 {I7}                                                  
  31P F L FLAG=H                                                                 
  31P  cL $This level is exceptional in that it decays with equal intensity      
  31P 2cL to all levels with excitation energy less than 5 MeV, except for the   
@@ -11027,29 +11143,36 @@
  31P   G 9924.1      13          D+Q     +0.60   1                              
  31P  cG $A{-2}=+0.48 {I2}, A{-4}=0.04 {I2} (1968Bo13)                          
  31P  cG MR$-0.60 {I1} (1968Bo13)                                               
- 31P   L 9941.3    21                                           1.2       6 H   
+ 31P   L 9941.3    21                                                       H   
+ 31P  cL $S{-p|g}(eV)=1.2 {I6}                                                  
  31P  cL $E(p)(lab)=2733.0 {I22} (1967Bo12). Other: 2730 {I20} (1961Ba03)       
  31P   G 4268.6      17                                                     B   
  31P   G 4684.1      10                                                     B   
  31P   G 5509.6      15                                                     B   
  31P   G 6806.2      18                                                     B   
  31P   G 7706.5      40                                                     B   
- 31P   L 9946.2    21                                           0.50      25H   
+ 31P   L 9946.2    21                                                       H   
+ 31P  cL $S{-p|g}(eV)=0.50 {I25}                                                
  31P  cL $E(p)(lab)=2738.0 {I22} (1967Bo12)                                     
- 31P   L 9963.6    21                   5.1 KEV  15             1.2       6 H   
+ 31P   L 9963.6    21                   5.1 KEV  15                         H   
+ 31P  cL $S{-p|g}(eV)=1.2 {I6}                                                  
  31P  cL $|G from 1967Bo12                                                      
  31P  cL $E(p)(lab)=2756.0 {I22} (1967Bo12). Other: 2753 {I20} (1961Ba03)       
- 31P   L 9976.2    21                    4.2 KEV 13             1.0       5 H   
+ 31P   L 9976.2    21                    4.2 KEV 13                         H   
+ 31P  cL $S{-p|g}(eV)=1.0 {I5}                                                  
  31P  cL $|G from 1967Bo12                                                      
  31P  cL $E(p)(lab)=2769.0 {I22} (1967Bo12)                                     
  31P   L 9988.7    21                                                           
  31P  cL $E(p)(lab)=2782.0 {I22} (1967Bo12)                                     
- 31P   L 9999.4    21                   5.3 KEV  16             2.4       12H   
+ 31P   L 9999.4    21                   5.3 KEV  16                         H   
+ 31P  cL $S{-p|g}(eV)=2.4 {I12}                                                 
  31P  cL $|G from 1967Bo12                                                      
  31P  cL $E(p)(lab)=2793.0 {I22} (1967Bo12)                                     
- 31P   L 10017.8   21                                           1.1       6 H   
+ 31P   L 10017.8   21                                                       H   
+ 31P  cL $S{-p|g}(eV)=1.1 {I6}                                                  
  31P  cL $E(p)(lab)=2812.0 {I22} (1967Bo12)                                     
- 31P   L 10019.7   22 5/2                                       7.0       35A   
+ 31P   L 10019.7   22 5/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=7.0 {I35}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2814.0 {I23} (1967Bo12). Other: 2828 {I20} (1961Ba03)       
  31P   G 3409.1      1                                                          
@@ -11064,7 +11187,8 @@
  31P   G 8752.2      33          D+Q     -0.11   2                              
  31P  cG MR$from |g|g(|q) (1968Bo13)                                            
  31P   G 10018.0     2                                                          
- 31P   L 10046.8   22 5/2                                       8.7       44A   
+ 31P   L 10046.8   22 5/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=8.7 {I44}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=2842.0 {I23} (1967Bo12). Other: 2856 {I20} (1961Ba03)       
  31P   G 3647.6      1                                                          
@@ -11076,11 +11200,13 @@
  31P   G 7811.9      3                                                          
  31P   G 8779.3      63          D+Q     -0.03   2                              
  31P  cG MR$from |g|g(|q) (1968Bo13)                                            
- 31P   L 10075.8   22                                           0.8       4 H   
+ 31P   L 10075.8   22                                                       H   
+ 31P  cL $S{-p|g}(eV)=0.8 {I4}                                                  
  31P  cL $E(p)(lab)=2872.0 {I23} (1967Bo12)                                     
  31P   G 4545.4      50                                                     B   
  31P   G 6569.0      50                                                     B   
- 31P   L 10089.4   22                                           3.9       20H   
+ 31P   L 10089.4   22                                                       H   
+ 31P  cL $S{-p|g}(eV)=3.9 {I20}                                                 
  31P  cL $E(p)(lab)=2886.0 {I23} (1967Bo12). Other: 2883 {I20} (1961Ba03)       
  31P   G 4197.2      23                                                     B   
  31P   G 5454.7      8                                                      B   
@@ -11089,9 +11215,11 @@
  31P   G 6674.0      9                                                      B   
  31P   G 8821.9      40                                                     B   
  31P   G 10087.6      6                                                     B   
- 31P   L 10092.3   22                                           2.8       14H   
+ 31P   L 10092.3   22                                                       H   
+ 31P  cL $S{-p|g}(eV)=2.8 {I14}                                                 
  31P  cL $E(p)(lab)=2889.0 {I23} (1967Bo12)                                     
- 31P   L 10099.1   22                                           4.3       22H   
+ 31P   L 10099.1   22                                                       H   
+ 31P  cL $S{-p|g}(eV)=4.3 {I22}                                                 
  31P  cL $E(p)(lab)=2896.0 {I23} (1967Bo12). Other: 2901 {I20} (1961Ba03)       
  31P   G 3718.1      7                                                          
  31P   G 4110.9      1                                                          
@@ -11110,12 +11238,14 @@
  31P   G 8831.6      10                                                         
  31P  cG E$8829 {I1} (1968Bo13)                                                 
  31P   G 10097.3     3                                                          
- 31P   L 10116.5   22                    2.9 KEV 9              1.1       6 H   
+ 31P   L 10116.5   22                    2.9 KEV 9                          H   
+ 31P  cL $S{-p|g}(eV)=1.1 {I6}                                                  
  31P  cL $|G from 1967Bo12                                                      
  31P  cL $E(p)(lab)=2914.0 {I23} (1967Bo12). Other: 2910 {I20} (1961Ba03)       
  31P   L 10128     20                                                          ?
  31P  cL $E(p)(lab)=2926 {I20} (1961Ba03)                                       
- 31P   L 10144.5   23                                           2.4       12H   
+ 31P   L 10144.5   23                                                       H   
+ 31P  cL $S{-p|g}(eV)=2.4 {I12}                                                 
  31P  cL $E(p)(lab)=2943.0 {I24} (1967Bo12)                                     
  31P   G 3683.5      25                                                     B   
  31P   G 5551.5      5       LT                                             B   
@@ -11124,10 +11254,12 @@
  31P   G 7909.6      24                                                     B   
  31P   G 8877.0      19                                                     B   
  31P   G 10142.7     3                                                      B   
- 31P   L 10153.3   23                   3.2 KEV  10             0.8       4 H   
+ 31P   L 10153.3   23                   3.2 KEV  10                         H   
+ 31P  cL $S{-p|g}(eV)=0.8 {I4}                                                  
  31P  cL $|G from 1967Bo12                                                      
  31P  cL $E(p)(lab)=2952.0 {I24} (1967Bo12). Other: 2952 {I20} (1961Ba03)       
- 31P   L 10193.0   23 3/2                                       6.3       32A   
+ 31P   L 10193.0   23 3/2                                                   A   
+ 31P  cL $S{-p|g}(eV)=6.3 {I32}                                                 
  31P F L FLAG=H                                                                 
  31P  cL J$also from |g(|q) in 1969Wi02                                         
  31P  cL $E(p)(lab)=2993.0 {I24} (1967Bo12), 2995 {I3} (1969Wi02)               
@@ -11145,10 +11277,12 @@
  31P  cG $A{-2}=+0.37 {I2}, A{-4}=-0.03 {I2} (1969Wi02)                         
  31P  cG MR$-0.14 {I2} (1968Bo13), -0.02 {I7} (1969Wi02)                        
  31P   G 10191.2     4                                                      A   
- 31P   L 10207.5   23                                            4        2     
+ 31P   L 10207.5   23                                                           
+ 31P  cL $S{-p|g}(eV)=4 {I2}                                                    
  31P  cL $E(p)(lab)=3008.0 {I24} (1967Bo12). Other: 3006 {I20} (1961Ba03)       
  31P  cL $Resonance Strength|?4 eV {I2} (1967Bo12)                              
- 31P   L 10210.4   23  3/2                                       5.9      30G   
+ 31P   L 10210.4   23  3/2                                                  G   
+ 31P  cL $S{-p|g}(eV)=5.9 {I30}                                                 
  31P  cL $E(p)(lab)=3011.0 {I24} (1967Bo12). Other: 3011 {I3} (1969Wi02)        
  31P  cL $Resonance Strength|?5.9 eV 30 (1967Bo12)                              
  31P   G 7975.5        40                                                       
@@ -11162,7 +11296,8 @@
  31P  cG $A{-2}=-0.42 {I1}, A{-4}=-0.01 {I1} (1969Wi02)                         
  31P   G 8944          40                                                       
  31P   G 10210         40                                                       
- 31P   L 10225     1 7/2                                        2.9       15A   
+ 31P   L 10225     1 7/2                                                    A   
+ 31P  cL $S{-p|g}(eV)=2.9 {I15}                                                 
  31P F L FLAG=H                                                                 
  31P  cL $E(p)(lab)=3027.0 {I24} (1968Bo13), 3027 {I3} (1969Wi02) for probable  
  31P xcL doublet. Other: 3022 {I20} (1961Ba03)                                  
@@ -11661,19 +11796,28 @@
  31P  cL E$From 1979Es05                                                        
  31P  cL J$As used in 1979Es05 for extracting spectroscopic strengths. The      
  31P 2cL same values are adopted in Adopted Levels                              
- 31P  CL S$LABEL=Relative Strength                                              
  31P  cL L,S$From DWBA analysis of measured |s(|q) (1979Es05)                   
- 31P   L 0              1/2+                           2        1.00            
- 31P   L 1270           3/2+                           4        0.73            
- 31P   L 2230           5/2+                           0        0.61            
- 31P   L 3130           1/2+                           2        0.05            
- 31P   L 3300           5/2+                           (0+2+4)  0.20            
- 31P   L 3410           7/2+                           2        0.08            
- 31P   L 3510           3/2+                           2        0.22            
- 31P   L 4190           5/2+                           0        0.23            
+ 31P   L 0              1/2+                           2                        
+ 31P  cL $Relative=1.00                                                         
+ 31P   L 1270           3/2+                           4                        
+ 31P  cL $Relative=0.73                                                         
+ 31P   L 2230           5/2+                           0                        
+ 31P  cL $Relative=0.61                                                         
+ 31P   L 3130           1/2+                           2                        
+ 31P  cL $Relative=0.05                                                         
+ 31P   L 3300           5/2+                           (0+2+4)                  
+ 31P  cL $Relative=0.20                                                         
+ 31P   L 3410           7/2+                           2                        
+ 31P  cL $Relative=0.08                                                         
+ 31P   L 3510           3/2+                           2                        
+ 31P  cL $Relative=0.22                                                         
+ 31P   L 4190           5/2+                           0                        
+ 31P  cL $Relative=0.23                                                         
  31P   L 4430           7/2-                           (1+3+5)                  
- 31P   L 4780           5/2+                           0        0.28            
- 31P   L 5340           9/2+                           2        0.59            
+ 31P   L 4780           5/2+                           0                        
+ 31P  cL $Relative=0.28                                                         
+ 31P   L 5340           9/2+                           2                        
+ 31P  cL $Relative=0.59                                                         
 
  31P     30SI(A,T)                     1994SI19                  22NDS    202209
  31P   H TYP=FUL$AUT=Jun Chen and Balraj Singh$CIT=NDS 184, 29 (2022)$          
@@ -12770,221 +12914,311 @@
  31P 2cL (2021Wa16); E(c.m.) deduced from listed E(lab) values                  
  31P  cL J$Proposed in 1965Ku05 based on comparisons of measured p(|q)          
  31P 2cL with theoretical predictions                                           
- 31P  CL S$LABEL=(2J+1)|G{-|a}|G{-p}/|G (eV)                                    
  31P  cL S$Values are for p{-0} (decay to g.s.) and p{-1} (to first 2+          
  31P 2cL state of {+30}Si); first value for g.s. and the second for 2+ state.   
- 31P   L 11119     4                   20 KEV     LT            0.018           
+ 31P   L 11119     4                   20 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.018                                          
  31P  cL $E|a(lab)=1665 {I4}                                                    
- 31P   L 11162     4                   20 KEV     LT            0.017           
+ 31P   L 11162     4                   20 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.017                                          
  31P  cL $E|a(lab)=1715 {I4}                                                    
- 31P   L 11175     4                   20 KEV     LT            0.053           
+ 31P   L 11175     4                   20 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.053                                          
  31P  cL $E|a(lab)=1730 {I4}                                                    
- 31P   L 11236     4                   20 KEV     LT            0.027           
+ 31P   L 11236     4                   20 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.027                                          
  31P  cL $E|a(lab)=1800 {I4}                                                    
- 31P   L 11255     4   3/2             6 KEV      LT            0.18            
+ 31P   L 11255     4   3/2             6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.18                                           
  31P  cL $E|a(lab)=1822 {I4}                                                    
  31P  cL $A{-2}=+0.43 {I16}                                                     
- 31P   L 11282     4                   8 KEV      LT            0.035           
+ 31P   L 11282     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.035                                          
  31P  cL $E|a(lab)=1852 {I4}                                                    
- 31P   L 11307     4                   6 KEV      LT            0.071           
+ 31P   L 11307     4                   6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.071                                          
  31P  cL $E|a(lab)=1881 {I4}                                                    
- 31P   L 11317     4   (3/2,7/2-,9/2+) 6 KEV      LT            0.34            
+ 31P   L 11317     4   (3/2,7/2-,9/2+) 6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.34                                           
  31P  cL $E|a(lab)=1893 {I4}                                                    
  31P  cL $A{-2}=+0.70 {I4}, A{-4}=-0.02 {I6}, A{-6}=0.000 {I1}                  
- 31P   L 11364     4                   8 KEV      LT            0.11,0.59       
+ 31P   L 11364     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.11,0.59                                      
  31P  cL $E|a(lab)=1947 {I4}                                                    
- 31P   L 11400     4                   8 KEV      LT            <0.03,0.35      
+ 31P   L 11400     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.03,0.35                                     
  31P  cL $E|a(lab)=1988 {I4}                                                    
- 31P   L 11410     4                   8 KEV      LT            <0.03,0.30      
+ 31P   L 11410     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.03,0.30                                     
  31P  cL $E|a(lab)=1999 {I4}                                                    
- 31P   L 11421     4                   5 KEV      LT            0.029,<0.2      
+ 31P   L 11421     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.029,<0.2                                     
  31P  cL $E|a(lab)=2012 {I4}                                                    
- 31P   L 11437     4                   8 KEV      LT            <0.04,0.35      
+ 31P   L 11437     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.04,0.35                                     
  31P  cL $E|a(lab)=2031 {I4}                                                    
- 31P   L 11445     4                   8 KEV      LT            0.085,.066      
+ 31P   L 11445     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.085,.066                                     
  31P  cL $E|a(lab)=2040 {I4}                                                    
- 31P   L 11467     4                   8 KEV      LT            0.017,.061      
+ 31P   L 11467     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.017,.061                                     
  31P  cL $E|a(lab)=2065 {I4}                                                    
- 31P   L 11494     4                   5 KEV      LT            0.017,0.38      
+ 31P   L 11494     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.017,0.38                                     
  31P  cL $E|a(lab)=2096 {I4}                                                    
- 31P   L 11571     4                   8 KEV      LT            <0.07,1.9       
+ 31P   L 11571     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.07,1.9                                      
  31P  cL $E|a(lab)=2185 {I4}                                                    
- 31P   L 11605     4   3/2             10 KEV     5             0.77,0.22       
+ 31P   L 11605     4   3/2             10 KEV     5                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.77,0.22                                      
  31P  cL $E|a(lab)=2223 {I4}                                                    
  31P  cL $A{-2}=+0.44 {I10}                                                     
  31P  cL $|G|a=0.25 eV {I5}, |G{-p0}=8 keV {I4}, |G{-p1}=2.2 keV {I11}          
- 31P   L 11648     4                   5 KEV      LT            0.071,0.61      
+ 31P   L 11648     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.071,0.61                                     
  31P  cL $E|a(lab)=2273 {I4}                                                    
- 31P   L 11654     4   (7/2-,9/2+)     5 KEV      LT            1.3,0.61        
+ 31P   L 11654     4   (7/2-,9/2+)     5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.3,0.61                                       
  31P  cL $E|a(lab)=2280 {I4}                                                    
  31P  cL $A{-2}=+0.89 {I2}, A{-4}=+0.33 {I4}, A{-6}=+0.09 {I3}                  
- 31P   L 11665     4                   5 KEV      LT            <0.04,3.0       
+ 31P   L 11665     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.04,3.0                                      
  31P  cL $E|a(lab)=2292 {I4}                                                    
- 31P   L 11689     4                   5 KEV      LT            1.6,11          
+ 31P   L 11689     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.6,11                                         
  31P  cL $E|a(lab)=2320 {I4}                                                    
- 31P   L 11718     4                   5 KEV      LT            0.10,1.0        
+ 31P   L 11718     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.10,1.0                                       
  31P  cL $E|a(lab)=2353 {I4}                                                    
- 31P   L 11723     4                   10 KEV     LT            <0.1,1.2        
+ 31P   L 11723     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.1,1.2                                       
  31P  cL $E|a(lab)=2359 {I4}                                                    
- 31P   L 11733     4   3/2             5 KEV      LT            1.0,2.0         
+ 31P   L 11733     4   3/2             5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.0,2.0                                        
  31P  cL $E|a(lab)=2370 {I4}                                                    
  31P  cL $A{-2}=-0.19 {I4}                                                      
- 31P   L 11757     4                   5 KEV      LT            0.36,0.36       
+ 31P   L 11757     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.36,0.36                                      
  31P  cL $E|a(lab)=2398 {I4}                                                    
- 31P   L 11778     4                   15 KEV     LT            0.52,<0.2       
+ 31P   L 11778     4                   15 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.52,<0.2                                      
  31P  cL $E|a(lab)=2422 {I4}                                                    
- 31P   L 11788     4                   5 KEV      LT            0.31,3.9        
+ 31P   L 11788     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.31,3.9                                       
  31P  cL $E|a(lab)=2434 {I4}                                                    
- 31P   L 11797     4                   5 KEV      LT            0.16,5.6        
+ 31P   L 11797     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.16,5.6                                       
  31P  cL $E|a(lab)=2444 {I4}                                                    
- 31P   L 11804     4                   5 KEV      LT            0.60,0.51       
+ 31P   L 11804     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.60,0.51                                      
  31P  cL $E|a(lab)=2452 {I4}                                                    
- 31P   L 11825     4                   5 KEV      LT            1.2,9.5         
+ 31P   L 11825     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.2,9.5                                        
  31P  cL $E|a(lab)=2476 {I4}                                                    
  31P  cL $A{-2}=+0.14 {I4}, A{-4}=-0.25 {I5} for complex resonance              
- 31P   L 11846     4                   5 KEV      LT            0.42,2.9        
+ 31P   L 11846     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.42,2.9                                       
  31P  cL $E|a(lab)=2500 {I4}                                                    
- 31P   L 11861     4                   8 KEV      4             1.3,3.2         
+ 31P   L 11861     4                   8 KEV      4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.3,3.2                                        
  31P  cL $E|a(lab)=2517 {I4}                                                    
- 31P   L 11871     4                   5 KEV      LT            3.0,3.2         
+ 31P   L 11871     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=3.0,3.2                                        
  31P  cL $E|a(lab)=2529 {I4}                                                    
- 31P   L 11877     4                   5 KEV      LT            3.4,10          
+ 31P   L 11877     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=3.4,10                                         
  31P  cL $E|a(lab)=2536 {I4}                                                    
- 31P   L 11902     4                   13 KEV     5             <0.2,1.1        
+ 31P   L 11902     4                   13 KEV     5                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.2,1.1                                       
  31P  cL $E|a(lab)=2564 {I4}                                                    
- 31P   L 11917     4                   5 KEV      LT            0.42,5.3        
+ 31P   L 11917     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.42,5.3                                       
  31P  cL $E|a(lab)=2582 {I4}                                                    
- 31P   L 11931     4   3/2             5 KEV      LT            <0.4,4.7        
+ 31P   L 11931     4   3/2             5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.4,4.7                                       
  31P  cL $E|a(lab)=2598 {I4}                                                    
  31P  cL $A{-2}=+0.54 {I3}                                                      
- 31P   L 11933     4                   5 KEV      LT            2.6,<1          
+ 31P   L 11933     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=2.6,<1                                         
  31P  cL $E|a(lab)=2600 {I4}                                                    
- 31P   L 11942     4                   5 KEV      LT            0.30,6.8        
+ 31P   L 11942     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.30,6.8                                       
  31P  cL $E|a(lab)=2611 {I4}                                                    
- 31P   L 11956     4                   10 KEV     LT            <0.2,3.2        
+ 31P   L 11956     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.2,3.2                                       
  31P  cL $E|a(lab)=2626 {I4}                                                    
- 31P   L 11981     4                   8 KEV      LT            0.24,1.5        
+ 31P   L 11981     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=0.24,1.5                                       
  31P  cL $E|a(lab)=2655 {I4}                                                    
- 31P   L 12002     4   (3/2,7/2-)      6 KEV      LT            1.1,14          
+ 31P   L 12002     4   (3/2,7/2-)      6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.1,14                                         
  31P  cL $E|a(lab)=2679 {I4}                                                    
  31P  cL $A{-2}=+0.70 {I3}, A{-4}=-0.03 {I5}, A{-6}=0.000 {I1}                  
- 31P   L 12008     4                   5 KEV      LT            <0.2,1.1        
+ 31P   L 12008     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.2,1.1                                       
  31P  cL $E|a(lab)=2686 {I4}                                                    
- 31P   L 12016     4                   5 KEV      LT            <0.2,1.1        
+ 31P   L 12016     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.2,1.1                                       
  31P  cL $E|a(lab)=2695 {I4}                                                    
- 31P   L 12024     4                   10 KEV     LT            <0.3,3.6        
+ 31P   L 12024     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<0.3,3.6                                       
  31P  cL $E|a(lab)=2705 {I4}                                                    
- 31P   L 12028     4  (3/2,5/2-)       8 KEV      LT            2.1,12          
+ 31P   L 12028     4  (3/2,5/2-)       8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=2.1,12                                         
  31P  cL $E|a(lab)=2709 {I4}                                                    
  31P  cL $A{-2}=-0.63 {I3}                                                      
- 31P   L 12039     4                   4 KEV      LT            18,18           
+ 31P   L 12039     4                   4 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=18,18                                          
  31P  cL $E|a(lab)=2722 {I4}                                                    
  31P  cL $A{-2}=+0.21 {I3}, A{-4}=-0.68 {I4}, A{-6}=+0.13 {I5} for complex      
  31P xcL resonance                                                              
- 31P   L 12050     4  3/2              5 KEV      LT            8.6,58          
+ 31P   L 12050     4  3/2              5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=8.6,58                                         
  31P  cL $E|a(lab)=2735 {I4}                                                    
  31P  cL $A{-2}=+0.47 {I7}                                                      
- 31P   L 12067     4                   5 KEV      LT            <2,110          
+ 31P   L 12067     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<2,110                                         
  31P  cL $E|a(lab)=2754 {I4}                                                    
- 31P   L 12072     4                   10 KEV     4             14,53           
+ 31P   L 12072     4                   10 KEV     4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=14,53                                          
  31P  cL $E|a(lab)=2760 {I4}                                                    
- 31P   L 12078     4                   5 KEV      LT            7.7,<9          
+ 31P   L 12078     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=7.7,<9                                         
  31P  cL $E|a(lab)=2767 {I4}                                                    
- 31P   L 12092.4   10   7/2-           4 KEV      LT            28,4.4          
+ 31P   L 12092.4   10   7/2-           4 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=28,4.4                                         
  31P  cL $E|a(lab)=2783.2 {I10}                                                 
  31P  cL $A{-2}=+0.54 {I2}, A{-4}=-0.31 {I3}, A{-6}=+0.044 {I7}                 
- 31P   L 12104     4                   6 KEV      LT            <2,13           
+ 31P   L 12104     4                   6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<2,13                                          
  31P  cL $E|a(lab)=2797 {I4}                                                    
- 31P   L 12114     4                   6 KEV      3             2.2,110         
+ 31P   L 12114     4                   6 KEV      3                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=2.2,110                                        
  31P  cL $E|a(lab)=2808 {I4}                                                    
- 31P   L 12126     4    9/2+           5 KEV      LT            10,48           
+ 31P   L 12126     4    9/2+           5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=10,48                                          
  31P  cL $E|a(lab)=2822 {I4}                                                    
  31P  cL $A{-2}=+0.94 {I3}, A{-4}=+0.41 {I7}, A{-6}=-0.02 {I7}, A{-8}=+0.002    
  31P xcL {I9}                                                                   
- 31P   L 12142     4                   5 KEV      LT            1.1,18          
+ 31P   L 12142     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=1.1,18                                         
  31P  cL $E|a(lab)=2840 {I4}                                                    
- 31P   L 12151     4                   5 KEV      LT            <2,7.9          
+ 31P   L 12151     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<2,7.9                                         
  31P  cL $E|a(lab)=2851 {I4}                                                    
- 31P   L 12160     4                   5 KEV      LT            24,11           
+ 31P   L 12160     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=24,11                                          
  31P  cL $E|a(lab)=2861 {I4}                                                    
  31P  cL $A{-2}=-0.35 {I3}, A{-4}=+0.13 {I4} for complex resonance              
- 31P   L 12168     4                   4 KEV      2             28,18           
+ 31P   L 12168     4                   4 KEV      2                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=28,18                                          
  31P  cL $E|a(lab)=2870 {I4}                                                    
  31P  cL $A{-2}=+0.32 {I5}, A{-4}=-0.73 {I6}, A{-6}=+0.26 {I7} for complex      
  31P xcL resonance                                                              
- 31P   L 12187     4                   6 KEV      3             <3,22           
+ 31P   L 12187     4                   6 KEV      3                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<3,22                                          
  31P  cL $E|a(lab)=2892 {I4}                                                    
- 31P   L 12202     4    11/2-          5 KEV      LT            10,<7           
+ 31P   L 12202     4    11/2-          5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=10,<7                                          
  31P  cL $E|a(lab)=2909 {I4}                                                    
  31P  cL $A{-2}=+1.054 {I9}, A{-4}=+0.68 {I2}, A{-6}=+0.26 {I3}, A{-8}=+0.006   
  31P xcL {I5}, A{-10}=+0.05 {I4}                                                
- 31P   L 12208     4                   5 KEV      LT            <3,14           
+ 31P   L 12208     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<3,14                                          
  31P  cL $E|a(lab)=2916 {I4}                                                    
- 31P   L 12221.9   10                  5 KEV      LT            56,60           
+ 31P   L 12221.9   10                  5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=56,60                                          
  31P  cL $E|a(lab)=2931.9 {I10}                                                 
  31P  cL $A{-2}=+0.14 {I4}, A{-4}=+0.14 {I4} for complex resonance              
- 31P   L 12237     4                   5 KEV      LT            22,19           
+ 31P   L 12237     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=22,19                                          
  31P  cL $E|a(lab)=2949 {I4}                                                    
  31P  cL $A{-2}=+0.68 {I3}, A{-4}=+0.27 {I3}                                    
- 31P   L 12250     4                   7 KEV      4             <1,35           
+ 31P   L 12250     4                   7 KEV      4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<1,35                                          
  31P  cL $E|a(lab)=2964 {I4}                                                    
- 31P   L 12266     4                   7 KEV      4             11,101          
+ 31P   L 12266     4                   7 KEV      4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=11,101                                         
  31P  cL $E|a(lab)=2982 {I4}                                                    
- 31P   L 12277     4                   10 KEV     LT            2.7,16          
+ 31P   L 12277     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=2.7,16                                         
  31P  cL $E|a(lab)=2995 {I4}                                                    
- 31P   L 12293     4                   10 KEV     LT            5.7,25          
+ 31P   L 12293     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=5.7,25                                         
  31P  cL $E|a(lab)=3013 {I4}                                                    
- 31P   L 12294     4                   5 KEV      LT            5.7,89          
+ 31P   L 12294     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=5.7,89                                         
  31P  cL $E|a(lab)=3015 {I4}                                                    
- 31P   L 12303     4                   8 KEV      LT            19,19           
+ 31P   L 12303     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=19,19                                          
  31P  cL $E|a(lab)=3025 {I4}                                                    
- 31P   L 12310     4                   8 KEV      LT            19,<3           
+ 31P   L 12310     4                   8 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=19,<3                                          
  31P  cL $E|a(lab)=3033 {I4}                                                    
- 31P   L 12313     4                   5 KEV      LT            <3,23           
+ 31P   L 12313     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<3,23                                          
  31P  cL $E|a(lab)=3036 {I4}                                                    
- 31P   L 12333     4     5/2-          5 KEV      LT            120,100         
+ 31P   L 12333     4     5/2-          5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=120,100                                        
  31P  cL $E|a(lab)=3059 {I4}                                                    
  31P  cL $A{-2}=-1.02 {I2}, A{-4}=+0.08 {I2}                                    
- 31P   L 12355     4                   10 KEV     LT            4.7,4.6         
+ 31P   L 12355     4                   10 KEV     LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=4.7,4.6                                        
  31P  cL $E|a(lab)=3085 {I4}                                                    
- 31P   L 12365     4                   6 KEV      LT            <5,20           
+ 31P   L 12365     4                   6 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<5,20                                          
  31P  cL $E|a(lab)=3096 {I4}                                                    
- 31P   L 12376     4                   5 KEV      LT            <7,95           
+ 31P   L 12376     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<7,95                                          
  31P  cL $E|a(lab)=3109 {I4}                                                    
- 31P   L 12386     4                   5 KEV      LT            330,140         
+ 31P   L 12386     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=330,140                                        
  31P  cL $E|a(lab)=3120 {I4}                                                    
  31P  cL $A{-2}=-1.09 {I1}, A{-4}=+0.29 {I2} for complex resonance              
- 31P   L 12394     4                   5 KEV      LT            69,130          
+ 31P   L 12394     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=69,130                                         
  31P  cL $E|a(lab)=3130 {I4}                                                    
  31P  cL $A{-2}=+0.74 {I6}, A{-4}=-0.37 {I7} for complex resonance              
- 31P   L 12404     4                   5 KEV      LT            <5,7.1          
+ 31P   L 12404     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<5,7.1                                         
  31P  cL $E|a(lab)=3141 {I4}                                                    
- 31P   L 12418     4                   5 KEV      LT            53,240          
+ 31P   L 12418     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=53,240                                         
  31P  cL $E|a(lab)=3157 {I4}                                                    
  31P  cL $A{-2}=-0.12 {I3}, A{-4}=-0.41 {I4} for complex resonance              
- 31P   L 12430     4                   4 KEV      2             72,85           
+ 31P   L 12430     4                   4 KEV      2                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=72,85                                          
  31P  cL $E|a(lab)=3171 {I4}                                                    
  31P  cL $A{-2}=+0.13 {I2}, A{-4}=+0.08 {I3} for complex resonance              
- 31P   L 12434     4                   7 KEV      LT            24,42           
+ 31P   L 12434     4                   7 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=24,42                                          
  31P  cL $E|a(lab)=3176 {I4}                                                    
- 31P   L 12447     4     7/2-          5 KEV      LT            120,42          
+ 31P   L 12447     4     7/2-          5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=120,42                                         
  31P  cL $E|a(lab)=3190 {I4}                                                    
  31P  cL $A{-2}=+0.43 {I2}, A{-4}=-0.49 {I3}, A{-6}=+0.116 {I11}                
- 31P   L 12459     4                   5 KEV      LT            <10,85          
+ 31P   L 12459     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<10,85                                         
  31P  cL $E|a(lab)=3204 {I4}                                                    
- 31P   L 12484     4                   5 KEV      LT            28,150          
+ 31P   L 12484     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=28,150                                         
  31P  cL $E|a(lab)=3233 {I4}                                                    
- 31P   L 12494     4                   15 KEV     4             163,<10         
+ 31P   L 12494     4                   15 KEV     4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=163,<10                                        
  31P  cL $E|a(lab)=3244 {I4}                                                    
  31P  cL $A{-2}=+0.36 {I3}, A{-4}=+0.06 {I3} for complex resonance              
- 31P   L 12511     4                   6 KEV      3             12,228          
+ 31P   L 12511     4                   6 KEV      3                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=12,228                                         
  31P  cL $E|a(lab)=3264 {I4}                                                    
- 31P   L 12530     4                   5 KEV      LT            7.7,29          
+ 31P   L 12530     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=7.7,29                                         
  31P  cL $E|a(lab)=3286 {I4}                                                    
  31P  cL $A{-2}=-0.04 {I4}, A{-4}=+0.16 {I6} for complex resonance              
- 31P   L 12542     4                   9 KEV      4             <5,57           
+ 31P   L 12542     4                   9 KEV      4                             
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<5,57                                          
  31P  cL $E|a(lab)=3300 {I4}                                                    
- 31P   L 12550     4                   5 KEV      LT            <5,81           
+ 31P   L 12550     4                   5 KEV      LT                            
+ 31P  cL $(2J+1)|G{-|a}|G{-p}/|G=<5,81                                          
  31P  cL $E|a(lab)=3309 {I4}                                                    
 
  31P     28SI(A,P),4HE(28SI,P)         1984JA14,1987DA03         22NDS    202209
@@ -13769,161 +14003,228 @@
  31P 3cL in E(p)(lab) has been assigned by the evaluators based on FWHM and     
  31P 4cL energy step size of 2-4 keV selected by 1982Ch09                       
  31P  cL J$From measured |a(|q)                                                 
- 31P  CL S$LABEL=S{-|a|g}[eV]                                                   
  31P  cL S$Resonance strength=(2J+1)|G{-|a}|G{-|g}/|G (eV).                     
- 31P   L 12043     2                   5 KEV      LT             25             
+ 31P   L 12043     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=25                                                       
  31P  cL $E(p)(lab)=4906 {I2}                                                   
- 31P   L 12053     2                   4 KEV      2              8.8            
+ 31P   L 12053     2                   4 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=8.8                                                      
  31P  cL $E(p)(lab)=4916 {I2}                                                   
- 31P   L 12071     2                   3 KEV      2              8.1            
+ 31P   L 12071     2                   3 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=8.1                                                      
  31P  cL $E(p)(lab)=4935 {I2}                                                   
- 31P   L 12078     2                   4 KEV      LT             6.1            
+ 31P   L 12078     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=6.1                                                      
  31P  cL $E(p)(lab)=4942 {I2}                                                   
- 31P   L 12091     2                   3 KEV      LT             32             
+ 31P   L 12091     2                   3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=32                                                       
  31P  cL $E(p)(lab)=4956 {I2}                                                   
- 31P   L 12132     2                   20 KEV     LT             8.6            
+ 31P   L 12132     2                   20 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=8.6                                                      
  31P  cL $E(p)(lab)=4998 {I2}                                                   
  31P  DL E$ 12125 listed by 1982Ch09 seems a misprint                           
- 31P   L 12159     2                   4 KEV      LT             21             
+ 31P   L 12159     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=21                                                       
  31P  cL $E(p)(lab)=5026 {I2}                                                   
- 31P   L 12176     2                   4 KEV      LT             12             
+ 31P   L 12176     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=12                                                       
  31P  cL $E(p)(lab)=5043 {I2}                                                   
  31P  DL E$ 12167 listed by 1982Ch09 seems a misprint                           
- 31P   L 12180     2                   10 KEV     LT             5.1      LT    
+ 31P   L 12180     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=5.1 {ILT}                                                
  31P  cL $E(p)(lab)=5048 {I2}                                                   
- 31P   L 12200     2                   3 KEV      LT             5.7            
+ 31P   L 12200     2                   3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=5.7                                                      
  31P  cL $E(p)(lab)=5068 {I2}                                                   
- 31P   L 12207     2                   5 KEV      LT             3.9            
+ 31P   L 12207     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=3.9                                                      
  31P  cL $E(p)(lab)=5076 {I2}                                                   
- 31P   L 12219     2                   4 KEV      2              82             
+ 31P   L 12219     2                   4 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=82                                                       
  31P  cL $E(p)(lab)=5088 {I2}                                                   
- 31P   L 12235     2                   4 KEV      LT             24             
+ 31P   L 12235     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=24                                                       
  31P  cL $E(p)(lab)=5104 {I2}                                                   
- 31P   L 12238     2                   10 KEV     LT             21             
+ 31P   L 12238     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=21                                                       
  31P  cL $E(p)(lab)=5108 {I2}                                                   
- 31P   L 12256     2                   8 KEV      4              19             
+ 31P   L 12256     2                   8 KEV      4                             
+ 31P  cL $S{-|a|g}[eV]=19                                                       
  31P  cL $E(p)(lab)=5126 {I2}                                                   
- 31P   L 12264     2                   5 KEV      LT             17       LT    
+ 31P   L 12264     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=17 {ILT}                                                 
  31P  cL $E(p)(lab)=5134 {I2}                                                   
- 31P   L 12274     2                   10 KEV     LT             17       LT    
+ 31P   L 12274     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=17 {ILT}                                                 
  31P  cL $E(p)(lab)=5145 {I2}                                                   
- 31P   L 12283     2                   10 KEV     LT             10       LT    
+ 31P   L 12283     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=10 {ILT}                                                 
  31P  cL $E(p)(lab)=5154 {I2}                                                   
- 31P   L 12291     2                   6 KEV      LT             17             
+ 31P   L 12291     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=17                                                       
  31P  cL $E(p)(lab)=5162 {I2}                                                   
- 31P   L 12302     2                   8 KEV      LT             18             
+ 31P   L 12302     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=18                                                       
  31P  cL $E(p)(lab)=5174 {I2}                                                   
- 31P   L 12308     2                   5 KEV      LT             27             
+ 31P   L 12308     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=27                                                       
  31P  cL $E(p)(lab)=5180 {I2}                                                   
- 31P   L 12331     2   5/2(-)          6 KEV      3              120            
+ 31P   L 12331     2   5/2(-)          6 KEV      3                             
+ 31P  cL $S{-|a|g}[eV]=120                                                      
  31P  cL $E(p)(lab)=5204 {I2}                                                   
  31P  cL $A{-2}=-1.01 {I3}, A{-4}=+0.08 {I2}                                    
  31P  cL $|G{-|a0}|>20 eV                                                       
- 31P   L 12385     2                   3 KEV      LT             251            
+ 31P   L 12385     2                   3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=251                                                      
  31P  cL $E(p)(lab)=5260 {I2}                                                   
- 31P   L 12393     2                   3 KEV      LT             100            
+ 31P   L 12393     2                   3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=100                                                      
  31P  cL $E(p)(lab)=5268 {I2}                                                   
- 31P   L 12418     2                   5 KEV      LT             53             
+ 31P   L 12418     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=53                                                       
  31P  cL $E(p)(lab)=5294 {I2}                                                   
- 31P   L 12428     2                   5 KEV      LT             66             
+ 31P   L 12428     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=66                                                       
  31P  cL $E(p)(lab)=5304 {I2}                                                   
- 31P   L 12434     2                   4 KEV      LT             17             
+ 31P   L 12434     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=17                                                       
  31P  cL $E(p)(lab)=5310 {I2}                                                   
- 31P   L 12447     2   7/2(-)          3 KEV      LT             66             
+ 31P   L 12447     2   7/2(-)          3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=66                                                       
  31P  cL $E(p)(lab)=5324 {I2}                                                   
  31P  cL $A{-2}=+0.48 {I3}, A{-4}=-0.25 {I4}, A{-6}=+0.67 {I2}                  
  31P  cL $|G{-|a0}|>8.3 eV                                                      
- 31P   L 12458     2                   10 KEV     LT             9.7      LT    
+ 31P   L 12458     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=9.7 {ILT}                                                
  31P  cL $E(p)(lab)=5335 {I2}                                                   
- 31P   L 12482     2                   8 KEV      LT             32             
+ 31P   L 12482     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=32                                                       
  31P  cL $E(p)(lab)=5360 {I2}                                                   
- 31P   L 12495     2                   12 KEV     2              228            
+ 31P   L 12495     2                   12 KEV     2                             
+ 31P  cL $S{-|a|g}[eV]=228                                                      
  31P  cL $E(p)(lab)=5373 {I2}                                                   
- 31P   L 12509     2                   12 KEV     LT             16       LT    
+ 31P   L 12509     2                   12 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=16 {ILT}                                                 
  31P  cL $E(p)(lab)=5388 {I2}                                                   
- 31P   L 12529     2                   8 KEV      LT             4.5            
+ 31P   L 12529     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=4.5                                                      
  31P  cL $E(p)(lab)=5408 {I2}                                                   
- 31P   L 12563     2                   8 KEV      LT             15             
+ 31P   L 12563     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=15                                                       
  31P  cL $E(p)(lab)=5444 {I2}                                                   
- 31P   L 12577     2                   8 KEV      LT             19             
+ 31P   L 12577     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=19                                                       
  31P  cL $E(p)(lab)=5458 {I2}                                                   
- 31P   L 12589     2                   6 KEV      LT             18             
+ 31P   L 12589     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=18                                                       
  31P  cL $E(p)(lab)=5470 {I2}                                                   
- 31P   L 12629     2   (3/2,5/2-,7/2)  6 KEV      LT             61             
+ 31P   L 12629     2   (3/2,5/2-,7/2)  6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=61                                                       
  31P  cL $E(p)(lab)=5512 {I2}                                                   
  31P  cL $A{-2}=+0.65 {I2}, A{-4}=+0.01 {I3}, A{-6}=+0.53 {I2}                  
  31P  cL $|G{-|a0}|>7.6 eV                                                      
- 31P   L 12643     2   5/2(-)          4 KEV      2              207            
+ 31P   L 12643     2   5/2(-)          4 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=207                                                      
  31P  cL $E(p)(lab)=5526 {I2}                                                   
  31P  cL $A{-2}=-0.96 {I2}, A{-4}=+0.04 {I1}                                    
  31P  cL $|G{-|a0}|>35 eV                                                       
- 31P   L 12660     2                   14 KEV     LT             63             
+ 31P   L 12660     2                   14 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=63                                                       
  31P  cL $E(p)(lab)=5544 {I2}                                                   
- 31P   L 12683     2                   10 KEV     3              75             
+ 31P   L 12683     2                   10 KEV     3                             
+ 31P  cL $S{-|a|g}[eV]=75                                                       
  31P  cL $E(p)(lab)=5568 {I2}                                                   
- 31P   L 12743     2                   8 KEV      2              58             
+ 31P   L 12743     2                   8 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=58                                                       
  31P  cL $E(p)(lab)=5630 {I2}                                                   
- 31P   L 12757     2                   6 KEV      LT             8.0            
+ 31P   L 12757     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=8.0                                                      
  31P  cL $E(p)(lab)=5644 {I2}                                                   
- 31P   L 12765     2                   8 KEV      LT             8.5            
+ 31P   L 12765     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=8.5                                                      
  31P  cL $E(p)(lab)=5652 {I2}                                                   
- 31P   L 12786     2                   10 KEV     LT             46             
+ 31P   L 12786     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=46                                                       
  31P  cL $E(p)(lab)=5674 {I2}                                                   
- 31P   L 12794     2                   6 KEV      LT             26             
+ 31P   L 12794     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=26                                                       
  31P  cL $E(p)(lab)=5682 {I2}                                                   
- 31P   L 12806     2   (3/2+,7/2-)     6 KEV      3              424            
+ 31P   L 12806     2   (3/2+,7/2-)     6 KEV      3                             
+ 31P  cL $S{-|a|g}[eV]=424                                                      
  31P  cL $E(p)(lab)=5695 {I2}                                                   
  31P  cL $A{-2}=+0.69 {I1}, A{-4}=-0.04 {I2}, A{-6}=+0.001 {I1}                 
  31P  cL $|G{-|a0}|>53 eV                                                       
- 31P   L 12830     2   3/2             3 KEV      LT             140            
+ 31P   L 12830     2   3/2             3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=140                                                      
  31P  cL $E(p)(lab)=5720 {I2}                                                   
  31P  cL $A{-2}=+0.39 {I3}                                                      
  31P  cL $|G{-|a0}|>35 eV                                                       
- 31P   L 12858     2                   12 KEV     5              73             
+ 31P   L 12858     2                   12 KEV     5                             
+ 31P  cL $S{-|a|g}[eV]=73                                                       
  31P  cL $E(p)(lab)=5748 {I2}                                                   
- 31P   L 12881     2                   17 KEV     5              184            
+ 31P   L 12881     2                   17 KEV     5                             
+ 31P  cL $S{-|a|g}[eV]=184                                                      
  31P  cL $E(p)(lab)=5772 {I2}                                                   
- 31P   L 12887     2                   5 KEV      3              121            
+ 31P   L 12887     2                   5 KEV      3                             
+ 31P  cL $S{-|a|g}[eV]=121                                                      
  31P  cL $E(p)(lab)=5778 {I2}                                                   
- 31P   L 12914     2                   8 KEV      LT             16             
+ 31P   L 12914     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=16                                                       
  31P  cL $E(p)(lab)=5806 {I2}                                                   
- 31P   L 12937     2                   6 KEV      LT             24             
+ 31P   L 12937     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=24                                                       
  31P  cL $E(p)(lab)=5830 {I2}                                                   
- 31P   L 12948     2                   4 KEV      2              148            
+ 31P   L 12948     2                   4 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=148                                                      
  31P  cL $E(p)(lab)=5841 {I2}                                                   
- 31P   L 12964     2                   8 KEV      LT             216      LT    
+ 31P   L 12964     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=216 {ILT}                                                
  31P  cL $E(p)(lab)=5858 {I2}                                                   
- 31P   L 12979     2                   6 KEV      LT             90       LT    
+ 31P   L 12979     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=90 {ILT}                                                 
  31P  cL $E(p)(lab)=5874 {I2}                                                   
- 31P   L 12989     2                   10 KEV     LT             192      LT    
+ 31P   L 12989     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=192 {ILT}                                                
  31P  cL $E(p)(lab)=5884 {I2}                                                   
- 31P   L 12995     2                   6 KEV      LT             164      LT    
+ 31P   L 12995     2                   6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=164 {ILT}                                                
  31P  cL $E(p)(lab)=5890 {I2}                                                   
- 31P   L 13012     2                   8 KEV      LT             52       LT    
+ 31P   L 13012     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=52 {ILT}                                                 
  31P  cL $E(p)(lab)=5908 {I2}                                                   
- 31P   L 13036     2                   8 KEV      LT             31       LT    
+ 31P   L 13036     2                   8 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=31 {ILT}                                                 
  31P  cL $E(p)(lab)=5932 {I2}                                                   
- 31P   L 13060     2                   4 KEV      LT             456            
+ 31P   L 13060     2                   4 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=456                                                      
  31P  cL $E(p)(lab)=5957 {I2}                                                   
- 31P   L 13067     2                   8 KEV      2              947            
+ 31P   L 13067     2                   8 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=947                                                      
  31P  cL $E(p)(lab)=5964 {I2}                                                   
- 31P   L 13076     2                   5 KEV      LT             12             
+ 31P   L 13076     2                   5 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=12                                                       
  31P  cL $E(p)(lab)=5974 {I2}                                                   
- 31P   L 13099     2   (5/2-,7/2-)     5 KEV      2              65             
+ 31P   L 13099     2   (5/2-,7/2-)     5 KEV      2                             
+ 31P  cL $S{-|a|g}[eV]=65                                                       
  31P  cL $E(p)(lab)=5998 {I2}                                                   
  31P  cL $A{-2}=+0.01 {I3}, A{-4}=-0.55 {I1}                                    
  31P  cL $|G{-|a0}|>8.1 eV                                                      
- 31P   L 13107     2   (3/2+,7/2-)     6 KEV      LT             35             
+ 31P   L 13107     2   (3/2+,7/2-)     6 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=35                                                       
  31P  cL $E(p)(lab)=6006 {I2}                                                   
  31P  cL $A{-2}=+0.65 {I10}                                                     
  31P  cL $|G{-|a0}|>4.4 eV                                                      
- 31P   L 13121     2                   6 KEV      3              61             
+ 31P   L 13121     2                   6 KEV      3                             
+ 31P  cL $S{-|a|g}[eV]=61                                                       
  31P  cL $E(p)(lab)=6020 {I2}                                                   
- 31P   L 13146     2                   8 KEV      4              20             
+ 31P   L 13146     2                   8 KEV      4                             
+ 31P  cL $S{-|a|g}[eV]=20                                                       
  31P  cL $E(p)(lab)=6046 {I2}                                                   
- 31P   L 13159     2                   10 KEV     LT             28             
+ 31P   L 13159     2                   10 KEV     LT                            
+ 31P  cL $S{-|a|g}[eV]=28                                                       
  31P  cL $E(p)(lab)=6060 {I2}                                                   
- 31P   L 13171     2                   3 KEV      LT             33             
+ 31P   L 13171     2                   3 KEV      LT                            
+ 31P  cL $S{-|a|g}[eV]=33                                                       
  31P  cL $E(p)(lab)=6072 {I2}                                                   
 
  31P     30SI(D,N)                     1976UZ01,1965CU03         22NDS    202209
@@ -14390,12 +14691,15 @@
  31P  cL E,J$From 1975Ba22, unless otherwise noted                              
  31P  cL L$Agreement between 1975Ba22 and 1975Ts01 on all values but fits       
  31P 2cL are poor                                                               
- 31P  CL S$LABEL=C{+2}S                                                         
  31P  cL S$From 1975Ts01                                                        
- 31P   L 0              1/2(+)                         (1)      0.56            
- 31P   L 1270           3/2(+)                         (1+2)    0.30            
- 31P   L 2230           5/2(+)                         (3+2)    0.06            
- 31P   L 4430           (7/2)                          (4+3)    0.35            
+ 31P   L 0              1/2(+)                         (1)                      
+ 31P  cL $C{+2}S=0.56                                                           
+ 31P   L 1270           3/2(+)                         (1+2)                    
+ 31P  cL $C{+2}S=0.30                                                           
+ 31P   L 2230           5/2(+)                         (3+2)                    
+ 31P  cL $C{+2}S=0.06                                                           
+ 31P   L 4430           (7/2)                          (4+3)                    
+ 31P  cL $C{+2}S=0.35                                                           
  31P  cL E$seen in 1975Ba22 and 1973Le14                                        
 
  31P     31P(G,G')                     1972SH07,1969RA20         22NDS    202209
@@ -14816,44 +15120,59 @@
  31P  c  Other: 1961Sh19                                                        
  31P  cL E$From 1977Th11, unless otherwise stated                               
  31P  cL E(A)$From 1986Ar22                                                     
- 31P  CL S$LABEL=C{+2}S                                                         
  31P  cL S$From 1986Ar22                                                        
- 31P   L 0                                                      1.0       1     
- 31P   L 1266                                                   0.75      10    
+ 31P   L 0                                                                      
+ 31P  cL $C{+2}S=1.0 {I1}                                                       
+ 31P   L 1266                                                                   
+ 31P  cL $C{+2}S=0.75 {I10}                                                     
  31P  cL E$ 1270 (1986Ar22), 1266 (1977Th11)                                    
- 31P   L 2234                                                   2.1       2     
+ 31P   L 2234                                                                   
+ 31P  cL $C{+2}S=2.1 {I2}                                                       
  31P  cL E$ 2230 (1986Ar22), 2234 (1977Th11)                                    
- 31P   L 3134                                                   0.13      2     
+ 31P   L 3134                                                                   
+ 31P  cL $C{+2}S=0.13 {I2}                                                      
  31P  cL E$ 3130 (1986Ar22), 3134 (1977Th11)                                    
- 31P   L 3295                                                   0.6       1     
+ 31P   L 3295                                                                   
+ 31P  cL $C{+2}S=0.6 {I1}                                                       
  31P  cL E$ 3300 (1986Ar22), 3295 (1977Th11)                                    
  31P   L 3414                                                                   
  31P  cL E$ 3410 (1986Ar22), 3414 (1977Th11)                                    
  31P   L 3506                                                                   
  31P  cL E$ 3510 (1986Ar22), 3506 (1977Th11)                                    
- 31P   L 4190                                                   0.6       1     
+ 31P   L 4190                                                                   
+ 31P  cL $C{+2}S=0.6 {I1}                                                       
  31P  cL E$ 4190 (1986Ar22), 4190 (1977Th11)                                    
  31P   L 4260                                                                   
  31P  cL E$ 4260 (1986Ar22), 4260 (1977Th11)                                    
- 31P   L 4430                                                   (0.04)      A   
+ 31P   L 4430                                                               A   
+ 31P  cL $C{+2}S=(0.04)                                                         
  31P   L 4592                                                                   
  31P  cL E$ 4590 (1986Ar22), 4592 (1977Th11)                                    
- 31P   L 4780                                                   0.20        A   
+ 31P   L 4780                                                               A   
+ 31P  cL $C{+2}S=0.20                                                           
  31P   L 5015                                                                   
  31P  cL E$ 5010 (1986Ar22), 5015 (1977Th11)                                    
- 31P   L 5253                                                   0.10            
+ 31P   L 5253                                                                   
+ 31P  cL $C{+2}S=0.10                                                           
  31P  cL E$ 5260 (1986Ar22), 5253 (1977Th11)                                    
  31P   L 5557                                                                   
  31P  cL E$ 5560 (1986Ar22), 5557 (1977Th11)                                    
- 31P   L 5910                                                   0.15        A   
- 31P   L 5988                                                   0.14            
+ 31P   L 5910                                                               A   
+ 31P  cL $C{+2}S=0.15                                                           
+ 31P   L 5988                                                                   
+ 31P  cL $C{+2}S=0.14                                                           
  31P  cL E$ 5990 (1986Ar22), 5988 (1977Th11)                                    
- 31P   L 6340                                                   0.11        A   
+ 31P   L 6340                                                               A   
+ 31P  cL $C{+2}S=0.11                                                           
  31P   L 6910                                                               A   
- 31P   L 7210                                                   0.79        A   
- 31P   L 7980                                                   0.82        A   
- 31P   L 9680                                                   0.18        A   
- 31P   L 9970                                                   0.15        A   
+ 31P   L 7210                                                               A   
+ 31P  cL $C{+2}S=0.79                                                           
+ 31P   L 7980                                                               A   
+ 31P  cL $C{+2}S=0.82                                                           
+ 31P   L 9680                                                               A   
+ 31P  cL $C{+2}S=0.18                                                           
+ 31P   L 9970                                                               A   
+ 31P  cL $C{+2}S=0.15                                                           
  31P   L 12500                                                              A   
 
  31P     32S(E,E'P)                    1992WE08                  22NDS    202209
@@ -16517,7 +16836,6 @@
  31S  cL E(y)$Rounded energy from Adopted Levels                                
  31S  cL L$Implied value for {+30}P(d,n) reaction, and used for theoretical     
  31S 2cL cross sections                                                         
- 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL S$For {+30}P(d,n) reaction, with theoretical shell-model |s from       
  31S 2cL finite-range adiabatic approximation model                             
  31S  PN                                                                     6  
@@ -16526,48 +16844,60 @@
  31S   L 2234                                                               y   
  31S   L 3350                                                               y   
  31S   L 4450                                                               y   
- 31S   L 6138.6    6  (3/2+,7/2+)                         [0]    0.23     LEx  S
+ 31S   L 6138.6    6  (3/2+,7/2+)                         [0]               x  S
+ 31S  cL $C{+2}S=0.23 {ILE}                                                     
  31S  cL $E(res)=8.0 keV {I6}                                                   
  31S  cL $|s|<0.030 mb. C{+2}S|<0.16 {I7}                                       
- 31S   L 6158.5    5   7/2(-)                             [3]    0.036    13    
+ 31S   L 6158.5    5   7/2(-)                             [3]                   
+ 31S  cL $C{+2}S=0.036 {I13}                                                    
  31S  cL $E(res)=27.9 keV {I6}                                                  
  31S  cL $|s=0.177 mb {I33}                                                     
  31S   G 1706.5    13  100                                                      
  31S   G 3922      4    98                                                      
- 31S   L 6255.3    5   1/2+                               [0]    0.19     LEx  S
+ 31S   L 6255.3    5   1/2+                               [0]               x  S
+ 31S  cL $C{+2}S=0.19 {ILE}                                                     
  31S  cL $E(res)=124.7 keV {I6}                                                 
  31S  cL $|s|<0.019 mb                                                          
- 31S   L 6279.0    6   3/2+                               [0]    0.16     LEx  S
+ 31S   L 6279.0    6   3/2+                               [0]               x  S
+ 31S  cL $C{+2}S=0.16 {ILE}                                                     
  31S 2 L ISPIN=3/2                                                              
  31S  cL $E(res)=148.4 keV {I6}                                                 
  31S  cL $|s|<0.029 mb                                                          
- 31S   L 6327.0    5   3/2-                               [1]    0.023    12    
+ 31S   L 6327.0    5   3/2-                               [1]                   
+ 31S  cL $C{+2}S=0.023 {I12}                                                    
  31S  cL $E(res)=196.4 keV {I6}                                                 
  31S  cL $|s=0.025 mb {I10}                                                     
  31S   G 6330      5                                                            
  31S  cG $New |g transition observed in the present work                        
- 31S   L 6357.3    2   5/2(-)                             [1]    0.011    LEx  S
+ 31S   L 6357.3    2   5/2(-)                             [1]               x  S
+ 31S  cL $C{+2}S=0.011 {ILE}                                                    
  31S  cL $E(res)=226.7 keV {I3}                                                 
  31S  cL $|s|<0.017 mb                                                          
- 31S   L 6376.9    4   9/2-                               [3]    0.051    17    
+ 31S   L 6376.9    4   9/2-                               [3]                   
+ 31S  cL $C{+2}S=0.051 {I17}                                                    
  31S  cL $E(res)=246.3 keV {I5}                                                 
  31S  cL $|s=0.32 mb {I5}                                                       
  31S   G 1926.4    9   100                                                      
  31S   G 3022.3    15   69                                                      
- 31S   L 6390.2    7   3/2+                               [0]    0.22     LEx  S
+ 31S   L 6390.2    7   3/2+                               [0]               x  S
+ 31S  cL $C{+2}S=0.22 {ILE}                                                     
  31S  cL $E(res)=259.6 keV {I7}                                                 
  31S  cL $|s|<0.042 mb                                                          
- 31S   L 6392.5    2   5/2(+)                             [2]    0.007    3     
+ 31S   L 6392.5    2   5/2(+)                             [2]                   
+ 31S  cL $C{+2}S=0.007 {I3}                                                     
  31S  cL $E(res)=261.9 keV {I3}                                                 
  31S  cL $|s=0.034 mb {I9}                                                      
  31S   G 5145      3                                                            
- 31S   L 6394.2    2   11/2+                              [4]    0.002    LEx  S
+ 31S   L 6394.2    2   11/2+                              [4]               x  S
+ 31S  cL $C{+2}S=0.002 {ILE}                                                    
  31S  cL $E(res)=263.6 keV {I3}                                                 
  31S  cL $|s|<0.018 mb                                                          
- 31S   L 6541.9    4   7/2+                               [2]    0.0059   LEx  S
+ 31S   L 6541.9    4   7/2+                               [2]               x  S
+ 31S  cL $C{+2}S=0.0059 {ILE}                                                   
  31S  cL $E(res)=411.3 keV {I5}                                                 
  31S  cL $|s|<0.037 mb                                                          
- 31S   L 6583.1    20  (7/2)                              [3]    0.007    LEx  S
+ 31S   L 6583.1    20  (7/2)                              [3]               x  S
+ 31S  cL $C{+2}S=0.007 {ILE}                                                    
  31S  cL $E(res)=452.5 keV {I20}                                                
  31S  cL $|s|<0.027 mb                                                          
 
@@ -17236,16 +17566,18 @@
  31S 4c  Target={+9}Be placed at target position of the S800 spectrograph.      
  31S 5c  Measured E|g, I|g, (particle)|g coin with the segmented                
  31S 6c  Ge-detector array (SeGA) consisting of 32-fold segmented Ge detectors. 
- 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL S$Values are upper limits                                              
  31S  cL J$From the Adopted Levels                                              
- 31S   L  0             1/2+                                     0.85     21    
+ 31S   L  0             1/2+                                                    
+ 31S  cL $C{+2}S=0.85 {I21}                                                     
  31S  cL $|s |<12 mb {I3}, 11 mb {I3} from momentum distribution                
  31S  cL $Inclusive |s=36 mb {I4}                                               
- 31S   L  1249     7    3/2+                                     1.22     20    
+ 31S   L  1249     7    3/2+                                                    
+ 31S  cL $C{+2}S=1.22 {I20}                                                     
  31S  cL $|s |<12 mb {I2}                                                       
  31S   G  1249     7                                                            
- 31S   L  2242     9    5/2+                                     1.28     32    
+ 31S   L  2242     9    5/2+                                                    
+ 31S  cL $C{+2}S=1.28 {I32}                                                     
  31S  cL $|s |<12 mb {I3}                                                       
  31S   G  2242     9                                                            
 
@@ -17818,8 +18150,6 @@
  31S 5c  range of 0.08 to 0.25 GK.                                              
  31S  c  J|p({+31}P g.s.)=1/2+                                                  
  31S  c  Data for levels below 6700 were presented in 2007Wr01                  
- 31S  CL L$LABEL=L{-min}                                                        
- 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL L$For levels above 6700 values correspond to minimum proton orbital    
  31S 2cL angular momentum deduced from Legendre polynomial fit (using minimum   
  31S 3cL terms in the polynomial) of (t)(p)(|q) correlations,                   
@@ -18116,7 +18446,6 @@
  31S  cL E(A)$From 1966Aj01 only                                                
  31S  cL J(T)$From L-transfer and Ay(|q) (1981Ba27). However, fits to           
  31S 2cL analyzing powers are poor.                                             
- 31S  CL S$LABEL=S                                                              
  31S  cL S$Values are from 1999Ve09, unless otherwise stated. 1981Ba27          
  31S 2cL deduced spectroscopic factors derived from a CCBA analysis. Assuming   
  31S 3cL s{-1/2}, p{-3/2}, d{-5/2}, f{-7/2}, g{-9/2} orbitals for L=0,1,2,3,4   
@@ -18404,23 +18733,35 @@
  31S  cL L$From comparison of angular distributions with those calculated from  
  31S 2cL DWBA analysis. The DWBA fits are acceptable in most cases.             
  31S  cL J$From L(p,t)=0 or 0+2 (1979Na07) from 3/2+ target                     
- 31S  CL S$LABEL=|e                                                             
  31S  cL S$The factor |e in 1979Na07 indicates ratio of experimental and        
  31S 2cL theoretical cross sections. See 1979Na07 for a detailed description.   
- 31S   L 0                                             2            1.27        
- 31S   L 1250      10  3/2+                            0(+2)        1.06        
- 31S   L 2230      10                                  2+4          0.97        
- 31S   L 3080      10                                  2            0.91        
- 31S   L 3280      10                                  2            1.09        
- 31S   L 3350      10                                  2            0.79        
- 31S   L 3440      10  3/2+                            0+2          0.91        
- 31S   L 4080      10                                  2+4          17.0        
- 31S   L 4200      10                                  2            2.79        
- 31S   L 4530      10  3/2+                            0            0.79        
- 31S   L 4580      10                                  2            3.48        
- 31S   L 4730      10                                  2            0.58        
+ 31S   L 0                                             2                        
+ 31S  cL $|e=1.27                                                               
+ 31S   L 1250      10  3/2+                            0(+2)                    
+ 31S  cL $|e=1.06                                                               
+ 31S   L 2230      10                                  2+4                      
+ 31S  cL $|e=0.97                                                               
+ 31S   L 3080      10                                  2                        
+ 31S  cL $|e=0.91                                                               
+ 31S   L 3280      10                                  2                        
+ 31S  cL $|e=1.09                                                               
+ 31S   L 3350      10                                  2                        
+ 31S  cL $|e=0.79                                                               
+ 31S   L 3440      10  3/2+                            0+2                      
+ 31S  cL $|e=0.91                                                               
+ 31S   L 4080      10                                  2+4                      
+ 31S  cL $|e=17.0                                                               
+ 31S   L 4200      10                                  2                        
+ 31S  cL $|e=2.79                                                               
+ 31S   L 4530      10  3/2+                            0                        
+ 31S  cL $|e=0.79                                                               
+ 31S   L 4580      10                                  2                        
+ 31S  cL $|e=3.48                                                               
+ 31S   L 4730      10                                  2                        
+ 31S  cL $|e=0.58                                                               
  31S   L 4860      10                                                           
- 31S   L 6268      10  3/2+                            0            0.91        
+ 31S   L 6268      10  3/2+                            0                        
+ 31S  cL $|e=0.91                                                               
  31S 2 L ISPIN=3/2                                                              
  31S  cL E$lowest T=3/2 state (1979Na07)                                        
  31S   L 6380      10                                                           
@@ -18547,7 +18888,6 @@
  31S  cL E$From {+31}P({+3}He,t), except that values for 6376.9 and 6393.3      
  31S 2cL were taken from literature by 2007Wr01 for calibration purpose.        
  31S 3cL Values above 6639 are from 2009Wr02.                                   
- 31S  CL S$LABEL=C{+2}S                                                         
  31S  cL L$As expected from other reactions and used as parameters for          
  31S 2cL analysis of (p,|g) reaction                                            
  31S  cL S$Calculated values from 2006Je03 used as parameters for               
@@ -18555,48 +18895,59 @@
  31S  cL J$From 2009Wr02                                                        
  31S   L 0            1/2+                                                      
  31S   L 6134      2  (3/2+:9/2+)                                               
- 31S   L 6160      3  5/2-                             1        0.02      CA    
+ 31S   L 6160      3  5/2-                             1                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=27.2 keV {I17}                                              
  31S  cL $|G{-p}=5.19|*10{+-34} keV, 4|*10{+-34} keV {I+53-4}.                  
  31S xcL |G{-|g}=1.5|*10{+-5} keV {i5}                                          
- 31S   L 6259      2  1/2+                             0,2      0.003     CA    
+ 31S   L 6259      2  1/2+                             0,2                      
+ 31S  cL $C{+2}S=0.003 {ICA}                                                    
  31S 2 L ISPIN=1/2                                                              
  31S  cL S$ for L=0. C{+2}S=0.015 if L=2                                        
  31S  cL $E{-p}(cm)=126.9 keV {I23}                                             
  31S  cL $|G{-p}=9.47|*10{+-14} keV, 7.1|*10{+-14} keV {I+89-66} for L=0,       
  31S 2cL 3.79|*10{+-15} keV, 2.5|*10{+-15} keV {I+31-15} for L=2.               
  31S xcL |G{-|g}=1.5|*10{+-4} keV                                               
- 31S   L 6283      2  3/2+                             0        0.00025   CA    
+ 31S   L 6283      2  3/2+                             0                        
+ 31S  cL $C{+2}S=0.00025 {ICA}                                                  
  31S 2 L ISPIN=3/2                                                              
  31S  cL $E{-p}(cm)=148.2 {I21}                                                 
  31S  cL $|G{-p}=2.08|*10{+-13} keV; |G{-|g}=1.5|*10{+-4} keV                   
- 31S   L 6327      2  (3/2-,7/2+)                      1        0.02      CA    
+ 31S   L 6327      2  (3/2-,7/2+)                      1                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=194.0 {I25}                                                 
  31S  cL $|G{-p}=5.41|*10{+-10} keV; |G{-|g}=1.5|*10{+-4} keV                   
- 31S   L 6357      2  (5/2+)                           2        0.044     CA    
+ 31S   L 6357      2  (5/2+)                           2                        
+ 31S  cL $C{+2}S=0.044 {ICA}                                                    
  31S  cL $E{-p}(cm)=223.8 {I25}                                                 
  31S  cL $|G{-p}=3.79|*10{+-10} keV, 1.9|*10{+-10} keV {I+22-11}.               
  31S xcL |G{-|g}=1.5|*10{+-4} keV                                               
- 31S   L 6376.9    5  9/2-                             3        0.02      CA    
+ 31S   L 6376.9    5  9/2-                             3                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=243.9 {I16}                                                 
  31S  cL $|G{-p}=1.34|*10{+-11} keV, 7.2|*10{+-12} keV {I+8-7}.                 
  31S xcL |G{-|g}=1.2|*10{+-4} keV {i4}                                          
- 31S   L 6393.3    5  11/2+                            4        0.10      CA    
+ 31S   L 6393.3    5  11/2+                            4                        
+ 31S  cL $C{+2}S=0.10 {ICA}                                                     
  31S  cL $E{-p}(cm)=260.3 {I16}                                                 
  31S  cL $|G{-p}=5.62|*10{+-12} keV, 1.24|*10{+-13} keV {I+13-12}.              
  31S xcL |G{-|g}=2.0|*10{+-5} keV {i8}                                          
- 31S   L 6400      3  (3/2-,5/2-,7/2+)                 2        0.10      CA    
+ 31S   L 6400      3  (3/2-,5/2-,7/2+)                 2                        
+ 31S  cL $C{+2}S=0.10 {ICA}                                                     
  31S  cL $E{-p}(cm)=266.4 {I27}                                                 
  31S  cL $|G{-p}=1.08|*10{+-8} keV; |G{-|g}=1.5|*10{+-4} keV                    
- 31S   L 6543      2  (3/2,5/2)-                       1        0.02      CA    
+ 31S   L 6543      2  (3/2,5/2)-                       1                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=410.1 {I25}                                                 
  31S  cL $|G{-p}=1.66|*10{+-5} keV, 1.02|*10{+-5} keV {I+36-26}.                
  31S xcL |G{-|g}=1.5|*10{+-4} keV                                               
- 31S   L 6585      2  (3/2,5/2,7/2)-                   1        0.02      CA    
+ 31S   L 6585      2  (3/2,5/2,7/2)-                   1                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=452.1 {I25}                                                 
  31S  cL $|G{-p}=4.78|*10{+-5} keV, 3.6|*10{+-5} keV {I+15-11}.                 
  31S xcL |G{-|g}=1.5|*10{+-4} keV                                               
- 31S   L 6639      3  9/2-                             3        0.02      CA    
+ 31S   L 6639      3  9/2-                             3                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=503.8 {I20}                                                 
  31S  cL $|G{-p}=1.70|*10{+-7} keV, 8.92|*10{+-8} keV {I44}.                    
  31S xcL |G{-|g}=3.3|*10{+-6} keV {i7}                                          
@@ -18608,11 +18959,13 @@
  31S  cL $E{-p}(cm)=616.0 {I25}                                                 
  31S  cL $|G{-p}/|G=0.57 {I+7-32}. |G{-p}=6.62|*10{+-4} keV {I10}.              
  31S xcL |G{-|g}=1.5|*10{+-4} keV                                               
- 31S   L 6796      25 (5/2+)                           2        0.10      CA    
+ 31S   L 6796      25 (5/2+)                           2                        
+ 31S  cL $C{+2}S=0.10 {ICA}                                                     
  31S  cL $E{-p}(cm)=663 {I25}                                                   
  31S  cL $|G{-p}=4.38|*10{+-4} keV, 1.31|*10{+-3} keV {I+50-38}.                
  31S xcL |G{-|g}=2.0|*10{+-4} keV                                               
- 31S   L 6833.4    3  11/2-                            5        0.02      CA    
+ 31S   L 6833.4    3  11/2-                            5                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=700.4 {I15}                                                 
  31S  cL $|G{-p}=2.88|*10{+-9} keV, |?10|*10{+-11} keV. |G{-|g}=5.4|*10{+-6}    
  31S xcL keV {i22}                                                              
@@ -18635,13 +18988,15 @@
  31S   L 7035.4    20  1/2+                            0                        
  31S  cL $E{-p}(cm)=902.4 {I25}                                                 
  31S  cL $|G{-p}/|G=1.00; |G{-|g}=2.0|*10{+-3} keV {i2}                         
- 31S   L 7038      4  5/2+                             2        0.10      CA    
+ 31S   L 7038      4  5/2+                             2                        
+ 31S  cL $C{+2}S=0.10 {ICA}                                                     
  31S  cL $E{-p}(cm)=905.0 {I43}                                                 
  31S  cL $|G{-p}=5.99|*10{+-3} keV; |G{-|g}=5.0|*10{+-4} keV                    
  31S   L 7053.0    20  (1/2-)                          1                       ?
  31S  cL $E{-p}(cm)=920.0 {I25}                                                 
  31S  cL $|G{-p}/|G=0.36 {I+15-33}; |G{-|g}=5.7|*10{+-4} keV {i11}              
- 31S   L 7112      25 (7/2-)                           3        0.02      CA    
+ 31S   L 7112      25 (7/2-)                           3                        
+ 31S  cL $C{+2}S=0.02 {ICA}                                                     
  31S  cL $E{-p}(cm)=979 {I25}                                                   
  31S  cL $|G{-p}=9.77|*10{+-5} keV; |G{-|g}=5.5|*10{+-4} keV                    
  31S   L 7156.5    17  (3/2+)                          0                        
