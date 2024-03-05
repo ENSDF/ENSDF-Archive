@@ -783,26 +783,26 @@
  49CA  L 5309        1/2               59 EV     34                             
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=0.15 {I6}                                      
  49CAX L XREF=AEF                                                               
- 49CA3 L WIDTHN=59 EV 5$WIDTHG=0.15 EV 6$%N=99.75 10$%G=0.25 10                 
+ 49CA3 L WIDTHN=59 EV 5$WIDTHG=0.15 EV 6$%N=99.75 10$%IT=0.25 10                
  49CAF L FLAG=FH                                                                
  49CA  L 5378        9/2+                                                       
  49CAX L XREF=F                                                                 
  49CA  L 5443.9      1/2-              2.5 KEV   +36-25                         
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=0.3 {I3}                                       
  49CAX L XREF=E                                                                 
- 49CA3 L WIDTHN=2.5 KEV 3$WIDTHG=0.3 EV 3$%N=99.988 12$%G=0.012                 
+ 49CA3 L WIDTHN=2.5 KEV 3$WIDTHG=0.3 EV 3$%N=99.988 12$%IT=0.012                
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=12 {I}                                         
  49CAF L FLAG=EI                                                                
  49CA  L 5539.5      3/2-              3.3 KEV   18                             
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=1.6 {I6}                                       
  49CAX L XREF=E                                                                 
- 49CA3 L WIDTHN=3.3 KEV 2$WIDTHG=0.8 EV 3$%N=99.976 8$%G=0.024 8                
+ 49CA3 L WIDTHN=3.3 KEV 2$WIDTHG=0.8 EV 3$%N=99.976 8$%IT=0.024 8               
  49CAF L FLAG=EI                                                                
  49CA  L 5553        GE 5/2            0.38 KEV  GE                             
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=1.5 {I4}                                       
  49CAX L XREF=EF                                                                
  49CA2 L WIDTHN=0.38 KEV 8$WIDTHG=0.5 EV 1                                      
- 49CA3 L %N GE 99.87 5$%G LE 0.13 5                                             
+ 49CA3 L %N GE 99.87 5$%IT LE 0.13 5                                            
  49CAF L FLAG=FH                                                                
  49CA  L 5568        1/2-                                                       
  49CAX L XREF=A(*)F                                                             
@@ -811,7 +811,7 @@
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=2.5 {I10}                                      
  49CA cL J         |p=(+) from (n,x),(n,|g) discrepant                          
  49CAX L XREF=A(*)E                                                             
- 49CA3 L WIDTHN=4.3 KEV 4$WIDTHG=2.5 EV 10$%N=99.942 24$%G=0.058                
+ 49CA3 L WIDTHN=4.3 KEV 4$WIDTHG=2.5 EV 10$%N=99.942 24$%IT=0.058               
  49CA cL $g|G{-n}|G{-|g}/|G (eV)=24 {I}                                         
  49CAF L FLAG=EIL                                                               
  49CA  L 5612                                                                   
@@ -2209,7 +2209,7 @@
  49SC3 L XREF=DG(*)                                                             
  49SC4 L WIDTHP=1.2 KEV 3$WIDTHN=0.32 KEV 8$WIDTHG=4.8 EV 5                     
  49SC cL WIDTHG    From (p,X|g) IAR: {+49}Ca g.s.                               
- 49SC5 L %P=79 6$%N=21 14$%G=0.31 7                                             
+ 49SC5 L %P=79 6$%N=21 14$%IT=0.31 7                                            
  49SCF L FLAG=AJK                                                               
  49SC  G 4333.1    5 44.4    14 D+Q                                             
  49SCF G FL=7228.8                                                              
@@ -4065,7 +4065,7 @@
  49TI cL T         from DSAM in (|a,3n|g)                                       
  49TI2 L XREF=DEO                                                               
  49TI  G 1092.0    5 100        D+Q                                             
- 49TI3cG $ 0.03|<|d|<0.12                                                       
+ 49TI cG $ 0.03|<|d|<0.12                                                       
  49TI cG M,MR      from |g(|q) in (|a,3n|g)                                     
  49TIF G FLAG=BD                                                                
  49TI  L 4433.26    43/2-                                                       
@@ -4310,8 +4310,8 @@
  49TI3cL confirming assignment                                                  
  49TI3 L WIDTHG=2.04 EV 42$WIDTHN=0.25 EV 5$WIDTHG0=0.353 EV 31                 
  49TI cL WIDTHG,WIDTHN,WIDTHG0$from (|g,|g'),(|g,n)                             
- 49TI4 L %G=89.1 28$%N=10.9 28                                                  
- 49TI cL %G,%N     From |G{-n} and |G{-|g}                                      
+ 49TI4 L %IT=89.1 28$%N=10.9 28                                                 
+ 49TI cL %IT,%N     From |G{-n} and |G{-|g}                                     
  49TI cL           726, L=4, neutron group to {+48}Ti g.s.                      
  49TI  G 4374      3   4.0   8 D,E2                                             
  49TIF G FL=4506.9                                                              
@@ -7203,7 +7203,7 @@
  49V   L 7745.0      3/2-              8.9 EV    30                             
  49V  cL J         3/2 from |g(|q) in (p,|g). E2+M3 |g to 7/2-                  
  49V X L XREF=EF(*)                                                             
- 49V 2 L ISPIN=5/2$WIDTHP=8 EV 3$WIDTHG=0.88 EV 25$%P=90 4$%G=10 4              
+ 49V 2 L ISPIN=5/2$WIDTHP=8 EV 3$WIDTHG=0.88 EV 25$%P=90 4$%IT=10 4             
  49V F L FLAG=IO                                                                
  49V   G 3111        22.2      D,E2                                             
  49V F G FLAG=M                                                                 
@@ -7256,7 +7256,7 @@
  49V   L 7750        3/2-              6.7 EV    20                             
  49V  cL J         3/2 from |g(|q) in (p,|g). E2(+M3) |g to 7/2-                
  49V X L XREF=EF(*)                                                             
- 49V 2 L ISPIN=5/2$WIDTHP=6 EV 2$WIDTHG=0.70 EV 20$%P=90 4$%G=10 4              
+ 49V 2 L ISPIN=5/2$WIDTHP=6 EV 2$WIDTHG=0.70 EV 20$%P=90 4$%IT=10 4             
  49V F L FLAG=IO                                                                
  49V   G 3116        6.7       D,E2                                             
  49V F G FLAG=M                                                                 
@@ -7439,7 +7439,7 @@
  49V X L XREF=EF                                                                
  49V  cL J         1/2-,3/2,5/2+ from D,E2 |g's to 5/2- and 1/2+. (1/2) from |g 
  49V 2cL isotropy to 3/2-                                                       
- 49V 2 L ISPIN=5/2$WIDTHP=50 EV 15$WIDTHG=2.5 EV 7$%P=95.2 19$%G=4.8 19         
+ 49V 2 L ISPIN=5/2$WIDTHP=50 EV 15$WIDTHG=2.5 EV 7$%P=95.2 19$%IT=4.8 19        
  49V F L FLAG=IO                                                                
  49V   G 3456        3.1       (E2(+M3)) 0.0012  LT                             
  49V 3 G BE2W=12                                                                
