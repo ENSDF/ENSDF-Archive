@@ -2437,6 +2437,7 @@
 
 181HF    180HF(D,PG)                   2002GU13                  05NDS    200601
 181HF  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181HF  H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 181HF c  2002Gu13: {+180}Hf(d,p|g), E=12.4 MeV. 94.3% enriched HfO{-2} target;  
 181HF2c  Measured E|g, I|g, |g|g; Compton-suppressed Ge detectors               
 181HF cG E,RI$From 2002Gu13                                                     
@@ -2447,9 +2448,12 @@
 181HF cL J$Assigned by the authors of 2002Gu13 based on |g|g-coin. information  
 181HF2cL and band structures.                                                   
 181HF3cL J|p assignments agree with those in the adopted levels.                
-181HF CL BAND(A,a)$ |n1/2[510]                                                  
-181HF CL BAND(B,b)$ |n3/2[512]                                                  
-181HF CL BAND(C,c)$ |n7/2[503]                                                  
+181HF CL BAND(A)$ |n1/2[510]                                                    
+181HF CL BAND(a)$ |n1/2[510]                                                    
+181HF CL BAND(B)$ |n3/2[512]                                                    
+181HF CL BAND(b)$ |n3/2[512]                                                    
+181HF CL BAND(C)$ |n7/2[503]                                                    
+181HF CL BAND(c)$ |n7/2[503]                                                    
 181HF cL E(D)$Possible member of the |n9/2[624] band                            
 181HF PN                                                                     6  
 181HF  G  205.4     1                                                       P   
@@ -3005,6 +3009,7 @@
 
 181TA    ADOPTED LEVELS, GAMMAS                                  05NDS    200601
 181TA  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181TA  H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 181TA c  Other Reactions:                                                       
 181TA c  {+180}Hf(p,|g): 1987Ra23                                               
 181TA c  {+181}Ta(e,e),{+181}Ta(e,e'),{+181}Ta(e,e'|g):                         
@@ -3040,10 +3045,10 @@
 181TA cL E$From least-squares fit (by evaluator) to E|g's.                      
 181TA cL J$Spin and parity assignments are based on assumed rotational band     
 181TA2cL structure. Specific arguments are given to individual levels.          
-181TA CL BAND(F,f)$ K|p=(19/2+), |p9/2[514]|n(1/2[510]9/2[624]).                
+181TA CL BAND(F)$ K|p=(19/2+), |p9/2[514]|n(1/2[510]9/2[624]).                  
 181TA2cL Rotational parameters: A=9.62, B=2.45,                                 
 181TA3cL fit to levels J=(19/2+) to (25/2+).                                    
-181TA CL BAND(E,e)$ K|p=15/2-, |p7/2[404]|n(1/2[510]9/2[624]).                  
+181TA CL BAND(E)$ K|p=15/2-, |p7/2[404]|n(1/2[510]9/2[624]).                    
 181TA2cL Rotational parameters: A=10.3, B=2.5,                                  
 181TA3cL fit to levels J=(15/2) to (21/2).                                      
 181TA CL BAND(C)$ 9/2[514], |a=-1/2                                             
@@ -3405,7 +3410,7 @@
 181TA cL J$|g to 9/2+ and 11/2+, band structure                                 
 181TA  G  1262                                                                  
 181TA  G  1427                                                                  
-181TA  L     1583.810 (17/2)                                                e   
+181TA  L     1583.810 (17/2)                                                E   
 181TAX L XREF=I                                                                 
 181TA  G       181                                                              
 181TAF G FL=1403.2                                                              
@@ -3477,7 +3482,7 @@
 181TAX L XREF=G                                                                 
 181TA cL J$|g to 13/2+, band structure                                          
 181TA  G  1506                                                                  
-181TA  L     2014.712(21/2)                                                 e   
+181TA  L     2014.712(21/2)                                                 E   
 181TAX L XREF=I                                                                 
 181TA  G       227                                                              
 181TAF G FL=1787.6                                                              
@@ -3563,7 +3568,7 @@
 181TA  G   2519       100                                                   D   
 181TA  L 2525.7                                                                 
 181TAX L XREF=C                                                                 
-181TA  L     2533.715(25/2)                                                 e   
+181TA  L     2533.715(25/2)                                                 E   
 181TAX L XREF=I                                                                 
 181TA  G       519                                                              
 181TA  L 2570                                                                   
@@ -3682,7 +3687,7 @@
 181TA cL T$from {+176}Yb({+11}B,|a2n|g) (1998Sa60)                              
 181TA cL $This level feeds 1402 level through, as yet, unidentified             
 181TA2cL transitions of x<50.                                                   
-181TA  L   1617.2+X 8(21/2+)                                                f   
+181TA  L   1617.2+X 8(21/2+)                                                F   
 181TAX L XREF=I                                                                 
 181TA  G       213                                                              
 181TAF G FL=1403.2+X                                                            
@@ -3691,7 +3696,7 @@
 181TA  G       236                                                              
 181TA  G       450                                                              
 181TAF G FL=1403.2+X                                                            
-181TA  L   2113.0+X 8(25/2+)                                                f   
+181TA  L   2113.0+X 8(25/2+)                                                F   
 181TAX L XREF=I                                                                 
 181TA  G       260                                                              
 181TA  G       496                                                              
@@ -4755,6 +4760,7 @@
 
 181W     ADOPTED LEVELS, GAMMAS                                  05NDS    200601
 181W   H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181W   H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 181W  d  For experimental data from the datasets indicated by @ see 1984Fi19 or 
 181W 2d  the Evaluated Nuclear Structure Data File (ENSDF).                     
 181W  c  Other Reactions:                                                       
@@ -4789,21 +4795,21 @@
 181W 2cL A=10.5, B=3.7, fit to levels J=9/2+ to 21/2+.                          
 181W  CL BAND(a)   9/2(624), |a=-1/2.                                           
 181W 2cL A=10.6, B=3.4, fit to levels J=11/2+ to 23/2+.                         
-181W  CL BAND(B,b)   5/2(512).                                                  
+181W  CL BAND(B)   5/2(512).                                                    
 181W 2cL A=16.3, B=-51, fit to levels J=5/2- to (11/2-).                        
-181W  CL BAND(C,c)   1/2(521).                                                  
+181W  CL BAND(C)   1/2(521).                                                    
 181W 2cL A=14.8, a=0.49, fit to levels J=1/2- to 7/2-.                          
 181W  CL BAND(D)   7/2(514), |a=-1/2.                                           
 181W 2cL A=13.5, B=-3.4, fit to levels J=7/2- to 19/2-.                         
 181W  CL BAND(d)   7/2(514), |a=+1/2.                                           
 181W 2cL A=13.6, B=-4.8, fit to levels J=9/2- to 21/2-.                         
-181W  CL BAND(E,e)   1/2(510).                                                  
+181W  CL BAND(E)   1/2(510).                                                    
 181W 2cL A=14.4, a=0.55, fit to levels J=1/2- to (7/2-).                        
-181W  CL BAND(F,f)   7/2(503).                                                  
+181W  CL BAND(F)   7/2(503).                                                    
 181W 2cL A=16.4, B=-25, fit to levels J=7/2-, (9/2-), (11/2-).                  
-181W  CL BAND(G,g)   3/2(512).                                                  
+181W  CL BAND(G)   3/2(512).                                                    
 181W 2cL A=17.6, fit to levels J=3/2- to (7/2-).                                
-181W  CL BAND(H,h)   7/2(633).                                                  
+181W  CL BAND(H)   7/2(633).                                                    
 181W 2cL A=3.97, B=30, fit to levels J=7/2+. (9/2+), (13/2+).                   
 181W  CL BAND(J)   K=23/2 band, |a=-1/2.                                        
 181W  CL BAND(j)   K=23/2 band, |a=+1/2.                                        
@@ -4821,7 +4827,7 @@
 181W  cL T$unweighted average of 120.95 d {I2} (1973My02) and 121.53 d {I9}     
 181W 2cL (1972Em01). Other measurements: 1969GuZW, 1961Go38.                    
 181W 2 L %EC=100                                                                
-181W   L 113.40    14 11/2+                                                 a   
+181W   L 113.40    14 11/2+                                                 A   
 181W X L XREF=ABD                                                               
 181W  cL J$M1 |g to 9/2+, E3 |g from 5/2-                                       
 181W   G 113.30    19 100      M1                         3.42                  
@@ -4856,14 +4862,14 @@
 181W  cL J$L=3 in (d,p)+(d,t), |g to 9/2+                                       
 181W   G 43.5       2 100    14 M1+E2     0.10    3       11.211                
 181W   G 409.0      3 53      9                                                 
-181W   L 414.3      4 15/2+                                                 a   
+181W   L 414.3      4 15/2+                                                 A   
 181W X L XREF=B                                                                 
 181W  cL J$E2 to 11/2+, rotational band member.                                 
 181W   G 163.5        95     13 D                                           B   
 181W F G FLAG=G                                                                 
 181W   G 301.0        100    14 E2                      0.085                   
 181W F G FLAG=BQ                                                                
-181W   L 450.12    16 3/2-                                                  c   
+181W   L 450.12    16 3/2-                                                  C   
 181W X L XREF=AD                                                                
 181W  cL J$M1+E2 |g to 1/2-, rotational band member.                            
 181W   G 65.0       2 100       M1+E2     0.33    4        5.0 5            A   
@@ -4871,7 +4877,7 @@
 181W X L XREF=ACD                                                               
 181W  cL J$L=0 in (p,t).                                                        
 181W   G 72.7       2 100       M1                       12.35              A   
-181W   L 475.60    14 7/2-                                                  b   
+181W   L 475.60    14 7/2-                                                  B   
 181W X L XREF=ABD                                                               
 181W  cL J$L=3 in (d,p)+(d,t), |g to 9/2+                                       
 181W   G 109.89    19 100    14 M1+E2     0.38    7       3.61                  
@@ -4881,12 +4887,12 @@
 181W  cL J$L=3 in (d,p)+(d,t), E2 |g to 1/2-                                    
 181W   G 38.1       2  35     9 M1                       14.20              A   
 181W   G 103.1      2 100    39 E2                        3.52              A   
-181W   L 528.6      5 9/2-                                                  d   
+181W   L 528.6      5 9/2-                                                  D   
 181W X L XREF=BD                                                                
 181W  cL J$L|>5 from (d,p)+(d,t), rotational band member                        
 181W   G 119.4        100         [M1]                    2.94              B   
 181W F G FLAG=G                                                                 
-181W   L 529.42    16 3/2-                                                  e   
+181W   L 529.42    16 3/2-                                                  E   
 181W X L XREF=AD                                                                
 181W  cL J$M1 |g to 1/2- M1+E2 |g to 5/2-                                       
 181W   G 71.7       2  30    12 M1+E2     0.29    +6-4   13.05              A   
@@ -4915,7 +4921,7 @@
 181W F G FLAG=G                                                                 
 181W   G 243.5        100    20 Q                                           B   
 181W F G FLAG=G                                                                 
-181W   L 643.03    16 7/2-                                                  c   
+181W   L 643.03    16 7/2-                                                  C   
 181W X L XREF=AD                                                                
 181W  cL J$L=3, |>5 in (d,p)+(d,t), rotational band member                      
 181W   G 154.4      2 100    39 E2                       0.766              A   
@@ -4936,7 +4942,7 @@
 181W F G FL=528.6                                                               
 181W   G 265.9        100    14 Q                                           B   
 181W F G FLAG=G                                                                 
-181W   L 715         (7/2-)                                                 e   
+181W   L 715         (7/2-)                                                 E   
 181W X L XREF=CD                                                                
 181W  cL J$L=3 in (d,p)+(d,t). Predicted to occur at 727 keV by 3/2[512] band   
 181W 2cL parameters derived from the lower members.                             
@@ -4951,7 +4957,7 @@
 181W   G 316.7      3 0.45   15 [E2]                    0.0730              A   
 181W   G 340.8      3 0.19    7 [M1]                    0.1600              A   
 181W   G 360.7      3 100    20 M1+E2      1.4    +20-7   0.08 3            A   
-181W   L 761.7      4 (11/2-)                                               b   
+181W   L 761.7      4 (11/2-)                                               B   
 181W X L XREF=B                                                                 
 181W  cL J$|g's to 7/2-,9/2-, rotational band member,                           
 181W 2cL may be the |?777-keV level seen in (d,p)+(d,t) with L|>5.              
@@ -4962,26 +4968,26 @@
 181W   L 784        5                                                           
 181W X L XREF=CD                                                                
 181W  cL J$L|>5 from (d,t)                                                      
-181W   L 805.3      4 (9/2-)                                                f   
+181W   L 805.3      4 (9/2-)                                                F   
 181W X L XREF=B                                                                 
 181W  cL J$|g to 7/2-, rotational band member                                   
 181W   G 143.1        100       [M1]                     1.758              B   
 181W F G FLAG=G                                                                 
-181W   L 807.51    16 5/2-                                                  g   
+181W   L 807.51    16 5/2-                                                  G   
 181W X L XREF=ACD                                                               
 181W  cL J$M1 |g to 7/2-, E1 |g from 3/2+                                       
 181W   G 164.6      2 9       4 M1+E2     0.8     AP     0.961              A   
 181W   G 331.9      3 100    28 M1                      0.1717              A   
 181W   G 398.0      3 48     12 M1                      0.1060              A   
 181W   G 441.8      3 78     39 (M1)                    0.0805              A   
-181W   L 814.2      5 19/2+                                                 a   
+181W   L 814.2      5 19/2+                                                 A   
 181W X L XREF=B                                                                 
 181W  cL J$E2 to 15/2+, rotational band member                                  
 181W   G 214.7        42      6 D                                           B   
 181W F G FLAG=G                                                                 
 181W   G 400.0        100    14 E2                      0.0377                  
 181W F G FLAG=BQ                                                                
-181W   L 848.2      513/2-                                                  d   
+181W   L 848.2      513/2-                                                  D   
 181W X L XREF=B                                                                 
 181W  cL J$Q to 9/2-, rotational band member.                                   
 181W   G 172.9        19      3 (D)                                         B   
@@ -5001,7 +5007,7 @@
 181W  cL J$rotational band member                                               
 181W   G 170.0        100       (D)                                         B   
 181W F G FLAG=G                                                                 
-181W   L 993.5      3 (9/2)+                                                h   
+181W   L 993.5      3 (9/2)+                                                H   
 181W X L XREF=AD                                                                
 181W  cL J$M1 to 11/2+, J>9/2 unlikely to be indirectly fed following           
 181W 2cL |e feeding from 5/2+ parent.                                           
@@ -5035,7 +5041,7 @@
 181W  cL J$E2 |g to 9/2+, |g to 11/2+, M1 |g from (5/2+).                       
 181W   G 973.2      4 24      8                                             A   
 181W   G 1086.6     5 100    25 E2                     0.00385              A   
-181W   L 1124        (13/2+)                                                h   
+181W   L 1124        (13/2+)                                                H   
 181W X L XREF=D                                                                 
 181W  cL J$probable L=6 in ({+3}He,|a), probable rotational band member.        
 181W   L 1188.33   18 3/2-                                                      
@@ -5063,7 +5069,7 @@
 181W   G 883.2      4 38     13 M1                     0.01369              A   
 181W   L 1262       5                                                           
 181W X L XREF=C                                                                 
-181W   L 1268.2     6 17/2-                                                 d   
+181W   L 1268.2     6 17/2-                                                 D   
 181W X L XREF=B                                                                 
 181W  cL J$|g's to 13/2-, 15/2-, rotational band member.                        
 181W   G 221.9        39      6 [M1]                     0.514              B   
@@ -5080,7 +5086,7 @@
 181W   L 1274         5/2-,7/2-                                                 
 181W X L XREF=D                                                                 
 181W  cL J$L=3 in (d,p)+(d,t)                                                   
-181W   L 1310.2     6 23/2+                                                 a   
+181W   L 1310.2     6 23/2+                                                 A   
 181W X L XREF=B                                                                 
 181W  cL J$Q to 19/2+, rotational band member.                                  
 181W   G 271.2        24      5  D                                          B   
@@ -5199,7 +5205,7 @@
 181W   G 91.8         100       (E1)                   0.472                B   
 181W F G FLAG=G                                                                 
 181W F G FL=1653.1                                                              
-181W   L 1777.2     8 21/2-                                                 d   
+181W   L 1777.2     8 21/2-                                                 D   
 181W X L XREF=B                                                                 
 181W  cL J$rotational band member                                               
 181W   G 509.0        100                                                   B   
@@ -5208,7 +5214,7 @@
 181W  cL J$L=0 in (d,t)+(d,p); however, L=0 in (p,t) leads to |p=-              
 181W   L 1892       5                                                           
 181W X L XREF=C                                                                 
-181W   L 1899.3     7 27/2+                                                 a   
+181W   L 1899.3     7 27/2+                                                 A   
 181W X L XREF=B                                                                 
 181W  cL J$stretched E2 |g to 23/2+, rotational band member.                    
 181W   G 339.1        14      3                                             B   
@@ -5216,7 +5222,7 @@
 181W F G FLAG=G                                                                 
 181W   L 1945       5                                                           
 181W X L XREF=C                                                                 
-181W   L 1994.9    11 (25/2-)                                               j   
+181W   L 1994.9    11 (25/2-)                                               J   
 181W  cL J$rotational band member                                               
 181W X L XREF=E                                                                 
 181W   G 250                                                                H   
@@ -5242,13 +5248,13 @@
 181W   G 276                                                                H   
 181W   G 526                     E2                     0.0188                  
 181W F G FLAG=HQ                                                                
-181W   L    2569.9 12 (29/2-)                                               j   
+181W   L    2569.9 12 (29/2-)                                               J   
 181W X L XREF=E                                                                 
 181W  cL J$rotational band member                                               
 181W   G 299                                                                H   
 181W   G 575                     E2                     0.0151                  
 181W F G FLAG=HQ                                                                
-181W   L 2577.4     9 31/2+                                                 a   
+181W   L 2577.4     9 31/2+                                                 A   
 181W X L XREF=B                                                                 
 181W  cL J$rotational band member                                               
 181W   G 678.1        100                                                   B   
@@ -5263,7 +5269,7 @@
 181W   G 321                                                                H   
 181W   G 620                     E2                     0.0127                  
 181W F G FLAG=HQ                                                                
-181W   L    3231.9 14 (33/2-)                                               j   
+181W   L    3231.9 14 (33/2-)                                               J   
 181W X L XREF=E                                                                 
 181W  cL J$rotational band member                                               
 181W   G 341                                                                H   
@@ -5693,6 +5699,7 @@
 
 181W     136XE(48CA,3NG)               1992YEZW                  05NDS    200601
 181W   H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181W  h TYp=err; aut=e.ricard; dat=29-feb-2024; com=fixed band assignment       
 181W  c  1992YeZW: E=55 MeV.  Measured E|g, |g|g and lifetimes using            
 181W 2c  TESSA3 array.                                                          
 181W  cG E(A)$From level energy difference                                      
@@ -5701,7 +5708,8 @@
 181W  cL J$From |g|g-BGO coincidence information and band structures,           
 181W 2cL unless otherwise as noted.                                             
 181W  CL BAND(A)$ 9/2[624] GS band                                              
-181W  CL BAND(B,b)$ Band based on 23/2                                          
+181W  CL BAND(B)$ Band based on 23/2                                            
+181W  CL BAND(b)$ Band based on 23/2                                            
 181W  cL E(E)$1992YeZW established the level structure                          
 181W 2cL based on the already known ground state band up to the 1560 level,     
 181W 3cL the evaluator has taken the energies from the adopted levels,          
@@ -5792,6 +5800,7 @@
 
 181W     179HF(A,2NG),180HF(A,3NG)     1973LI17                  05NDS    200601
 181W   H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181W   H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 181W  c  1973Li17: {+179}Hf(|a,2n|g), {+180}Hf(|a,3n|g), E(|a)=29-43 MeV;       
 181W 2c  enriched targets; Ge(Li) detector system; measured                     
 181W 3c  |s(E|a, E|g, |q(|g)), |a|g-delay, |g|g-coin.; deduced band structures. 
@@ -5814,10 +5823,14 @@
 181W  cL E$From level diagram in 1973Li17                                       
 181W  cL J$From |g|g-coin and band structures.                                  
 181W  cL T$From delayed |a|g-coin.                                              
-181W  CL BAND(F,f)$5/2-[512] band                                               
-181W  CL BAND(s,S)$7/2-[503] band                                               
-181W  CL BAND(G,g)$9/2+[624] ground state band                                  
-181W  CL BAND(B,b)$7/2-[514] band.                                              
+181W  CL BAND(F)$5/2-[512] band                                                 
+181W  CL BAND(f)$5/2-[512] band                                                 
+181W  CL BAND(s)$7/2-[503] band                                                 
+181W  CL BAND(S)$7/2-[503] band                                                 
+181W  CL BAND(G)$9/2+[624] ground state band                                    
+181W  CL BAND(g)$9/2+[624] ground state band                                    
+181W  CL BAND(B)$7/2-[514] band.                                                
+181W  CL BAND(b)$7/2-[514] band.                                                
 181W 2cL Members of this rotational band are not well supported by              
 181W 3cL coincidence data. No coincidences connect M1 or E2 |g's.               
 181W  cL E(C)$Transition intensity through level cannot be balanced             
@@ -13639,6 +13652,7 @@
 
 181PT    ADOPTED LEVELS, GAMMAS                                  05NDS    200601
 181PT  H TYP=FUL$AUT=S. -C. WU$CIT=NDS 106, 367 (2005)$CUT=31-Aug-2005$         
+181PT  H TYP=ERR$AUT=E.RICARD$DAT=29-FEB-2024$COM=fixed band assignment         
 181PT  Q -6503     258010    193.69E3  3 5150    6     2012WA38                 
 181PT cQ $Note: Current evaluation has used the following Q record              
 181PT2cQ $   -6503  {I25}   8010 {I18}   3686 {I26}   5150  {I5}    2003Au03    
@@ -13649,7 +13663,7 @@
 181PT cL J         Values given without comment are based on band structure and 
 181PT3cL transition multipolarities deduced in ({+40}Ar,3n|g).                  
 181PT cG E,RI,M    From {+181}Au |e decay, except as noted.                     
-181PT CL BAND(A,a) 1/2[521] band, |a=+1/2 (1990De03).                           
+181PT cL $Band(|a) 1/2[521] band, |a=+1/2 (1990De03).                           
 181PT2cL Band parameters: A=14.8, B=-10.8, a=+0.79 (J=1/2,3/2,5/2,7/2,9/2       
 181PT3cL members).                                                              
 181PT CL BAND(B)   5/2[512] BAND (1990De03).                                    
@@ -13695,7 +13709,7 @@
 181PTxcL (1993Me13).                                                            
 181PT cL           <r{+2}>{+1/2}=5.400 fm 4 for {+181}Pt based on               
 181PT2cL a global fit to charge radius data for all nuclides (2004An14).        
-181PT  L      79.41 73/2-                                                   a   
+181PT  L      79.41 73/2-                                                   A   
 181PTX L XREF=ABC                                                               
 181PT  G      79.40 9   100     [M1,E2]                  13.4 1             V   
 181PT  L      93.93 7 5/2-                                                  A   
@@ -13743,7 +13757,7 @@
 181PTB G BE1W=5.3E-6 12                                                         
 181PT  G     159.42 9    100 15  (E1)                    0.125              V   
 181PTB G BE1W=1.8E-7 4                                                          
-181PT  L     278.09 9   7/2-                                                a   
+181PT  L     278.09 9   7/2-                                                A   
 181PTX L XREF=AB                                                                
 181PT  G   184.36  12   14.7 22 M1(+E2)  1.3     LE    0.98   23            V   
 181PT cG RI        weighted average of 14.2 {I23} in |e decay and 24 {I10} in   
@@ -13810,7 +13824,7 @@
 181PT  G      162.2 2      17 3 (M1)                                        Z   
 181PTF G FL=380.11                                                              
 181PT  G      307.3 2     100 4 (E2)                                        Z   
-181PT  L     572.4922  11/2-                                                a   
+181PT  L     572.4922  11/2-                                                A   
 181PTX L XREF=AB                                                                
 181PT  G     294.4  2   100      (E2)                  0.105                Z   
 181PT  L     597.5910   (5/2)-                                              G   
@@ -13979,7 +13993,7 @@
 181PT cL J         E1 1159|g from J|p|<5/2- 2101; E2(+M1) 656|g to              
 181PT2cL (7/2)+ 287.                                                            
 181PT  G      656.3 1   100     E2(+M1)  3.2     GE                             
-181PT  L      949.4 3 15/2-                                                 a   
+181PT  L      949.4 3 15/2-                                                 A   
 181PTX L XREF=B                                                                 
 181PT  G      376.9 2   100                                                 X   
 181PT  L     965.6612  +                                                        
@@ -14081,7 +14095,7 @@
 181PT cL J         642|g to 1/2-,3/2- 729.                                      
 181PT  G      642.2 3     22 AP                                                 
 181PT  G      709.8 3    100 15                                                ?
-181PT  L     1397.4 4 19/2-                                                 a   
+181PT  L     1397.4 4 19/2-                                                 A   
 181PTX L XREF=B                                                                 
 181PT  G      448.0 2   100     (E2)                                        Z   
 181PT  L    1400.6718 (1/2,3/2,5/2-)                                            
@@ -14135,7 +14149,7 @@
 181PTX L XREF=B                                                                 
 181PT  G      255.2 2     18 11                                             Y   
 181PT  G      500.2 2     100 9 (E2)                                        Z   
-181PT  L     1905.5 4 23/2-                                                 a   
+181PT  L     1905.5 4 23/2-                                                 A   
 181PTX L XREF=B                                                                 
 181PT  G      508.1 2   100     (E2)                                        Z   
 181PT  L     1959.5 5 25/2-                                                 A   
@@ -14298,7 +14312,7 @@
 181PTX L XREF=B                                                                 
 181PT  G      280.1 2       9 5                                             Y   
 181PT  G      550.2 2     100 9(E2)                                         Z   
-181PT  L     2464.9 5 27/2-                                                 a   
+181PT  L     2464.9 5 27/2-                                                 A   
 181PTX L XREF=B                                                                 
 181PT  G      559.4 2   100     (E2)                                        Z   
 181PT  L     2484.4 5                                                           
@@ -14332,7 +14346,7 @@
 181PT  L     3024.4 8(33/2-)                                                J  ?
 181PTX L XREF=B                                                                 
 181PT  G        604 1   100     (E2)                                        Z  ?
-181PT  L     3066.911(31/2-)                                                a  ?
+181PT  L     3066.911(31/2-)                                                A  ?
 181PTX L XREF=B                                                                 
 181PT  G        602 1   100                                                 X  ?
 181PT  L     3084.5 5                                                           
