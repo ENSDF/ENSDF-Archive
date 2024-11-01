@@ -534,11 +534,11 @@
 
 157CE    ADOPTED LEVELS                                          ENSDF    201711
 157CE  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-157CE  Q                                               2017WA10                 
-157CE1 Q $QBM=8610 SY 500$SN=3182 SY 500$SP=14169 SY 565$QA=-5885 SY 565$       
-157CE2 Q S2N=8293 SY 500$QBMN=3566 SY 447$                                      
-157CE DQ The current evaluation has used the following Q-record:                
-157CE DQ 8532      SY 3209   SY           -5508  SY    2012Wa38                 
+157CE  Q 8610      SY3192    SY14169   SY-5885   SY    2017WA10                 
+157CE cQ $|DQ(|b{+-})=500, |DS(n)=500, |DS(p)=565, |DQ(|a)=565                  
+157CE cQ $S(2n)=8293 syst {I500}, Q(|b{+-}n)=3566 syst {I447}                   
+157CE DQ $The current evaluation has used the following Q-record:               
+157CE DQ $8532      SY 3209   SY           -5508  SY    2012Wa38                
 157CE DQ $Estimated uncertainties (2012Wa38): |DQ(|b{+-})=643, |DS(n)=643,      
 157CE2DQ |DQ(|a)=643                                                            
 157CE DQ $S(2n)=8225 {I643}, Q(|b{+-}n)=3489 {I585}                             
@@ -590,11 +590,12 @@
 
 157PR    ADOPTED LEVELS                                          ENSDF    201704
 157PR  H TYP=FUL$AUT=FILIP G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                 
-157PR  Q                                               2017WA10                 
-157PR1 Q $QBM=7921 SY 301$SN=5044 SY 361$SP=11009 SY 424$QA=-4905 SY 424$       
-157PR2 Q S2N=9268 SY 361$S2P=25188 SY 424$QBMN=3862 SY 361$                     
-157PR DQ The current evaluation has used the following Q-record:                
-157PR DQ 6869      20 5292   SY 10354  SY -4112  SY    2012Wa38                 
+157PR  Q 7921      SY5044    SY11009   SY-4905   SY    2017WA10                 
+157PR cQ $|DQ(|b{+-})=301, |DS(n)=361, |DS(p)=424, |DQ(|a)=424                  
+157PR cQ $S(2n)=9268 syst {I361}, S(2p)=25188 syst {I424},                      
+157PR2cQ Q(|b{+-}n)=3862 syst {I361}                                            
+157PR DQ $The current evaluation has used the following Q-record:               
+157PR DQ $6869      20 5292   SY 10354  SY -4112  SY    2012Wa38                
 157PR DQ $Estimated uncertainties (2012Wa38): |DQ(|b{+-})=401, |DS(n)=499,      
 157PR2DQ |DS(p)=566, |DS(|a)=499                                                
 157PR DQ $S(2n)=9268 {I401}, S(2p)=24936 {I566}, Q(|b{+-}n)=3862 {I448}         
@@ -628,10 +629,11 @@
 
 157ND    ADOPTED LEVELS                                          ENSDF    201704
 157ND  H TYP=FUL$AUT=FILIP G KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                  
-157ND  Q 5.84E+3   3 4.06E+3 20                        2017WA10                 
-157ND1 Q $SP=12183 SY 202$QA=-3977 SY 202$S2N=1.032E+4 20$S2P=23259 SY 202$     
-157ND DQ The current evaluation has used the following Q-record:                
-157ND DQ 5836      26 4.06E3 20 12180  SY -3860  SY    2012Wa38                 
+157ND  Q 5.84E+3   3 4.06E+3 2012183   SY-3977   SY    2017WA10                 
+157ND cQ $|DS(p)=202, |DQ(|a)=202                                               
+157ND cQ $S(2n)=10320 {I20}, S(2p)=23259 syst {I202}                            
+157ND DQ $The current evaluation has used the following Q-record:               
+157ND DQ $5836      26 4.06E3 20 12180  SY -3860  SY    2012Wa38                
 157ND DQ $Estimated uncertainties (2012Wa38): |DS(p)=300, |DQ(|a)=200           
 157ND DQ $S(2n)=10320 {I27}, S(2p)=23110 {I400} (syst) (2012Wa38)               
 157ND c  2012Ku26: {+157}Nd produced and identified in {+9}Be({+238}U,F),       
@@ -6831,9 +6833,9 @@
 157TB    ADOPTED LEVELS, GAMMAS                                  16NDS    201602
 157TB  H TYP=FUL$AUT=N. NICA$CIT=NDS 132, 1 (2016)$CUT=4-Dec-2015$              
 157TB  Q -1339     5 8744    4 5517.5  3 178.9    8    2017WA10                 
-157TB1 Q $QEC=60.0 3$S2N=15656 4$S2P=13523.3 3$                                 
-157TB DQ The current evaluation has used the following Q-record:                
-157TB DQ -1339     5  8744   4  5517.5 3  178.6  8     2012Wa38                 
+157TB cQ $Q(|e)=60.0 {I3}, S(2n)=15656 {I4}, S(2p)=13523.3 {I3}                 
+157TB DQ $The current evaluation has used the following Q-record:               
+157TB DQ $-1339     5  8744   4  5517.5 3  178.6  8     2012Wa38                
 157TB cG E,RI$From {+157}Dy |e decay, {+154}Sm({+7}Li,4n|g), and                
 157TB2cG {+157}Gd(d,2n|g),{+157}Gd(p,n|g) datasets                              
 157TB cG M,MR      All assignments and values are from {+157}Dy |e decay.       
@@ -10213,9 +10215,9 @@
 157DY cG E         Average of values of 1984Af01, 1972To05, 1977AnYX, and       
 157DY2cG      1972Vy02; all |g's above 75 keV are reported in at least two      
 157DY3cG      of these references, unless noted otherwise.                      
-157DY DG DE        Evaluator has interpreted the general statement of 1972To05  
-157DY2DG      that DE=0.1 keV below 600 keV and 0.2 keV above but weak          
-157DY3DG      transitions and closely spaced ones may have larger uncertainties.
+157DY DG E$Evaluator has interpreted the general statement of 1972To05          
+157DY2DG that DE=0.1 keV below 600 keV and 0.2 keV above but weak               
+157DY3DG transitions and closely spaced ones may have larger uncertainties.     
 157DY cG RI        Average of values of 1984Af01, 1972To05, 1977AnYX, and       
 157DY2cG      1972Vy02.                                                         
 157DY cG RI        Although some |g intensity values are quoted with an         
@@ -17641,9 +17643,9 @@
 157TM    ADOPTED LEVELS, GAMMAS                                  16NDS    201602
 157TM  H TYP=FUL$AUT=N. NICA$CIT=NDS 132, 1 (2016)$CUT=4-Dec-2015$              
 157TM  Q -5.29E+3  3 9.95E+3 3 1.79E+3 4 3.88E+3  3    2017WA10                 
-157TM1 Q $QEC=4.70E+3 4$S2N=1.823E+4 3$S2P=7.25E+3 4$                           
-157TM DQ The current evaluation has used the following Q-record:                
-157TM DQ -5311     28 9979   30 1810   40 3851   27    2012Wa38                 
+157TM cQ $Q(|e)=4700 {I4}, S(2n)=18230 {I3}, S(2p)=7250 {I4}                    
+157TM DQ $The current evaluation has used the following Q-record:               
+157TM DQ $-5311     28 9979   30 1810   40 3851   27    2012Wa38                
 157TM c  Theory and model calculations that might be of interest                
 157TM2c       include 1987Ba07 (moments).                                       
 157TM cG           Unplaced |g's are not included here; see {+157}Yb |e decay.  
@@ -19559,12 +19561,13 @@
 
 157HF    ADOPTED LEVELS, GAMMAS                                  16NDS    201602
 157HF  H TYP=FUL$AUT=N. NICA$CIT=NDS 132, 1 (2016)$CUT=4-Dec-2015$              
-157HF  Q                                 5880     3    2017WA10                 
-157HF1 Q $QBM=-9310 SY 247$SN=9158 SY 246$SP=2493 SY 203$QEC=7537 SY 196$       
-157HF2 Q S2N=20876 SY 246$S2P=2979 SY 203$QECP=7074 SY 196$                     
-157HF DQ The current evaluation has used the following Q-record:                
-157HF DQ -9260     SY  9110  SY  2440  SY 5880   3     2012Wa38                 
-157HF DQ           The uncertainties associated with the systematic values      
+157HF  Q -9310     SY9158    SY2493    SY5880     3    2017WA10                 
+157HF cQ $|DQ(|b{+-})=247, |DS(n)=246, |DS(p)=203                               
+157HF cQ $Q(|e)=7537 syst {I196}, S(2n)=20876 syst {I246},                      
+157HF2cQ S(2p)=2979 syst {I203}, Q(|ep)=7074 syst {I196}                        
+157HF DQ $The current evaluation has used the following Q-record:               
+157HF DQ $-9260     SY  9110  SY  2440  SY 5880   3     2012Wa38                
+157HF DQ $The uncertainties associated with the systematic values               
 157HF2DQ      are |DQ(|b-)=250, |DS(n)=250, and |DS(p)=210 keV (2012Wa38).      
 157HF c  2014Ca03 found 6.1 |ms {I1}, 2668 keV isomer in {+158}Ta. According    
 157HF2c  to 2014Ca03 that searched for proton emission, no proton-decay branch  
@@ -19814,12 +19817,13 @@
 
 157TA    ADOPTED LEVELS, GAMMAS                                  16NDS    201602
 157TA  H TYP=FUL$AUT=N. NICA$CIT=NDS 132, 1 (2016)$CUT=4-Dec-2015$              
-157TA  Q                       -935    106355     6    2017WA10                 
-157TA1 Q $QBM=-10123 SY 427$SN=11803 SY 334$QEC=9310 SY 247$S2N=21808 SY 334$   
-157TA2 Q S2P=1.63E+3 10$QECP=6.82E+3 14$                                        
-157TA DQ The current evaluation has used the following Q-record:                
-157TA DQ -9930     SY 11660  SY -935   10 6355   6     2012Wa38                 
-157TA DQ           The uncertainties associated with the systematic values are  
+157TA  Q -10123    SY11803   SY-935    106355     6    2017WA10                 
+157TA cQ $|DQ(|b{+-})=427, |DS(n)=334                                           
+157TA cQ $Q(|e)=9310 syst {I247}, S(2n)=21808 syst {I334},                      
+157TA2cQ S(2p)=1630 {I10}, Q(|ep)=6820 {I14}                                    
+157TA DQ $The current evaluation has used the following Q-record:               
+157TA DQ $-9930     SY 11660  SY -935   10 6355   6     2012Wa38                
+157TA DQ $The uncertainties associated with the systematic values are           
 157TA2DQ      |DQ(|b-)=430, |DS(n)=340 (2012Wa38).                              
 157TA c  This data set has been prepared, in part, from the evaluation of the   
 157TA2c       proton radioactivity (2002So02) which populates {+156}Hf.         
