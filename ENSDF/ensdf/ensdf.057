@@ -1413,8 +1413,8 @@
  57MN DB EAV       CALCULATED BY EVALUATORS                                     
  57MN cL E         Calculated using least-squares adjustment                    
  57MN2cL procedures; good agreement with 1978Da04.                              
- 57MN DL DE        GENERALLY SMALLER THAN THE 0.4 KEV ESTIMATED BY 1978Da04 FOR 
- 57MN2DL THE LOWER STATES AND LARGER FOR THE HIGHER STATES                      
+ 57MN DL E$UNCERTAINTY GENERALLY SMALLER THAN THE 0.4 KEV ESTIMATED BY 1978Da04 
+ 57MN2DL FOR THE LOWER STATES AND LARGER FOR THE HIGHER STATES                  
  57MN cL J         From adopted levels. Assignments suggested by 1978Da04 are   
  57MN2cL given under comments. These suggested assignments are based on log|    
  57MN3cL {Ift} and existence of |g's with the assumption that                   
@@ -1754,7 +1754,7 @@
  57MN6D  PARAMETERS                                                             
  57MN D  57MN ALSO APPARENTLY PRODUCED AT E=3 MEV (1969Se01; ACTIVATION,NAI).   
  57MN2D  55MN(T,D)/55MN(T,P)=20/1 AT 3 MEV.                                     
- 57MN DL DE        UNCERTAINTY INCLUDES UNCERTAINTIES IN BEAM ENERGY AND        
+ 57MN DL E$UNCERTAINTY INCLUDES UNCERTAINTIES IN BEAM ENERGY AND                
  57MN2DL SPECTROGRAPH ANGLE, CALIBRATION, AND RANDOM ERROR                      
  57MN cL J         Assumed by 1981Ma12 (E<1928) and by 1977Ma12 (E=1375, 1493,  
  57MN2cL 1536, and E|>1928) for DWBA calculations, except as noted              
@@ -3746,7 +3746,7 @@
  57FE3cG calibration uncertainty of 10% for |DI{-|g}. I{-|g} are normalized such
  57FE4cG that |SI{-|g}E{-|g}=100Q. See 1980Ve05 for photon branching ratios.    
  57FE  N 1.00      10                                                           
- 57FE cN DNR       calibration uncertainty from 1980Ve05                        
+ 57FE cN NR$Normalization uncertainty from calibration uncertainty from 1980Ve05
  57FE PN                                                                    C4  
  57FE2PN INTENSITY PER 100 NEUTRON CAPTURES                                     
  57FE cG M,MR      From |g|g(|q) and shell model arguments (1975Ta09),          
@@ -3876,7 +3876,7 @@
  57FE  L 1265.077  21 1/2-                                                      
  57FE  G 898.28    2 1.90    8                                               C  
  57FE  G 1250.99   9  0.12   2                                               C  
- 57FE2 G FL=14.4129 6                                                           
+ 57FE2 G FL=14.4129                                                             
  57FE  L 1357.24   19  7/2-                                                     
  57FE  L 1627.267  143/2-              56 FS     20                             
  57FE cL J         CP consistent with 3/2, not 1/2.                             
@@ -4011,7 +4011,7 @@
  57FE  L 3561.72   11                                                           
  57FE  G 803.09    8 0.21    1                                                  
  57FE  G 1447.0    3  0.08   2                                                  
- 57FE2 G FL=2113.13 17                                                          
+ 57FE2 G FL=2113.13                                                             
  57FE  L 3608.56   20                                                           
  57FE  G 1982.1    4  0.08   2                                                  
  57FE  L 3791.63   8  3/2+                                                      
@@ -4090,7 +4090,7 @@
  57FE  L 5140.36   18 (1/2,3/2,5/2+)                                            
  57FE  G 1899.5    5  0.06   2                                                  
  57FE  G 2574.3    3  0.11   2                                                  
- 57FE2 G FL=2564.37 21                                                          
+ 57FE2 G FL=2564.37                                                             
  57FE  G 3027.55   13 0.11   1                                                  
  57FE  L 5179.43   16   1/2+                                                    
  57FE  G 1197.27   6  0.36   2                                                  
@@ -4118,7 +4118,7 @@
  57FE  G 3504.5    8  0.18   5                                                  
  57FE  G 3508.6    5  0.05   3                                                  
  57FE  G 3663.0    2  0.13   1                                                  
- 57FE2 G FL=3982.17 15                                                          
+ 57FE2 G FL=3982.17                                                             
  57FE  G 3854.0    2  0.19   2 D(+Q)                                        G   
  57FE  G 4217.98   11 6.77   19                                              C  
  57FE  G 4274.5    2 0.25    5                                                  
@@ -4721,9 +4721,9 @@
  57FE  G 14.413    3                                   8.18   11             C  
  57FE3 G (M2+M3)/M1=0.08173 51$N1/M1=0.0381 25                                  
  57FE4 G FLAG=D                                                                 
- 57FE cG M23/M1,N1/M1$from 1979Sa32 ({+57}Fe in Au; iron-free spectrometer). See
- 57FE2cG also 1976Sh30, 1973Sh01, and 1972Fu08; these measurements show chemical
- 57FE3cG effects on the outer-shell ratios and spectral shapes                  
+ 57FE cG (M2+M3)/M1,N1/M1$from 1979Sa32 ({+57}Fe in Au; iron-free spectrometer).
+ 57FE2cG See also 1976Sh30, 1973Sh01, and 1972Fu08; these measurements show     
+ 57FE3cG chemical effects on the outer-shell ratios and spectral shapes         
  57FE  L 136.4745  125/2-                                                       
  57FE2 L G=-0.39 4 (1967He04)                                                   
  57FE cL G         {+57}Co source, {+57}Fe scatterer. Measured 6.4 K| x ray and 
@@ -8643,10 +8643,9 @@
  57CU2c  interiors from the spectroscopic factors of the low-lying states in    
  57CU3c  {+57}Ni using charge symmetry.                                         
  57CU  Q -1.476E4  SY1.714E4 SY690.3   4 -7074.5 18    2012WA38                 
- 57CU cQ $Note: Current evaluation has used the following Q record              
- 57CU2cQ -14620 SY16.78E+3syst 695    19-7091   24    1995Au04                  
- 57CU cQ DQ-       =140 keV from systematics                                    
- 57CU cQ DSN       =140 keV from systematics                                    
+ 57CU cQ $|DQ(|b{+-})=140, |DS(n)=140                                           
+ 57CU DQ $Note: Current evaluation has used the following Q record              
+ 57CU DQ $-14620 SY16.78E+3syst 695    19-7091   24    1995Au04                 
  57CU cL E         Levels below 2500 keV are from ({+58}Ni,{+57}Cu|g); the rest 
  57CU2cL are from ({+7}Li,{+8}He) or {+57}Zn |b{++} decay                       
  57CU cL J(A)      By comparison with J|p assignments in the mirror nuclide     
@@ -8761,12 +8760,9 @@
  57ZN  H TYP=FUL$AUT=M. R. BHAT$CIT=NDS 85, 415 (1998)$CUT=24-Sep-1998$         
  57ZN  XA40CA(20NE,3N) E=70 MEV                                                 
  57ZN  Q -1.69E4   SY1.50E4  SY1.6E3   SY-5.34E3 SY    2012WA38                 
- 57ZN cQ $Note: Current evaluation has used the following Q record              
- 57ZN2cQ -1.68|*10{+4}  SY1.50E+4 SY1.37E+3 syst-5.73e{++}3syst    1995Au04     
- 57ZN cQ DQ-       =300 keV from systematics                                    
- 57ZN cQ DSN       =300 keV from systematics                                    
- 57ZN cQ DSP       =200 keV from systematics                                    
- 57ZN cQ DQA       =210 keV from systematics                                    
+ 57ZN cQ $|DQ(|b{+-})=300, |DS(n)=300, |DS(p)=200, |DQ(|a)=210                  
+ 57ZN DQ $Note: Current evaluation has used the following Q record              
+ 57ZN DQ $-1.68|*10{+4}  SY1.50E+4 SY1.37E+3 syst-5.73e{++}3syst    1995Au04    
  57ZN  L 0.0         (7/2-)            40 MS     10                            ?
  57ZNX L XREF=A                                                                 
  57ZN2 L %EC+%B+=100$%B+P GE 65                                                 
@@ -8782,13 +8778,6 @@
  57ZN5c  calculated threshold for the reaction. Total delayed-proton yield at   
  57ZN6c  70 MeV was |?60 nb. These three groups were also observed at 66 MeV    
  57ZN7c  with the same relative I's, E's, and T{-1/2}'s.                        
- 57ZN  Q -1.69E4   SY1.50E4  SY1.6E3   SY-5.34E3 SY    2012WA38                 
- 57ZN cQ $Note: Current evaluation has used the following Q record              
- 57ZN cQ -1.68E+4  SY1.50E+4 SY1.37E+3 syst-5.73e{++}3syst    1995Au04          
- 57ZN cQ DQ-       =300 keV from systematics                                    
- 57ZN cQ DSN       =300 keV from systematics                                    
- 57ZN cQ DSP       =200 keV from systematics                                    
- 57ZN cQ DQA       =210 keV from systematics                                    
  57ZN  L 0.0         (7/2-)            40 MS     10                            ?
  57ZN2 L %EC+%B+=100$%B+P GE 65                                                 
  57ZN3 L ISPIN=(3/2)                                                            
