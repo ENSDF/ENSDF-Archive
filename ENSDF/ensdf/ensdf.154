@@ -632,11 +632,12 @@
 
 154BA    ADOPTED LEVELS                                          ENSDF    201711
 154BA  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-154BA  Q                                               2017WA10                 
-154BA1 Q $QBM=8709 SY 583$SN=4422 SY 640$S2N=7252 SY 640$QBMN=5168 SY 583$      
-154BA2 Q QBM2N=0 SY 583$                                                        
-154BA DQ The current evaluation has used the following Q-record:                
-154BA DQ 8240      CA 4530   CA 15090  CA -6090  CA    1997Mo25                 
+154BA  Q 8709      SY4422    SY                        2017WA10                 
+154BA cQ $|DQ(|b{+-})=583, |DS(n)=640                                           
+154BA cQ $S(2n)=7252 syst {I640}, Q(|b{+-}n)=5168 syst {I583},                  
+154BA2cQ Q(|b{+-}2n)=0 syst {I583}                                              
+154BA DQ $The current evaluation has used the following Q-record:               
+154BA DQ $8240      CA 4530   CA 15090  CA -6090  CA    1997Mo25                
 154BA DQ $S(2n)=7440, S(2p)=28220 (1997Mo25, theory)                            
 154BA c  2017Wu04: The {+154}Ba nuclide was produced at the RIBF-RIKEN facility 
 154BA2c  using the {+9}Be({+238}U,F) reaction at E=345 MeV/nucleon.  Two        
@@ -677,12 +678,12 @@
 
 154LA    ADOPTED LEVELS                                                   201704
 154LA  H TYP=FUL$AUT=FILIP G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                 
-154LA  Q                                               2017WA10                 
-154LA1 Q $QBM=10690 SY 361$SN=3541 SY 424$SP=12349 SY 500$QA=-5785 SY 500$      
-154LA2 Q S2N=8382 SY 424$S2P=27177 SY 500$QBMN=5309 SY 361$                     
-154LA3 Q QBM2N=1.3E+3 SY 361$                                                   
-154LA DQ The current evaluation has used the following Q-record:                
-154LA DQ 10591     SY 3591   SY 12123  SY -5368  SY    2012Wa38                 
+154LA  Q 10690     SY3541    SY12349   SY-5785   SY    2017WA10                 
+154LA cQ $|DQ(|b{+-})=361, |DS(n)=424, |DS(p)=500, |DQ(|a)=500                  
+154LA cQ $S(2n)=8382 syst {I424}, S(2p)=27177 syst {I500},                      
+154LA2cQ Q(|b{+-}n)=5309 syst {I361}, Q(|b{+-}2n)=1.3|*10{+3} syst {I4}         
+154LA DQ $The current evaluation has used the following Q-record:               
+154LA DQ $10591     SY 3591   SY 12123  SY -5368  SY    2012Wa38                
 154LA DQ $Estimated uncertainties (2012Wa38): |DQ(|b{+-})=499, |DS(n)=499,      
 154LA2DQ |DS(p)=566, |DS(|a)=499                                                
 154LA DQ $S(2n)=8365 {I499}, Q(|b{+-}n)=5193 {I446}                             
@@ -719,11 +720,12 @@
 
 154CE    ADOPTED LEVELS                                          ENSDF    201711
 154CE  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-154CE  Q                                               2017WA10                 
-154CE1 Q $QBM=5885 SY 230$SN=5381 SY 283$SP=13449 SY 361$QA=-4744 SY 361$       
-154CE2 Q S2N=9382 SY 283$S2P=25087 SY 361$QBMN=1278 SY 201$                     
-154CE DQ The current evaluation has used the following Q-record:                
-154CE DQ 5844      SY 5398   SY 13400  SY -4521  SY    2012Wa38                 
+154CE  Q 5885      SY5381    SY13449   SY-4744   SY    2017WA10                 
+154CE cQ $|DQ(|b{+-})=230, |DS(n)=283, |DS(p)=361, |DQ(|a)=361                  
+154CE cQ $S(2n)=9382 syst {I283}, S(2p)=25087 syst {I361},                      
+154CE2cQ Q(|b{+-}n)=1278 syst {I201}                                            
+154CE DQ $The current evaluation has used the following Q-record:               
+154CE DQ $5844      SY 5398   SY 13400  SY -4521  SY    2012Wa38                
 154CE DQ $Estimated uncertainties (2012Wa38): |DQ(|b{+-})=334, |DS(n)=357,      
 154CE2DQ |DS(p)=422, |DQ(|a)=422                                                
 154CE DQ $S(2n)=9436 {I357}, S(2p)=24834 {I499}, Q(|b{+-}n)=1147 {I298}         
@@ -20628,7 +20630,7 @@
 154LU cN NR$Computed by requiring that I(|g+ce)(130.4|g)=100%. If it is required
 154LU2cN that the sum of the I(|g+ce) values of the transitions feeding the g.s.
 154LU3cN be 100%, I|g normalization=0.62~{I4} is obtained.                      
-154LU cN DNR$The listed uncertainty includes only the uncertainty in the        
+154LU cN NR$The listed uncertainty includes only the uncertainty in the         
 154LU2cN internal-conversion coefficient of the isomeric transition. The        
 154LU3cN uncertainty in the I|g value of this transition is not included.       
 154LU PN  0.621    6                                                         4  
