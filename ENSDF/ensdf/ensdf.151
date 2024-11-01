@@ -691,11 +691,12 @@
 
 151CS    ADOPTED LEVELS                                          ENSDF    201711
 151CS  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-151CS  Q                                               2017WA10                 
-151CS1 Q $QBM=10710 SY 640$SN=4131 SY 640$S2N=7122 SY 640$QBMN=7599 SY 583$     
-151CS2 Q QBM2N=2.7E+3 SY 665$                                                   
-151CS DQ The current evaluation has used the following Q-record:                
-151CS DQ 10535     SY 4112   SY                        2012Wa38                 
+151CS  Q 10710     SY4131    SY                        2017WA10                 
+151CS cQ $|DQ(|b{+-}=640, |DS(n)=640                                            
+151CS cQ $S(2n)=7122 syst {I640}, Q(|b{+-}n)=7599 syst {I583},                  
+151CS2cQ Q(|b{+-}2n)=2.7|*10{+3} syst {I7}                                      
+151CS DQ $The current evaluation has used the following Q-record:               
+151CS DQ $10535     SY 4112   SY                        2012Wa38                
 151CS DQ $|DQ(|b{+-})=499, |DS(n)=499                                           
 151CS DQ $S(2n)=7238 {I446}, Q(|b{+-}n)=7326 {I499} (2012Wa38, syst).           
 151CS c  1987Ra12: Yield of {+151}Cs was measured in U(p,X)                     
@@ -739,11 +740,11 @@
 
 151BA    ADOPTED LEVELS                                          ENSDF    201711
 151BA  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-151BA  Q                                               2017WA10                 
-151BA1 Q $QBM=8370 SY 591$SN=3111 SY 500$SP=14059 SY 565$QA=-5005 SY 447$       
-151BA2 Q S2N=7962 SY 500$QBMN=3119 SY 591$                                      
-151BA DQ The current evaluation has used the following Q-record:                
-151BA DQ 8337      SY 3209   SY 13865  SY -5210   SY   2012Wa38                 
+151BA  Q 8370      SY3111    SY14059   SY-5005   SY    2017WA10                 
+151BA cQ $|DQ(|b{+-})=591, |DS(n)=500, |DS(p)=565, |DQ(|a)=447                  
+151BA cQ $S(2n)=7962 syst {I500}, Q(|b{+-}n)=3119 syst {I591}                   
+151BA DQ $The current evaluation has used the following Q-record:               
+151BA DQ $8337      SY 3209   SY 13865  SY -5210   SY   2012Wa38                
 151BA DQ $|DQ(|b{+-})=357, |DS(n)=422, |DS(p)=422, |DQ(|a)=357                  
 151BA DQ $S(2n)=8514 {I357},  Q(|b{+-}n)=2920 {I357}                            
 151BA2DQ (2012Wa38, syst)                                                       
@@ -786,10 +787,12 @@
 
 151LA    ADOPTED LEVELS                                          ENSDF    201711
 151LA  H TYP=FUL$AUT=F.G. KONDEV$CIT=ENSDF$CUT=20-Feb-2017$                     
-151LA  Q 7.9E+3    4 5.3E+3  6           -3.8E+3  4    2017WA10                 
-151LA1 Q $SP=10699 SY 529$S2N=9.2E+3 6$S2P=24638 SY 529$QBMN=3.5E+3 4$          
-151LA DQ The current evaluation has used the following Q-record:                
-151LA DQ 7496      SY 5417   SY 10763  SY -4135  SY    2012Wa38                 
+151LA  Q 7.9E+3    4 5.3E+3  6 10699   SY-3.8E+3  4    2017WA10                 
+151LA cQ $|DS(p)=529                                                            
+151LA cQ $S(2n)=9.2|*10{+3} {I6}, S(2p)=24638 syst {I529},                      
+151LAxcQ Q(|b{+-}n)=3.5|*10{+3} {I4}                                            
+151LA DQ $The current evaluation has used the following Q-record:               
+151LA DQ $7496      SY 5417   SY 10763  SY -4135  SY    2012Wa38                
 151LA DQ $Estimated uncertainties (2012Wa38): |DQ(|b{+-})=196, |DS(n)=277,      
 151LA2DQ |DS(p)=357, |DS(|a)=203                                                
 151LA DQ $S(2n)=9651 {I280}, S(2p)=24545 {I277}, Q(|b{+-}n)=3047 {I196}         
@@ -844,9 +847,9 @@
 151CE    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151CE  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151CE  Q 5555      214450    211.24E+4 4 -3.39E+3 3    2017WA10                 
-151CE1 Q $S2N=10698 21$S2P=2.27E+4 4$                                           
-151CE DQ The current evaluation has used the following Q-record:                
-151CE DQ 5561      22 4447   22 11474  SY -3386  27    2006Sa56                 
+151CE cQ $S(2n)=10698 {I21}, S(2p)=2.27|*10{+4} {I4}                            
+151CE DQ $The current evaluation has used the following Q-record:               
+151CE DQ $5561      22 4447   22 11474  SY -3386  27    2006Sa56                
 151CE DQ $|DS(p)=400                                                            
 151CE DQ $ All Q values deduced by the evaluator from Penning trap mass         
 151CE2DQ measurements by 2006Sa56: mass of neutral {+151}Ce=150.934272 u {I19}  
@@ -1004,9 +1007,9 @@
 151PR    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151PR  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151PR  Q 4163      126550    159222    17-2526    16   2017WA10                 
-151PR1 Q $S2N=11883 15$S2P=2.114E+4 17$                                         
-151PR DQ The current evaluation has used the following Q-record:                
-151PR DQ 4167      14 6540   30 9240   50 -2350  50    2003Au03                 
+151PR cQ $S(2n)=11883 {I15}, S(2p)=21140 {I17}                                  
+151PR DQ $The current evaluation has used the following Q-record:               
+151PR DQ $4167      14 6540   30 9240   50 -2350  50    2003Au03                
 151PR DQ Q-$ from mass of neutral {+151}Pr=150.928303 u {I14} (2006Sa56,        
 151PR2DQ Penning trap) and mass of neutral {+151}Nd=150.923829 u {I3} (2003Au03)
 151PR3DQ 2003Au03 give 4182 {I23}                                               
@@ -1212,9 +1215,9 @@
 151ND    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151ND  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151ND  Q 2443      4 5334.55 109931    9 -1354    9    2017WA10                 
-151ND1 Q $S2N=12710.2 10$S2P=18851 9$                                           
-151ND DQ The current evaluation has used the following Q-record:                
-151ND DQ 2442      4 5334.55 10  9938  26 -1350  30    2003Au03                 
+151ND cQ $S(2n)=12710.2 {I10}, S(2p)=18851 {I9}                                 
+151ND DQ $The current evaluation has used the following Q-record:               
+151ND DQ $2442      4 5334.55 10  9938  26 -1350  30    2003Au03                
 151ND  XD151PR B- DECAY (18.90 S)                                               
 151ND  XA150ND(N,G) E=TH                                                        
 151ND  XB150ND(D,P)                                                             
@@ -3002,9 +3005,9 @@
 151PM    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151PM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151PM  Q 1190      4 7860    206995    4 -367     16   2017WA10                 
-151PM1 Q $S2N=13464 20$S2P=16925 4$                                             
-151PM DQ The current evaluation has used the following Q-record:                
-151PM DQ 1187      5 7863    21 6995   4 -365    23    2003Au03                 
+151PM cQ $S(2n)=13464 {I20}, S(2p)=16925 {I4}                                   
+151PM DQ $The current evaluation has used the following Q-record:               
+151PM DQ $1187      5 7863    21 6995   4 -365    23    2003Au03                
 151PM  XA151ND B- DECAY (12.44 M)                                               
 151PM  XD150ND(3HE,D)                                                           
 151PM  XF150ND(A,P2NG)                                                          
@@ -14512,9 +14515,9 @@
 151GD    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151GD  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151GD  Q -2565     4 6496    7 6685    7 2653     3    2017WA10                 
-151GD1 Q $QEC=464 3$S2N=15204 7$S2P=11631 7$                                    
-151GD DQ The current evaluation has used the following Q-record:                
-151GD DQ -2565     4  6497   7  6687   7  2652.2 29    2003Au03                 
+151GD cQ $Q(|e)=464 {I3}, S(2n)=15204 {I7}, S(2p)=11631 {I7}                    
+151GD DQ $The current evaluation has used the following Q-record:               
+151GD DQ $-2565     4  6497   7  6687   7  2652.2 29    2003Au03                
 151GD  XA151TB EC DECAY (17.609 H)                                              
 151GD  XB151TB EC DECAY (25 S)                                                  
 151GD  XF130TE(26MG,5NG):SD                                                     
@@ -21130,9 +21133,9 @@
 151DY    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151DY  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
 151DY  Q -5130     9 7514    5 4936    8 4180     3    2017WA10                 
-151DY1 Q $QEC=2871 5$S2N=17199 5$S2P=8203 8$                                    
-151DY DQ The current evaluation has used the following Q-record:                
-151DY DQ -5127     12 7513   5  4937   8 4179.5  26    2003Au03                 
+151DY cQ $Q(|e)=2871 {I5}, S(2n)=17199 {I5}, S(2p)=8203 {I8}                    
+151DY DQ $The current evaluation has used the following Q-record:               
+151DY DQ $-5127     12 7513   5  4937   8 4179.5  26    2003Au03                
 151DY  XA151HO EC DECAY (35.2 S)                                                
 151DY  XC151HO EC DECAY (47.2 S)                                                
 151DY  XD155ER A DECAY (5.3 M)                                                  
@@ -22925,10 +22928,10 @@
 151HO3d  No new experimental references found for {+151}Ho since the update     
 151HO4d  in Nov 2008.                                                           
 151HO  Q -5356     189748    161602    9 4695.0   18   2017WA10                 
-151HO1 Q $QEC=5130 9$S2N=18119 16$S2P=6712 9$QECP=194 11$                       
-151HO DQ The current evaluation has used the following Q-record:                
-151HO DQ -5366     20 9755   19 1604   12 4695.0 18    2003Au03                 
-151HO DQ           Q(|ep)=189 {I14} (2003Au03)                                  
+151HO cQ $Q(|e)=5130 {I9}, S(2n)=18119 {I16}, S(2p)=6712 {I9}, Q(|ep)=194 {I11} 
+151HO DQ $The current evaluation has used the following Q-record:               
+151HO DQ $-5366     20 9755   19 1604   12 4695.0 18    2003Au03                
+151HO DQ $Q(|ep)=189 {I14} (2003Au03)                                           
 151HO DQ $Q values in 2009AuZZ: Q(|b{+-})=5360~{I19}, S(n)=9749~{I16},          
 151HO2DQ S(p)=1598~{I9}, Q(|a)=4695.0~{I18}, Q(|ep)=196~{I11}                   
 151HO  XA151ER EC DECAY (23.5 S)                                                
@@ -24825,11 +24828,12 @@
 
 151TM    ADOPTED LEVELS, GAMMAS                                  09NDS    200901
 151TM  H TYP=FUL$AUT=BALRAJ SINGH$CIT=NDS 110, 1 (2009)$CUT=20-Nov-2008$        
-151TM  Q -9.2E+3   3           230     9 2559     20   2017WA10                 
-151TM1 Q $SN=12353 SY 197$QEC=7.49E+3 3$S2N=23033 SY 197$S2P=3704 9$            
-151TM2 Q QECP=3884 16$                                                          
-151TM DQ The current evaluation has used the following Q-record:                
-151TM DQ -9.24E3   30 12240  SY  238   11 2630   30    2003Au03                 
+151TM  Q -9.2E+3   3 12353   SY230     9 2559     20   2017WA10                 
+151TM cQ $|DS(n)=197                                                            
+151TM cQ $Q(|e)=7490 {I3}, S(2n)=23033 syst {I197}, S(2p)=3704 {I9},            
+151TM2cQ Q(|ep)=3884 {I16}                                                      
+151TM DQ $The current evaluation has used the following Q-record:               
+151TM DQ $-9.24E3   30 12240  SY  238   11 2630   30    2003Au03                
 151TM DQ $|DS(n)=200 (syst,2003Au03)                                            
 151TM DQ $Q(|ep)=3877~{I17} (2003Au03)                                          
 151TM  XG151TM IT DECAY (0.451 US)                                              
