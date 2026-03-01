@@ -1435,7 +1435,6 @@
  25NA cG M,MR$From 1977Be20, based on |g(|q) measurements                       
  25NA cL E$From 1969Be63, except where otherwise noted.                         
  25NA cL T$From 1983Ko18, except where noted                                    
- 25NA CL S         LABEL=C{+2}S                                                 
  25NA PN                                                                     7  
  25NA  G 2066      5                                                            
  25NA  G 2280      3                                                            
@@ -6313,26 +6312,32 @@
  25MG cG E$ From Adopted Gammas                                                 
  25MG cG RI$ Percent yield per muon capture                                     
  25MG cL E,J$ From Adopted Levels                                               
- 25MG CL S         LABEL=Percent direct yield/muon capture                      
  25MG  N  1                                                                     
  25MG PN                                                                    C3  
  25MG2PN           Percent |g-ray yield/muon capture                            
- 25MG  L 0.0          5/2+                                      3         1     
+ 25MG  L 0.0          5/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=3 {I1}                              
  25MG cL S$ estimated from (d,|a) reaction                                      
- 25MG  L 585.042      1/2+                                      1.37      35    
+ 25MG  L 585.042      1/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=1.37 {I35}                          
  25MG  G 585.028      3.34   34                                                 
- 25MG  L 974.746      3/2+                                      2.09      22    
+ 25MG  L 974.746      3/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=2.09 {I22}                          
  25MG  G 389.710      1.34   13                                                 
  25MG  G 974.742      1.39   14                                                 
- 25MG  L 1611.767     7/2+                                      2.2       6     
+ 25MG  L 1611.767     7/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=2.2 {I6}                            
  25MG  G 1611.712     2.2    6                                                  
- 25MG  L 1964.615     5/2+                                      1.33      11    
+ 25MG  L 1964.615     5/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=1.33 {I11}                          
  25MG  G 989.865      0.32   17                                                 
  25MG  G 1379.543     0.59   6                                                  
  25MG  G 1964.501     0.41   7                                                  
- 25MG  L 2563.40      1/2+                                      0.25      LT    
+ 25MG  L 2563.40      1/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=0.25 {ILT}                          
  25MG  G 1978.25      0.2    LT                                                 
- 25MG  L 2737.95      7/2+                                      0.28      11    
+ 25MG  L 2737.95      7/2+                                                      
+ 25MG cL $Percent direct yield/muon capture=0.28 {I11}                          
  25MG  G 1763.13      0.24   10                                                 
 
  25MG    28SI(MU-,NUP2NG)              2007ME18                  25NDS    202508
@@ -6858,6 +6863,8 @@
  25ALX L XREF=A                                                                 
 
  25AL    24MG(P,G),(P,P'G)                                       25NDS    202508
+ 25AL  H TYP=FMT$AUT=C. Morse$DAT=26-Feb-2026$                                  
+ 25AL2 H COM=Small adjustments for JSON translation                             
  25AL  H TYP=FUL$AUT=M. Shamsuzzoha Basunia, Anagha Chakraborty$                
  25AL2 H CIT=NDS 205, 1 (2025)$CUT=31-May-2025$                                 
  25AL c  1972Pi07: {+24}Mg(p,|g) E=0.2-1.7 MeV. Measured E|g (not listed), I|g, 
@@ -6886,13 +6893,15 @@
  25AL3cL m(p)=1007825.031898 a.m.u. and m({+24}Mg)=23.985041689 a.m.u.          
  25AL cL E(X)$Lowest members of the K{+|p}=3/2+ band (1970Ro19)                 
  25AL CL T         LABEL=T or |G                                                
- 25AL cL S$C{+2}S from 2004Il02                                                 
+ 25AL cL $C{+2}S: from 2004Il02                                                 
  25AL PN                                                                     7  
- 25AL  L 0           5/2                                         0.36      3    
+ 25AL  L 0           5/2                                                        
+ 25AL cL $C{+2}S=0.36 {I3}                                                      
  25AL cL J,S$5/2 from |g-p correlation measurements in 1956Li46. For            
  25AL2cL spectroscopic factor 5/2{++} was used in 2004Il02 from the             
  25AL3cL literature.                                                            
- 25AL  L 451.5     5 1/2+                2.29 NS 5               0.69      6    
+ 25AL  L 451.5     5 1/2+                2.29 NS 5                              
+ 25AL cL $C{+2}S=0.69 {I6}                                                      
  25AL cL E$weighted average of 451.7 {I5} (1972Pi07), 451.2 {I7} (1971Mc06)     
  25AL cL S$J{+|p}=1/2{++} was used in 2004Il02 from the literature.             
  25AL cL T$weighted average of 2.25 ns {I11} (1963Ga07 - |t=3.25 ns {I15}), 2.31
@@ -6900,7 +6909,8 @@
  25AL3cL {I7} in 1961Mc17), 2.27 ns {I6} (1964Be34 - |t=3.28 ns {I9}), 1.8 ns   
  25AL4cL {I3} (1960Fe05), and 1.88 ns {I10} (1961Ri08).                         
  25AL  G 451.7       100                                                        
- 25AL  L 944.8     5                      4.3 PS 11              0.27      2    
+ 25AL  L 944.8     5                      4.3 PS 11                             
+ 25AL cL $C{+2}S=0.27 {I2}                                                      
  25AL cL E$weighted average of 944.9 {I5} (1972Pi07), 944.5 {I7} (1971Mc06)     
  25AL cL T$from 1972Al28 (|t=6.2 ps {I16}). Others:                             
  25AL2cL |>4 ps (1969An22 - |t|>6 ps), |>3.4 ps (1972Pi07 - |t|>5 ps)           
@@ -8241,13 +8251,15 @@
  25SIdc  The experimental results were compared with the USDB shell-model       
  25SIec  calculations.                                                          
  25SI cL J$ Tentative assignments from shell-model predictions                  
- 25SI CL S$LABEL=|s (mb)                                                        
- 25SI  L 0            (5/2+)                                    21.0      35    
+ 25SI  L 0            (5/2+)                                                    
+ 25SI cL $|s (mb)=21.0 {I35}                                                    
  25SI cL $ |s includes the contributions from both the ground state and         
  25SI2cL the 40 keV state                                                       
- 25SI  L 821       15 (1/2+)                                    4.1       6     
+ 25SI  L 821       15 (1/2+)                                                    
+ 25SI cL $|s (mb)=4.1 {I6}                                                      
  25SI  G 821       15                                                           
- 25SI  L 1909      27 (3/2+)                                    1.06      21    
+ 25SI  L 1909      27 (3/2+)                                                    
+ 25SI cL $|s (mb)=1.06 {I21}                                                    
  25SI  G 1088      22                                                           
 
  25SI    9BE(25AL,25SIG)               2018LO10                  25NDS    202508
