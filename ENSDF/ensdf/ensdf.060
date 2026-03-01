@@ -982,10 +982,10 @@
  60TIAc  in {+60}Ti with shell-model calculations                               
  60TI cG RI$Deduced by the evaluator from relative level populations given      
  60TI2cG by 2014Ga07                                                            
- 60TI cL S$Level population in percent. If a single |g ray of 860 keV is        
- 60TI2cL considered, then based on GEANT4 simulation of GRETINA array,          
- 60TI3cL 111% {I12} of the knockout intensity is depopulated through this one   
- 60TI4cL |g ray, with no population of any level higher than first 2+ state,    
+ 60TI cL $Percent population:Level population in percent. If a single |g ray of 
+ 60TI2cL 860 keV is considered, then based on GEANT4 simulation of GRETINA      
+ 60TI3cL array, 111% {I12} of the knockout intensity is depopulated through this
+ 60TI4cL one |g ray, with no population of any level higher than first 2+ state,
  60TI5cL which is considered unlikely. From the asymmetric peak shape of the    
  60TI6cL 860|g peak in spectrum, and |g|g-coincidences, this peak is split in   
  60TI7cL 850|g from first 2+ state and 866|g from first 4+ state, with          
@@ -998,14 +998,14 @@
  60TI2cL shell-model calculations                                               
  60TI PN                                                                     5  
  60TI  L  0            0+                                                       
- 60TI cL $Percent=29 {I12}                                                      
+ 60TI cL $Percent population=29 {I12}                                           
  60TI cL $Percent population includes contribution from unobserved levels       
  60TI2cL which do not feed the first 2+ and 4+ states                           
  60TI  L  850      5   (2+)                                                 A   
- 60TI cL $Percent=30 {I11}                                                      
+ 60TI cL $Percent population=30 {I11}                                           
  60TI  G  850      5   70    15                                              C  
  60TI  L  1716     7   (4+)                                                 A   
- 60TI cL $Percent=40 {I10}                                                      
+ 60TI cL $Percent population=40 {I10}                                           
  60TI  G  866      5   40    11                                              C  
 
  60V     ADOPTED LEVELS, GAMMAS                                  13NDS    201312
@@ -2630,12 +2630,12 @@
  60FE c  E=55.7 MeV. FWHM=200-300 keV. |s(|q) from 17.5|' to                    
  60FE2c  40|' (lab). DWBA calculations for two-neutron configurations.          
  60FE cL L$From comparison of |s(|q) with DWBA calculations.                    
- 60FE cL S$The normalization factor N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)           
+ 60FE cL $N: The normalization factor N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)         
  60FE  L 0.0                                           0                        
- 60FE cL $S=260 {I10}                                                           
+ 60FE cL $N=260 {I10}                                                           
  60FE cL $Configuration=(p3/2){+2}(0+)                                          
  60FE  L 3080      50                                  4                        
- 60FE cL $S=60 {I20}                                                            
+ 60FE cL $N=60 {I20}                                                            
  60FE cL           Configuration ((p3/2)(f5/2))4+                               
  60FE  L 3520      50                                  4,5                      
  60FE cL S         N=60 {I30} for L=4; N=40 {I20} for L=5.                      
@@ -2644,7 +2644,7 @@
  60FE3cL configuration results in a more reasonable normalization constant.     
  60FE cL           Configuration ((p3/2)(f5/2))4+, ((p1/2)(g9/2))5-             
  60FE  L 4350      50                                  7                        
- 60FE cL $S=70 {I10}                                                            
+ 60FE cL $N=70 {I10}                                                            
  60FE cL           Configuration ((f5/2)(g9/2))7-                               
  60FE  L 5310      50                                  5,7                      
  60FE cL S         N=60 {I20} for L=5; N=30 {I15} for L=7.                      
@@ -2657,7 +2657,7 @@
  60FE cL S         N=20 {I5} for L=7; N=40 {I10} for L=5.                       
  60FE cL           Configuration ((f5/2)(g9/2))7-, ((f5/2)(d5/2))5-             
  60FE  L 6620      50                                  8+6                      
- 60FE cL $S=70 {I20}                                                            
+ 60FE cL $N=70 {I20}                                                            
  60FE cL           Unresolved doublet, can be fitted with a pure L=6            
  60FExcL configuration.                                                         
  60FE cL           N=70 {I20} for configuration (g9/2){+2}8+ +                  
@@ -9081,23 +9081,23 @@
  60NI cL L         From comparison of |s(|q) with DWBA calculations             
  60NI2cL (1990Fi07), except as noted.                                           
  60NI cL E(A),L(A) From 1980Va17                                                
- 60NI cL S         The normalization constant N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA) 
+ 60NI cL $N: The normalization constant N=(d|s/d|W)(expt)/(d|s/d|W)(DWBA)       
  60NI  L 0.0                                           0                        
- 60NI cL $S=5.9E2 {I25}                                                         
+ 60NI cL $N=5.9E2 {I25}                                                         
  60NI cL           Configuration=(|n p{-3/2}){+2}                               
  60NI  L 1330      50                                                           
  60NI  L 2510      50                                  4                        
- 60NI cL $S=130 {I25}                                                           
+ 60NI cL $N=130 {I25}                                                           
  60NI cL           Configuration ((p3/2)(f5/2))4+                               
  60NI  L 4030      50                                                           
  60NI  L 5270      50                                  7+5                      
- 60NI cL $S=130 {I25}                                                           
+ 60NI cL $N=130 {I25}                                                           
  60NI cL           Unresolved doublet at 5.00 MeV (5-) and 5.31 MeV (7-)        
  60NI cL           Configuration ((f5/2)(g9/2))7- + ((p1/2)(g9/2))5             
  60NI cL           N=190 {I40} for pure L=7; N=440 {I80} for pure L=5           
  60NI  L 5.52E3    10                                                       A   
  60NI  L 6560      50                                  5                        
- 60NI cL $S=110 {I20}                                                           
+ 60NI cL $N=110 {I20}                                                           
  60NI cL           Configuration((f5/2)(d5/2))5-                                
  60NI  L 7770      50                                                           
  60NI  L 8150      50                                                           
@@ -10555,8 +10555,7 @@
  60NI cL E(D)      Complex level (1967Te02).                                    
  60NI cL L         From |s(|q) and analyzing power fits to DWBA and             
  60NI2cL coupled-channels calculations (1989Va02).                              
- 60NI CL S$LABEL=BL                                                             
- 60NI cL S         Deformation parameter from 1989Va02.                         
+ 60NI cL $Deformation parameter from 1989Va02.                                  
  60NI cL E(F)      configuration (f7/2){+-1}(f5/2)                              
  60NI cL           Tentative J|p and configuration from comparison of |s(|q)    
  60NI2cL and A(|q) to DWBA calculation (1986Ho15).                              
@@ -10568,26 +10567,32 @@
  60NI cL E(I)      configuration (f7/2){+-1}(f5/2)                              
  60NI cL E(J)      configuration (p3/2)(f5/2)                                   
  60NI  L 0                                                                      
- 60NI  L 1331       7                                  2        0.26      3     
- 60NI  L 2156       7                                  2        0.030     3     
+ 60NI  L 1331       7                                  2                        
+ 60NI cL $|b{-L}=0.26 {I3}                                                      
+ 60NI  L 2156       7                                  2                        
+ 60NI cL $|b{-L}=0.030 {I3}                                                     
  60NI  L 2284       7                                                           
- 60NI  L 2502       7                                  4        0.127     13    
+ 60NI  L 2502       7                                  4                        
+ 60NI cL $|b{-L}=0.127 {I13}                                                    
  60NI  L 2621       7                                                           
- 60NI  L 3119       7                                  2        0.051     5     
+ 60NI  L 3119       7                                  2                        
+ 60NI cL $|b{-L}=0.051 {I5}                                                     
  60NI  L 3187       7                                                       D   
  60NI  L 3271       7                                                           
  60NI  L 3316       7                                                           
  60NI  L 3390       7                                                           
  60NI  L 3589       7                                                           
  60NI  L 3619       7                                                           
- 60NI  L 3671       7                                  4        0.066     7     
+ 60NI  L 3671       7                                  4                        
+ 60NI cL $|b{-L}=0.066 {I7}                                                     
  60NI  L 3732       7                                                           
  60NI  L 3864       7                                                           
  60NI  L 3891       7                                                           
  60NI  L 3927       7                                                           
  60NI  L 4011       7                                                           
  60NI  L 4021       7                                                           
- 60NI  L 4042       7                                  3        0.21      2     
+ 60NI  L 4042       7                                  3                        
+ 60NI cL $|b{-L}=0.21 {I2}                                                      
  60NI  L 4082       7                                                           
  60NI  L 4116       7                                                           
  60NI  L 4169       7                                                           
@@ -10928,35 +10933,37 @@
  60NI c  For optical-model parameters from analyzing power(|q), see 1980Ha14,   
  60NI2c  and 1987Nu03.                                                          
  60NI c  Others: 1965Di09, 1971Ka32, 1974Ba78.                                  
- 60NI CL S$LABEL=BL                                                             
- 60NI cL E,L,S$From 1965Jo11, except as noted.                                  
+ 60NI cL E,L$(also |b{-L}) From 1965Jo11, except as noted.                      
  60NI cL E(A)      Probable multiplet.                                          
- 60NI cL S(B)      From 1969Jo01.                                               
- 60NI cL S(C)      From 1974Ba74.                                               
  60NI  L 0                                                                      
- 60NI  L 1330      5                                   2        0.254       B   
- 60NI cL S         others: 0.24 (1974Ba74), 0.30 (1965Jo11).                    
+ 60NI  L 1330      5                                   2                        
+ 60NI cL $|b{-L}=0.254 (1969Jo01). Others: 0.24 (1974Ba74), 0.30 (1965Jo11).    
  60NI  L 2160      10                                                           
  60NI  L 2290      10                                                           
- 60NI  L 2510      15                                  4        0.11        C   
+ 60NI  L 2510      15                                  4                        
+ 60NI cL $|b{-L}=0.11 (1974Ba74)                                                
  60NI  L 2630      15                                                           
- 60NI  L 3130      15                                  3        0.09            
+ 60NI  L 3130      15                                  3                        
+ 60NI cL $|b{-L}=0.09                                                           
  60NI cL L         there is no adopted 3- level in this energy region.          
  60NI2cL In particular, L(|a,|a')=2 for a level at 3110 keV which implies       
  60NIxcL J|p=2+                                                                 
- 60NI  L 3310      15                                  (2)      0.05            
+ 60NI  L 3310      15                                  (2)                      
+ 60NI cL $|b{-L}=0.05                                                           
  60NI  L 3380      15                                                           
  60NI  L 3700      20                                                       A   
  60NI  L 3910      20                                                           
- 60NI  L 4050      20                                  3        0.176       B   
- 60NI cL S         others: 0.17 (1974Ba74), 0.19 (1965Jo11).                    
+ 60NI  L 4050      20                                  3                        
+ 60NI cL $|b{-L}=0.176 (1969Jo01). Others: 0.17 (1974Ba74), 0.19 (1965Jo11).    
  60NI  L 4350      20                                                       A   
- 60NI  L 4530      25                                  (3)      0.06            
+ 60NI  L 4530      25                                  (3)                      
+ 60NI cL $|b{-L}=0.06                                                           
  60NI  L 4630      25                                                           
  60NI  L 4850      25                                                           
  60NI  L 5020      25                                                           
  60NI  L 5140      25                                                           
- 60NI  L 5260      25                                  (2)      0.10            
+ 60NI  L 5260      25                                  (2)                      
+ 60NI cL $|b{-L}=0.10                                                           
  60NI  L 5460      30                                                           
  60NI  L 5680      30                                                           
  60NI  L 5820      30                                                           
@@ -10979,10 +10986,11 @@
  60NI t  ({+3}He,{+3}He)   E=29.5, 35.1 MeV. Measured |s(|q) (1969Lu03).        
  60NI c  For theoretical analysis of the elastic scattering data, see 1987Tr01  
  60NI cL L         From comparison with DWBA.                                   
- 60NI CL S$LABEL=BL                                                             
  60NI  L 0                                                                      
- 60NI  L 1330                                          2        0.16            
- 60NI  L 4040                                          3        0.10            
+ 60NI  L 1330                                          2                        
+ 60NI cL $|b{-L}=0.16                                                           
+ 60NI  L 4040                                          3                        
+ 60NI cL $|b{-L}=0.10                                                           
 
  60NI    60NI(A,A')                    1982KU18,1987BA78,1985AL2413NDS    201312
  60NI  H TYP=FUL$AUT=E. BROWNE, J. K. TULI$CIT=NDS 114, 1849 (2013)$            
@@ -11007,38 +11015,53 @@
  60NI cL L         From comparison with DWBA (1982Ku18). For E(level)>3 MeV     
  60NI2cL the peaks contain more than one level and the L-value                  
  60NI3cL given is for the dominating one.                                       
- 60NI CL S$LABEL=BL                                                             
- 60NI cL S$Determined by normalizing d|s/d|W(DWBA) to d|s/d|W(expt)             
+ 60NI cL $|b{-L} determined by normalizing d|s/d|W(DWBA) to d|s/d|W(expt)       
  60NI2cL (1982Ku18). See also other values in comments.                         
  60NI  L 0                                                                      
- 60NI  L 1330                                          2        0.200           
+ 60NI  L 1330                                          2                        
+ 60NI cL $|b{-L}=0.200                                                          
  60NI cL           |b{-2}=0.153 (1987Ba78); 0.140 {I3} or 0.171 {I3}            
  60NIxcL (1985Al24)                                                             
  60NI  L 2160                                                               A   
  60NI  L 2290                                                               A   
  60NI  L 2500                                                               A   
  60NI cL           |b{-4}=0.057 (1987Ba78); 0.05 (1985Al24)                     
- 60NI  L 3110                                          2        0.061           
+ 60NI  L 3110                                          2                        
+ 60NI cL $|b{-L}=0.061                                                          
  60NI cL           |b{-2}=0.070 (1987Ba78)                                      
- 60NI  L 3350                                          2        0.035           
- 60NI  L 3700                                          4        0.042           
- 60NI  L 4040                                          3        0.160           
+ 60NI  L 3350                                          2                        
+ 60NI cL $|b{-L}=0.035                                                          
+ 60NI  L 3700                                          4                        
+ 60NI cL $|b{-L}=0.042                                                          
+ 60NI  L 4040                                          3                        
+ 60NI cL $|b{-L}=0.160                                                          
  60NI cL           |b{-3}=0.121 (1987Ba78); 0.103 {I2} or 0.116 {I2}            
  60NIxcL (1985Al24)                                                             
  60NI cL E$1992Yo01: E=4010, |bR=0.73                                           
  60NI  L 4300                                          2+4                      
- 60NI  L 4500                                          2        0.038           
- 60NI  L 5010                                          5        0.080           
+ 60NI  L 4500                                          2                        
+ 60NI cL $|b{-L}=0.038                                                          
+ 60NI  L 5010                                          5                        
+ 60NI cL $|b{-L}=0.080                                                          
  60NI cL           |b{-5}=0.139 (1987Ba78)                                      
- 60NI  L 5110                                          4        0.072           
- 60NI  L 5250                                          2        0.047           
- 60NI  L 5390                                          3        0.049           
- 60NI  L 5600                                          3        0.062           
- 60NI  L 5800                                          2        0.041           
- 60NI  L 5980                                          5        0.035           
- 60NI  L 6160                                          3        0.072           
- 60NI  L 6340                                          2        0.046           
- 60NI  L 6530                                          3        0.038           
+ 60NI  L 5110                                          4                        
+ 60NI cL $|b{-L}=0.072                                                          
+ 60NI  L 5250                                          2                        
+ 60NI cL $|b{-L}=0.047                                                          
+ 60NI  L 5390                                          3                        
+ 60NI cL $|b{-L}=0.049                                                          
+ 60NI  L 5600                                          3                        
+ 60NI cL $|b{-L}=0.062                                                          
+ 60NI  L 5800                                          2                        
+ 60NI cL $|b{-L}=0.041                                                          
+ 60NI  L 5980                                          5                        
+ 60NI cL $|b{-L}=0.035                                                          
+ 60NI  L 6160                                          3                        
+ 60NI cL $|b{-L}=0.072                                                          
+ 60NI  L 6340                                          2                        
+ 60NI cL $|b{-L}=0.046                                                          
+ 60NI  L 6530                                          3                        
+ 60NI cL $|b{-L}=0.038                                                          
  60NI  L 7000                                                                   
  60NI cL L         L=(3,4), |b{-3}=0.063, |b{-4}=0.063 (1968In03)               
 
