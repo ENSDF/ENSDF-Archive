@@ -1353,7 +1353,6 @@
 198PT cL L         From DWBA analysis of |s(|q). Values are from 1981De12       
 198PT2cL except for L=(3) assignments above 1700 which are from 1988Co19, based 
 198PT3cL on reanalysis of data of 1981De12.                                     
-198PT cL S(X)      At |q=40|'.                                                  
 198PT cG E         From 1988Ya07                                                
 198PT cG RI        Relative I|g from each level (1988Ya07).                     
 198PT cG TI        Relative I|g from each level.                                
@@ -1364,8 +1363,7 @@
 198PT cL $d|s/d|W(30|') (|mb/sr)=3.24E3                                         
 198PT  G 407.2     2                                                            
 198PT  L 774.79    202+                                2                        
-198PT cL $d|s/d|W(30|') (|mb/sr)=55.1                                           
-198PT3 L FLAG=X$                                                                
+198PT cL $d|s/d|W(30|') (|mb/sr)=55.1, at |q=40|'.                              
 198PT cL           |b{-L}=-0.109 {I5} (1990Se13)                                
 198PT  G 367.4     2 93      8                                                  
 198PT  G 774.9     3 7       4                                                  
@@ -1410,8 +1408,7 @@
 198PT  G 695.4     3 46      7                                                  
 198PT  G 1273.4    5 24      7                                                  
 198PT  L 1722      3                                                            
-198PT cL $d|s/d|W(30|') (|mb/sr)=25.5                                           
-198PT3 L FLAG=X$                                                                
+198PT cL $d|s/d|W(30|') (|mb/sr)=25.5, at |q=40|'.                              
 198PT cL           L=(3) is not confirmed by 1981De12.                          
 198PT  L 1785      2 (4+)                              (4)                      
 198PT cL $d|s/d|W(30|') (|mb/sr)=150                                            
@@ -1423,8 +1420,7 @@
 198PT  L 1971      4                                                            
 198PT  L 2000      2                                                            
 198PT  L 2070      2                                                            
-198PT cL $d|s/d|W(30|') (|mb/sr)=46.6                                           
-198PT3 L FLAG=X$                                                                
+198PT cL $d|s/d|W(30|') (|mb/sr)=46.6, at |q=40|'.                              
 198PT  L 2100      2                                                            
 198PT cL $d|s/d|W(30|') (|mb/sr)=74.9                                           
 198PT  L 2120      2                                                            
@@ -5258,9 +5254,9 @@
 198AU2cL neutron capture.                                                       
 198AU cL J         From relative reduced primary |g-ray intensity I|g/E|g{+5}   
 198AU2cL from 2-keV neutron capture, except as noted.                           
-198AU cL S         Relative reduced primary |g-ray intensity from 2-keV         
+198AU cL $I|g/E|g{+5}: Relative reduced primary |g-ray intensity from 2-keV     
 198AU2cL neutron capture.                                                       
-198AU cL S(D)      Doublet                                                      
+198AU cL E(D)      Doublet                                                      
 198AU  L 0.0         1-,2-                                                      
 198AU cL $I|g/E|g{+5}=100.0 {I15}                                               
 198AU  L 55.0      2 (1-,2-,3-)                                                 
@@ -5539,9 +5535,9 @@
 198AU cL J         From relative reduced primary |g-ray intensity I|g/E|g{+5}   
 198AU2cL from 24-keV neutron capture, except as                                 
 198AU3cL noted.                                                                 
-198AU cL S         Relative reduced primary |g-ray intensity from 24-keV        
+198AU cL $I|g/E|g{+5}: Relative reduced primary |g-ray intensity from 24-keV    
 198AU2cL neutron capture.                                                       
-198AU cL S(D)      Doublet                                                      
+198AU cL E(D)      Doublet                                                      
 198AU  L 0.0         1-,2-                                                      
 198AU cL $I|g/E|g{+5}=100.0 {I23}                                               
 198AU  L 55.0      2 1-,2-                                                      
@@ -6298,13 +6294,14 @@
 198AU2cL system. The absolute excitation energies can be obtained as follows:   
 198AU3cL S(n)+E(n) in c.m. system, where S(n)=6512.34 {I9}, E(n) in c.m.        
 198AU4cL system=(197/198)(E(n) in lab system).                                  
-198AU cL S$g=statistical weight factor; g=3/8 for J=1 and 5/8 for J=2           
+198AU cL $g=statistical weight factor; g=3/8 for J=1 and 5/8 for J=2            
 198AU2cL resonances                                                             
 198AU cL E(A)$|G{-n} parameter should be taken with caution                     
 198AU cL E(B)$|G{-|g} parameter should be taken with caution                    
 198AU cL E(C)$|G{-n} and |G{-|g} parameters should be taken with caution        
-198AU cL S(D)$Average value from TAC and C{-6}D{-6} detectors                   
-198AU cL S(E)$Value should be treated with caution                              
+198AU cL E(D)$Average g(|G{-n})(|G{-|g})/|G value from TAC and C{-6}D{-6}       
+198AU2cL detectors                                                              
+198AU cL E(E)$g(|G{-n})(|G{-|g})/|G value should be treated with caution        
 198AU cL J$From L-value for neutron resonances.                                 
 198AU  L SN+0.00491   2+                               0                        
 198AU cL $g(|G{-n})(|G{-|g})/|G=8.5                                             
@@ -7128,7 +7125,7 @@
 198AU2cL system. The absolute excitation energies can be obtained as follows:   
 198AU3cL S(n)+E(n) in c.m. system, where S(n)=6512.34 {I9}, E(n) in c.m.        
 198AU4cL system=(197/198)(E(n) in lab system).                                  
-198AU cL S$g=statistical weight factor; g=3/8 for J=1 and 5/8 for J=2           
+198AU cL $g=statistical weight factor; g=3/8 for J=1 and 5/8 for J=2            
 198AU2cL resonances                                                             
 198AU cL E(A)$ |G{-n} parameter should be taken with caution                    
 198AU cL E(B)$ |G{-|g} parameter should be taken with caution                   
@@ -10611,31 +10608,42 @@
 198HG cL E         From 1991Ho07.                                               
 198HG cL L         From d|s/d|W(|q) DWBA analysis.                              
 198HG cL J$From L values in 1991Ho07                                            
-198HG CL S$LABEL=BL                                                             
-198HG  L 411       3 2+                                2        -0.110          
-198HG  L 1047      4 4+                                4        -0.023          
-198HG  L 1087      4 2+                                2        +0.018          
-198HG  L 1404      5 0+                                0        +0.013          
-198HG  L 1638      4 5-                                5        +0.027          
-198HG  L 1684      4 7-                                7        -0.013          
-198HG  L 1834      4 4+                                4        +0.049          
+198HG  L 411       3 2+                                2                        
+198HG cL $|b{-L}=-0.110                                                         
+198HG  L 1047      4 4+                                4                        
+198HG cL $|b{-L}=-0.023                                                         
+198HG  L 1087      4 2+                                2                        
+198HG cL $|b{-L}=+0.018                                                         
+198HG  L 1404      5 0+                                0                        
+198HG cL $|b{-L}=+0.013                                                         
+198HG  L 1638      4 5-                                5                        
+198HG cL $|b{-L}=+0.027                                                         
+198HG  L 1684      4 7-                                7                        
+198HG cL $|b{-L}=-0.013                                                         
+198HG  L 1834      4 4+                                4                        
+198HG cL $|b{-L}=+0.049                                                         
 198HG  L 1856      5 2+                                2                        
-198HG  L 1930      4 3-                                3        +0.031          
+198HG  L 1930      4 3-                                3                        
+198HG cL $|b{-L}=+0.031                                                         
 198HG  L 1965      6                                                            
 198HG  L 2005      8                                                            
 198HG  L 2049      6                                                            
 198HG  L 2067      11                                                           
-198HG  L 2134      4 5-                                5        +0.032          
+198HG  L 2134      4 5-                                5                        
+198HG cL $|b{-L}=+0.032                                                         
 198HG  L 2186      10                                                           
 198HG  L 2213      6                                                            
 198HG  L 2259      4                                                            
 198HG  L 2286      4                                                            
-198HG  L 2331      4 4+                                4        +0.030          
+198HG  L 2331      4 4+                                4                        
+198HG cL $|b{-L}=+0.030                                                         
 198HG  L 2355      5                                                            
 198HG  L 2400      4                                                            
 198HG  L 2432      5                                                            
-198HG  L 2487      4 3-                                3        +0.058          
-198HG  L 2535      4 3-                                3        +0.043          
+198HG  L 2487      4 3-                                3                        
+198HG cL $|b{-L}=+0.058                                                         
+198HG  L 2535      4 3-                                3                        
+198HG cL $|b{-L}=+0.043                                                         
 198HG  L 2566      4                                                            
 198HG  L 2618      4                                                            
 
