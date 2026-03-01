@@ -2813,7 +2813,7 @@
  49SC+tL  or 0.11p3/2+0.89p1/2                                                  
  49SCEtL {TV}* From the evaluation of 1985Al14.  J|p=2+, 3-, and 5- for the     
  49SC+tL  3832, 4507, and 5729 states, respectively.                            
- 49SC cL E,S       S(p)=9627.2 keV {I29} (2003Au03). Except as noted, resonance 
+ 49SC cL E$S(p)=9627.2 keV {I29} (2003Au03). Except as noted, resonance         
  49SC2cL energies and |G{-p'}s are from 1979Na10 obtained by a best fit         
  49SC3cL comparison of the elastic scattering excitation curves to multi-level  
  49SC4cL calculations. |G{-p'}s are in agreement with results from {+48}Ca(d,p) 
@@ -3560,6 +3560,8 @@
  49SCF L FLAG=AB                                                                
 
  49TI    ADOPTED LEVELS, GAMMAS                                  08NDS    200809
+ 49TI  H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 49TI2 H COM=Adjusted XREF L to match DSID of modified coulex dataset           
  49TI  H TYP=FUL$AUT=T. W. Burrows{+a}$CIT=NDS 109, 1879 (2008)$CUT=14-Jul-2008$
  49TI  XA49SC B- DECAY                                                          
  49TI  XB49V EC DECAY                                                           
@@ -3574,7 +3576,7 @@
  49TI  XI48TI(D,P),(D,PG),(POL D,P)                                             
  49TI  XJ49TI(G,G'),(G,N)                                                       
  49TI  XK49TI(P,P'),(P,P'G) E=6-12 MEV                                          
- 49TI  XLCOULOMB EXCITATION (A,A'G)                                             
+ 49TI  XLCOULOMB EXCITATION                                                     
  49TI  XM50TI(P,D),(D,T),(3HE,A)                                                
  49TI  XN50V(T,A) E=12.88 MEV                                                   
  49TI  XO51V(D,A),(POL D,A)                                                     
@@ -5479,27 +5481,6 @@
  49TI  L 4213      10                                                           
  49TIF L FLAG=B                                                                 
 
- 49TI    COULOMB EXCITATION (A,A'G)    1981MA08                  08NDS    200809
- 49TI  H TYP=FUL$AUT=T. W. Burrows{+a}$CIT=NDS 109, 1879 (2008)$CUT=14-Jul-2008$
- 49TI c  E|a=5.25-5.8 MeV. Measured |g's at 90|'. Others: see 1995Bu23          
- 49TI cL E         From (p,p'|g) data of 1981Ma08                               
- 49TI cL J         From Adopted levels                                          
- 49TI cL T         From B(E2)|_ measured relative to B(E2)|_({+48}Ti            
- 49TI2cL 983|g)=0.0138 12 from B(E2)|_=0.069 {I6} (1970Ha24). Note              
- 49TI3cL B(E2)|_({+48}Ti 983|g)=0.0144 {I8} from B(E2)|^=0.072 {I4} (1987Ra01)  
- 49TI cG E,RI      From (p,p'|g) data of 1981Ma08. % photon branching from each 
- 49TI2cG level                                                                  
- 49TI PN                                                                     7  
- 49TI  L 0.0         7/2-                                                       
- 49TI  L 1381.77   4 3/2-              3.4 PS    4                              
- 49TI  G 1381.8      100                                                        
- 49TI  L 1542.15   4      11/2-        1.00 PS   10                             
- 49TI  G 1542.2      100                                                        
- 49TI  L 1586.00   4 3/2-               5.5 PS   GT                            S
- 49TI cL           No Coulomb excitation observed                               
- 49TI  G 1586.0                                                                S
- 49TI cG           Looked for but not observed                                  
-
  49TI    50TI(P,D),(D,T),(3HE,A)       1978FO34,1970PL03,1969AN0408NDS    200809
  49TI  H TYP=FUL$AUT=T. W. Burrows{+a}$CIT=NDS 109, 1879 (2008)$CUT=14-Jul-2008$
  49TI c  1969An04: E(d)=12.99 MeV. Measured |s(|q). FWHM=15 keV.                
@@ -5743,6 +5724,29 @@
  49TI  L 2615      10                                                          ?
  49TI  L 2845                                                                  ?
  49TI  L 3010                                                                  ?
+
+ 49TI    COULOMB EXCITATION            1981MA08                  08NDS    200809
+ 49TI  H TYP=MOD$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 49TI2 H COM=Adjusted DSID to facilitate dataset sorting during JSON conversion 
+ 49TI  H TYP=FUL$AUT=T. W. Burrows{+a}$CIT=NDS 109, 1879 (2008)$CUT=14-Jul-2008$
+ 49TI c  E|a=5.25-5.8 MeV. Measured |g's at 90|'. Others: see 1995Bu23          
+ 49TI cL E         From (p,p'|g) data of 1981Ma08                               
+ 49TI cL J         From Adopted levels                                          
+ 49TI cL T         From B(E2)|_ measured relative to B(E2)|_({+48}Ti            
+ 49TI2cL 983|g)=0.0138 {I12} from B(E2)|_=0.069 {I6} (1970Ha24). Note           
+ 49TI3cL B(E2)|_({+48}Ti 983|g)=0.0144 {I8} from B(E2)|^=0.072 {I4} (1987Ra01)  
+ 49TI cG E,RI      From (p,p'|g) data of 1981Ma08. % photon branching from each 
+ 49TI2cG level                                                                  
+ 49TI PN                                                                     7  
+ 49TI  L 0.0         7/2-                                                       
+ 49TI  L 1381.77   4 3/2-              3.4 PS    4                              
+ 49TI  G 1381.8      100                                                        
+ 49TI  L 1542.15   4      11/2-        1.00 PS   10                             
+ 49TI  G 1542.2      100                                                        
+ 49TI  L 1586.00   4 3/2-               5.5 PS   GT                            S
+ 49TI cL           No Coulomb excitation observed                               
+ 49TI  G 1586.0                                                                S
+ 49TI cG           Looked for but not observed                                  
 
  49V     ADOPTED LEVELS, GAMMAS                                  08NDS    200809
  49V   H TYP=FUL$AUT=T. W. Burrows{+a}$CIT=NDS 109, 1879 (2008)$CUT=14-Jul-2008$
@@ -9209,7 +9213,7 @@
  49V 2cL spins and parities are given as footnotes or comments as are           
  49V 3cL discrepancies with the adopted spins and parities                      
  49V  cL T         From 1972Ki06, except as noted. |G{-p} given for resonances  
- 49V  cL S,T(B)    From 1970Ma36, except as noted. |G{-p}=|G assumed for        
+ 49V  cL T(B)$From 1970Ma36, except as noted. |G{-p}=|G assumed for             
  49V 2cL analysis.                                                              
  49V  cL E(D)      From 1972Ki06                                                
  49V  cL E(E)      From 1973Ro40                                                
