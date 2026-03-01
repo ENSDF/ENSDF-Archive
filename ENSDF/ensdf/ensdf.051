@@ -1524,6 +1524,8 @@
  51TI  L 2190         3/2-                                      0.11            
 
  51TI    51V(D,2HE)                    2003Ba77                  17NDS    201709
+ 51TI  H TYP=FMT$AUT=C. Morse$DAT=20-Feb-2026$                                  
+ 51TI2 H COM=Small adjustments for translation to JSON                          
  51TI  H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51TI2 H CUT=1-Mar-2016$                                                        
  51TI c  E=171 MeV. Measured {+2}He spectrum at 0|'. FWHM=110,125 keV.          
@@ -1531,10 +1533,10 @@
  51TI c  J|p({+51}V g.s.)=7/2-                                                  
  51TI cL L$Minimum transfer of angular momentum                                 
  51TI CL S$LABEL=^B(^GT)                                                        
- 51TI cL S(A)$Combined for 1460+1570                                            
- 51TI cL S(B)$Combined for 2720+2900+3040                                       
- 51TI cL S(C)$Combined for 4090+4230+4440                                       
- 51TI cL S(D)$Combined for 5240+5420+5540+5780+5950+6140+6250                   
+ 51TI cL E(A)$B(>) combined for 1460+1570                                       
+ 51TI cL E(B)$B(>) combined for 2720+2900+3040                                  
+ 51TI cL E(C)$B(>) combined for 4090+4230+4440                                  
+ 51TI cL E(D)$B(>) combined for 5240+5420+5540+5780+5950+6140+6250              
  51TI  L  0        10                                    2                      
  51TI  L 1160      10                                    2                      
  51TI  L 1460      20                                    0       0.060    6 A   
@@ -5223,6 +5225,8 @@
  51V   L 3080      205/2,7/2                                                    
 
  51V     51V(P,P')                     1970PR08,1969PE02,1958MA4617NDS    201709
+ 51V   H TYP=FMT$AUT=C. Morse$DAT=27-Feb-2026$                                  
+ 51V 2 H COM=Small changes for JSON translation                                 
  51V   H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
  51V 2 H CUT=1-Mar-2016$                                                        
  51V  c  Measured |s(E; E',|q)                                                  
@@ -5242,8 +5246,7 @@
  51V 2cL 1970Pr08 (E|<4122) and 1969Pe02 (E|>4340),                             
  51V 2cL except as noted.                                                       
  51V  CL S$LABEL=BETA*R                                                         
- 51V  cL S,E(B),L(B)$From 1970Pr08, except as noted.                            
- 51V  cL S(A)      |b from 1969Pe02.                                            
+ 51V  cL E(B),L(B)$From 1970Pr08, including |b*R, except as noted.              
  51V   L 0                                                                      
  51V   L 320       4                                   2        0.36            
  51V   L 930       4                                   2        0.22            
@@ -5255,12 +5258,12 @@
  51V   L 2699      8                                   4        0.21            
  51V   L 2790      8                                                            
  51V   L 3082      8                                            0.026           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V  cL L         L=2+4 (1969Pe02), with |b{-2}|?|b{-4}, discussed in text.    
  51V 2cL L=(2) in table 6.                                                      
  51V   L 3215      8                                                            
  51V   L 3262      8                                   (3)      0.039           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V  cL L         L=(3) for 3262+3279 (1969Pe02) is not consistent with        
  51V 2cL J|p=(5/2)- in adopted levels.                                          
  51V   L 3279      8                                                            
@@ -5275,7 +5278,7 @@
  51V   L 3575      8                                                            
  51V   L 3613      8                                                            
  51V   L 3630      8                                   2        0.070           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 3664      8                                                            
  51V   L 3678      8                                                            
  51V   L 3743      8                                                            
@@ -5284,33 +5287,33 @@
  51V  cL L         L=(4) in 1969Pe02                                            
  51V  cL E         probable doublet                                             
  51V   L 3797      8                                   2        0.052           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 3874      8                                                            
  51V   L 3900      8                                   3        0.062           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 3917      8                                   2        0.22            
  51V   L 3939      8                                   3        0.090           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 4002      8                                                            
  51V   L 4024      8                                                            
  51V   L 4052      8                                   (2)      0.046           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 4122      8                                   2        0.076           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 4340                                                                   
  51V   L 4510                                          3        0.22            
  51V 2 L FLAG=B                                                                 
  51V   L 4670                                          (2)      0.039           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 4790                                          2        0.055           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 4920                                          (4)                      
  51V   L 5080                                          4                        
  51V   L 5170                                                                   
  51V   L 5310                                          (2)      0.048           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
  51V   L 5350                                          2        0.059           
- 51V 2 L FLAG=A                                                                 
+ 51V  cL $|b from 1969Pe02                                                      
 
  51V     51V(P,P'G)                    1980VA08,1976WH01         17NDS    201709
  51V   H TYP=FUL$AUT=Wang Jimin and Huang Xiaolong$CIT=NDS 144, 1 (2017)$       
